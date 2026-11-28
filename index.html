@@ -255,22 +255,29 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 const TODOS="todos",MAZO_KEY="hitster-mazo";
 let LIB={mazos:[],temas:[]},MAZOS=[],MAZO="rock-nacional",MAZO_NOMBRE="",SONGS=[];
+// mezcla a elección: "mix:rock-nacional+cumbia-y-cuarteto"
+const esMix=id=>String(id).startsWith("mix:");
+const mixIds=id=>esMix(id)?id.slice(4).split("+"):[id];
+const mixId=ids=>ids.length>1?"mix:"+ids.slice().sort().join("+"):ids[0];
 function buildDeck(id){
-  const deck=LIB.temas.filter(t=>(id===TODOS||t.mazo===id)&&!t.fuera&&t.spotify);
+  const en=esMix(id)?new Set(mixIds(id)):null;
+  const deck=LIB.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&t.spotify);
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos
   return deck.filter(t=>{const k=t.spotify;if(vistos.has(k))return false;vistos.add(k);return true})
-    .map((t,i)=>({id:i,key:t.id,t:t.titulo,a:t.artista,y:t.anio,spotify:t.spotify,dur:t.duracion_ms||null,pe:id===TODOS?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
+    .map((t,i)=>({id:i,key:t.id,t:t.titulo,a:t.artista,y:t.anio,spotify:t.spotify,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
 }
 function useMazo(id){
-  if(id!==TODOS&&!MAZOS.some(m=>m.id===id))id=(MAZOS[0]||{}).id||id;
+  if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):TODOS}
+  if(id!==TODOS&&!esMix(id)&&!MAZOS.some(m=>m.id===id))id=(MAZOS[0]||{}).id||id;
   MAZO=id;SONGS=buildDeck(id);
-  MAZO_NOMBRE=id===TODOS?"Todos los mazos":((MAZOS.find(m=>m.id===id)||{}).nombre||"");
+  MAZO_NOMBRE=id===TODOS?"Todos los mazos":esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
 }
 async function loadSongs(){
   try{LIB=await (await fetch("songs.json",{cache:"no-cache"})).json()}catch(e){LIB={mazos:[],temas:[]};console.error(e)}
   MAZOS=(LIB.mazos||[]).filter(m=>!m.oculto).map(m=>({...m,n:buildDeck(m.id).length})).filter(m=>m.n>0); // los ocultos solo entran en el mix
   let pref=null;try{pref=localStorage.getItem(MAZO_KEY)}catch(e){}
   useMazo(pref||MAZO);
+  if(esMix(MAZO))ui.mezclar=true;
 }
 
 const PCOLORS=["#B8362E","#2A5DA8","#2E7D4F","#D9A21E","#7A4FA6","#D46F2A","#1F8A8A","#C2507E"];
@@ -285,7 +292,9 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const SEATS={2:[1,0,1,0],3:[1,1,0,1],4:[1,1,1,1],5:[2,1,1,1],6:[2,1,2,1],7:[2,2,2,1],8:[2,2,2,2]};
 
 let state=null;
-let setup={names:["Jugador 1","Jugador 2","Jugador 3","Jugador 4"],target:10,tokens:2,start:"begin",device:null};
+let setup={names:["Jugador 1","Jugador 2","Jugador 3","Jugador 4"],target:10,tokens:2,start:"begin",device:null,modo:"individual",otros:["Equipo 1","Equipo 2"]};
+const EQ=()=>setup.modo==="equipos"; // por equipos: cada línea es un equipo; no entra al ranking
+function cambiarModo(m){if(setup.modo===m)return;[setup.names,setup.otros]=[setup.otros,setup.names];setup.modo=m}
 let ui={modal:null,flyFrom:null,flipDone:false,dropPid:null,angle:null,screen:null,dev:{loading:false,list:[],error:null},audio:{st:"loading"}};
 
 const $app=document.getElementById("app");
@@ -311,16 +320,30 @@ function insertSorted(tl,id){tl.push(id);tl.sort((a,b)=>song(a).y-song(b).y)}
 function fits(tl,slot,y){const p=tl[slot-1],n=tl[slot];return (p===undefined||song(p).y<=y)&&(n===undefined||y<=song(n).y)}
 function draw(){
   if(!state.deck.length&&state.discard.length){state.deck=shuffle(state.discard);state.discard=[];toast("Se volvieron a mezclar las cartas descartadas")}
-  return state.deck.length?state.deck.pop():null;
+  const c=state.deck.length?state.deck.pop():null;
+  if(c!==null)recordar(song(c).spotify);
+  return c;
+}
+/* temas que ya salieron en partidas anteriores (en este dispositivo): van al fondo del mazo, así tardan en repetirse */
+const RECIENTES_KEY="hitster-recientes",RECIENTES_MAX=800;
+function recientes(){try{return JSON.parse(localStorage.getItem(RECIENTES_KEY)||"[]")}catch(e){return []}}
+function recordar(k){if(!k)return;try{const l=recientes().filter(x=>x!==k);l.push(k);localStorage.setItem(RECIENTES_KEY,JSON.stringify(l.slice(-RECIENTES_MAX)))}catch(e){}}
+function mezclarMazo(ids){
+  const orden=new Map(recientes().map((k,i)=>[k,i]));
+  const nuevos=shuffle(ids.filter(id=>!orden.has(song(id).spotify)));
+  // los que ya salieron: los más viejos más cerca de arriba; se sacan del final, así que primero van los nuevos
+  const vistos=ids.filter(id=>orden.has(song(id).spotify)).sort((a,b)=>orden.get(song(b).spotify)-orden.get(song(a).spotify));
+  return [...vistos,...nuevos];
 }
 function newGame(){
   const names=setup.names.map(n=>n.trim()).filter(Boolean);
-  if(names.length<2){toast("Hacen falta al menos 2 jugadores");return}
+  if(names.length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");return}
   if(!SONGS.length){toast("No se pudieron cargar los temas. Revisá la conexión y recargá.");return}
-  state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:setup.device,deck:shuffle(SONGS.map(s=>s.id)),discard:[],current:0,
+  state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
-  Ranking.registrar(names);
+  state.equipos=EQ();
+  if(!state.equipos)Ranking.registrar(names);
   state.current=Math.floor(Math.random()*state.players.length);
   ui.angle=null;keepAwake();startTurn();
 }
@@ -469,7 +492,7 @@ function layoutPantalla(tw,th,n){
 function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s.y)}"><span class="band"><span class="yr">${s.y}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
 const TH_LABEL={"rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos",todos:"Hitster"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
-const deckTh=()=>MAZO===TODOS?"todos":MAZO;
+const deckTh=()=>MAZO===TODOS||esMix(MAZO)?"todos":MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
 const deckFace=(th,nombre)=>{const larga=Math.max(...String(nombre).split(/\s+/).map(w=>w.length));return `<div class="face backf" data-th="${esc(th)}"><span class="nm" style="font-size:calc(var(--w)*${larga>10?.118:larga>8?.135:.15})">${esc(nombre)}</span></div>`};
 const backOf=th=>`<div class="face backf" data-th="${esc(th)}"><span class="lb">${esc(TH_LABEL[th]||"Hitster")}</span><span class="q">?</span></div>`;
@@ -605,17 +628,18 @@ function viewSetup(){
   <div class="panel hero">
     <div class="fan">${SONGS.length?[0,1,2,3,4,5].map(k=>cardUp(SONGS.slice().sort((a,b)=>a.y-b.y)[Math.floor(k*(SONGS.length-1)/5)].id)).join(""):""}</div>
     <h1>Hitster</h1>
-    <p>La tablet va en el medio de la mesa y hace de DJ. Cada uno tiene su línea del tiempo de su lado, mirando hacia él, y la carta del centro gira hacia el que le toca. ${SONGS.length?`${MAZO===TODOS?"Todos los mazos mezclados":"Mazo "+esc(MAZO_NOMBRE)}: ${SONGS.length} temas, de ${Math.min(...SONGS.map(s=>s.y))} a ${Math.max(...SONGS.map(s=>s.y))}.`:"Cargando temas…"}</p>
+    <p>La tablet va en el medio de la mesa y hace de DJ. Cada uno tiene su línea del tiempo de su lado, mirando hacia él, y la carta del centro gira hacia el que le toca. ${SONGS.length?`${MAZO===TODOS?"Todos los mazos mezclados":esMix(MAZO)?"Mezcla de "+esc(MAZO_NOMBRE):"Mazo "+esc(MAZO_NOMBRE)}: ${SONGS.length} temas, de ${Math.min(...SONGS.map(s=>s.y))} a ${Math.max(...SONGS.map(s=>s.y))}.`:"Cargando temas…"}</p>
   </div>
   ${spotifyPanel()}
   ${saved?`<div class="panel"><h3>Hay una partida a medias</h3><div class="btnrow"><button class="btn dark" data-act="resume">Seguir partida</button><button class="btn" data-act="discard">Empezar de cero</button></div></div>`:""}
   <div class="panel">
-    <h3>Jugadores, en el orden de la ronda</h3>
-    <p class="hint">Primero el que tiene enfrente el lado de abajo de la tablet, y después siguiendo como las agujas del reloj. Así cada línea queda mirando a su dueño y los turnos van en ronda.</p>
-    <div class="plist">${setup.names.map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}"><span class="dot"></span><input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del jugador ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar jugador">✕</button>`:""}</div>`).join("")}</div>
-    ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar jugador</button></div>`:""}
-    ${(()=>{const en=new Set(setup.names.map(n=>Ranking.clave(n))),us=Ranking.usuarios().filter(u=>!en.has(Ranking.clave(u)));return us.length&&setup.names.length<=8?`<div class="opt"><label>Jugadores guardados (tocá para sumar)</label><div class="chips">${us.map(u=>`<button class="uchip" data-act="adduser" data-v="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>`:""})()}
-    ${MAZOS.length?`<div class="opt"><label>Temática</label><div class="decks" role="radiogroup" aria-label="Temática">${[...MAZOS,...(MAZOS.length>1?[{id:TODOS,nombre:"Todos mezclados",n:buildDeck(TODOS).length}]:[])].map(m=>`<button class="deckcard ${MAZO===m.id?"sel":""}" role="radio" aria-checked="${MAZO===m.id}" data-act="mazo" data-v="${esc(m.id)}"><div class="card" style="--w:92px">${deckFace(m.id===TODOS?"todos":m.id,m.nombre)}</div><span class="mono">${m.n} temas</span></button>`).join("")}</div></div>`:""}
+    <div class="btnrow" role="radiogroup" aria-label="Cómo se juega"><button class="btn small ${EQ()?"":"sel"}" role="radio" aria-checked="${!EQ()}" data-act="modo" data-v="individual">Individual</button><button class="btn small ${EQ()?"sel":""}" role="radio" aria-checked="${EQ()}" data-act="modo" data-v="equipos">Por equipos</button></div>
+    <h3>${EQ()?"Equipos":"Jugadores"}, en el orden de la ronda</h3>
+    <p class="hint">${EQ()?"Cada equipo tiene su línea del tiempo. Poné los equipos empezando por el que tiene enfrente el lado de abajo de la tablet, y después como las agujas del reloj. Las partidas por equipos no suman al ranking.":"Primero el que tiene enfrente el lado de abajo de la tablet, y después siguiendo como las agujas del reloj. Así cada línea queda mirando a su dueño y los turnos van en ronda."}</p>
+    <div class="plist">${setup.names.map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}"><span class="dot"></span><input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del ${EQ()?"equipo":"jugador"} ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar ${EQ()?"equipo":"jugador"}">✕</button>`:""}</div>`).join("")}</div>
+    ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
+    ${(()=>{const en=new Set(setup.names.map(n=>Ranking.clave(n))),us=Ranking.usuarios().filter(u=>!en.has(Ranking.clave(u)));return !EQ()&&us.length&&setup.names.length<=8?`<div class="opt"><label>Jugadores guardados (tocá para sumar)</label><div class="chips">${us.map(u=>`<button class="uchip" data-act="adduser" data-v="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>`:""})()}
+    ${MAZOS.length?`<div class="opt"><label>Temática</label><div class="btnrow" style="align-items:center"><button class="btn small ${ui.mezclar?"sel":""}" data-act="mezclar" aria-pressed="${!!ui.mezclar}">${ui.mezclar?"✓ Mezclando varias":"Mezclar varias"}</button>${ui.mezclar?`<span class="soft" style="font-size:13px">${esMix(MAZO)?`${mixIds(MAZO).length} temáticas juntas · ${SONGS.length} temas`:"Tocá dos o más temáticas para juntarlas"}</span>`:""}</div><div class="decks" role="${ui.mezclar?"group":"radiogroup"}" aria-label="Temática">${[...MAZOS,...(MAZOS.length>1&&!ui.mezclar?[{id:TODOS,nombre:"Todos mezclados",n:buildDeck(TODOS).length}]:[])].map(m=>{const on=ui.mezclar?mixIds(MAZO).includes(m.id):MAZO===m.id;return `<button class="deckcard ${on?"sel":""}" role="${ui.mezclar?"checkbox":"radio"}" aria-checked="${on}" data-act="mazo" data-v="${esc(m.id)}"><div class="card" style="--w:92px">${deckFace(m.id===TODOS?"todos":m.id,m.nombre)}</div><span class="mono">${m.n} temas</span></button>`}).join("")}</div></div>`:""}
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
@@ -692,11 +716,12 @@ function modalHTML(rot){
 function registrarFin(){
   if(!state||state.phase!=="win"||state.recorded)return;
   state.recorded=true;
+  if(state.equipos)return; // las partidas por equipos no van al ranking
   if(!state.players.some(p=>st(p).ok||st(p).robos))return; // partida sin jugadas: no cuenta
   Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
     jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id}))});
 }
-const mazoNombre=id=>id===TODOS?"Todos mezclados":((LIB.mazos||[]).find(m=>m.id===id)||{}).nombre||id;
+const mazoNombre=id=>id===TODOS?"Todos mezclados":esMix(id)?"Mezcla: "+mixIds(id).map(mazoNombre).join(" + "):((LIB.mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 /* columnas del ranking: todo en porcentaje, así el que juega más no queda arriba por cantidad */
 const RK_COLS=[
   {id:"acierto",n:"Aciertos en su turno",d:"cartas bien ubicadas sobre turnos jugados",v:f=>f.turnos?f.enTurno/f.turnos:null,x:f=>`${f.enTurno}/${f.turnos}`},
@@ -845,13 +870,16 @@ document.addEventListener("click",e=>{
     case "rksort":ui.rkSort=b.dataset.v;render();break;
     case "rktab":ui.rk=b.dataset.v||null;render();break;
     case "rkback":ui.screen=null;render();break;
-    case "add":setup.names.push(`Jugador ${setup.names.length+1}`);render();break;
+    case "add":setup.names.push(`${EQ()?"Equipo":"Jugador"} ${setup.names.length+1}`);render();break;
+    case "modo":cambiarModo(b.dataset.v);render();break;
     case "rm":setup.names.splice(+b.dataset.i,1);render();break;
     case "tgt":setup.target=Math.min(20,Math.max(3,setup.target+ +b.dataset.d));render();break;
     case "tok":setup.tokens=Math.min(maxTok(),Math.max(0,setup.tokens+ +b.dataset.d));render();break;
-    case "start":if(setup.names.filter(n=>n.trim()).length<2){toast("Hacen falta al menos 2 jugadores");break}ui.screen="devices";loadDevices();break;
+    case "start":if(setup.names.filter(n=>n.trim()).length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");break}ui.screen="devices";loadDevices();break;
     case "smode":setup.start=b.dataset.v;render();break;
-    case "mazo":useMazo(b.dataset.v);setup.tokens=Math.min(setup.tokens,maxTok());try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break;
+    case "mezclar":ui.mezclar=!ui.mezclar;if(ui.mezclar&&MAZO===TODOS)useMazo((MAZOS[0]||{}).id);if(!ui.mezclar&&esMix(MAZO))useMazo(mixIds(MAZO)[0]);try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break;
+    case "mazo":if(ui.mezclar&&b.dataset.v!==TODOS){const sel=new Set(MAZO===TODOS?[]:mixIds(MAZO)),v=b.dataset.v;if(sel.has(v)){if(sel.size===1)break;sel.delete(v)}else sel.add(v);useMazo(mixId([...sel]));setup.tokens=Math.min(setup.tokens,maxTok());try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break}
+      useMazo(b.dataset.v);setup.tokens=Math.min(setup.tokens,maxTok());try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break;
     case "devrefresh":loadDevices();break;
     case "devback":ui.screen=null;render();break;
     case "device":{const v=ui.dev.list.find(x=>x.id===b.dataset.id);if(!v)break;setup.device={id:v.id,name:v.name};Spotify.rememberDevice(v);ui.screen=null;newGame();break}
@@ -876,8 +904,8 @@ document.addEventListener("click",e=>{
     case "next":nextTurn();break;
     case "skip":skip();break;
     case "buy":buy();break;
-    case "again":setup.names=state.players.map(p=>p.name);setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
-    case "quit":if(state){setup.names=state.players.map(p=>p.name);if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
+    case "again":cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
+    case "quit":if(state){cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
   }
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&ui.modal){ui.modal=null;render()}});
