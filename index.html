@@ -258,6 +258,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <div id="toast" class="toast" hidden></div>
 
 <script src="spotify.js"></script>
+<script src="youtube.js"></script>
 <script src="ranking.js"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
@@ -269,10 +270,10 @@ const mixIds=id=>esMix(id)?id.slice(4).split("+"):[id];
 const mixId=ids=>ids.length>1?"mix:"+ids.slice().sort().join("+"):ids[0];
 function buildDeck(id){
   const en=esMix(id)?new Set(mixIds(id)):null;
-  const deck=LIB.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&t.spotify);
+  const deck=LIB.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos
-  return deck.filter(t=>{const k=t.spotify;if(vistos.has(k))return false;vistos.add(k);return true})
-    .map((t,i)=>({id:i,key:t.id,t:t.titulo,a:t.artista,y:t.anio,spotify:t.spotify,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
+  return deck.filter(t=>{const k=t.spotify||"yt:"+t.youtube;if(vistos.has(k))return false;vistos.add(k);return true})
+    .map((t,i)=>({id:i,key:t.id,t:t.titulo,a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
 }
 function useMazo(id){
   if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):TODOS}
@@ -329,7 +330,7 @@ function fits(tl,slot,y){const p=tl[slot-1],n=tl[slot];return (p===undefined||so
 function draw(){
   if(!state.deck.length&&state.discard.length){state.deck=shuffle(state.discard);state.discard=[];toast("Se volvieron a mezclar las cartas descartadas")}
   const c=state.deck.length?state.deck.pop():null;
-  if(c!==null)recordar(song(c).spotify);
+  if(c!==null)recordar(song(c).sk);
   return c;
 }
 /* temas que ya salieron en partidas anteriores (en este dispositivo): van al fondo del mazo, así tardan en repetirse */
@@ -338,9 +339,9 @@ function recientes(){try{return JSON.parse(localStorage.getItem(RECIENTES_KEY)||
 function recordar(k){if(!k)return;try{const l=recientes().filter(x=>x!==k);l.push(k);localStorage.setItem(RECIENTES_KEY,JSON.stringify(l.slice(-RECIENTES_MAX)))}catch(e){}}
 function mezclarMazo(ids){
   const orden=new Map(recientes().map((k,i)=>[k,i]));
-  const nuevos=shuffle(ids.filter(id=>!orden.has(song(id).spotify)));
+  const nuevos=shuffle(ids.filter(id=>!orden.has(song(id).sk)));
   // los que ya salieron: los más viejos más cerca de arriba; se sacan del final, así que primero van los nuevos
-  const vistos=ids.filter(id=>orden.has(song(id).spotify)).sort((a,b)=>orden.get(song(b).spotify)-orden.get(song(a).spotify));
+  const vistos=ids.filter(id=>orden.has(song(id).sk)).sort((a,b)=>orden.get(song(b).sk)-orden.get(song(a).sk));
   return [...vistos,...nuevos];
 }
 function newGame(){
@@ -366,20 +367,24 @@ let playSeq=0;
 function playCurrent(){
   if(!state||state.phase!=="turn"||state.card===null)return;
   const seq=++playSeq,id=state.card;
-  if(!state.device){ui.audio={st:"error",msg:"No hay un dispositivo elegido para la música."};updateAudio();return}
+  const s=song(id),yt=s.yt&&!s.spotify; // sin Spotify: suena por YouTube en la tablet
+  if(!yt&&!state.device){ui.audio={st:"error",msg:"No hay un dispositivo elegido para la música."};updateAudio();return}
   ui.audio={st:"loading"};updateAudio();
-  Spotify.play(song(id),state.device.id,state.startMode)
+  YouTube.pause();
+  (yt?YouTube.play(s.yt,state.startMode):Spotify.play(s,state.device.id,state.startMode))
     .then(r=>{if(seq===playSeq){ui.audio={st:"playing",pos:r&&r.pos||0,dur:r&&r.dur||null,t0:Date.now()};updateAudio()}})
-    .catch(e=>{if(seq===playSeq){ui.audio={st:"error",msg:Spotify.playError(e)};updateAudio()}});
+    .catch(e=>{if(seq===playSeq){ui.audio={st:"error",msg:yt?e.message:Spotify.playError(e)};updateAudio()}});
+  if(yt&&state.device)Spotify.pause(state.device.id); // que no se superpongan
 }
-function stopMusic(){playSeq++;ui.audio={st:"stopped"};if(state&&state.device)Spotify.pause(state.device.id)}
+function stopMusic(){playSeq++;ui.audio={st:"stopped"};YouTube.pause();if(state&&state.device)Spotify.pause(state.device.id)}
 /* línea de reproducción: el tiempo se calcula acá (no se le pregunta a Spotify cada segundo) */
 const nowPos=a=>{const p=a.pos+(Date.now()-a.t0);return a.dur?Math.min(a.dur,p):p};
 const mmss=ms=>{const t=Math.floor(ms/1000);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
 function seekBy(d){
-  const a=ui.audio;if(a.st!=="playing"||!state||!state.device)return;
+  const a=ui.audio;if(a.st!=="playing"||!state)return;const yt=state.card!==null&&song(state.card).yt&&!song(state.card).spotify;if(!yt&&!state.device)return;
   let to=nowPos(a)+d;to=Math.max(0,a.dur?Math.min(a.dur-1500,to):to);
   Object.assign(a,{pos:to,t0:Date.now()});updateAudio();
+  if(yt){YouTube.seek(to);return}
   Spotify.seek(state.device.id,to).catch(e=>toast(Spotify.playError(e)));
 }
 function tickAudio(){

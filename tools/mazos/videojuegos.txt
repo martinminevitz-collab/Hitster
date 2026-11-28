@@ -2,9 +2,9 @@
 # playlist: 3o6w5ILAIqK55gEDflI1Jh
 # formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión) | videojuego
 The Ink Spots | I Don't Want to Set the World on Fire | 1941 | ok-versión, spotify:1MEjcagNOXLDB6DUnsE3ZL | Fallout 3
-Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 | fuera | Tetris
-Koji Kondo | Super Mario Bros. Theme | 1985 | fuera, spotify:2GpCCgtV7sPlhdizWEyrAG | Super Mario Bros.
-Masato Nakamura | Green Hill Zone | 1991 | fuera, spotify:312htej0ylvT8wMjLNcvsL | Sonic the Hedgehog
+Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 | youtube:z3ZiVn5L9vM | Tetris
+Koji Kondo | Super Mario Bros. Theme | 1985 | youtube:iy3qq7zc4EY | Super Mario Bros.
+Masato Nakamura | Green Hill Zone | 1991 | youtube:QvvXnsbcNyw | Sonic the Hedgehog
 The Immortals | Techno Syndrome (Mortal Kombat) | 1994 | ok-año, ok-versión, spotify:2hTx8adLNJBwhLsavI1Xvr | Mortal Kombat
 Nobuo Uematsu | One-Winged Angel | 1997 | ok-año, spotify:02hiFgacAzz7zGl5EF53eo | Final Fantasy VII
 Goldfinger | Superman | 1997 | ok-año, ok-versión, spotify:4X3qGigyU6ARi3HP4lWD95 | Tony Hawk's Pro Skater

@@ -2,9 +2,42 @@
 
 Generado el 2026-11-28 por `node tools/biblioteca.mjs`.
 
-**1835 temas** en 17 mazo(s) · **1662 listos para jugar** · 3 para revisar · 0 sin procesar · 135 fuera del mazo · 35 en reserva.
+**1835 temas** en 17 mazo(s) · **1662 listos para jugar** · 6 para revisar · 0 sin procesar · 132 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
+
+## No los encontré en Spotify (1)
+
+Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que no estén en Spotify.
+
+| Artista | Tema | Año del juego |
+|---|---|---|
+| Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 |
+
+## El año no coincide (1)
+
+El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí cuál queda.
+
+| Artista | Tema | Año del juego | MusicBrainz | Disco en Spotify |
+|---|---|---|---|---|
+| Masato Nakamura | Green Hill Zone | 1991 | 2008-01-31 | Green Hill Zone - Sonic (Orchestral Cover) (2015-01-12) |
+
+## Versión dudosa en Spotify (1)
+
+No encontré una versión de estudio limpia: lo que quedó parece vivo, compilado, remix o con invitado.
+
+| Artista | Tema | Qué tiene | Track elegido | Disco |
+|---|---|---|---|---|
+| Masato Nakamura | Green Hill Zone | título con agregado | Green Hill Zone - Sonic (Orchestral Cover) | Green Hill Zone - Sonic (Orchestral Cover) (2015-01-12) |
+
+## No encontré el año en MusicBrainz (2)
+
+No hay dato para verificar: queda el año del juego.
+
+| Artista | Tema | Año del juego | Disco en Spotify |
+|---|---|---|---|
+| Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 | — |
+| Koji Kondo | Super Mario Bros. Theme | 1985 | Super Mario Bros. Theme (2026-03-13) |
 
 ## Solo hay remaster (aviso) (69)
 
@@ -124,7 +157,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (135)
+## Fuera del mazo (132)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -260,9 +293,6 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Gaby Moreno | Parks and Recreation Theme | 2009 | no spotify, no musicbrainz |
 | Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | no spotify, no musicbrainz |
 | Run-DMC | Walk This Way | 1986 | no spotify, anio distinto |
-| Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 | no spotify, no musicbrainz |
-| Koji Kondo | Super Mario Bros. Theme | 1985 | no musicbrainz |
-| Masato Nakamura | Green Hill Zone | 1991 | version dudosa: título con agregado, anio distinto |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | no spotify, no musicbrainz |
 | Lena Raine | Pigstep | 2020 | version dudosa: otro artista primero |
 

@@ -79,10 +79,12 @@ function leerMazos() {
       n++;
       // 4ª columna opcional, separada por comas: fuera · ok-año · ok-versión · spotify:ID (o link de Spotify)
       const o = opc.split(",").map(x => x.trim()).filter(Boolean);
+      const yt = o.find(x => /^youtube:|youtu\.?be/i.test(x)); // youtube:ID o link: para temas que no están en Spotify
       const sp = o.find(x => /^spotify:|open\.spotify\.com\/track\//i.test(x));
       temas.push({ mazo: id, artista, titulo, anio: parseInt(a, 10) || null, pelicula: pelicula || null,
         opciones: { fuera: o.includes("fuera") || o.includes("reserva"), reserva: o.includes("reserva"), okAnio: o.some(x => norm(x) === "ok ano" || norm(x) === "ok anio"), okVersion: o.some(x => norm(x) === "ok version"),
-          spotify: sp ? sp.replace(/^spotify:(track:)?/i, "").replace(/^.*\/track\//, "").replace(/\?.*$/, "") : null } });
+          spotify: sp ? sp.replace(/^spotify:(track:)?/i, "").replace(/^.*\/track\//, "").replace(/\?.*$/, "") : null,
+          youtube: yt ? (yt.match(/(?:youtube:|v=|youtu\.be\/|shorts\/)([\w-]{11})/i) || [])[1] || null : null } });
     }
     mazos.push({ id, nombre, oculto, temas: n }); // oculto: no se elige como temática, solo entra en el mix
   }
@@ -99,9 +101,9 @@ function combinar(previo, lista) {
     // si ya existía, se conserva lo verificado (y el año que se haya corregido a mano en songs.json)
     const opciones = t.opciones;
     // si cambió el ID fijado a mano, hay que volver a verificar ese tema
-    if (v) return { ...v, artista: t.artista, titulo: t.titulo, anio: t.anio, pelicula: t.pelicula, fuera: opciones.fuera, opciones,
+    if (v) return { ...v, artista: t.artista, titulo: t.titulo, anio: t.anio, pelicula: t.pelicula, fuera: opciones.fuera, opciones, youtube: opciones.youtube, spotify: opciones.youtube ? null : v.spotify,
       verificacion: opciones.spotify && v.verificacion?.spotify?.id !== opciones.spotify ? null : v.verificacion }; // el año manda la lista .txt
-    return { id: `${t.mazo}-${String(contador[t.mazo]).padStart(3, "0")}`, mazo: t.mazo, artista: t.artista, titulo: t.titulo, anio: t.anio, pelicula: t.pelicula, fuera: opciones.fuera, opciones, spotify: null, duracion_ms: null, verificacion: null };
+    return { id: `${t.mazo}-${String(contador[t.mazo]).padStart(3, "0")}`, mazo: t.mazo, artista: t.artista, titulo: t.titulo, anio: t.anio, pelicula: t.pelicula, fuera: opciones.fuera, opciones, youtube: opciones.youtube, spotify: null, duracion_ms: null, verificacion: null };
   });
   // ids únicos aunque se haya reordenado la lista
   const usados = new Set();
@@ -442,7 +444,7 @@ async function main() {
     if (v.anio_mb && t.anio && v.anio_mb !== t.anio) v.motivos.push("anio_distinto");
     v.estado = estado(t);
   }
-  const pendientes = data.temas.filter(t => !t.fuera && (!filtroMazo || t.mazo === filtroMazo) && (TODOS || !t.verificacion || t.verificacion.motivos.some(x => x.startsWith("error"))));
+  const pendientes = data.temas.filter(t => !t.fuera && !t.youtube && (!filtroMazo || t.mazo === filtroMazo) && (TODOS || !t.verificacion || t.verificacion.motivos.some(x => x.startsWith("error"))));
   if (SIN_BUSCAR) { pendientes.length = 0; console.log("--sin-buscar: solo se regeneran songs.json y revision.md."); }
   console.log(`${data.temas.length} temas en total, ${pendientes.length} para procesar.`);
   const guardar = () => { fs.writeFileSync(SONGS, JSON.stringify(data, null, 2) + "\n"); fs.writeFileSync(REVISION, informe(data)); };
