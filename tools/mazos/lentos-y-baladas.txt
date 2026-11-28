@@ -1,0 +1,85 @@
+# nombre: Lentos y baladas
+# playlist: 4H6Dm3Roxupo7ialYeyMzA
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+The Platters | Only You (And You Alone) | 1955 | ok-año, ok-versión, spotify:3NhqNUMkRhHxEHbQ3bUaCc
+Ben E. King | Stand by Me | 1961 | spotify:3SdTKo2uVsxFblQjpScoHy, ok-año
+Elvis Presley | Can't Help Falling in Love | 1961 | spotify:44AyOl4qVkzS48vBsbNXaC
+The Righteous Brothers | Unchained Melody | 1965 | spotify:2qhASBzpbFhPRtrnZ5lLnz
+Percy Sledge | When a Man Loves a Woman | 1966 | spotify:51FpzuGkRYXFgsE2zXt9av
+The Beatles | Something | 1969 | spotify:0pNeVovbiZHkulpGeOx1Gj
+Elton John | Your Song | 1970 | spotify:38zsOOcu31XbbYj9BIPUF1
+José José | El triste | 1970 | spotify:0aTMBEfPCCkKkneU6gLmDD
+Bill Withers | Ain't No Sunshine | 1971 | spotify:1k1Bqnv2R0uJXQN4u6LKYt
+Leo Dan | Te he prometido | 1969 | spotify:7Et3UkjbCjRhRaACPBXRQg
+Eagles | Desperado | 1973 | spotify:2TjnCxxQRYn56Ye8gkUKiW
+Camilo Sesto | Vivir así es morir de amor | 1978 | spotify:3yzHIAzk3zVE1WgspS8W21
+Air Supply | All Out of Love | 1980 | spotify:7dQC53NiYOY9gKg3Qsu2Bs
+Julio Iglesias | Hey! | 1980 | spotify:08dBVLVf935YlwMPBPARvU
+Diana Ross | Endless Love | 1981 | spotify:7aMHZ1RGBMByTI1acnqXX4
+Chicago | Hard to Say I'm Sorry | 1982 | ok-versión, spotify:2snFVTguRJ42e5bq1YiR58
+Bonnie Tyler | Total Eclipse of the Heart | 1983 | spotify:1VrfLrBviw9A6JzRoo3t2C
+Lionel Richie | Hello | 1983 | spotify:1b16zIZIdL2LIMfDiANwIk
+Phil Collins | Against All Odds (Take a Look at Me Now) | 1984 | spotify:63CHa6rmamv9OsehkRD8oz, ok-versión
+George Michael | Careless Whisper | 1984 | spotify:6KsgCYcZKPcBRDNGhiZWRR
+Cyndi Lauper | Time After Time | 1983 | spotify:7o9uu2GDtVDr9nsR7ZRN73
+Scorpions | Still Loving You | 1984 | spotify:7kjsCbksOZotNNHOvKsJJh
+Rocío Dúrcal | Amor eterno | 1984 | spotify:2TC4v9YiuQYk3Tk8RH7fV4
+Juan Gabriel | Querida | 1984 | spotify:5ySxlyvySBhIEvoO2xx7uT
+Foreigner | I Want to Know What Love Is | 1984 | spotify:04OjLvOApQve45B0ISx4XN, ok-versión
+Whitney Houston | Greatest Love of All | 1985 | spotify:6yJxCltgtmGxIgKOS6ndnu
+Berlin | Take My Breath Away | 1986 | spotify:1hZJcuz9iMoz6tLkFlIaUy, ok-versión
+Franco De Vita | Te amo | 1988 | spotify:3vxsXUUU9jUJrGNP4APtj3
+Richard Marx | Right Here Waiting | 1989 | spotify:4LFwNJWoj74Yd71fIr1W8x
+Roxette | It Must Have Been Love | 1990 | ok-año, ok-versión, spotify:6kvoHl80mfCVTv7XnZkjQn
+Extreme | More Than Words | 1990 | ok-año, spotify:1gVgkQFOKa8Wc1HYsJtPdH
+Ricardo Montaner | Tan enamorados | 1988 | spotify:3w0Py8gBJSU42rtbejwXXv
+Bryan Adams | (Everything I Do) I Do It for You | 1991 | spotify:1Eb90nmqTrxylKFhcUzW8P
+Mr. Big | To Be with You | 1991 | spotify:3Mmt6Xk0H6VR92PEp6x3hP
+Guns N' Roses | November Rain | 1991 | spotify:3YRCqOhFifThpSRFJ1VWFM, ok-año, ok-versión
+Boyz II Men | End of the Road | 1992 | spotify:794U3ttupMPMfgZo0CT6NF
+Whitney Houston | I Will Always Love You | 1992 | spotify:4eHbdreAnSOrDDsFfc4Fpm
+Luis Miguel | No sé tú | 1991 | spotify:2DAsLftcRKP3iarCPmI1RY
+Fito Páez | Un vestido y un amor | 1992 | spotify:2fuN5UVkZFtak2aOpXJSln
+Laura Pausini | La soledad | 1993 | ok-año, ok-versión, spotify:0qK0AhSCFZ3H8ukrekJ6W3
+Eros Ramazzotti | Cosas de la vida | 1993 | spotify:0z3Voyxi0FH0SQBc7c4wri
+Mariah Carey | Without You | 1993 | spotify:0pkIJFV6mviH9dmBYsFwTM
+Bon Jovi | Always | 1994 | ok-versión, spotify:2RCz1QgNBZFW2MFq2o4ygx
+Shakira | Antología | 1995 | spotify:0KAqMRUSZwzG3dZLdDA4eH
+Toni Braxton | Un-Break My Heart | 1996 | spotify:5Ihd9HrPvOADyVoonH9ZjB
+Savage Garden | Truly Madly Deeply | 1997 | spotify:013AWvizllIUEC2FOBzOnh
+Maná | En el muelle de San Blas | 1997 | spotify:0mvocLIWUnT10znvIXwHGr
+Alejandro Sanz | Amiga mía | 1997 | spotify:6kQYMqjobmB8MkWwa9OUyA
+Celine Dion | My Heart Will Go On | 1997 | spotify:6e7N7cQ8MuPtu3FweRQYJz, ok-año, ok-versión
+Luis Miguel | Por debajo de la mesa | 1997 | spotify:4FqfHVML025cwjfhAOFbfa
+Aerosmith | I Don't Want to Miss a Thing | 1998 | spotify:5qlJg0Wbj3sslxfwiaRNpq, ok-versión
+Chayanne | Dejaría todo | 1998 | spotify:1UzChRXWdrbeNngBQ7o0oS
+Ricky Martin | Vuelve | 1998 | spotify:3OK8WgNRmp4F3ahXe6XX6l, ok-año, ok-versión
+Westlife | My Love | 2000 | spotify:5p0ietGkLNEqx1Z7ijkw5g
+Enrique Iglesias | Hero | 2001 | spotify:1PAgmT6YqGhd6zT9kN9gIo
+Cristian Castro | Azul | 2001 | spotify:7iAXEpyYmNpEDBtALzxbMm
+Sin Bandera | Entra en mi vida | 2001 | spotify:2h0iSG7htO0V4IvuwbTBf3
+Christina Aguilera | Beautiful | 2002 | spotify:3TCauNPqFiniaYHBvEVoHG
+Coldplay | The Scientist | 2002 | spotify:2LTl1pU074hnzAdy0SpHAb
+Juanes | Es por ti | 2002 | spotify:3b1IQflSLrgzYQPGFzI9cl
+Alicia Keys | If I Ain't Got You | 2003 | spotify:3XVBdLihbNbxUwZosxcGuJ
+Alejandro Fernández | Me dediqué a perderte | 2004 | spotify:4NUt1fcnO9aQAELBgXq3Kr
+Vicentico | Los caminos de la vida | 2004 | spotify:1crk0MXXyFQ1zVow6YTJOo
+James Blunt | You're Beautiful | 2004 | spotify:0vg4WnUWvze6pBOJDTq99k
+Reik | Yo quisiera | 2005 | spotify:2GSr8anleCXKLNjjjijoMZ
+Camila | Todo cambió | 2006 | spotify:4OyzSXRSadNQt5EMwASdap
+Gustavo Cerati | Crimen | 2006 | spotify:3oqWr0jDWNXxWufNogGREp
+Luis Fonsi | No me doy por vencido | 2008 | spotify:4lerOTNr2tFWJCAmmhymhi
+Pablo Alborán | Solamente tú | 2011 | ok-año, spotify:7sRXhReWmJF5pqyg3uUTES
+Adele | Someone Like You | 2011 | spotify:1zwMYTA5nlNjZxYrvBB2pV, ok-año
+Bruno Mars | When I Was Your Man | 2012 | spotify:0nJW01T7XtvILxQgC5J7Wh
+John Legend | All of Me | 2013 | spotify:3U4isOIWM3VvDubwSI3y7a
+Sam Smith | Stay with Me | 2014 | spotify:3Iw3nzrDdEuW4ypiZCgCtE
+Ed Sheeran | Thinking Out Loud | 2014 | spotify:34gCuhDGsG4bRPIf9bb02f
+Abel Pintos | Sin principio ni final | 2012 | spotify:6ihwy1c6tsMC6AWANIrhH2
+Ed Sheeran | Perfect | 2017 | spotify:0tgVpDi06FyKpA1z0VMD4v
+Lewis Capaldi | Someone You Loved | 2018 | spotify:3nOeRG2FMaqBLvmGKaMgbU
+Sandro | Rosa, Rosa | 1969 | spotify:52OXCFEd6u9SU1drzsLYOX, ok-versión
+Ricardo Arjona | Historia de taxi | 1992 | spotify:4qmXbnmZxZy9pavpf3YfP5
+La Oreja de Van Gogh | Rosas | 2003 | spotify:4waqcUQWdj0yH26STWl2Rq, ok-año, ok-versión
+Andrés Calamaro | Flaca | 1997 | spotify:1p7m9H4H8s0Y7SgRm7j3ED
+Sinéad O'Connor | Nothing Compares 2 U | 1990 | spotify:1F8cCNOchnil7feYXXD2In

@@ -1,0 +1,46 @@
+# nombre: Videojuegos
+# playlist: 3o6w5ILAIqK55gEDflI1Jh
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión) | videojuego
+The Ink Spots | I Don't Want to Set the World on Fire | 1941 | ok-versión, spotify:1MEjcagNOXLDB6DUnsE3ZL | Fallout 3
+Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 | fuera | Tetris
+Koji Kondo | Super Mario Bros. Theme | 1985 | fuera, spotify:2GpCCgtV7sPlhdizWEyrAG | Super Mario Bros.
+Masato Nakamura | Green Hill Zone | 1991 | fuera, spotify:312htej0ylvT8wMjLNcvsL | Sonic the Hedgehog
+The Immortals | Techno Syndrome (Mortal Kombat) | 1994 | ok-año, ok-versión, spotify:2hTx8adLNJBwhLsavI1Xvr | Mortal Kombat
+Nobuo Uematsu | One-Winged Angel | 1997 | ok-año, spotify:02hiFgacAzz7zGl5EF53eo | Final Fantasy VII
+Goldfinger | Superman | 1997 | ok-año, ok-versión, spotify:4X3qGigyU6ARi3HP4lWD95 | Tony Hawk's Pro Skater
+The Offspring | All I Want | 1997 | ok-año, spotify:717oSBYrcR8awQgUsmyE32 | Crazy Taxi
+Blur | Song 2 | 1997 | spotify:1FTSo4v6BOZH9QxKc3MbVM | FIFA 98
+Rage Against the Machine | Guerrilla Radio | 1999 | spotify:1wsRitfRRtWyEapl0q22o8 | Tony Hawk's Pro Skater 2
+Martin O'Donnell & Michael Salvatori | Halo | 2001 | ok-año, ok-versión, spotify:6DhcuZbi4FW28RLicWNmmx | Halo
+Gorillaz | 19-2000 | 2001 | ok-versión, spotify:71koAFCnGnugRdGIDfS7f4 | FIFA 2002
+Crush 40 | Live & Learn | 2001 | ok-año, ok-versión, spotify:3Ti4Os7cKVDsQYHlq1bFwE | Sonic Adventure 2
+Akira Yamaoka | Theme of Laura | 2001 | spotify:0aYjeR35rsGeP1LLKaqgr5 | Silent Hill 2
+Hikaru Utada | Simple and Clean | 2002 | ok-año, spotify:74ZhWPdUHlVjFmXFD2JOVv | Kingdom Hearts
+Kings of Leon | Red Morning Light | 2003 | spotify:3Fc5OiXuy3pgmLLdoDQqjX | FIFA 2004
+Lil Jon & The East Side Boyz | Get Low | 2002 | spotify:0r2Bul2NuCViraT2zX1l5j | Need for Speed: Underground
+Snoop Dogg | Riders on the Storm (Fredwreck Remix) | 2004 | ok-versión, spotify:0RcYEWXtbu4ehdv1tiBOi0 | Need for Speed: Underground 2
+Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | fuera | GTA San Andreas
+Cynthia Harrell | Snake Eater | 2004 | spotify:58bC28pe5lIDegZdEZ1x15, ok-año, ok-versión | Metal Gear Solid 3
+DragonForce | Through the Fire and Flames | 2006 | ok-año, spotify:1UMdbkqX19OiwfExH7gzYA | Guitar Hero III
+Jonathan Coulton | Still Alive | 2007 | spotify:5ZRy4M804V6DlmIHroqgJ3, ok-año, ok-versión | Portal
+Michael Hunter | Soviet Connection | 2008 | ok-versión, spotify:4VWmybjnJ0Oh0PEkNaH2f8 | GTA IV
+Cage the Elephant | Ain't No Rest for the Wicked | 2008 | spotify:4HvjwZoiNSgEs1qMG7W01R | Borderlands
+Jesper Kyd | Ezio's Family | 2009 | spotify:05UMQXFCsa9oPnLgfJHVyF | Assassin's Creed II
+Laura Shigihara | Zombies on Your Lawn | 2009 | ok-año, spotify:4xAoWpiEREH6iMffSDTqTh | Plantas contra zombis / Plants vs. Zombies
+Ari Pulkkinen | Angry Birds Theme | 2009 | ok-año, spotify:0umfaFH9whLN1JwyGw8ZyL | Angry Birds
+José González | Far Away | 2010 | ok-año, ok-versión, spotify:5bd6WpwUWn3Dbu5mkmtjnS | Red Dead Redemption
+C418 | Sweden | 2011 | spotify:716HpbfSkMkU7TwQsJlhHT | Minecraft
+C418 | Wet Hands | 2011 | spotify:1MLZMrjfwiT5ll5vjIwwU7 | Minecraft
+Jeremy Soule | Dragonborn | 2011 | spotify:1jLmVI46Yf0jzQkugZReIn | Skyrim
+Gustavo Santaolalla | The Last of Us | 2013 | spotify:285ieonEuLkll3zknYK2TY | The Last of Us
+Imagine Dragons | Warriors | 2014 | spotify:1sWeSMifj6Z6kZyI6z3bRc | League of Legends
+Toby Fox | Megalovania | 2015 | ok-año, ok-versión, spotify:0WrwF6MWqUTdjWAr1uIZHO | Undertale
+Mick Gordon | BFG Division | 2016 | spotify:2WxUbLeMfRboGqFc1qiZBi | Doom
+Lyn | Last Surprise | 2016 | spotify:4cPnNnTMkJ6soUOUzEtmcp | Persona 5
+Against The Current | Legends Never Die | 2017 | ok-versión, spotify:4LhgwcTWwJQc6DFTkLXVEc | League of Legends
+K/DA | POP/STARS | 2018 | ok-versión, spotify:3em2uN4cCWHcCXhjMzJ8ps | League of Legends
+Daniel Lanois | That's the Way It Is | 2018 | ok-año, ok-versión, spotify:5ui44u6tEnipuke1eKYpMI | Red Dead Redemption 2
+Lena Raine | Resurrections | 2018 | spotify:3flQv4DNGg31Ic4vBv45Tj | Celeste
+Lena Raine | Pigstep | 2020 | fuera, spotify:6tHebaRiIFTFraLOB3CgJB | Minecraft
+Imagine Dragons | Enemy | 2021 | spotify:5UlnuulVAVmmesw4VzqHdG | Arcane / League of Legends
+Gary Jules | Mad World | 2001 | spotify:3JOVTQ5h8HGFnDdp4VT3MP | Gears of War

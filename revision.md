@@ -2,11 +2,11 @@
 
 Generado el 2026-11-28 por `node tools/biblioteca.mjs`.
 
-**1596 temas** en 13 mazo(s) · **1433 listos para jugar** · 3 para revisar · 0 sin procesar · 125 fuera del mazo · 35 en reserva.
+**1835 temas** en 17 mazo(s) · **1662 listos para jugar** · 3 para revisar · 0 sin procesar · 135 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
-## Solo hay remaster (aviso) (58)
+## Solo hay remaster (aviso) (69)
 
 No hay versión sin remasterizar: se usa el remaster del disco original. No hace falta hacer nada.
 
@@ -20,6 +20,8 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | Kaoma | Lambada | Lambada - Remastered 2022 | Lambada (Remastered 2022) (2022-09-01) |
 | Pet Shop Boys | Go West | Go West - 2018 Remaster; Hidden Track | Very (2018 Remaster) (1993-09-27) |
 | The Notorious B.I.G. | Hypnotize | Hypnotize - 2014 Remaster | Life After Death (2014 Remastered Edition) (1997-03-04) |
+| The Beatles | Something | Something - Remastered 2009 | Abbey Road (Remastered 2009) (1969-09-26) |
+| Eagles | Desperado | Desperado - 2013 Remaster | Desperado (2013 Remaster) (1973-04-17) |
 | Soft Cell | Tainted Love | Tainted Love - Remastered 2023 | Non-Stop Erotic Cabaret (1981-11-27) |
 | Arrow | Hot Hot Hot | Hot Hot Hot | Hot Hot Hot (Remastered) (1982-12-15) |
 | Phil Collins | In the Air Tonight | In the Air Tonight - 2015 Remaster | Face Value (Deluxe Editon) (1981-01-01) |
@@ -67,6 +69,15 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | Serú Girán | Desarma y sangra | Desarma Y Sangra - Remastered 2012 | Bicicleta (Remastered 2012) (1980-11-01) |
 | Los Fabulosos Cadillacs | Yo no me sentaría en tu mesa | Yo No Me Sentaría en Tu Mesa - Remasterizado 2008 | Yo Te Avisé (1987-06-18) |
 | Los Fabulosos Cadillacs | Vasos vacíos | Vasos Vacíos - Remasterizado 2008 | El Ritmo Mundial (1988-06-18) |
+| Black Sabbath | Iron Man | Iron Man (2012 Remaster) | Paranoid (1970-09-18) |
+| Black Sabbath | War Pigs | War Pigs - 2009 Remaster | Paranoid (1970-09-18) |
+| Deep Purple | Highway Star | Highway Star - Remastered 2012 | Machine Head (Remastered) (1972-03-25) |
+| Iron Maiden | Run to the Hills | Run to the Hills - 2015 Remaster | The Number of the Beast (2015 Remaster) (1982) |
+| Iron Maiden | The Number of the Beast | The Number of the Beast - 2015 Remaster | The Number of the Beast (2015 Remaster) (1982) |
+| Whitesnake | Here I Go Again | Here I Go Again - 2011 Remaster | Saints and Sinners (2013 Remaster) (1982-11-20) |
+| Metallica | One | One | …And Justice for All (Remastered) (1988-08-25) |
+| Iron Maiden | Fear of the Dark | Fear of the Dark - 2015 Remaster | Fear of the Dark (2015 Remaster) (1992) |
+| P.O.D. | Youth of the Nation | Youth Of The Nation - 2021 Remaster | Satellite (Expanded Edition; 2021 Remaster) (2021-09-03) |
 | The Who | Won't Get Fooled Again | Won't Get Fooled Again - Remastered 2022 | Who's Next (Remastered 2022) (1971-08-14) |
 | Metallica | Master of Puppets | Master Of Puppets | Master Of Puppets (Remastered) (1986-03-03) |
 | Gary Portnoy | Where Everybody Knows Your Name | Where Everybody Knows Your Name (Cheers Theme) - 2025 Remaster | CHEERS to the 80's! (2025-11-20) |
@@ -113,7 +124,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (125)
+## Fuera del mazo (135)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -199,6 +210,11 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Enrique Iglesias | Bailando | 2014 | version dudosa: vivo/versión |
 | Hombres G | Venecia | 1985 | version dudosa: compilado, anio distinto |
 | Maldita Vecindad y los Hijos del Quinto Patio | Pachuco | 1991 | no spotify |
+| Stiltskin | Inside | 1994 | version dudosa: otro artista primero, vivo/versión |
+| Britney Spears | We Will Rock You | 2004 | no spotify |
+| CeeLo Green | Open Happiness | 2009 | no spotify |
+| Samsung | Over the Horizon | 2011 | version dudosa: otro artista primero, artistas de más, anio distinto |
+| Lucchetti | Mamá Lucchetti | 2008 | no spotify, no musicbrainz |
 | The Beatles | Hey Jude | 1968 | version dudosa: compilado |
 | Led Zeppelin | Stairway to Heaven | 1971 | disco posterior |
 | David Bowie | Space Oddity | 1969 | disco posterior |
@@ -244,6 +260,11 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Gaby Moreno | Parks and Recreation Theme | 2009 | no spotify, no musicbrainz |
 | Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | no spotify, no musicbrainz |
 | Run-DMC | Walk This Way | 1986 | no spotify, anio distinto |
+| Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 | no spotify, no musicbrainz |
+| Koji Kondo | Super Mario Bros. Theme | 1985 | no musicbrainz |
+| Masato Nakamura | Green Hill Zone | 1991 | version dudosa: título con agregado, anio distinto |
+| Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | no spotify, no musicbrainz |
+| Lena Raine | Pigstep | 2020 | version dudosa: otro artista primero |
 
 - Error con Patrick Swayze – She's Like the Wind: error en MusicBrainz: MusicBrainz 400
 - Error con Chuck Lorre – Teenage Mutant Ninja Turtles: error en MusicBrainz: MusicBrainz 400

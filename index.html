@@ -91,6 +91,14 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 [data-th="futbol-y-mundiales"]{--back:#1F7A3A;--back-line:#FFFFFF;--accent:#2FA34F;--motif:radial-gradient(circle at 50% 50%,transparent 0 17%,rgba(255,255,255,.75) 17% 19%,transparent 19%),linear-gradient(180deg,transparent 0 calc(50% - 1px),rgba(255,255,255,.75) calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px)),repeating-linear-gradient(180deg,#22843F 0 14%,#1C6F35 14% 28%)}
 [data-th="series-y-tv"]{--back:#141C3A;--back-line:#7FD3FF;--accent:#3A8DDE;--motif:repeating-linear-gradient(180deg,rgba(127,211,255,.10) 0 1px,transparent 1px 4px),linear-gradient(90deg,#E9E9E9 0 14.28%,#F2D13C 14.28% 28.56%,#3CC6D6 28.56% 42.84%,#3BB54A 42.84% 57.12%,#C94FC2 57.12% 71.4%,#D9373A 71.4% 85.68%,#2F49B5 85.68%) top/100% 16% no-repeat,radial-gradient(ellipse at 50% 55%,#24346B,#0E1430)}
 [data-th="dibujitos-e-infantiles"]{--back:#FFB627;--back-line:#FFFFFF;--accent:#F26B3A;--motif:radial-gradient(circle at 20% 22%,#FF5D8F 0 7%,transparent 7.5%),radial-gradient(circle at 78% 30%,#4CC9F0 0 6%,transparent 6.5%),radial-gradient(circle at 30% 78%,#7BD389 0 6%,transparent 6.5%),radial-gradient(circle at 74% 76%,#B388EB 0 7%,transparent 7.5%),radial-gradient(circle at 52% 52%,rgba(255,255,255,.35) 0 18%,transparent 18.5%),linear-gradient(160deg,#FFC94A,#FF9F1C)}
+/* Videojuegos: pantalla de arcade con grilla de píxeles y un control */
+[data-th="videojuegos"]{--back:#1B1340;--back-line:#39FF88;--accent:#7B5CFF;--motif:linear-gradient(90deg,#FF4D6D 0 25%,#FFD23F 25% 50%,#39FF88 50% 75%,#4CC9F0 75%) 0 100%/100% 9% no-repeat,linear-gradient(90deg,transparent 0 12.5%,#7B5CFF 12.5% 37.5%,transparent 37.5% 62.5%,#FF4D6D 62.5% 87.5%,transparent 87.5%) 0 91%/100% 9% no-repeat,linear-gradient(90deg,transparent 0 37.5%,#FFD23F 37.5% 62.5%,transparent 62.5%) 0 18%/100% 9% no-repeat,repeating-linear-gradient(90deg,rgba(123,92,255,.22) 0 1px,transparent 1px 8px),repeating-linear-gradient(180deg,rgba(123,92,255,.22) 0 1px,transparent 1px 8px),linear-gradient(160deg,#2A1D63,#120B2E)}
+/* Publicidades: afiche pop rojo y amarillo con trama de puntos */
+[data-th="publicidades-y-jingles"]{--back:#D7263D;--back-line:#FFE066;--accent:#F46036;--motif:radial-gradient(circle,rgba(255,224,102,.55) 0 1.4px,transparent 1.8px) 0 0/9px 9px,radial-gradient(circle at 50% 50%,rgba(255,224,102,.0) 0 30%,rgba(255,224,102,.25) 30% 32%,transparent 32%),repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.10) 0 8deg,transparent 8deg 20deg),linear-gradient(160deg,#E63946,#A4161A)}
+/* Lentos: rosa y bordó, con un corazón suave al medio */
+[data-th="lentos-y-baladas"]{--back:#6D1A36;--back-line:#FFC2D4;--accent:#D6336C;--motif:radial-gradient(circle at 25% 30%,rgba(255,143,177,.6) 0 25%,transparent 25.5%) 50% 38%/44% 32% no-repeat,radial-gradient(circle at 75% 30%,rgba(255,143,177,.6) 0 25%,transparent 25.5%) 50% 38%/44% 32% no-repeat,conic-gradient(from -45deg at 50% 100%,rgba(255,143,177,.6) 0 90deg,transparent 90deg) 50% 60%/44% 22% no-repeat,radial-gradient(circle at 20% 18%,rgba(255,255,255,.35) 0 1.5px,transparent 2px),radial-gradient(circle at 80% 80%,rgba(255,255,255,.3) 0 1.5px,transparent 2px),linear-gradient(160deg,#9D2449,#4A0E24)}
+/* Rock pesado y metal: negro con llamas desde abajo y cadenas cruzadas */
+[data-th="rock-pesado-y-metal"]{--back:#0B0B0B;--back-line:#B8B8B8;--accent:#E85D04;--motif:radial-gradient(ellipse at 20% 110%,rgba(232,93,4,.9) 0 18%,transparent 40%),radial-gradient(ellipse at 50% 115%,rgba(255,186,8,.85) 0 16%,transparent 42%),radial-gradient(ellipse at 80% 110%,rgba(220,47,2,.9) 0 18%,transparent 40%),repeating-linear-gradient(45deg,rgba(184,184,184,.10) 0 2px,transparent 2px 10px),repeating-linear-gradient(-45deg,rgba(184,184,184,.10) 0 2px,transparent 2px 10px),linear-gradient(180deg,#1A1A1A,#050505)}
 [data-th="todos"]{--back:#2B1D10;--back-line:#E2B27A;--motif:repeating-linear-gradient(45deg,rgba(226,178,122,.16) 0 6px,transparent 6px 12px)}
 .front[data-th]{box-shadow:inset 0 calc(var(--w)*-.045) 0 var(--accent)}
 .front[data-th] .txt{background:color-mix(in srgb,var(--accent) 16%,var(--cream))}
@@ -283,9 +291,9 @@ async function loadSongs(){
 const PCOLORS=["#B8362E","#2A5DA8","#2E7D4F","#D9A21E","#7A4FA6","#D46F2A","#1F8A8A","#C2507E"];
 const KEY="hitster-rocknac-v4";
 /* tope de fichas: 5, salvo en el mazo de películas (ahí se ganan más, por la ficha extra de la película) */
-const TOPE_FICHAS={"canciones-de-peliculas":8,"series-y-tv":8,"dibujitos-e-infantiles":8};
+const TOPE_FICHAS={"canciones-de-peliculas":8,"series-y-tv":8,"dibujitos-e-infantiles":8,"videojuegos":8,"publicidades-y-jingles":8};
 // mazos con ficha extra por decir de dónde es el tema (5ª columna de la lista)
-const ORIGEN=mz=>({"series-y-tv":{de:"De la serie",q:"la serie"},"dibujitos-e-infantiles":{de:"De",q:"de qué dibujito o película es"}})[mz]||{de:"De la película",q:"la película"};
+const ORIGEN=mz=>({"series-y-tv":{de:"De la serie",q:"la serie"},"dibujitos-e-infantiles":{de:"De",q:"de qué dibujito o película es"},"videojuegos":{de:"Del juego",q:"el videojuego"},"publicidades-y-jingles":{de:"De la publicidad de",q:"la marca de la publicidad"}})[mz]||{de:"De la película",q:"la película"};
 const maxTok=()=>TOPE_FICHAS[state&&state.phase!=="win"&&state.mazo||MAZO]||5;
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* asientos por borde [abajo, izquierda, arriba, derecha] según cantidad de jugadores */
@@ -490,7 +498,7 @@ function layoutPantalla(tw,th,n){
 
 /* ---------- piezas ---------- */
 function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s.y)}"><span class="band"><span class="yr">${s.y}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
-const TH_LABEL={"rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos",todos:"Hitster"};
+const TH_LABEL={"rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal",todos:"Hitster"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
 const deckTh=()=>MAZO===TODOS||esMix(MAZO)?"todos":MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
@@ -654,7 +662,7 @@ function viewSetup(){
       <li>En tu turno suena un tema y tocás <b>dónde va</b> en tu línea. Si acertás, te la quedás.</li>
       <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
       <li>Si decís <b>tema y artista</b> antes de darla vuelta, ganás 1 ficha (máximo ${maxTok()}).</li>
-      <li>En los mazos de películas, series y dibujitos (no en el mix), si además decís <b>de dónde es</b> (la película, la serie o el dibujito), ganás otra ficha.</li>
+      <li>En los mazos de películas, series, dibujitos, videojuegos y publicidades (no en las mezclas), si además decís <b>de dónde es</b> (la película, la serie, el dibujito, el juego o la marca), ganás otra ficha.</li>
       <li>Con fichas también podés <b>saltear un tema</b> (1) o <b>canjear 3</b> por una carta que entra directo a tu línea.</li>
     </ul>
     <p class="hint">La música suena por Spotify en el dispositivo que elijan antes de arrancar. El tema y el artista no aparecen hasta que se da vuelta la carta.</p>

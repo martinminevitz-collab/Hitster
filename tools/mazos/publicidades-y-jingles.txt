@@ -1,0 +1,33 @@
+# nombre: Publicidades y jingles
+# playlist: 7bX8uN66ck4TwhpSrFzoZ3
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión) | marca o publicidad
+Pérez Prado | Guaglione | 1958 | ok-año, ok-versión, spotify:19TtB82LpsjFGmXcs53DmC | Guinness
+The New Seekers | I'd Like to Teach the World to Sing (In Perfect Harmony) | 1971 | ok-año, ok-versión, spotify:42LmCuHr4XkXHTDqmVlNkB | Coca-Cola
+Stiltskin | Inside | 1994 | fuera, spotify:38ycaqYFs07BRXYnJ37vUM | Levi's
+Shaggy | Boombastic | 1995 | ok-año, spotify:4fxF8ljwryMZX5c9EKrLFE | Levi's
+Babylon Zoo | Spaceman | 1996 | ok-año, ok-versión, spotify:1sT4VK8eutIHX5FdKDL8UO | Levi's
+Mr. Oizo | Flat Beat | 1999 | spotify:7GP1ZmPGH1puBliT9S6Fi5 | Levi's
+Melanie Thornton | Wonderful Dream (Holidays Are Coming) | 2001 | ok-versión, spotify:0SvD6EdetxVtXei2JhkV4B | Coca-Cola
+Justin Timberlake | I'm Lovin' It | 2003 | spotify:6PfXAlQQ9S8sas54JYre3G | McDonald's
+The Black Eyed Peas | Hey Mama | 2003 | spotify:3KDCYRQl4O681lkYI2sCqE | iPod
+Caesars | Jerk It Out | 2003 | ok-año, spotify:5XMjXjwCkJVmk0AHm7z8IV | iPod
+U2 | Vertigo | 2004 | ok-año, ok-versión, spotify:1gVVSmhWjci8l9Vrsl6HaS | iPod
+Britney Spears | We Will Rock You | 2004 | fuera | Pepsi
+Sergio Mendes | Mas que nada (feat. The Black Eyed Peas) | 2006 | ok-año, ok-versión, spotify:3QiVAFqQhaR2yLEg0iQhEp | Nike
+The Fratellis | Flathead | 2006 | spotify:3Si6lgFfzhJPqdQTGvYtCJ | iPod
+Feist | 1234 | 2007 | spotify:49CP2usyaN98EdtrOWXnal | iPod nano
+Yael Naïm | New Soul | 2007 | ok-año, ok-versión, spotify:09nEPqqMCJ5gNioi7M2dth | MacBook Air
+CeeLo Green | Open Happiness | 2009 | fuera | Coca-Cola
+K'naan | Wavin' Flag | 2009 | spotify:0zREtnLmVnt8KUJZZbSdla | Coca-Cola
+Samsung | Over the Horizon | 2011 | fuera, spotify:45DC0nWzBgZ9GgMPjIKsbA | Samsung
+Avicii | Taste the Feeling | 2016 | ok-versión, spotify:70mHIUa4beJjFpBNyHYwT2 | Coca-Cola
+Gary Jules | Mad World | 2001 | spotify:3JOVTQ5h8HGFnDdp4VT3MP | Gears of War
+Lucchetti | Mamá Lucchetti | 2008 | fuera | Lucchetti
+Edwyn Collins | A Girl Like You | 1994 | ok-versión, spotify:0MteK167vtyb6hoJNC3Uz3 | Levi's
+Marvin Gaye | I Heard It Through the Grapevine | 1968 | spotify:1tqT6DhmsrtQgyCKUwotiw | Levi's
+Moby | Porcelain | 1999 | spotify:6EXi6ZqTITKGtVBKqbphjL | Nissan
+Bob Sinclar | Love Generation | 2005 | spotify:0ZzxMTVrZ68e5d0Rmybfod | Coca-Cola
+Phoenix | 1901 | 2009 | spotify:68hYdj3GepWm2R202KhJT7 | Cadillac
+Passion Pit | Sleepyhead | 2008 | spotify:4prEPl61C8qZpeo3IkYSMl | Sony
+Jet | Are You Gonna Be My Girl | 2003 | spotify:5slIDtsUbAlVNFM86FfnfL | iPod
+Gotan Project | Santa María (del Buen Ayre) | 2001 | spotify:65MDo5mxRY45IHpyVkLEU5 | Coca-Cola

@@ -1,0 +1,87 @@
+# nombre: Rock pesado y metal
+# playlist: 4hDRcQjxieXDu84U72mnmR
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Black Sabbath | Paranoid | 1970 | spotify:2z71jdeVcC782NgsYZ6N8q
+Black Sabbath | Iron Man | 1970 | spotify:0vJYFKg9z1IvZiQUyX19cD
+Black Sabbath | War Pigs | 1970 | ok-año, ok-versión, spotify:6TYQRlRci6AkVrN9a5C7ne
+Deep Purple | Smoke on the Water | 1972 | spotify:5MMnwYs0hIxkENRsbkWJ2G
+Deep Purple | Highway Star | 1972 | spotify:3uMmllZo1AfoEnVT4ENCD3
+AC/DC | T.N.T. | 1975 | spotify:7LRMbd3LEoV5wZJvXT1Lwb
+Kiss | I Was Made for Lovin' You | 1979 | spotify:07q0QVgO56EorrSGHC48y3
+AC/DC | Highway to Hell | 1979 | spotify:2zYzyRzz6pRmhPzyfMEC8s
+AC/DC | Back in Black | 1980 | spotify:08mG3Y1vljYA6bvDt4Wqkj
+Judas Priest | Breaking the Law | 1980 | spotify:2RaA6kIcvomt77qlIgGhCT
+Motörhead | Ace of Spades | 1980 | spotify:3CIOopLwvyMvXk97ZEksKO
+Ozzy Osbourne | Crazy Train | 1980 | spotify:7ACxUo21jtTHzy7ZEV56vU, ok-versión
+Ozzy Osbourne | Mr. Crowley | 1980 | ok-versión, spotify:2ov8L95QD25TLpZAZPYWXL
+Iron Maiden | Run to the Hills | 1982 | spotify:4Zc7TCHzuNwL0AFBlyLdyr
+Iron Maiden | The Number of the Beast | 1982 | spotify:3nlGByvetDcS1uomAoiBmy
+Iron Maiden | The Trooper | 1983 | spotify:4OROzZUy6gOWN4UGQVaZMF
+Dio | Holy Diver | 1983 | spotify:54yLLvpezvPO1lA3GspiZj
+Twisted Sister | We're Not Gonna Take It | 1984 | spotify:5X79VgaOn8pDTpTKu3PixN
+Scorpions | Rock You Like a Hurricane | 1984 | spotify:58XWGx7KNNkKneHdprcprX
+Slayer | Raining Blood | 1986 | spotify:4fiOTntQKr24p07FvQDHZE
+Metallica | Master of Puppets | 1986 | spotify:2MuWTIM3b0YEAskbeeFE1i
+Europe | The Final Countdown | 1986 | spotify:3MrRksHupTVEQ7YbA0FsZK
+Whitesnake | Here I Go Again | 1987 | ok-año, spotify:567EwOGPAXg7Y9DQZTEFEE
+Def Leppard | Pour Some Sugar on Me | 1987 | spotify:1aZLIbKEdsyqxyD6iNcrbA
+Guns N' Roses | Welcome to the Jungle | 1987 | spotify:0G21yYKMZoHa30cYVi1iA8, ok-año, ok-versión
+Guns N' Roses | Paradise City | 1987 | spotify:6eN1f9KNmiWEhpE2RhQqB5
+Metallica | One | 1988 | spotify:02xhLoVqpGmOqvolgrwM8w
+Mötley Crüe | Kickstart My Heart | 1989 | ok-año, ok-versión, spotify:4Yqy0GpeDEXLibWJCZyQew
+Skid Row | Youth Gone Wild | 1989 | spotify:37Vzad7uGm0I9zJIFXlT4b
+Faith No More | Epic | 1989 | spotify:4ReyTz0y3TGkX48wO3Llot
+Pantera | Cowboys from Hell | 1990 | spotify:2SgbR6ttzoNlCRGQOKjrop
+Alice in Chains | Man in the Box | 1990 | spotify:6gZVQvQZOFpzIy3HblJ20F
+Scorpions | Wind of Change | 1990 | spotify:3ovjw5HZZv43SxTwApooCM
+AC/DC | Thunderstruck | 1990 | spotify:57bgtoPSgt236HzfBOd8kj
+Judas Priest | Painkiller | 1990 | spotify:0L7zm6afBEtrNKo6C6Gj08
+Rata Blanca | Mujer amante | 1990 | ok-versión, spotify:4eCrF1FgVL4se3AkHOnLDL
+Rata Blanca | La leyenda del hada y el mago | 1990 | ok-versión, spotify:7wuDJMcpXaIxRvJq7iG2bM
+Hermética | Gil trabajador | 1991 | spotify:3l7ihSOrFwIMBBDcMpfKVL
+Metallica | Enter Sandman | 1991 | spotify:2T5q7qhJVN4m2hMSIAsOlC, ok-año
+Iron Maiden | Fear of the Dark | 1992 | spotify:6p8eFfPw3nQkf37aT3AkmK
+Megadeth | Symphony of Destruction | 1992 | ok-versión, spotify:6IP8ykwLMtAR4GiS5cflOH
+Pantera | Walk | 1992 | spotify:7fcfNW0XxTWlwVlftzfDOR
+Rage Against the Machine | Killing in the Name | 1992 | spotify:59WN2psjkt1tyaxjspN8fp
+Soundgarden | Black Hole Sun | 1994 | spotify:4xdHI4eFNst0vTZuuKrWjr
+Nine Inch Nails | Closer | 1994 | spotify:5mc6EyF1OIEOhAkD0Gg9Lc
+Marilyn Manson | Sweet Dreams (Are Made of This) | 1995 | spotify:2302lUwfZ4S4dVyPOCDFnQ
+Marilyn Manson | The Beautiful People | 1996 | spotify:2aIB1CdRRG7YLBu9hNw9nR
+Sepultura | Roots Bloody Roots | 1996 | spotify:6ursmCnbc9oDRGa2yHKkoZ
+Rammstein | Du hast | 1997 | spotify:5awDvzxWfd53SSrsRZ8pXO
+Rammstein | Engel | 1997 | spotify:0xrkyEMkG4dVa5OMLQZOX8
+Molotov | Gimme tha Power | 1997 | spotify:6FY8Imjs6YSglIAqnbU9mM
+Korn | Freak on a Leash | 1998 | spotify:6W21LNLz9Sw7sUSNWMSHRu
+Limp Bizkit | Break Stuff | 1999 | spotify:5cZqsjVs6MevCnAkasbEOX
+Slipknot | Wait and Bleed | 1999 | spotify:15DLl1r2zi07Ssq5RT1yT0
+Rage Against the Machine | Guerrilla Radio | 1999 | spotify:1wsRitfRRtWyEapl0q22o8
+Linkin Park | In the End | 2000 | spotify:60a0Rd6pjrkxjPbaKzXjfq
+Papa Roach | Last Resort | 2000 | spotify:5W8YXBz9MTIDyrpYaCg2Ky
+Disturbed | Down with the Sickness | 2000 | ok-año, ok-versión, spotify:40rvBMQizxkIqnjPdEWY1v
+Deftones | Change (In the House of Flies) | 2000 | spotify:51c94ac31swyDQj9B3Lzs3
+Limp Bizkit | Rollin' (Air Raid Vehicle) | 2000 | spotify:3IV4swNduIRunHREK80owz
+Mägo de Oz | Fiesta pagana | 2000 | spotify:02dphTJYUQ9pmdNC52iyOz
+System of a Down | Chop Suey! | 2001 | spotify:0vwujObIJ05z6N0qW1ll8D
+System of a Down | Toxicity | 2001 | spotify:7d0l1qv6vNEJzlWJt0ei9G
+System of a Down | Aerials | 2001 | spotify:4e9eGQYsOiBcftrWXwsVco
+Drowning Pool | Bodies | 2001 | ok-año, spotify:7CpbhqKUedOIrcvc94p60Y
+P.O.D. | Youth of the Nation | 2001 | spotify:40y34WOWB1Sasi2dGEjSJN
+Tool | Schism | 2001 | spotify:55mJleti2WfWEFNFcBduhc
+Rammstein | Sonne | 2001 | spotify:3gVhsZtseYtY1fMuyYq06F
+Linkin Park | Numb | 2003 | spotify:2nLtzopw4rPReszdYBJU6h
+Linkin Park | Faint | 2003 | spotify:7AB0cUXnzuSlAnyHOqmrZr
+Evanescence | Bring Me to Life | 2003 | spotify:0COqiPhxzoWICwFCS4eZcp, ok-año
+Three Days Grace | I Hate Everything About You | 2003 | spotify:0M955bMOoilikPXwKLYpoi
+Nightwish | Nemo | 2004 | spotify:1RNwniZkJqdw9LMkkyynjx
+Slipknot | Duality | 2004 | spotify:61mWefnWQOLf90gepjOCb3
+System of a Down | B.Y.O.B. | 2005 | spotify:0EYOdF5FCkgOJJla8DI2Md
+Avenged Sevenfold | Bat Country | 2005 | spotify:3sHH7lklbfpcraDDvYnjo7
+Bullet for My Valentine | Tears Don't Fall | 2005 | spotify:5pKCDm2fw4k6D6C5Rk646C
+Breaking Benjamin | The Diary of Jane | 2006 | ok-versión, spotify:5m9uiFH9sK5wxRZdfN62n9
+Lamb of God | Redneck | 2006 | spotify:27jGhtyI7I5wsA5EqOxnqr
+Linkin Park | What I've Done | 2007 | spotify:4JErskWxmILvav6U2PkTbn
+Slipknot | Psychosocial | 2008 | spotify:3RAFcUBrCNaboRXoP3S5t1
+Five Finger Death Punch | Wrong Side of Heaven | 2013 | spotify:11Ojp7JniVvwd0gmgvyKkd
+Disturbed | The Sound of Silence | 2015 | spotify:1Cj2vqUwlJVG27gJrun92y
+Ghost | Square Hammer | 2016 | spotify:3XNPRJeE1ssODmXDS7hP22
