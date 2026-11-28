@@ -2158,7 +2158,7 @@
       "spotify": "3IJY8cdmwPRj2mGavppjCc",
       "duracion_ms": 240973,
       "verificacion": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-28",
         "estado": "revisar",
         "motivos": [
           "error en MusicBrainz: MusicBrainz 400"
@@ -9990,7 +9990,7 @@
       "spotify": "4QpB8RyVWCAcZ5bWRk14bo",
       "duracion_ms": 60672,
       "verificacion": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-28",
         "estado": "revisar",
         "motivos": [
           "error en MusicBrainz: MusicBrainz 400"
@@ -19250,7 +19250,7 @@
       "spotify": "4KmhqQGmmNA2QE13Sdn8Bs",
       "duracion_ms": 285933,
       "verificacion": {
-        "fecha": "2026-11-27",
+        "fecha": "2026-11-28",
         "estado": "revisar",
         "motivos": [
           "error en MusicBrainz: MusicBrainz 400"
@@ -59012,7 +59012,7 @@
     {
       "id": "series-y-tv-091",
       "mazo": "series-y-tv",
-      "artista": "Teen Angels",
+      "artista": "Teenangels",
       "titulo": "Casi ángeles",
       "anio": 2007,
       "pelicula": "Casi Ángeles",
@@ -59024,9 +59024,28 @@
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "3xyx8Iy1MHsiwVUxesPgC4",
+      "duracion_ms": 205840,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3xyx8Iy1MHsiwVUxesPgC4",
+          "nombre": "Casi Ángeles",
+          "artistas": "Teenangels",
+          "disco": "Teenangels",
+          "tipo": "album",
+          "fecha": "2007-02-24",
+          "isrc": "QM4TX2289730"
+        },
+        "musicbrainz": {
+          "fecha": "2007",
+          "grabacion": "d5cb5606-9686-450a-b277-f5e8fb5e9b58",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2007
+      }
     },
     {
       "id": "series-y-tv-092",
@@ -59043,9 +59062,28 @@
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "3SWbqLBIOTUhpLhOOKaeSB",
+      "duracion_ms": 208226,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3SWbqLBIOTUhpLhOOKaeSB",
+          "nombre": "The Night We Met",
+          "artistas": "Lord Huron",
+          "disco": "The Night We Met",
+          "tipo": "single",
+          "fecha": "2015-02-09",
+          "isrc": "US53Q1200103"
+        },
+        "musicbrainz": {
+          "fecha": "2015-02-10",
+          "grabacion": "3d3342ea-8c03-4fb9-976f-eb151bd68365",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
     },
     {
       "id": "series-y-tv-093",
@@ -59062,9 +59100,28 @@
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "6iLzFJhs4ATwJn7P1utZIJ",
+      "duracion_ms": 589094,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6iLzFJhs4ATwJn7P1utZIJ",
+          "nombre": "Light of the Seven",
+          "artistas": "Ramin Djawadi",
+          "disco": "Game of Thrones (Music from the HBO® Series - Season 6)",
+          "tipo": "album",
+          "fecha": "2016-06-24",
+          "isrc": "USNLR1600338"
+        },
+        "musicbrainz": {
+          "fecha": "2016-06-24",
+          "grabacion": "5ddbcedb-b75d-451b-95f2-7c3a22ec596e",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
     },
     {
       "id": "series-y-tv-094",
@@ -59077,13 +59134,35 @@
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
-        "okVersion": false,
+        "okAnio": true,
+        "okVersion": true,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "0u2P5u6lvoDfwTYjAADbn4",
+      "duracion_ms": 200185,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0u2P5u6lvoDfwTYjAADbn4",
+          "nombre": "lovely (with Khalid)",
+          "artistas": "Billie Eilish, Khalid",
+          "disco": "lovely (with Khalid)",
+          "tipo": "single",
+          "fecha": "2018-04-19",
+          "isrc": "USUM71804190"
+        },
+        "musicbrainz": {
+          "fecha": "2017-12-12",
+          "grabacion": "1fc545d3-94b6-4a3d-bff3-bb8b861943d6",
+          "via": "isrc"
+        },
+        "anio_mb": 2017
+      }
     },
     {
       "id": "series-y-tv-095",
@@ -59097,12 +59176,33 @@
         "fuera": false,
         "reserva": false,
         "okAnio": false,
-        "okVersion": false,
+        "okVersion": true,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "6LtHYDgYHRCHoKK3snfr2w",
+      "duracion_ms": 187943,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "6LtHYDgYHRCHoKK3snfr2w",
+          "nombre": "I’m Tired (with Zendaya) - Bonus Track",
+          "artistas": "Labrinth, Zendaya",
+          "disco": "I’m Tired (with Zendaya) - Bonus Track",
+          "tipo": "single",
+          "fecha": "2022-02-28",
+          "isrc": "USQX92200588"
+        },
+        "musicbrainz": {
+          "fecha": "2022-02-28",
+          "grabacion": "b9481097-91b0-4085-8bce-7128123b4ea6",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
     },
     {
       "id": "series-y-tv-096",
@@ -59119,9 +59219,28 @@
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "68gzf3AleOyt4NlKwpV0MY",
+      "duracion_ms": 158000,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "68gzf3AleOyt4NlKwpV0MY",
+          "nombre": "Kids",
+          "artistas": "Kyle Dixon & Michael Stein",
+          "disco": "Stranger Things, Vol. 1 (A Netflix Original Series Soundtrack)",
+          "tipo": "album",
+          "fecha": "2016-08-12",
+          "isrc": "USLS51683402"
+        },
+        "musicbrainz": {
+          "fecha": "2016-08-12",
+          "grabacion": "05110d96-58bf-4b13-a12b-8d703254768f",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
     },
     {
       "id": "series-y-tv-097",
@@ -59135,12 +59254,33 @@
         "fuera": false,
         "reserva": false,
         "okAnio": false,
-        "okVersion": false,
+        "okVersion": true,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "5GWCndQ8ykzf6rYRvwrFcj",
+      "duracion_ms": 176080,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "5GWCndQ8ykzf6rYRvwrFcj",
+          "nombre": "Anyone Who Knows What Love Is (Will Understand)",
+          "artistas": "Irma Thomas",
+          "disco": "Take A Look",
+          "tipo": "album",
+          "fecha": "1966-01-01",
+          "isrc": "USCA26400283"
+        },
+        "musicbrainz": {
+          "fecha": "1964",
+          "grabacion": "aad8fb7b-2cde-4425-9be5-d349df465d57",
+          "via": "isrc"
+        },
+        "anio_mb": 1964
+      }
     },
     {
       "id": "series-y-tv-098",
@@ -59157,9 +59297,28 @@
         "okVersion": false,
         "spotify": "63T7DJ1AFDD6Bn8VzG6JE8"
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "63T7DJ1AFDD6Bn8VzG6JE8",
+      "duracion_ms": 202266,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "63T7DJ1AFDD6Bn8VzG6JE8",
+          "nombre": "Paint It, Black",
+          "artistas": "The Rolling Stones",
+          "disco": "Aftermath",
+          "tipo": "album",
+          "fecha": "1966-04-15",
+          "isrc": "USA176610020"
+        },
+        "musicbrainz": {
+          "fecha": "1966",
+          "grabacion": "7fecdb9a-a856-47d1-8663-46f8992ac4c6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1966
+      }
     },
     {
       "id": "series-y-tv-099",
@@ -59172,13 +59331,34 @@
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "3VwCHFahYwyUSR0Rse4Boo",
+      "duracion_ms": 169186,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3VwCHFahYwyUSR0Rse4Boo",
+          "nombre": "Bad Reputation",
+          "artistas": "Joan Jett & the Blackhearts",
+          "disco": "Bad Reputation (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1981-01-23",
+          "isrc": "USBH18000101"
+        },
+        "musicbrainz": {
+          "fecha": "1980-05-17",
+          "grabacion": "fb79b0fa-8322-482e-b308-9745d43ccb4f",
+          "via": "isrc"
+        },
+        "anio_mb": 1980
+      }
     },
     {
       "id": "series-y-tv-100",
@@ -59192,12 +59372,33 @@
         "fuera": false,
         "reserva": false,
         "okAnio": false,
-        "okVersion": false,
+        "okVersion": true,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "44Cb1jflzEeBEsyAsXyatC",
+      "duracion_ms": 226093,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado"
+        ],
+        "spotify": {
+          "id": "44Cb1jflzEeBEsyAsXyatC",
+          "nombre": "The Moment Of Truth",
+          "artistas": "Survivor",
+          "disco": "Survivor Greatest Hits",
+          "tipo": "compilation",
+          "fecha": "1993-01-01",
+          "isrc": "USVR10300459"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "84a53f23-56fd-4edb-b841-bde926edcb72",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
     },
     {
       "id": "series-y-tv-101",
@@ -59214,9 +59415,28 @@
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "4uvjOKsp7mSjrDhWdkLPBY",
+      "duracion_ms": 228840,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4uvjOKsp7mSjrDhWdkLPBY",
+          "nombre": "I Think We're Alone Now",
+          "artistas": "Tiffany",
+          "disco": "Tiffany",
+          "tipo": "album",
+          "fecha": "1987-01-01",
+          "isrc": "USMC18722580"
+        },
+        "musicbrainz": {
+          "fecha": "1987",
+          "grabacion": "d8430102-5d25-45e7-96a5-932d2085adda",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1987
+      }
     },
     {
       "id": "series-y-tv-102",
@@ -59229,13 +59449,28 @@
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
-        "okVersion": false,
-        "spotify": null
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2iuPMHqU7dvKK4ezEBTAgh"
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "2iuPMHqU7dvKK4ezEBTAgh",
+      "duracion_ms": 40453,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2iuPMHqU7dvKK4ezEBTAgh",
+          "nombre": "Desperate Housewives Theme",
+          "artistas": "Danny Elfman",
+          "disco": "Desperate Housewives (TV Soundtrack)",
+          "tipo": "compilation",
+          "fecha": "2005-01-01",
+          "isrc": "USHR10521804"
+        }
+      }
     },
     {
       "id": "series-y-tv-103",
@@ -59244,9 +59479,9 @@
       "titulo": "The Office Theme",
       "anio": 2005,
       "pelicula": "The Office",
-      "fuera": false,
+      "fuera": true,
       "opciones": {
-        "fuera": false,
+        "fuera": true,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
@@ -59254,26 +59489,54 @@
       },
       "spotify": null,
       "duracion_ms": null,
-      "verificacion": null
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "revisar",
+        "motivos": [
+          "no_spotify",
+          "no_musicbrainz"
+        ]
+      }
     },
     {
       "id": "series-y-tv-104",
       "mazo": "series-y-tv",
       "artista": "The High Strung",
       "titulo": "The Luck You Got",
-      "anio": 2007,
+      "anio": 2005,
       "pelicula": "Shameless",
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "1eD7m52NzP75Fm99vDwqSJ",
+      "duracion_ms": 168213,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1eD7m52NzP75Fm99vDwqSJ",
+          "nombre": "The Luck You Got",
+          "artistas": "The High Strung",
+          "disco": "Moxie Bravo",
+          "tipo": "album",
+          "fecha": "2005",
+          "isrc": "USY271100020"
+        },
+        "musicbrainz": {
+          "fecha": "2010-09-01",
+          "grabacion": "2262f372-6227-4675-89e0-9c76d1925aa4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
     },
     {
       "id": "series-y-tv-105",
@@ -59282,9 +59545,9 @@
       "titulo": "Parks and Recreation Theme",
       "anio": 2009,
       "pelicula": "Parks and Recreation",
-      "fuera": false,
+      "fuera": true,
       "opciones": {
-        "fuera": false,
+        "fuera": true,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
@@ -59292,7 +59555,14 @@
       },
       "spotify": null,
       "duracion_ms": null,
-      "verificacion": null
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "revisar",
+        "motivos": [
+          "no_spotify",
+          "no_musicbrainz"
+        ]
+      }
     },
     {
       "id": "series-y-tv-106",
@@ -59301,9 +59571,9 @@
       "titulo": "Brooklyn Nine-Nine Theme",
       "anio": 2013,
       "pelicula": "Brooklyn Nine-Nine",
-      "fuera": false,
+      "fuera": true,
       "opciones": {
-        "fuera": false,
+        "fuera": true,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
@@ -59311,7 +59581,14 @@
       },
       "spotify": null,
       "duracion_ms": null,
-      "verificacion": null
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "revisar",
+        "motivos": [
+          "no_spotify",
+          "no_musicbrainz"
+        ]
+      }
     },
     {
       "id": "series-y-tv-107",
@@ -59328,9 +59605,28 @@
         "okVersion": false,
         "spotify": null
       },
-      "spotify": null,
-      "duracion_ms": null,
-      "verificacion": null
+      "spotify": "0qprlw0jfsW4H9cG0FFE0Z",
+      "duracion_ms": 597600,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0qprlw0jfsW4H9cG0FFE0Z",
+          "nombre": "Cold Little Heart",
+          "artistas": "Michael Kiwanuka",
+          "disco": "Love & Hate",
+          "tipo": "album",
+          "fecha": "2016-07-15",
+          "isrc": "GBUM71601950"
+        },
+        "musicbrainz": {
+          "fecha": "2016-05-27",
+          "grabacion": "ab189369-0e04-4390-924e-5fe5c79278bc",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
     },
     {
       "id": "variados-001",

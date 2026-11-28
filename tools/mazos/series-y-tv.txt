@@ -91,20 +91,20 @@ Natasha Bedingfield | Unwritten | 2004 | spotify:3U5JVgI2x4rDyHGObzJfNf | The Hi
 Imogen Heap | Hide and Seek | 2005 | spotify:0904cqduzhGIS9llPW6ksT | The O.C.
 RJD2 | A Beautiful Mine | 2006 | ok-versión, spotify:0kepTaFAMW1uq096U9Gf0P | Mad Men
 Patito Feo | Las divinas | 2007 | spotify:1hJIW5EVJi9rQYIa5hU4Ln | Patito Feo
-Teen Angels | Casi ángeles | 2007 |  | Casi Ángeles
-Lord Huron | The Night We Met | 2015 |  | Por trece razones / 13 Reasons Why
-Ramin Djawadi | Light of the Seven | 2016 |  | Juego de tronos / Game of Thrones
-Billie Eilish | lovely | 2018 |  | Por trece razones / 13 Reasons Why
-Labrinth | I'm Tired | 2022 |  | Euphoria
-Kyle Dixon & Michael Stein | Kids | 2016 |  | Stranger Things
-Irma Thomas | Anyone Who Knows What Love Is (Will Understand) | 1964 |  | Black Mirror
+Teenangels | Casi ángeles | 2007 | spotify:3xyx8Iy1MHsiwVUxesPgC4 | Casi Ángeles
+Lord Huron | The Night We Met | 2015 | spotify:3SWbqLBIOTUhpLhOOKaeSB | Por trece razones / 13 Reasons Why
+Ramin Djawadi | Light of the Seven | 2016 | spotify:6iLzFJhs4ATwJn7P1utZIJ | Juego de tronos / Game of Thrones
+Billie Eilish | lovely | 2018 | ok-año, ok-versión, spotify:0u2P5u6lvoDfwTYjAADbn4 | Por trece razones / 13 Reasons Why
+Labrinth | I'm Tired | 2022 | ok-versión, spotify:6LtHYDgYHRCHoKK3snfr2w | Euphoria
+Kyle Dixon & Michael Stein | Kids | 2016 | spotify:68gzf3AleOyt4NlKwpV0MY | Stranger Things
+Irma Thomas | Anyone Who Knows What Love Is (Will Understand) | 1964 | ok-versión, spotify:5GWCndQ8ykzf6rYRvwrFcj | Black Mirror
 The Rolling Stones | Paint It Black | 1966 | spotify:63T7DJ1AFDD6Bn8VzG6JE8 | Misión del deber / Tour of Duty
-Joan Jett & The Blackhearts | Bad Reputation | 1981 |  | Freaks and Geeks
-Survivor | The Moment of Truth | 1984 |  | Cobra Kai
-Tiffany | I Think We're Alone Now | 1987 |  | The Umbrella Academy
-Danny Elfman | Desperate Housewives Main Title | 2004 |  | Esposas desesperadas / Desperate Housewives
-The Scrantones | The Office Theme | 2005 |  | The Office
-The High Strung | The Luck You Got | 2007 |  | Shameless
-Gaby Moreno | Parks and Recreation Theme | 2009 |  | Parks and Recreation
-Dan Marocco | Brooklyn Nine-Nine Theme | 2013 |  | Brooklyn Nine-Nine
-Michael Kiwanuka | Cold Little Heart | 2016 |  | Big Little Lies
+Joan Jett & The Blackhearts | Bad Reputation | 1981 | ok-año, spotify:3VwCHFahYwyUSR0Rse4Boo | Freaks and Geeks
+Survivor | The Moment of Truth | 1984 | ok-versión, spotify:44Cb1jflzEeBEsyAsXyatC | Cobra Kai
+Tiffany | I Think We're Alone Now | 1987 | spotify:4uvjOKsp7mSjrDhWdkLPBY | The Umbrella Academy
+Danny Elfman | Desperate Housewives Main Title | 2004 | spotify:2iuPMHqU7dvKK4ezEBTAgh, ok-año, ok-versión | Esposas desesperadas / Desperate Housewives
+The Scrantones | The Office Theme | 2005 | fuera | The Office
+The High Strung | The Luck You Got | 2005 | ok-año, spotify:1eD7m52NzP75Fm99vDwqSJ | Shameless
+Gaby Moreno | Parks and Recreation Theme | 2009 | fuera | Parks and Recreation
+Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | fuera | Brooklyn Nine-Nine
+Michael Kiwanuka | Cold Little Heart | 2016 | spotify:0qprlw0jfsW4H9cG0FFE0Z | Big Little Lies

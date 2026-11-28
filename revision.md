@@ -1,34 +1,10 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-11-27 por `node tools/biblioteca.mjs`.
+Generado el 2026-11-28 por `node tools/biblioteca.mjs`.
 
-**1596 temas** en 13 mazo(s) · **1419 listos para jugar** · 3 para revisar · 17 sin procesar · 122 fuera del mazo · 35 en reserva.
+**1596 temas** en 13 mazo(s) · **1433 listos para jugar** · 3 para revisar · 0 sin procesar · 125 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
-
-## Todavía sin procesar (17)
-
-Se procesan la próxima vez que se corra el script.
-
-| Artista | Tema | Año del juego |
-|---|---|---|
-| Teen Angels | Casi ángeles | 2007 |
-| Lord Huron | The Night We Met | 2015 |
-| Ramin Djawadi | Light of the Seven | 2016 |
-| Billie Eilish | lovely | 2018 |
-| Labrinth | I'm Tired | 2022 |
-| Kyle Dixon & Michael Stein | Kids | 2016 |
-| Irma Thomas | Anyone Who Knows What Love Is (Will Understand) | 1964 |
-| The Rolling Stones | Paint It Black | 1966 |
-| Joan Jett & The Blackhearts | Bad Reputation | 1981 |
-| Survivor | The Moment of Truth | 1984 |
-| Tiffany | I Think We're Alone Now | 1987 |
-| Danny Elfman | Desperate Housewives Main Title | 2004 |
-| The Scrantones | The Office Theme | 2005 |
-| The High Strung | The Luck You Got | 2007 |
-| Gaby Moreno | Parks and Recreation Theme | 2009 |
-| Dan Marocco | Brooklyn Nine-Nine Theme | 2013 |
-| Michael Kiwanuka | Cold Little Heart | 2016 |
 
 ## Solo hay remaster (aviso) (58)
 
@@ -137,7 +113,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (122)
+## Fuera del mazo (125)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -264,6 +240,9 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Love Spit Love | How Soon Is Now? | 1997 | no spotify, anio distinto |
 | Nerf Herder | Buffy the Vampire Slayer Theme | 1997 | no spotify, anio distinto |
 | Cheap Trick | In the Street | 1998 | no spotify, no musicbrainz |
+| The Scrantones | The Office Theme | 2005 | no spotify, no musicbrainz |
+| Gaby Moreno | Parks and Recreation Theme | 2009 | no spotify, no musicbrainz |
+| Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | no spotify, no musicbrainz |
 | Run-DMC | Walk This Way | 1986 | no spotify, anio distinto |
 
 - Error con Patrick Swayze – She's Like the Wind: error en MusicBrainz: MusicBrainz 400
