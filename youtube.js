@@ -1,7 +1,7 @@
 /* Reproductor de YouTube escondido, para los temas que no están en Spotify.
    Suena en la tablet misma (y por el parlante bluetooth si está conectado). */
 const YouTube = (() => {
-  let player = null, listo = null;
+  let player = null, listo = null, error = null;
 
   function cargar() {
     if (listo) return listo;
@@ -12,7 +12,7 @@ const YouTube = (() => {
       document.body.appendChild(div);
       window.onYouTubeIframeAPIReady = () => {
         player = new YT.Player("yt-player", { width: 1, height: 1, playerVars: { playsinline: 1, controls: 0, disablekb: 1 },
-          events: { onReady: () => ok() } });
+          events: { onReady: () => ok(), onError: e => { error = e.data; } } });
       };
       const s = document.createElement("script");
       s.src = "https://www.youtube.com/iframe_api";
@@ -28,13 +28,14 @@ const YouTube = (() => {
     const t = setInterval(() => {
       const d = player.getDuration && player.getDuration();
       if (d > 0) { clearInterval(t); ok(d * 1000); }
-      else if (++n > 50) { clearInterval(t); mal(new Error("YouTube no pudo reproducir este tema.")); }
+      else if (error !== null || ++n > 50) { clearInterval(t); mal(new Error("YouTube no pudo reproducir este tema.")); }
     }, 200);
   });
 
   /* mode: "begin" (desde el principio) o "random" (punto al azar), igual que Spotify */
   async function play(videoId, mode) {
     await cargar();
+    error = null;
     player.loadVideoById(videoId, 0);
     const dur = await esperarDuracion();
     let pos = 0;

@@ -2,7 +2,7 @@
 # playlist: 33WhvPFdiuQcCjx9Ue7B9h
 # formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión) | serie
 Frank Sinatra | Love and Marriage | 1955 | ok-año, ok-versión, spotify:4lZo31VihgAR8sO2H2yOR7 | Casados con hijos / Married... with Children
-Marius Constant | The Twilight Zone | 1959 | fuera | La dimensión desconocida / The Twilight Zone
+Marius Constant | The Twilight Zone | 1959 | youtube:sqgGRef7VtE | La dimensión desconocida / The Twilight Zone
 Malvina Reynolds | Little Boxes | 1962 | ok-año, spotify:0cXOyIxBEJBPvspi3XLoW3 | Weeds
 Neal Hefti | Batman Theme | 1966 | spotify:4lwV7SpU0JSM1OIm0aIkNP, ok-año, ok-versión | Batman
 Alexander Courage | Star Trek Theme | 1966 | ok-año, ok-versión, spotify:2gWRVVlT7O3LjER4sw0KcL | Viaje a las estrellas / Star Trek
@@ -15,7 +15,7 @@ Pratt & McClain | Happy Days | 1976 | ok-versión, spotify:1CCuMgDauGruOwxrSh9NS
 The Who | Who Are You | 1978 | ok-año, spotify:23IJ5wLRhEZ9DOuia5mPiZ | CSI
 Joey Scarbury | Believe It or Not | 1981 | ok-año, ok-versión, spotify:6gF0Jyt5b3HvU4c5vV1qln | El gran héroe americano / The Greatest American Hero
 Stu Phillips | Knight Rider Theme | 1982 | spotify:2R2gMe3zb9BgCdT2PZh1s3, ok-año, ok-versión | El auto fantástico / Knight Rider
-Mike Post | The A-Team | 1983 | fuera, spotify:0mdtYfR8hE1Eb6hwLMJWRX | Brigada A / The A-Team
+Mike Post | The A-Team | 1983 | youtube:MIIpJrW3OM4 | Brigada A / The A-Team
 Glenn Frey | You Belong to the City | 1985 | ok-versión, spotify:7kJpjZREKndVut0CYrDU3P | Miami Vice
 Jan Hammer | Crockett's Theme | 1986 | spotify:3TnJ7M6in8Pb5EyGBUK02Y | Miami Vice
 Al Jarreau | Moonlighting | 1985 | ok-año, ok-versión, spotify:6Rx1YIKO5T2g5hXu9dPHUW | Luz de luna / Moonlighting
@@ -65,7 +65,7 @@ Cristobal Tapia de Veer | Aloha! | 2021 | ok-versión, spotify:4jNa66Mi5PgcXrEaC
 Jung Jae-il | Way Back Then | 2021 | spotify:1QZlW9PmwtZtHKraGG1JdB | El juego del calamar / Squid Game
 Nicholas Britell | Succession (Main Title Theme) | 2018 | ok-año, spotify:0bSHwuTOZVJUXWT03H9oD2 | Succession
 John Lunn | Downton Abbey - The Suite | 2010 | ok-año, ok-versión, spotify:5TeBHcKNBc7DzpIBQJdaIB | Downton Abbey
-Delia Derbyshire | Doctor Who Theme | 1963 | fuera | Doctor Who
+Delia Derbyshire | Doctor Who Theme | 1963 | youtube:75V4ClJZME4 | Doctor Who
 The Monkees | (Theme from) The Monkees | 1966 | fuera, spotify:7dvtNWoHd3ioEBmIl0s3In | The Monkees
 Tommy James & The Shondells | Crystal Blue Persuasion | 1969 | spotify:0aD8W0ChzDgEKpB1zsJ8zv | Breaking Bad
 Linda Ronstadt | Long, Long Time | 1970 | spotify:1khA4hwhZD4HMecyE1e9U1 | The Last of Us
@@ -76,7 +76,7 @@ Limahl | Never Ending Story | 1984 | fuera, spotify:2M6q8SznCTMo9XmppUmSJE | Str
 Depeche Mode | Never Let Me Down Again | 1987 | spotify:0T57cTUpYpvSvZ3GowBuTP | The Last of Us
 Jeff Buckley | Hallelujah | 1994 | spotify:3pRaLNL3b8x5uBOcsgvdqM | The O.C.
 Love Spit Love | How Soon Is Now? | 1997 | fuera | Hechiceras / Charmed
-Nerf Herder | Buffy the Vampire Slayer Theme | 1997 | fuera | Buffy, la cazavampiros / Buffy the Vampire Slayer
+Nerf Herder | Buffy the Vampire Slayer Theme | 1997 | youtube:xYS-7mqpc7w | Buffy, la cazavampiros / Buffy the Vampire Slayer
 Vonda Shepard | Searchin' My Soul | 1998 | ok-año, spotify:1E3Z69s2MRO2b0tR5UOZsq | Ally McBeal
 Cheap Trick | In the Street | 1998 | fuera | El show de los 70 / That '70s Show
 The Solids | Hey Beautiful | 1998 | ok-año, ok-versión, spotify:1QvpsbjYAVVFvFrWVC0qnQ | Cómo conocí a tu madre / How I Met Your Mother
@@ -105,6 +105,6 @@ Tiffany | I Think We're Alone Now | 1987 | spotify:4uvjOKsp7mSjrDhWdkLPBY | The 
 Danny Elfman | Desperate Housewives Main Title | 2004 | spotify:2iuPMHqU7dvKK4ezEBTAgh, ok-año, ok-versión | Esposas desesperadas / Desperate Housewives
 The Scrantones | The Office Theme | 2005 | fuera | The Office
 The High Strung | The Luck You Got | 2005 | ok-año, spotify:1eD7m52NzP75Fm99vDwqSJ | Shameless
-Gaby Moreno | Parks and Recreation Theme | 2009 | fuera | Parks and Recreation
-Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | fuera | Brooklyn Nine-Nine
+Gaby Moreno | Parks and Recreation Theme | 2009 | youtube:D6Cvt3OGoZE | Parks and Recreation
+Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | youtube:ourfSzoC7pA | Brooklyn Nine-Nine
 Michael Kiwanuka | Cold Little Heart | 2016 | spotify:0qprlw0jfsW4H9cG0FFE0Z | Big Little Lies

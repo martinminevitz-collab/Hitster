@@ -5,8 +5,8 @@ The Dwarfs | Heigh-Ho | 1937 | spotify:4OkD0WYpUTu8eJcDDVJERl, ok-año, ok-versi
 Cliff Edwards | When You Wish Upon a Star | 1940 | ok-año, ok-versión, spotify:4BGM5OhJ1PRFDGB0mMrgW8 | Pinocho / Pinocchio
 Ilene Woods | A Dream Is a Wish Your Heart Makes | 1950 | ok-año, ok-versión, spotify:2gEfOySO0JafmzfcsXQH8R | La Cenicienta / Cinderella
 Verna Felton | Bibbidi-Bobbidi-Boo | 1950 | ok-año, ok-versión, spotify:1vIZenMToAIzDh7FqWSnZm | La Cenicienta / Cinderella
-Hoyt Curtin | Meet the Flintstones | 1960 | fuera, spotify:5oqlY2I0NIU0SRkQzqgAkW | Los Picapiedra / The Flintstones
-Hoyt Curtin | The Jetsons Main Theme | 1962 | fuera | Los Supersónicos / The Jetsons
+Hoyt Curtin | Meet the Flintstones | 1960 | youtube:vd_21kWTaA8 | Los Picapiedra / The Flintstones
+Hoyt Curtin | The Jetsons Main Theme | 1962 | youtube:tTq6Tofmo7E | Los Supersónicos / The Jetsons
 Julie Andrews | Supercalifragilisticexpialidocious | 1964 | spotify:5cvzqk8wsmLA9P7LrZCRb2, ok-versión, ok-año | Mary Poppins
 Phil Harris | The Bare Necessities | 1967 | ok-versión, spotify:7h5crXBSY5SSpXRIlklv74 | El libro de la selva / The Jungle Book
 Louis Prima | I Wan'na Be Like You | 1967 | ok-versión, spotify:57nQC45HVPmUPsZ41ayzgA | El libro de la selva / The Jungle Book
@@ -75,8 +75,8 @@ María Elena Walsh | La reina Batata | 1966 | spotify:15S0w5lmBhVQGrQGjKxNYh
 Pipo Pescador | El auto de papá | 1968 | fuera
 Cantando con Adriana | El monstruo de la laguna | 1993 | fuera
 Los Payasos de la Tele | Hola don Pepito | 1973 | ok-año, ok-versión, spotify:08pePte2XZ6ZGT5Ra4lnge | Había una vez un circo
-Shuki Levy | Inspector Gadget Main Title | 1983 | fuera | El Inspector Gadget / Inspector Gadget
-Make-Up | Pegasus Fantasy | 1986 | fuera | Los Caballeros del Zodíaco / Saint Seiya
+Shuki Levy | Inspector Gadget Main Title | 1983 | youtube:-7TH3nT9RO4 | El Inspector Gadget / Inspector Gadget
+Make-Up | Pegasus Fantasy | 1986 | youtube:CLK4S0XMriE | Los Caballeros del Zodíaco / Saint Seiya
 Angela Lansbury | Beauty and the Beast | 1991 | ok-versión, spotify:2rJFFUEl1LURkV0b0OARXx | La Bella y la Bestia / Beauty and the Beast
 Robin Williams | Prince Ali | 1992 | spotify:7kyTxkkDXo8tClrKewPFJg | Aladdín / Aladdin
 Barney | I Love You | 1992 | ok-año, ok-versión, spotify:1rVBE5t59NtX8VfcOb1770 | Barney y sus amigos / Barney & Friends

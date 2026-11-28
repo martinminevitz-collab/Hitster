@@ -4,7 +4,7 @@
 ABBA | Mamma Mia | 1975 | spotify:2TxCwUlqaOH3TIyJqGgR91
 ABBA | Dancing Queen | 1976 | spotify:0GjEhVFGZW8afUYGChu3Rr
 Bee Gees | Stayin' Alive | 1977 | spotify:2Lz4iCypeUTy62CP3Xwk6i, ok-versión
-Village People | Y.M.C.A. | 1978 | spotify:2MtwLMtwLU17payh5C4fYG, fuera
+Village People | Y.M.C.A. | 1978 | youtube:CS9OO0S5w2k
 Gloria Gaynor | I Will Survive | 1978 | spotify:7rIovIsXE6kMn629b7kDig, ok-año
 Earth, Wind & Fire | September | 1978 | spotify:3kXoKlD84c6OmIcOLfrfEs
 Donna Summer | Hot Stuff | 1979 | spotify:2zMJN9JvDlvGP4jB03l1Bz
@@ -47,7 +47,7 @@ Aqua | Barbie Girl | 1997 | spotify:5ZrDlcxIDZyjOzHdYW1ydr
 Celine Dion | My Heart Will Go On | 1997 | spotify:6e7N7cQ8MuPtu3FweRQYJz, ok-año, ok-versión
 Robbie Williams | Angels | 1997 | spotify:1M2nd8jNUkkwrc1dgBPTJz
 Britney Spears | ...Baby One More Time | 1998 | spotify:69UbAXVf54kgZVy1U7nJY3, ok-versión
-Eiffel 65 | Blue (Da Ba Dee) | 1998 | spotify:4LR2F6Ka8s2AVyPrkeKhXK, fuera
+Eiffel 65 | Blue (Da Ba Dee) | 1998 | youtube:kyzIQKuSqBs
 Backstreet Boys | I Want It That Way | 1999 | spotify:47BBI51FKFwOMlIiX6m8ya
 Christina Aguilera | Genie in a Bottle | 1999 | spotify:11mwFrKvLXCbcVGNxffGyP
 Ricky Martin | Livin' la Vida Loca | 1999 | spotify:0Ph6L4l8dYUuXFmb71Ajnd
@@ -119,7 +119,7 @@ Elton John | I'm Still Standing | 1983 | spotify:1jDJFeK9x3OZboIAHsY9k2
 Nena | 99 Luftballons | 1983 | spotify:2IJftBfq7pJ43tfnOR0RB3
 Spandau Ballet | True | 1983 | spotify:1WfcVgyKPrwdQ3Gi7abQBU, fuera
 Starship | We Built This City | 1985 | spotify:6OnfBiiSc9RGKiBKKtZXgQ
-Simply Red | Holding Back the Years | 1985 | spotify:4UYHgbn0G05jJj3iIGmiIe, fuera
+Simply Red | Holding Back the Years | 1985 | youtube:yG07WSu7Q9w
 Bananarama | Venus | 1986 | spotify:4XX1pFUkQOZTYp6Hb6a6Ae
 Belinda Carlisle | Heaven Is a Place on Earth | 1987 | spotify:4upeVzV3a9zxWIokgJCRpD
 Bobby McFerrin | Don't Worry Be Happy | 1988 | spotify:4hObp5bmIJ3PP3cKA9K9GY
@@ -136,7 +136,7 @@ Culture Beat | Mr. Vain | 1993 | spotify:2rTYgHxgcndkUrRoU7x0Sv
 La Bouche | Be My Lover | 1995 | spotify:3YB6nCSuFqNiqOvPtAPK9X, ok-año
 Alice Deejay | Better Off Alone | 1999 | spotify:4u4JMXuhg94qU88lzeiiuq
 Shaggy | It Wasn't Me | 2000 | spotify:3WkibOpDF7cQ5xntM1epyf
-Pink | Get the Party Started | 2001 | fuera
+Pink | Get the Party Started | 2001 | youtube:KRr5mj24RhM
 Shakira | Whenever, Wherever | 2001 | spotify:0RJWhctsc1G1Hg3Ov2th7x
 Avril Lavigne | Complicated | 2002 | spotify:5xEM5hIgJ1jjgcEBfpkt2F
 Usher | Yeah! | 2004 | spotify:5rb9QrpfcKFHM1EUbSIurX, ok-año, ok-versión

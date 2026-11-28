@@ -376,7 +376,7 @@
         "spotify": "01jOnfF6OMQx2ZgC3nKi3o",
         "youtube": null
       },
-      "spotify": "01jOnfF6OMQx2ZgC3nKi3o",
+      "spotify": null,
       "duracion_ms": 188944,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -785,16 +785,16 @@
       "titulo": "Live and Let Die",
       "anio": 1973,
       "pelicula": "007: Vivir y dejar morir / Live and Let Die",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "5F1KPBA60tNgtIEzl4vwHI",
-        "youtube": null
+        "spotify": null,
+        "youtube": "mh-TC7w8vrU"
       },
-      "spotify": "5F1KPBA60tNgtIEzl4vwHI",
+      "spotify": null,
       "duracion_ms": 213106,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -819,7 +819,7 @@
         },
         "anio_mb": 2018
       },
-      "youtube": null
+      "youtube": "mh-TC7w8vrU"
     },
     {
       "id": "canciones-de-peliculas-019",
@@ -1156,16 +1156,16 @@
       "titulo": "Hopelessly Devoted to You",
       "anio": 1978,
       "pelicula": "Vaselina / Grease",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "62PQbEvmoliAsIfJpFKX6F",
-        "youtube": null
+        "spotify": null,
+        "youtube": "3pl7-RapmhY"
       },
-      "spotify": "62PQbEvmoliAsIfJpFKX6F",
+      "spotify": null,
       "duracion_ms": 119187,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -1189,7 +1189,7 @@
         },
         "anio_mb": 1978
       },
-      "youtube": null
+      "youtube": "3pl7-RapmhY"
     },
     {
       "id": "canciones-de-peliculas-028",
@@ -1289,7 +1289,7 @@
         "spotify": "4kxDvEIjqrOCEDtaSXJXHP",
         "youtube": null
       },
-      "spotify": "4kxDvEIjqrOCEDtaSXJXHP",
+      "spotify": null,
       "duracion_ms": 157933,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -1489,16 +1489,16 @@
       "titulo": "Holding Out for a Hero",
       "anio": 1984,
       "pelicula": "Footloose",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "4ojl5o30oQFdavVkpYYgYk",
-        "youtube": null
+        "spotify": null,
+        "youtube": "Hq5mVt-iozQ"
       },
-      "spotify": "4ojl5o30oQFdavVkpYYgYk",
+      "spotify": null,
       "duracion_ms": 233720,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -1522,7 +1522,7 @@
         },
         "anio_mb": 1984
       },
-      "youtube": null
+      "youtube": "Hq5mVt-iozQ"
     },
     {
       "id": "canciones-de-peliculas-036",
@@ -1540,7 +1540,7 @@
         "spotify": "2Sm4UVxZvNe3k2yxrPPeJO",
         "youtube": null
       },
-      "spotify": "2Sm4UVxZvNe3k2yxrPPeJO",
+      "spotify": null,
       "duracion_ms": 169984,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -1944,7 +1944,7 @@
         "spotify": "6K7JSTOrKQi2zMbEXRdJyC",
         "youtube": null
       },
-      "spotify": "6K7JSTOrKQi2zMbEXRdJyC",
+      "spotify": null,
       "duracion_ms": 345652,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -2019,16 +2019,16 @@
       "titulo": "Danger Zone",
       "anio": 1986,
       "pelicula": "Top Gun",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "50J6XwEbkYxNb5e4k6R9s1",
-        "youtube": null
+        "spotify": null,
+        "youtube": "CRGbe95EQyI"
       },
-      "spotify": "50J6XwEbkYxNb5e4k6R9s1",
+      "spotify": null,
       "duracion_ms": 221189,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -2052,7 +2052,7 @@
         },
         "anio_mb": 1986
       },
-      "youtube": null
+      "youtube": "CRGbe95EQyI"
     },
     {
       "id": "canciones-de-peliculas-049",
@@ -2684,7 +2684,7 @@
         "spotify": "1Rbdbumw7guL6Ufps9fdgP",
         "youtube": null
       },
-      "spotify": "1Rbdbumw7guL6Ufps9fdgP",
+      "spotify": null,
       "duracion_ms": 241893,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -2726,7 +2726,7 @@
         "spotify": "1FtFKXjGORcYvnw5EyIznl",
         "youtube": null
       },
-      "spotify": "1FtFKXjGORcYvnw5EyIznl",
+      "spotify": null,
       "duracion_ms": 225451,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -3212,7 +3212,7 @@
         "spotify": "0DidTYZASn99B0whVcUumP",
         "youtube": null
       },
-      "spotify": "0DidTYZASn99B0whVcUumP",
+      "spotify": null,
       "duracion_ms": 198428,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -3368,16 +3368,16 @@
       "titulo": "Lady Marmalade",
       "anio": 2001,
       "pelicula": "Moulin Rouge / Moulin Rouge!",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "6kWk4F4eQtApqOT1c6XJpj",
-        "youtube": null
+        "spotify": null,
+        "youtube": "OqhJ5-MpOh4"
       },
-      "spotify": "6kWk4F4eQtApqOT1c6XJpj",
+      "spotify": null,
       "duracion_ms": 139573,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -3401,7 +3401,7 @@
         },
         "anio_mb": 2001
       },
-      "youtube": null
+      "youtube": "OqhJ5-MpOh4"
     },
     {
       "id": "canciones-de-peliculas-082",
@@ -3665,7 +3665,7 @@
         "spotify": "5SEFk7Qt1kbXxUVkJ44wJ2",
         "youtube": null
       },
-      "spotify": "5SEFk7Qt1kbXxUVkJ44wJ2",
+      "spotify": null,
       "duracion_ms": 223280,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -5099,7 +5099,7 @@
         "spotify": "2lDWq3rUnYGLjr2CymZluh",
         "youtube": null
       },
-      "spotify": "2lDWq3rUnYGLjr2CymZluh",
+      "spotify": null,
       "duracion_ms": 84304,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -6342,7 +6342,7 @@
         "spotify": "3LNZSTiwQYL7BnTfHvIOII",
         "youtube": null
       },
-      "spotify": "3LNZSTiwQYL7BnTfHvIOII",
+      "spotify": null,
       "duracion_ms": 240853,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -8724,7 +8724,7 @@
         "spotify": "3CACzG9I3AoKUKA3ODE5zW",
         "youtube": null
       },
-      "spotify": "3CACzG9I3AoKUKA3ODE5zW",
+      "spotify": null,
       "duracion_ms": 238528,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -9974,16 +9974,16 @@
       "titulo": "Meet the Flintstones",
       "anio": 1960,
       "pelicula": "Los Picapiedra / The Flintstones",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "5oqlY2I0NIU0SRkQzqgAkW",
-        "youtube": null
+        "spotify": null,
+        "youtube": "vd_21kWTaA8"
       },
-      "spotify": "5oqlY2I0NIU0SRkQzqgAkW",
+      "spotify": null,
       "duracion_ms": 50506,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -10008,7 +10008,7 @@
         },
         "anio_mb": 2000
       },
-      "youtube": null
+      "youtube": "vd_21kWTaA8"
     },
     {
       "id": "dibujitos-e-infantiles-006",
@@ -10017,14 +10017,14 @@
       "titulo": "The Jetsons Main Theme",
       "anio": 1962,
       "pelicula": "Los Supersónicos / The Jetsons",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "tTq6Tofmo7E"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -10036,7 +10036,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "tTq6Tofmo7E"
     },
     {
       "id": "dibujitos-e-infantiles-007",
@@ -12759,14 +12759,14 @@
       "titulo": "Inspector Gadget Main Title",
       "anio": 1983,
       "pelicula": "El Inspector Gadget / Inspector Gadget",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "-7TH3nT9RO4"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -12778,7 +12778,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "-7TH3nT9RO4"
     },
     {
       "id": "dibujitos-e-infantiles-076",
@@ -12787,14 +12787,14 @@
       "titulo": "Pegasus Fantasy",
       "anio": 1986,
       "pelicula": "Los Caballeros del Zodíaco / Saint Seiya",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "CLK4S0XMriE"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -12811,7 +12811,7 @@
         },
         "anio_mb": 1986
       },
-      "youtube": null
+      "youtube": "CLK4S0XMriE"
     },
     {
       "id": "dibujitos-e-infantiles-077",
@@ -12956,7 +12956,7 @@
         "spotify": "1FtFKXjGORcYvnw5EyIznl",
         "youtube": null
       },
-      "spotify": "1FtFKXjGORcYvnw5EyIznl",
+      "spotify": null,
       "duracion_ms": 225451,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -13935,7 +13935,7 @@
         "spotify": "1lLa9hW0l2pjTzwmhtRCI8",
         "youtube": null
       },
-      "spotify": "1lLa9hW0l2pjTzwmhtRCI8",
+      "spotify": null,
       "duracion_ms": 238440,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -14187,7 +14187,7 @@
         "spotify": "5Klgx19dxRpzMlNusBv2r0",
         "youtube": null
       },
-      "spotify": "5Klgx19dxRpzMlNusBv2r0",
+      "spotify": null,
       "duracion_ms": 248240,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -14510,16 +14510,16 @@
       "titulo": "Y.M.C.A.",
       "anio": 1978,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "2MtwLMtwLU17payh5C4fYG",
-        "youtube": null
+        "spotify": null,
+        "youtube": "CS9OO0S5w2k"
       },
-      "spotify": "2MtwLMtwLU17payh5C4fYG",
+      "spotify": null,
       "duracion_ms": 307786,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -14544,7 +14544,7 @@
         },
         "anio_mb": 1979
       },
-      "youtube": null
+      "youtube": "CS9OO0S5w2k"
     },
     {
       "id": "fiesta-y-casamiento-011",
@@ -14926,7 +14926,7 @@
         "spotify": "32bQnfnmCzDMy1JMULmrRG",
         "youtube": null
       },
-      "spotify": "32bQnfnmCzDMy1JMULmrRG",
+      "spotify": null,
       "duracion_ms": 244986,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -15333,7 +15333,7 @@
         "spotify": "6C8bKBlG7MM5qUyX58wc5N",
         "youtube": null
       },
-      "spotify": "6C8bKBlG7MM5qUyX58wc5N",
+      "spotify": null,
       "duracion_ms": 202489,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -15449,7 +15449,7 @@
         "spotify": "1rJfSlWIcQENzTPq7tcCvB",
         "youtube": null
       },
-      "spotify": "1rJfSlWIcQENzTPq7tcCvB",
+      "spotify": null,
       "duracion_ms": 260472,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -15933,7 +15933,7 @@
         "spotify": "0lIEIoU1coWF1ZrZ7jikV1",
         "youtube": null
       },
-      "spotify": "0lIEIoU1coWF1ZrZ7jikV1",
+      "spotify": null,
       "duracion_ms": 216467,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -16087,14 +16087,14 @@
       "titulo": "El Humahuaqueño",
       "anio": 1999,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "yRnTMUWoZIU"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -16112,7 +16112,7 @@
         },
         "anio_mb": 2001
       },
-      "youtube": null
+      "youtube": "yRnTMUWoZIU"
     },
     {
       "id": "fiesta-y-casamiento-050",
@@ -18921,14 +18921,14 @@
       "titulo": "Gloryland",
       "anio": 1994,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "Bp5ejoQhjtU"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -18945,7 +18945,7 @@
         },
         "anio_mb": 1994
       },
-      "youtube": null
+      "youtube": "Bp5ejoQhjtU"
     },
     {
       "id": "futbol-y-mundiales-011",
@@ -19406,14 +19406,14 @@
       "titulo": "Zombie Nation",
       "anio": 1999,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "48apI4bpnSo"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -19431,7 +19431,7 @@
         },
         "anio_mb": 2000
       },
-      "youtube": null
+      "youtube": "48apI4bpnSo"
     },
     {
       "id": "futbol-y-mundiales-023",
@@ -20909,7 +20909,7 @@
         "spotify": "1IKrQYsa6XmvWlxf9tsYr1",
         "youtube": null
       },
-      "spotify": "1IKrQYsa6XmvWlxf9tsYr1",
+      "spotify": null,
       "duracion_ms": 435306,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -21824,7 +21824,7 @@
         "spotify": "5g52MCuuPbV4vsKKMTZl0q",
         "youtube": null
       },
-      "spotify": "5g52MCuuPbV4vsKKMTZl0q",
+      "spotify": null,
       "duracion_ms": 264614,
       "verificacion": {
         "fecha": "2026-11-20",
@@ -22063,7 +22063,7 @@
         "spotify": "60iIUp7tWx8gQlKgLTZop9",
         "youtube": null
       },
-      "spotify": "60iIUp7tWx8gQlKgLTZop9",
+      "spotify": null,
       "duracion_ms": 254480,
       "verificacion": {
         "fecha": "2026-11-20",
@@ -30509,7 +30509,7 @@
         "spotify": "6ybNzYikzBr4ayhsbGSHfB",
         "youtube": null
       },
-      "spotify": "6ybNzYikzBr4ayhsbGSHfB",
+      "spotify": null,
       "duracion_ms": 536066,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -30631,7 +30631,7 @@
         "spotify": "4SfYXfkltDIUVWdHkOnZn0",
         "youtube": null
       },
-      "spotify": "4SfYXfkltDIUVWdHkOnZn0",
+      "spotify": null,
       "duracion_ms": 220160,
       "verificacion": {
         "fecha": "2026-11-15",
@@ -33184,7 +33184,7 @@
         "spotify": "1mX96thG2hGyuyAz94Q5tk",
         "youtube": null
       },
-      "spotify": "1mX96thG2hGyuyAz94Q5tk",
+      "spotify": null,
       "duracion_ms": 181666,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -34310,16 +34310,16 @@
       "artista": "Village People",
       "titulo": "Y.M.C.A.",
       "anio": 1978,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "2MtwLMtwLU17payh5C4fYG",
-        "youtube": null
+        "spotify": null,
+        "youtube": "CS9OO0S5w2k"
       },
-      "spotify": "2MtwLMtwLU17payh5C4fYG",
+      "spotify": null,
       "duracion_ms": 307786,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -34345,7 +34345,7 @@
         "anio_mb": 1979
       },
       "pelicula": null,
-      "youtube": null
+      "youtube": "CS9OO0S5w2k"
     },
     {
       "id": "pop-internacional-005",
@@ -36059,16 +36059,16 @@
       "artista": "Eiffel 65",
       "titulo": "Blue (Da Ba Dee)",
       "anio": 1998,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "4LR2F6Ka8s2AVyPrkeKhXK",
-        "youtube": null
+        "spotify": null,
+        "youtube": "kyzIQKuSqBs"
       },
-      "spotify": "4LR2F6Ka8s2AVyPrkeKhXK",
+      "spotify": null,
       "duracion_ms": 350327,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -36094,7 +36094,7 @@
         "anio_mb": 1999
       },
       "pelicula": null,
-      "youtube": null
+      "youtube": "kyzIQKuSqBs"
     },
     {
       "id": "pop-internacional-048",
@@ -36437,7 +36437,7 @@
         "spotify": "0HNhD6CVCJzjKLvhLRCEqk",
         "youtube": null
       },
-      "spotify": "0HNhD6CVCJzjKLvhLRCEqk",
+      "spotify": null,
       "duracion_ms": 240853,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -38571,7 +38571,7 @@
         "spotify": "3gGLZcZmbO7g1EuACjC0C8",
         "youtube": null
       },
-      "spotify": "3gGLZcZmbO7g1EuACjC0C8",
+      "spotify": null,
       "duracion_ms": 305830,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -38614,7 +38614,7 @@
         "spotify": "273paQDMbi4JPeRfbYZuKx",
         "youtube": null
       },
-      "spotify": "273paQDMbi4JPeRfbYZuKx",
+      "spotify": null,
       "duracion_ms": 226800,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -38896,7 +38896,7 @@
         "spotify": "1WfcVgyKPrwdQ3Gi7abQBU",
         "youtube": null
       },
-      "spotify": "1WfcVgyKPrwdQ3Gi7abQBU",
+      "spotify": null,
       "duracion_ms": 344266,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -38969,16 +38969,16 @@
       "titulo": "Holding Back the Years",
       "anio": 1985,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "4UYHgbn0G05jJj3iIGmiIe",
-        "youtube": null
+        "spotify": null,
+        "youtube": "yG07WSu7Q9w"
       },
-      "spotify": "4UYHgbn0G05jJj3iIGmiIe",
+      "spotify": null,
       "duracion_ms": 269840,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -39002,7 +39002,7 @@
         },
         "anio_mb": 1985
       },
-      "youtube": null
+      "youtube": "yG07WSu7Q9w"
     },
     {
       "id": "pop-internacional-120",
@@ -39653,14 +39653,14 @@
       "titulo": "Get the Party Started",
       "anio": 2001,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "KRr5mj24RhM"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -39677,7 +39677,7 @@
         },
         "anio_mb": 2001
       },
-      "youtube": null
+      "youtube": "KRr5mj24RhM"
     },
     {
       "id": "pop-internacional-137",
@@ -39982,7 +39982,7 @@
         "spotify": "4bAzLbJOkwkZEakSiKd3sZ",
         "youtube": null
       },
-      "spotify": "4bAzLbJOkwkZEakSiKd3sZ",
+      "spotify": null,
       "duracion_ms": 135483,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -40269,7 +40269,7 @@
         "spotify": "0HgIbfeOw6dLuGmPippTlh",
         "youtube": null
       },
-      "spotify": "0HgIbfeOw6dLuGmPippTlh",
+      "spotify": null,
       "duracion_ms": 231539,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -42587,7 +42587,7 @@
         "spotify": "3H4wK3Mc5hgzcFKw7wFTfu",
         "youtube": null
       },
-      "spotify": "3H4wK3Mc5hgzcFKw7wFTfu",
+      "spotify": null,
       "duracion_ms": 295133,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -43462,7 +43462,7 @@
         "spotify": "1nULBrlzWatdcjA2ZctIMv",
         "youtube": null
       },
-      "spotify": "1nULBrlzWatdcjA2ZctIMv",
+      "spotify": null,
       "duracion_ms": 243040,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -43707,7 +43707,7 @@
         "spotify": "2EHu09nPab1dk0jySbkjEr",
         "youtube": null
       },
-      "spotify": "2EHu09nPab1dk0jySbkjEr",
+      "spotify": null,
       "duracion_ms": 322395,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -45133,7 +45133,7 @@
         "spotify": "5Ge2G8iEydeuQ1wfjZWGOH",
         "youtube": null
       },
-      "spotify": "5Ge2G8iEydeuQ1wfjZWGOH",
+      "spotify": null,
       "duracion_ms": 201080,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -46742,16 +46742,16 @@
       "titulo": "Inside",
       "anio": 1994,
       "pelicula": "Levi's",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "38ycaqYFs07BRXYnJ37vUM",
-        "youtube": null
+        "spotify": null,
+        "youtube": "HFOSUQZrrHs"
       },
-      "spotify": "38ycaqYFs07BRXYnJ37vUM",
+      "spotify": null,
       "duracion_ms": 357066,
       "verificacion": {
         "fecha": "2026-11-28",
@@ -46775,7 +46775,7 @@
         },
         "anio_mb": 1994
       },
-      "youtube": null
+      "youtube": "HFOSUQZrrHs"
     },
     {
       "id": "publicidades-y-jingles-004",
@@ -47116,14 +47116,14 @@
       "titulo": "We Will Rock You",
       "anio": 2004,
       "pelicula": "Pepsi",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "oD3wHHXTsOQ"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -47140,7 +47140,7 @@
         },
         "anio_mb": 2004
       },
-      "youtube": null
+      "youtube": "oD3wHHXTsOQ"
     },
     {
       "id": "publicidades-y-jingles-013",
@@ -47315,14 +47315,14 @@
       "titulo": "Open Happiness",
       "anio": 2009,
       "pelicula": "Coca-Cola",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "eh9f6meelw4"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -47339,7 +47339,7 @@
         },
         "anio_mb": 2009
       },
-      "youtube": null
+      "youtube": "eh9f6meelw4"
     },
     {
       "id": "publicidades-y-jingles-018",
@@ -47513,14 +47513,14 @@
       "titulo": "Mamá Lucchetti",
       "anio": 2008,
       "pelicula": "Lucchetti",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "RfdLxB63bcQ"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -47532,7 +47532,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "RfdLxB63bcQ"
     },
     {
       "id": "publicidades-y-jingles-023",
@@ -47955,7 +47955,7 @@
         "spotify": "1eT2CjXwFXNx6oY5ydvzKU",
         "youtube": null
       },
-      "spotify": "1eT2CjXwFXNx6oY5ydvzKU",
+      "spotify": null,
       "duracion_ms": 238854,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -48692,7 +48692,7 @@
         "spotify": "2IfaGyK9oTebpm5KMoLvKp",
         "youtube": null
       },
-      "spotify": "2IfaGyK9oTebpm5KMoLvKp",
+      "spotify": null,
       "duracion_ms": 513754,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -48818,7 +48818,7 @@
         "spotify": "0zViuvCvyMnIkqtMC5hOAE",
         "youtube": null
       },
-      "spotify": "0zViuvCvyMnIkqtMC5hOAE",
+      "spotify": null,
       "duracion_ms": 367133,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -52270,7 +52270,7 @@
         "spotify": "1iosYfAlCjiqmbLWMYTdW2",
         "youtube": null
       },
-      "spotify": "1iosYfAlCjiqmbLWMYTdW2",
+      "spotify": null,
       "duracion_ms": 259959,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -52387,16 +52387,16 @@
       "titulo": "A Whiter Shade of Pale",
       "anio": 1967,
       "pelicula": null,
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "0jUzBGoJiTR7OGwGD1CxCQ",
-        "youtube": null
+        "spotify": null,
+        "youtube": "hxa6GUIkNac"
       },
-      "spotify": "0jUzBGoJiTR7OGwGD1CxCQ",
+      "spotify": null,
       "duracion_ms": 322400,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -52421,7 +52421,7 @@
         },
         "anio_mb": 1975
       },
-      "youtube": null
+      "youtube": "hxa6GUIkNac"
     },
     {
       "id": "rock-en-ingles-114",
@@ -52561,7 +52561,7 @@
         "spotify": "2Aad7939l6geyTDZ3WUOl5",
         "youtube": null
       },
-      "spotify": "2Aad7939l6geyTDZ3WUOl5",
+      "spotify": null,
       "duracion_ms": 307546,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -52644,7 +52644,7 @@
         "spotify": "2eA7YqgX9QDPesvGCU7BLb",
         "youtube": null
       },
-      "spotify": "2eA7YqgX9QDPesvGCU7BLb",
+      "spotify": null,
       "duracion_ms": 197546,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -52849,7 +52849,7 @@
         "spotify": "68YFOeWusWCFxK4TSYZZBU",
         "youtube": null
       },
-      "spotify": "68YFOeWusWCFxK4TSYZZBU",
+      "spotify": null,
       "duracion_ms": 125000,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -53425,7 +53425,7 @@
         "spotify": "2JrPheCoctds164Nc3U0Om",
         "youtube": null
       },
-      "spotify": "2JrPheCoctds164Nc3U0Om",
+      "spotify": null,
       "duracion_ms": 255900,
       "verificacion": {
         "fecha": "2026-11-14",
@@ -54999,7 +54999,7 @@
       "artista": "Manal",
       "titulo": "Jugo de tomate frío",
       "anio": 1970,
-      "spotify": "1UUm1Poj4Abv446FkrhF8r",
+      "spotify": null,
       "duracion_ms": 171813,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -55728,7 +55728,7 @@
       "artista": "Virus",
       "titulo": "Una luna de miel en la mano",
       "anio": 1985,
-      "spotify": "1g02x46MYE1gclJfGQiQbA",
+      "spotify": null,
       "duracion_ms": 335240,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -58047,7 +58047,7 @@
       "artista": "Los Violadores",
       "titulo": "Uno, dos, ultraviolento",
       "anio": 1985,
-      "spotify": "72D12oeReTwXn5TAl0UTIe",
+      "spotify": null,
       "duracion_ms": 250133,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -58130,7 +58130,7 @@
       "artista": "Virus",
       "titulo": "Imágenes paganas",
       "anio": 1985,
-      "spotify": "1BweuW1Vx7eP6VUSXijezL",
+      "spotify": null,
       "duracion_ms": 268360,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -58173,7 +58173,7 @@
       "artista": "Los Abuelos de la Nada",
       "titulo": "Costumbres argentinas",
       "anio": 1984,
-      "spotify": "4gjSEIBYgtsKyrkSMPKnTB",
+      "spotify": null,
       "duracion_ms": 161167,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -58285,7 +58285,7 @@
       "artista": "Soda Stereo",
       "titulo": "Sobredosis de TV",
       "anio": 1984,
-      "spotify": "62yy6JPlQk9srv9zJyMipA",
+      "spotify": null,
       "duracion_ms": 328933,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -59190,7 +59190,7 @@
       "artista": "Enanitos Verdes",
       "titulo": "Luz de día",
       "anio": 1987,
-      "spotify": "6TqXieeBcZZHyaO14hQpKx",
+      "spotify": null,
       "duracion_ms": 268866,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -59437,7 +59437,7 @@
       "artista": "Los Ratones Paranoicos",
       "titulo": "Para siempre",
       "anio": 1993,
-      "spotify": "12L4EdgpIWpza2vI0atLEA",
+      "spotify": null,
       "duracion_ms": 275678,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -59480,7 +59480,7 @@
       "artista": "Divididos",
       "titulo": "Spaghetti del rock",
       "anio": 1991,
-      "spotify": "6rg1MBZqggsQ5olFGTw0rr",
+      "spotify": null,
       "duracion_ms": 212880,
       "verificacion": {
         "fecha": "2026-11-12",
@@ -59498,17 +59498,17 @@
           "isrc": "ARF039901451"
         }
       },
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "6rg1MBZqggsQ5olFGTw0rr",
-        "youtube": null
+        "spotify": null,
+        "youtube": "JrGLUIkA4dk"
       },
       "pelicula": null,
-      "youtube": null
+      "youtube": "JrGLUIkA4dk"
     },
     {
       "id": "rock-nacional-115",
@@ -60600,7 +60600,7 @@
       "artista": "Turf",
       "titulo": "Casanova",
       "anio": 2005,
-      "spotify": "6kJFEcl5gCPmhEtn8zroTu",
+      "spotify": null,
       "duracion_ms": 226391,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -61708,7 +61708,7 @@
         "spotify": "2Die7iC9WPpe37GP0f98fw",
         "youtube": null
       },
-      "spotify": "2Die7iC9WPpe37GP0f98fw",
+      "spotify": null,
       "duracion_ms": 246626,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -62287,7 +62287,7 @@
         "spotify": "3oUNCx6pGKF1p7bc3z0iWs",
         "youtube": null
       },
-      "spotify": "3oUNCx6pGKF1p7bc3z0iWs",
+      "spotify": null,
       "duracion_ms": 231594,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -62560,7 +62560,7 @@
         "spotify": "4ZrdXiROWN6EkeIa98DByU",
         "youtube": null
       },
-      "spotify": "4ZrdXiROWN6EkeIa98DByU",
+      "spotify": null,
       "duracion_ms": 43173,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -62602,7 +62602,7 @@
         "spotify": "0cRtb93Z80U3b0SBtsgcZL",
         "youtube": null
       },
-      "spotify": "0cRtb93Z80U3b0SBtsgcZL",
+      "spotify": null,
       "duracion_ms": 277442,
       "verificacion": {
         "fecha": "2026-11-13",
@@ -66430,14 +66430,14 @@
       "titulo": "The Twilight Zone",
       "anio": 1959,
       "pelicula": "La dimensión desconocida / The Twilight Zone",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "sqgGRef7VtE"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -66455,7 +66455,7 @@
         },
         "anio_mb": 1984
       },
-      "youtube": null
+      "youtube": "sqgGRef7VtE"
     },
     {
       "id": "series-y-tv-003",
@@ -66970,16 +66970,16 @@
       "titulo": "The A-Team",
       "anio": 1983,
       "pelicula": "Brigada A / The A-Team",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "0mdtYfR8hE1Eb6hwLMJWRX",
-        "youtube": null
+        "spotify": null,
+        "youtube": "MIIpJrW3OM4"
       },
-      "spotify": "0mdtYfR8hE1Eb6hwLMJWRX",
+      "spotify": null,
       "duracion_ms": 188554,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -67004,7 +67004,7 @@
         },
         "anio_mb": 1984
       },
-      "youtube": null
+      "youtube": "MIIpJrW3OM4"
     },
     {
       "id": "series-y-tv-016",
@@ -69020,14 +69020,14 @@
       "titulo": "Doctor Who Theme",
       "anio": 1963,
       "pelicula": "Doctor Who",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "75V4ClJZME4"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -69039,7 +69039,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "75V4ClJZME4"
     },
     {
       "id": "series-y-tv-066",
@@ -69057,7 +69057,7 @@
         "spotify": "7dvtNWoHd3ioEBmIl0s3In",
         "youtube": null
       },
-      "spotify": "7dvtNWoHd3ioEBmIl0s3In",
+      "spotify": null,
       "duracion_ms": 146533,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -69302,7 +69302,7 @@
         "spotify": "2M6q8SznCTMo9XmppUmSJE",
         "youtube": null
       },
-      "spotify": "2M6q8SznCTMo9XmppUmSJE",
+      "spotify": null,
       "duracion_ms": 320946,
       "verificacion": {
         "fecha": "2026-11-27",
@@ -69449,14 +69449,14 @@
       "titulo": "Buffy the Vampire Slayer Theme",
       "anio": 1997,
       "pelicula": "Buffy, la cazavampiros / Buffy the Vampire Slayer",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "xYS-7mqpc7w"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -69474,7 +69474,7 @@
         },
         "anio_mb": 1999
       },
-      "youtube": null
+      "youtube": "xYS-7mqpc7w"
     },
     {
       "id": "series-y-tv-077",
@@ -70600,14 +70600,14 @@
       "titulo": "Parks and Recreation Theme",
       "anio": 2009,
       "pelicula": "Parks and Recreation",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "D6Cvt3OGoZE"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -70619,7 +70619,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "D6Cvt3OGoZE"
     },
     {
       "id": "series-y-tv-106",
@@ -70628,14 +70628,14 @@
       "titulo": "Brooklyn Nine-Nine Theme",
       "anio": 2013,
       "pelicula": "Brooklyn Nine-Nine",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "ourfSzoC7pA"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -70647,7 +70647,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "ourfSzoC7pA"
     },
     {
       "id": "series-y-tv-107",
@@ -73051,14 +73051,14 @@
       "titulo": "Grand Theft Auto San Andreas Theme",
       "anio": 2004,
       "pelicula": "GTA San Andreas",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
         "spotify": null,
-        "youtube": null
+        "youtube": "7qfbi3HACV8"
       },
       "spotify": null,
       "duracion_ms": null,
@@ -73070,7 +73070,7 @@
           "no_musicbrainz"
         ]
       },
-      "youtube": null
+      "youtube": "7qfbi3HACV8"
     },
     {
       "id": "videojuegos-020",
@@ -73943,16 +73943,16 @@
       "titulo": "Pigstep",
       "anio": 2020,
       "pelicula": "Minecraft",
-      "fuera": true,
+      "fuera": false,
       "opciones": {
-        "fuera": true,
+        "fuera": false,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,
-        "spotify": "6tHebaRiIFTFraLOB3CgJB",
-        "youtube": null
+        "spotify": null,
+        "youtube": "BTthtlT80Rc"
       },
-      "spotify": "6tHebaRiIFTFraLOB3CgJB",
+      "spotify": null,
       "duracion_ms": 361818,
       "verificacion": {
         "fecha": "2026-11-28",
@@ -73976,7 +73976,7 @@
         },
         "anio_mb": 2020
       },
-      "youtube": null
+      "youtube": "BTthtlT80Rc"
     },
     {
       "id": "videojuegos-042",

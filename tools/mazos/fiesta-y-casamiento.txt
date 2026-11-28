@@ -10,7 +10,7 @@ The Foundations | Build Me Up Buttercup | 1968 | ok-año, ok-versión, spotify:6
 Boney M. | Daddy Cool | 1976 | spotify:3WMbD1OyfKuwWDWMNbPQ4g
 Raffaella Carrà | Hay que venir al sur | 1979 | ok-año, ok-versión, spotify:1bOYplyvxonBBXcwOdEc4z
 Boney M. | Rasputin | 1978 | spotify:5jkFvD4UJrmdoezzT1FRoP
-Village People | Y.M.C.A. | 1978 | fuera, spotify:2MtwLMtwLU17payh5C4fYG
+Village People | Y.M.C.A. | 1978 | youtube:CS9OO0S5w2k
 Queen | Don't Stop Me Now | 1978 | spotify:1NHWG8zxSEypSRF3UufrnO
 Earth, Wind & Fire | September | 1978 | spotify:3kXoKlD84c6OmIcOLfrfEs
 Earth, Wind & Fire | Boogie Wonderland | 1979 | ok-versión, spotify:6ztstiyZL6FXzh4aG46ZPD
@@ -49,7 +49,7 @@ Tom Jones | Sex Bomb | 1999 | fuera, spotify:0lIEIoU1coWF1ZrZ7jikV1
 Gigi D'Agostino | L'amour toujours | 1999 | spotify:1QJFW9TapmQA41A1gp9nNe
 La Mosca Tsé-Tsé | Para no verte más | 1999 | spotify:4CLtt0YbZDvFAoFPepuklh
 Gladys la Bomba Tucumana | La pollera amarilla | 1992 | spotify:03G43mO3a34IGIsyDd4sj5
-King Africa | El Humahuaqueño | 1999 | fuera
+King Africa | El Humahuaqueño | 1999 | youtube:yRnTMUWoZIU
 Daft Punk | One More Time | 2000 | spotify:5F0fiSkDxZL5V3SlnTNhKh
 Paulina Rubio | Y yo sigo aquí | 2000 | ok-versión, spotify:6wHLwXw6abCjFSv0HRJ16m
 Shaggy | It Wasn't Me | 2000 | spotify:3WkibOpDF7cQ5xntM1epyf

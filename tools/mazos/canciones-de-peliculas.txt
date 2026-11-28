@@ -19,7 +19,7 @@ Steppenwolf | Born to Be Wild | 1968 | spotify:2VPGmrcBw5X4yAu3B8UZNE, ok-versi�
 B.J. Thomas | Raindrops Keep Fallin' on My Head | 1969 | spotify:0oMTxTIHAt3hstaoObsmFs, ok-versión | Butch Cassidy / Butch Cassidy and the Sundance Kid
 Isaac Hayes | Theme from Shaft | 1971 | spotify:4GPzDnkvhLdNLsI8xYkcLO, ok-versión | Shaft
 Stealers Wheel | Stuck in the Middle with You | 1972 | spotify:3Vby4nGmtbDo7HDJamOWkT | Perros de la calle / Reservoir Dogs
-Paul McCartney & Wings | Live and Let Die | 1973 | spotify:5F1KPBA60tNgtIEzl4vwHI, fuera | 007: Vivir y dejar morir / Live and Let Die
+Paul McCartney & Wings | Live and Let Die | 1973 | youtube:mh-TC7w8vrU | 007: Vivir y dejar morir / Live and Let Die
 Blue Swede | Hooked on a Feeling | 1973 | spotify:4PLDCPnxz4duALtJwdlqE9 | Guardianes de la galaxia / Guardians of the Galaxy
 Redbone | Come and Get Your Love | 1973 | spotify:23hrvdvkIi1X1voQG2bJH9 | Guardianes de la galaxia / Guardians of the Galaxy
 ABBA | Mamma Mia | 1975 | spotify:2TxCwUlqaOH3TIyJqGgR91 | Mamma Mia!
@@ -28,7 +28,7 @@ Bee Gees | How Deep Is Your Love | 1977 | spotify:2tAaAsvb9tqyMKBC2sbQid, ok-ver
 Iggy Pop | Lust for Life | 1977 | spotify:21YxK0klhpfLW8budkJaMF | Trainspotting
 John Travolta | You're the One That I Want | 1978 | spotify:1OBAPPxgujYUVYerorsg90, ok-versión | Vaselina / Grease
 John Travolta | Summer Nights | 1978 | spotify:2AVkArcfALVk2X8sfPRzya, ok-versión | Vaselina / Grease
-Olivia Newton-John | Hopelessly Devoted to You | 1978 | spotify:62PQbEvmoliAsIfJpFKX6F, fuera | Vaselina / Grease
+Olivia Newton-John | Hopelessly Devoted to You | 1978 | youtube:3pl7-RapmhY | Vaselina / Grease
 Bob Seger | Old Time Rock & Roll | 1978 | spotify:5EOoMWIB9iK4ZpcSex9Ec7 | Negocios riesgosos / Risky Business
 Irene Cara | Fame | 1980 | spotify:0ryKcLwHBonJgSVvE0IblU, ok-versión | Fama / Fame
 Queen | Flash | 1980 | spotify:4kxDvEIjqrOCEDtaSXJXHP, fuera | Flash Gordon
@@ -36,7 +36,7 @@ Survivor | Eye of the Tiger | 1982 | spotify:2HHtWyy5CgaQbC7XSoOb0e | Rocky III
 Irene Cara | Flashdance... What a Feeling | 1983 | spotify:39ZgyFCf8pVphJfuV5xkiW, ok-año, ok-versión | Flashdance
 Michael Sembello | Maniac | 1983 | spotify:0QKfiqpEU4h9ycPSzIFwYe, ok-versión | Flashdance
 Kenny Loggins | Footloose | 1984 | spotify:6W2VbtvMrDXm5vYeB7amkO, ok-versión | Footloose
-Bonnie Tyler | Holding Out for a Hero | 1984 | spotify:4ojl5o30oQFdavVkpYYgYk, fuera | Footloose
+Bonnie Tyler | Holding Out for a Hero | 1984 | youtube:Hq5mVt-iozQ | Footloose
 Ray Parker Jr. | Ghostbusters | 1984 | spotify:2Sm4UVxZvNe3k2yxrPPeJO, fuera | Los cazafantasmas / Ghostbusters
 Prince | When Doves Cry | 1984 | spotify:6sby78fghipoXHQLeeZFFH | Purple Rain
 Joe Esposito | You're the Best | 1984 | fuera | Karate Kid / The Karate Kid
@@ -49,7 +49,7 @@ Cyndi Lauper | The Goonies 'R' Good Enough | 1985 | spotify:1hY60LJWE6B9gHV1Oi9k
 Lionel Richie | Say You, Say Me | 1985 | spotify:17CPezzLWzvGfpZW6X8XT0 | Noches blancas / White Nights
 Yello | Oh Yeah | 1985 | spotify:6K7JSTOrKQi2zMbEXRdJyC, fuera | Todo en un día / Ferris Bueller's Day Off
 James Brown | Living in America | 1985 | spotify:0T1OrvV6bOQVL2vSQiDn6W, ok-versión | Rocky IV
-Kenny Loggins | Danger Zone | 1986 | spotify:50J6XwEbkYxNb5e4k6R9s1, fuera | Top Gun
+Kenny Loggins | Danger Zone | 1986 | youtube:CRGbe95EQyI | Top Gun
 Berlin | Take My Breath Away | 1986 | spotify:1hZJcuz9iMoz6tLkFlIaUy, ok-versión | Top Gun
 Queen | Who Wants to Live Forever | 1986 | spotify:3kLZptMCccE21dytQ8bvcv, ok-versión | Highlander
 Peter Cetera | Glory of Love | 1986 | spotify:1eyq8cjUQ2daFthW2PC2GM | Karate Kid 2 / The Karate Kid Part II
@@ -82,7 +82,7 @@ Phil Collins | You'll Be in My Heart | 1999 | spotify:0DidTYZASn99B0whVcUumP, fu
 Ronan Keating | When You Say Nothing at All | 1999 | spotify:4Yt8zTDHrKpzpwcxB6pDp7 | Un lugar llamado Notting Hill / Notting Hill
 Smash Mouth | All Star | 1999 | spotify:3cfOd4CMv2snFaKAnMdnvK, ok-año, ok-versión | Shrek
 Limp Bizkit | Take a Look Around | 2000 | spotify:2avKuMN2QXkaG9vvHa2JLt | Misión imposible 2 / Mission: Impossible 2
-Christina Aguilera | Lady Marmalade | 2001 | spotify:6kWk4F4eQtApqOT1c6XJpj, fuera | Moulin Rouge / Moulin Rouge!
+Christina Aguilera | Lady Marmalade | 2001 | youtube:OqhJ5-MpOh4 | Moulin Rouge / Moulin Rouge!
 Smash Mouth | I'm a Believer | 2001 | spotify:0C9jZPUv4SuaXkuEQw6L40 | Shrek
 Rufus Wainwright | Hallelujah | 2001 | spotify:5USZyz6dnBEn1oLsKcAKQy, ok-versión | Shrek
 Chad Kroeger | Hero | 2002 | spotify:779ooI3rBd0CLqCiiJmtVo, ok-versión | El hombre araña / Spider-Man

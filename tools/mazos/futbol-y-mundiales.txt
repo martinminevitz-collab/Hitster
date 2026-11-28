@@ -10,7 +10,7 @@ Gloria Gaynor | I Will Survive | 1978 | spotify:7rIovIsXE6kMn629b7kDig, ok-año
 AC/DC | Thunderstruck | 1990 | spotify:57bgtoPSgt236HzfBOd8kj
 Gianna Nannini | Un'estate italiana | 1990 | ok-año, ok-versión, spotify:7iNCutCNzD4zRsDLw6SPKZ
 Pet Shop Boys | Go West | 1993 | spotify:1Tl6ruPji9K2xLNx0SxoIZ
-Daryl Hall | Gloryland | 1994 | fuera
+Daryl Hall | Gloryland | 1994 | youtube:Bp5ejoQhjtU
 Mano Negra | Santa Maradona | 1994 | ok-versión, spotify:3CIrrUbjQjEx3oDT3Evesb
 Los Fabulosos Cadillacs | Matador | 1993 | ok-versión, spotify:3EsjrObXPhXA79Cr4QixY8
 Baddiel, Skinner & The Lightning Seeds | Three Lions | 1996 | spotify:78wQVHL1HPk6o6RPnxO4xS, ok-año, ok-versión
@@ -22,7 +22,7 @@ Los Piojos | Maradó | 1996 | spotify:4kKI4Tpn6v1qUWP7tOPKcP
 Los Piojos | Tan solo | 1992 | ok-año, spotify:6Soxxi73U6SO4rOGJwYYxI
 Rodrigo | La mano de Dios | 2000 | spotify:6bQkinbnTaWeLtMObzIxf0, ok-versión
 Bersuit Vergarabat | Se viene | 1998 | spotify:3sDmwlRdEdsb1BLDChJSJV
-Kernkraft 400 | Zombie Nation | 1999 | fuera
+Kernkraft 400 | Zombie Nation | 1999 | youtube:48apI4bpnSo
 Anastacia | Boom | 2002 | spotify:6UhIbqY2luV12f5FdSHpiU
 Vangelis | Anthem | 2002 | ok-versión, spotify:3bZXJyYVTKXhkaE8jRpqSM
 The White Stripes | Seven Nation Army | 2003 | spotify:3dPQuX8Gs42Y7b454ybpMR
