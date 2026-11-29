@@ -98,7 +98,12 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 /* Lentos: rosa y bordó, con un corazón suave al medio */
 [data-th="lentos-y-baladas"]{--back:#6D1A36;--back-line:#FFC2D4;--accent:#D6336C;--motif:radial-gradient(circle at 25% 30%,rgba(255,143,177,.6) 0 25%,transparent 25.5%) 50% 38%/44% 32% no-repeat,radial-gradient(circle at 75% 30%,rgba(255,143,177,.6) 0 25%,transparent 25.5%) 50% 38%/44% 32% no-repeat,conic-gradient(from -45deg at 50% 100%,rgba(255,143,177,.6) 0 90deg,transparent 90deg) 50% 60%/44% 22% no-repeat,radial-gradient(circle at 20% 18%,rgba(255,255,255,.35) 0 1.5px,transparent 2px),radial-gradient(circle at 80% 80%,rgba(255,255,255,.3) 0 1.5px,transparent 2px),linear-gradient(160deg,#9D2449,#4A0E24)}
 /* Rock pesado y metal: negro con llamas desde abajo y cadenas cruzadas */
+[data-th="himnos-del-orgullo"]{--back:#2A1240;--back-line:#FFFFFF;--accent:#FFD23F;--motif:linear-gradient(180deg,rgba(228,3,3,.85) 0 16.6%,rgba(255,140,0,.85) 16.6% 33.3%,rgba(255,237,0,.85) 33.3% 50%,rgba(0,128,38,.85) 50% 66.6%,rgba(0,77,255,.85) 66.6% 83.3%,rgba(117,7,135,.85) 83.3% 100%)}
 [data-th="rock-pesado-y-metal"]{--back:#0B0B0B;--back-line:#B8B8B8;--accent:#E85D04;--motif:radial-gradient(ellipse at 20% 110%,rgba(232,93,4,.9) 0 18%,transparent 40%),radial-gradient(ellipse at 50% 115%,rgba(255,186,8,.85) 0 16%,transparent 42%),radial-gradient(ellipse at 80% 110%,rgba(220,47,2,.9) 0 18%,transparent 40%),repeating-linear-gradient(45deg,rgba(184,184,184,.10) 0 2px,transparent 2px 10px),repeating-linear-gradient(-45deg,rgba(184,184,184,.10) 0 2px,transparent 2px 10px),linear-gradient(180deg,#1A1A1A,#050505)}
+/* frases: Maradona con la celeste y blanca y el 10; el resto (y el mix), un globo de diálogo */
+[data-th="frases-maradona"]{--back:#1D4F8C;--back-line:#FFFFFF;--accent:#6CACE4;--motif:radial-gradient(circle at 50% 50%,rgba(255,255,255,.0) 0 26%,transparent 26%),repeating-linear-gradient(90deg,#6CACE4 0 14%,#FFFFFF 14% 28%)}
+[data-th="frases-maradona"] .nm,[data-th="frases-maradona"] .q{color:#1D4F8C;text-shadow:0 0 6px #fff,0 0 2px #fff}
+[data-th^="frases-"]:not([data-th="frases-maradona"]){--back:#7A1F2B;--back-line:#F4D58D;--accent:#C0504D;--motif:radial-gradient(ellipse at 50% 46%,rgba(244,213,141,.28) 0 34%,transparent 35%),conic-gradient(from 200deg at 38% 70%,rgba(244,213,141,.28) 0 25deg,transparent 25deg),repeating-linear-gradient(45deg,rgba(255,255,255,.06) 0 4px,transparent 4px 10px),linear-gradient(160deg,#9B2C3A,#5A1520)}
 [data-th="todos"]{--back:#2B1D10;--back-line:#E2B27A;--motif:repeating-linear-gradient(45deg,rgba(226,178,122,.16) 0 6px,transparent 6px 12px)}
 .front[data-th]{box-shadow:inset 0 calc(var(--w)*-.045) 0 var(--accent)}
 .front[data-th] .txt{background:color-mix(in srgb,var(--accent) 16%,var(--cream))}
@@ -208,6 +213,10 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .page{max-width:760px;margin:0 auto;padding-block:16px 40px;display:grid;gap:20px}
 .panel{background:var(--paper);border-radius:18px;padding:18px;display:grid;gap:14px;box-shadow:0 6px 18px var(--shadow)}
 .hero{display:grid;gap:10px}
+.juegos{display:flex;gap:8px;flex-wrap:wrap}
+.juegos .btn{font-size:16px;padding:10px 18px}
+.frase{font-family:var(--f-display);font-weight:700;font-size:17px;line-height:1.25;text-wrap:balance}
+.vid{aspect-ratio:16/9;background:#000;border-radius:10px;justify-self:center;display:grid;place-items:center;color:#fff;font-size:13px}
 .hero h1{font-size:clamp(38px,6.5vw,64px);font-weight:800;letter-spacing:-.01em}
 .hero h1 span{color:var(--red)}
 .hero p{margin:0;color:var(--ink-soft);max-width:58ch}
@@ -266,12 +275,19 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="ranking.js"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
-const TODOS="todos",MAZO_KEY="hitster-mazo";
-let LIB={mazos:[],temas:[]},MAZOS=[],MAZO="rock-nacional",MAZO_NOMBRE="",SONGS=[];
+/* Dos juegos: Música (songs.json) y Frases (frases.json, la arma tools/frases.mjs). Los mazos de frases empiezan con "frases-". */
+const TODOS="todos",TODOS_F="frases-todos",MAZO_KEY="hitster-mazo",JUEGO_KEY="hitster-juego";
+const LIBS={musica:{mazos:[],temas:[]},frases:{mazos:[],temas:[]}};
+let JUEGO="musica",MAZOS=[],MAZO="rock-nacional",MAZO_NOMBRE="",SONGS=[];
 // mezcla a elección: "mix:rock-nacional+cumbia-y-cuarteto"
 const esMix=id=>String(id).startsWith("mix:");
 const mixIds=id=>esMix(id)?id.slice(4).split("+"):[id];
 const mixId=ids=>ids.length>1?"mix:"+ids.slice().sort().join("+"):ids[0];
+const esFrases=id=>String(mixIds(id)[0]).startsWith("frases-");
+const esTodos=id=>id===TODOS||id===TODOS_F;
+const juegoDe=id=>esFrases(id)?"frases":"musica";
+const libDe=id=>LIBS[juegoDe(id)];
+const FR=()=>JUEGO==="frases";
 const nrm=x=>String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están en el artista de la carta
   const sp=t.verificacion&&t.verificacion.spotify;if(t.youtube||!sp||!sp.artistas||/feat|\bft\./i.test(t.titulo))return "";
@@ -281,23 +297,36 @@ function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están
 }
 function buildDeck(id){
   const en=esMix(id)?new Set(mixIds(id)):null;
-  const deck=LIB.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
+  if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
+    .map((t,i)=>({id:i,key:t.id,fr:true,t:t.frase,a:t.quien,y:t.anio,yt:t.youtube,desde:t.desde||0,corta:t.corta,hasta:t.hasta,sk:"f:"+t.id,mz:t.mazo,ctx:t.contexto,tr:t.traduccion,q2:t.pregunta||"quién lo dijo"}));
+  const deck=LIBS.musica.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos
   return deck.filter(t=>{const k=t.spotify||"yt:"+t.youtube;if(vistos.has(k))return false;vistos.add(k);return true})
     .map((t,i)=>({id:i,key:t.id,t:t.titulo+feats(t),a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo,og:t.pelicula||null})); // en el mix no hay ficha extra por la película
 }
+const mazosDe=j=>(LIBS[j].mazos||[]).filter(m=>!m.oculto).map(m=>({...m,n:buildDeck(m.id).length})).filter(m=>m.n>0); // los ocultos solo entran en el mix
+const todosDe=()=>FR()?TODOS_F:TODOS;
 function useMazo(id){
-  if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):TODOS}
-  if(id!==TODOS&&!esMix(id)&&!MAZOS.some(m=>m.id===id))id=(MAZOS[0]||{}).id||id;
+  JUEGO=juegoDe(id);MAZOS=mazosDe(JUEGO);
+  if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):todosDe()}
+  if(!esTodos(id)&&!esMix(id)&&!MAZOS.some(m=>m.id===id))id=(MAZOS[0]||{}).id||id;
   MAZO=id;SONGS=buildDeck(id);
-  MAZO_NOMBRE=id===TODOS?"Todos los mazos":esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
+  MAZO_NOMBRE=esTodos(id)?(FR()?"Mix de frases":"Todos los mazos"):esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
+  try{localStorage.setItem(JUEGO_KEY,JUEGO);localStorage.setItem(MAZO_KEY+(FR()?"-frases":""),MAZO)}catch(e){}
+}
+/* cambia entre Música y Frases: cada uno recuerda su último mazo */
+function setJuego(j){
+  let pref=null;try{pref=localStorage.getItem(MAZO_KEY+(j==="frases"?"-frases":""))}catch(e){}
+  if(!pref||juegoDe(pref)!==j)pref=j==="frases"?((mazosDe("frases")[0]||{}).id||TODOS_F):"rock-nacional";
+  useMazo(pref);ui.mezclar=esMix(MAZO);setup.tokens=Math.min(setup.tokens,maxTok());
 }
 async function loadSongs(){
-  try{LIB=await (await fetch("songs.json",{cache:"no-cache"})).json()}catch(e){LIB={mazos:[],temas:[]};console.error(e)}
-  MAZOS=(LIB.mazos||[]).filter(m=>!m.oculto).map(m=>({...m,n:buildDeck(m.id).length})).filter(m=>m.n>0); // los ocultos solo entran en el mix
-  let pref=null;try{pref=localStorage.getItem(MAZO_KEY)}catch(e){}
-  useMazo(pref||MAZO);
-  if(esMix(MAZO))ui.mezclar=true;
+  const leer=async f=>{try{return await (await fetch(f,{cache:"no-cache"})).json()}catch(e){console.error(e);return null}};
+  const [m,f]=await Promise.all([leer("songs.json"),leer("frases.json")]);
+  LIBS.musica=m||{mazos:[],temas:[]};
+  LIBS.frases=f?{mazos:f.mazos||[],temas:f.frases||[]}:{mazos:[],temas:[]};
+  let j="musica";try{j=localStorage.getItem(JUEGO_KEY)==="frases"?"frases":"musica"}catch(e){}
+  setJuego(j);
 }
 
 const PCOLORS=["#B8362E","#2A5DA8","#2E7D4F","#D9A21E","#7A4FA6","#D46F2A","#1F8A8A","#C2507E"];
@@ -306,7 +335,10 @@ const KEY="hitster-rocknac-v4";
 const TOPE_FICHAS={"canciones-de-peliculas":8,"series-y-tv":8,"dibujitos-e-infantiles":8,"videojuegos":8,"publicidades-y-jingles":8};
 // mazos con ficha extra por decir de dónde es el tema (5ª columna de la lista)
 const ORIGEN=mz=>({"series-y-tv":{de:"De la serie",q:"la serie"},"dibujitos-e-infantiles":{de:"De",q:"de qué dibujito o película es"},"videojuegos":{de:"Del juego",q:"el videojuego"},"publicidades-y-jingles":{de:"De la publicidad de",q:"la marca de la publicidad"}})[mz]||{de:"De la película",q:"la película"};
-const maxTok=()=>TOPE_FICHAS[state&&state.phase!=="win"&&state.mazo||MAZO]||5;
+const mazoActual=()=>state&&state.phase!=="win"&&state.mazo||MAZO;
+// en Frases hay dos fichas por carta (completar la frase y quién/dónde): tope 8 y canjear cuesta 5
+const maxTok=()=>esFrases(mazoActual())?8:TOPE_FICHAS[mazoActual()]||5;
+const costoCanje=()=>esFrases(mazoActual())?5:3;
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 /* asientos por borde [abajo, izquierda, arriba, derecha] según cantidad de jugadores */
 const SEATS={2:[1,0,1,0],3:[1,1,0,1],4:[1,1,1,1],5:[2,1,1,1],6:[2,1,2,1],7:[2,2,2,1],8:[2,2,2,2]};
@@ -359,7 +391,7 @@ function newGame(){
   const names=setup.names.map(n=>n.trim()).filter(Boolean);
   if(names.length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");return}
   if(!SONGS.length){toast("No se pudieron cargar los temas. Revisá la conexión y recargá.");return}
-  state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
+  state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:FR()?null:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
   state.equipos=EQ();
@@ -369,7 +401,7 @@ function newGame(){
 }
 function startTurn(){
   Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null});
-  ui.flipDone=false;ui.audio={st:"loading"};
+  ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
   if(state.card===null){state.phase="win";state.winner=null;stopMusic()}
   render();playCurrent();
 }
@@ -379,6 +411,13 @@ function playCurrent(){
   if(!state||state.phase!=="turn"||state.card===null)return;
   const seq=++playSeq,id=state.card;
   const s=song(id),yt=s.yt&&!s.spotify; // sin Spotify: suena por YouTube en la tablet
+  if(s.fr){ // frase: suena hasta justo antes del final y se corta sola
+    ui.audio={st:"loading"};updateAudio();
+    YouTube.clip(s.yt,s.desde,s.corta,()=>{if(seq===playSeq){ui.audio={st:"cortada"};updateAudio()}})
+      .then(r=>{if(seq===playSeq&&ui.audio.st==="loading"){ui.audio={st:"playing",pos:0,dur:r.dur,t0:Date.now()};updateAudio()}})
+      .catch(e=>{if(seq===playSeq){ui.audio={st:"error",msg:e.message};updateAudio()}});
+    return;
+  }
   if(!yt&&!state.device){ui.audio={st:"error",msg:"No hay un dispositivo elegido para la música."};updateAudio();return}
   ui.audio={st:"loading"};updateAudio();
   YouTube.pause();
@@ -401,12 +440,25 @@ function seekBy(d){
 function tickAudio(){
   const a=ui.audio;if(a.st!=="playing")return;
   const p=nowPos(a),b=document.querySelector("#audio .pbar i"),t=document.querySelector("#audio .ptime");
-  if(b&&a.dur)b.style.width=(100*p/a.dur).toFixed(1)+"%";
+  if(b&&a.dur)b.style.width=(100*Math.min(1,p/a.dur)).toFixed(1)+"%";
   if(t)t.textContent=mmss(p)+(a.dur?" / "+mmss(a.dur):"");
 }
 setInterval(tickAudio,500);
+/* al dar vuelta una frase: el pedazo entero, con imagen */
+function playReveal(){
+  const s=state&&state.card!==null&&song(state.card);if(!s||!s.fr)return;
+  const seq=++playSeq;ui.vid="loading";
+  YouTube.clip(s.yt,s.desde,s.hasta,()=>{if(seq===playSeq)ui.vid="fin"}).then(()=>{if(seq===playSeq)ui.vid="playing"}).catch(()=>{if(seq===playSeq){ui.vid="error";if(state&&state.phase==="reveal")render()}});
+}
 function audioHTML(){
   const a=ui.audio;
+  if(state&&state.card!==null&&song(state.card).fr){
+    if(a.st==="playing"){const p=nowPos(a);return `<span class="playing"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Escuchen la frase</span>
+      <div class="player"><div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*Math.min(1,p/a.dur)).toFixed(1):0}%"></i></span></div><button class="btn small" data-act="replay">De nuevo</button></div>`}
+    if(a.st==="cortada")return `<span class="playing">¿Cómo sigue?</span><div><button class="btn small" data-act="replay">Escuchar de nuevo</button></div>`;
+    if(a.st==="error")return `<span style="font-size:13px;color:var(--bad);font-weight:600">${esc(a.msg)}</span><div><button class="btn small" data-act="replay">Reintentar</button></div>`;
+    return `<span class="playing">Poniendo la frase…</span>`;
+  }
   if(a.st==="playing"){const p=nowPos(a);return `<span class="playing"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Sonando</span>
     <div class="player"><button class="btn small" data-act="seek" data-d="-10000" aria-label="Atrasar 10 segundos">−10s</button>
       <div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*p/a.dur).toFixed(1):0}%"></i></span><span class="ptime mono">${mmss(p)}${a.dur?" / "+mmss(a.dur):""}</span></div>
@@ -445,7 +497,7 @@ function reveal(){
     if(w){insertSorted(P(w.pid).timeline,state.card);st(P(w.pid)).robos++;r={type:"challenger",pid:w.pid}}
     else{state.discard.push(state.card);r={type:"none"}}
   }
-  state.result=r;state.phase="reveal";ui.flipDone=false;ui.stealDone=r.type!=="challenger";render();
+  state.result=r;state.phase="reveal";ui.flipDone=false;ui.stealDone=r.type!=="challenger";render();playReveal();
 }
 function nextTurn(){
   const a=cur();
@@ -482,10 +534,10 @@ function skip(){
   toast(`${a.name} gastó 1 ficha y salteó el tema`);render();playCurrent();
 }
 function buy(){
-  const a=cur();if(a.tokens<3||state.placement!==null)return;
+  const a=cur(),k=costoCanje();if(a.tokens<k||state.placement!==null)return;
   const c=draw();if(c===null){toast("No quedan cartas en el mazo");return}
-  a.tokens-=3;insertSorted(a.timeline,c);
-  toast(`${a.name} canjeó 3 fichas: suma “${song(c).t}” (${song(c).y})`);
+  a.tokens-=k;insertSorted(a.timeline,c);
+  toast(`${a.name} canjeó ${k} fichas: suma “${song(c).t}” (${song(c).y})`);
   render();
 }
 
@@ -532,9 +584,9 @@ function layoutPantalla(tw,th,n){
 
 /* ---------- piezas ---------- */
 function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s.y)}"><span class="band"><span class="yr">${s.y}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
-const TH_LABEL={"rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal",todos:"Hitster"};
+const TH_LABEL={"rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-cine":"Cine"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
-const deckTh=()=>MAZO===TODOS||esMix(MAZO)?"todos":MAZO;
+const deckTh=()=>esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":"todos"):MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
 const deckFace=(th,nombre)=>{const larga=Math.max(...String(nombre).split(/\s+/).map(w=>w.length));return `<div class="face backf" data-th="${esc(th)}"><span class="nm" style="font-size:calc(var(--w)*${larga>10?.118:larga>8?.135:.15})">${esc(nombre)}</span></div>`};
 const backOf=th=>`<div class="face backf" data-th="${esc(th)}"><span class="lb">${esc(TH_LABEL[th]||"Hitster")}</span><span class="q">?</span></div>`;
@@ -624,6 +676,23 @@ function stageInner(cw){
     else if(r.type==="challenger"){head=`Le erró. ${esc(P(r.pid).name)} ganó el Hitster y se la lleva.`;cls="ko"}
     else{head=`Le erró${state.challenges.length?" y el Hitster tampoco pegó":""}. Carta afuera.`;cls="ko"}
     const sg=siguiente(),nxt=sg.fin?null:state.players[sg.idx];
+    const siNo=(k,q)=>`<span class="soft" style="font-size:13px">${q}</span><div class="tools"><button class="btn small ${state[k]===true?"sel":""}" data-act="${k==="guess"?"guess":"guessm"}" data-v="1" ${sinLugar(state[k])?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state[k]===false?"sel":""}" data-act="${k==="guess"?"guess":"guessm"}" data-v="0">No</button></div>`;
+    if(s.fr){ // frase: la frase entera, quién, cuándo, y el video
+      const vw=Math.round(clamp(Math.min(geo.stage.w*.86,(geo.stage.h-250)*16/9),150,440));
+      return `<div class="note" style="--pc:${a.color}">
+          <div class="result ${cls}">${head}</div>
+          <div class="frase">“${esc(s.t)}”</div>
+          ${s.tr?`<div class="soft" style="font-size:13px;font-style:italic">${esc(s.tr)}</div>`:""}
+          <div><b>${esc(s.a)}</b> · <span class="mono">${s.y}</span>${s.ctx?` <span class="soft" style="font-size:14px">· ${esc(s.ctx)}</span>`:""}</div>
+          <div class="vid" id="vid" style="width:${vw}px">${ui.vid==="error"?`<span>No se pudo mostrar el video</span>`:""}</div>
+          <div><button class="btn small" data-act="vidagain">Ver de nuevo</button></div>
+        </div>
+        <div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
+          ${siNo("guess",`¿${esc(a.name)} completó la frase?`)}
+          ${siNo("guessMovie",`¿Y dijo ${esc(s.q2)}?`)}
+        </div>
+        <button class="btn dark" data-act="next">${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
+    }
     return `<div class="note" style="--pc:${a.color}">
         <div class="result ${cls}">${head}</div>
         <div><b>${esc(s.t)}</b> · ${esc(s.a)} · <span class="mono">${s.y}</span></div>
@@ -639,7 +708,7 @@ function stageInner(cw){
   const eligible=state.players.filter(p=>p.id!==a.id&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
   let msg;
   if(choosing){const c=P(state.pending);msg=`<b style="color:${c.color}">${esc(c.name)}</b> cantó Hitster: que toque dónde lo pondría.`}
-  else if(!placed)msg=`Escuchen el tema y ubíquenlo en la línea.`;
+  else if(!placed)msg=FR()?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
   else msg=state.challenges.length?`¿Alguien más canta Hitster? Si no, denla vuelta.`:`¿Todos de acuerdo? Si no, ¡Hitster!`;
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown("wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
     <div class="note" style="--pc:${a.color}">
@@ -652,7 +721,7 @@ function stageInner(cw){
     <div class="hud">
       ${!placed?`<button class="btn small" data-act="skip" ${a.tokens<1?"disabled":""}>Saltear <span class="cost">−1</span></button>`:""}
       <button class="hitster" data-act="hitster" ${!placed||choosing||!eligible.length?"disabled":""} aria-label="Cantar Hitster">Hitster</button>
-      ${!placed?`<button class="btn small" data-act="buy" ${a.tokens<3?"disabled":""}>Canjear <span class="cost">−3</span></button>`:`<button class="btn dark small" data-act="reveal" ${choosing?"disabled":""}>Darla vuelta</button>`}
+      ${!placed?`<button class="btn small" data-act="buy" ${a.tokens<costoCanje()?"disabled":""}>Canjear <span class="cost">−${costoCanje()}</span></button>`:`<button class="btn dark small" data-act="reveal" ${choosing?"disabled":""}>Darla vuelta</button>`}
     </div>`;
 }
 
@@ -670,10 +739,11 @@ function viewSetup(){
   return `<div class="page">
   <div class="panel hero">
     <div class="fan">${SONGS.length?[0,1,2,3,4,5].map(k=>cardUp(SONGS.slice().sort((a,b)=>a.y-b.y)[Math.floor(k*(SONGS.length-1)/5)].id)).join(""):""}</div>
-    <h1>Hitster</h1>
-    <p>La tablet va en el medio de la mesa y hace de DJ. Cada uno tiene su línea del tiempo de su lado, mirando hacia él, y la carta del centro gira hacia el que le toca. ${SONGS.length?`${MAZO===TODOS?"Todos los mazos mezclados":esMix(MAZO)?"Mezcla de "+esc(MAZO_NOMBRE):"Mazo "+esc(MAZO_NOMBRE)}: ${SONGS.length} temas, de ${Math.min(...SONGS.map(s=>s.y))} a ${Math.max(...SONGS.map(s=>s.y))}.`:"Cargando temas…"}</p>
+    <div class="juegos" role="radiogroup" aria-label="Qué jugar">${[["musica","🎵 Música"],["frases","💬 Frases"]].map(([v,n])=>`<button class="btn ${JUEGO===v?"sel":""}" role="radio" aria-checked="${JUEGO===v}" data-act="juego" data-v="${v}">${n}</button>`).join("")}</div>
+    <h1>${FR()?"Hitster <span>de frases</span>":"Hitster"}</h1>
+    <p>${FR()?"Suena una frase famosa y se corta justo antes del final. Hay que ubicarla en la línea del tiempo, y para ganar fichas, completarla y decir quién la dijo. Al darla vuelta se ve el video.":"La tablet va en el medio de la mesa y hace de DJ. Cada uno tiene su línea del tiempo de su lado, mirando hacia él, y la carta del centro gira hacia el que le toca."} ${SONGS.length?`${esTodos(MAZO)?(FR()?"Mix de todos los mazos":"Todos los mazos mezclados"):esMix(MAZO)?"Mezcla de "+esc(MAZO_NOMBRE):"Mazo "+esc(MAZO_NOMBRE)}: ${SONGS.length} ${FR()?"frases":"temas"}, de ${Math.min(...SONGS.map(s=>s.y))} a ${Math.max(...SONGS.map(s=>s.y))}.`:FR()?"Todavía no hay frases cargadas.":"Cargando temas…"}</p>
   </div>
-  ${spotifyPanel()}
+  ${FR()?"":spotifyPanel()}
   ${saved?`<div class="panel"><h3>Hay una partida a medias</h3><div class="btnrow"><button class="btn dark" data-act="resume">Seguir partida</button><button class="btn" data-act="discard">Empezar de cero</button></div></div>`:""}
   <div class="panel">
     <div class="btnrow" role="radiogroup" aria-label="Cómo se juega"><button class="btn small ${EQ()?"":"sel"}" role="radio" aria-checked="${!EQ()}" data-act="modo" data-v="individual">Individual</button><button class="btn small ${EQ()?"sel":""}" role="radio" aria-checked="${EQ()}" data-act="modo" data-v="equipos">Por equipos</button></div>
@@ -682,15 +752,25 @@ function viewSetup(){
     <div class="plist">${setup.names.map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}"><span class="dot"></span><input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del ${EQ()?"equipo":"jugador"} ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar ${EQ()?"equipo":"jugador"}">✕</button>`:""}</div>`).join("")}</div>
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
     ${(()=>{const en=new Set(setup.names.map(n=>Ranking.clave(n))),us=Ranking.usuarios().filter(u=>!en.has(Ranking.clave(u)));return !EQ()&&us.length&&setup.names.length<=8?`<div class="opt"><label>Jugadores guardados (tocá para sumar)</label><div class="chips">${us.map(u=>`<button class="uchip" data-act="adduser" data-v="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>`:""})()}
-    ${MAZOS.length?`<div class="opt"><label>Temática</label><div class="btnrow" style="align-items:center"><button class="btn small ${ui.mezclar?"sel":""}" data-act="mezclar" aria-pressed="${!!ui.mezclar}">${ui.mezclar?"✓ Mezclando varias":"Mezclar varias"}</button>${ui.mezclar?`<span class="soft" style="font-size:13px">${esMix(MAZO)?`${mixIds(MAZO).length} temáticas juntas · ${SONGS.length} temas`:"Tocá dos o más temáticas para juntarlas"}</span>`:""}</div><div class="decks" role="${ui.mezclar?"group":"radiogroup"}" aria-label="Temática">${[...MAZOS,...(MAZOS.length>1&&!ui.mezclar?[{id:TODOS,nombre:"Todos mezclados",n:buildDeck(TODOS).length}]:[])].map(m=>{const on=ui.mezclar?mixIds(MAZO).includes(m.id):MAZO===m.id;return `<button class="deckcard ${on?"sel":""}" role="${ui.mezclar?"checkbox":"radio"}" aria-checked="${on}" data-act="mazo" data-v="${esc(m.id)}"><div class="card" style="--w:92px">${deckFace(m.id===TODOS?"todos":m.id,m.nombre)}</div><span class="mono">${m.n} temas</span></button>`}).join("")}</div></div>`:""}
+    ${MAZOS.length?`<div class="opt"><label>Temática</label><div class="btnrow" style="align-items:center"><button class="btn small ${ui.mezclar?"sel":""}" data-act="mezclar" aria-pressed="${!!ui.mezclar}">${ui.mezclar?"✓ Mezclando varias":"Mezclar varias"}</button>${ui.mezclar?`<span class="soft" style="font-size:13px">${esMix(MAZO)?`${mixIds(MAZO).length} temáticas juntas · ${SONGS.length} ${FR()?"frases":"temas"}`:"Tocá dos o más temáticas para juntarlas"}</span>`:""}</div><div class="decks" role="${ui.mezclar?"group":"radiogroup"}" aria-label="Temática">${[...MAZOS,...(MAZOS.length>1&&!ui.mezclar?[{id:todosDe(),nombre:FR()?"Mix":"Todos mezclados",n:buildDeck(todosDe()).length}]:[])].map(m=>{const on=ui.mezclar?mixIds(MAZO).includes(m.id):MAZO===m.id;return `<button class="deckcard ${on?"sel":""}" role="${ui.mezclar?"checkbox":"radio"}" aria-checked="${on}" data-act="mazo" data-v="${esc(m.id)}"><div class="card" style="--w:92px">${deckFace(esTodos(m.id)?(FR()?"frases-todos":"todos"):m.id,m.nombre)}</div><span class="mono">${m.n} ${FR()?"frases":"temas"}</span></button>`}).join("")}</div></div>`:""}
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
-      <div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>
+      ${FR()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
   </div>
-  <div class="panel">
+  ${FR()?`<div class="panel">
+    <h3>Reglas</h3>
+    <ul class="rules">
+      <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
+      <li>En tu turno suena una frase famosa, que se corta justo antes del final. Tocás <b>en qué año va</b> en tu línea. Si acertás, te la quedás.</li>
+      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
+      <li>Si antes de darla vuelta <b>completás la frase</b>, ganás 1 ficha. Si además decís <b>quién la dijo</b>, otra más (en el mazo de Maradona, en vez de quién: <b>dónde o cuándo</b> la dijo). Máximo ${maxTok()}.</li>
+      <li>Con fichas también podés <b>saltear una frase</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
+    </ul>
+    <p class="hint">Las frases suenan por YouTube en esta misma tablet (o en el parlante bluetooth conectado). Durante el turno no se ve nada del video: aparece recién al darla vuelta.</p>
+  </div>`:`<div class="panel">
     <h3>Reglas (las originales)</h3>
     <ul class="rules">
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
@@ -701,7 +781,7 @@ function viewSetup(){
       <li>Con fichas también podés <b>saltear un tema</b> (1) o <b>canjear 3</b> por una carta que entra directo a tu línea.</li>
     </ul>
     <p class="hint">La música suena por Spotify en el dispositivo que elijan antes de arrancar. El tema y el artista no aparecen hasta que se da vuelta la carta.</p>
-  </div>
+  </div>`}
 </div>`;
 }
 
@@ -764,26 +844,29 @@ function registrarFin(){
   Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
     jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id}))});
 }
-const mazoNombre=id=>id===TODOS?"Todos mezclados":esMix(id)?"Mezcla: "+mixIds(id).map(mazoNombre).join(" + "):((LIB.mazos||[]).find(m=>m.id===id)||{}).nombre||id;
+const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":esMix(id)?"Mezcla: "+mixIds(id).map(mazoNombre).join(" + "):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 /* columnas del ranking: todo en porcentaje, así el que juega más no queda arriba por cantidad */
 const RK_COLS=[
   {id:"acierto",n:"Aciertos en su turno",d:"cartas bien ubicadas sobre turnos jugados",v:f=>f.turnos?f.enTurno/f.turnos:null,x:f=>`${f.enTurno}/${f.turnos}`},
   {id:"ganadas",n:"Partidas ganadas",d:"partidas ganadas sobre partidas jugadas",v:f=>f.jugadas?f.ganadas/f.jugadas:null,x:f=>`${f.ganadas}/${f.jugadas}`},
   {id:"robos",n:"Hitster con robo",d:"veces que cantó Hitster y se llevó la carta",v:f=>f.hitsters?f.robosH/f.hitsters:null,x:f=>`${f.robosH}/${f.hitsters}`},
-  {id:"temas",n:"Temas adivinados",d:"turnos en que dijo tema y artista",v:f=>f.turnos?f.temasT/f.turnos:null,x:f=>`${f.temasT}/${f.turnos}`}];
+  {id:"temas",n:"Temas adivinados",nf:"Frases completadas",d:"turnos en que dijo tema y artista",df:"turnos en que completó la frase",v:f=>f.turnos?f.temasT/f.turnos:null,x:f=>`${f.temasT}/${f.turnos}`}];
+const colN=c=>ui.rkJuego==="frases"&&c.nf||c.n,colD=c=>ui.rkJuego==="frases"&&c.df||c.d;
 function viewRanking(){
-  const sel=ui.rk||null,mz=Ranking.mazosJugados(),e=Ranking.estado();
+  const fj=ui.rkJuego==="frases",enJuego=id=>esFrases(id)===fj; // música y frases tienen rankings separados
+  const sel=ui.rk||null,mz=Ranking.mazosJugados().filter(enJuego),e=Ranking.estado();
   const col=RK_COLS.find(c=>c.id===ui.rkSort)||RK_COLS[0];
   // sin datos para esa columna va al fondo; empate: el que más jugó
-  const filas=Ranking.tabla(sel).sort((a,b)=>{const x=col.v(a),y=col.v(b);if(x===null||y===null)return (x===null)-(y===null);return y-x||b.jugadas-a.jugadas||a.nombre.localeCompare(b.nombre,"es")});
+  const filas=Ranking.tabla(sel,enJuego).sort((a,b)=>{const x=col.v(a),y=col.v(b);if(x===null||y===null)return (x===null)-(y===null);return y-x||b.jugadas-a.jugadas||a.nombre.localeCompare(b.nombre,"es")});
   const tabs=[{id:null,n:"General"},...mz.sort((a,b)=>mazoNombre(a).localeCompare(mazoNombre(b),"es")).map(id=>({id,n:mazoNombre(id)}))];
   const cell=(c,f)=>{const v=c.v(f);return v===null?`<span class="soft">–</span>`:`${Math.round(100*v)}% <span class="soft" style="font-size:11px">${c.x(f)}</span>`};
   return `<div class="page"><div class="panel">
     <h3>Ranking</h3>
-    <div class="tabs" role="radiogroup" aria-label="Ordenar por">${RK_COLS.map(c=>`<button class="btn small ${c===col?"sel":""}" role="radio" aria-checked="${c===col}" data-act="rksort" data-v="${c.id}">${c.n}</button>`).join("")}</div>
-    <p class="hint">Ordenado por <b>${col.n.toLowerCase()}</b>: ${col.d}. Todo va en porcentaje, así jugar más no te sube solo. Con pocas partidas los números saltan mucho.</p>
+    <div class="tabs" role="radiogroup" aria-label="Qué juego">${[["musica","🎵 Música"],["frases","💬 Frases"]].map(([v,n])=>`<button class="btn small ${(ui.rkJuego||"musica")===v?"sel":""}" role="radio" aria-checked="${(ui.rkJuego||"musica")===v}" data-act="rkjuego" data-v="${v}">${n}</button>`).join("")}</div>
+    <div class="tabs" role="radiogroup" aria-label="Ordenar por">${RK_COLS.map(c=>`<button class="btn small ${c===col?"sel":""}" role="radio" aria-checked="${c===col}" data-act="rksort" data-v="${c.id}">${colN(c)}</button>`).join("")}</div>
+    <p class="hint">Ordenado por <b>${colN(col).toLowerCase()}</b>: ${colD(col)}. Todo va en porcentaje, así jugar más no te sube solo. Con pocas partidas los números saltan mucho.</p>
     ${tabs.length>2||sel?`<div class="tabs" role="tablist">${tabs.map(t=>`<button class="btn small ${(t.id||null)===sel?"sel":""}" role="tab" aria-selected="${(t.id||null)===sel}" data-act="rktab" data-v="${esc(t.id||"")}">${esc(t.n)}</button>`).join("")}</div>`:""}
-    ${filas.length?`<div class="rk-wrap"><table class="rk"><thead><tr><th></th><th>Jugador</th>${RK_COLS.map(c=>`<th><button data-act="rksort" data-v="${c.id}" style="font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit">${c.n}${c===col?" ▼":""}</button></th>`).join("")}<th>Jugadas</th></tr></thead><tbody>
+    ${filas.length?`<div class="rk-wrap"><table class="rk"><thead><tr><th></th><th>Jugador</th>${RK_COLS.map(c=>`<th><button data-act="rksort" data-v="${c.id}" style="font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit">${colN(c)}${c===col?" ▼":""}</button></th>`).join("")}<th>Jugadas</th></tr></thead><tbody>
       ${filas.map((f,i)=>`<tr class="${i===0?"top":""}"><td class="pos">${i+1}</td><td>${esc(f.nombre)}</td>${RK_COLS.map(c=>`<td class="${c===col?"main":""}">${cell(c,f)}</td>`).join("")}<td>${f.jugadas}</td></tr>`).join("")}
     </tbody></table></div>
     <p class="soft" style="margin:0;font-size:12px">"–" = todavía sin datos. Los aciertos, robos y temas en porcentaje se cuentan desde esta versión; las partidas viejas solo suman a "partidas ganadas".</p>`:`<p class="soft" style="margin:0">Todavía no hay partidas terminadas${sel?" con este mazo":""}. Cuando alguien gane una, aparece acá.</p>`}
@@ -843,11 +926,14 @@ function render(){
     const tag=document.querySelector(".rail.on .tag");if(tag)tag.classList.add("turn-in");
   }
   save();
-  if(!inGame)return;
+  if(!inGame){YouTube.ocultar();return}
   // la carta del centro gira hacia el jugador de turno
   const st=document.getElementById("stage");
   if(st&&stageAngle!==ui.angle){st.getBoundingClientRect();st.style.setProperty("--rot",stageAngle+"deg")}
   ui.angle=stageAngle;
+  // frase dada vuelta: el video se muestra encima de su hueco, girado como la mesa
+  const vid=document.getElementById("vid");
+  if(vid&&ui.vid!=="error")YouTube.mostrar(vid,stageAngle);else YouTube.ocultar();
   // si la línea del que juega no entra entera, se corre para que se vea la carta que se está jugando
   const anc=document.querySelector('[data-anchor="placed"],[data-anchor="reveal"]');
   if(anc){const row=anc.closest(".row");if(row&&row.scrollWidth>row.clientWidth)row.scrollLeft=anc.parentElement.offsetLeft-row.clientWidth/2+anc.offsetWidth/2;if(row&&row.scrollHeight>row.clientHeight)row.scrollTop=anc.parentElement.offsetTop-row.clientHeight/2+anc.offsetHeight/2}
@@ -966,8 +1052,9 @@ document.addEventListener("click",e=>{
   if(act==="closemodal"&&b.classList.contains("modal")&&e.target!==b)return;
   switch(act){
     case "adduser":{const v=b.dataset.v,i=setup.names.findIndex(n=>!n.trim()||/^Jugador \d+$/.test(n.trim()));if(i>=0)setup.names[i]=v;else if(setup.names.length<8)setup.names.push(v);else{toast("Ya hay 8 jugadores");break}render();break}
-    case "ranking":ui.screen="ranking";ui.rk=null;render();Ranking.sincronizar();break;
+    case "ranking":ui.screen="ranking";ui.rk=null;ui.rkJuego=state?juegoDe(state.mazo):JUEGO;render();Ranking.sincronizar();break;
     case "rksort":ui.rkSort=b.dataset.v;render();break;
+    case "rkjuego":ui.rkJuego=b.dataset.v;ui.rk=null;render();break;
     case "rktab":ui.rk=b.dataset.v||null;render();break;
     case "rkback":ui.screen=null;render();break;
     case "add":setup.names.push(`${EQ()?"Equipo":"Jugador"} ${setup.names.length+1}`);render();break;
@@ -975,11 +1062,15 @@ document.addEventListener("click",e=>{
     case "rm":setup.names.splice(+b.dataset.i,1);render();break;
     case "tgt":setup.target=Math.min(20,Math.max(3,setup.target+ +b.dataset.d));render();break;
     case "tok":setup.tokens=Math.min(maxTok(),Math.max(0,setup.tokens+ +b.dataset.d));render();break;
-    case "start":if(setup.names.filter(n=>n.trim()).length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");break}ui.screen="devices";loadDevices();break;
+    case "start":if(setup.names.filter(n=>n.trim()).length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");break}
+      if(FR()){newGame();break} // las frases suenan por YouTube en la tablet: no hace falta Spotify
+      ui.screen="devices";loadDevices();break;
+    case "juego":if(b.dataset.v!==JUEGO){setJuego(b.dataset.v);render()}break;
+    case "vidagain":ui.vid=null;render();playReveal();break;
     case "smode":setup.start=b.dataset.v;render();break;
-    case "mezclar":ui.mezclar=!ui.mezclar;if(ui.mezclar&&MAZO===TODOS)useMazo((MAZOS[0]||{}).id);if(!ui.mezclar&&esMix(MAZO))useMazo(mixIds(MAZO)[0]);try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break;
-    case "mazo":if(ui.mezclar&&b.dataset.v!==TODOS){const sel=new Set(MAZO===TODOS?[]:mixIds(MAZO)),v=b.dataset.v;if(sel.has(v)){if(sel.size===1)break;sel.delete(v)}else sel.add(v);useMazo(mixId([...sel]));setup.tokens=Math.min(setup.tokens,maxTok());try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break}
-      useMazo(b.dataset.v);setup.tokens=Math.min(setup.tokens,maxTok());try{localStorage.setItem(MAZO_KEY,MAZO)}catch(e){}render();break;
+    case "mezclar":ui.mezclar=!ui.mezclar;if(ui.mezclar&&esTodos(MAZO))useMazo((MAZOS[0]||{}).id);if(!ui.mezclar&&esMix(MAZO))useMazo(mixIds(MAZO)[0]);render();break;
+    case "mazo":if(ui.mezclar&&!esTodos(b.dataset.v)){const sel=new Set(esTodos(MAZO)?[]:mixIds(MAZO)),v=b.dataset.v;if(sel.has(v)){if(sel.size===1)break;sel.delete(v)}else sel.add(v);useMazo(mixId([...sel]));setup.tokens=Math.min(setup.tokens,maxTok());render();break}
+      useMazo(b.dataset.v);setup.tokens=Math.min(setup.tokens,maxTok());render();break;
     case "devrefresh":loadDevices();break;
     case "devback":ui.screen=null;render();break;
     case "device":{const v=ui.dev.list.find(x=>x.id===b.dataset.id);if(!v)break;setup.device={id:v.id,name:v.name};Spotify.rememberDevice(v);ui.screen=null;newGame();break}

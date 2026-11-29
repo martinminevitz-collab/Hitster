@@ -83,11 +83,12 @@ const Ranking = (() => {
     return [...vistos.values()].sort((a, b) => a.localeCompare(b, "es"));
   }
 
-  // mazo: null = todas las partidas
-  function tabla(mazo) {
+  // mazo: null = todas las partidas (las que pasen el filtro, si hay: así música y frases van separados)
+  function tabla(mazo, filtro) {
     const filas = new Map();
     for (const p of Object.values(datos().partidas)) {
       if (mazo && p.mazo !== mazo) continue;
+      if (filtro && !filtro(p.mazo || "")) continue;
       for (const j of p.jugadores || []) {
         const k = clave(j.nombre);
         if (porDefecto(j.nombre)) continue; // "Jugador 3" no es nadie: no entra al ranking

@@ -21,6 +21,10 @@
       "nombre": "Fútbol y Mundiales"
     },
     {
+      "id": "himnos-del-orgullo",
+      "nombre": "Himnos del orgullo"
+    },
+    {
       "id": "hip-hop-rap-y-trap",
       "nombre": "Hip hop, rap y trap"
     },
@@ -21765,6 +21769,4376 @@
         "anio_mb": 2014
       },
       "youtube": null
+    },
+    {
+      "id": "himnos-del-orgullo-001",
+      "mazo": "himnos-del-orgullo",
+      "artista": "ABBA",
+      "titulo": "Dancing Queen",
+      "anio": 1976,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0GjEhVFGZW8afUYGChu3Rr",
+      "duracion_ms": 230400,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0GjEhVFGZW8afUYGChu3Rr",
+          "nombre": "Dancing Queen",
+          "artistas": "ABBA",
+          "disco": "Arrival",
+          "tipo": "album",
+          "fecha": "1976",
+          "isrc": "SEAYD7601020"
+        },
+        "musicbrainz": {
+          "fecha": "1976-08-15",
+          "grabacion": "a502f559-f70c-4e0d-a5e5-e0cc319d0bd7",
+          "via": "isrc"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-002",
+      "mazo": "himnos-del-orgullo",
+      "artista": "ABBA",
+      "titulo": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3vkQ5DAB1qQMYO4Mr9zJN6",
+      "duracion_ms": 292613,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3vkQ5DAB1qQMYO4Mr9zJN6",
+          "nombre": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artistas": "ABBA",
+          "disco": "Voulez-Vous",
+          "tipo": "album",
+          "fecha": "1979",
+          "isrc": "SEAYD7901120"
+        },
+        "musicbrainz": {
+          "fecha": "1979-10-12",
+          "grabacion": "e1b7b099-abe6-4b7f-b06e-2c7cba7ffe7f",
+          "via": "isrc"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-003",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Donna Summer",
+      "titulo": "I Feel Love",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1vCBk33l9HaWp5FOnhSGxk",
+      "duracion_ms": 355173,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1vCBk33l9HaWp5FOnhSGxk",
+          "nombre": "I Feel Love",
+          "artistas": "Donna Summer",
+          "disco": "I Remember Yesterday",
+          "tipo": "album",
+          "fecha": "1977-05-13",
+          "isrc": "USPR39402393"
+        },
+        "musicbrainz": {
+          "fecha": "1977",
+          "grabacion": "bc43f3eb-10af-4983-81c7-69fc67ef846a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1977
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-004",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Village People",
+      "titulo": "Macho Man",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3wOJk31hFeYyc7Ex4J9VlQ",
+      "duracion_ms": 320077,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3wOJk31hFeYyc7Ex4J9VlQ",
+          "nombre": "Macho Man",
+          "artistas": "Village People",
+          "disco": "San Francisco Macho Man (Original Album 1978)",
+          "tipo": "album",
+          "fecha": "1978-01-01",
+          "isrc": "FR22F7800010"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "2972f5cb-66a2-42de-9ffe-0f9c9ed9cd77",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-005",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Village People",
+      "titulo": "Y.M.C.A.",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3PR0Y4RokWNXUOxg7qQPi1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3PR0Y4RokWNXUOxg7qQPi1",
+      "duracion_ms": 200293,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3PR0Y4RokWNXUOxg7qQPi1",
+          "nombre": "YMCA",
+          "artistas": "Village People",
+          "disco": "Can't Stop the Music (Original Soundtrack)",
+          "tipo": "album",
+          "fecha": "1980-05-01",
+          "isrc": "FR22F8000020"
+        },
+        "musicbrainz": {
+          "fecha": "1979",
+          "grabacion": "5eaba41d-5b7a-4401-8965-383721ebf554",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-006",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Village People",
+      "titulo": "In the Navy",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6bsmFnY2fYksNwQ9G2Q0k9",
+      "duracion_ms": 337257,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6bsmFnY2fYksNwQ9G2Q0k9",
+          "nombre": "In The Navy",
+          "artistas": "Village People",
+          "disco": "Go West In The Navy",
+          "tipo": "album",
+          "fecha": "1979-01-01",
+          "isrc": "FR22F7900010"
+        },
+        "musicbrainz": {
+          "fecha": "1979-03-01",
+          "grabacion": "fad327e3-210b-49f1-a76e-b32a3a9e542c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-007",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Gloria Gaynor",
+      "titulo": "I Will Survive",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7rIovIsXE6kMn629b7kDig",
+      "duracion_ms": 296106,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7rIovIsXE6kMn629b7kDig",
+          "nombre": "I Will Survive",
+          "artistas": "Gloria Gaynor",
+          "disco": "Love Tracks",
+          "tipo": "album",
+          "fecha": "1978-11-27",
+          "isrc": "USUR10200634"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "e7327ec7-d544-49da-ad93-03d240bd32ad",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-008",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Sylvester",
+      "titulo": "You Make Me Feel (Mighty Real)",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0RnCUYXa7jhgTXtiMXF2PQ",
+      "duracion_ms": 400115,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0RnCUYXa7jhgTXtiMXF2PQ",
+          "nombre": "You Make Me Feel (Mighty Real)",
+          "artistas": "Sylvester",
+          "disco": "Step II",
+          "tipo": "album",
+          "fecha": "1978-01-01",
+          "isrc": "USC4R2002968"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "df66b513-60dc-4304-86a7-a30daa982d1c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-009",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Queen",
+      "titulo": "Don't Stop Me Now",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1NHWG8zxSEypSRF3UufrnO",
+      "duracion_ms": 209391,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1NHWG8zxSEypSRF3UufrnO",
+          "nombre": "Don't Stop Me Now",
+          "artistas": "Queen",
+          "disco": "Jazz",
+          "tipo": "album",
+          "fecha": "1978-11-10",
+          "isrc": "GBUM71029610"
+        },
+        "musicbrainz": {
+          "fecha": "1978-11-10",
+          "grabacion": "d4009c09-a339-4b89-bc45-d91ab649acb6",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-010",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Sister Sledge",
+      "titulo": "We Are Family",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5IKLwqBQG6KU6MP2zP80Nu",
+      "duracion_ms": 216733,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "5IKLwqBQG6KU6MP2zP80Nu",
+          "nombre": "We Are Family - 1995 Remaster",
+          "artistas": "Sister Sledge",
+          "disco": "We Are Family (1995 Remaster)",
+          "tipo": "album",
+          "fecha": "1979",
+          "isrc": "USAT20102166"
+        },
+        "musicbrainz": {
+          "fecha": "1979",
+          "grabacion": "6a07230b-ca59-42d9-8724-4aea35177638",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-011",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Raffaella Carrà",
+      "titulo": "Hay que venir al sur",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1bOYplyvxonBBXcwOdEc4z",
+      "duracion_ms": 227573,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado, título con agregado"
+        ],
+        "spotify": {
+          "id": "1bOYplyvxonBBXcwOdEc4z",
+          "nombre": "Hay Que Venir Al Sur (Tanti Auguri)",
+          "artistas": "Raffaella Carrà",
+          "disco": "Pop En Español Para Bailar (Streaming only)",
+          "tipo": "compilation",
+          "fecha": "2023-03-17",
+          "isrc": "ITM000102377"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "d2f1d959-222b-47a9-98e3-2a3509957aa4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-012",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Diana Ross",
+      "titulo": "I'm Coming Out",
+      "anio": 1980,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "64kN5vtSeGeOXeF9zulRn1",
+      "duracion_ms": 325266,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "64kN5vtSeGeOXeF9zulRn1",
+          "nombre": "I'm Coming Out",
+          "artistas": "Diana Ross",
+          "disco": "Diana",
+          "tipo": "album",
+          "fecha": "1980-05-22",
+          "isrc": "USMO18000073"
+        },
+        "musicbrainz": {
+          "fecha": "1980-05-22",
+          "grabacion": "ec2f10ef-a9c1-475f-8cdc-b4a203752bfe",
+          "via": "isrc"
+        },
+        "anio_mb": 1980
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-013",
+      "mazo": "himnos-del-orgullo",
+      "artista": "The Weather Girls",
+      "titulo": "It's Raining Men",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2IvetNzSZMH5gwjInoyr18",
+      "duracion_ms": 325426,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2IvetNzSZMH5gwjInoyr18",
+          "nombre": "It's Raining Men",
+          "artistas": "The Weather Girls",
+          "disco": "Success",
+          "tipo": "album",
+          "fecha": "1982",
+          "isrc": "USSM18200382"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "0c578aa6-67ae-4dcb-b637-cd03c12a8f74",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-014",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Elton John",
+      "titulo": "I'm Still Standing",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1jDJFeK9x3OZboIAHsY9k2",
+      "duracion_ms": 183440,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1jDJFeK9x3OZboIAHsY9k2",
+          "nombre": "I'm Still Standing",
+          "artistas": "Elton John",
+          "disco": "Too Low For Zero",
+          "tipo": "album",
+          "fecha": "1983-05-30",
+          "isrc": "GBALX8300190"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "327ba9e7-a577-4a4c-936c-2d14e0c1f547",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-015",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Culture Club",
+      "titulo": "Karma Chameleon",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3XDeeP9wBZzGhIPZmLfEEx",
+      "duracion_ms": 252760,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3XDeeP9wBZzGhIPZmLfEEx",
+          "nombre": "Karma Chameleon",
+          "artistas": "Culture Club",
+          "disco": "Colour By Numbers",
+          "tipo": "album",
+          "fecha": "1983-10-01",
+          "isrc": "GBAAA8300010"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "3b997709-8b49-42bf-be00-16a89fdf8761",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-016",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Frankie Goes to Hollywood",
+      "titulo": "Relax",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2K22nUTdyr48JDwI5t906t",
+      "duracion_ms": 236800,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "2K22nUTdyr48JDwI5t906t",
+          "nombre": "Relax (Come Fighting)",
+          "artistas": "Frankie Goes To Hollywood",
+          "disco": "Welcome To The Pleasuredome",
+          "tipo": "album",
+          "fecha": "1984-10-20",
+          "isrc": "GBAHW9900051"
+        },
+        "musicbrainz": {
+          "fecha": "1983-10-24",
+          "grabacion": "55cde9c5-1730-49b7-a3eb-f245a499eb21",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-017",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Cyndi Lauper",
+      "titulo": "Girls Just Want to Have Fun",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4y1LsJpmMti1PfRQV9AWWe",
+      "duracion_ms": 238120,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4y1LsJpmMti1PfRQV9AWWe",
+          "nombre": "Girls Just Want to Have Fun",
+          "artistas": "Cyndi Lauper",
+          "disco": "She's So Unusual",
+          "tipo": "album",
+          "fecha": "1983-10-14",
+          "isrc": "USSM18300548"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "0e5f1add-c943-49a0-b824-169e7f7b82da",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-018",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Queen",
+      "titulo": "I Want to Break Free",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3SfwhRb2CzGGuyUYF64wYR",
+      "duracion_ms": 201082,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3SfwhRb2CzGGuyUYF64wYR",
+          "nombre": "I Want to Break Free",
+          "artistas": "Queen",
+          "disco": "The Works",
+          "tipo": "album",
+          "fecha": "1984-02-27",
+          "isrc": "GBUM71106175"
+        },
+        "musicbrainz": {
+          "fecha": "1984-02-27",
+          "grabacion": "4699d5a2-ac71-4189-b797-c86114eac4a1",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-019",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Bronski Beat",
+      "titulo": "Smalltown Boy",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5vmRQ3zELMLUQPo2FLQ76x",
+      "duracion_ms": 302413,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5vmRQ3zELMLUQPo2FLQ76x",
+          "nombre": "Smalltown Boy",
+          "artistas": "Bronski Beat",
+          "disco": "The Age of Consent",
+          "tipo": "album",
+          "fecha": "1984-10-15",
+          "isrc": "GBAAP0200005"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "b038712f-6c4b-4c28-90ad-0287c9e378d3",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-020",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Dead or Alive",
+      "titulo": "You Spin Me Round (Like a Record)",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "40A4eR3xf3ybS0GTemQZSd",
+      "duracion_ms": 199666,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "40A4eR3xf3ybS0GTemQZSd",
+          "nombre": "You Spin Me Round (Like a Record)",
+          "artistas": "Dead Or Alive",
+          "disco": "Youthquake",
+          "tipo": "album",
+          "fecha": "1985-03-26",
+          "isrc": "GBBBM8502013"
+        },
+        "musicbrainz": {
+          "fecha": "1984-11",
+          "grabacion": "21be61f5-b88f-4579-a227-46e9cd2155f1",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-021",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Miguel Bosé",
+      "titulo": "Amante bandido",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1hj6nYHeGclSY0VNTHMi27",
+      "duracion_ms": 261360,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1hj6nYHeGclSY0VNTHMi27",
+          "nombre": "Amante Bandido",
+          "artistas": "Miguel Bosé",
+          "disco": "Bandido",
+          "tipo": "album",
+          "fecha": "1984-02-22",
+          "isrc": "NLB638490150"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "e76b2095-763a-4539-9f47-016c9caacce5",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-022",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Alaska y Dinarama",
+      "titulo": "Ni tú ni nadie",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7LpS82vPDLgZAHWRtWBBRj",
+      "duracion_ms": 217000,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7LpS82vPDLgZAHWRtWBBRj",
+          "nombre": "Ni tú ni nadie",
+          "artistas": "Alaska Y Dinarama",
+          "disco": "Deseo Carnal",
+          "tipo": "album",
+          "fecha": "1984-05-29",
+          "isrc": "ES5088408148"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "9c6614d2-0a97-4974-940b-6a0e1ac31ea1",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-023",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Alaska y Dinarama",
+      "titulo": "A quién le importa",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "7Eb5AYiiGWItBNddlmxvnh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7Eb5AYiiGWItBNddlmxvnh",
+      "duracion_ms": 205306,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7Eb5AYiiGWItBNddlmxvnh",
+          "nombre": "A quién le importa",
+          "artistas": "Alaska Y Dinarama",
+          "disco": "No Es Pecado -Remasters",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "ES5088602056"
+        },
+        "musicbrainz": {
+          "fecha": "1986",
+          "grabacion": "49e98fb4-0f8e-434a-9bf8-b75199293024",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-024",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Cyndi Lauper",
+      "titulo": "True Colors",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6to7uMMtCgtONKQxrzZ0F3",
+      "duracion_ms": 227590,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6to7uMMtCgtONKQxrzZ0F3",
+          "nombre": "True Colors",
+          "artistas": "Cyndi Lauper",
+          "disco": "True Colors",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "USSM18600632"
+        },
+        "musicbrainz": {
+          "fecha": "1986-09-05",
+          "grabacion": "531c800f-ae39-4942-aeeb-05a44f1dcdcf",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-025",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Pet Shop Boys",
+      "titulo": "It's a Sin",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fy4vfEtv6lzqLx2Mt7stF",
+      "duracion_ms": 299253,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "5fy4vfEtv6lzqLx2Mt7stF",
+          "nombre": "It's a Sin - 2018 Remaster",
+          "artistas": "Pet Shop Boys",
+          "disco": "Actually: Further Listening 1987 - 1988 (2018 Remaster)",
+          "tipo": "album",
+          "fecha": "1987-09-07",
+          "isrc": "GBAYE1700799"
+        },
+        "musicbrainz": {
+          "fecha": "1987-06-15",
+          "grabacion": "787bb29b-a832-4861-8af0-ff0db92e04f7",
+          "via": "isrc"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-026",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Whitney Houston",
+      "titulo": "I Wanna Dance with Somebody (Who Loves Me)",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2tUBqZG2AbRi7Q0BIrVrEj",
+      "duracion_ms": 292875,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2tUBqZG2AbRi7Q0BIrVrEj",
+          "nombre": "I Wanna Dance with Somebody (Who Loves Me)",
+          "artistas": "Whitney Houston",
+          "disco": "Whitney",
+          "tipo": "album",
+          "fecha": "1987-06-02",
+          "isrc": "USAR18700121"
+        },
+        "musicbrainz": {
+          "fecha": "1987",
+          "grabacion": "c35c99b7-f217-4010-bb7b-b4b8facb1310",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-027",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Erasure",
+      "titulo": "A Little Respect",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0gwTpNr6ERJo01xub8dI2z",
+      "duracion_ms": 211666,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0gwTpNr6ERJo01xub8dI2z",
+          "nombre": "A Little Respect",
+          "artistas": "Erasure",
+          "disco": "A Little Respect",
+          "tipo": "single",
+          "fecha": "1988-09-19",
+          "isrc": "GBAJH9900159"
+        },
+        "musicbrainz": {
+          "fecha": "1985",
+          "grabacion": "5c323919-a802-400d-9b13-b65900a76d90",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-028",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Mecano",
+      "titulo": "Mujer contra mujer",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3JdRjSY0KcTbFD6fHIu0Qc",
+      "duracion_ms": 245266,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3JdRjSY0KcTbFD6fHIu0Qc",
+          "nombre": "Mujer Contra Mujer",
+          "artistas": "Mecano",
+          "disco": "Descanso Dominical / Une Femme Avec Une Femme",
+          "tipo": "album",
+          "fecha": "1988-05-24",
+          "isrc": "ES5028800027"
+        },
+        "musicbrainz": {
+          "fecha": "1988-05-24",
+          "grabacion": "3e253b87-cac6-4cd0-801c-f713bba67008",
+          "via": "isrc"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-029",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Madonna",
+      "titulo": "Like a Prayer",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2v7ywbUzCgcVohHaKUcacV",
+      "duracion_ms": 340866,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2v7ywbUzCgcVohHaKUcacV",
+          "nombre": "Like a Prayer",
+          "artistas": "Madonna",
+          "disco": "Like a Prayer",
+          "tipo": "album",
+          "fecha": "1989-03-21",
+          "isrc": "USWB10002775"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "3a6062b0-fdf6-4fef-ba83-0287cd229bf0",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-030",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Madonna",
+      "titulo": "Express Yourself",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3szW87j0gVLQmpulz4P8Rf",
+      "duracion_ms": 279133,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3szW87j0gVLQmpulz4P8Rf",
+          "nombre": "Express Yourself",
+          "artistas": "Madonna",
+          "disco": "Like a Prayer",
+          "tipo": "album",
+          "fecha": "1989-03-21",
+          "isrc": "USWB10002776"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "295e4338-1da8-4f2c-b333-ef6632e995bd",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-031",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Madonna",
+      "titulo": "Vogue",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4vNuuqBFdid5yTSWtppBYx",
+      "duracion_ms": 263000,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4vNuuqBFdid5yTSWtppBYx",
+          "nombre": "Vogue",
+          "artistas": "Madonna",
+          "disco": "Vogue",
+          "tipo": "single",
+          "fecha": "1990-03-27",
+          "isrc": "USWB19902795"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "5a1e44ef-37d6-45fb-a39d-60fe1caf2e85",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-032",
+      "mazo": "himnos-del-orgullo",
+      "artista": "George Michael",
+      "titulo": "Freedom! '90",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "1wZ7o1mZysv1l26ZWawVfW",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1wZ7o1mZysv1l26ZWawVfW",
+      "duracion_ms": 390861,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1wZ7o1mZysv1l26ZWawVfW",
+          "nombre": "Freedom! '90 - Remastered",
+          "artistas": "George Michael",
+          "disco": "Listen Without Prejudice Vol. 1 (Remastered)",
+          "tipo": "album",
+          "fecha": "1990-09-01",
+          "isrc": "GBARL1501373"
+        },
+        "musicbrainz": {
+          "fecha": "1990-08-21",
+          "grabacion": "e9ccfb0a-a516-4d25-99ff-699856090e56",
+          "via": "isrc"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-033",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Pet Shop Boys",
+      "titulo": "Go West",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Tl6ruPji9K2xLNx0SxoIZ",
+      "duracion_ms": 503826,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "1Tl6ruPji9K2xLNx0SxoIZ",
+          "nombre": "Go West - 2018 Remaster; Hidden Track",
+          "artistas": "Pet Shop Boys",
+          "disco": "Very (2018 Remaster)",
+          "tipo": "album",
+          "fecha": "1993-09-27",
+          "isrc": "GBAYE1700946"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "0e0662dd-a363-44a0-9604-e3039f092000",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-034",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Cher",
+      "titulo": "Believe",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2goLsvvODILDzeeiT4dAoR",
+      "duracion_ms": 239026,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2goLsvvODILDzeeiT4dAoR",
+          "nombre": "Believe",
+          "artistas": "Cher",
+          "disco": "Believe",
+          "tipo": "album",
+          "fecha": "1998",
+          "isrc": "GBAHT9803002"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "f536d1aa-0f29-401f-a856-3aaa7db33fc4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-035",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Cher",
+      "titulo": "Strong Enough",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "144JMbvbR5txNzoZ112wo4",
+      "duracion_ms": 224000,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "144JMbvbR5txNzoZ112wo4",
+          "nombre": "Strong Enough",
+          "artistas": "Cher",
+          "disco": "Believe",
+          "tipo": "album",
+          "fecha": "1998",
+          "isrc": "GBAHT9803037"
+        },
+        "musicbrainz": {
+          "fecha": "1998-10-20",
+          "grabacion": "5bfcc439-896e-4281-b5d9-bbf3f8a6b6a5",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-036",
+      "mazo": "himnos-del-orgullo",
+      "artista": "George Michael",
+      "titulo": "Outside",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3sJZdXnP3zOByagpyztK90",
+      "duracion_ms": 286560,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3sJZdXnP3zOByagpyztK90",
+          "nombre": "Outside",
+          "artistas": "George Michael",
+          "disco": "Outside",
+          "tipo": "single",
+          "fecha": "1998-10-19",
+          "isrc": "GBBBM9802121"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "b6dce8c6-d6e6-444a-b599-4b1553afc208",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-037",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Celia Cruz",
+      "titulo": "La vida es un carnaval",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7rWOuBzhjHdiR7RPz9YH7L",
+      "duracion_ms": 275000,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7rWOuBzhjHdiR7RPz9YH7L",
+          "nombre": "La Vida Es Un Carnaval",
+          "artistas": "Celia Cruz",
+          "disco": "Mi Vida Es Cantar",
+          "tipo": "album",
+          "fecha": "1998-01-01",
+          "isrc": "USUL10110340"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09-22",
+          "grabacion": "124631db-8241-4cee-ba43-4901190ee6b6",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-038",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Ricky Martin",
+      "titulo": "Livin' la Vida Loca",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0Ph6L4l8dYUuXFmb71Ajnd",
+      "duracion_ms": 243160,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0Ph6L4l8dYUuXFmb71Ajnd",
+          "nombre": "Livin' la Vida Loca",
+          "artistas": "Ricky Martin",
+          "disco": "Ricky Martin",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "NLB639920005"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "871d601d-136c-463f-a3dd-4e1a035c94ad",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-039",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Kylie Minogue",
+      "titulo": "Spinning Around",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3eXI3pYpiY1nRwhvW0c8Qi",
+      "duracion_ms": 207866,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3eXI3pYpiY1nRwhvW0c8Qi",
+          "nombre": "Spinning Around",
+          "artistas": "Kylie Minogue",
+          "disco": "Light Years",
+          "tipo": "album",
+          "fecha": "2000-09-25",
+          "isrc": "GBAYE0000351"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "2cd3090f-5e11-4eac-bce8-02f50607d0dd",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-040",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Kylie Minogue",
+      "titulo": "Can't Get You Out of My Head",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3E7ZwUMJFqpsDOJzEkBrQ7",
+      "duracion_ms": 230640,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3E7ZwUMJFqpsDOJzEkBrQ7",
+          "nombre": "Can't Get You out of My Head",
+          "artistas": "Kylie Minogue",
+          "disco": "Fever",
+          "tipo": "album",
+          "fecha": "2002-11-19",
+          "isrc": "GBAYE0100913"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "0e3fa85f-d573-45bb-8bc3-9bc13ae4de4f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-041",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Christina Aguilera",
+      "titulo": "Beautiful",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3TCauNPqFiniaYHBvEVoHG",
+      "duracion_ms": 238560,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3TCauNPqFiniaYHBvEVoHG",
+          "nombre": "Beautiful",
+          "artistas": "Christina Aguilera",
+          "disco": "Stripped",
+          "tipo": "album",
+          "fecha": "2002-07-19",
+          "isrc": "USRC10201067"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "e214ee17-8b48-47b8-9fa9-413993b47a09",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-042",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Britney Spears",
+      "titulo": "Toxic",
+      "anio": 2003,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6I9VzXrHxO9rA9A5euc8Ak",
+      "duracion_ms": 198800,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6I9VzXrHxO9rA9A5euc8Ak",
+          "nombre": "Toxic",
+          "artistas": "Britney Spears",
+          "disco": "In The Zone",
+          "tipo": "album",
+          "fecha": "2003-11-13",
+          "isrc": "USJI10301005"
+        },
+        "musicbrainz": {
+          "fecha": "2003-11-13",
+          "grabacion": "ffb6e773-2d24-420c-90ce-36b6025f31e2",
+          "via": "isrc"
+        },
+        "anio_mb": 2003
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-043",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Madonna",
+      "titulo": "Hung Up",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3850dYVgOFIXJh5U4BFEWH",
+      "duracion_ms": 337733,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3850dYVgOFIXJh5U4BFEWH",
+          "nombre": "Hung Up",
+          "artistas": "Madonna",
+          "disco": "Confessions on a Dance Floor",
+          "tipo": "album",
+          "fecha": "2005-11-11",
+          "isrc": "USWB10504319"
+        },
+        "musicbrainz": {
+          "fecha": "2005",
+          "grabacion": "1bc10971-a66e-4c83-9eb2-90b2d792c538",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-044",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Lady Gaga",
+      "titulo": "Bad Romance",
+      "anio": 2009,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0kv8hQMkkfBlJxHTBIUvhP",
+      "duracion_ms": 294640,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0kv8hQMkkfBlJxHTBIUvhP",
+          "nombre": "Bad Romance",
+          "artistas": "Lady Gaga",
+          "disco": "Bad Romance",
+          "tipo": "single",
+          "fecha": "2009-01-01",
+          "isrc": "USUM70903859"
+        },
+        "musicbrainz": {
+          "fecha": "2009",
+          "grabacion": "68d89656-85f0-4a1c-8cde-b642cf86a9b3",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2009
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-045",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Robyn",
+      "titulo": "Dancing On My Own",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6aqNCrRA7vs7v6QvRpI50t",
+      "duracion_ms": 285853,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6aqNCrRA7vs7v6QvRpI50t",
+          "nombre": "Dancing On My Own",
+          "artistas": "Robyn",
+          "disco": "Body Talk",
+          "tipo": "album",
+          "fecha": "2010-01-01",
+          "isrc": "SEWKZ1000003"
+        },
+        "musicbrainz": {
+          "fecha": "2010",
+          "grabacion": "2f06461a-68b5-4b09-a568-d854a78e60c8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-046",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Katy Perry",
+      "titulo": "Firework",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3lXbHd0EoryoQh3vpevNEP",
+      "duracion_ms": 227893,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3lXbHd0EoryoQh3vpevNEP",
+          "nombre": "Firework",
+          "artistas": "Katy Perry",
+          "disco": "Teenage Dream",
+          "tipo": "album",
+          "fecha": "2010-01-01",
+          "isrc": "USCA21001262"
+        },
+        "musicbrainz": {
+          "fecha": "2010",
+          "grabacion": "d01c5ceb-ba85-4694-a48e-b45830cede19",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-047",
+      "mazo": "himnos-del-orgullo",
+      "artista": "P!nk",
+      "titulo": "Raise Your Glass",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1gv4xPanImH17bKZ9rOveR",
+      "duracion_ms": 202960,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1gv4xPanImH17bKZ9rOveR",
+          "nombre": "Raise Your Glass",
+          "artistas": "P!nk",
+          "disco": "Raise Your Glass",
+          "tipo": "single",
+          "fecha": "2010-10-05",
+          "isrc": "USLF21000090"
+        },
+        "musicbrainz": {
+          "fecha": "2010",
+          "grabacion": "b98c6044-8800-488b-bab5-cbe7a29e1d0b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-048",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Lady Gaga",
+      "titulo": "Born This Way",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "209NkbzmsUa9pAobU7xGyf",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "209NkbzmsUa9pAobU7xGyf",
+      "duracion_ms": 260252,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "209NkbzmsUa9pAobU7xGyf",
+          "nombre": "Born This Way",
+          "artistas": "Lady Gaga",
+          "disco": "Born This Way (International Standard Version)",
+          "tipo": "album",
+          "fecha": "2011-05-23",
+          "isrc": "USUM71100638"
+        },
+        "musicbrainz": {
+          "fecha": "2011",
+          "grabacion": "0387b507-8094-436e-a39a-53711cc8560b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-049",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Macklemore & Ryan Lewis",
+      "titulo": "Same Love",
+      "anio": 2012,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "01uqI4H13Gsd8Lyl1EYd8H",
+      "duracion_ms": 318525,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: con invitado, título con agregado"
+        ],
+        "spotify": {
+          "id": "01uqI4H13Gsd8Lyl1EYd8H",
+          "nombre": "Same Love (feat. Mary Lambert)",
+          "artistas": "Macklemore & Ryan Lewis, Macklemore, Ryan Lewis, Mary Lambert",
+          "disco": "The Heist",
+          "tipo": "album",
+          "fecha": "2012-10-09",
+          "isrc": "GMM881200024"
+        },
+        "musicbrainz": {
+          "fecha": "2012-07-24",
+          "grabacion": "0b96c431-f91e-48b2-a192-75bbbb2b76f3",
+          "via": "isrc"
+        },
+        "anio_mb": 2012
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-050",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Years & Years",
+      "titulo": "King",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3AeicLnm55RqcXGBKYQolM",
+      "duracion_ms": 215360,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: otro artista primero"
+        ],
+        "spotify": {
+          "id": "3AeicLnm55RqcXGBKYQolM",
+          "nombre": "King",
+          "artistas": "Olly Alexander (Years & Years)",
+          "disco": "Communion (Deluxe)",
+          "tipo": "album",
+          "fecha": "2015-07-10",
+          "isrc": "GBUM71406892"
+        },
+        "musicbrainz": {
+          "fecha": "2015",
+          "grabacion": "73029ee3-af3f-46c0-9875-9ce3e7a24a8f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-051",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Troye Sivan",
+      "titulo": "Youth",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1fJTEAe4egZxQJTgxisXnh",
+      "duracion_ms": 185199,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1fJTEAe4egZxQJTgxisXnh",
+          "nombre": "YOUTH",
+          "artistas": "Troye Sivan",
+          "disco": "Blue Neighbourhood",
+          "tipo": "album",
+          "fecha": "2015-12-04",
+          "isrc": "AUUM71501373"
+        },
+        "musicbrainz": {
+          "fecha": "2015-11-13",
+          "grabacion": "c8a0a03f-242d-4bf0-bb82-80ed0138e9f4",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-052",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Lil Nas X",
+      "titulo": "MONTERO (Call Me By Your Name)",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "32L05FkUrYfVlc0IwJ45ld",
+      "duracion_ms": 137875,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "32L05FkUrYfVlc0IwJ45ld",
+          "nombre": "MONTERO (Call Me By Your Name)",
+          "artistas": "Lil Nas X",
+          "disco": "MONTERO (Call Me By Your Name)",
+          "tipo": "single",
+          "fecha": "2021-03-24",
+          "isrc": "USSM12100532"
+        },
+        "musicbrainz": {
+          "fecha": "2021",
+          "grabacion": "1e3d9645-0f8f-4c99-b49b-b29f60bdf983",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-053",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Beyoncé",
+      "titulo": "BREAK MY SOUL",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2KukL7UlQ8TdvpaA7bY3ZJ",
+      "duracion_ms": 278281,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2KukL7UlQ8TdvpaA7bY3ZJ",
+          "nombre": "BREAK MY SOUL",
+          "artistas": "Beyoncé",
+          "disco": "BREAK MY SOUL",
+          "tipo": "single",
+          "fecha": "2022-06-21",
+          "isrc": "USSM12206234"
+        },
+        "musicbrainz": {
+          "fecha": "2022",
+          "grabacion": "5900bbd1-63dd-44bb-ba28-259f7a35bc67",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-054",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Sam Smith",
+      "titulo": "Unholy",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "3nqQXoyQOWXiESFLlDF1hG",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3nqQXoyQOWXiESFLlDF1hG",
+      "duracion_ms": 156943,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3nqQXoyQOWXiESFLlDF1hG",
+          "nombre": "Unholy (feat. Kim Petras)",
+          "artistas": "Sam Smith, Kim Petras",
+          "disco": "Unholy (feat. Kim Petras)",
+          "tipo": "single",
+          "fecha": "2022-09-22",
+          "isrc": "GBUM72205415"
+        },
+        "musicbrainz": {
+          "fecha": "2022-09-22",
+          "grabacion": "1a774967-444d-42de-aa65-b6160d1205e4",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-055",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Labelle",
+      "titulo": "Lady Marmalade",
+      "anio": 1974,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "17VWTx7LD7liGlpnlGhUbn",
+      "duracion_ms": 237121,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "17VWTx7LD7liGlpnlGhUbn",
+          "nombre": "Lady Marmalade",
+          "artistas": "LaBelle",
+          "disco": "Nightbirds",
+          "tipo": "album",
+          "fecha": "1974-09-13",
+          "isrc": "USSM17400284"
+        },
+        "musicbrainz": {
+          "fecha": "1974",
+          "grabacion": "0c4df3b0-1ad3-4214-bc90-a236478ee225",
+          "via": "isrc"
+        },
+        "anio_mb": 1974
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-056",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Queen",
+      "titulo": "Somebody to Love",
+      "anio": 1976,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "18OMrZoyyZuVy06FttIFhq",
+      "duracion_ms": 297017,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "18OMrZoyyZuVy06FttIFhq",
+          "nombre": "Somebody To Love",
+          "artistas": "Queen",
+          "disco": "A Day At The Races (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "1976-12-10",
+          "isrc": "GBUM71029613"
+        },
+        "musicbrainz": {
+          "fecha": "1976-11",
+          "grabacion": "3b286fbf-0dc9-45b8-bf4a-5036ac72526d",
+          "via": "isrc"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-057",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Donna Summer",
+      "titulo": "Last Dance",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fKTkCOpnyJko7jZqpbJnX",
+      "duracion_ms": 296506,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado"
+        ],
+        "spotify": {
+          "id": "5fKTkCOpnyJko7jZqpbJnX",
+          "nombre": "Last Dance",
+          "artistas": "Donna Summer",
+          "disco": "On The Radio: Greatest Hits Volumes I & II",
+          "tipo": "compilation",
+          "fecha": "1979-10-15",
+          "isrc": "USIR20200671"
+        },
+        "musicbrainz": {
+          "fecha": "1978-04-19",
+          "grabacion": "360e4e60-0cfb-4846-8253-f6c965f93a29",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-058",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Chic",
+      "titulo": "Le Freak",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "7Kszjzps0xbQXyo1pO4KfE",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7Kszjzps0xbQXyo1pO4KfE",
+      "duracion_ms": 331360,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7Kszjzps0xbQXyo1pO4KfE",
+          "nombre": "Le Freak - 2018 Remaster",
+          "artistas": "CHIC",
+          "disco": "C'est Chic (2018 Remaster)",
+          "tipo": "album",
+          "fecha": "1978-08-11",
+          "isrc": "USRH11803129"
+        },
+        "musicbrainz": {
+          "fecha": "1978-11-08",
+          "grabacion": "57acbd93-8745-430e-9c35-4b4c20b3c5d8",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-059",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Donna Summer",
+      "titulo": "Hot Stuff",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2zMJN9JvDlvGP4jB03l1Bz",
+      "duracion_ms": 314760,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2zMJN9JvDlvGP4jB03l1Bz",
+          "nombre": "Hot Stuff",
+          "artistas": "Donna Summer",
+          "disco": "Bad Girls",
+          "tipo": "album",
+          "fecha": "1979-04-25",
+          "isrc": "USPR37907202"
+        },
+        "musicbrainz": {
+          "fecha": "1979",
+          "grabacion": "4cbf6a00-5916-4361-970f-541cbf11eee8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-060",
+      "mazo": "himnos-del-orgullo",
+      "artista": "ABBA",
+      "titulo": "Voulez-Vous",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "17OqI90oTFZ3J8PVu6j07V",
+      "duracion_ms": 309173,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "17OqI90oTFZ3J8PVu6j07V",
+          "nombre": "Voulez-Vous",
+          "artistas": "ABBA",
+          "disco": "Voulez-Vous",
+          "tipo": "album",
+          "fecha": "1979",
+          "isrc": "SEAYD7901020"
+        },
+        "musicbrainz": {
+          "fecha": "1979-04-23",
+          "grabacion": "f449e449-503b-4ca4-967b-4aff18bc218e",
+          "via": "isrc"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-061",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Raffaella Carrà",
+      "titulo": "Fiesta",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "68JGom6rnaOviOQ8Ch4JgW",
+      "duracion_ms": 195133,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "68JGom6rnaOviOQ8Ch4JgW",
+          "nombre": "Fiesta",
+          "artistas": "Raffaella Carrà",
+          "disco": "Fiesta",
+          "tipo": "compilation",
+          "fecha": "1999-10-29",
+          "isrc": "ITB009900388"
+        },
+        "musicbrainz": {
+          "fecha": "1976",
+          "grabacion": "8b329345-fd0d-47d0-9202-910d058e822d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-062",
+      "mazo": "himnos-del-orgullo",
+      "artista": "ABBA",
+      "titulo": "Lay All Your Love on Me",
+      "anio": 1980,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4euAGZTszWPrriggYK0HG9",
+      "duracion_ms": 274466,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4euAGZTszWPrriggYK0HG9",
+          "nombre": "Lay All Your Love On Me",
+          "artistas": "ABBA",
+          "disco": "Super Trouper",
+          "tipo": "album",
+          "fecha": "1980",
+          "isrc": "SEAYD8001090"
+        },
+        "musicbrainz": {
+          "fecha": "1980-11-03",
+          "grabacion": "9482aca6-d012-4578-96b4-2203599f629b",
+          "via": "isrc"
+        },
+        "anio_mb": 1980
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-063",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Soft Cell",
+      "titulo": "Tainted Love",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "7iN2AiwBr3FKuloMzDjIQO",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7iN2AiwBr3FKuloMzDjIQO",
+      "duracion_ms": 154733,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7iN2AiwBr3FKuloMzDjIQO",
+          "nombre": "Tainted Love - Remastered 2023",
+          "artistas": "Soft Cell",
+          "disco": "Non-Stop Erotic Cabaret",
+          "tipo": "album",
+          "fecha": "1981-11-27",
+          "isrc": "GBUM72304240"
+        },
+        "musicbrainz": {
+          "fecha": "1981-07",
+          "grabacion": "ef4c6855-949e-4e22-b41e-8e0a2d372d5f",
+          "via": "isrc"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-064",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Sandra Mihanovich",
+      "titulo": "Puerto Pollensa",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5BaoWORszQDCU5ee4frtoP",
+      "duracion_ms": 264506,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "5BaoWORszQDCU5ee4frtoP",
+          "nombre": "Puerto Pollensa",
+          "artistas": "Sandra Mihanovich",
+          "disco": "Puerto Pollensa",
+          "tipo": "album",
+          "fecha": "1982-08-05",
+          "isrc": "ARUM71500305"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "4ab46df0-bf6e-49a8-9e7b-dfd3a3289040",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-065",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Alaska y los Pegamoides",
+      "titulo": "Bailando",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "46JiLlJ4r7Hhsu6TY7dCSf",
+      "duracion_ms": 308346,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "46JiLlJ4r7Hhsu6TY7dCSf",
+          "nombre": "Bailando",
+          "artistas": "Alaska Y Los Pegamoides",
+          "disco": "Bailando",
+          "tipo": "single",
+          "fecha": "1982-06-21",
+          "isrc": "ES5080600626"
+        },
+        "musicbrainz": {
+          "fecha": "1982-04",
+          "grabacion": "ec32b437-31ea-4a74-aa47-e166af85c57e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-066",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Laura Branigan",
+      "titulo": "Gloria",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1mskmld5ZKEhRaNvYVPoqZ",
+      "duracion_ms": 289853,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1mskmld5ZKEhRaNvYVPoqZ",
+          "nombre": "Gloria",
+          "artistas": "Laura Branigan",
+          "disco": "Branigan",
+          "tipo": "album",
+          "fecha": "1982-03-10",
+          "isrc": "USAT28400033"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "f5466411-2456-4ceb-a6b1-aa357eb39140",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-067",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Culture Club",
+      "titulo": "Do You Really Want to Hurt Me",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1I6q6nwNjNgik1Qe8Oi0Y7",
+      "duracion_ms": 262173,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1I6q6nwNjNgik1Qe8Oi0Y7",
+          "nombre": "Do You Really Want To Hurt Me",
+          "artistas": "Culture Club",
+          "disco": "Kissing To Be Clever",
+          "tipo": "album",
+          "fecha": "1982-09-01",
+          "isrc": "GBAAA8200048"
+        },
+        "musicbrainz": {
+          "fecha": "1982-09-06",
+          "grabacion": "f5bb129a-7bb3-4a18-bb11-57e7fc611855",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-068",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Gloria Gaynor",
+      "titulo": "I Am What I Am",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6yXAYdJYFiGFlpQPzKqrXA",
+      "duracion_ms": 300106,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "revisar",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6yXAYdJYFiGFlpQPzKqrXA",
+          "nombre": "I Am What I Am",
+          "artistas": "Gloria Gaynor",
+          "disco": "I Am What I Am",
+          "tipo": "album",
+          "fecha": "2001",
+          "isrc": "USMC30710010"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "7ab61d3b-46be-4829-8819-2d245bef0167",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-069",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Irene Cara",
+      "titulo": "Flashdance... What a Feeling",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "3cbV252akVZInSvJk7jAYX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3cbV252akVZInSvJk7jAYX",
+      "duracion_ms": 237053,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3cbV252akVZInSvJk7jAYX",
+          "nombre": "Flashdance...What a Feeling - Radio Edit",
+          "artistas": "Irene Cara",
+          "disco": "What a Feelin'",
+          "tipo": "album",
+          "fecha": "1983-11-02",
+          "isrc": "CAU118300354"
+        },
+        "musicbrainz": {
+          "fecha": "1983-04-15",
+          "grabacion": "84b4af87-f3f8-410f-9987-6ddda1d5c766",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-070",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Bonnie Tyler",
+      "titulo": "Total Eclipse of the Heart",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1VrfLrBviw9A6JzRoo3t2C",
+      "duracion_ms": 418000,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1VrfLrBviw9A6JzRoo3t2C",
+          "nombre": "Total Eclipse of the Heart",
+          "artistas": "Bonnie Tyler",
+          "disco": "Faster Than the Speed of Night",
+          "tipo": "album",
+          "fecha": "1983-04-11",
+          "isrc": "GBBBN8302012"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "75886acc-2091-4d44-bc9d-fc23c6e4c540",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-071",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Eurythmics",
+      "titulo": "Sweet Dreams (Are Made of This)",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7taoA5HMETX54bLLdHN28C",
+      "duracion_ms": 219773,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: artistas de más"
+        ],
+        "spotify": {
+          "id": "7taoA5HMETX54bLLdHN28C",
+          "nombre": "Sweet Dreams (Are Made of This)",
+          "artistas": "Eurythmics, Annie Lennox, Dave Stewart",
+          "disco": "Sweet Dreams (Are Made Of This)",
+          "tipo": "album",
+          "fecha": "1983-01-04",
+          "isrc": "GBARL8300004"
+        },
+        "musicbrainz": {
+          "fecha": "1983-01-21",
+          "grabacion": "bf8e28bb-b4ef-4b9a-bc64-8f58dd4ff5dd",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-072",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Bronski Beat",
+      "titulo": "Why?",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7vOLJwP5O0woITaIQWOoUX",
+      "duracion_ms": 243773,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7vOLJwP5O0woITaIQWOoUX",
+          "nombre": "Why ?",
+          "artistas": "Bronski Beat",
+          "disco": "The Age of Consent",
+          "tipo": "album",
+          "fecha": "1984-10-15",
+          "isrc": "GBAAP0000546"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "549818e9-c669-4685-ac39-0bc3e768c477",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-073",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Pet Shop Boys",
+      "titulo": "West End Girls",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2Di0qFNb7ATroCGB3q0Ka7",
+      "duracion_ms": 285906,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "2Di0qFNb7ATroCGB3q0Ka7",
+          "nombre": "West End Girls - 2018 Remaster",
+          "artistas": "Pet Shop Boys",
+          "disco": "Please: Further Listening 1984 - 1986 (2018 Remaster)",
+          "tipo": "album",
+          "fecha": "1986-03-24",
+          "isrc": "GBAYE1700763"
+        },
+        "musicbrainz": {
+          "fecha": "1985-10-28",
+          "grabacion": "b6a10cf8-e8cd-4f13-8074-5e7034edb364",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-074",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Erasure",
+      "titulo": "Sometimes",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6vWxekG1V3KJ5UQC3r34DK",
+      "duracion_ms": 219826,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6vWxekG1V3KJ5UQC3r34DK",
+          "nombre": "Sometimes - 2011 Remaster",
+          "artistas": "Erasure",
+          "disco": "Sometimes",
+          "tipo": "single",
+          "fecha": "1986-10-06",
+          "isrc": "GBAJH1100066"
+        },
+        "musicbrainz": {
+          "fecha": "1985",
+          "grabacion": "ced5f771-7776-4b09-a57a-b6c4a12e9c50",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-075",
+      "mazo": "himnos-del-orgullo",
+      "artista": "The Communards",
+      "titulo": "Don't Leave Me This Way",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "02GttmCG9t4ETfG5oDWt0U",
+      "duracion_ms": 387092,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "02GttmCG9t4ETfG5oDWt0U",
+          "nombre": "Don't Leave Me This Way - 35 Year Remaster",
+          "artistas": "The Communards, Sarah Jane Morris",
+          "disco": "Communards (35 Year Anniversary Edition)",
+          "tipo": "album",
+          "fecha": "2021-12-17",
+          "isrc": "GBAAP2100181"
+        },
+        "musicbrainz": {
+          "fecha": "1986",
+          "grabacion": "6a3d24aa-4748-4ddc-8574-4d0ac336e54f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-076",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Belinda Carlisle",
+      "titulo": "Heaven Is a Place on Earth",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4upeVzV3a9zxWIokgJCRpD",
+      "duracion_ms": 247173,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4upeVzV3a9zxWIokgJCRpD",
+          "nombre": "Heaven Is a Place on Earth",
+          "artistas": "Belinda Carlisle",
+          "disco": "Heaven Is a Place on Earth",
+          "tipo": "single",
+          "fecha": "1987-09-18",
+          "isrc": "GBAAA8700010"
+        },
+        "musicbrainz": {
+          "fecha": "1987-09-21",
+          "grabacion": "3a4ed83a-7fde-43a9-ba41-97237a90a04f",
+          "via": "isrc"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-077",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Kylie Minogue",
+      "titulo": "The Loco-Motion",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2hBR3npBmnfr1VWB3O64Jt",
+      "duracion_ms": 193540,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2hBR3npBmnfr1VWB3O64Jt",
+          "nombre": "The Loco-Motion",
+          "artistas": "Kylie Minogue",
+          "disco": "Kylie",
+          "tipo": "album",
+          "fecha": "1988-07-04",
+          "isrc": "GBBTK0900052"
+        },
+        "musicbrainz": {
+          "fecha": "1988",
+          "grabacion": "d44c181f-3427-4d66-8aa9-dfdfb41104de",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-078",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Cher",
+      "titulo": "If I Could Turn Back Time",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6mYrhCAGWzTdF8QnKuchXM",
+      "duracion_ms": 239826,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6mYrhCAGWzTdF8QnKuchXM",
+          "nombre": "If I Could Turn Back Time",
+          "artistas": "Cher",
+          "disco": "Heart Of Stone",
+          "tipo": "album",
+          "fecha": "1989-01-01",
+          "isrc": "USGF18923901"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "99b6ae8f-b238-4fc5-b537-ecc6925111b3",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-079",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Tina Turner",
+      "titulo": "The Best",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6pPWRBubXOBAHnjl5ZIujB",
+      "duracion_ms": 329800,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6pPWRBubXOBAHnjl5ZIujB",
+          "nombre": "The Best",
+          "artistas": "Tina Turner",
+          "disco": "Foreign Affair",
+          "tipo": "album",
+          "fecha": "1989-09-13",
+          "isrc": "USCA28900109"
+        },
+        "musicbrainz": {
+          "fecha": "1989-08-21",
+          "grabacion": "1f2a19ba-bf07-40ec-8b94-6d77d506050e",
+          "via": "isrc"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-080",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Deee-Lite",
+      "titulo": "Groove Is in the Heart",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1EFjbeFr7WhVhN7eoTOgR2",
+      "duracion_ms": 234173,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1EFjbeFr7WhVhN7eoTOgR2",
+          "nombre": "Groove Is in the Heart",
+          "artistas": "Deee-Lite",
+          "disco": "Groove Is in the Heart",
+          "tipo": "single",
+          "fecha": "1990",
+          "isrc": "USEE11200805"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "b39b2f60-d05d-47ad-a687-76bb4356e28b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-081",
+      "mazo": "himnos-del-orgullo",
+      "artista": "CeCe Peniston",
+      "titulo": "Finally",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0uqvSVhGgQTIdj9G51vhvv",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0uqvSVhGgQTIdj9G51vhvv",
+      "duracion_ms": 245000,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0uqvSVhGgQTIdj9G51vhvv",
+          "nombre": "Finally",
+          "artistas": "CeCe Peniston",
+          "disco": "Finally",
+          "tipo": "compilation",
+          "fecha": "1992-01-01",
+          "isrc": "USWWW0130034"
+        },
+        "musicbrainz": {
+          "fecha": "1991",
+          "grabacion": "2b73af26-ed3a-42b3-8ff0-1a3495a3614f",
+          "via": "isrc"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-082",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Crystal Waters",
+      "titulo": "Gypsy Woman (She's Homeless)",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4QAKfScH8kLJTbJqhb2jp2",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4QAKfScH8kLJTbJqhb2jp2",
+      "duracion_ms": 229573,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4QAKfScH8kLJTbJqhb2jp2",
+          "nombre": "Gypsy Woman (She's Homeless) (La Da Dee La Da Da) - Radio Edit",
+          "artistas": "Crystal Waters",
+          "disco": "Surprise",
+          "tipo": "album",
+          "fecha": "1991-01-01",
+          "isrc": "USPR39102713"
+        },
+        "musicbrainz": {
+          "fecha": "1991",
+          "grabacion": "329caf1e-eeaa-4316-be85-ccd6709f9846",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-083",
+      "mazo": "himnos-del-orgullo",
+      "artista": "RuPaul",
+      "titulo": "Supermodel (You Better Work)",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "36Rpz4MZQhGknLEmTmHr8v",
+      "duracion_ms": 239933,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "36Rpz4MZQhGknLEmTmHr8v",
+          "nombre": "Supermodel (You Better Work)",
+          "artistas": "RuPaul",
+          "disco": "Supermodel of the World",
+          "tipo": "album",
+          "fecha": "1993-06-08",
+          "isrc": "USRH10450886"
+        },
+        "musicbrainz": {
+          "fecha": "1992-11-17",
+          "grabacion": "7514cb12-9f02-46c8-9532-49c2b0a95c8d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-084",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Marta Sánchez",
+      "titulo": "Desesperada",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5XRV6ZW1D8SpdXMXmuuhQi",
+      "duracion_ms": 227733,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5XRV6ZW1D8SpdXMXmuuhQi",
+          "nombre": "Desesperada",
+          "artistas": "Marta Sánchez",
+          "disco": "Mujer",
+          "tipo": "album",
+          "fecha": "1993-11-15",
+          "isrc": "ES5709904443"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "baa197d1-cb34-40c2-9aff-da0205860271",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-085",
+      "mazo": "himnos-del-orgullo",
+      "artista": "George Michael",
+      "titulo": "Fastlove",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "6SaeXxdt0Id6ZzmX0ZGTQK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6SaeXxdt0Id6ZzmX0ZGTQK",
+      "duracion_ms": 324666,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6SaeXxdt0Id6ZzmX0ZGTQK",
+          "nombre": "Fastlove, Pt. 1",
+          "artistas": "George Michael",
+          "disco": "Older",
+          "tipo": "album",
+          "fecha": "1996-05-13",
+          "isrc": "GBDFN9600002"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "a94b57f2-2357-48b0-a680-d54dce0a068e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-086",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Spice Girls",
+      "titulo": "Wannabe",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Je1IMUlBXcx1Fz0WE7oPT",
+      "duracion_ms": 173026,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1Je1IMUlBXcx1Fz0WE7oPT",
+          "nombre": "Wannabe",
+          "artistas": "Spice Girls",
+          "disco": "Spice",
+          "tipo": "album",
+          "fecha": "1996-01-01",
+          "isrc": "GBAAA9600008"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "1c190731-360d-4773-b1d7-31aefbbe1ee4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-087",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Shania Twain",
+      "titulo": "Man! I Feel Like a Woman!",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2mqaYmF0XmV8egZB6jQOtN",
+      "duracion_ms": 233414,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2mqaYmF0XmV8egZB6jQOtN",
+          "nombre": "Man! I Feel Like A Woman!",
+          "artistas": "Shania Twain",
+          "disco": "Come On Over (Diamond Edition / Super Deluxe)",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "USMR19887508"
+        },
+        "musicbrainz": {
+          "fecha": "1997-11-04",
+          "grabacion": "f89b57c0-f0c2-4cf7-af44-c2531b6027a1",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-088",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Whitney Houston",
+      "titulo": "It's Not Right but It's Okay",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7861kBrZ5aw7o4NfggcyYW",
+      "duracion_ms": 292400,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7861kBrZ5aw7o4NfggcyYW",
+          "nombre": "It's Not Right But It's Okay",
+          "artistas": "Whitney Houston",
+          "disco": "My Love Is Your Love",
+          "tipo": "album",
+          "fecha": "1998-11-17",
+          "isrc": "USAR19800138"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "c05c8f66-510b-4e67-b71b-ad91fd016d34",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-089",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Britney Spears",
+      "titulo": "...Baby One More Time",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "69UbAXVf54kgZVy1U7nJY3",
+      "duracion_ms": 211133,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "69UbAXVf54kgZVy1U7nJY3",
+          "nombre": "...Baby One More Time",
+          "artistas": "Britney Spears",
+          "disco": "...Baby One More Time (Digital 45)",
+          "tipo": "single",
+          "fecha": "2009-11-09",
+          "isrc": "USJI10900625"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09",
+          "grabacion": "9aa77fa3-1a7d-4ff9-a5ce-8c3dc072fa52",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-090",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Paulina Rubio",
+      "titulo": "Y yo sigo aquí",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6wHLwXw6abCjFSv0HRJ16m",
+      "duracion_ms": 238133,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "6wHLwXw6abCjFSv0HRJ16m",
+          "nombre": "Y Yo Sigo Aqui",
+          "artistas": "Paulina Rubio",
+          "disco": "Border Girl",
+          "tipo": "album",
+          "fecha": "2002-01-01",
+          "isrc": "MXF110200074"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "4e0e2f1a-ce96-4397-aca5-fd27e54ea17a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-091",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Mónica Naranjo",
+      "titulo": "Sobreviviré",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3xGon93gcCARQ4VgYgoirk",
+      "duracion_ms": 297640,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3xGon93gcCARQ4VgYgoirk",
+          "nombre": "Sobreviviré",
+          "artistas": "Monica Naranjo",
+          "disco": "Minage",
+          "tipo": "album",
+          "fecha": "2000-07-04",
+          "isrc": "ES5110002561"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "2dba2acf-8e83-4aa9-8fce-9dbff192d61d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-092",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Miranda!",
+      "titulo": "Don",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4q7gVEuLB1FtIaxGYccUFy",
+      "duracion_ms": 183333,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4q7gVEuLB1FtIaxGYccUFy",
+          "nombre": "Don",
+          "artistas": "Miranda!",
+          "disco": "Sin Restricciones",
+          "tipo": "album",
+          "fecha": "2004-12-16",
+          "isrc": "ARF840400173"
+        },
+        "musicbrainz": {
+          "fecha": "2004-09-21",
+          "grabacion": "e52d214a-6d0b-484b-8370-6e8916e88234",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-093",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Scissor Sisters",
+      "titulo": "I Don't Feel Like Dancin'",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "13pyGLYmBjYgvOMIEivX2K",
+      "duracion_ms": 288360,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "13pyGLYmBjYgvOMIEivX2K",
+          "nombre": "I Don't Feel Like Dancin'",
+          "artistas": "Scissor Sisters",
+          "disco": "Ta-Dah",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "GBUM70602587"
+        },
+        "musicbrainz": {
+          "fecha": "2006",
+          "grabacion": "3a575548-23c1-4029-8da3-ef7425bd5319",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-094",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Gloria Trevi",
+      "titulo": "Todos me miran",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4pmRDyDRRiZ5Pq7hm4WTpb",
+      "duracion_ms": 204906,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4pmRDyDRRiZ5Pq7hm4WTpb",
+          "nombre": "Todos Me Miran",
+          "artistas": "Gloria Trevi",
+          "disco": "La Trayectoria",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "USUM50611874"
+        },
+        "musicbrainz": {
+          "fecha": "2006-06-06",
+          "grabacion": "ace67b0b-6b83-4011-8f70-a1dfdd359c54",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-095",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Mika",
+      "titulo": "Grace Kelly",
+      "anio": 2007,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2SDx0PooHZI1SQKR0y44bs",
+      "duracion_ms": 187733,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2SDx0PooHZI1SQKR0y44bs",
+          "nombre": "Grace Kelly",
+          "artistas": "MIKA",
+          "disco": "Life In Cartoon Motion",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "USC7R0600006"
+        },
+        "musicbrainz": {
+          "fecha": "2006",
+          "grabacion": "f507b892-4dab-4c08-b517-4626a84041d3",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-096",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Lady Gaga",
+      "titulo": "Just Dance",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1dzQoRqT5ucxXVaAhTcT0J",
+      "duracion_ms": 241933,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1dzQoRqT5ucxXVaAhTcT0J",
+          "nombre": "Just Dance",
+          "artistas": "Lady Gaga, Colby O'Donis",
+          "disco": "The Fame",
+          "tipo": "album",
+          "fecha": "2008-01-01",
+          "isrc": "USUM70807646"
+        },
+        "musicbrainz": {
+          "fecha": "2008",
+          "grabacion": "3cf1af5f-9ea6-4983-a35b-d815320ff912",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-097",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Katy Perry",
+      "titulo": "I Kissed a Girl",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4EvigHSRUMwU3ZBn3YnLPH",
+      "duracion_ms": 179640,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4EvigHSRUMwU3ZBn3YnLPH",
+          "nombre": "I Kissed A Girl",
+          "artistas": "Katy Perry",
+          "disco": "I Kissed A Girl (3-Track)",
+          "tipo": "single",
+          "fecha": "2008-01-01",
+          "isrc": "USCA20801738"
+        },
+        "musicbrainz": {
+          "fecha": "2008",
+          "grabacion": "559af633-8c96-4d8b-af08-d83fcc509365",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-098",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Ariana Grande",
+      "titulo": "Break Free",
+      "anio": 2014,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2lOgTEwxmRPBtjp60opyRN",
+      "duracion_ms": 214843,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2lOgTEwxmRPBtjp60opyRN",
+          "nombre": "Break Free",
+          "artistas": "Ariana Grande, Zedd",
+          "disco": "Break Free",
+          "tipo": "single",
+          "fecha": "2014-07-02",
+          "isrc": "USUM71409719"
+        },
+        "musicbrainz": {
+          "fecha": "2014-07-02",
+          "grabacion": "c97fba6d-198d-4357-b5ce-83f6fb721596",
+          "via": "isrc"
+        },
+        "anio_mb": 2014
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-099",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Carly Rae Jepsen",
+      "titulo": "Run Away with Me",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0Jirkb7LGNWyVhKOsKFdZ2",
+      "duracion_ms": 251320,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0Jirkb7LGNWyVhKOsKFdZ2",
+          "nombre": "Run Away With Me",
+          "artistas": "Carly Rae Jepsen",
+          "disco": "Emotion",
+          "tipo": "album",
+          "fecha": "2015-08-21",
+          "isrc": "USUM71507009"
+        },
+        "musicbrainz": {
+          "fecha": "2015-06-24",
+          "grabacion": "7121c3e9-a122-4347-9780-041ae1fd14c4",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-100",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Hayley Kiyoko",
+      "titulo": "Girls Like Girls",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3dNjUFt6EFU4Gq6Q5vfJqf",
+      "duracion_ms": 229655,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3dNjUFt6EFU4Gq6Q5vfJqf",
+          "nombre": "Girls Like Girls",
+          "artistas": "Hayley Kiyoko",
+          "disco": "This Side of Paradise",
+          "tipo": "single",
+          "fecha": "2015-02-03",
+          "isrc": "USUYG1060445"
+        },
+        "musicbrainz": {
+          "fecha": "2015-02-03",
+          "grabacion": "8af6fa4f-3329-4387-9cc1-fe59fde9d285",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-101",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Dua Lipa",
+      "titulo": "Don't Start Now",
+      "anio": 2019,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6WrI0LAC5M1Rw2MnX2ZvEg",
+      "duracion_ms": 183290,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6WrI0LAC5M1Rw2MnX2ZvEg",
+          "nombre": "Don't Start Now",
+          "artistas": "Dua Lipa",
+          "disco": "Don't Start Now",
+          "tipo": "single",
+          "fecha": "2019-10-31",
+          "isrc": "GBAHT1901121"
+        },
+        "musicbrainz": {
+          "fecha": "2019-10-31",
+          "grabacion": "6090c671-606f-4704-85c6-8a0c33763a3d",
+          "via": "isrc"
+        },
+        "anio_mb": 2019
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-102",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Bad Bunny",
+      "titulo": "Yo Perreo Sola",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0SqqAgdovOE24BzxIClpjw",
+      "duracion_ms": 172127,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0SqqAgdovOE24BzxIClpjw",
+          "nombre": "Yo Perreo Sola",
+          "artistas": "Bad Bunny",
+          "disco": "YHLQMDLG",
+          "tipo": "album",
+          "fecha": "2020-02-29",
+          "isrc": "QM4TX2030934"
+        },
+        "musicbrainz": {
+          "fecha": "2020-02-29",
+          "grabacion": "581b8e7a-3d14-44cf-8a7c-02262c3d1b00",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-103",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Lady Gaga",
+      "titulo": "Rain On Me",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "24ySl2hOPGCDcxBxFIqWBu",
+      "duracion_ms": 182200,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "24ySl2hOPGCDcxBxFIqWBu",
+          "nombre": "Rain On Me (with Ariana Grande)",
+          "artistas": "Lady Gaga, Ariana Grande",
+          "disco": "Rain On Me (with Ariana Grande)",
+          "tipo": "single",
+          "fecha": "2020-05-22",
+          "isrc": "USUM72004304"
+        },
+        "musicbrainz": {
+          "fecha": "2020-05-22",
+          "grabacion": "a0eb8c91-e3ce-4fef-a9d7-3d03753c6ece",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-104",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Chappell Roan",
+      "titulo": "Pink Pony Club",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6rcuy6XqlB9bqvtIRDl25u",
+      "duracion_ms": 258034,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "6rcuy6XqlB9bqvtIRDl25u",
+          "nombre": "Pink Pony Club",
+          "artistas": "Chappell Roan",
+          "disco": "Pink Pony Club",
+          "tipo": "single",
+          "fecha": "2022-04-23",
+          "isrc": "USAT22001300"
+        },
+        "musicbrainz": {
+          "fecha": "2020-04-03",
+          "grabacion": "1f79a002-85d2-424a-9b4d-a1407c8504c5",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-105",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Chappell Roan",
+      "titulo": "HOT TO GO!",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7MX0wxRiKE9c7dmiLV3NrX",
+      "duracion_ms": 184841,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7MX0wxRiKE9c7dmiLV3NrX",
+          "nombre": "HOT TO GO!",
+          "artistas": "Chappell Roan",
+          "disco": "HOT TO GO!",
+          "tipo": "single",
+          "fecha": "2023-08-11",
+          "isrc": "USUG12305911"
+        },
+        "musicbrainz": {
+          "fecha": "2023-08-11",
+          "grabacion": "e619cd9d-ee35-4e37-8ee1-51b992ab95d7",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-106",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Kylie Minogue",
+      "titulo": "Padam Padam",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7aJ5CpuO2vFpML3bSLPMcW",
+      "duracion_ms": 166266,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7aJ5CpuO2vFpML3bSLPMcW",
+          "nombre": "Padam Padam",
+          "artistas": "Kylie Minogue",
+          "disco": "Padam Padam",
+          "tipo": "single",
+          "fecha": "2023-05-18",
+          "isrc": "GB5KW2301017"
+        },
+        "musicbrainz": {
+          "fecha": "2023-05-18",
+          "grabacion": "eb3747f8-2b32-498a-b165-0268b07ee768",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-107",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Troye Sivan",
+      "titulo": "Rush",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4gqakJ2DQ5NoTqNHxyIBAM",
+      "duracion_ms": 156391,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4gqakJ2DQ5NoTqNHxyIBAM",
+          "nombre": "Rush",
+          "artistas": "Troye Sivan",
+          "disco": "Rush (feat. PinkPantheress & Hyunjin of Stray Kids)",
+          "tipo": "single",
+          "fecha": "2023-08-31",
+          "isrc": "AUUM72300170"
+        },
+        "musicbrainz": {
+          "fecha": "2023-07-13",
+          "grabacion": "db8f56ef-8d49-43fc-8594-72b6683b909a",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "himnos-del-orgullo-108",
+      "mazo": "himnos-del-orgullo",
+      "artista": "Chappell Roan",
+      "titulo": "Good Luck, Babe!",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0WbMK4wrZ1wFSty9F7FCgu",
+      "duracion_ms": 218423,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0WbMK4wrZ1wFSty9F7FCgu",
+          "nombre": "Good Luck, Babe!",
+          "artistas": "Chappell Roan",
+          "disco": "Good Luck, Babe!",
+          "tipo": "single",
+          "fecha": "2024-04-05",
+          "isrc": "USUG12401967"
+        },
+        "musicbrainz": {
+          "fecha": "2024-04-05",
+          "grabacion": "7194cfbb-36e7-48a1-b7aa-8dce21a0785a",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
     },
     {
       "id": "hip-hop-rap-y-trap-001",

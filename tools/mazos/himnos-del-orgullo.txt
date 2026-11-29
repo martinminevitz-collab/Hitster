@@ -1,0 +1,111 @@
+# nombre: Himnos del orgullo
+# playlist: 7qG4m8wPSbkdoyPhfITbRl
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+ABBA | Dancing Queen | 1976 | spotify:0GjEhVFGZW8afUYGChu3Rr
+ABBA | Gimme! Gimme! Gimme! (A Man After Midnight) | 1979 | spotify:3vkQ5DAB1qQMYO4Mr9zJN6
+Donna Summer | I Feel Love | 1977 | spotify:1vCBk33l9HaWp5FOnhSGxk
+Village People | Macho Man | 1978 | spotify:3wOJk31hFeYyc7Ex4J9VlQ
+Village People | Y.M.C.A. | 1978 | spotify:3PR0Y4RokWNXUOxg7qQPi1, ok-año, ok-versión
+Village People | In the Navy | 1979 | spotify:6bsmFnY2fYksNwQ9G2Q0k9
+Gloria Gaynor | I Will Survive | 1978 | spotify:7rIovIsXE6kMn629b7kDig
+Sylvester | You Make Me Feel (Mighty Real) | 1978 | spotify:0RnCUYXa7jhgTXtiMXF2PQ
+Queen | Don't Stop Me Now | 1978 | spotify:1NHWG8zxSEypSRF3UufrnO
+Sister Sledge | We Are Family | 1979 | spotify:5IKLwqBQG6KU6MP2zP80Nu
+Raffaella Carrà | Hay que venir al sur | 1978 | ok-versión, spotify:1bOYplyvxonBBXcwOdEc4z
+Diana Ross | I'm Coming Out | 1980 | spotify:64kN5vtSeGeOXeF9zulRn1
+The Weather Girls | It's Raining Men | 1982 | spotify:2IvetNzSZMH5gwjInoyr18
+Elton John | I'm Still Standing | 1983 | spotify:1jDJFeK9x3OZboIAHsY9k2
+Culture Club | Karma Chameleon | 1983 | spotify:3XDeeP9wBZzGhIPZmLfEEx
+Frankie Goes to Hollywood | Relax | 1983 | ok-versión, spotify:2K22nUTdyr48JDwI5t906t
+Cyndi Lauper | Girls Just Want to Have Fun | 1983 | spotify:4y1LsJpmMti1PfRQV9AWWe
+Queen | I Want to Break Free | 1984 | spotify:3SfwhRb2CzGGuyUYF64wYR
+Bronski Beat | Smalltown Boy | 1984 | spotify:5vmRQ3zELMLUQPo2FLQ76x
+Dead or Alive | You Spin Me Round (Like a Record) | 1984 | spotify:40A4eR3xf3ybS0GTemQZSd
+Miguel Bosé | Amante bandido | 1984 | spotify:1hj6nYHeGclSY0VNTHMi27
+Alaska y Dinarama | Ni tú ni nadie | 1984 | spotify:7LpS82vPDLgZAHWRtWBBRj
+Alaska y Dinarama | A quién le importa | 1986 | spotify:7Eb5AYiiGWItBNddlmxvnh, ok-versión
+Cyndi Lauper | True Colors | 1986 | spotify:6to7uMMtCgtONKQxrzZ0F3
+Pet Shop Boys | It's a Sin | 1987 | spotify:5fy4vfEtv6lzqLx2Mt7stF
+Whitney Houston | I Wanna Dance with Somebody (Who Loves Me) | 1987 | spotify:2tUBqZG2AbRi7Q0BIrVrEj
+Erasure | A Little Respect | 1988 | ok-año, ok-versión, spotify:0gwTpNr6ERJo01xub8dI2z
+Mecano | Mujer contra mujer | 1988 | spotify:3JdRjSY0KcTbFD6fHIu0Qc
+Madonna | Like a Prayer | 1989 | spotify:2v7ywbUzCgcVohHaKUcacV
+Madonna | Express Yourself | 1989 | spotify:3szW87j0gVLQmpulz4P8Rf
+Madonna | Vogue | 1990 | spotify:4vNuuqBFdid5yTSWtppBYx
+George Michael | Freedom! '90 | 1990 | spotify:1wZ7o1mZysv1l26ZWawVfW, ok-versión
+Pet Shop Boys | Go West | 1993 | spotify:1Tl6ruPji9K2xLNx0SxoIZ
+Cher | Believe | 1998 | spotify:2goLsvvODILDzeeiT4dAoR
+Cher | Strong Enough | 1998 | spotify:144JMbvbR5txNzoZ112wo4
+George Michael | Outside | 1998 | spotify:3sJZdXnP3zOByagpyztK90
+Celia Cruz | La vida es un carnaval | 1998 | spotify:7rWOuBzhjHdiR7RPz9YH7L
+Ricky Martin | Livin' la Vida Loca | 1999 | spotify:0Ph6L4l8dYUuXFmb71Ajnd
+Kylie Minogue | Spinning Around | 2000 | spotify:3eXI3pYpiY1nRwhvW0c8Qi
+Kylie Minogue | Can't Get You Out of My Head | 2001 | spotify:3E7ZwUMJFqpsDOJzEkBrQ7
+Christina Aguilera | Beautiful | 2002 | spotify:3TCauNPqFiniaYHBvEVoHG
+Britney Spears | Toxic | 2003 | spotify:6I9VzXrHxO9rA9A5euc8Ak
+Madonna | Hung Up | 2005 | spotify:3850dYVgOFIXJh5U4BFEWH
+Lady Gaga | Bad Romance | 2009 | spotify:0kv8hQMkkfBlJxHTBIUvhP
+Robyn | Dancing On My Own | 2010 | spotify:6aqNCrRA7vs7v6QvRpI50t
+Katy Perry | Firework | 2010 | spotify:3lXbHd0EoryoQh3vpevNEP
+P!nk | Raise Your Glass | 2010 | spotify:1gv4xPanImH17bKZ9rOveR
+Lady Gaga | Born This Way | 2011 | spotify:209NkbzmsUa9pAobU7xGyf, ok-versión
+Macklemore & Ryan Lewis | Same Love | 2012 | ok-versión, spotify:01uqI4H13Gsd8Lyl1EYd8H
+Years & Years | King | 2015 | ok-versión, spotify:3AeicLnm55RqcXGBKYQolM
+Troye Sivan | Youth | 2015 | spotify:1fJTEAe4egZxQJTgxisXnh
+Lil Nas X | MONTERO (Call Me By Your Name) | 2021 | spotify:32L05FkUrYfVlc0IwJ45ld
+Beyoncé | BREAK MY SOUL | 2022 | spotify:2KukL7UlQ8TdvpaA7bY3ZJ
+Sam Smith | Unholy | 2022 | spotify:3nqQXoyQOWXiESFLlDF1hG, ok-versión
+Labelle | Lady Marmalade | 1974 | spotify:17VWTx7LD7liGlpnlGhUbn
+Queen | Somebody to Love | 1976 | spotify:18OMrZoyyZuVy06FttIFhq
+Donna Summer | Last Dance | 1978 | ok-versión, spotify:5fKTkCOpnyJko7jZqpbJnX
+Chic | Le Freak | 1978 | spotify:7Kszjzps0xbQXyo1pO4KfE, ok-versión
+Donna Summer | Hot Stuff | 1979 | spotify:2zMJN9JvDlvGP4jB03l1Bz
+ABBA | Voulez-Vous | 1979 | spotify:17OqI90oTFZ3J8PVu6j07V
+Raffaella Carrà | Fiesta | 1977 | ok-versión, ok-año, spotify:68JGom6rnaOviOQ8Ch4JgW
+ABBA | Lay All Your Love on Me | 1980 | spotify:4euAGZTszWPrriggYK0HG9
+Soft Cell | Tainted Love | 1981 | spotify:7iN2AiwBr3FKuloMzDjIQO, ok-versión
+Sandra Mihanovich | Puerto Pollensa | 1981 | ok-año, spotify:5BaoWORszQDCU5ee4frtoP
+Alaska y los Pegamoides | Bailando | 1982 | spotify:46JiLlJ4r7Hhsu6TY7dCSf
+Laura Branigan | Gloria | 1982 | spotify:1mskmld5ZKEhRaNvYVPoqZ
+Culture Club | Do You Really Want to Hurt Me | 1982 | spotify:1I6q6nwNjNgik1Qe8Oi0Y7
+Gloria Gaynor | I Am What I Am | 1983 | fuera, spotify:6yXAYdJYFiGFlpQPzKqrXA
+Irene Cara | Flashdance... What a Feeling | 1983 | spotify:3cbV252akVZInSvJk7jAYX, ok-versión
+Bonnie Tyler | Total Eclipse of the Heart | 1983 | spotify:1VrfLrBviw9A6JzRoo3t2C
+Eurythmics | Sweet Dreams (Are Made of This) | 1983 | ok-versión, spotify:7taoA5HMETX54bLLdHN28C
+Bronski Beat | Why? | 1984 | spotify:7vOLJwP5O0woITaIQWOoUX
+Pet Shop Boys | West End Girls | 1985 | spotify:2Di0qFNb7ATroCGB3q0Ka7
+Erasure | Sometimes | 1986 | ok-año, spotify:6vWxekG1V3KJ5UQC3r34DK
+The Communards | Don't Leave Me This Way | 1986 | ok-versión, spotify:02GttmCG9t4ETfG5oDWt0U
+Belinda Carlisle | Heaven Is a Place on Earth | 1987 | spotify:4upeVzV3a9zxWIokgJCRpD
+Kylie Minogue | The Loco-Motion | 1987 | ok-año, spotify:2hBR3npBmnfr1VWB3O64Jt
+Cher | If I Could Turn Back Time | 1989 | spotify:6mYrhCAGWzTdF8QnKuchXM
+Tina Turner | The Best | 1989 | spotify:6pPWRBubXOBAHnjl5ZIujB
+Deee-Lite | Groove Is in the Heart | 1990 | spotify:1EFjbeFr7WhVhN7eoTOgR2
+CeCe Peniston | Finally | 1991 | spotify:0uqvSVhGgQTIdj9G51vhvv, ok-año, ok-versión
+Crystal Waters | Gypsy Woman (She's Homeless) | 1991 | spotify:4QAKfScH8kLJTbJqhb2jp2, ok-año, ok-versión
+RuPaul | Supermodel (You Better Work) | 1992 | spotify:36Rpz4MZQhGknLEmTmHr8v
+Marta Sánchez | Desesperada | 1993 | spotify:5XRV6ZW1D8SpdXMXmuuhQi
+George Michael | Fastlove | 1996 | spotify:6SaeXxdt0Id6ZzmX0ZGTQK, ok-versión
+Spice Girls | Wannabe | 1996 | spotify:1Je1IMUlBXcx1Fz0WE7oPT
+Shania Twain | Man! I Feel Like a Woman! | 1997 | spotify:2mqaYmF0XmV8egZB6jQOtN
+Whitney Houston | It's Not Right but It's Okay | 1998 | spotify:7861kBrZ5aw7o4NfggcyYW
+Britney Spears | ...Baby One More Time | 1998 | ok-versión, spotify:69UbAXVf54kgZVy1U7nJY3
+Paulina Rubio | Y yo sigo aquí | 2000 | ok-versión, spotify:6wHLwXw6abCjFSv0HRJ16m
+Mónica Naranjo | Sobreviviré | 2000 | spotify:3xGon93gcCARQ4VgYgoirk
+Miranda! | Don | 2004 | spotify:4q7gVEuLB1FtIaxGYccUFy
+Scissor Sisters | I Don't Feel Like Dancin' | 2006 | spotify:13pyGLYmBjYgvOMIEivX2K
+Gloria Trevi | Todos me miran | 2006 | spotify:4pmRDyDRRiZ5Pq7hm4WTpb
+Mika | Grace Kelly | 2007 | ok-año, spotify:2SDx0PooHZI1SQKR0y44bs
+Lady Gaga | Just Dance | 2008 | spotify:1dzQoRqT5ucxXVaAhTcT0J
+Katy Perry | I Kissed a Girl | 2008 | spotify:4EvigHSRUMwU3ZBn3YnLPH
+Ariana Grande | Break Free | 2014 | spotify:2lOgTEwxmRPBtjp60opyRN
+Carly Rae Jepsen | Run Away with Me | 2015 | spotify:0Jirkb7LGNWyVhKOsKFdZ2
+Hayley Kiyoko | Girls Like Girls | 2015 | spotify:3dNjUFt6EFU4Gq6Q5vfJqf
+Dua Lipa | Don't Start Now | 2019 | spotify:6WrI0LAC5M1Rw2MnX2ZvEg
+Bad Bunny | Yo Perreo Sola | 2020 | spotify:0SqqAgdovOE24BzxIClpjw
+Lady Gaga | Rain On Me | 2020 | ok-versión, spotify:24ySl2hOPGCDcxBxFIqWBu
+Chappell Roan | Pink Pony Club | 2020 | ok-versión, spotify:6rcuy6XqlB9bqvtIRDl25u
+Chappell Roan | HOT TO GO! | 2023 | spotify:7MX0wxRiKE9c7dmiLV3NrX
+Kylie Minogue | Padam Padam | 2023 | spotify:7aJ5CpuO2vFpML3bSLPMcW
+Troye Sivan | Rush | 2023 | spotify:4gqakJ2DQ5NoTqNHxyIBAM
+Chappell Roan | Good Luck, Babe! | 2024 | spotify:0WbMK4wrZ1wFSty9F7FCgu

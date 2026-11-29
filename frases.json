@@ -1,0 +1,450 @@
+{
+  "mazos": [
+    {
+      "id": "frases-maradona",
+      "nombre": "Maradona"
+    }
+  ],
+  "frases": [
+    {
+      "id": "frases-maradona-001",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Mis sueños son dos: mi primer sueño es jugar en el Mundial, y el segundo es salir campeón de octava",
+      "anio": 1971,
+      "youtube": "Ee2On4lZ3e4",
+      "desde": 25.5,
+      "corta": 31.4,
+      "hasta": 39.5,
+      "contexto": "De chico, con los Cebollitas, en una entrevista para la tele",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MARADONA, de niño \"Mi sueño es jugar el Mundial\"",
+        "canal": "Rock Nacional"
+      }
+    },
+    {
+      "id": "frases-maradona-002",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Me duele mucho, porque me cortaron las piernas",
+      "anio": 1994,
+      "youtube": "1SErMgeJGQ8",
+      "desde": 24,
+      "corta": 41.5,
+      "hasta": 47,
+      "contexto": "Después del doping positivo en el Mundial de Estados Unidos",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"ME CORTARON LAS PIERNAS\" | Así daba la noticia Diego Maradona del doping positivo en el Mundial 94",
+        "canal": "Todo Noticias"
+      }
+    },
+    {
+      "id": "frases-maradona-003",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Rompieron mi bandera, y eso no se lo voy a perdonar jamás en la vida",
+      "anio": 1990,
+      "youtube": "nyrRVCYZC_8",
+      "desde": 85,
+      "corta": 106.9,
+      "hasta": 113,
+      "contexto": "Antes de la final de Italia 90, enojado con el público italiano",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "60 frases de DIEGO MARADONA en el día de su cumpleaños | Hashtag Fútbol",
+        "canal": "Hashtag Fútbol"
+      }
+    },
+    {
+      "id": "frases-maradona-004",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Lo vuelvo a repetir, a Toresani: Segurola y Habana 4310, séptimo piso. Y vamos a ver si me dura 30 segundos",
+      "anio": 1996,
+      "youtube": "nyrRVCYZC_8",
+      "desde": 270,
+      "corta": 281.5,
+      "hasta": 287,
+      "contexto": "Desafiando a Julio Toresani, de Colón",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "60 frases de DIEGO MARADONA en el día de su cumpleaños | Hashtag Fútbol",
+        "canal": "Hashtag Fútbol"
+      }
+    },
+    {
+      "id": "frases-maradona-005",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "El fútbol es el deporte más lindo y más sano del mundo",
+      "anio": 2001,
+      "youtube": "RXFaY0EOEc8",
+      "desde": 67,
+      "corta": 81.6,
+      "hasta": 88,
+      "contexto": "En su partido despedida, en la Bombonera",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El emotivo discurso de Maradona el día de su despedida: \"La pelota no se mancha\"",
+        "canal": "El Gráfico"
+      }
+    },
+    {
+      "id": "frases-maradona-006",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Yo me equivoqué y pagué, pero la pelota no se mancha",
+      "anio": 2001,
+      "youtube": "RXFaY0EOEc8",
+      "desde": 77.5,
+      "corta": 95,
+      "hasta": 104,
+      "contexto": "En su partido despedida, en la Bombonera",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El emotivo discurso de Maradona el día de su despedida: \"La pelota no se mancha\"",
+        "canal": "El Gráfico"
+      }
+    },
+    {
+      "id": "frases-maradona-007",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Gracias por haber jugado al fútbol, porque es el deporte que me dio más alegría, más libertad. Es como tocar el cielo con las manos",
+      "anio": 2005,
+      "youtube": "Hj_QVFx_1JE",
+      "desde": 0.5,
+      "corta": 30.5,
+      "hasta": 40,
+      "contexto": "En «La noche del 10», entrevistándose a sí mismo",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Gracias a la pelota - Diego Armando Maradona en La noche del 10",
+        "canal": "Región NET Noticias"
+      }
+    },
+    {
+      "id": "frases-maradona-008",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Mirá, voy a contar la verdad: el gol a Inglaterra fue con la mano",
+      "anio": 2005,
+      "youtube": "rBd1vLvoB-o",
+      "desde": 18,
+      "corta": 23.8,
+      "hasta": 30,
+      "contexto": "En «La noche del 10», admitiendo la mano de Dios",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona ADMITE por PRIMERA VEZ la Mano de Dios en La Noche del Diez",
+        "canal": "Manu Martín"
+      }
+    },
+    {
+      "id": "frases-maradona-009",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Los quiero mucho, gracias por estar. La Argentina es digna: ¡echemos a Bush!",
+      "anio": 2005,
+      "youtube": "gzYNxAb36cI",
+      "desde": 65,
+      "corta": 80.5,
+      "hasta": 86,
+      "contexto": "En la Contracumbre de Mar del Plata, junto a Hugo Chávez",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona Y Hugo Chavez ''Hechemos a Bush'' Gringos Fuera de Latinoamerica",
+        "canal": "MaradonaGolazos"
+      }
+    },
+    {
+      "id": "frases-maradona-010",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Emir, ¿sabés qué jugador hubiese sido yo si no hubiese tomado cocaína? ¡Qué jugador nos perdimos!",
+      "anio": 2008,
+      "youtube": "sjcmF7AQI8M",
+      "desde": 0,
+      "corta": 7.7,
+      "hasta": 20,
+      "contexto": "En el documental «Maradona by Kusturica»",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona: ¡Qué jugador nos perdimos! (de \"Maradona by Kusturica\")",
+        "canal": "Javier Smaldone"
+      }
+    },
+    {
+      "id": "frases-maradona-011",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "A los que no creyeron, con perdón de las damas: que la chupen, que la sigan chupando",
+      "anio": 2009,
+      "youtube": "8fAbCvcL5lA",
+      "desde": 9.5,
+      "corta": 29.1,
+      "hasta": 35,
+      "contexto": "En la conferencia después de clasificar al Mundial 2010, en Montevideo",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona: \"A los que no creían, que la chupen\"",
+        "canal": "RTVE Play"
+      }
+    },
+    {
+      "id": "frases-maradona-012",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Pasman, vos también la tenés adentro",
+      "anio": 2009,
+      "youtube": "KJf2BA8OR3M",
+      "desde": 0,
+      "corta": 7.9,
+      "hasta": 21,
+      "contexto": "Al periodista Juan Carlos «Toti» Pasman, la noche de la clasificación al Mundial 2010",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MARADONA (Passman, la tenés adentro)",
+        "canal": "Rock Nacional"
+      }
+    },
+    {
+      "id": "frases-maradona-013",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Alguien tenía que haber viajado. Otra vez se nos escapa la tortuga",
+      "anio": 2009,
+      "youtube": "q1eyF5_OnpA",
+      "desde": 19.2,
+      "corta": 39.3,
+      "hasta": 45,
+      "contexto": "Como DT de la Selección, cuando se lesionó Zabaleta en las Eliminatorias",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MARADONA, Se nos escapo la Tortuga, (frase celebre)",
+        "canal": "Rock Nacional"
+      }
+    },
+    {
+      "id": "frases-maradona-014",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Esto es lo más duro que me tocó vivir… es una trompada de Muhammad Ali",
+      "anio": 2010,
+      "youtube": "eQJ72ApcQtc",
+      "desde": 248.5,
+      "corta": 267.4,
+      "hasta": 276,
+      "contexto": "Después del 4 a 0 de Alemania en el Mundial de Sudáfrica",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona Conferencia Despues de Goliada Alemana''TROMPADA DE MOHAMED ALI''asi lo comparo",
+        "canal": "MaradonaGolazos"
+      }
+    },
+    {
+      "id": "frases-maradona-015",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "¿Qué pasó en las últimas horas? Grondona me mintió, Bilardo me traicionó",
+      "anio": 2010,
+      "youtube": "HwZJTr7dagA",
+      "desde": 49,
+      "corta": 63,
+      "hasta": 69,
+      "contexto": "En la conferencia después de dejar de ser DT de la Selección",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Diego Maradona: \"Grondona me mintió y Bilardo me traicionó\" - (28/07/2010)",
+        "canal": "IIStarkiller"
+      }
+    },
+    {
+      "id": "frases-maradona-016",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Yo defiendo a toda mi gente, desde el masajista hasta el utilero, porque tengo valores y códigos que no tienen ellos",
+      "anio": 2010,
+      "youtube": "HwZJTr7dagA",
+      "desde": 144,
+      "corta": 154.4,
+      "hasta": 160,
+      "contexto": "En la conferencia después de dejar de ser DT de la Selección",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Diego Maradona: \"Grondona me mintió y Bilardo me traicionó\" - (28/07/2010)",
+        "canal": "IIStarkiller"
+      }
+    },
+    {
+      "id": "frases-maradona-017",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Cuando fuimos a jugar la final del 90, viene Grondona y me dijo: «Hasta acá llegamos»",
+      "anio": 2015,
+      "youtube": "rPBQ1lss3B4",
+      "desde": 24,
+      "corta": 40.7,
+      "hasta": 46,
+      "contexto": "Contando la previa de la final de Italia 90, en plena causa FIFA",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona: “Grondona nos entregó en la final del 90”",
+        "canal": "América TV"
+      }
+    },
+    {
+      "id": "frases-maradona-018",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Messi es grande con o sin Copa del Mundo, muchacho, y vamos a agradecerle a Dios que es argentino",
+      "anio": 2017,
+      "youtube": "SYphHXqKBiw",
+      "desde": 58.5,
+      "corta": 79.4,
+      "hasta": 89.5,
+      "contexto": "Defendiendo a Messi en una entrevista para TyC Sports",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona: \"A Messi dale una pelota y que la Copa del Mundo se quede en la FIFA\"",
+        "canal": "Carlos Lisandro Recinos"
+      }
+    },
+    {
+      "id": "frases-maradona-019",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Creo que Argentina jugando así, Sampaoli no puede volver a la Argentina. Es una vergüenza",
+      "anio": 2018,
+      "youtube": "iRItktvQkHw",
+      "desde": 152,
+      "corta": 165,
+      "hasta": 172,
+      "contexto": "En el Mundial de Rusia, después del empate con Islandia",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona RE CALIENTE luego del empate de Argentina con Islandia: \"Sampaoli es una vergüenza\"",
+        "canal": "InformeFinal2"
+      }
+    },
+    {
+      "id": "frases-maradona-020",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Es inútil hacer caudillo a un hombre que va 20 veces al baño antes del partido",
+      "anio": 2018,
+      "youtube": "8QPcIP_3NGU",
+      "desde": 15,
+      "corta": 28.5,
+      "hasta": 35,
+      "contexto": "Criticando el liderazgo de Messi, después del Mundial de Rusia",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Diego Maradona criticizes Messi for going to the bathroom 20 times before a game",
+        "canal": "Edwin Selormey"
+      }
+    },
+    {
+      "id": "frases-maradona-021",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Presión tiene el hombre que sale a trabajar a las 4 de la mañana y no puede llevar 100 pesos a la casa. Yo no tengo presión",
+      "anio": 2018,
+      "youtube": "nyrRVCYZC_8",
+      "desde": 1288,
+      "corta": 1293.4,
+      "hasta": 1311,
+      "contexto": "Siendo DT de Dorados de Sinaloa, en México",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "60 frases de DIEGO MARADONA en el día de su cumpleaños | Hashtag Fútbol",
+        "canal": "Hashtag Fútbol"
+      }
+    },
+    {
+      "id": "frases-maradona-022",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "A Burlando lo conozco de mañana, de madrugada, de noche y de contranoche",
+      "anio": 2018,
+      "youtube": "zCFQrZjqNjc",
+      "desde": 7,
+      "corta": 20.6,
+      "hasta": 29,
+      "contexto": "Contra Fernando Burlando, el abogado de Claudia Villafañe",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona: \"A Burlando lo conozco de mañana, madrugada, noche y contranoche\"",
+        "canal": "América TV"
+      }
+    }
+  ]
+}

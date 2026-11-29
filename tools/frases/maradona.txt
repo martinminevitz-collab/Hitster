@@ -1,0 +1,26 @@
+# nombre: Maradona
+# pregunta: dónde o cuándo lo dijo
+# formato: quién | frase completa | año | youtube:ID, desde:S, corta:S, hasta:S (segundos del video) | contexto | traducción
+# "corta" es donde se corta durante el turno (justo antes del final de la frase); "hasta" es donde termina el video al darla vuelta.
+Diego Maradona | Mis sueños son dos: mi primer sueño es jugar en el Mundial, y el segundo es salir campeón de octava | 1971 | youtube:Ee2On4lZ3e4, desde:25.5, corta:31.4, hasta:39.5 | De chico, con los Cebollitas, en una entrevista para la tele
+Diego Maradona | Me duele mucho, porque me cortaron las piernas | 1994 | youtube:1SErMgeJGQ8, desde:24, corta:41.5, hasta:47 | Después del doping positivo en el Mundial de Estados Unidos
+Diego Maradona | Rompieron mi bandera, y eso no se lo voy a perdonar jamás en la vida | 1990 | youtube:nyrRVCYZC_8, desde:85, corta:106.9, hasta:113 | Antes de la final de Italia 90, enojado con el público italiano
+Diego Maradona | Lo vuelvo a repetir, a Toresani: Segurola y Habana 4310, séptimo piso. Y vamos a ver si me dura 30 segundos | 1996 | youtube:nyrRVCYZC_8, desde:270, corta:281.5, hasta:287 | Desafiando a Julio Toresani, de Colón
+Diego Maradona | El fútbol es el deporte más lindo y más sano del mundo | 2001 | youtube:RXFaY0EOEc8, desde:67, corta:81.6, hasta:88 | En su partido despedida, en la Bombonera
+Diego Maradona | Yo me equivoqué y pagué, pero la pelota no se mancha | 2001 | youtube:RXFaY0EOEc8, desde:77.5, corta:95, hasta:104 | En su partido despedida, en la Bombonera
+Diego Maradona | Gracias por haber jugado al fútbol, porque es el deporte que me dio más alegría, más libertad. Es como tocar el cielo con las manos | 2005 | youtube:Hj_QVFx_1JE, desde:0.5, corta:30.5, hasta:40 | En «La noche del 10», entrevistándose a sí mismo
+Diego Maradona | Mirá, voy a contar la verdad: el gol a Inglaterra fue con la mano | 2005 | youtube:rBd1vLvoB-o, desde:18, corta:23.8, hasta:30 | En «La noche del 10», admitiendo la mano de Dios
+Diego Maradona | Los quiero mucho, gracias por estar. La Argentina es digna: ¡echemos a Bush! | 2005 | youtube:gzYNxAb36cI, desde:65, corta:80.5, hasta:86 | En la Contracumbre de Mar del Plata, junto a Hugo Chávez
+Diego Maradona | Emir, ¿sabés qué jugador hubiese sido yo si no hubiese tomado cocaína? ¡Qué jugador nos perdimos! | 2008 | youtube:sjcmF7AQI8M, desde:0, corta:7.7, hasta:20 | En el documental «Maradona by Kusturica»
+Diego Maradona | A los que no creyeron, con perdón de las damas: que la chupen, que la sigan chupando | 2009 | youtube:8fAbCvcL5lA, desde:9.5, corta:29.1, hasta:35 | En la conferencia después de clasificar al Mundial 2010, en Montevideo
+Diego Maradona | Pasman, vos también la tenés adentro | 2009 | youtube:KJf2BA8OR3M, desde:0, corta:7.9, hasta:21 | Al periodista Juan Carlos «Toti» Pasman, la noche de la clasificación al Mundial 2010
+Diego Maradona | Alguien tenía que haber viajado. Otra vez se nos escapa la tortuga | 2009 | youtube:q1eyF5_OnpA, desde:19.2, corta:39.3, hasta:45 | Como DT de la Selección, cuando se lesionó Zabaleta en las Eliminatorias
+Diego Maradona | Esto es lo más duro que me tocó vivir… es una trompada de Muhammad Ali | 2010 | youtube:eQJ72ApcQtc, desde:248.5, corta:267.4, hasta:276 | Después del 4 a 0 de Alemania en el Mundial de Sudáfrica
+Diego Maradona | ¿Qué pasó en las últimas horas? Grondona me mintió, Bilardo me traicionó | 2010 | youtube:HwZJTr7dagA, desde:49, corta:63, hasta:69 | En la conferencia después de dejar de ser DT de la Selección
+Diego Maradona | Yo defiendo a toda mi gente, desde el masajista hasta el utilero, porque tengo valores y códigos que no tienen ellos | 2010 | youtube:HwZJTr7dagA, desde:144, corta:154.4, hasta:160 | En la conferencia después de dejar de ser DT de la Selección
+Diego Maradona | Cuando fuimos a jugar la final del 90, viene Grondona y me dijo: «Hasta acá llegamos» | 2015 | youtube:rPBQ1lss3B4, desde:24, corta:40.7, hasta:46 | Contando la previa de la final de Italia 90, en plena causa FIFA
+Diego Maradona | Messi es grande con o sin Copa del Mundo, muchacho, y vamos a agradecerle a Dios que es argentino | 2017 | youtube:SYphHXqKBiw, desde:58.5, corta:79.4, hasta:89.5 | Defendiendo a Messi en una entrevista para TyC Sports
+Diego Maradona | Creo que Argentina jugando así, Sampaoli no puede volver a la Argentina. Es una vergüenza | 2018 | youtube:iRItktvQkHw, desde:152, corta:165, hasta:172 | En el Mundial de Rusia, después del empate con Islandia
+Diego Maradona | Es inútil hacer caudillo a un hombre que va 20 veces al baño antes del partido | 2018 | youtube:8QPcIP_3NGU, desde:15, corta:28.5, hasta:35 | Criticando el liderazgo de Messi, después del Mundial de Rusia
+Diego Maradona | Presión tiene el hombre que sale a trabajar a las 4 de la mañana y no puede llevar 100 pesos a la casa. Yo no tengo presión | 2018 | youtube:nyrRVCYZC_8, desde:1288, corta:1293.4, hasta:1311 | Siendo DT de Dorados de Sinaloa, en México
+Diego Maradona | A Burlando lo conozco de mañana, de madrugada, de noche y de contranoche | 2018 | youtube:zCFQrZjqNjc, desde:7, corta:20.6, hasta:29 | Contra Fernando Burlando, el abogado de Claudia Villafañe

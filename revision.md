@@ -2,7 +2,7 @@
 
 Generado el 2026-11-29 por `node tools/biblioteca.mjs`.
 
-**1835 temas** en 17 mazo(s) · **1659 listos para jugar** · 37 para revisar · 0 sin procesar · 104 fuera del mazo · 35 en reserva.
+**1943 temas** en 18 mazo(s) · **1766 listos para jugar** · 37 para revisar · 0 sin procesar · 105 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -95,7 +95,7 @@ No hay dato para verificar: queda el año del juego.
 | Koji Kondo | Super Mario Bros. Theme | 1985 | Super Mario Bros. Theme (2026-03-13) |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | — |
 
-## Solo hay remaster (aviso) (69)
+## Solo hay remaster (aviso) (75)
 
 No hay versión sin remasterizar: se usa el remaster del disco original. No hace falta hacer nada.
 
@@ -108,6 +108,12 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | Sister Sledge | We Are Family | We Are Family - 1995 Remaster | We Are Family (1995 Remaster) (1979) |
 | Kaoma | Lambada | Lambada - Remastered 2022 | Lambada (Remastered 2022) (2022-09-01) |
 | Pet Shop Boys | Go West | Go West - 2018 Remaster; Hidden Track | Very (2018 Remaster) (1993-09-27) |
+| Sister Sledge | We Are Family | We Are Family - 1995 Remaster | We Are Family (1995 Remaster) (1979) |
+| Pet Shop Boys | It's a Sin | It's a Sin - 2018 Remaster | Actually: Further Listening 1987 - 1988 (2018 Remaster) (1987-09-07) |
+| Pet Shop Boys | Go West | Go West - 2018 Remaster; Hidden Track | Very (2018 Remaster) (1993-09-27) |
+| Pet Shop Boys | West End Girls | West End Girls - 2018 Remaster | Please: Further Listening 1984 - 1986 (2018 Remaster) (1986-03-24) |
+| Erasure | Sometimes | Sometimes - 2011 Remaster | Sometimes (1986-10-06) |
+| The Communards | Don't Leave Me This Way | Don't Leave Me This Way - 35 Year Remaster | Communards (35 Year Anniversary Edition) (2021-12-17) |
 | The Notorious B.I.G. | Hypnotize | Hypnotize - 2014 Remaster | Life After Death (2014 Remastered Edition) (1997-03-04) |
 | The Beatles | Something | Something - Remastered 2009 | Abbey Road (Remastered 2009) (1969-09-26) |
 | Eagles | Desperado | Desperado - 2013 Remaster | Desperado (2013 Remaster) (1973-04-17) |
@@ -213,7 +219,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (104)
+## Fuera del mazo (105)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -263,6 +269,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Proyecto Uno | El tiburón | 1993 | disco posterior |
 | Tom Jones | Sex Bomb | 1999 | version dudosa: vivo/versión, anio distinto |
 | Herbert Grönemeyer | Zeit, dass sich was dreht | 2006 | version dudosa: artistas de más, título con agregado |
+| Gloria Gaynor | I Am What I Am | 1983 | disco posterior, anio distinto |
 | Grandmaster Flash & The Furious Five | The Message | 1982 | anio distinto |
 | Run-DMC | It's Tricky | 1986 | no spotify, anio distinto |
 | Young MC | Bust a Move | 1989 | version dudosa: título con agregado |
