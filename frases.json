@@ -866,6 +866,363 @@
       }
     },
     {
+      "id": "frases-cine-041",
+      "mazo": "frases-cine",
+      "quien": "Ingrid Bergman (Ilsa)",
+      "frase": "Play it, Sam. Play «As Time Goes By»",
+      "anio": 1942,
+      "youtube": "bAlzmRjixr0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Casablanca», en el bar de Rick",
+      "traduccion": "Tocala, Sam. Tocá «As Time Goes By»",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Casablanca - Rick's \"play it Sam\"",
+        "canal": "jooji88"
+      }
+    },
+    {
+      "id": "frases-cine-042",
+      "mazo": "frases-cine",
+      "quien": "Clint Eastwood (Harry Callahan)",
+      "frase": "You've got to ask yourself one question: «Do I feel lucky?» Well, do ya, punk?",
+      "anio": 1971,
+      "youtube": "abmULTYJJEg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Harry el sucio»",
+      "traduccion": "Tenés que hacerte una pregunta: «¿Me siento con suerte?» Y bueno, ¿te sentís con suerte, basura?",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Dirty Harry   Do You Feel Lucky Punk",
+        "canal": "Kens XMike"
+      }
+    },
+    {
+      "id": "frases-cine-043",
+      "mazo": "frases-cine",
+      "quien": "Richard Castellano (Clemenza)",
+      "frase": "It's a Sicilian message. It means Luca Brasi sleeps with the fishes",
+      "anio": 1972,
+      "youtube": "hK2gWfGWVYo",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El padrino»",
+      "traduccion": "Es un mensaje siciliano. Significa que Luca Brasi duerme con los peces",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "It's a Sicilian Message. It Means Luca Brasi sleeps with the Fishes.",
+        "canal": "Genetically Superior"
+      }
+    },
+    {
+      "id": "frases-cine-044",
+      "mazo": "frases-cine",
+      "quien": "Robert Duvall (Kilgore)",
+      "frase": "I love the smell of napalm in the morning",
+      "anio": 1979,
+      "youtube": "nx5N-4JvVyk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Apocalypse Now»",
+      "traduccion": "Me encanta el olor a napalm por la mañana",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I Love The Smell Of Napalm In The Morning ::: Apocalypse Now",
+        "canal": "Brian Sierzega"
+      }
+    },
+    {
+      "id": "frases-cine-045",
+      "mazo": "frases-cine",
+      "quien": "Frank Oz (voz de Yoda)",
+      "frase": "Do. Or do not. There is no try",
+      "anio": 1980,
+      "youtube": "BQ4yd2W50No",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El imperio contraataca», entrenando a Luke",
+      "traduccion": "Hacelo. O no lo hagas. Pero no lo intentes",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Do. Or do not. There is no try.",
+        "canal": "salazam"
+      }
+    },
+    {
+      "id": "frases-cine-046",
+      "mazo": "frases-cine",
+      "quien": "Jack Nicholson (Jack Torrance)",
+      "frase": "All work and no play makes Jack a dull boy",
+      "anio": 1980,
+      "youtube": "4lQ_MjU4QHw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El resplandor», cuando Wendy lee lo que escribió a máquina",
+      "traduccion": "Todo trabajo y nada de diversión hacen de Jack un chico aburrido",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Shining (1980) - All Work and No Play Scene (3/7) | Movieclips",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-047",
+      "mazo": "frases-cine",
+      "quien": "Michael Douglas (Gordon Gekko)",
+      "frase": "The point is, ladies and gentlemen, that greed, for lack of a better word, is good",
+      "anio": 1987,
+      "youtube": "VVxYOQS6ggk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Wall Street», en la asamblea de accionistas",
+      "traduccion": "La cuestión, damas y caballeros, es que la codicia, a falta de una palabra mejor, es buena",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Wall Street (4/5) Movie CLIP - Greed Is Good (1987) HD",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-048",
+      "mazo": "frases-cine",
+      "quien": "Anthony Hopkins (Hannibal Lecter)",
+      "frase": "I ate his liver with some fava beans and a nice chianti",
+      "anio": 1991,
+      "youtube": "bIahXVJrvT0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El silencio de los inocentes»",
+      "traduccion": "Me comí su hígado con habas y un buen chianti",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Silence of the Lambs- \"Fava Beans and a Nice Chianti\"- Hannibal (1080p HD Clip)",
+        "canal": "JackedJoes"
+      }
+    },
+    {
+      "id": "frases-cine-049",
+      "mazo": "frases-cine",
+      "quien": "Robin Wright (Jenny)",
+      "frase": "Run, Forrest, run!",
+      "anio": 1994,
+      "youtube": "bSMxl1V8FSg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Forrest Gump», cuando lo persiguen unos chicos en bicicleta",
+      "traduccion": "¡Corré, Forrest, corré!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Forrest Gump (1994) - Run, Forrest, Run! Scene | Movieclips",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-050",
+      "mazo": "frases-cine",
+      "quien": "Mel Gibson (William Wallace)",
+      "frase": "They may take our lives, but they'll never take our freedom!",
+      "anio": 1995,
+      "youtube": "Pw93KtPCqdA",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Corazón valiente», arengando antes de la batalla",
+      "traduccion": "¡Pueden quitarnos la vida, pero nunca nos quitarán la libertad!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Braveheart | They Will Never Take Our Freedom | STARZ",
+        "canal": "STARZ"
+      }
+    },
+    {
+      "id": "frases-cine-051",
+      "mazo": "frases-cine",
+      "quien": "Tim Allen (Buzz) y Tom Hanks (Woody)",
+      "frase": "You are a toy! You aren't the real Buzz Lightyear!",
+      "anio": 1995,
+      "youtube": "ymHenhRtXLk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Toy Story», peleando en la estación de servicio",
+      "traduccion": "¡Sos un juguete! ¡No sos el verdadero Buzz Lightyear!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"You Are a Toy\" - Toy Story",
+        "canal": "SincerelyEarnest"
+      }
+    },
+    {
+      "id": "frases-cine-052",
+      "mazo": "frases-cine",
+      "quien": "Kate Winslet (Rose)",
+      "frase": "I'll never let go, Jack. I'll never let go",
+      "anio": 1997,
+      "youtube": "nH6Df5Ndx2w",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Titanic», en el agua helada",
+      "traduccion": "Nunca te voy a soltar, Jack. Nunca te voy a soltar",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Titanic - \"I'll never let go\"",
+        "canal": "TrueTech"
+      }
+    },
+    {
+      "id": "frases-cine-053",
+      "mazo": "frases-cine",
+      "quien": "Keanu Reeves (Neo)",
+      "frase": "I know kung fu",
+      "anio": 1999,
+      "youtube": "6vMO3XmNXe4",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Matrix», después de que le cargan el programa en la cabeza",
+      "traduccion": "Sé kung fu",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Matrix - I Know Kung Fu",
+        "canal": "Luis Felipe Castro"
+      }
+    },
+    {
+      "id": "frases-cine-054",
+      "mazo": "frases-cine",
+      "quien": "Russell Crowe (Máximo)",
+      "frase": "Are you not entertained? Are you not entertained? Is this not why you are here?",
+      "anio": 2000,
+      "youtube": "Of_jyeDZ3Sg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Gladiador», en la arena",
+      "traduccion": "¿No se divierten? ¿No se divierten? ¿No es para esto que vinieron?",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Gladiator Movie Clip - Are you not Entertained?",
+        "canal": "Lourdes Hernandez"
+      }
+    },
+    {
+      "id": "frases-cine-055",
+      "mazo": "frases-cine",
+      "quien": "Ellen DeGeneres (voz de Dory)",
+      "frase": "Just keep swimming, just keep swimming, just keep swimming, swimming, swimming",
+      "anio": 2003,
+      "youtube": "rBpN752FZQM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Buscando a Nemo»",
+      "traduccion": "Sigue nadando, sigue nadando, sigue nadando",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Finding Nemo - Just Keep Swimming",
+        "canal": "Emma Dunne"
+      }
+    },
+    {
+      "id": "frases-cine-056",
+      "mazo": "frases-cine",
+      "quien": "Johnny Depp (Jack Sparrow)",
+      "frase": "But why is the rum gone?",
+      "anio": 2003,
+      "youtube": "B_AJ__5Jj_A",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Piratas del Caribe: la maldición del Perla Negra»",
+      "traduccion": "¿Pero por qué se acabó el ron?",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Why is the Rum Gone",
+        "canal": "Epic Parts of Epic Movies"
+      }
+    },
+    {
+      "id": "frases-cine-057",
+      "mazo": "frases-cine",
+      "quien": "Liam Neeson (Bryan Mills)",
+      "frase": "I will look for you, I will find you, and I will kill you",
+      "anio": 2008,
+      "youtube": "jZOywn1qArI",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Búsqueda implacable (Taken)», por teléfono con el secuestrador",
+      "traduccion": "Te voy a buscar, te voy a encontrar y te voy a matar",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Taken Phone Speech [HD]",
+        "canal": "GreatestMovieClips"
+      }
+    },
+    {
       "id": "frases-deporte-001",
       "mazo": "frases-deporte",
       "quien": "Muhammad Ali",
@@ -1575,6 +1932,174 @@
         "ok": true,
         "titulo": "MIRA QUE TE COMO HERMANO!!! (sin relator, subtitulado)",
         "canal": "LETRIS C.B"
+      }
+    },
+    {
+      "id": "frases-deporte-035",
+      "mazo": "frases-deporte",
+      "quien": "Muhammad Ali",
+      "frase": "He's too ugly to be the world champ. The world champ should be pretty like me!",
+      "anio": 1964,
+      "youtube": "LOhWIEflWHU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Provocando a Sonny Liston antes de la pelea por el título",
+      "traduccion": "Es demasiado feo para ser campeón del mundo. ¡El campeón del mundo tiene que ser lindo como yo!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Muhammad Ali  Pre Liston Iconic Trash-Talking - 1964 Colorized",
+        "canal": "Legends of Boxing in Color"
+      }
+    },
+    {
+      "id": "frases-deporte-036",
+      "mazo": "frases-deporte",
+      "quien": "Eric Cantona",
+      "frase": "When the seagulls follow the trawler, it is because they think sardines will be thrown into the sea. Thank you very much",
+      "anio": 1995,
+      "youtube": "TbwV5XX6phU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su única conferencia después de la patada de kung-fu a un hincha",
+      "traduccion": "Cuando las gaviotas siguen al barco pesquero, es porque creen que van a tirar sardinas al mar. Muchas gracias",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"When the seagulls follow the trawler\" - Eric Cantona's bizarre press conference",
+        "canal": "Sky Sports Retro"
+      }
+    },
+    {
+      "id": "frases-deporte-037",
+      "mazo": "frases-deporte",
+      "quien": "Michael Jordan",
+      "frase": "I've failed over and over and over again in my life. And that is why I succeed",
+      "anio": 1997,
+      "youtube": "JA7G7AV-LT8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En una publicidad de Nike",
+      "traduccion": "Fallé una y otra y otra vez en mi vida. Y por eso tengo éxito",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Michael Jordan \"Failure\" Commercial HD 1080p",
+        "canal": "Scott Cole"
+      }
+    },
+    {
+      "id": "frases-deporte-038",
+      "mazo": "frases-deporte",
+      "quien": "Alfio «Coco» Basile",
+      "frase": "Tienen que cerrar el estadio. Los genios hacen eso",
+      "anio": 2007,
+      "youtube": "1XjdkaU1V40",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como DT de la Selección, después del gol de Messi al Getafe, igual al de Maradona a los ingleses",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Tienen que cerrar el estadio, los genios hacen eso - coco Basile",
+        "canal": "Alexis Chavez"
+      }
+    },
+    {
+      "id": "frases-deporte-039",
+      "mazo": "frases-deporte",
+      "quien": "Roger Federer",
+      "frase": "God, it's killing me",
+      "anio": 2009,
+      "youtube": "dCjw0Unm8OY",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Llorando en la entrega de premios después de perder la final del Abierto de Australia con Nadal",
+      "traduccion": "Dios, me está matando",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Federer crying during 2009 AO",
+        "canal": "peterppatel"
+      }
+    },
+    {
+      "id": "frases-deporte-040",
+      "mazo": "frases-deporte",
+      "quien": "Martin Tyler",
+      "frase": "Agüerooo! I swear you'll never see anything like this ever again! So watch it, drink it in!",
+      "anio": 2012,
+      "youtube": "Tebn04AwYMw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Relatando el gol del Kun Agüero que le dio la Premier League al Manchester City en el último minuto",
+      "traduccion": "¡Agüerooo! ¡Les juro que nunca van a ver algo así otra vez! ¡Así que mírenlo, disfrútenlo!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"AGUEROOOOO! swear you'll never see anything like this ever again,\" Sports commentator Martin Tyler",
+        "canal": "ABC Mundial TV"
+      }
+    },
+    {
+      "id": "frases-deporte-041",
+      "mazo": "frases-deporte",
+      "quien": "José Mourinho",
+      "frase": "I prefer not to speak. If I speak, I am in big trouble",
+      "anio": 2014,
+      "youtube": "v-8UDJzOEds",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como DT del Chelsea, cuando le preguntaron por el arbitraje",
+      "traduccion": "Prefiero no hablar. Si hablo, me meto en un gran problema",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I prefer not to speak. ( Full HD )",
+        "canal": "Phil"
+      }
+    },
+    {
+      "id": "frases-deporte-042",
+      "mazo": "frases-deporte",
+      "quien": "Lionel Messi",
+      "frase": "Estos días estuve pensando qué podía decir, y la verdad es que no me sale nada",
+      "anio": 2021,
+      "youtube": "VlHVfcawcwk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Llorando en la conferencia de despedida del Barcelona",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "ROMPIÓ EN LLANTO. Lionel Messi se despidió del FC Barcelona con ganas de regresar | La Liga",
+        "canal": "ESPN Deportes"
       }
     },
     {
@@ -2355,6 +2880,132 @@
       }
     },
     {
+      "id": "frases-historia-argentina-038",
+      "mazo": "frases-historia-argentina",
+      "quien": "Alejandro Lanusse",
+      "frase": "Perón no viene porque no le da el cuero",
+      "anio": 1972,
+      "youtube": "u7O-FmUwy5M",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como presidente de facto, en un discurso en el Colegio Militar",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "presidente  Alejandro Agustín Lanusse - \"Perón no viene porque no le da el cuero\"",
+        "canal": "raymonbongiovanni"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-039",
+      "mazo": "frases-historia-argentina",
+      "quien": "Juan Domingo Perón",
+      "frase": "Nosotros somos justicialistas: levantamos una bandera tan distante de uno como de otro de los imperialismos dominantes",
+      "anio": 1973,
+      "youtube": "OxW_0K9Sbt8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Por cadena nacional, al día siguiente de su regreso definitivo al país",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "PERÓN \"NOSOTROS SOMOS JUSTICIALISTAS\" (21/06/1973)",
+        "canal": "Agustin Garnica"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-040",
+      "mazo": "frases-historia-argentina",
+      "quien": "Cristina Fernández de Kirchner",
+      "frase": "Vamos por todo",
+      "anio": 2012,
+      "youtube": "A6YlRKDCpV4",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En el acto por el bicentenario de la Bandera, en Rosario",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "27 Febrero 2012 Cristina Acto Rosario 200 años jura bandera discurso completo",
+        "canal": "militantesperonistas"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-041",
+      "mazo": "frases-historia-argentina",
+      "quien": "Javier Milei",
+      "frase": "Hoy comienza la reconstrucción de la Argentina. Hoy comienza el fin de la decadencia",
+      "anio": 2023,
+      "youtube": "ftzZNc-J7gE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En el búnker, la noche que ganó la presidencia",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Javier Milei Discurso en Bunker tras ganar la presidencia 19/11/2023",
+        "canal": "Axel Nesi"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-042",
+      "mazo": "frases-historia-argentina",
+      "quien": "Néstor Kirchner",
+      "frase": "Proceda",
+      "anio": 2004,
+      "youtube": "83OuFZukz-I",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Ordenándole al jefe del Ejército, Roberto Bendini, que descolgara los cuadros de Videla y Bignone en el Colegio Militar",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "🇦🇷 El día que Néstor Kirchner bajó los cuadros de los genocidas 👏🏻",
+        "canal": "Página12"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-043",
+      "mazo": "frases-historia-argentina",
+      "quien": "Alberto Fernández",
+      "frase": "Prefiero tener un 10% más de pobres y no 100.000 muertos",
+      "anio": 2020,
+      "youtube": "hqhq1fe_p9M",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como presidente, en plena cuarentena por el coronavirus",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Alberto: Prefiero 10% mas pobres que 100 mil muertos",
+        "canal": "Cosme Fulanito Fernandez"
+      }
+    },
+    {
       "id": "frases-historia-mundo-001",
       "mazo": "frases-historia-mundo",
       "quien": "Winston Churchill",
@@ -3111,6 +3762,216 @@
       }
     },
     {
+      "id": "frases-historia-mundo-037",
+      "mazo": "frases-historia-mundo",
+      "quien": "Winston Churchill",
+      "frase": "Never in the field of human conflict was so much owed by so many to so few",
+      "anio": 1940,
+      "youtube": "Y0t-RqjMH-A",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Homenajeando a los pilotos de la Batalla de Inglaterra",
+      "traduccion": "Nunca en el campo del conflicto humano tantos le debieron tanto a tan pocos",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Never was so much owed by so many to so few - Winston Churchill Speeches",
+        "canal": "Jon Fryer"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-038",
+      "mazo": "frases-historia-mundo",
+      "quien": "Malcolm X",
+      "frase": "We want freedom by any means necessary. We want justice by any means necessary",
+      "anio": 1964,
+      "youtube": "Awg_62EbZ60",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En un discurso por los derechos de los afroamericanos",
+      "traduccion": "Queremos libertad por cualquier medio necesario. Queremos justicia por cualquier medio necesario",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Famous Malcolm X speech \"Any means necessary\"",
+        "canal": "Malcolm X"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-039",
+      "mazo": "frases-historia-mundo",
+      "quien": "Margaret Thatcher",
+      "frase": "Just rejoice at that news and congratulate our forces and the Marines. Rejoice!",
+      "anio": 1982,
+      "youtube": "rGxsLbK9F0A",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Frente a la prensa, al recuperar las islas Georgias del Sur en la Guerra de Malvinas",
+      "traduccion": "Simplemente alégrense con esa noticia y feliciten a nuestras fuerzas y a los marines. ¡Alégrense!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Margaret Thatcher tells press to 'rejoice' during Falklands",
+        "canal": "danco28"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-040",
+      "mazo": "frases-historia-mundo",
+      "quien": "Nelson Mandela",
+      "frase": "I stand here before you not as a prophet but as a humble servant of you, the people",
+      "anio": 1990,
+      "youtube": "YHqdLb5rduE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su primer discurso al salir de la cárcel, después de 27 años preso",
+      "traduccion": "Estoy ante ustedes no como un profeta, sino como un humilde servidor de ustedes, el pueblo",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nelson Mandela's Freedom Speech on the day of his release.",
+        "canal": "CAPE TOWN LIVE"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-041",
+      "mazo": "frases-historia-mundo",
+      "quien": "George W. Bush",
+      "frase": "Fool me once, shame on… shame on you. Fool me… you can't get fooled again",
+      "anio": 2002,
+      "youtube": "Hl7FKfl3O2Y",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como presidente de Estados Unidos, trabándose con un refrán en un discurso",
+      "traduccion": "Engañame una vez, la culpa es… tuya. Engañame… no te pueden volver a engañar",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Fool me once, shame on you",
+        "canal": "President George W. Bush"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-042",
+      "mazo": "frases-historia-mundo",
+      "quien": "Juan Carlos I",
+      "frase": "¿Por qué no te callas?",
+      "anio": 2007,
+      "youtube": "dRi9KnVkxjU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como rey de España, a Hugo Chávez, en la Cumbre Iberoamericana de Chile",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El sonado momento viral del rey Juan Carlos contra Chávez: \"¿Por qué no te callas?\"",
+        "canal": "El Mundo"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-043",
+      "mazo": "frases-historia-mundo",
+      "quien": "Barack Obama",
+      "frase": "That's my man right here. I love this guy. He's the most popular politician on Earth",
+      "anio": 2009,
+      "youtube": "WjUAebVKiEo",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Saludando a Lula en la cumbre del G20 en Londres",
+      "traduccion": "Este es mi hombre. Amo a este tipo. Es el político más popular del planeta",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Obama I love this guy",
+        "canal": "Christian Zamprogna Jammal"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-044",
+      "mazo": "frases-historia-mundo",
+      "quien": "Hugo Chávez",
+      "frase": "¡Exprópiese!",
+      "anio": 2010,
+      "youtube": "jOjvJAfIMSI",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Recorriendo el centro de Caracas en su programa de televisión «Aló Presidente»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Así expropia Chávez",
+        "canal": "estudiogarabato"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-045",
+      "mazo": "frases-historia-mundo",
+      "quien": "Mariano Rajoy",
+      "frase": "Es el vecino el que elige al alcalde y es el alcalde el que quiere que sean los vecinos el alcalde",
+      "anio": 2015,
+      "youtube": "FqZzctzOOdE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como presidente de España, en una entrevista durante la campaña municipal",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MARIANO RAJOY \"El alcalde y el vecino\"",
+        "canal": "No soy Carl"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-046",
+      "mazo": "frases-historia-mundo",
+      "quien": "Donald Trump",
+      "frase": "Such a nasty woman",
+      "anio": 2016,
+      "youtube": "Q2KOQfZ0Zd0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Interrumpiendo a Hillary Clinton en el último debate presidencial",
+      "traduccion": "Qué mujer tan desagradable",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Trump: Clinton such a nasty woman",
+        "canal": "CNN"
+      }
+    },
+    {
       "id": "frases-maradona-001",
       "mazo": "frases-maradona",
       "quien": "Diego Maradona",
@@ -3804,6 +4665,48 @@
       }
     },
     {
+      "id": "frases-maradona-034",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Buonasera, napoletani. Sono molto felice di essere con voi",
+      "anio": 1984,
+      "youtube": "P82FC6tTPoE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su presentación en el estadio San Paolo como jugador del Napoli",
+      "traduccion": "Buenas noches, napolitanos. Estoy muy feliz de estar con ustedes",
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Buonasera Napoletani (1984)",
+        "canal": "Diego Maradona Oficial"
+      }
+    },
+    {
+      "id": "frases-maradona-035",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Un poco con la cabeza de Maradona y otro poco con la mano de Dios",
+      "anio": 1986,
+      "youtube": "31_97oNgAVU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Respondiéndole a una periodista inglesa por el primer gol a Inglaterra en el Mundial de México",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona contesta sobre la mano de dios a periodista Inglesa  #maradona",
+        "canal": "acarus"
+      }
+    },
+    {
       "id": "frases-tele-001",
       "mazo": "frases-tele",
       "quien": "Sally Field",
@@ -4240,6 +5143,405 @@
         "ok": true,
         "titulo": "HD Kanye West Interrupts Taylor Swift at the 2009 MTV Video Music Awards",
         "canal": "OCCULT "
+      }
+    },
+    {
+      "id": "frases-tele-022",
+      "mazo": "frases-tele",
+      "quien": "Ed Sullivan",
+      "frase": "Ladies and gentlemen… the Beatles!",
+      "anio": 1964,
+      "youtube": "Qxn36MbVu34",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Presentando a los Beatles en su primera vez en la televisión de Estados Unidos",
+      "traduccion": "Damas y caballeros… ¡los Beatles!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Beatles - Ed Sullivan Intro NYC#1 (Colorized Clip)",
+        "canal": "Rare Beatles yt"
+      }
+    },
+    {
+      "id": "frases-tele-023",
+      "mazo": "frases-tele",
+      "quien": "Richard Nixon",
+      "frase": "Sock it to me?",
+      "anio": 1968,
+      "youtube": "GXf9FsjLcOM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Apareciendo por sorpresa en el programa de humor «Laugh-In», en plena campaña presidencial",
+      "traduccion": "¿Me la dan a mí?",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Rowan & Martin's Laugh-In S02E01 Richard Nixon: \"Sock it to me?\"",
+        "canal": "Movie Samples"
+      }
+    },
+    {
+      "id": "frases-tele-024",
+      "mazo": "frases-tele",
+      "quien": "Príncipe Carlos",
+      "frase": "—And I suppose in love? —Of course. —Whatever «in love» means",
+      "anio": 1981,
+      "youtube": "eUtF034h41Q",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la entrevista por su compromiso con Lady Di",
+      "traduccion": "—¿Y supongo que enamorados? —Por supuesto. —Lo que sea que signifique «enamorados»",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Charles & Diana - \"Whatever In Love Means\"",
+        "canal": "politicsworldwide"
+      }
+    },
+    {
+      "id": "frases-tele-025",
+      "mazo": "frases-tele",
+      "quien": "Lady Di",
+      "frase": "Well, there were three of us in this marriage, so it was a bit crowded",
+      "anio": 1995,
+      "youtube": "Ocw_OXfZckU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la famosa entrevista de la BBC, hablando de Camilla",
+      "traduccion": "Bueno, éramos tres en este matrimonio, así que estaba un poco lleno",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Princess Diana amazing words about Camilla",
+        "canal": "119alias"
+      }
+    },
+    {
+      "id": "frases-tele-026",
+      "mazo": "frases-tele",
+      "quien": "Seinfeld (el nazi de la sopa)",
+      "frase": "No soup for you!",
+      "anio": 1995,
+      "youtube": "ryNxl-lpOME",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Seinfeld»",
+      "traduccion": "¡No hay sopa para vos!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Seinfeld: No Soup For You (Clip) | TBS",
+        "canal": "TBS"
+      }
+    },
+    {
+      "id": "frases-tele-027",
+      "mazo": "frases-tele",
+      "quien": "Ross (David Schwimmer)",
+      "frase": "We were on a break!",
+      "anio": 1997,
+      "youtube": "6OHTvBhwHdo",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Friends», peleando con Rachel",
+      "traduccion": "¡Nos habíamos dado un tiempo!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Friends: WE WERE ON A BREAK! (Clip) | TBS",
+        "canal": "TBS"
+      }
+    },
+    {
+      "id": "frases-tele-028",
+      "mazo": "frases-tele",
+      "quien": "Anne Robinson",
+      "frase": "You are the weakest link. Goodbye!",
+      "anio": 2000,
+      "youtube": "1Q-F27sA9G4",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Conduciendo el programa de preguntas «The Weakest Link»",
+      "traduccion": "Sos el eslabón más débil. ¡Adiós!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "YOU ARE THE WEAKEST LINK GOODBYE",
+        "canal": "James Booker"
+      }
+    },
+    {
+      "id": "frases-tele-029",
+      "mazo": "frases-tele",
+      "quien": "Donald Trump",
+      "frase": "You're fired!",
+      "anio": 2010,
+      "youtube": "ekUJPxMqteY",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Conduciendo el reality «The Celebrity Apprentice»",
+      "traduccion": "¡Estás despedido!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Flashback: Watch Trump ‘Fire’ Blagojevich on ‘The Celebrity Apprentice’ | NBC Chicago",
+        "canal": "NBC Chicago"
+      }
+    },
+    {
+      "id": "frases-tele-030",
+      "mazo": "frases-tele",
+      "quien": "Walter White (Bryan Cranston)",
+      "frase": "I am not in danger, Skyler. I am the danger. A guy opens his door and gets shot, and you think that of me? No. I am the one who knocks!",
+      "anio": 2011,
+      "youtube": "Ca3kPemW2CE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Breaking Bad»",
+      "traduccion": "No estoy en peligro, Skyler. Yo soy el peligro. ¿Un tipo abre la puerta y le disparan, y pensás eso de mí? No. ¡Yo soy el que golpea la puerta!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Breaking Bad - I Am the One Who Knocks Scene (S4E6) | Rotten Tomatoes TV",
+        "canal": "Rotten Tomatoes TV"
+      }
+    },
+    {
+      "id": "frases-tele-031",
+      "mazo": "frases-tele",
+      "quien": "Walter White (Bryan Cranston)",
+      "frase": "—Say my name. —Heisenberg. —You're goddamn right",
+      "anio": 2012,
+      "youtube": "MPYlxeG-8_w",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Breaking Bad»",
+      "traduccion": "—Decí mi nombre. —Heisenberg. —Exactamente",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Breaking Bad - Say My Name Scene (S5E7) | Rotten Tomatoes TV",
+        "canal": "Rotten Tomatoes TV"
+      }
+    },
+    {
+      "id": "frases-tele-032",
+      "mazo": "frases-tele",
+      "quien": "Anne Hathaway",
+      "frase": "It came true!",
+      "anio": 2013,
+      "youtube": "k_b5xav1jls",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Al ganar el Oscar a mejor actriz de reparto por «Los miserables»",
+      "traduccion": "¡Se hizo realidad!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Anne Hathaway Wins Best Supporting Actress: 85th Oscars (2013)",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-033",
+      "mazo": "frases-tele",
+      "quien": "Frances McDormand",
+      "frase": "I have two words to leave with you tonight, ladies and gentlemen: inclusion rider",
+      "anio": 2018,
+      "youtube": "4gU6CpQk6BE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Al ganar el Oscar a mejor actriz, después de pedir que se pararan todas las mujeres nominadas",
+      "traduccion": "Les dejo dos palabras esta noche, damas y caballeros: cláusula de inclusión",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Frances McDormand wins Best Actress",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-034",
+      "mazo": "frases-tele",
+      "quien": "Bong Joon-ho",
+      "frase": "I'm ready to drink tonight, until next morning",
+      "anio": 2020,
+      "youtube": "ekMl5VHBH4I",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Al ganar el Oscar a mejor director por «Parásitos»",
+      "traduccion": "Estoy listo para tomar esta noche, hasta mañana a la mañana",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Bong Joon Ho wins Best Director | 92nd Oscars (2020)",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-035",
+      "mazo": "frases-tele",
+      "quien": "Chapulín Colorado (Roberto Gómez Bolaños)",
+      "frase": "¡No contaban con mi astucia!",
+      "anio": 1973,
+      "youtube": "TvioHO4ps2g",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «El Chapulín Colorado»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "No contaban con mi astucia!! #chapulincolorado #chavodel8",
+        "canal": "Acertijo Lagartijo"
+      }
+    },
+    {
+      "id": "frases-tele-036",
+      "mazo": "frases-tele",
+      "quien": "Chavo del 8 (Roberto Gómez Bolaños)",
+      "frase": "Fue sin querer queriendo",
+      "anio": 1973,
+      "youtube": "gMtQrSIfMKs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «El Chavo del 8»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sin querer... queriendo | El Chavo del 8 | Estreno hoy por Las Estrellas",
+        "canal": "El Chavo del 8"
+      }
+    },
+    {
+      "id": "frases-tele-037",
+      "mazo": "frases-tele",
+      "quien": "Homero Simpson",
+      "frase": "D'oh!",
+      "anio": 1989,
+      "youtube": "cnaeIAEp2pU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «Los Simpson»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Simpsons:Many D'ohs of Homer",
+        "canal": "GoldenApple✔"
+      }
+    },
+    {
+      "id": "frases-tele-038",
+      "mazo": "frases-tele",
+      "quien": "Bart Simpson",
+      "frase": "¡Ay, caramba!",
+      "anio": 1990,
+      "youtube": "pCH1YHzlWZw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «Los Simpson»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Bart Simpson's First Words - Ay Caramba!",
+        "canal": "Bashar Kamal Eddin"
+      }
+    },
+    {
+      "id": "frases-tele-039",
+      "mazo": "frases-tele",
+      "quien": "Pepe Argento (Guillermo Francella)",
+      "frase": "¡Pedazo de boludo!",
+      "anio": 2005,
+      "youtube": "4aYIQvQDg5Q",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «Casados con hijos»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Pedazo de Boludoooooo - Casados Con Hijos",
+        "canal": "geniowe2002"
+      }
+    },
+    {
+      "id": "frases-tele-040",
+      "mazo": "frases-tele",
+      "quien": "Ned Stark (Sean Bean)",
+      "frase": "Winter is coming",
+      "anio": 2011,
+      "youtube": "DuG5B_SyqKw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En el primer capítulo de «Game of Thrones»",
+      "traduccion": "Se viene el invierno",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Game of Thrones 1x1 - Winter Is Coming | King Arrived Winterfell",
+        "canal": "Best Scenes"
       }
     }
   ]
