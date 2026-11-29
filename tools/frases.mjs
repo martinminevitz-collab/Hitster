@@ -10,6 +10,7 @@
  *   corta:S      segundo en que se corta durante el turno (justo antes del final de la frase)
  *   hasta:S      segundo en que termina el pedazo completo, que se ve al dar vuelta la carta
  *   fuera        no sale en el juego
+ *   pendiente    todavía falta marcar los cortes (en cortes.html); no sale en el juego
  * Contexto: dónde o cuándo la dijo (se muestra al dar vuelta). Traducción: solo si la frase no está en castellano.
  * En la cabecera del archivo: "# nombre: ..." y opcionalmente "# pregunta: dónde o cuándo lo dijo"
  * (qué hay que decir para la segunda ficha; si no está, es "quién lo dijo").
@@ -52,8 +53,8 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
     const yt = val("youtube");
     const fr = { id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, quien, frase, anio: parseInt(a, 10) || null,
       youtube: yt ? (yt.match(/([\w-]{11})/) || [])[1] || null : null, desde: seg(val("desde")) ?? 0, corta: seg(val("corta")), hasta: seg(val("hasta")),
-      contexto: contexto || null, traduccion: traduccion || null, pregunta, fuera: o.includes("fuera") };
-    if (!fr.fuera) {
+      contexto: contexto || null, traduccion: traduccion || null, pregunta, fuera: o.includes("fuera"), pendiente: o.includes("pendiente") };
+    if (!fr.fuera && !fr.pendiente) {
       if (!fr.anio) problemas.push(`${fr.id} (${frase}): falta el año`);
       if (!fr.youtube) problemas.push(`${fr.id} (${frase}): falta el video (youtube:ID)`);
       if (fr.corta == null || fr.corta <= fr.desde) problemas.push(`${fr.id} (${frase}): "corta" tiene que ser después de "desde"`);
@@ -80,6 +81,7 @@ for (const fr of frases) {
 }
 
 fs.writeFileSync(SALIDA, JSON.stringify({ mazos, frases }, null, 2) + "\n");
-const activas = frases.filter(f => !f.fuera);
-console.log(`${activas.length} frases en ${mazos.length} mazo(s): ` + mazos.map(m => `${m.nombre} ${activas.filter(f => f.mazo === m.id).length}`).join(", ") + ".");
+const activas = frases.filter(f => !f.fuera && !f.pendiente);
+const pend = frases.filter(f => f.pendiente && !f.fuera).length;
+console.log(`${activas.length} frases en ${mazos.length} mazo(s): ` + mazos.map(m => `${m.nombre} ${activas.filter(f => f.mazo === m.id).length}`).join(", ") + "." + (pend ? ` Pendientes de marcar: ${pend}.` : ""));
 if (problemas.length) console.log("\nPara revisar:\n- " + problemas.join("\n- "));

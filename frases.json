@@ -40,6 +40,7 @@
       "traduccion": "Brindo por vos, pequeña",
       "pregunta": "de qué película es",
       "fuera": true,
+      "pendiente": false,
       "verificacion": {
         "ok": false,
         "motivo": "no se puede ver dentro del juego"
@@ -59,6 +60,7 @@
       "traduccion": "Le voy a hacer una oferta que no va a poder rechazar",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "I'm gonna make him an offer he can't refuse",
@@ -79,6 +81,7 @@
       "traduccion": "Mi mamá siempre decía que la vida es como una caja de bombones. Nunca sabés lo que te va a tocar",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Forrest Gump - \"Life is like a box of chocolate\"",
@@ -99,6 +102,7 @@
       "traduccion": "Houston, tenemos un problema",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Apollo 13 1995 - Houston, We Have A Problem",
@@ -119,6 +123,7 @@
       "traduccion": "¡Mostrame la plata!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"Show Me The Money\" | Jerry Maguire",
@@ -139,6 +144,7 @@
       "traduccion": "¡Soy el rey del mundo!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Titanic 3D | \"I'm the King of the World\" | Official Clip HD",
@@ -159,6 +165,7 @@
       "traduccion": "Francamente, querida, me importa un bledo",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Gone with the Wind (1939)- Franky, My Dear, I Don't Give a Damn Scene HD Clip",
@@ -179,6 +186,7 @@
       "traduccion": "Vas a necesitar un barco más grande",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"You're gonna need a bigger boat\" | Jaws | Screen Bites",
@@ -199,6 +207,7 @@
       "traduccion": "¡Acá está Johnny!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "The Shining (HD) - \"Here's Johnny\" Scene - 720p",
@@ -219,6 +228,7 @@
       "traduccion": "E.T. teléfono, casa",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "E.T. Phone Home - E.T.: The Extra-Terrestrial (4/10) Movie CLIP (1982) HD",
@@ -239,6 +249,7 @@
       "traduccion": "Siento la necesidad… ¡la necesidad de velocidad!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Top Gun | “I feel the need, the need for speed” | Maverick and Goose | Tom Cruise & Anthony Edwards",
@@ -259,6 +270,7 @@
       "traduccion": "¡Esto no es volar, es caer con estilo! ¡Al infinito y más allá!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Toy Story 1995 - to infinity and beyond scene credit to Disney and Pixar",
@@ -279,6 +291,7 @@
       "traduccion": "Se da vuelta hacia mí y me dice: «¿Por qué tan serio?»",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "The Joker - Why so Serious? (Full Scene) HD",
@@ -299,6 +312,7 @@
       "traduccion": "—Soy inevitable. —Y yo… soy… Iron Man",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"I Am Iron Man\" | Avengers: Endgame | Official Clip",
@@ -319,6 +333,7 @@
       "traduccion": "Eh, Luke… Que la Fuerza te acompañe",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Han Solo tells Luke, \"May The Force Be With You\" STAR WARS: A NEW HOPE Scene (1977)",
@@ -339,6 +354,7 @@
       "traduccion": null,
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Esperando la Carroza \"Yo hago puchero, ella hace puchero, yo hago ravioles, ella hace ravioles...\"",
@@ -359,6 +375,7 @@
       "traduccion": "Si tomás la pastilla azul, la historia termina. Si tomás la roja, te quedás en el País de las Maravillas y te muestro qué tan profunda es la madriguera del conejo",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Matrix scenes: Red pill or blue pill clip",
@@ -379,6 +396,7 @@
       "traduccion": null,
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Nueve Reinas - Financistas   (completa)",
@@ -399,6 +417,7 @@
       "traduccion": "Padre de un hijo asesinado, esposo de una esposa asesinada, y tendré mi venganza, en esta vida o en la próxima",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "[HD] Gladiator - My name is Maximus Decimus Meridius",
@@ -419,6 +438,7 @@
       "traduccion": "—¿Aprendieron qué? —Sos un mago, Harry",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Harry Potter and the Philosopher's Stone - Clip: You're a Wizard, Harry",
@@ -439,6 +459,7 @@
       "traduccion": "Mi padre me enseñó muchas cosas acá. Me enseñó: mantené cerca a tus amigos, pero más cerca a tus enemigos",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "The Godfather 2   \"Keep Your Friends Close, But Your Enemies Closer\"",
@@ -459,6 +480,7 @@
       "traduccion": "¿Me hablás a mí? ¿Me hablás a mí? ¿Y entonces a quién carajo le estás hablando?",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Taxi Driver (5/8) Movie CLIP - You Talkin' to Me? (1976) HD",
@@ -479,6 +501,7 @@
       "traduccion": "Solo quiero decirle una cosa a mi esposa, que está en casa: ¡Eh, Adrian! ¡Lo logré!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Rocky II - Yo Adrian, I Did It!",
@@ -499,6 +522,7 @@
       "traduccion": "—Me dijo que vos lo mataste. —No. Yo soy tu padre",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "The Empire Strikes Back \"No, I am your father\"",
@@ -519,6 +543,7 @@
       "traduccion": "¡Necesito una reacción nuclear para generar los 1,21 gigavatios de electricidad que necesito! ¡1,21 gigavatios!",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "1.21 gigawatts?! - Dr. Brown & Marty - Back to the future",
@@ -539,6 +564,7 @@
       "traduccion": "No, simplemente digo que la vida… se abre camino",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Jeff Goldblum  Life Finds a Way Steven Spielberg Movie HD Jurassic Park  Movie CLIP",
@@ -559,6 +585,7 @@
       "traduccion": "¿Sabés cómo le dicen a un Cuarto de Libra con queso en París? Le dicen Royale con queso",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Royale With Cheese - Pulp Fiction (2/12) Movie CLIP (1994) HD",
@@ -579,10 +606,263 @@
       "traduccion": "Los ogros son como las cebollas. ¡Capas! Las cebollas tienen capas, los ogros tienen capas",
       "pregunta": "de qué película es",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Shrek | Ogres are like Onions",
         "canal": "Universal Pictures At Home"
+      }
+    },
+    {
+      "id": "frases-cine-029",
+      "mazo": "frases-cine",
+      "quien": "Judy Garland (Dorothy)",
+      "frase": "Toto, I've a feeling we're not in Kansas anymore",
+      "anio": 1939,
+      "youtube": "uPnfuczOWb8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El mago de Oz», al llegar a Oz",
+      "traduccion": "Toto, tengo la sensación de que ya no estamos en Kansas",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Toto, I have a feeling we're not in Kansas anymore - Wizard of Oz",
+        "canal": "Best Parts of Movies"
+      }
+    },
+    {
+      "id": "frases-cine-030",
+      "mazo": "frases-cine",
+      "quien": "Al Pacino (Michael Corleone)",
+      "frase": "I know it was you, Fredo. You broke my heart. You broke my heart!",
+      "anio": 1974,
+      "youtube": "DjUOBVAbGhQ",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El padrino II», dándole el beso a su hermano",
+      "traduccion": "Sé que fuiste vos, Fredo. Me rompiste el corazón. ¡Me rompiste el corazón!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"I know it was you, Fredo.\"",
+        "canal": "AD123188"
+      }
+    },
+    {
+      "id": "frases-cine-031",
+      "mazo": "frases-cine",
+      "quien": "Al Pacino (Tony Montana)",
+      "frase": "You wanna play rough? Okay. Say hello to my little friend!",
+      "anio": 1983,
+      "youtube": "j-uroeSgoS8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Scarface», en el tiroteo final",
+      "traduccion": "¿Querés jugar rudo? Bueno. ¡Saludá a mi amiguito!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "You wanna play rough? OK, say hello to my little friend! | SCARFACE",
+        "canal": "Best Quotes"
+      }
+    },
+    {
+      "id": "frases-cine-032",
+      "mazo": "frases-cine",
+      "quien": "Arnold Schwarzenegger (Terminator)",
+      "frase": "I'll be back",
+      "anio": 1984,
+      "youtube": "SZdVWKM1ILs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Terminator», en la comisaría",
+      "traduccion": "Voy a volver",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Terminator - I'll be back",
+        "canal": "SPECTRO 9"
+      }
+    },
+    {
+      "id": "frases-cine-033",
+      "mazo": "frases-cine",
+      "quien": "Patrick Swayze (Johnny)",
+      "frase": "Nobody puts Baby in a corner",
+      "anio": 1987,
+      "youtube": "28A9Jgo92GQ",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Dirty Dancing», antes del baile final",
+      "traduccion": "Nadie deja a Baby en un rincón",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nobody puts Baby in a corner",
+        "canal": "GreatGeorgeable"
+      }
+    },
+    {
+      "id": "frases-cine-034",
+      "mazo": "frases-cine",
+      "quien": "Christopher Lloyd (Doc Brown)",
+      "frase": "Roads? Where we're going, we don't need roads",
+      "anio": 1985,
+      "youtube": "jKgdy2haqnw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Volver al futuro», al final, cuando el DeLorean despega",
+      "traduccion": "¿Calles? A donde vamos, no necesitamos calles",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Back to the Future Part II (1989) - \"We Don't Need Roads\"",
+        "canal": "4K Archivist"
+      }
+    },
+    {
+      "id": "frases-cine-035",
+      "mazo": "frases-cine",
+      "quien": "Arnold Schwarzenegger (Terminator)",
+      "frase": "Hasta la vista, baby",
+      "anio": 1991,
+      "youtube": "D9HSPW6lMHM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Terminator 2: el juicio final», antes de dispararle al T-1000 congelado",
+      "traduccion": "Hasta la vista, nena",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Terminator 2 - Hasta la vista, baby",
+        "canal": "LoveMovieQuotes"
+      }
+    },
+    {
+      "id": "frases-cine-036",
+      "mazo": "frases-cine",
+      "quien": "Haley Joel Osment (Cole)",
+      "frase": "I see dead people",
+      "anio": 1999,
+      "youtube": "RoYEEjtDYKw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Sexto sentido», contándole su secreto al psicólogo",
+      "traduccion": "Veo gente muerta",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I See Dead People Scene | THE SIXTH SENSE (1999) Movie CLIP HD",
+        "canal": "JoBlo Movie Clips"
+      }
+    },
+    {
+      "id": "frases-cine-037",
+      "mazo": "frases-cine",
+      "quien": "Ian McKellen (Gandalf)",
+      "frase": "You shall not pass!",
+      "anio": 2001,
+      "youtube": "GwmJ76VjXaE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El señor de los anillos: la comunidad del anillo», frente al Balrog",
+      "traduccion": "¡No pasarás!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Lord of the Rings: The Fellowship of the Ring - \"You Shall Not Pass\" Clip [HD]",
+        "canal": "The Lord of the Rings"
+      }
+    },
+    {
+      "id": "frases-cine-038",
+      "mazo": "frases-cine",
+      "quien": "Cliff Robertson (tío Ben)",
+      "frase": "With great power comes great responsibility",
+      "anio": 2002,
+      "youtube": "b23wrRfy7SM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El hombre araña», en el auto con Peter Parker",
+      "traduccion": "Un gran poder conlleva una gran responsabilidad",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "with great power comes great responsibility",
+        "canal": "Tony Sokolski"
+      }
+    },
+    {
+      "id": "frases-cine-039",
+      "mazo": "frases-cine",
+      "quien": "Lacey Chabert (Gretchen)",
+      "frase": "On Wednesdays we wear pink",
+      "anio": 2004,
+      "youtube": "xBbOAVSBvpE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Chicas pesadas», explicándole las reglas a Cady",
+      "traduccion": "Los miércoles nos vestimos de rosa",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Mean Girls | On Wednesdays We Wear Pink | Paramount Movies",
+        "canal": "Paramount Movies"
+      }
+    },
+    {
+      "id": "frases-cine-040",
+      "mazo": "frases-cine",
+      "quien": "Guillermo Francella (Sandoval)",
+      "frase": "El tipo puede cambiar de todo: de cara, de casa, de familia, de novia, de religión, de Dios. Pero hay una cosa que no puede cambiar: no puede cambiar de pasión",
+      "anio": 2009,
+      "youtube": "05h0f5rT7uI",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El secreto de sus ojos»",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "No puede cambiar de pasión (El secreto de sus ojos, 2009)",
+        "canal": "FlixOlé"
       }
     },
     {
@@ -599,6 +879,7 @@
       "traduccion": "Asesiné una roca, herí una piedra, mandé al hospital a un ladrillo. Soy tan malo que hago enfermar a los remedios",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Muhammad Ali's poem",
@@ -619,6 +900,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Louis Van Gaal: \" ¡Tú eres muy malo! Interpretación siempre negativa, nunca positiva\". Año 1999",
@@ -639,6 +921,7 @@
       "traduccion": "Soy campeón de Europa, no soy uno más del montón. Creo que soy alguien especial",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"I'm a special one\" - Jose Mourinho's first Chelsea press conference",
@@ -659,6 +942,7 @@
       "traduccion": "Desde el fondo de mi corazón, gracias. ¿Qué puedo decir? La Mamba se va",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Mamba Out: RIP Kobe Bryant",
@@ -679,6 +963,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "SCD Messi renuncia a Argentina La selección para mi se terminó",
@@ -699,6 +984,7 @@
       "traduccion": "No lo puedo creer. No lo puedo creer. ¡Fútbol, maldita sea!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Alex Ferugson - Football, bloody hell.wmv",
@@ -719,6 +1005,7 @@
       "traduccion": "Mi estilo es impetuoso, mi defensa es impenetrable y soy feroz. Quiero tu corazón, quiero comerme a sus hijos",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Mike Tyson: I wanna Eat his children",
@@ -739,6 +1026,7 @@
       "traduccion": "Este otoño voy a llevar mi talento a South Beach y sumarme al Miami Heat",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "LeBron James in Miami (Nba Decision 2010)",
@@ -759,6 +1047,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Rueda de prensa 'porque' de Mourinho",
@@ -779,6 +1068,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Simeone:\"Si se cree y se trabaja, se puede\"",
@@ -799,6 +1089,7 @@
       "traduccion": "Así que soy un tipo totalmente normal. Soy el normal",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "New Liverpool manager Jurgen Klopp: I am 'the normal one'",
@@ -819,6 +1110,7 @@
       "traduccion": "Gané más Premier League solo que los otros 19 entrenadores juntos. Tres para mí y dos para ellos",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"3 for me & 2 for them!\" - Jose Mourinho reminds everyone about his Premier League titles",
@@ -839,6 +1131,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "😢El Kun Agüero anunció su retiro: \"He decidido dejar de jugar al fútbol\"⚽",
@@ -859,6 +1152,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": true,
+      "pendiente": false,
       "verificacion": {
         "ok": false,
         "motivo": "no se puede ver dentro del juego"
@@ -878,6 +1172,7 @@
       "traduccion": "¡Decile lo que vamos a hacer! —Flotar como una mariposa, picar como una abeja. ¡A pelear, muchacho, a pelear!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Float like a butterfly and sting like a bee. Rumble young man rumble",
@@ -898,6 +1193,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Pep Guardiola: Mourinho es el puto jefe, es el puto amo",
@@ -918,6 +1214,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Carlos Bilardo \"Lo único que importa es el resultado\" (1994)",
@@ -938,6 +1235,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Riquelme se cruzó con un periodista en su conferencia",
@@ -958,6 +1256,7 @@
       "traduccion": "Como dijiste, ahora soy una leyenda. Solo tengo que agrandar mi leyenda",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Usain Bolt admits 'I'm a legend' after 200m title in Moscow",
@@ -978,6 +1277,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "GALLARDO: \"QUE LA GENTE CREA PORQUE TIENE CON QUÉ CREER\"",
@@ -998,6 +1298,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"¿Qué mirás, bobo?\" | LioneI Messi, en llamas tras la victoria vs. Países Bajos",
@@ -1018,6 +1319,7 @@
       "traduccion": "Tengo 41 años. Jugué más de 1500 partidos en 24 años. Y ahora tengo que reconocer cuándo es el momento de terminar mi carrera",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Roger Federer announces tennis retirement: 'Bittersweet decision'",
@@ -1038,6 +1340,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": true,
+      "pendiente": false,
       "verificacion": {
         "ok": false,
         "motivo": "no se puede ver dentro del juego"
@@ -1057,6 +1360,7 @@
       "traduccion": "Hoy me considero el hombre con más suerte sobre la faz de la Tierra",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Gehrig delivers his famous speech at Yankee Stadium",
@@ -1077,6 +1381,7 @@
       "traduccion": "Estamos acá sentados, se supone que soy la figura del equipo, y estamos hablando de entrenamientos",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Allen Iverson \"Practice\" Rant",
@@ -1097,6 +1402,7 @@
       "traduccion": "Cuando yo noqueo gente, no se mueven más. ¿Quién carajo es ese tipo?",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Conor McGregor - Who The FUCK Is That Guy?",
@@ -1117,6 +1423,7 @@
       "traduccion": "—El que viene atrás es Alonso, te voy avisando el ritmo. —Dejame tranquilo, sé lo que estoy haciendo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "“Leave me alone, I know what I'm doing”   the best of Raikkonen",
@@ -1137,6 +1444,7 @@
       "traduccion": "Como dije, me siento como Benjamin Button: nací viejo, voy a morir joven",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"I feel like Benjamin Button\" - Zlatan Ibrahimovic",
@@ -1157,10 +1465,116 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Charla Motivacional de Lionel Messi Copa América 2021 con imágenes #selecciónargentina #lionelmessi",
         "canal": "COLORIN COLORADO"
+      }
+    },
+    {
+      "id": "frases-deporte-030",
+      "mazo": "frases-deporte",
+      "quien": "Muhammad Ali",
+      "frase": "I shook up the world! I shook up the world!",
+      "anio": 1964,
+      "youtube": "k_kGx3fvjg8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Recién ganada la pelea por el título con Sonny Liston",
+      "traduccion": "¡Sacudí al mundo! ¡Sacudí al mundo!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I shook up the world",
+        "canal": "Werner v.B."
+      }
+    },
+    {
+      "id": "frases-deporte-031",
+      "mazo": "frases-deporte",
+      "quien": "Víctor Hugo Morales",
+      "frase": "Barrilete cósmico… ¿de qué planeta viniste para dejar en el camino a tanto inglés?",
+      "anio": 1986,
+      "youtube": "lhDBR-djT1g",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Relatando el gol de Maradona a Inglaterra en el Mundial de México",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "BARRILETE COSMICO...¿DE QUE PLANETA VINISTE?",
+        "canal": "FERNANDO BRIZZI"
+      }
+    },
+    {
+      "id": "frases-deporte-032",
+      "mazo": "frases-deporte",
+      "quien": "Cristiano Ronaldo",
+      "frase": "¡Siiii!",
+      "anio": 2015,
+      "youtube": "jxDj4lRjje8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Al recibir el Balón de Oro, en la gala de la FIFA",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Cristiano Ronaldo Siuuu At Ballon d'or   2014",
+        "canal": "N5 Football"
+      }
+    },
+    {
+      "id": "frases-deporte-033",
+      "mazo": "frases-deporte",
+      "quien": "Fernando Alonso",
+      "frase": "GP2 engine, GP2… Argh!",
+      "anio": 2015,
+      "youtube": "k1_it-KIp6k",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Por la radio de Fórmula 1, quejándose del motor Honda en el GP de Japón",
+      "traduccion": "Motor de GP2, GP2… ¡Argh!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Fernando Alonso's \"GP2 engine\" team radio message for Honda F1 engine at 2015 Japanese GP",
+        "canal": "Pit Lane Reporter"
+      }
+    },
+    {
+      "id": "frases-deporte-034",
+      "mazo": "frases-deporte",
+      "quien": "Emiliano «Dibu» Martínez",
+      "frase": "Mirá que te como, hermano",
+      "anio": 2021,
+      "youtube": "fwlgX64UXQ8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la definición por penales con Colombia, en la semifinal de la Copa América",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MIRA QUE TE COMO HERMANO!!! (sin relator, subtitulado)",
+        "canal": "LETRIS C.B"
       }
     },
     {
@@ -1177,6 +1591,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "12 de junio de 1974 - Ultimo discurso de Juan Domingo Perón",
@@ -1197,6 +1612,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Peron: \"Estúpidos e imberbes\" echa a  Montoneros de Plaza de Mayo",
@@ -1217,6 +1633,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Si quieren venir, que vengan",
@@ -1237,6 +1654,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Con la Democracia se come, se educa y se cura - Raúl Alfonsín - Democracia",
@@ -1257,6 +1675,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Discurso Strassera \"Nunca Más\"",
@@ -1277,6 +1696,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Alfonsín: \"Felices Pascuas...  La casa está en orden\" - 1987",
@@ -1297,6 +1717,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "MENEM  SIGANME NO LOS VOY A DEFRAUDAR  RADICALES",
@@ -1317,6 +1738,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "De la Rúa Presidente 1999 (ARG) Spot Dicen que soy Aburrido",
@@ -1337,6 +1759,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Eduardo Duhalde - \"el que depositó dólares, recibirá dólares\"",
@@ -1357,6 +1780,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "VIDELA sobre los desaparecidos \"No tiene entidad, no está. Ni muerto ni vivo, está desaparecido”",
@@ -1377,6 +1801,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "El momento de la votación de Cobos",
@@ -1397,6 +1822,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Cristina Kirchner  Hay que tenerle miedo a Dios, y a mí un poquito (la verdad).mp4",
@@ -1417,6 +1843,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Veníamos bien pero pasaron cosas - Macri",
@@ -1437,6 +1864,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Alberto Fernández: Los argentinos venimos de los barcos",
@@ -1457,6 +1885,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "MILEI: \"ministerios AFUERA!!!\"",
@@ -1477,6 +1906,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Javier Milei advierte en su primer discurso de que «No hay plata»",
@@ -1497,6 +1927,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Discurso de Perón el 17 de octubre de 1945 - 'HD'",
@@ -1517,6 +1948,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "037. ULTIMO DISCURSO EVA PERON - CASA ROSADA / ARGENTINA 01 MAYO 52",
@@ -1537,6 +1969,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Crisis 2001 Duhalde por la Argentina está quebrada está fundida (2002)",
@@ -1557,6 +1990,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Mauricio Macri: \"(Scioli) en qué te has transformado\" - Argentina Debate - 15 noviembre 2015",
@@ -1577,6 +2011,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"Por sí o por no\", la propuesta de Sergio Massa a Javier Milei en el último debate presidencial",
@@ -1597,6 +2032,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Raul Alfonsin - Discurso de asuncion desde el historico Cabildo 1983",
@@ -1617,6 +2053,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Domingo Felipe Cavallo Un Dolar Un Peso CADENA NACIONAL ATC 1991",
@@ -1637,6 +2074,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Isabel Perón anuncia la muerte del General Perón [Colorizado]",
@@ -1657,6 +2095,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Fernando De La Rua declara el estado de sitio (2001)",
@@ -1677,6 +2116,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Adolfo Rodríguez Saá anuncia suspensión pago deuda externa (2001)",
@@ -1697,6 +2137,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Convicciones políticas: Néstor Kirchner",
@@ -1717,6 +2158,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Néstor Kirchner a los militares \"No tengo miedo, ni les tengo miedo\"",
@@ -1737,6 +2179,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Discurso de Galtieri rendicion en Malvinas (1982)",
@@ -1757,6 +2200,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Vengo a proponerles un sueño",
@@ -1777,6 +2221,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Aníbal Fernández: \"La pobreza en la Argentina es menor que en Alemania\"",
@@ -1797,6 +2242,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Macri Qué lindo es dar buenas noticias",
@@ -1817,6 +2263,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Javier Milei: el ajuste lo paga la casta",
@@ -1837,6 +2284,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"OCCIDENTE está en PELIGRO\": la advertencia de Milei en Davos",
@@ -1857,6 +2305,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "22 de agosto de 1951   El renunciamiento de Evita a la vicepresidencia",
@@ -1877,6 +2326,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Murió Carlos Menem: frases del expresidente que entraron a la historia",
@@ -1897,6 +2347,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Murió Carlos Menem: frases del expresidente que entraron a la historia",
@@ -1917,6 +2368,7 @@
       "traduccion": "Lucharemos en las playas, lucharemos en los aeródromos, lucharemos en los campos y en las calles, lucharemos en las colinas: nunca nos rendiremos",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Winston Churchill Speech We Shall Fight On The Beaches",
@@ -1937,6 +2389,7 @@
       "traduccion": "Así que, compatriotas: no pregunten qué puede hacer su país por ustedes, pregunten qué pueden hacer ustedes por su país",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "JFK's Famous Inaugural Address Passage",
@@ -1957,6 +2410,7 @@
       "traduccion": "Todos los hombres libres, vivan donde vivan, son ciudadanos de Berlín, y por eso, como hombre libre, me enorgullecen las palabras: «Soy un berlinés»",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"Ich bin ein Berliner\"",
@@ -1977,6 +2431,7 @@
       "traduccion": "Tengo un sueño: que mis cuatro hijos pequeños vivan un día en una nación donde no sean juzgados por el color de su piel, sino por su carácter",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Martin Luther King, Jr., \"I Have A Dream\" short clip",
@@ -1997,6 +2452,7 @@
       "traduccion": "Es un pequeño paso para el hombre, un gran salto para la humanidad",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "One Small Step For Man",
@@ -2017,6 +2473,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Abrirán las grandes alamedas",
@@ -2037,6 +2494,7 @@
       "traduccion": "La gente tiene que saber si su presidente es o no un delincuente. Bueno, yo no soy un delincuente",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Richard Nixon - \"I'm not a crook\"",
@@ -2057,6 +2515,7 @@
       "traduccion": "Señor Gorbachov, ¡derribe este muro!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "President Ronald Reagan Clip: \"Tear Down This Wall\"",
@@ -2077,6 +2536,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Chávez: Por Ahora",
@@ -2097,6 +2557,7 @@
       "traduccion": "Permítanme afirmar mi firme convicción de que a lo único que debemos temer es al miedo mismo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "FDR Nothing to Fear But Fear Itself 1933 Inaugural Address",
@@ -2117,6 +2578,7 @@
       "traduccion": "Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "John F. Kennedy: We choose to go to the moon, not because it is easy, but because it is hard.",
@@ -2137,6 +2599,7 @@
       "traduccion": "Den la vuelta ustedes si quieren. Esta dama no da la vuelta",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Margaret Thatcher 'the Lady's not for turning'",
@@ -2157,6 +2620,7 @@
       "traduccion": "No tuve relaciones sexuales con esa mujer, la señorita Lewinsky",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "USA: CLINTON DENIES HAVING AN AFFAIR WITH MONICA LEWINSKY UPDATE",
@@ -2177,6 +2641,7 @@
       "traduccion": "Cada nación, en cada región, tiene ahora una decisión que tomar: o están con nosotros, o están con los terroristas",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Either With Us Or With The Terrorists - Bush",
@@ -2197,6 +2662,7 @@
       "traduccion": "Debajo estaban las palabras: «Sigan hambrientos, sigan alocados»",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Steve Jobs: Stay Hungry, Stay Foolish",
@@ -2217,6 +2683,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Chávez llama \"diablo\" a George W. Bush en la ONU",
@@ -2237,6 +2704,7 @@
       "traduccion": "Hemos logrado tantas cosas: lo vamos a lograr",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Flüchtlingspolitik: \"Wir schaffen das\"-Statement von Angela Merkel am 31.08.2015",
@@ -2257,6 +2725,7 @@
       "traduccion": "Y sin embargo vienen todos a nosotros, los jóvenes, en busca de esperanza. ¡Cómo se atreven!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"How dare you?\" - Emotional Greta Thunberg attacks world leaders",
@@ -2277,6 +2746,7 @@
       "traduccion": "Es un ideal por el que espero vivir y que espero alcanzar. Pero si es necesario, es un ideal por el que estoy dispuesto a morir",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Nelson Mandela 'I Am Prepared to Die' Speech with subtitles transcript",
@@ -2297,6 +2767,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Proclama de Patria o Muerte por el Che",
@@ -2317,6 +2788,7 @@
       "traduccion": "Por lo tanto, renunciaré a la presidencia a partir del mediodía de mañana",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "President Richard Nixon - Address Announcing Resignation",
@@ -2337,6 +2809,7 @@
       "traduccion": "Quería que el Consejo de Ministros fuera el Senado. ¡No, no, no!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"No No No!\" - Thatcher's attack on EU power grab",
@@ -2357,6 +2830,7 @@
       "traduccion": "En palabras de uno de mis corresponsales más comprensivos, resultó ser un «annus horribilis» (un año horrible)",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Queen Elizabeth's ‘annus horribilis’ speech in 1992",
@@ -2377,6 +2851,7 @@
       "traduccion": "La consideraban una más del pueblo. Era la princesa del pueblo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Blair's Tribute to People's Princess Diana | Speeches Snippets | History",
@@ -2397,6 +2872,7 @@
       "traduccion": "Generaciones de estadounidenses respondieron con un simple credo que resume el espíritu de un pueblo: sí, podemos",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Barack Obama:  New Hampshire Speech (Yes We Can)",
@@ -2417,6 +2893,7 @@
       "traduccion": "Un niño, un maestro, un libro y una lapicera pueden cambiar el mundo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Malala Yousafzai United Nations Speech - One Child...",
@@ -2437,6 +2914,7 @@
       "traduccion": "Podrías poner a la mitad de los seguidores de Trump en lo que yo llamo la canasta de los deplorables",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Clinton: Trump supporters in 'basket of deplorables...",
@@ -2457,6 +2935,7 @@
       "traduccion": "Declaro ante todos ustedes que mi vida entera, sea larga o corta, estará dedicada a servirles",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Queen Elizabeth II 21 years old speech \" I Declare Before you All \" ORIGINAL VIDEO 21 April, 1947",
@@ -2477,6 +2956,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "El histórico discurso del Rey Juan Carlos el 23F",
@@ -2497,6 +2977,7 @@
       "traduccion": "Y les voy a decir: lean mis labios, no habrá nuevos impuestos",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "George H W Bush read my lips",
@@ -2517,6 +2998,7 @@
       "traduccion": "Antes de que el obispo bendiga al pueblo, les pido que ustedes recen al Señor para que me bendiga",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "El primer saludo de Francisco",
@@ -2537,6 +3019,7 @@
       "traduccion": "Y con esto, solo me quedan dos palabras por decir: Obama se va",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Obama Mic Drop \"Obama Out\"",
@@ -2557,6 +3040,7 @@
       "traduccion": "No sea maleducado. No le voy a dar una pregunta. Ustedes son noticias falsas",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "2017: Trump to CNN: \"You are fake news\"",
@@ -2577,6 +3061,7 @@
       "traduccion": "Desde Dallas, Texas, la noticia, aparentemente oficial: el presidente Kennedy murió a la una de la tarde",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Walter Cronkite announcing the passing of President Kennedy on November 22, 1963",
@@ -2597,6 +3082,7 @@
       "traduccion": "¡No tengan miedo! ¡Abran, más aún, abran de par en par las puertas a Cristo!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Giovanni Paolo II - Non Abbiate Paura... Aprite le porte a Cristo!",
@@ -2617,6 +3103,7 @@
       "traduccion": "Esta masacre estadounidense se termina acá mismo y se termina ahora mismo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Donald Trump proclaims American carnage must end | Donald Trump inauguration",
@@ -2637,6 +3124,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "MARADONA, de niño \"Mi sueño es jugar el Mundial\"",
@@ -2657,6 +3145,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"ME CORTARON LAS PIERNAS\" | Así daba la noticia Diego Maradona del doping positivo en el Mundial 94",
@@ -2677,6 +3166,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "60 frases de DIEGO MARADONA en el día de su cumpleaños | Hashtag Fútbol",
@@ -2697,6 +3187,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "60 frases de DIEGO MARADONA en el día de su cumpleaños | Hashtag Fútbol",
@@ -2717,6 +3208,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "El emotivo discurso de Maradona el día de su despedida: \"La pelota no se mancha\"",
@@ -2737,6 +3229,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "El emotivo discurso de Maradona el día de su despedida: \"La pelota no se mancha\"",
@@ -2757,6 +3250,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Gracias a la pelota - Diego Armando Maradona en La noche del 10",
@@ -2777,6 +3271,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona ADMITE por PRIMERA VEZ la Mano de Dios en La Noche del Diez",
@@ -2797,6 +3292,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona Y Hugo Chavez ''Hechemos a Bush'' Gringos Fuera de Latinoamerica",
@@ -2817,6 +3313,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona: ¡Qué jugador nos perdimos! (de \"Maradona by Kusturica\")",
@@ -2837,6 +3334,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona: \"A los que no creían, que la chupen\"",
@@ -2857,6 +3355,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "MARADONA (Passman, la tenés adentro)",
@@ -2877,6 +3376,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "MARADONA, Se nos escapo la Tortuga, (frase celebre)",
@@ -2897,6 +3397,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona Conferencia Despues de Goliada Alemana''TROMPADA DE MOHAMED ALI''asi lo comparo",
@@ -2917,6 +3418,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Diego Maradona: \"Grondona me mintió y Bilardo me traicionó\" - (28/07/2010)",
@@ -2937,6 +3439,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Diego Maradona: \"Grondona me mintió y Bilardo me traicionó\" - (28/07/2010)",
@@ -2957,6 +3460,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona: “Grondona nos entregó en la final del 90”",
@@ -2977,6 +3481,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona: \"A Messi dale una pelota y que la Copa del Mundo se quede en la FIFA\"",
@@ -2997,6 +3502,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona RE CALIENTE luego del empate de Argentina con Islandia: \"Sampaoli es una vergüenza\"",
@@ -3017,6 +3523,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Diego Maradona criticizes Messi for going to the bathroom 20 times before a game",
@@ -3037,6 +3544,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "60 frases de DIEGO MARADONA en el día de su cumpleaños | Hashtag Fútbol",
@@ -3057,6 +3565,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona: \"A Burlando lo conozco de mañana, madrugada, noche y contranoche\"",
@@ -3077,6 +3586,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Mundial 1990 - El enojo de Maradona con el norte de Italia: \"Es preferible la rabia que la lástima\"",
@@ -3097,6 +3607,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Hay que ser muy cagón para no defender a los jubilados",
@@ -3117,6 +3628,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona vs. Castrilli",
@@ -3137,6 +3649,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Diego Maradona sobre Pele",
@@ -3157,6 +3670,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "#Maradona “A veces me agarran bajones, pero pongo ´El Chavo´ y se me pasa todo”",
@@ -3177,6 +3691,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Diego Maradona: \"Yo soy blanco o negro, gris no voy a ser en mi vida\"",
@@ -3197,6 +3712,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "La vez que Maradona le respondió a Shilton",
@@ -3217,6 +3733,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona sobre Fidel Castro: \"Fue como mi segundo padre\"",
@@ -3237,6 +3754,7 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Diego Maradona: Gimnasia tiene que ser grande, grande, grande",
@@ -3257,10 +3775,32 @@
       "traduccion": null,
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Maradona: Pelé debería volver al museo",
         "canal": "Tribunadecuyo"
+      }
+    },
+    {
+      "id": "frases-maradona-033",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Lástima a nadie, maestro",
+      "anio": 2001,
+      "youtube": "yMzJjJtEc0k",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En una entrevista por televisión",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona -Lástima a nadie-",
+        "canal": "Nico Las"
       }
     },
     {
@@ -3277,6 +3817,7 @@
       "traduccion": "No puedo negar que les gusto. ¡Ahora mismo, les gusto!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Sally Field winning an Oscar® for \"Places in the Heart\"",
@@ -3297,6 +3838,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "DiFilm - Susana Gimenez - Dinosaurio vivo (1993)",
@@ -3317,6 +3859,7 @@
       "traduccion": "Este es un momento de alegría y quiero besarlos a todos, porque ustedes son la imagen de la alegría",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"Life Is Beautiful\" Wins Foreign Language Film: 1999 Oscars",
@@ -3337,6 +3880,7 @@
       "traduccion": "Y el Oscar es para… ¡Pedro!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"All About My Mother\" Wins Foreign Language Film: 2000 Oscars",
@@ -3357,6 +3901,7 @@
       "traduccion": "Dios mío… perdón. Este momento es mucho más grande que yo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Halle Berry Wins Best Actress: 74th Oscars (2002)",
@@ -3377,6 +3922,7 @@
       "traduccion": "Estamos en contra de esta guerra, señor Bush. ¡Qué vergüenza, señor Bush, qué vergüenza!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Michael Moore winning an Oscar® for \"Bowling for Columbine\"",
@@ -3397,6 +3943,7 @@
       "traduccion": "Quiero agradecerle a la Academia por no considerar el na'vi un idioma extranjero",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "\"The Secret in Their Eyes\" Wins Foreign Language Film: 2010 Oscars",
@@ -3417,6 +3964,7 @@
       "traduccion": "El cambio climático es real. Está pasando ahora mismo",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Leonardo DiCaprio winning Best Actor | 88th Oscars (2016)",
@@ -3437,6 +3985,7 @@
       "traduccion": "Chicos, perdón, no, hay un error. Moonlight, ustedes ganaron mejor película",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Oscars Mistake: Moonlight Wins Best Picture after La La Land Mistakenly Announced | ABC News",
@@ -3457,6 +4006,7 @@
       "traduccion": "¡Sacá el nombre de mi esposa de tu boca!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Watch the uncensored moment Will Smith smacks Chris Rock on stage at the Oscars, drops F-bomb",
@@ -3477,6 +4027,7 @@
       "traduccion": "No, a la mierda la dirección, demos los números de teléfono, que así es como vamos a juntar la plata",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Bob Geldof not saying \"GIVE US YOUR F***ING MONEY\" at Live Aid because he didn't (13/7/1985)",
@@ -3497,6 +4048,7 @@
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Torres Gemelas 2001 - Gran Hermano, Soledad Silveira",
@@ -3517,6 +4069,7 @@
       "traduccion": "Uno, dos, tres… ¡Vos te llevás un auto! ¡Vos te llevás un auto! ¡Todos se llevan un auto!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Oprah gives away a car to everybody on her show.",
@@ -3537,6 +4090,7 @@
       "traduccion": "—¡Algo te pasó! —¡El amor! ¡Estoy enamorado!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Tom Cruise - I'm in love",
@@ -3557,6 +4111,7 @@
       "traduccion": "No están en condiciones de darle lecciones al público sobre nada. No saben nada del mundo real. La mayoría de ustedes fue menos tiempo a la escuela que Greta Thunberg",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Ricky Gervais 2020: You're  in no position to lecture the public about anything...😁",
@@ -3577,6 +4132,7 @@
       "traduccion": "Bueno, cuando lo hace el presidente, eso significa que no es ilegal",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Nixon says, \"...but when the President does it, that means it is not illegal...\"",
@@ -3597,6 +4153,7 @@
       "traduccion": "¡Lo único que quieren todos ustedes es más, más, más, más, más! ¡Déjenla en paz!",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "LEAVE BRITNEY ALONE ORIGINAL VIDEO",
@@ -3617,6 +4174,7 @@
       "traduccion": "Tengo un cerebro distinto, tengo un corazón distinto. Tengo sangre de tigre",
       "pregunta": null,
       "fuera": true,
+      "pendiente": false,
       "verificacion": {
         "ok": false,
         "motivo": "no se puede ver dentro del juego"
@@ -3636,6 +4194,7 @@
       "traduccion": "Ustedes se paran nada más porque les da lástima que me caí, y eso da muchísima vergüenza",
       "pregunta": null,
       "fuera": true,
+      "pendiente": false,
       "verificacion": {
         "ok": false,
         "motivo": "no se puede ver dentro del juego"
@@ -3655,10 +4214,32 @@
       "traduccion": "Alguien me preguntó: ¿quién es tu héroe? Y le dije: soy yo dentro de diez años",
       "pregunta": null,
       "fuera": false,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
         "titulo": "Matthew McConaughey winning Best Actor | 86th Oscars (2014)",
         "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-021",
+      "mazo": "frases-tele",
+      "quien": "Kanye West",
+      "frase": "Yo, Taylor, I'm really happy for you, I'mma let you finish, but Beyoncé had one of the best videos of all time!",
+      "anio": 2009,
+      "youtube": "PwTx1VuMlqo",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Subiendo al escenario de los premios MTV mientras hablaba Taylor Swift",
+      "traduccion": "Taylor, me alegro mucho por vos, te voy a dejar terminar, ¡pero Beyoncé tuvo uno de los mejores videos de todos los tiempos!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "HD Kanye West Interrupts Taylor Swift at the 2009 MTV Video Music Awards",
+        "canal": "OCCULT "
       }
     }
   ]

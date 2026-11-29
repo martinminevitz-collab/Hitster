@@ -297,7 +297,7 @@ function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están
 }
 function buildDeck(id){
   const en=esMix(id)?new Set(mixIds(id)):null;
-  if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
+  if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&!t.pendiente&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
     .map((t,i)=>({id:i,key:t.id,fr:true,t:t.frase,a:t.quien,y:t.anio,yt:t.youtube,desde:t.desde||0,corta:t.corta,hasta:t.hasta,sk:"f:"+t.id,mz:t.mazo,ctx:t.contexto,tr:t.traduccion,q2:t.pregunta||"quién lo dijo"}));
   const deck=LIBS.musica.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos

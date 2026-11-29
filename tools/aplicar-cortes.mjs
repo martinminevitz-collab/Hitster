@@ -31,11 +31,12 @@ for (const [arch, cs] of Object.entries(porArchivo)) {
     if (!p[0] || !p[1]) return l;
     const c = cs[++n];
     if (!c) return l;
-    let o = (p[3] || "").split(",").map(x => x.trim()).filter(Boolean).filter(x => !/^(desde|corta|hasta):/i.test(x) && x !== "fuera");
+    let o = (p[3] || "").split(",").map(x => x.trim()).filter(Boolean).filter(x => !/^(desde|corta|hasta):/i.test(x) && x !== "fuera" && !(x === "pendiente" && c.corta != null));
     const yt = o.find(x => x.startsWith("youtube:"));
     o = o.filter(x => !x.startsWith("youtube:"));
     const viejo = Object.fromEntries((p[3] || "").split(",").map(x => x.trim().split(":")).filter(x => x.length === 2));
-    const nuevo = [yt, "desde:" + num(c.desde ?? viejo.desde), "corta:" + num(c.corta ?? viejo.corta), "hasta:" + num(c.hasta ?? viejo.hasta), ...o];
+    const campo = k => (c[k] ?? viejo[k]) != null ? k + ":" + num(Number(c[k] ?? viejo[k])) : null;
+    const nuevo = [yt, campo("desde"), campo("corta"), campo("hasta"), ...o];
     const estabaFuera = (p[3] || "").split(",").map(x => x.trim()).includes("fuera");
     if (c.fuera ?? estabaFuera) nuevo.push("fuera");
     p[3] = nuevo.filter(Boolean).join(", ");
