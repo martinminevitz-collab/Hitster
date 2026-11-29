@@ -426,6 +426,166 @@
       }
     },
     {
+      "id": "frases-cine-021",
+      "mazo": "frases-cine",
+      "quien": "Al Pacino (Michael Corleone)",
+      "frase": "My father taught me many things here. He taught me: keep your friends close, but your enemies closer",
+      "anio": 1974,
+      "youtube": "DfHJDLoGInM",
+      "desde": 0,
+      "corta": 13,
+      "hasta": 16,
+      "contexto": "«El padrino II»",
+      "traduccion": "Mi padre me enseñó muchas cosas acá. Me enseñó: mantené cerca a tus amigos, pero más cerca a tus enemigos",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Godfather 2   \"Keep Your Friends Close, But Your Enemies Closer\"",
+        "canal": "Jerry Carr"
+      }
+    },
+    {
+      "id": "frases-cine-022",
+      "mazo": "frases-cine",
+      "quien": "Robert De Niro (Travis Bickle)",
+      "frase": "You talkin' to me? You talkin' to me? Then who the hell else are you talkin' to?",
+      "anio": 1976,
+      "youtube": "-QWL-FwX4t4",
+      "desde": 34,
+      "corta": 50.8,
+      "hasta": 66,
+      "contexto": "«Taxi Driver», hablándole al espejo",
+      "traduccion": "¿Me hablás a mí? ¿Me hablás a mí? ¿Y entonces a quién carajo le estás hablando?",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Taxi Driver (5/8) Movie CLIP - You Talkin' to Me? (1976) HD",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-023",
+      "mazo": "frases-cine",
+      "quien": "Sylvester Stallone (Rocky)",
+      "frase": "I just want to say one thing to my wife who's home: Yo, Adrian! I did it!",
+      "anio": 1979,
+      "youtube": "kM_GyOyP05o",
+      "desde": 40,
+      "corta": 51.8,
+      "hasta": 60,
+      "contexto": "«Rocky II», después de ganarle a Apollo Creed",
+      "traduccion": "Solo quiero decirle una cosa a mi esposa, que está en casa: ¡Eh, Adrian! ¡Lo logré!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Rocky II - Yo Adrian, I Did It!",
+        "canal": "LORENZO FROM CHICAGO"
+      }
+    },
+    {
+      "id": "frases-cine-024",
+      "mazo": "frases-cine",
+      "quien": "James Earl Jones (voz de Darth Vader)",
+      "frase": "—He told me you killed him. —No. I am your father",
+      "anio": 1980,
+      "youtube": "mwtaM0GC-js",
+      "desde": 0,
+      "corta": 15.6,
+      "hasta": 24,
+      "contexto": "«El imperio contraataca», peleando con Luke",
+      "traduccion": "—Me dijo que vos lo mataste. —No. Yo soy tu padre",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Empire Strikes Back \"No, I am your father\"",
+        "canal": "Fave Movie Clips"
+      }
+    },
+    {
+      "id": "frases-cine-025",
+      "mazo": "frases-cine",
+      "quien": "Christopher Lloyd (Doc Brown)",
+      "frase": "I need a nuclear reaction to generate the 1.21 gigawatts of electricity I need! 1.21 gigawatts!",
+      "anio": 1985,
+      "youtube": "I5cYgRnfFDA",
+      "desde": 0,
+      "corta": 17.8,
+      "hasta": 24,
+      "contexto": "«Volver al futuro», cuando Marty llega a 1955",
+      "traduccion": "¡Necesito una reacción nuclear para generar los 1,21 gigavatios de electricidad que necesito! ¡1,21 gigavatios!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "1.21 gigawatts?! - Dr. Brown & Marty - Back to the future",
+        "canal": "Sabrina Paula"
+      }
+    },
+    {
+      "id": "frases-cine-026",
+      "mazo": "frases-cine",
+      "quien": "Jeff Goldblum (Ian Malcolm)",
+      "frase": "No, I'm simply saying that life, uh… finds a way",
+      "anio": 1993,
+      "youtube": "kiVVzxoPTtg",
+      "desde": 0,
+      "corta": 28,
+      "hasta": 30,
+      "contexto": "«Jurassic Park», cuando le dicen que los dinosaurios no pueden reproducirse",
+      "traduccion": "No, simplemente digo que la vida… se abre camino",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Jeff Goldblum  Life Finds a Way Steven Spielberg Movie HD Jurassic Park  Movie CLIP",
+        "canal": "Michael Brown"
+      }
+    },
+    {
+      "id": "frases-cine-027",
+      "mazo": "frases-cine",
+      "quien": "John Travolta (Vincent Vega)",
+      "frase": "You know what they call a Quarter Pounder with Cheese in Paris? They call it a Royale with Cheese",
+      "anio": 1994,
+      "youtube": "6Pkq_eBHXJ4",
+      "desde": 51,
+      "corta": 73,
+      "hasta": 78,
+      "contexto": "«Tiempos violentos (Pulp Fiction)», en el auto con Samuel L. Jackson",
+      "traduccion": "¿Sabés cómo le dicen a un Cuarto de Libra con queso en París? Le dicen Royale con queso",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Royale With Cheese - Pulp Fiction (2/12) Movie CLIP (1994) HD",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-028",
+      "mazo": "frases-cine",
+      "quien": "Mike Myers (Shrek)",
+      "frase": "Ogres are like onions. Layers! Onions have layers, ogres have layers",
+      "anio": 2001,
+      "youtube": "LEmFWRWLeGU",
+      "desde": 0,
+      "corta": 10,
+      "hasta": 18,
+      "contexto": "«Shrek», charlando con el Burro",
+      "traduccion": "Los ogros son como las cebollas. ¡Capas! Las cebollas tienen capas, los ogros tienen capas",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Shrek | Ogres are like Onions",
+        "canal": "Universal Pictures At Home"
+      }
+    },
+    {
       "id": "frases-deporte-001",
       "mazo": "frases-deporte",
       "quien": "Muhammad Ali",
@@ -881,6 +1041,126 @@
       "verificacion": {
         "ok": false,
         "motivo": "no se puede ver dentro del juego"
+      }
+    },
+    {
+      "id": "frases-deporte-024",
+      "mazo": "frases-deporte",
+      "quien": "Lou Gehrig",
+      "frase": "Today I consider myself the luckiest man on the face of the earth",
+      "anio": 1939,
+      "youtube": "nNLKPaThYkE",
+      "desde": 15,
+      "corta": 27,
+      "hasta": 36,
+      "contexto": "Despidiéndose en el estadio de los Yankees, enfermo de ELA",
+      "traduccion": "Hoy me considero el hombre con más suerte sobre la faz de la Tierra",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Gehrig delivers his famous speech at Yankee Stadium",
+        "canal": "MLB"
+      }
+    },
+    {
+      "id": "frases-deporte-025",
+      "mazo": "frases-deporte",
+      "quien": "Allen Iverson",
+      "frase": "We sitting here, I'm supposed to be the franchise player, and we in here talking about practice",
+      "anio": 2002,
+      "youtube": "tknXRyUEJtU",
+      "desde": 0,
+      "corta": 6.1,
+      "hasta": 13,
+      "contexto": "En una conferencia, cuando le preguntaron por qué faltaba a los entrenamientos",
+      "traduccion": "Estamos acá sentados, se supone que soy la figura del equipo, y estamos hablando de entrenamientos",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Allen Iverson \"Practice\" Rant",
+        "canal": "Best Sports Shorts"
+      }
+    },
+    {
+      "id": "frases-deporte-026",
+      "mazo": "frases-deporte",
+      "quien": "Conor McGregor",
+      "frase": "When I knock people out, they don't f*** move. Who the f*** is that guy?",
+      "anio": 2016,
+      "youtube": "jeC8LmfgigE",
+      "desde": 0,
+      "corta": 8.2,
+      "hasta": 12,
+      "contexto": "En una conferencia de la UFC, cuando apareció otro peleador a desafiarlo",
+      "traduccion": "Cuando yo noqueo gente, no se mueven más. ¿Quién carajo es ese tipo?",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Conor McGregor - Who The FUCK Is That Guy?",
+        "canal": "DoeNutz"
+      }
+    },
+    {
+      "id": "frases-deporte-027",
+      "mazo": "frases-deporte",
+      "quien": "Kimi Räikkönen",
+      "frase": "—Next guy behind you is Alonso, I'll keep you updated on the pace. —Just leave me alone, I know what I'm doing",
+      "anio": 2012,
+      "youtube": "F3d_Cu5Mzbk",
+      "desde": 0,
+      "corta": 12.5,
+      "hasta": 18,
+      "contexto": "Por la radio de Fórmula 1, camino a ganar el GP de Abu Dabi",
+      "traduccion": "—El que viene atrás es Alonso, te voy avisando el ritmo. —Dejame tranquilo, sé lo que estoy haciendo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "“Leave me alone, I know what I'm doing”   the best of Raikkonen",
+        "canal": "david satrio"
+      }
+    },
+    {
+      "id": "frases-deporte-028",
+      "mazo": "frases-deporte",
+      "quien": "Zlatan Ibrahimović",
+      "frase": "Like I said, I feel like Benjamin Button: I was born old, I will die young",
+      "anio": 2017,
+      "youtube": "FJSfiR37lvQ",
+      "desde": 37,
+      "corta": 54,
+      "hasta": 58,
+      "contexto": "En una entrevista en el Manchester United, cuando le preguntaron cómo seguía goleando pasados los 35",
+      "traduccion": "Como dije, me siento como Benjamin Button: nací viejo, voy a morir joven",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"I feel like Benjamin Button\" - Zlatan Ibrahimovic",
+        "canal": "Sky Sports Retro"
+      }
+    },
+    {
+      "id": "frases-deporte-029",
+      "mazo": "frases-deporte",
+      "quien": "Lionel Messi",
+      "frase": "Esta Copa se tenía que jugar en Argentina, y Dios la trajo acá para que la levantemos en el Maracaná",
+      "anio": 2021,
+      "youtube": "Pw6xWvk25YQ",
+      "desde": 44,
+      "corta": 61.6,
+      "hasta": 68,
+      "contexto": "En la arenga del vestuario antes de la final de la Copa América con Brasil",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Charla Motivacional de Lionel Messi Copa América 2021 con imágenes #selecciónargentina #lionelmessi",
+        "canal": "COLORIN COLORADO"
       }
     },
     {
@@ -3081,6 +3361,104 @@
         "ok": true,
         "titulo": "Ricky Gervais 2020: You're  in no position to lecture the public about anything...😁",
         "canal": "Cilay Pr"
+      }
+    },
+    {
+      "id": "frases-tele-016",
+      "mazo": "frases-tele",
+      "quien": "Richard Nixon",
+      "frase": "Well, when the President does it, that means that it is not illegal",
+      "anio": 1977,
+      "youtube": "dMt8qCl5fPk",
+      "desde": 0,
+      "corta": 2.8,
+      "hasta": 7,
+      "contexto": "En la famosa entrevista por televisión con David Frost, después del Watergate",
+      "traduccion": "Bueno, cuando lo hace el presidente, eso significa que no es ilegal",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nixon says, \"...but when the President does it, that means it is not illegal...\"",
+        "canal": "Robert Taylor"
+      }
+    },
+    {
+      "id": "frases-tele-017",
+      "mazo": "frases-tele",
+      "quien": "Chris Crocker",
+      "frase": "All you people want is more, more, more, more, more! Leave her alone!",
+      "anio": 2007,
+      "youtube": "ElXi7yDHyWo",
+      "desde": 33,
+      "corta": 48.4,
+      "hasta": 56,
+      "contexto": "En un video casero que se hizo viral defendiendo a Britney Spears",
+      "traduccion": "¡Lo único que quieren todos ustedes es más, más, más, más, más! ¡Déjenla en paz!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "LEAVE BRITNEY ALONE ORIGINAL VIDEO",
+        "canal": "WestIndianFlava"
+      }
+    },
+    {
+      "id": "frases-tele-018",
+      "mazo": "frases-tele",
+      "quien": "Charlie Sheen",
+      "frase": "I have a different brain, I have a different heart. I got tiger blood, man",
+      "anio": 2011,
+      "youtube": "h5aSa4tmVNM",
+      "desde": 159,
+      "corta": 164.2,
+      "hasta": 170,
+      "contexto": "En una entrevista por televisión, después de que lo echaran de su serie",
+      "traduccion": "Tengo un cerebro distinto, tengo un corazón distinto. Tengo sangre de tigre",
+      "pregunta": null,
+      "fuera": true,
+      "verificacion": {
+        "ok": false,
+        "motivo": "no se puede ver dentro del juego"
+      }
+    },
+    {
+      "id": "frases-tele-019",
+      "mazo": "frases-tele",
+      "quien": "Jennifer Lawrence",
+      "frase": "You guys are just standing up 'cause you feel bad that I fell, and that's really embarrassing",
+      "anio": 2013,
+      "youtube": "WDU7zLAd2-U",
+      "desde": 95,
+      "corta": 110.2,
+      "hasta": 116,
+      "contexto": "Al ganar el Oscar a mejor actriz, después de caerse en la escalera del escenario",
+      "traduccion": "Ustedes se paran nada más porque les da lástima que me caí, y eso da muchísima vergüenza",
+      "pregunta": null,
+      "fuera": true,
+      "verificacion": {
+        "ok": false,
+        "motivo": "no se puede ver dentro del juego"
+      }
+    },
+    {
+      "id": "frases-tele-020",
+      "mazo": "frases-tele",
+      "quien": "Matthew McConaughey",
+      "frase": "Somebody asked me: who's your hero? And I said: it's me in ten years",
+      "anio": 2014,
+      "youtube": "wD2cVhC-63I",
+      "desde": 206,
+      "corta": 221,
+      "hasta": 224,
+      "contexto": "Al ganar el Oscar a mejor actor por «El club de los desahuciados»",
+      "traduccion": "Alguien me preguntó: ¿quién es tu héroe? Y le dije: soy yo dentro de diez años",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Matthew McConaughey winning Best Actor | 86th Oscars (2014)",
+        "canal": "Oscars"
       }
     }
   ]
