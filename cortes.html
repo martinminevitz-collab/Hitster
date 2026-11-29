@@ -70,6 +70,13 @@ textarea{min-height:120px;font-family:var(--f-mono);font-size:12px}
   <aside class="card">
     <label for="mazo">Mazo</label>
     <select id="mazo"></select>
+    <label for="ver">Mostrar</label>
+    <select id="ver">
+      <option value="todas">Todas</option>
+      <option value="pend">Solo las que falta marcar</option>
+      <option value="cambio">Solo las que cambié</option>
+      <option value="fuera">Solo las que están afuera</option>
+    </select>
     <label for="buscar">Buscar</label>
     <input id="buscar" placeholder="Quién o parte de la frase">
     <div class="lista" id="lista"></div>
@@ -162,7 +169,12 @@ const idVideo = s => (String(s).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]
 /* ---------- lista ---------- */
 function pintarLista() {
   const m = $("mazo").value, q = $("buscar").value.trim().toLowerCase();
-  const fr = datos.frases.filter(f => f.mazo === m && (!q || (f.quien + " " + f.frase).toLowerCase().includes(q)));
+  const ver = $("ver").value;
+  const estado = f => { const c = cambios.editadas[f.id] || {};
+    if (c.fuera ?? f.fuera) return "fuera";
+    if (f.pendiente && c.corta == null) return "pend";
+    return cambios.editadas[f.id] ? "cambio" : "ok"; };
+  const fr = datos.frases.filter(f => (m === "todos" || f.mazo === m) && (ver === "todas" || estado(f) === ver) && (!q || (f.quien + " " + f.frase).toLowerCase().includes(q)));
   $("lista").innerHTML = fr.map(f => {
     const c = cambios.editadas[f.id];
     const tag = c ? (c.fuera ? '<span class="tag fuera">afuera</span>' : '<span class="tag cambio">cambiado</span>') : (f.fuera ? '<span class="tag fuera">afuera</span>' : f.pendiente ? '<span class="tag pend">falta marcar</span>' : "");
@@ -170,7 +182,7 @@ function pintarLista() {
   }).join("") || '<div class="aviso">No hay frases.</div>';
 }
 $("lista").onclick = e => { const b = e.target.closest("[data-id]"); if (b) abrir(datos.frases.find(f => f.id === b.dataset.id)); };
-$("mazo").onchange = pintarLista; $("buscar").oninput = pintarLista;
+$("mazo").onchange = pintarLista; $("buscar").oninput = pintarLista; $("ver").onchange = pintarLista;
 
 /* ---------- editor ---------- */
 function mostrar(panel) {
@@ -196,7 +208,7 @@ $("bNueva").onclick = () => {
   actual = { nueva: true }; marcas = {};
   $("datosNueva").classList.remove("oculto"); $("datosFrase").classList.add("oculto"); $("bFuera").classList.add("oculto");
   for (const id of ["nLink", "nQuien", "nAnio", "nFrase", "nContexto", "nTrad"]) $(id).value = "";
-  $("nMazo").value = $("mazo").value;
+  if ($("mazo").value !== "todos") $("nMazo").value = $("mazo").value;
   mostrar("editor"); pintarMarcas(); pintarLista();
   avisar("Pegá el link del video y tocá «Cargar el video».");
 };
@@ -279,7 +291,8 @@ $("bBorrar").onclick = () => {
 fetch("frases.json", { cache: "no-store" }).then(r => r.json()).then(j => {
   datos = j;
   const ops = j.mazos.map(m => `<option value="${m.id}">${m.nombre}</option>`).join("");
-  $("mazo").innerHTML = ops; $("nMazo").innerHTML = ops;
+  $("mazo").innerHTML = '<option value="todos">Todos los mazos</option>' + ops; $("nMazo").innerHTML = ops;
+  $("mazo").value = j.mazos[0].id;
   guardarLocal(); pintarLista();
 });
 const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
