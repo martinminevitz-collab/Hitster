@@ -1,11 +1,2348 @@
 {
   "mazos": [
     {
+      "id": "frases-cine",
+      "nombre": "Cine"
+    },
+    {
+      "id": "frases-deporte",
+      "nombre": "Deporte"
+    },
+    {
+      "id": "frases-historia-argentina",
+      "nombre": "Historia y política Argentina"
+    },
+    {
+      "id": "frases-historia-mundo",
+      "nombre": "Historia y política Mundo"
+    },
+    {
       "id": "frases-maradona",
       "nombre": "Maradona"
+    },
+    {
+      "id": "frases-tele",
+      "nombre": "Tele y espectáculos"
     }
   ],
   "frases": [
+    {
+      "id": "frases-cine-001",
+      "mazo": "frases-cine",
+      "quien": "Humphrey Bogart (Rick)",
+      "frase": "Here's looking at you, kid",
+      "anio": 1942,
+      "youtube": "kV4R4u09kD0",
+      "desde": 17,
+      "corta": 33,
+      "hasta": 40,
+      "contexto": "«Casablanca», despidiéndose de Ilsa en el aeropuerto",
+      "traduccion": "Brindo por vos, pequeña",
+      "pregunta": "de qué película es",
+      "fuera": true,
+      "verificacion": {
+        "ok": false,
+        "motivo": "no se puede ver dentro del juego"
+      }
+    },
+    {
+      "id": "frases-cine-002",
+      "mazo": "frases-cine",
+      "quien": "Marlon Brando (Vito Corleone)",
+      "frase": "I'm gonna make him an offer he can't refuse",
+      "anio": 1972,
+      "youtube": "SeldwfOwuL8",
+      "desde": 1,
+      "corta": 14.6,
+      "hasta": 17,
+      "contexto": "«El padrino»",
+      "traduccion": "Le voy a hacer una oferta que no va a poder rechazar",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I'm gonna make him an offer he can't refuse",
+        "canal": "IsiKermesse"
+      }
+    },
+    {
+      "id": "frases-cine-003",
+      "mazo": "frases-cine",
+      "quien": "Tom Hanks (Forrest Gump)",
+      "frase": "My mom always said life was like a box of chocolates. You never know what you're gonna get",
+      "anio": 1994,
+      "youtube": "CJh59vZ8ccc",
+      "desde": 26,
+      "corta": 38.8,
+      "hasta": 49,
+      "contexto": "«Forrest Gump», sentado en un banco de la parada del colectivo",
+      "traduccion": "Mi mamá siempre decía que la vida es como una caja de bombones. Nunca sabés lo que te va a tocar",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Forrest Gump - \"Life is like a box of chocolate\"",
+        "canal": "MylifeMyfilms"
+      }
+    },
+    {
+      "id": "frases-cine-004",
+      "mazo": "frases-cine",
+      "quien": "Tom Hanks (Jim Lovell)",
+      "frase": "Houston, we have a problem",
+      "anio": 1995,
+      "youtube": "Bti9_deF5gs",
+      "desde": 0,
+      "corta": 24,
+      "hasta": 29,
+      "contexto": "«Apollo 13», cuando explota un tanque de oxígeno de la nave",
+      "traduccion": "Houston, tenemos un problema",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Apollo 13 1995 - Houston, We Have A Problem",
+        "canal": "Movie Quotes"
+      }
+    },
+    {
+      "id": "frases-cine-005",
+      "mazo": "frases-cine",
+      "quien": "Cuba Gooding Jr. (Rod Tidwell)",
+      "frase": "Show me the money!",
+      "anio": 1996,
+      "youtube": "IpwSXWq1wwU",
+      "desde": 2,
+      "corta": 18.8,
+      "hasta": 24,
+      "contexto": "«Jerry Maguire», gritándole a Tom Cruise por teléfono",
+      "traduccion": "¡Mostrame la plata!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Show Me The Money\" | Jerry Maguire",
+        "canal": "NOW PLAYING"
+      }
+    },
+    {
+      "id": "frases-cine-006",
+      "mazo": "frases-cine",
+      "quien": "Leonardo DiCaprio (Jack)",
+      "frase": "I'm the king of the world!",
+      "anio": 1997,
+      "youtube": "ItjXTieWKyI",
+      "desde": 0,
+      "corta": 12.6,
+      "hasta": 18,
+      "contexto": "«Titanic», en la proa del barco",
+      "traduccion": "¡Soy el rey del mundo!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Titanic 3D | \"I'm the King of the World\" | Official Clip HD",
+        "canal": "20th Century Studios UK"
+      }
+    },
+    {
+      "id": "frases-cine-007",
+      "mazo": "frases-cine",
+      "quien": "Clark Gable (Rhett Butler)",
+      "frase": "Frankly, my dear, I don't give a damn",
+      "anio": 1939,
+      "youtube": "qd2887hknyU",
+      "desde": 0,
+      "corta": 25.5,
+      "hasta": 33,
+      "contexto": "«Lo que el viento se llevó», despidiéndose de Scarlett O'Hara",
+      "traduccion": "Francamente, querida, me importa un bledo",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Gone with the Wind (1939)- Franky, My Dear, I Don't Give a Damn Scene HD Clip",
+        "canal": "Movie Moments"
+      }
+    },
+    {
+      "id": "frases-cine-008",
+      "mazo": "frases-cine",
+      "quien": "Roy Scheider (Martin Brody)",
+      "frase": "You're gonna need a bigger boat",
+      "anio": 1975,
+      "youtube": "oKxsW8DKJQQ",
+      "desde": 52,
+      "corta": 73.6,
+      "hasta": 80,
+      "contexto": "«Tiburón», cuando ve al tiburón por primera vez",
+      "traduccion": "Vas a necesitar un barco más grande",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"You're gonna need a bigger boat\" | Jaws | Screen Bites",
+        "canal": "Screen Bites"
+      }
+    },
+    {
+      "id": "frases-cine-009",
+      "mazo": "frases-cine",
+      "quien": "Jack Nicholson (Jack Torrance)",
+      "frase": "Here's Johnny!",
+      "anio": 1980,
+      "youtube": "d-ABIIZV3vA",
+      "desde": 49,
+      "corta": 66.8,
+      "hasta": 72,
+      "contexto": "«El resplandor», rompiendo la puerta del baño con un hacha",
+      "traduccion": "¡Acá está Johnny!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Shining (HD) - \"Here's Johnny\" Scene - 720p",
+        "canal": "Bobzeda"
+      }
+    },
+    {
+      "id": "frases-cine-010",
+      "mazo": "frases-cine",
+      "quien": "E.T.",
+      "frase": "E.T. phone home",
+      "anio": 1982,
+      "youtube": "6xZif3WmG7I",
+      "desde": 131,
+      "corta": 153.8,
+      "hasta": 161,
+      "contexto": "«E.T., el extraterrestre», aprendiendo a hablar",
+      "traduccion": "E.T. teléfono, casa",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "E.T. Phone Home - E.T.: The Extra-Terrestrial (4/10) Movie CLIP (1982) HD",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-011",
+      "mazo": "frases-cine",
+      "quien": "Tom Cruise (Maverick)",
+      "frase": "I feel the need… the need for speed!",
+      "anio": 1986,
+      "youtube": "H0PB1Ccg0hs",
+      "desde": 0,
+      "corta": 10.3,
+      "hasta": 15,
+      "contexto": "«Top Gun», a coro con Goose",
+      "traduccion": "Siento la necesidad… ¡la necesidad de velocidad!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Top Gun | “I feel the need, the need for speed” | Maverick and Goose | Tom Cruise & Anthony Edwards",
+        "canal": "MovieLegend"
+      }
+    },
+    {
+      "id": "frases-cine-012",
+      "mazo": "frases-cine",
+      "quien": "Tim Allen (Buzz Lightyear)",
+      "frase": "This isn't flying, this is falling with style! To infinity and beyond!",
+      "anio": 1995,
+      "youtube": "UqBVPeYCxCw",
+      "desde": 108,
+      "corta": 115.8,
+      "hasta": 120,
+      "contexto": "«Toy Story», volando con Woody hacia el camión de la mudanza",
+      "traduccion": "¡Esto no es volar, es caer con estilo! ¡Al infinito y más allá!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Toy Story 1995 - to infinity and beyond scene credit to Disney and Pixar",
+        "canal": "PBS15 TV Network "
+      }
+    },
+    {
+      "id": "frases-cine-013",
+      "mazo": "frases-cine",
+      "quien": "Heath Ledger (el Guasón)",
+      "frase": "He turns to me and he says: «Why so serious?»",
+      "anio": 2008,
+      "youtube": "F_5dP_83O7o",
+      "desde": 15,
+      "corta": 35.8,
+      "hasta": 40,
+      "contexto": "«Batman: el caballero de la noche», contando cómo se hizo las cicatrices",
+      "traduccion": "Se da vuelta hacia mí y me dice: «¿Por qué tan serio?»",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Joker - Why so Serious? (Full Scene) HD",
+        "canal": "SmekarNGuitar"
+      }
+    },
+    {
+      "id": "frases-cine-014",
+      "mazo": "frases-cine",
+      "quien": "Robert Downey Jr. (Tony Stark)",
+      "frase": "—I am inevitable. —And I… am… Iron Man",
+      "anio": 2019,
+      "youtube": "yy98fTCa8SM",
+      "desde": 5,
+      "corta": 38.8,
+      "hasta": 44,
+      "contexto": "«Avengers: Endgame», chasqueando los dedos con las gemas del infinito",
+      "traduccion": "—Soy inevitable. —Y yo… soy… Iron Man",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"I Am Iron Man\" | Avengers: Endgame | Official Clip",
+        "canal": "Marvel Entertainment"
+      }
+    },
+    {
+      "id": "frases-cine-015",
+      "mazo": "frases-cine",
+      "quien": "Harrison Ford (Han Solo)",
+      "frase": "Hey, Luke… May the Force be with you",
+      "anio": 1977,
+      "youtube": "pOVnogzqkXw",
+      "desde": 84,
+      "corta": 100,
+      "hasta": 106,
+      "contexto": "«La guerra de las galaxias», antes del ataque a la Estrella de la Muerte",
+      "traduccion": "Eh, Luke… Que la Fuerza te acompañe",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Han Solo tells Luke, \"May The Force Be With You\" STAR WARS: A NEW HOPE Scene (1977)",
+        "canal": "JoBlo Movie Clips"
+      }
+    },
+    {
+      "id": "frases-cine-016",
+      "mazo": "frases-cine",
+      "quien": "Betiana Blum (Elvira)",
+      "frase": "Yo hago puchero, ella hace puchero; yo hago ravioles, ella hace ravioles",
+      "anio": 1985,
+      "youtube": "C69B34BSmE0",
+      "desde": 13,
+      "corta": 37.2,
+      "hasta": 46,
+      "contexto": "«Esperando la carroza», el día que cortaron el agua",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Esperando la Carroza \"Yo hago puchero, ella hace puchero, yo hago ravioles, ella hace ravioles...\"",
+        "canal": "Hernan GarciaTV2 (videos cortos)"
+      }
+    },
+    {
+      "id": "frases-cine-017",
+      "mazo": "frases-cine",
+      "quien": "Laurence Fishburne (Morpheus)",
+      "frase": "You take the blue pill, the story ends. You take the red pill, you stay in Wonderland, and I show you how deep the rabbit hole goes",
+      "anio": 1999,
+      "youtube": "Clcp5HLhAgk",
+      "desde": 0,
+      "corta": 9.4,
+      "hasta": 17,
+      "contexto": "«Matrix», ofreciéndole a Neo las dos pastillas",
+      "traduccion": "Si tomás la pastilla azul, la historia termina. Si tomás la roja, te quedás en el País de las Maravillas y te muestro qué tan profunda es la madriguera del conejo",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Matrix scenes: Red pill or blue pill clip",
+        "canal": "G Wiz, organized mixed content "
+      }
+    },
+    {
+      "id": "frases-cine-018",
+      "mazo": "frases-cine",
+      "quien": "Ricardo Darín (Marcos)",
+      "frase": "¿Putos? Putos no faltan. Lo que faltan son financistas",
+      "anio": 2000,
+      "youtube": "RdkadYqZOd4",
+      "desde": 57,
+      "corta": 83,
+      "hasta": 90,
+      "contexto": "«Nueve reinas»",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nueve Reinas - Financistas   (completa)",
+        "canal": "Cortos"
+      }
+    },
+    {
+      "id": "frases-cine-019",
+      "mazo": "frases-cine",
+      "quien": "Russell Crowe (Máximo)",
+      "frase": "Father to a murdered son, husband to a murdered wife, and I will have my vengeance, in this life or the next",
+      "anio": 2000,
+      "youtube": "I25Wp6ZLk7Y",
+      "desde": 10,
+      "corta": 26.6,
+      "hasta": 33,
+      "contexto": "«Gladiador», sacándose el casco frente al emperador Cómodo",
+      "traduccion": "Padre de un hijo asesinado, esposo de una esposa asesinada, y tendré mi venganza, en esta vida o en la próxima",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "[HD] Gladiator - My name is Maximus Decimus Meridius",
+        "canal": "stm22"
+      }
+    },
+    {
+      "id": "frases-cine-020",
+      "mazo": "frases-cine",
+      "quien": "Robbie Coltrane (Hagrid)",
+      "frase": "—Learned what? —You're a wizard, Harry",
+      "anio": 2001,
+      "youtube": "z9GwIeh5FIY",
+      "desde": 99,
+      "corta": 114.8,
+      "hasta": 119,
+      "contexto": "«Harry Potter y la piedra filosofal», el día que Harry cumple 11 años",
+      "traduccion": "—¿Aprendieron qué? —Sos un mago, Harry",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Harry Potter and the Philosopher's Stone - Clip: You're a Wizard, Harry",
+        "canal": "Harry Potter"
+      }
+    },
+    {
+      "id": "frases-deporte-001",
+      "mazo": "frases-deporte",
+      "quien": "Muhammad Ali",
+      "frase": "I murdered a rock, injured a stone, hospitalized a brick. I'm so mean I make medicine sick",
+      "anio": 1974,
+      "youtube": "yfqbscE8ZNA",
+      "desde": 8,
+      "corta": 23.9,
+      "hasta": 27,
+      "contexto": "Antes de la pelea con George Foreman en el Zaire",
+      "traduccion": "Asesiné una roca, herí una piedra, mandé al hospital a un ladrillo. Soy tan malo que hago enfermar a los remedios",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Muhammad Ali's poem",
+        "canal": "Fubo"
+      }
+    },
+    {
+      "id": "frases-deporte-002",
+      "mazo": "frases-deporte",
+      "quien": "Louis van Gaal",
+      "frase": "Tú eres muy malo… Interpretación siempre negativa, nunca positiva",
+      "anio": 1999,
+      "youtube": "4M-iF_zOTo4",
+      "desde": 0,
+      "corta": 15.8,
+      "hasta": 18,
+      "contexto": "Como DT del Barcelona, retando a un periodista",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Louis Van Gaal: \" ¡Tú eres muy malo! Interpretación siempre negativa, nunca positiva\". Año 1999",
+        "canal": "Dcb 13"
+      }
+    },
+    {
+      "id": "frases-deporte-003",
+      "mazo": "frases-deporte",
+      "quien": "José Mourinho",
+      "frase": "I'm European champion, so I'm not one out of the bottle. I think I'm a special one",
+      "anio": 2004,
+      "youtube": "hkZFko2Vsa8",
+      "desde": 4,
+      "corta": 22.2,
+      "hasta": 30,
+      "contexto": "En su presentación como DT del Chelsea",
+      "traduccion": "Soy campeón de Europa, no soy uno más del montón. Creo que soy alguien especial",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"I'm a special one\" - Jose Mourinho's first Chelsea press conference",
+        "canal": "Sky Sports Retro"
+      }
+    },
+    {
+      "id": "frases-deporte-004",
+      "mazo": "frases-deporte",
+      "quien": "Kobe Bryant",
+      "frase": "From the bottom of my heart, thank you. What can I say? Mamba out",
+      "anio": 2016,
+      "youtube": "55kziRLGUfk",
+      "desde": 0,
+      "corta": 13.8,
+      "hasta": 17,
+      "contexto": "Despidiéndose del público después de su último partido en la NBA",
+      "traduccion": "Desde el fondo de mi corazón, gracias. ¿Qué puedo decir? La Mamba se va",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Mamba Out: RIP Kobe Bryant",
+        "canal": "Fort Drew"
+      }
+    },
+    {
+      "id": "frases-deporte-005",
+      "mazo": "frases-deporte",
+      "quien": "Lionel Messi",
+      "frase": "Pensándolo mucho en el vestuario, creo que ya está: para mí la Selección ya se terminó",
+      "anio": 2016,
+      "youtube": "DnL4e_QYiKs",
+      "desde": 0,
+      "corta": 9.4,
+      "hasta": 13,
+      "contexto": "Después de perder la final de la Copa América Centenario con Chile",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "SCD Messi renuncia a Argentina La selección para mi se terminó",
+        "canal": "Super Cinco Deportes"
+      }
+    },
+    {
+      "id": "frases-deporte-006",
+      "mazo": "frases-deporte",
+      "quien": "Alex Ferguson",
+      "frase": "I can't believe it. I can't believe it. Football, bloody hell!",
+      "anio": 1999,
+      "youtube": "ZfDA4pADaWo",
+      "desde": 9,
+      "corta": 15.1,
+      "hasta": 18,
+      "contexto": "Como DT del Manchester United, después de dar vuelta la final de la Champions en el descuento",
+      "traduccion": "No lo puedo creer. No lo puedo creer. ¡Fútbol, maldita sea!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Alex Ferugson - Football, bloody hell.wmv",
+        "canal": "roeegeist"
+      }
+    },
+    {
+      "id": "frases-deporte-007",
+      "mazo": "frases-deporte",
+      "quien": "Mike Tyson",
+      "frase": "My style is impetuous, my defense is impregnable, and I'm just ferocious. I want your heart, I want to eat his children",
+      "anio": 2000,
+      "youtube": "O2FnsUFD_hU",
+      "desde": 8,
+      "corta": 22.3,
+      "hasta": 26,
+      "contexto": "Después de noquear a Lou Savarese, desafiando a Lennox Lewis",
+      "traduccion": "Mi estilo es impetuoso, mi defensa es impenetrable y soy feroz. Quiero tu corazón, quiero comerme a sus hijos",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Mike Tyson: I wanna Eat his children",
+        "canal": "Diffusion of Knowledge"
+      }
+    },
+    {
+      "id": "frases-deporte-008",
+      "mazo": "frases-deporte",
+      "quien": "LeBron James",
+      "frase": "In this fall, I'm going to take my talents to South Beach and join the Miami Heat",
+      "anio": 2010,
+      "youtube": "VyvavfpEwbI",
+      "desde": 0,
+      "corta": 9.3,
+      "hasta": 14,
+      "contexto": "En «The Decision», el programa en vivo donde anunció a qué equipo se iba",
+      "traduccion": "Este otoño voy a llevar mi talento a South Beach y sumarme al Miami Heat",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "LeBron James in Miami (Nba Decision 2010)",
+        "canal": "Matteo Brembilla"
+      }
+    },
+    {
+      "id": "frases-deporte-009",
+      "mazo": "frases-deporte",
+      "quien": "José Mourinho",
+      "frase": "Y mi cuestión es: ¿por qué? ¿Por qué no dejan a los otros equipos jugar contra ellos?",
+      "anio": 2011,
+      "youtube": "tKSCQFJaqtU",
+      "desde": 42,
+      "corta": 55,
+      "hasta": 60,
+      "contexto": "Como DT del Real Madrid, después de perder con el Barcelona en la Champions",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Rueda de prensa 'porque' de Mourinho",
+        "canal": "geomacbcn"
+      }
+    },
+    {
+      "id": "frases-deporte-010",
+      "mazo": "frases-deporte",
+      "quien": "Diego Simeone",
+      "frase": "Es algo mucho más importante, lo que estos chicos les transmiten a todos ustedes: que si se cree y si se trabaja, se puede",
+      "anio": 2014,
+      "youtube": "vKBHR6fBhko",
+      "desde": 23,
+      "corta": 38,
+      "hasta": 42,
+      "contexto": "Como DT del Atlético de Madrid, festejando la Liga de España",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Simeone:\"Si se cree y se trabaja, se puede\"",
+        "canal": "La Prensa. mx"
+      }
+    },
+    {
+      "id": "frases-deporte-011",
+      "mazo": "frases-deporte",
+      "quien": "Jürgen Klopp",
+      "frase": "So I'm a totally normal guy. I'm the normal one",
+      "anio": 2015,
+      "youtube": "Pb0tvv1ojUE",
+      "desde": 63,
+      "corta": 78.7,
+      "hasta": 83,
+      "contexto": "En su presentación como DT del Liverpool",
+      "traduccion": "Así que soy un tipo totalmente normal. Soy el normal",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "New Liverpool manager Jurgen Klopp: I am 'the normal one'",
+        "canal": "Onlooker UK"
+      }
+    },
+    {
+      "id": "frases-deporte-012",
+      "mazo": "frases-deporte",
+      "quien": "José Mourinho",
+      "frase": "I won more Premierships alone than the other 19 managers together. Three for me, and two for them",
+      "anio": 2018,
+      "youtube": "Kh9cJ9xydmI",
+      "desde": 4,
+      "corta": 22.8,
+      "hasta": 28,
+      "contexto": "Como DT del Manchester United, mostrando tres dedos en una conferencia",
+      "traduccion": "Gané más Premier League solo que los otros 19 entrenadores juntos. Tres para mí y dos para ellos",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"3 for me & 2 for them!\" - Jose Mourinho reminds everyone about his Premier League titles",
+        "canal": "Sky Sports Retro"
+      }
+    },
+    {
+      "id": "frases-deporte-013",
+      "mazo": "frases-deporte",
+      "quien": "Sergio Agüero",
+      "frase": "Bueno, que he decidido dejar de jugar al fútbol profesional",
+      "anio": 2021,
+      "youtube": "rRCLt7aFHZw",
+      "desde": 0,
+      "corta": 26,
+      "hasta": 34,
+      "contexto": "Anunciando su retiro en el Barcelona, por un problema en el corazón",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "😢El Kun Agüero anunció su retiro: \"He decidido dejar de jugar al fútbol\"⚽",
+        "canal": "CN7 Noticias"
+      }
+    },
+    {
+      "id": "frases-deporte-014",
+      "mazo": "frases-deporte",
+      "quien": "Lionel Messi",
+      "frase": "Me encanta el fútbol, disfruto estar en la Selección, y obviamente quiero seguir viviendo unos partidos más siendo campeón del mundo",
+      "anio": 2022,
+      "youtube": "3sdxpGqqpz8",
+      "desde": 93,
+      "corta": 106.8,
+      "hasta": 112,
+      "contexto": "En la cancha, minutos después de ganar el Mundial de Qatar",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": true,
+      "verificacion": {
+        "ok": false,
+        "motivo": "no se puede ver dentro del juego"
+      }
+    },
+    {
+      "id": "frases-deporte-015",
+      "mazo": "frases-deporte",
+      "quien": "Muhammad Ali",
+      "frase": "Tell him what we gonna do! —Float like a butterfly, sting like a bee. Rumble, young man, rumble!",
+      "anio": 1964,
+      "youtube": "rClP7bI9zeI",
+      "desde": 0,
+      "corta": 6.1,
+      "hasta": 12,
+      "contexto": "Antes de pelear por el título con Sonny Liston, a coro con su ayudante Bundini Brown",
+      "traduccion": "¡Decile lo que vamos a hacer! —Flotar como una mariposa, picar como una abeja. ¡A pelear, muchacho, a pelear!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Float like a butterfly and sting like a bee. Rumble young man rumble",
+        "canal": "Docunocimiento"
+      }
+    },
+    {
+      "id": "frases-deporte-016",
+      "mazo": "frases-deporte",
+      "quien": "Pep Guardiola",
+      "frase": "En esta sala, él es el puto jefe, el puto amo, es el que más sabe del mundo. Yo no quiero ni competir ni un instante",
+      "anio": 2011,
+      "youtube": "wbg1X9fXxmk",
+      "desde": 58,
+      "corta": 71.2,
+      "hasta": 78,
+      "contexto": "Como DT del Barcelona, respondiéndole a Mourinho antes de la semifinal de Champions",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Pep Guardiola: Mourinho es el puto jefe, es el puto amo",
+        "canal": "Fulbito y Fullvaso"
+      }
+    },
+    {
+      "id": "frases-deporte-017",
+      "mazo": "frases-deporte",
+      "quien": "Carlos Bilardo",
+      "frase": "Si hay gente más resultadista que yo en el mundo, no hay. Desde el año 60 vengo diciendo que lo único que importa es el resultado",
+      "anio": 1994,
+      "youtube": "bbeU_yPhwE0",
+      "desde": 15,
+      "corta": 23.1,
+      "hasta": 28,
+      "contexto": "En una entrevista de televisión, hablando de su forma de ver el fútbol",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Carlos Bilardo \"Lo único que importa es el resultado\" (1994)",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-deporte-018",
+      "mazo": "frases-deporte",
+      "quien": "Juan Román Riquelme",
+      "frase": "Somos el único puntero del fútbol argentino. Si a vos no te gusta cómo jugamos, ¿cómo juegan los otros equipos? ¿Seremos menos malos que los demás?",
+      "anio": 2012,
+      "youtube": "feGC3gv8LmI",
+      "desde": 33,
+      "corta": 64.8,
+      "hasta": 70,
+      "contexto": "En una conferencia de Boca, respondiéndole a un periodista",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Riquelme se cruzó con un periodista en su conferencia",
+        "canal": "Amo ElFutbol"
+      }
+    },
+    {
+      "id": "frases-deporte-019",
+      "mazo": "frases-deporte",
+      "quien": "Usain Bolt",
+      "frase": "As you said, I'm a legend now. I just have to add to my legend status",
+      "anio": 2013,
+      "youtube": "gbCbO51LYqI",
+      "desde": 3,
+      "corta": 16.3,
+      "hasta": 21,
+      "contexto": "Después de ganar los 200 metros en el Mundial de Atletismo de Moscú",
+      "traduccion": "Como dijiste, ahora soy una leyenda. Solo tengo que agrandar mi leyenda",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Usain Bolt admits 'I'm a legend' after 200m title in Moscow",
+        "canal": "The Guardian"
+      }
+    },
+    {
+      "id": "frases-deporte-020",
+      "mazo": "frases-deporte",
+      "quien": "Marcelo Gallardo",
+      "frase": "Nos vamos a enfocar, y que la gente crea, porque la verdad que tiene con qué creer en este equipo",
+      "anio": 2018,
+      "youtube": "5XeUYc6BxQA",
+      "desde": 470,
+      "corta": 481.2,
+      "hasta": 490,
+      "contexto": "Como DT de River, después de perder con Gremio la ida de la semifinal de la Libertadores",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "GALLARDO: \"QUE LA GENTE CREA PORQUE TIENE CON QUÉ CREER\"",
+        "canal": "La Máquina River"
+      }
+    },
+    {
+      "id": "frases-deporte-021",
+      "mazo": "frases-deporte",
+      "quien": "Lionel Messi",
+      "frase": "¿Qué mirás, bobo? ¿Qué mirás, bobo? Andá pa' allá, bobo",
+      "anio": 2022,
+      "youtube": "2zfzaoioxQg",
+      "desde": 0,
+      "corta": 4.8,
+      "hasta": 10,
+      "contexto": "En una entrevista en el Mundial de Qatar, después de ganarle a Países Bajos",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"¿Qué mirás, bobo?\" | LioneI Messi, en llamas tras la victoria vs. Países Bajos",
+        "canal": "Muy Independiente"
+      }
+    },
+    {
+      "id": "frases-deporte-022",
+      "mazo": "frases-deporte",
+      "quien": "Roger Federer",
+      "frase": "I am 41 years old. I've played more than 1500 matches over 24 years. And now I must recognize when it is time to end my competitive career",
+      "anio": 2022,
+      "youtube": "LvXr-P50VGo",
+      "desde": 25,
+      "corta": 45.9,
+      "hasta": 52,
+      "contexto": "En el video en que anunció su retiro del tenis",
+      "traduccion": "Tengo 41 años. Jugué más de 1500 partidos en 24 años. Y ahora tengo que reconocer cuándo es el momento de terminar mi carrera",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Roger Federer announces tennis retirement: 'Bittersweet decision'",
+        "canal": "Guardian Sport"
+      }
+    },
+    {
+      "id": "frases-deporte-023",
+      "mazo": "frases-deporte",
+      "quien": "Lionel Scaloni",
+      "frase": "No, no puedo levantar la mirada, lo siento, estoy muy emocionado. ¡Qué grupo de jugadores, hermano!",
+      "anio": 2026,
+      "youtube": "IpVZ1ry8CGE",
+      "desde": 0,
+      "corta": 8.8,
+      "hasta": 13,
+      "contexto": "Como DT de la Selección, en el Mundial 2026, después del partido con Egipto",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": true,
+      "verificacion": {
+        "ok": false,
+        "motivo": "no se puede ver dentro del juego"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-001",
+      "mazo": "frases-historia-argentina",
+      "quien": "Juan Domingo Perón",
+      "frase": "Llevo en mis oídos la más maravillosa música, que para mí es la palabra del pueblo argentino",
+      "anio": 1974,
+      "youtube": "vDt6MNjVu5s",
+      "desde": 38,
+      "corta": 56.2,
+      "hasta": 63,
+      "contexto": "Su último discurso en la Plaza de Mayo, el 12 de junio",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "12 de junio de 1974 - Ultimo discurso de Juan Domingo Perón",
+        "canal": "FENTOS"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-002",
+      "mazo": "frases-historia-argentina",
+      "quien": "Juan Domingo Perón",
+      "frase": "La calidad de la organización sindical a través de 20 años, pese a estos estúpidos que gritan",
+      "anio": 1974,
+      "youtube": "Mh8JxiTIzEY",
+      "desde": 127,
+      "corta": 151.5,
+      "hasta": 156,
+      "contexto": "El 1° de mayo, cuando echó a los Montoneros de la Plaza",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Peron: \"Estúpidos e imberbes\" echa a  Montoneros de Plaza de Mayo",
+        "canal": "La burbuja kirchnerista "
+      }
+    },
+    {
+      "id": "frases-historia-argentina-003",
+      "mazo": "frases-historia-argentina",
+      "quien": "Leopoldo Galtieri",
+      "frase": "Si quieren venir, que vengan: les presentaremos batalla",
+      "anio": 1982,
+      "youtube": "fcrn8dzFmYs",
+      "desde": 0,
+      "corta": 12.6,
+      "hasta": 19,
+      "contexto": "Desde el balcón de la Casa Rosada, en la Guerra de Malvinas",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Si quieren venir, que vengan",
+        "canal": "Claudio Uribe"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-004",
+      "mazo": "frases-historia-argentina",
+      "quien": "Raúl Alfonsín",
+      "frase": "Con la democracia se come, con la democracia se educa, con la democracia se cura",
+      "anio": 1983,
+      "youtube": "a7cpWVvMRiA",
+      "desde": 0,
+      "corta": 2.6,
+      "hasta": 8,
+      "contexto": "En la campaña presidencial",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Con la Democracia se come, se educa y se cura - Raúl Alfonsín - Democracia",
+        "canal": "Gustavo Damian Gonzalez"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-005",
+      "mazo": "frases-historia-argentina",
+      "quien": "Julio César Strassera",
+      "frase": "Quiero utilizar una frase que no me pertenece, porque pertenece ya a todo el pueblo argentino. Señores jueces: nunca más",
+      "anio": 1985,
+      "youtube": "eI-20kr5eKc",
+      "desde": 0,
+      "corta": 15,
+      "hasta": 20,
+      "contexto": "Fiscal, en el alegato del Juicio a las Juntas",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Discurso Strassera \"Nunca Más\"",
+        "canal": "Marcha Atrás"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-006",
+      "mazo": "frases-historia-argentina",
+      "quien": "Raúl Alfonsín",
+      "frase": "Hoy podemos todos dar gracias a Dios: la casa está en orden y no hay sangre",
+      "anio": 1987,
+      "youtube": "D2L0_bZwKJo",
+      "desde": 484,
+      "corta": 501.8,
+      "hasta": 509,
+      "contexto": "En la Semana Santa del levantamiento carapintada",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Alfonsín: \"Felices Pascuas...  La casa está en orden\" - 1987",
+        "canal": "La Tele del Recuerdo"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-007",
+      "mazo": "frases-historia-argentina",
+      "quien": "Carlos Menem",
+      "frase": "Los argentinos decidieron cambiar la historia. Por Dios, les pido que me sigan: no los voy a defraudar",
+      "anio": 1989,
+      "youtube": "IsLsJQzlRjE",
+      "desde": 3,
+      "corta": 11.8,
+      "hasta": 17,
+      "contexto": "En la campaña presidencial",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MENEM  SIGANME NO LOS VOY A DEFRAUDAR  RADICALES",
+        "canal": "JUAN ANTONIO VAZQUEZ"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-008",
+      "mazo": "frases-historia-argentina",
+      "quien": "Fernando de la Rúa",
+      "frase": "Dicen que soy aburrido. Aburrido… será que no manejo Ferraris",
+      "anio": 1999,
+      "youtube": "SWdX0INQQ-M",
+      "desde": 0.5,
+      "corta": 4.6,
+      "hasta": 8,
+      "contexto": "En un spot de la campaña presidencial",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "De la Rúa Presidente 1999 (ARG) Spot Dicen que soy Aburrido",
+        "canal": "Augusto Erbin"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-009",
+      "mazo": "frases-historia-argentina",
+      "quien": "Eduardo Duhalde",
+      "frase": "El que depositó dólares recibirá dólares, el que depositó pesos recibirá pesos",
+      "anio": 2002,
+      "youtube": "--L9efpChFw",
+      "desde": 0,
+      "corta": 7.8,
+      "hasta": 13,
+      "contexto": "Al asumir la presidencia, en plena crisis del corralito",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Eduardo Duhalde - \"el que depositó dólares, recibirá dólares\"",
+        "canal": "Alejandro Costanzo"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-010",
+      "mazo": "frases-historia-argentina",
+      "quien": "Jorge Rafael Videla",
+      "frase": "Es una incógnita, es un desaparecido, no tiene entidad, no está ni muerto ni vivo, está desaparecido",
+      "anio": 1979,
+      "youtube": "srAcVl0y5B4",
+      "desde": 8,
+      "corta": 24.6,
+      "hasta": 29,
+      "contexto": "En una conferencia de prensa, durante la dictadura",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "VIDELA sobre los desaparecidos \"No tiene entidad, no está. Ni muerto ni vivo, está desaparecido”",
+        "canal": "la pesadilla"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-011",
+      "mazo": "frases-historia-argentina",
+      "quien": "Julio Cobos",
+      "frase": "Que la historia me juzgue. Pido perdón si me equivoco. Mi voto… no es positivo",
+      "anio": 2008,
+      "youtube": "JXfRvIl1UL8",
+      "desde": 36,
+      "corta": 56.4,
+      "hasta": 60,
+      "contexto": "Como vicepresidente, desempatando en el Senado la ley de retenciones al campo",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El momento de la votación de Cobos",
+        "canal": "LA NACION"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-012",
+      "mazo": "frases-historia-argentina",
+      "quien": "Cristina Fernández de Kirchner",
+      "frase": "Solamente hay que tenerle temor a Dios… y a mí, en todo caso, también un poquito",
+      "anio": 2012,
+      "youtube": "l5Rj5f1fKAw",
+      "desde": 0,
+      "corta": 3,
+      "hasta": 7,
+      "contexto": "Como presidenta, en un acto en la Casa Rosada",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Cristina Kirchner  Hay que tenerle miedo a Dios, y a mí un poquito (la verdad).mp4",
+        "canal": "pochoclo888"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-013",
+      "mazo": "frases-historia-argentina",
+      "quien": "Mauricio Macri",
+      "frase": "Veníamos bien, pero de golpe pasaron cosas",
+      "anio": 2018,
+      "youtube": "nKiX1RwxzK0",
+      "desde": 0,
+      "corta": 2.6,
+      "hasta": 9,
+      "contexto": "Como presidente, explicando la crisis económica",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Veníamos bien pero pasaron cosas - Macri",
+        "canal": "Ailén Lucarelli"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-014",
+      "mazo": "frases-historia-argentina",
+      "quien": "Alberto Fernández",
+      "frase": "Los mexicanos salieron de los indios, los brasileros salieron de la selva, pero nosotros los argentinos llegamos de los barcos",
+      "anio": 2021,
+      "youtube": "ozsEkh6soZA",
+      "desde": 0,
+      "corta": 9,
+      "hasta": 15,
+      "contexto": "Como presidente, recibiendo al presidente de España",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Alberto Fernández: Los argentinos venimos de los barcos",
+        "canal": "PS3GeyMer"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-015",
+      "mazo": "frases-historia-argentina",
+      "quien": "Javier Milei",
+      "frase": "Ministerio de las Mujeres, Géneros y Diversidad: ¡afuera!",
+      "anio": 2023,
+      "youtube": "NqUBGx02oac",
+      "desde": 0,
+      "corta": 11.6,
+      "hasta": 17,
+      "contexto": "En campaña, arrancando papelitos de una pizarra con los ministerios",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MILEI: \"ministerios AFUERA!!!\"",
+        "canal": "QuickTutorial"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-016",
+      "mazo": "frases-historia-argentina",
+      "quien": "Javier Milei",
+      "frase": "Lamentablemente tengo que decírselos de nuevo: no hay plata",
+      "anio": 2023,
+      "youtube": "8InFvqycOJs",
+      "desde": 0,
+      "corta": 15.5,
+      "hasta": 20,
+      "contexto": "En su discurso de asunción, de espaldas al Congreso",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Javier Milei advierte en su primer discurso de que «No hay plata»",
+        "canal": "El Debate"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-017",
+      "mazo": "frases-historia-argentina",
+      "quien": "Juan Domingo Perón",
+      "frase": "Por ver coronada esta obra, que es la ambición de mi vida: que todos los trabajadores sean un poquito más felices",
+      "anio": 1945,
+      "youtube": "t96MqZB2geI",
+      "desde": 187,
+      "corta": 207.4,
+      "hasta": 214,
+      "contexto": "El 17 de octubre, desde el balcón de la Casa Rosada",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Discurso de Perón el 17 de octubre de 1945 - 'HD'",
+        "canal": "La Baldrich TV"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-018",
+      "mazo": "frases-historia-argentina",
+      "quien": "Eva Perón",
+      "frase": "Yo sé que ustedes recogerán mi nombre y lo llevarán como bandera a la victoria",
+      "anio": 1952,
+      "youtube": "odERvydjt0Q",
+      "desde": 2,
+      "corta": 17,
+      "hasta": 26,
+      "contexto": "En su último discurso del 1° de mayo",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "037. ULTIMO DISCURSO EVA PERON - CASA ROSADA / ARGENTINA 01 MAYO 52",
+        "canal": "oscar ceballos"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-019",
+      "mazo": "frases-historia-argentina",
+      "quien": "Eduardo Duhalde",
+      "frase": "La Argentina está quebrada, la Argentina está fundida",
+      "anio": 2002,
+      "youtube": "nF_tszukvTs",
+      "desde": 0,
+      "corta": 2.6,
+      "hasta": 12,
+      "contexto": "Al asumir la presidencia, después de la crisis de 2001",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Crisis 2001 Duhalde por la Argentina está quebrada está fundida (2002)",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-020",
+      "mazo": "frases-historia-argentina",
+      "quien": "Mauricio Macri",
+      "frase": "¿En qué te has transformado, o en qué te han transformado? Parecés un panelista de 678",
+      "anio": 2015,
+      "youtube": "uNRARot09r4",
+      "desde": 0,
+      "corta": 3.9,
+      "hasta": 9,
+      "contexto": "A Daniel Scioli, en el debate presidencial",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Mauricio Macri: \"(Scioli) en qué te has transformado\" - Argentina Debate - 15 noviembre 2015",
+        "canal": "Sergio Segui"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-021",
+      "mazo": "frases-historia-argentina",
+      "quien": "Sergio Massa",
+      "frase": "Javier, por sí o por no: ¿los vas a eliminar, sí o no?",
+      "anio": 2023,
+      "youtube": "y07H4RVw5Wo",
+      "desde": 0,
+      "corta": 14.3,
+      "hasta": 16,
+      "contexto": "A Javier Milei, en el debate presidencial, sobre los subsidios",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Por sí o por no\", la propuesta de Sergio Massa a Javier Milei en el último debate presidencial",
+        "canal": "LA NACION"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-022",
+      "mazo": "frases-historia-argentina",
+      "quien": "Raúl Alfonsín",
+      "frase": "Lo vamos a poder hacer no por obra y gracia de gobernantes iluminados, sino por esto que esta plaza está cantando: porque un pueblo unido jamás será vencido",
+      "anio": 1983,
+      "youtube": "5Jw6ZHJo-V8",
+      "desde": 88,
+      "corta": 123.7,
+      "hasta": 128,
+      "contexto": "El día que asumió la presidencia, desde el Cabildo",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Raul Alfonsin - Discurso de asuncion desde el historico Cabildo 1983",
+        "canal": "DiFilm"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-023",
+      "mazo": "frases-historia-argentina",
+      "quien": "Domingo Cavallo",
+      "frase": "El peso es una moneda destinada a perdurar con ese valor por muchos años. Me atrevo a decir: por décadas",
+      "anio": 1991,
+      "youtube": "9Mi4JU51seY",
+      "desde": 7,
+      "corta": 23.3,
+      "hasta": 27,
+      "contexto": "Como ministro de Economía, anunciando el 1 a 1 con el dólar",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Domingo Felipe Cavallo Un Dolar Un Peso CADENA NACIONAL ATC 1991",
+        "canal": "Archivos Politicos"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-024",
+      "mazo": "frases-historia-argentina",
+      "quien": "Isabel Perón",
+      "frase": "Con gran dolor debo transmitir al pueblo el fallecimiento de un verdadero apóstol de la paz y la no violencia",
+      "anio": 1974,
+      "youtube": "DfRgz5h9vEQ",
+      "desde": 50,
+      "corta": 65.3,
+      "hasta": 73,
+      "contexto": "Anunciando la muerte de Perón por cadena nacional",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Isabel Perón anuncia la muerte del General Perón [Colorizado]",
+        "canal": "Eternal Dawn"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-025",
+      "mazo": "frases-historia-argentina",
+      "quien": "Fernando de la Rúa",
+      "frase": "Quiero informarles que ante eso he decretado el estado de sitio en todo el territorio nacional",
+      "anio": 2001,
+      "youtube": "JxCJPqcMSyk",
+      "desde": 11,
+      "corta": 24.8,
+      "hasta": 29,
+      "contexto": "Por cadena nacional, el 19 de diciembre, la noche antes de renunciar",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Fernando De La Rua declara el estado de sitio (2001)",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-026",
+      "mazo": "frases-historia-argentina",
+      "quien": "Adolfo Rodríguez Saá",
+      "frase": "El Estado argentino suspenderá el pago de la deuda externa",
+      "anio": 2001,
+      "youtube": "Mh8ok4NFlUI",
+      "desde": 0,
+      "corta": 10.2,
+      "hasta": 14,
+      "contexto": "Al asumir como presidente por una semana, ovacionado en el Congreso",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Adolfo Rodríguez Saá anuncia suspensión pago deuda externa (2001)",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-027",
+      "mazo": "frases-historia-argentina",
+      "quien": "Néstor Kirchner",
+      "frase": "Me sumé a las luchas políticas creyendo en valores y convicciones a las que no pienso dejar en la puerta de entrada de la Casa Rosada",
+      "anio": 2003,
+      "youtube": "-MqnXzDOcbE",
+      "desde": 3,
+      "corta": 12,
+      "hasta": 20,
+      "contexto": "En su discurso de asunción",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Convicciones políticas: Néstor Kirchner",
+        "canal": "Claudia Bernazza - Actividad Legislativa"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-028",
+      "mazo": "frases-historia-argentina",
+      "quien": "Néstor Kirchner",
+      "frase": "Quiero que quede claro que, como presidente de la Nación Argentina, no tengo miedo ni les tengo miedo",
+      "anio": 2006,
+      "youtube": "Nv-Jj9nmTBo",
+      "desde": 14,
+      "corta": 23.8,
+      "hasta": 28,
+      "contexto": "A los militares, en el Día del Ejército",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Néstor Kirchner a los militares \"No tengo miedo, ni les tengo miedo\"",
+        "canal": "La Opinión Austral"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-029",
+      "mazo": "frases-historia-argentina",
+      "quien": "Leopoldo Galtieri",
+      "frase": "El combate de Puerto Argentino ha finalizado",
+      "anio": 1982,
+      "youtube": "VRLRFWQ3IFU",
+      "desde": 40,
+      "corta": 59.8,
+      "hasta": 66,
+      "contexto": "Por cadena nacional, anunciando la rendición en Malvinas",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Discurso de Galtieri rendicion en Malvinas (1982)",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-030",
+      "mazo": "frases-historia-argentina",
+      "quien": "Néstor Kirchner",
+      "frase": "No he pedido ni solicitaré cheques en blanco. Vengo, en cambio, a proponerles un sueño",
+      "anio": 2003,
+      "youtube": "-SEEx6vELp4",
+      "desde": 96,
+      "corta": 106.8,
+      "hasta": 112,
+      "contexto": "En su discurso de asunción",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Vengo a proponerles un sueño",
+        "canal": "Horacio Villalba"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-031",
+      "mazo": "frases-historia-argentina",
+      "quien": "Aníbal Fernández",
+      "frase": "—¿Vos decís que tenemos menos pobreza que Alemania? —Y sí, aunque no te guste",
+      "anio": 2015,
+      "youtube": "xj3UYnLkKpw",
+      "desde": 42,
+      "corta": 55,
+      "hasta": 59,
+      "contexto": "Como jefe de Gabinete, en una entrevista",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Aníbal Fernández: \"La pobreza en la Argentina es menor que en Alemania\"",
+        "canal": "misdos centavos"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-032",
+      "mazo": "frases-historia-argentina",
+      "quien": "Mauricio Macri",
+      "frase": "Sabemos de lo que somos capaces cuando nos proponemos hacer algo importante juntos. ¡Qué lindo es dar buenas noticias!",
+      "anio": 2018,
+      "youtube": "qOAXHgL63xA",
+      "desde": 67,
+      "corta": 82.2,
+      "hasta": 88,
+      "contexto": "Anunciando el adelanto de fondos del FMI",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Macri Qué lindo es dar buenas noticias",
+        "canal": "Javier Vogel"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-033",
+      "mazo": "frases-historia-argentina",
+      "quien": "Javier Milei",
+      "frase": "Sí va a haber ajuste, pero el ajuste no lo van a pagar los argentinos: lo va a pagar la política",
+      "anio": 2023,
+      "youtube": "1sVlCWZwX9k",
+      "desde": 15,
+      "corta": 30.1,
+      "hasta": 35,
+      "contexto": "En la campaña presidencial, sobre «la casta»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Javier Milei: el ajuste lo paga la casta",
+        "canal": "Patagonia Online"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-034",
+      "mazo": "frases-historia-argentina",
+      "quien": "Javier Milei",
+      "frase": "Hoy estoy acá para decirles que Occidente está en peligro",
+      "anio": 2024,
+      "youtube": "GXMHVYyscg0",
+      "desde": 0,
+      "corta": 2.8,
+      "hasta": 8,
+      "contexto": "En el Foro Económico Mundial de Davos",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"OCCIDENTE está en PELIGRO\": la advertencia de Milei en Davos",
+        "canal": "Negocios TV"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-035",
+      "mazo": "frases-historia-argentina",
+      "quien": "Eva Perón",
+      "frase": "Yo no renuncio a la lucha ni al trabajo: renuncio a los honores",
+      "anio": 1951,
+      "youtube": "awuu-loBMeE",
+      "desde": 712,
+      "corta": 732,
+      "hasta": 738,
+      "contexto": "Por cadena de radio, renunciando a ser candidata a vicepresidenta",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "22 de agosto de 1951   El renunciamiento de Evita a la vicepresidencia",
+        "canal": "Milita"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-036",
+      "mazo": "frases-historia-argentina",
+      "quien": "Carlos Menem",
+      "frase": "Nada de lo que deba ser estatal permanecerá en manos del Estado",
+      "anio": 1989,
+      "youtube": "6FBDBJhQf6o",
+      "desde": 23,
+      "corta": 35.7,
+      "hasta": 38.3,
+      "contexto": "Al anunciar las privatizaciones de su gobierno",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Murió Carlos Menem: frases del expresidente que entraron a la historia",
+        "canal": "LA NACION"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-037",
+      "mazo": "frases-historia-argentina",
+      "quien": "Carlos Menem",
+      "frase": "Estas naves espaciales se van a remontar a la estratósfera, y en una hora y media podemos estar desde Argentina en Japón",
+      "anio": 1996,
+      "youtube": "6FBDBJhQf6o",
+      "desde": 69,
+      "corta": 80,
+      "hasta": 87,
+      "contexto": "Hablando de un supuesto plan de vuelos espaciales, en una escuela de Salta",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Murió Carlos Menem: frases del expresidente que entraron a la historia",
+        "canal": "LA NACION"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-001",
+      "mazo": "frases-historia-mundo",
+      "quien": "Winston Churchill",
+      "frase": "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills: we shall never surrender",
+      "anio": 1940,
+      "youtube": "taGgntNWFSE",
+      "desde": 46,
+      "corta": 60,
+      "hasta": 68,
+      "contexto": "Como primer ministro británico, en la Segunda Guerra Mundial",
+      "traduccion": "Lucharemos en las playas, lucharemos en los aeródromos, lucharemos en los campos y en las calles, lucharemos en las colinas: nunca nos rendiremos",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Winston Churchill Speech We Shall Fight On The Beaches",
+        "canal": "Jamie McClenaghan"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-002",
+      "mazo": "frases-historia-mundo",
+      "quien": "John F. Kennedy",
+      "frase": "And so, my fellow Americans: ask not what your country can do for you, ask what you can do for your country",
+      "anio": 1961,
+      "youtube": "mxa4HDgfWFs",
+      "desde": 41,
+      "corta": 54.4,
+      "hasta": 70,
+      "contexto": "En su discurso de asunción como presidente de Estados Unidos",
+      "traduccion": "Así que, compatriotas: no pregunten qué puede hacer su país por ustedes, pregunten qué pueden hacer ustedes por su país",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "JFK's Famous Inaugural Address Passage",
+        "canal": "CBS"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-003",
+      "mazo": "frases-historia-mundo",
+      "quien": "John F. Kennedy",
+      "frase": "All free men, wherever they may live, are citizens of Berlin, and therefore, as a free man, I take pride in the words: «Ich bin ein Berliner»",
+      "anio": 1963,
+      "youtube": "2Ha9GJwlus8",
+      "desde": 0,
+      "corta": 16.8,
+      "hasta": 20,
+      "contexto": "En Berlín Occidental, frente al muro",
+      "traduccion": "Todos los hombres libres, vivan donde vivan, son ciudadanos de Berlín, y por eso, como hombre libre, me enorgullecen las palabras: «Soy un berlinés»",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Ich bin ein Berliner\"",
+        "canal": "American Experience | PBS"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-004",
+      "mazo": "frases-historia-mundo",
+      "quien": "Martin Luther King",
+      "frase": "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin, but by the content of their character",
+      "anio": 1963,
+      "youtube": "IPYQ6L5UKPo",
+      "desde": 35,
+      "corta": 44.2,
+      "hasta": 49,
+      "contexto": "En la Marcha sobre Washington por los derechos civiles",
+      "traduccion": "Tengo un sueño: que mis cuatro hijos pequeños vivan un día en una nación donde no sean juzgados por el color de su piel, sino por su carácter",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Martin Luther King, Jr., \"I Have A Dream\" short clip",
+        "canal": "davisinlv"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-005",
+      "mazo": "frases-historia-mundo",
+      "quien": "Neil Armstrong",
+      "frase": "That's one small step for man, one giant leap for mankind",
+      "anio": 1969,
+      "youtube": "Z9WDsgCIroE",
+      "desde": 7,
+      "corta": 24.8,
+      "hasta": 31,
+      "contexto": "Al pisar la Luna por primera vez",
+      "traduccion": "Es un pequeño paso para el hombre, un gran salto para la humanidad",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "One Small Step For Man",
+        "canal": "OfficialNASAFilms"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-006",
+      "mazo": "frases-historia-mundo",
+      "quien": "Salvador Allende",
+      "frase": "Tienen la fuerza, podrán avasallarnos, pero no se detienen los procesos sociales ni con el crimen ni con la fuerza. La historia es nuestra y la hacen los pueblos",
+      "anio": 1973,
+      "youtube": "9JjWZhIvaLg",
+      "desde": 98,
+      "corta": 115.8,
+      "hasta": 124,
+      "contexto": "Por radio, en su último discurso, durante el golpe de Estado en Chile",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Abrirán las grandes alamedas",
+        "canal": "Meninas Cartoneras"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-007",
+      "mazo": "frases-historia-mundo",
+      "quien": "Richard Nixon",
+      "frase": "People have got to know whether or not their President is a crook. Well, I'm not a crook",
+      "anio": 1973,
+      "youtube": "sh163n1lJ4M",
+      "desde": 19,
+      "corta": 30,
+      "hasta": 35,
+      "contexto": "Como presidente de Estados Unidos, en pleno escándalo Watergate",
+      "traduccion": "La gente tiene que saber si su presidente es o no un delincuente. Bueno, yo no soy un delincuente",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Richard Nixon - \"I'm not a crook\"",
+        "canal": "Max Power"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-008",
+      "mazo": "frases-historia-mundo",
+      "quien": "Ronald Reagan",
+      "frase": "Mr. Gorbachev, tear down this wall!",
+      "anio": 1987,
+      "youtube": "WX00QkvK-mQ",
+      "desde": 9,
+      "corta": 45.9,
+      "hasta": 52,
+      "contexto": "Como presidente de Estados Unidos, frente a la Puerta de Brandeburgo, en Berlín",
+      "traduccion": "Señor Gorbachov, ¡derribe este muro!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "President Ronald Reagan Clip: \"Tear Down This Wall\"",
+        "canal": "C-SPAN"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-009",
+      "mazo": "frases-historia-mundo",
+      "quien": "Hugo Chávez",
+      "frase": "Compañeros: lamentablemente, por ahora, los objetivos que nos planteamos no fueron logrados",
+      "anio": 1992,
+      "youtube": "8K9LnQlcYpg",
+      "desde": 8,
+      "corta": 16,
+      "hasta": 22,
+      "contexto": "Rindiéndose por televisión tras su intento de golpe de Estado en Venezuela",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Chávez: Por Ahora",
+        "canal": "En Victorias"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-010",
+      "mazo": "frases-historia-mundo",
+      "quien": "Franklin D. Roosevelt",
+      "frase": "Let me assert my firm belief that the only thing we have to fear is fear itself",
+      "anio": 1933,
+      "youtube": "nHFTtz3uucY",
+      "desde": 19,
+      "corta": 34.6,
+      "hasta": 38,
+      "contexto": "En su asunción como presidente de Estados Unidos, en plena Gran Depresión",
+      "traduccion": "Permítanme afirmar mi firme convicción de que a lo único que debemos temer es al miedo mismo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "FDR Nothing to Fear But Fear Itself 1933 Inaugural Address",
+        "canal": "Donald Pohlmeyer"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-011",
+      "mazo": "frases-historia-mundo",
+      "quien": "John F. Kennedy",
+      "frase": "We choose to go to the moon in this decade and do the other things, not because they are easy, but because they are hard",
+      "anio": 1962,
+      "youtube": "aA1LOz9liag",
+      "desde": 0,
+      "corta": 4.9,
+      "hasta": 8,
+      "contexto": "En un discurso en Houston sobre la carrera espacial",
+      "traduccion": "Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "John F. Kennedy: We choose to go to the moon, not because it is easy, but because it is hard.",
+        "canal": "Lex Clips"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-012",
+      "mazo": "frases-historia-mundo",
+      "quien": "Margaret Thatcher",
+      "frase": "You turn if you want to. The lady's not for turning",
+      "anio": 1980,
+      "youtube": "rQ-M0KEFm9I",
+      "desde": 0,
+      "corta": 24.3,
+      "hasta": 31,
+      "contexto": "Como primera ministra británica, cuando le pedían que cambiara su política económica",
+      "traduccion": "Den la vuelta ustedes si quieren. Esta dama no da la vuelta",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Margaret Thatcher 'the Lady's not for turning'",
+        "canal": "danco28"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-013",
+      "mazo": "frases-historia-mundo",
+      "quien": "Bill Clinton",
+      "frase": "I did not have sexual relations with that woman, Miss Lewinsky",
+      "anio": 1998,
+      "youtube": "kMu-2tXfPQI",
+      "desde": 23,
+      "corta": 35.4,
+      "hasta": 42,
+      "contexto": "Como presidente de Estados Unidos, negando el escándalo con una becaria",
+      "traduccion": "No tuve relaciones sexuales con esa mujer, la señorita Lewinsky",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "USA: CLINTON DENIES HAVING AN AFFAIR WITH MONICA LEWINSKY UPDATE",
+        "canal": "AP Archive"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-014",
+      "mazo": "frases-historia-mundo",
+      "quien": "George W. Bush",
+      "frase": "Every nation, in every region, now has a decision to make: either you are with us, or you are with the terrorists",
+      "anio": 2001,
+      "youtube": "-qdvm6h8WKg",
+      "desde": 0,
+      "corta": 5.8,
+      "hasta": 11,
+      "contexto": "Ante el Congreso, después del 11 de septiembre",
+      "traduccion": "Cada nación, en cada región, tiene ahora una decisión que tomar: o están con nosotros, o están con los terroristas",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Either With Us Or With The Terrorists - Bush",
+        "canal": "The Devil"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-015",
+      "mazo": "frases-historia-mundo",
+      "quien": "Steve Jobs",
+      "frase": "Beneath it were the words: «Stay hungry, stay foolish»",
+      "anio": 2005,
+      "youtube": "8Zx04h24uBs",
+      "desde": 43,
+      "corta": 60.3,
+      "hasta": 64,
+      "contexto": "En su famoso discurso a los graduados de la Universidad de Stanford",
+      "traduccion": "Debajo estaban las palabras: «Sigan hambrientos, sigan alocados»",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Steve Jobs: Stay Hungry, Stay Foolish",
+        "canal": "Lex Clips"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-016",
+      "mazo": "frases-historia-mundo",
+      "quien": "Hugo Chávez",
+      "frase": "Ayer estuvo el diablo aquí, en este mismo lugar. Huele a azufre todavía",
+      "anio": 2006,
+      "youtube": "F5gMiWX5kr8",
+      "desde": 0,
+      "corta": 8.7,
+      "hasta": 12,
+      "contexto": "En la Asamblea de la ONU, el día después de que hablara George W. Bush",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Chávez llama \"diablo\" a George W. Bush en la ONU",
+        "canal": "RTVE Play"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-017",
+      "mazo": "frases-historia-mundo",
+      "quien": "Angela Merkel",
+      "frase": "Wir haben so vieles geschafft: wir schaffen das",
+      "anio": 2015,
+      "youtube": "kDQki0MMFh4",
+      "desde": 0,
+      "corta": 10,
+      "hasta": 13,
+      "contexto": "Como canciller de Alemania, ante la llegada de miles de refugiados",
+      "traduccion": "Hemos logrado tantas cosas: lo vamos a lograr",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Flüchtlingspolitik: \"Wir schaffen das\"-Statement von Angela Merkel am 31.08.2015",
+        "canal": "phoenix"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-018",
+      "mazo": "frases-historia-mundo",
+      "quien": "Greta Thunberg",
+      "frase": "Yet you all come to us young people for hope. How dare you!",
+      "anio": 2019,
+      "youtube": "xVlRompc1yE",
+      "desde": 0,
+      "corta": 14,
+      "hasta": 21,
+      "contexto": "Con 16 años, en la Cumbre del Clima de la ONU",
+      "traduccion": "Y sin embargo vienen todos a nosotros, los jóvenes, en busca de esperanza. ¡Cómo se atreven!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"How dare you?\" - Emotional Greta Thunberg attacks world leaders",
+        "canal": "The Telegraph"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-019",
+      "mazo": "frases-historia-mundo",
+      "quien": "Nelson Mandela",
+      "frase": "It is an ideal which I hope to live for and to achieve. But if needs be, it is an ideal for which I am prepared to die",
+      "anio": 1964,
+      "youtube": "AK_fOdmlCWA",
+      "desde": 14,
+      "corta": 41.8,
+      "hasta": 46,
+      "contexto": "En el juicio de Rivonia, antes de ser condenado a prisión",
+      "traduccion": "Es un ideal por el que espero vivir y que espero alcanzar. Pero si es necesario, es un ideal por el que estoy dispuesto a morir",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nelson Mandela 'I Am Prepared to Die' Speech with subtitles transcript",
+        "canal": "Jasper Basson - Entrepreneur Inspiration"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-020",
+      "mazo": "frases-historia-mundo",
+      "quien": "Che Guevara",
+      "frase": "Esa proclama es: ¡patria o muerte!",
+      "anio": 1964,
+      "youtube": "fgl2iCNoyvM",
+      "desde": 15,
+      "corta": 35.6,
+      "hasta": 39,
+      "contexto": "En su discurso ante la Asamblea General de la ONU",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Proclama de Patria o Muerte por el Che",
+        "canal": "Comark Principeña"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-021",
+      "mazo": "frases-historia-mundo",
+      "quien": "Richard Nixon",
+      "frase": "Therefore, I shall resign the presidency effective at noon tomorrow",
+      "anio": 1974,
+      "youtube": "ZEOGJJ7UKFM",
+      "desde": 196,
+      "corta": 211.3,
+      "hasta": 220,
+      "contexto": "Anunciando su renuncia por el escándalo Watergate",
+      "traduccion": "Por lo tanto, renunciaré a la presidencia a partir del mediodía de mañana",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "President Richard Nixon - Address Announcing Resignation",
+        "canal": "MCamericanpresident"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-022",
+      "mazo": "frases-historia-mundo",
+      "quien": "Margaret Thatcher",
+      "frase": "He wanted the Council of Ministers to be the Senate. No, no, no!",
+      "anio": 1990,
+      "youtube": "rjxz2WGl6KA",
+      "desde": 0,
+      "corta": 16,
+      "hasta": 21,
+      "contexto": "En el Parlamento británico, rechazando una Europa más unida",
+      "traduccion": "Quería que el Consejo de Ministros fuera el Senado. ¡No, no, no!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"No No No!\" - Thatcher's attack on EU power grab",
+        "canal": "BrexitCentral"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-023",
+      "mazo": "frases-historia-mundo",
+      "quien": "Isabel II",
+      "frase": "In the words of one of my more sympathetic correspondents, it has turned out to be an annus horribilis",
+      "anio": 1992,
+      "youtube": "4WOuXexHeoI",
+      "desde": 0,
+      "corta": 17.5,
+      "hasta": 25,
+      "contexto": "En un discurso después de un año de escándalos en la familia real británica",
+      "traduccion": "En palabras de uno de mis corresponsales más comprensivos, resultó ser un «annus horribilis» (un año horrible)",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Queen Elizabeth's ‘annus horribilis’ speech in 1992",
+        "canal": "The Mirror"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-024",
+      "mazo": "frases-historia-mundo",
+      "quien": "Tony Blair",
+      "frase": "They regarded her as one of the people. She was the people's princess",
+      "anio": 1997,
+      "youtube": "ga44FZBhxo4",
+      "desde": 7,
+      "corta": 18,
+      "hasta": 26,
+      "contexto": "Como primer ministro británico, el día de la muerte de Lady Di",
+      "traduccion": "La consideraban una más del pueblo. Era la princesa del pueblo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Blair's Tribute to People's Princess Diana | Speeches Snippets | History",
+        "canal": "Speeches Snippets"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-025",
+      "mazo": "frases-historia-mundo",
+      "quien": "Barack Obama",
+      "frase": "Generations of Americans have responded with a simple creed that sums up the spirit of a people: yes, we can",
+      "anio": 2008,
+      "youtube": "uSjCOvhKy8M",
+      "desde": 118,
+      "corta": 140,
+      "hasta": 148,
+      "contexto": "En la campaña presidencial de Estados Unidos",
+      "traduccion": "Generaciones de estadounidenses respondieron con un simple credo que resume el espíritu de un pueblo: sí, podemos",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Barack Obama:  New Hampshire Speech (Yes We Can)",
+        "canal": "BarackObama2OO8"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-026",
+      "mazo": "frases-historia-mundo",
+      "quien": "Malala Yousafzai",
+      "frase": "One child, one teacher, one book and one pen can change the world",
+      "anio": 2013,
+      "youtube": "YcrPQUrX5wQ",
+      "desde": 0,
+      "corta": 7.8,
+      "hasta": 13,
+      "contexto": "Con 16 años, en la ONU, después de sobrevivir a un atentado de los talibanes",
+      "traduccion": "Un niño, un maestro, un libro y una lapicera pueden cambiar el mundo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Malala Yousafzai United Nations Speech - One Child...",
+        "canal": "Ricky Rutledge (Kiwiprofesor)"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-027",
+      "mazo": "frases-historia-mundo",
+      "quien": "Hillary Clinton",
+      "frase": "You could put half of Trump's supporters into what I call the basket of deplorables",
+      "anio": 2016,
+      "youtube": "OZHp4JLWjNw",
+      "desde": 14,
+      "corta": 23,
+      "hasta": 28,
+      "contexto": "En la campaña presidencial contra Donald Trump",
+      "traduccion": "Podrías poner a la mitad de los seguidores de Trump en lo que yo llamo la canasta de los deplorables",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Clinton: Trump supporters in 'basket of deplorables...",
+        "canal": "CNN"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-028",
+      "mazo": "frases-historia-mundo",
+      "quien": "Isabel II",
+      "frase": "I declare before you all that my whole life, whether it be long or short, shall be devoted to your service",
+      "anio": 1947,
+      "youtube": "AsrRFNhdCOE",
+      "desde": 6,
+      "corta": 29.8,
+      "hasta": 36,
+      "contexto": "Como princesa, en su cumpleaños número 21, antes de ser reina",
+      "traduccion": "Declaro ante todos ustedes que mi vida entera, sea larga o corta, estará dedicada a servirles",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Queen Elizabeth II 21 years old speech \" I Declare Before you All \" ORIGINAL VIDEO 21 April, 1947",
+        "canal": "Mike TV"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-029",
+      "mazo": "frases-historia-mundo",
+      "quien": "Juan Carlos I",
+      "frase": "La Corona, símbolo de la permanencia y unidad de la patria, no puede tolerar en forma alguna acciones o actitudes de personas que pretendan interrumpir por la fuerza el proceso democrático",
+      "anio": 1981,
+      "youtube": "N0Wmh4DEfaM",
+      "desde": 60,
+      "corta": 68.2,
+      "hasta": 81,
+      "contexto": "Como rey de España, por televisión, durante el intento de golpe de Estado del 23F",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El histórico discurso del Rey Juan Carlos el 23F",
+        "canal": "Vozpópuli"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-030",
+      "mazo": "frases-historia-mundo",
+      "quien": "George H. W. Bush",
+      "frase": "And I'll say to them: read my lips, no new taxes",
+      "anio": 1988,
+      "youtube": "OuLWgVOLbG4",
+      "desde": 0,
+      "corta": 10.8,
+      "hasta": 15,
+      "contexto": "En la convención republicana, como candidato a presidente de Estados Unidos",
+      "traduccion": "Y les voy a decir: lean mis labios, no habrá nuevos impuestos",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "George H W Bush read my lips",
+        "canal": "David Tregenza"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-031",
+      "mazo": "frases-historia-mundo",
+      "quien": "Papa Francisco",
+      "frase": "Prima che il vescovo benedica il popolo, vi chiedo che voi pregate il Signore perché mi benedica",
+      "anio": 2013,
+      "youtube": "CaZorPYwnvM",
+      "desde": 68,
+      "corta": 82.8,
+      "hasta": 91,
+      "contexto": "En el balcón del Vaticano, en su primer saludo como Papa",
+      "traduccion": "Antes de que el obispo bendiga al pueblo, les pido que ustedes recen al Señor para que me bendiga",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El primer saludo de Francisco",
+        "canal": "ROME REPORTS en Español"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-032",
+      "mazo": "frases-historia-mundo",
+      "quien": "Barack Obama",
+      "frase": "And with that, I just have two more words to say: Obama out",
+      "anio": 2016,
+      "youtube": "6dEA7krBxys",
+      "desde": 0,
+      "corta": 5.2,
+      "hasta": 9,
+      "contexto": "En la cena de corresponsales de la Casa Blanca, antes de dejar la presidencia, tirando el micrófono",
+      "traduccion": "Y con esto, solo me quedan dos palabras por decir: Obama se va",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Obama Mic Drop \"Obama Out\"",
+        "canal": "Adam Kohout"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-033",
+      "mazo": "frases-historia-mundo",
+      "quien": "Donald Trump",
+      "frase": "Don't be rude. I'm not going to give you a question. You are fake news",
+      "anio": 2017,
+      "youtube": "YzfhWHDduCY",
+      "desde": 27,
+      "corta": 39.5,
+      "hasta": 44,
+      "contexto": "Como presidente electo, negándole una pregunta a un periodista de CNN",
+      "traduccion": "No sea maleducado. No le voy a dar una pregunta. Ustedes son noticias falsas",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "2017: Trump to CNN: \"You are fake news\"",
+        "canal": "Capitol Ledger"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-034",
+      "mazo": "frases-historia-mundo",
+      "quien": "Walter Cronkite",
+      "frase": "From Dallas, Texas, the flash, apparently official: President Kennedy died at 1 p.m. Central Standard Time",
+      "anio": 1963,
+      "youtube": "AMhtCSftwqM",
+      "desde": 0,
+      "corta": 4.2,
+      "hasta": 12,
+      "contexto": "Periodista de la CBS, en vivo por televisión",
+      "traduccion": "Desde Dallas, Texas, la noticia, aparentemente oficial: el presidente Kennedy murió a la una de la tarde",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Walter Cronkite announcing the passing of President Kennedy on November 22, 1963",
+        "canal": "Z4RT4N"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-035",
+      "mazo": "frases-historia-mundo",
+      "quien": "Juan Pablo II",
+      "frase": "Non abbiate paura! Aprite, anzi, spalancate le porte a Cristo!",
+      "anio": 1978,
+      "youtube": "3R8Fdmg6MCA",
+      "desde": 50,
+      "corta": 76.6,
+      "hasta": 86,
+      "contexto": "En la misa en que empezó su papado, en la Plaza San Pedro",
+      "traduccion": "¡No tengan miedo! ¡Abran, más aún, abran de par en par las puertas a Cristo!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Giovanni Paolo II - Non Abbiate Paura... Aprite le porte a Cristo!",
+        "canal": "giovysoundtrack"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-036",
+      "mazo": "frases-historia-mundo",
+      "quien": "Donald Trump",
+      "frase": "This American carnage stops right here and stops right now",
+      "anio": 2017,
+      "youtube": "xtrcGQdacgY",
+      "desde": 30,
+      "corta": 68.3,
+      "hasta": 76,
+      "contexto": "En su primera asunción como presidente de Estados Unidos",
+      "traduccion": "Esta masacre estadounidense se termina acá mismo y se termina ahora mismo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Donald Trump proclaims American carnage must end | Donald Trump inauguration",
+        "canal": "Decode DC"
+      }
+    },
     {
       "id": "frases-maradona-001",
       "mazo": "frases-maradona",
@@ -444,6 +2781,306 @@
         "ok": true,
         "titulo": "Maradona: \"A Burlando lo conozco de mañana, madrugada, noche y contranoche\"",
         "canal": "América TV"
+      }
+    },
+    {
+      "id": "frases-tele-001",
+      "mazo": "frases-tele",
+      "quien": "Sally Field",
+      "frase": "I can't deny the fact that you like me. Right now, you like me!",
+      "anio": 1985,
+      "youtube": "u_8nAvU0T5Y",
+      "desde": 201,
+      "corta": 212.8,
+      "hasta": 226,
+      "contexto": "Al ganar su segundo Oscar como mejor actriz, por «En un lugar del corazón»",
+      "traduccion": "No puedo negar que les gusto. ¡Ahora mismo, les gusto!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sally Field winning an Oscar® for \"Places in the Heart\"",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-002",
+      "mazo": "frases-tele",
+      "quien": "Susana Giménez",
+      "frase": "—Hemos traído un dinosaurio de la Patagonia. —¿Vivo?",
+      "anio": 1993,
+      "youtube": "ZQ1ya_FwMhU",
+      "desde": 0,
+      "corta": 14,
+      "hasta": 18,
+      "contexto": "En su programa, cuando le contaron de una muestra de dinosaurios",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Susana Gimenez - Dinosaurio vivo (1993)",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-tele-003",
+      "mazo": "frases-tele",
+      "quien": "Roberto Benigni",
+      "frase": "This is a moment of joy, and I want to kiss everybody, because you are the image of the joy",
+      "anio": 1999,
+      "youtube": "8cTR6fk8frs",
+      "desde": 61,
+      "corta": 82.8,
+      "hasta": 90,
+      "contexto": "Al ganar el Oscar a mejor película extranjera por «La vida es bella», saltando por arriba de las butacas",
+      "traduccion": "Este es un momento de alegría y quiero besarlos a todos, porque ustedes son la imagen de la alegría",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Life Is Beautiful\" Wins Foreign Language Film: 1999 Oscars",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-004",
+      "mazo": "frases-tele",
+      "quien": "Penélope Cruz",
+      "frase": "And the Oscar goes to… ¡Pedro!",
+      "anio": 2000,
+      "youtube": "Gqk-vogchFk",
+      "desde": 54,
+      "corta": 68.8,
+      "hasta": 76,
+      "contexto": "Entregando el Oscar a mejor película extranjera a Pedro Almodóvar, por «Todo sobre mi madre»",
+      "traduccion": "Y el Oscar es para… ¡Pedro!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"All About My Mother\" Wins Foreign Language Film: 2000 Oscars",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-005",
+      "mazo": "frases-tele",
+      "quien": "Halle Berry",
+      "frase": "Oh my God… I'm sorry. This moment is so much bigger than me",
+      "anio": 2002,
+      "youtube": "llgL7mGYVTI",
+      "desde": 76,
+      "corta": 99.8,
+      "hasta": 109,
+      "contexto": "Al ser la primera mujer negra en ganar el Oscar a mejor actriz",
+      "traduccion": "Dios mío… perdón. Este momento es mucho más grande que yo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Halle Berry Wins Best Actress: 74th Oscars (2002)",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-006",
+      "mazo": "frases-tele",
+      "quien": "Michael Moore",
+      "frase": "We are against this war, Mr. Bush. Shame on you, Mr. Bush, shame on you!",
+      "anio": 2003,
+      "youtube": "M7Is43K6lrg",
+      "desde": 78,
+      "corta": 101,
+      "hasta": 107,
+      "contexto": "Al recibir el Oscar al mejor documental, días después de empezar la guerra de Irak",
+      "traduccion": "Estamos en contra de esta guerra, señor Bush. ¡Qué vergüenza, señor Bush, qué vergüenza!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Michael Moore winning an Oscar® for \"Bowling for Columbine\"",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-007",
+      "mazo": "frases-tele",
+      "quien": "Juan José Campanella",
+      "frase": "I want to thank the Academy for not considering Na'vi a foreign language",
+      "anio": 2010,
+      "youtube": "R9rpyWp6wzw",
+      "desde": 131,
+      "corta": 142.3,
+      "hasta": 148,
+      "contexto": "Al ganar el Oscar a mejor película extranjera por «El secreto de sus ojos», el año de «Avatar»",
+      "traduccion": "Quiero agradecerle a la Academia por no considerar el na'vi un idioma extranjero",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"The Secret in Their Eyes\" Wins Foreign Language Film: 2010 Oscars",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-008",
+      "mazo": "frases-tele",
+      "quien": "Leonardo DiCaprio",
+      "frase": "Climate change is real. It is happening right now",
+      "anio": 2016,
+      "youtube": "xpyrefzvTpI",
+      "desde": 207,
+      "corta": 221.2,
+      "hasta": 228,
+      "contexto": "Al ganar por fin su Oscar a mejor actor, por «El renacido»",
+      "traduccion": "El cambio climático es real. Está pasando ahora mismo",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Leonardo DiCaprio winning Best Actor | 88th Oscars (2016)",
+        "canal": "Oscars"
+      }
+    },
+    {
+      "id": "frases-tele-009",
+      "mazo": "frases-tele",
+      "quien": "Jordan Horowitz",
+      "frase": "Guys, I'm sorry, no, there's a mistake. Moonlight, you guys won Best Picture",
+      "anio": 2017,
+      "youtube": "rvK-g1rehpU",
+      "desde": 0,
+      "corta": 7.6,
+      "hasta": 11,
+      "contexto": "Productor de «La La Land», en el escenario de los Oscar, cuando habían anunciado mal la mejor película",
+      "traduccion": "Chicos, perdón, no, hay un error. Moonlight, ustedes ganaron mejor película",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Oscars Mistake: Moonlight Wins Best Picture after La La Land Mistakenly Announced | ABC News",
+        "canal": "ABC News"
+      }
+    },
+    {
+      "id": "frases-tele-010",
+      "mazo": "frases-tele",
+      "quien": "Will Smith",
+      "frase": "Keep my wife's name out your f***ing mouth!",
+      "anio": 2022,
+      "youtube": "myjEoDypUD8",
+      "desde": 13,
+      "corta": 46.3,
+      "hasta": 54,
+      "contexto": "En los Oscar, después de darle una cachetada a Chris Rock por un chiste sobre su esposa",
+      "traduccion": "¡Sacá el nombre de mi esposa de tu boca!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Watch the uncensored moment Will Smith smacks Chris Rock on stage at the Oscars, drops F-bomb",
+        "canal": "Guardian News"
+      }
+    },
+    {
+      "id": "frases-tele-011",
+      "mazo": "frases-tele",
+      "quien": "Bob Geldof",
+      "frase": "No, let's f*** the address, let's get the numbers, 'cause that's how we're gonna get it",
+      "anio": 1985,
+      "youtube": "Rl2wJXOk-H8",
+      "desde": 41,
+      "corta": 55,
+      "hasta": 60,
+      "contexto": "En vivo por la BBC, en el Live Aid, pidiendo donaciones para África",
+      "traduccion": "No, a la mierda la dirección, demos los números de teléfono, que así es como vamos a juntar la plata",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Bob Geldof not saying \"GIVE US YOUR F***ING MONEY\" at Live Aid because he didn't (13/7/1985)",
+        "canal": "VideotapeFTW"
+      }
+    },
+    {
+      "id": "frases-tele-012",
+      "mazo": "frases-tele",
+      "quien": "Soledad Silveira",
+      "frase": "Tengo que darte una noticia que ha conmovido al mundo entero: dos aviones chocaron contra las Torres Gemelas",
+      "anio": 2001,
+      "youtube": "d06GZiu4H-k",
+      "desde": 0,
+      "corta": 10.8,
+      "hasta": 18,
+      "contexto": "Conduciendo Gran Hermano, contándole a un participante lo que pasaba afuera de la casa",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Torres Gemelas 2001 - Gran Hermano, Soledad Silveira",
+        "canal": "djmarse"
+      }
+    },
+    {
+      "id": "frases-tele-013",
+      "mazo": "frases-tele",
+      "quien": "Oprah Winfrey",
+      "frase": "One, two, three… You get a car! You get a car! You get a car! Everybody gets a car!",
+      "anio": 2004,
+      "youtube": "jcfSi0I_Lko",
+      "desde": 0,
+      "corta": 9.5,
+      "hasta": 16,
+      "contexto": "En su programa, regalándole un auto a todo el público",
+      "traduccion": "Uno, dos, tres… ¡Vos te llevás un auto! ¡Vos te llevás un auto! ¡Todos se llevan un auto!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Oprah gives away a car to everybody on her show.",
+        "canal": "Heart warming videos 2016"
+      }
+    },
+    {
+      "id": "frases-tele-014",
+      "mazo": "frases-tele",
+      "quien": "Tom Cruise",
+      "frase": "—Something happened to you! —Love! I'm in love!",
+      "anio": 2005,
+      "youtube": "gUzFwNH2rdg",
+      "desde": 7,
+      "corta": 25,
+      "hasta": 31,
+      "contexto": "Saltando en el sillón del programa de Oprah, enamorado de Katie Holmes",
+      "traduccion": "—¡Algo te pasó! —¡El amor! ¡Estoy enamorado!",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Tom Cruise - I'm in love",
+        "canal": "Wfd Sfd"
+      }
+    },
+    {
+      "id": "frases-tele-015",
+      "mazo": "frases-tele",
+      "quien": "Ricky Gervais",
+      "frase": "You're in no position to lecture the public about anything. You know nothing about the real world. Most of you spent less time in school than Greta Thunberg",
+      "anio": 2020,
+      "youtube": "c4zgib_kClE",
+      "desde": 0,
+      "corta": 11.7,
+      "hasta": 16,
+      "contexto": "Conduciendo los Globos de Oro, hablándole a las estrellas de Hollywood",
+      "traduccion": "No están en condiciones de darle lecciones al público sobre nada. No saben nada del mundo real. La mayoría de ustedes fue menos tiempo a la escuela que Greta Thunberg",
+      "pregunta": null,
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Ricky Gervais 2020: You're  in no position to lecture the public about anything...😁",
+        "canal": "Cilay Pr"
       }
     }
   ]
