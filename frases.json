@@ -3064,6 +3064,206 @@
       }
     },
     {
+      "id": "frases-maradona-023",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Prefiero que digan Maradona antipático, y no «poverino»",
+      "anio": 1990,
+      "youtube": "0un3ICctBNg",
+      "desde": 15,
+      "corta": 31,
+      "hasta": 40,
+      "contexto": "En el Mundial de Italia 90, enojado con el norte de Italia por cómo trataban a los napolitanos",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Mundial 1990 - El enojo de Maradona con el norte de Italia: \"Es preferible la rabia que la lástima\"",
+        "canal": "El Gráfico"
+      }
+    },
+    {
+      "id": "frases-maradona-024",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Nosotros tenemos que ser muy cagones para no defender a los jubilados",
+      "anio": 1992,
+      "youtube": "HxjuMPMC4gM",
+      "desde": 0,
+      "corta": 13.9,
+      "hasta": 18,
+      "contexto": "Enojado con un periodista que le dijo que no apoyaba los reclamos de los jubilados",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Hay que ser muy cagón para no defender a los jubilados",
+        "canal": "Espacio GerontoVida"
+      }
+    },
+    {
+      "id": "frases-maradona-025",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "¡Explíqueme por favor, se lo pido! Pero estamos hablando como hombres, como seres humanos",
+      "anio": 1996,
+      "youtube": "GfObQEZiBDU",
+      "desde": 64,
+      "corta": 76,
+      "hasta": 80,
+      "contexto": "Reclamándole a Javier Castrilli después de que lo expulsara en un partido de Boca",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona vs. Castrilli",
+        "canal": "twFutbol1"
+      }
+    },
+    {
+      "id": "frases-maradona-026",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Él dice que yo me tengo que recuperar por la droga… ¡Él debutó con un pibe!",
+      "anio": 2000,
+      "youtube": "FgRDp1fpXas",
+      "desde": 7,
+      "corta": 27,
+      "hasta": 35,
+      "contexto": "Peleado con Pelé, en una entrevista por televisión",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "DiFilm - Diego Maradona sobre Pele",
+        "canal": "archivodichiara"
+      }
+    },
+    {
+      "id": "frases-maradona-027",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Pasé momentos muy malos en mi vida, pero cuando veía al Chavo era como que me relajaba",
+      "anio": 2005,
+      "youtube": "baVJWjLdQiA",
+      "desde": 27,
+      "corta": 43.8,
+      "hasta": 50,
+      "contexto": "En «La noche del 10», recibiendo a Chespirito",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "#Maradona “A veces me agarran bajones, pero pongo ´El Chavo´ y se me pasa todo”",
+        "canal": "Diego Armando MaraBot (10)"
+      }
+    },
+    {
+      "id": "frases-maradona-028",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Yo soy blanco o negro, gris no voy a ser en mi vida",
+      "anio": 2009,
+      "youtube": "fAGlit5-QSE",
+      "desde": 105,
+      "corta": 118.8,
+      "hasta": 124,
+      "contexto": "En la conferencia después de clasificar al Mundial 2010, en Montevideo",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Diego Maradona: \"Yo soy blanco o negro, gris no voy a ser en mi vida\"",
+        "canal": "Matías Altamirano"
+      }
+    },
+    {
+      "id": "frases-maradona-029",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Shilton dijo: no lo invito a mi partido homenaje porque me hizo el gol con la mano. ¿Y quién quería ir a tu partido?",
+      "anio": 2012,
+      "youtube": "j7VmXe-RRFM",
+      "desde": 2,
+      "corta": 18.6,
+      "hasta": 24,
+      "contexto": "Respondiéndole a Peter Shilton, el arquero inglés del Mundial 86",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "La vez que Maradona le respondió a Shilton",
+        "canal": "Diario Registrado"
+      }
+    },
+    {
+      "id": "frases-maradona-030",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Me agarró un llanto terrible, porque fue como mi segundo padre",
+      "anio": 2016,
+      "youtube": "vxNAimjCRpA",
+      "desde": 8,
+      "corta": 29.6,
+      "hasta": 33,
+      "contexto": "El día que murió Fidel Castro",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona sobre Fidel Castro: \"Fue como mi segundo padre\"",
+        "canal": "AGENCIA EFE"
+      }
+    },
+    {
+      "id": "frases-maradona-031",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Nosotros no vinimos de veraneo a conocer La Plata. Vinimos a trabajar y nada más",
+      "anio": 2019,
+      "youtube": "DJ0AYi9S0Q0",
+      "desde": 6,
+      "corta": 19,
+      "hasta": 23,
+      "contexto": "Como DT de Gimnasia, después de su primer triunfo",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Diego Maradona: Gimnasia tiene que ser grande, grande, grande",
+        "canal": "PATA Medios"
+      }
+    },
+    {
+      "id": "frases-maradona-032",
+      "mazo": "frases-maradona",
+      "quien": "Diego Maradona",
+      "frase": "Siempre tuve una relación muy distante con él. Sabemos todos cómo son los franceses, y Platini es francés y se cree más que todo el mundo",
+      "anio": 2010,
+      "youtube": "EqcJKZaFkiU",
+      "desde": 30,
+      "corta": 45,
+      "hasta": 52,
+      "contexto": "Como DT de la Selección en el Mundial de Sudáfrica, respondiéndoles a Pelé y a Platini",
+      "traduccion": null,
+      "pregunta": "dónde o cuándo lo dijo",
+      "fuera": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona: Pelé debería volver al museo",
+        "canal": "Tribunadecuyo"
+      }
+    },
+    {
       "id": "frases-tele-001",
       "mazo": "frases-tele",
       "quien": "Sally Field",
