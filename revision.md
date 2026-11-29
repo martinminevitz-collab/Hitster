@@ -2,7 +2,7 @@
 
 Generado el 2026-11-29 por `node tools/biblioteca.mjs`.
 
-**1835 temas** en 17 mazo(s) · **1661 listos para jugar** · 37 para revisar · 0 sin procesar · 102 fuera del mazo · 35 en reserva.
+**1835 temas** en 17 mazo(s) · **1659 listos para jugar** · 37 para revisar · 0 sin procesar · 104 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -213,7 +213,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (102)
+## Fuera del mazo (104)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -228,6 +228,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Nathan Lane | Hakuna Matata | 1994 | disco posterior |
 | Des'ree | Kissing You | 1996 | no spotify |
 | Phil Collins | You'll Be in My Heart | 1999 | disco posterior |
+| Rufus Wainwright | Hallelujah | 2001 | version dudosa: compilado |
 | Idina Menzel | Let It Go | 2013 | version dudosa: título con agregado |
 | Dick Dale & His Del-Tones | Misirlou | 1962 | no musicbrainz |
 | Vangelis | Chariots of Fire | 1981 | — |
@@ -317,6 +318,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Will Smith | The Fresh Prince of Bel-Air | 1990 | version dudosa: vivo/versión, compilado, anio distinto |
 | The Monkees | (Theme from) The Monkees | 1966 | — |
 | Limahl | Never Ending Story | 1984 | disco posterior |
+| Jeff Buckley | Hallelujah | 1994 | — |
 | Love Spit Love | How Soon Is Now? | 1997 | no spotify, anio distinto |
 | Cheap Trick | In the Street | 1998 | no spotify, no musicbrainz |
 | The Scrantones | The Office Theme | 2005 | no spotify, no musicbrainz |

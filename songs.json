@@ -3450,9 +3450,9 @@
       "titulo": "Hallelujah",
       "anio": 2001,
       "pelicula": "Shrek",
-      "fuera": false,
+      "fuera": true,
       "opciones": {
-        "fuera": false,
+        "fuera": true,
         "reserva": false,
         "okAnio": false,
         "okVersion": true,
@@ -69375,9 +69375,9 @@
       "titulo": "Hallelujah",
       "anio": 1994,
       "pelicula": "The O.C.",
-      "fuera": false,
+      "fuera": true,
       "opciones": {
-        "fuera": false,
+        "fuera": true,
         "reserva": false,
         "okAnio": false,
         "okVersion": false,

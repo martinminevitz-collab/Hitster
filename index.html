@@ -284,7 +284,7 @@ function buildDeck(id){
   const deck=LIB.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos
   return deck.filter(t=>{const k=t.spotify||"yt:"+t.youtube;if(vistos.has(k))return false;vistos.add(k);return true})
-    .map((t,i)=>({id:i,key:t.id,t:t.titulo+feats(t),a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
+    .map((t,i)=>({id:i,key:t.id,t:t.titulo+feats(t),a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo,og:t.pelicula||null})); // en el mix no hay ficha extra por la película
 }
 function useMazo(id){
   if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):TODOS}
@@ -456,14 +456,22 @@ function nextTurn(){
   state.current=(state.current+1)%state.players.length;startTurn();
 }
 /* gana el que llega a las cartas, pero recién al cerrar la vuelta: así todos jugaron la misma cantidad de turnos */
+/* quién juega después: si alguien ya llegó, solo siguen (en esta vuelta) los que van perdiendo por 1 */
+function siguiente(){
+  const n=state.players.length,max=Math.max(...state.players.map(p=>p.timeline.length)),sig=(state.current+1)%n;
+  if(max<state.target)return {idx:sig};
+  const rest=[];for(let i=sig;state.first!=null&&i!==state.first;i=(i+1)%n)rest.push(i);
+  const chance=rest.find(i=>state.players[i].timeline.length===max-1);
+  return chance===undefined?{fin:true,max}:{idx:chance,max};
+}
 function checkWin(){
-  const n=state.players.length,max=Math.max(...state.players.map(p=>p.timeline.length));
-  if(max<state.target)return false;
-  const sig=(state.current+1)%n;
-  if(state.first!=null&&sig!==state.first){
-    if(!state.ultima){state.ultima=true;const l=state.players.find(p=>p.timeline.length===max);toast(`${l.name} llegó a ${max}: última vuelta para empatar`)}
-    return false;
+  const n=state.players.length,s=siguiente();
+  if(!s.max)return false;
+  if(!s.fin){
+    if(!state.ultima){state.ultima=true;const l=state.players.find(p=>p.timeline.length===s.max);toast(`${l.name} llegó a ${s.max}: ${state.players[s.idx].name} tiene un turno para empatar`)}
+    state.current=(s.idx-1+n)%n;return false;
   }
+  const max=s.max;
   const top=state.players.filter(p=>p.timeline.length===max);
   state.phase="win";state.winner=top.length===1?top[0].id:null;state.empate=top.length>1?top.map(p=>p.id):null;stopMusic();render();return true;
 }
@@ -615,17 +623,17 @@ function stageInner(cw){
     if(r.type==="active"){head=`¡Bien! ${esc(a.name)} se la queda.`;cls="ok"}
     else if(r.type==="challenger"){head=`Le erró. ${esc(P(r.pid).name)} ganó el Hitster y se la lleva.`;cls="ko"}
     else{head=`Le erró${state.challenges.length?" y el Hitster tampoco pegó":""}. Carta afuera.`;cls="ko"}
-    const nxt=state.players[(state.current+1)%state.players.length];
+    const sg=siguiente(),nxt=sg.fin?null:state.players[sg.idx];
     return `<div class="note" style="--pc:${a.color}">
         <div class="result ${cls}">${head}</div>
         <div><b>${esc(s.t)}</b> · ${esc(s.a)} · <span class="mono">${s.y}</span></div>
-        ${s.pe?`<div class="soft" style="font-size:14px">${ORIGEN(s.mz).de} ${(([es,en])=>`<b style="color:var(--ink)">${esc(es)}</b>${en?` <span style="font-style:italic">(${esc(en)})</span>`:""}`)(String(s.pe).split(" / "))}</div>`:""}
+        ${s.pe||s.og?`<div class="soft" style="font-size:14px">${ORIGEN(s.mz).de} ${(([es,en])=>`<b style="color:var(--ink)">${esc(es)}</b>${en?` <span style="font-style:italic">(${esc(en)})</span>`:""}`)(String(s.pe||s.og).split(" / "))}</div>`:""}
       </div>
       <div class="note"><span class="soft" style="font-size:13px">¿${esc(a.name)} dijo tema y artista antes de darla vuelta?${full?` (ya tiene ${maxTok()} fichas)`:""}</span>
         <div class="tools"><button class="btn small ${state.guess===true?"sel":""}" data-act="guess" data-v="1" ${sinLugar(state.guess)?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state.guess===false?"sel":""}" data-act="guess" data-v="0">No</button></div>
         ${s.pe?`<span class="soft" style="font-size:13px">¿Y dijo ${ORIGEN(s.mz).q}?</span><div class="tools"><button class="btn small ${state.guessMovie===true?"sel":""}" data-act="guessm" data-v="1" ${sinLugar(state.guessMovie)?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state.guessMovie===false?"sel":""}" data-act="guessm" data-v="0">No</button></div>`:""}
       </div>
-      <button class="btn dark" data-act="next">Siguiente: turno de ${esc(nxt.name)}</button>`;
+      <button class="btn dark" data-act="next">${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
   }
   const placed=state.placement!==null,choosing=state.pending!==null;
   const eligible=state.players.filter(p=>p.id!==a.id&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
@@ -880,21 +888,47 @@ function errada(){
 function fuegos(){
   if(reduce||document.getElementById("fuegos"))return;
   const cv=document.createElement("canvas");cv.id="fuegos";document.body.appendChild(cv);
-  const ctx=cv.getContext("2d"),dpr=devicePixelRatio||1;let W,H;
-  const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};size();
-  const cols=PCOLORS.concat(["#FFD54A","#FFFFFF"]),parts=[],cohetes=[],fin=Date.now()+6500;let ult=0;
+  const ctx=cv.getContext("2d"),dpr=Math.min(2,devicePixelRatio||1);let W,H;
+  const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};size();addEventListener("resize",size);
+  const PAL=[["#FF4D4D","#FFB199"],["#FFD54A","#FFF3B0"],["#4DA3FF","#B8DCFF"],["#5BE37D","#C9F7D4"],["#C77DFF","#EBD4FF"],["#FF8A3D","#FFD2B0"],["#FF5FA2","#FFC6DE"],["#FFFFFF","#FFE9A8"]];
+  const R=(a,b)=>a+Math.random()*(b-a),parts=[],cohetes=[],fin=performance.now()+9000;
+  let prox=0,t0=performance.now(),flash=0;
+  // formas de la explosión: devuelve velocidades [vx,vy]
+  const FORMAS={
+    bola:n=>Array.from({length:n},()=>{const a=R(0,Math.PI*2),v=R(.3,1);return [Math.cos(a)*v,Math.sin(a)*v]}),
+    anillo:n=>Array.from({length:n},(_,i)=>{const a=Math.PI*2*i/n;return [Math.cos(a),Math.sin(a)]}),
+    corazon:n=>Array.from({length:n},(_,i)=>{const t=Math.PI*2*i/n;return [16*Math.sin(t)**3/17,-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))/17]}),
+    palmera:n=>Array.from({length:n},(_,i)=>{const a=-Math.PI/2+R(-1.3,1.3);return [Math.cos(a)*R(.6,1),Math.sin(a)*R(.6,1)]}),
+  };
+  const lanzar=()=>{const pal=PAL[Math.random()*PAL.length|0],f=Object.keys(FORMAS)[Math.random()*4|0];
+    cohetes.push({x:W*R(.12,.88),y:H+10,vx:R(-1,1),vy:-R(H*.016,H*.021),top:H*R(.12,.42),pal,f,tr:[]})};
+  const explotar=k=>{const n=k.f==="anillo"?70:k.f==="corazon"?80:k.f==="palmera"?60:120,vel=Math.min(W,H)*R(.009,.013);
+    flash=.18;
+    for(const [vx,vy] of FORMAS[k.f](n))parts.push({x:k.x,y:k.y,px:k.x,py:k.y,vx:vx*vel,vy:vy*vel,c:Math.random()<.25?k.pal[1]:k.pal[0],l:1,d:R(.008,.014),g:k.f==="palmera"?.09:.05,ch:Math.random()<.35});
+  };
   const tick=t=>{
     if(!document.getElementById("fuegos"))return;
-    if(Date.now()<fin&&t-ult>380){ult=t;cohetes.push({x:W*(.15+Math.random()*.7),y:H,vy:-(H*.012+Math.random()*H*.006),c:cols[Math.random()*cols.length|0],top:H*(.15+Math.random()*.35)})}
-    ctx.clearRect(0,0,W,H);
-    for(let i=cohetes.length-1;i>=0;i--){const k=cohetes[i];k.y+=k.vy;ctx.fillStyle=k.c;ctx.fillRect(k.x-1.5,k.y,3,10);
-      if(k.y<=k.top){cohetes.splice(i,1);const n=60+Math.random()*40|0;for(let j=0;j<n;j++){const a=Math.PI*2*j/n,v=2+Math.random()*3.5;parts.push({x:k.x,y:k.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,c:Math.random()<.3?"#FFFFFF":k.c,l:1})}}}
-    for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.06;p.l-=.012;
-      if(p.l<=0){parts.splice(i,1);continue}ctx.globalAlpha=p.l;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,2.4,0,7);ctx.fill()}
+    if(t<fin&&t>prox){lanzar();if(Math.random()<.35)lanzar();prox=t+R(260,620)}
+    // estela: se borra de a poco lo anterior
+    ctx.globalCompositeOperation="destination-out";ctx.fillStyle="rgba(0,0,0,.22)";ctx.fillRect(0,0,W,H);
+    ctx.globalCompositeOperation="source-over";
+    // velo oscuro suave para que resalten (sube al principio, baja al final)
+    const vel=Math.min(1,(t-t0)/600)*Math.min(1,Math.max(0,(fin+1500-t)/1500));
+    cv.style.background=`rgba(20,10,30,${(.28*vel+flash).toFixed(3)})`;flash=Math.max(0,flash-.02);
+    ctx.globalCompositeOperation="lighter";
+    for(let i=cohetes.length-1;i>=0;i--){const k=cohetes[i];k.x+=k.vx;k.y+=k.vy;k.vy*=.985;
+      ctx.strokeStyle=k.pal[1];ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(k.x,k.y);ctx.lineTo(k.x-k.vx*3,k.y-k.vy*3);ctx.stroke();
+      if(Math.random()<.6)parts.push({x:k.x,y:k.y,px:k.x,py:k.y,vx:R(-.4,.4),vy:R(0,1),c:"#FFD9A0",l:.6,d:.04,g:.02});
+      if(k.y<=k.top||k.vy>-2){cohetes.splice(i,1);explotar(k)}}
+    for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.px=p.x;p.py=p.y;p.x+=p.vx;p.y+=p.vy;p.vx*=.975;p.vy=p.vy*.975+p.g;p.l-=p.d;
+      if(p.l<=0){parts.splice(i,1);continue}
+      const a=p.ch&&p.l<.5?(Math.random()<.5?0:p.l*2):p.l; // destellos al final
+      ctx.globalAlpha=a;ctx.strokeStyle=p.c;ctx.lineWidth=2.6;ctx.beginPath();ctx.moveTo(p.px,p.py);ctx.lineTo(p.x,p.y);ctx.stroke();}
     ctx.globalAlpha=1;
-    if(Date.now()<fin||parts.length||cohetes.length)requestAnimationFrame(tick);else cv.remove();
+    if(t<fin||parts.length||cohetes.length)requestAnimationFrame(tick);else{removeEventListener("resize",size);cv.remove()}
   };
   requestAnimationFrame(tick);
+  cv.style.pointerEvents="none";
 }
 function steal(){
   ui.stealT=null;
