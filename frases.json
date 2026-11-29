@@ -1223,6 +1223,489 @@
       }
     },
     {
+      "id": "frases-cine-058",
+      "mazo": "frases-cine",
+      "quien": "Gloria Swanson (Norma Desmond)",
+      "frase": "All right, Mr. DeMille, I'm ready for my close-up",
+      "anio": 1950,
+      "youtube": "Vg1mYd-To8A",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El ocaso de una vida (Sunset Boulevard)», en la escena final",
+      "traduccion": "Muy bien, señor DeMille, estoy lista para mi primer plano",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sunset Boulevard, by Billy Wilder (1950) - All right, Mr. DeMille, I’m ready for my close-up",
+        "canal": "Jérôme Labbé"
+      }
+    },
+    {
+      "id": "frases-cine-059",
+      "mazo": "frases-cine",
+      "quien": "Anthony Perkins (Norman Bates)",
+      "frase": "A boy's best friend is his mother",
+      "anio": 1960,
+      "youtube": "oziMBzJ88RE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Psicosis»",
+      "traduccion": "El mejor amigo de un muchacho es su madre",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "A boy's best friend is his mother..",
+        "canal": "KaijuTurtle"
+      }
+    },
+    {
+      "id": "frases-cine-060",
+      "mazo": "frases-cine",
+      "quien": "Richard Castellano (Clemenza)",
+      "frase": "Leave the gun. Take the cannoli",
+      "anio": 1972,
+      "youtube": "yHzh0PvMWTI",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El padrino»",
+      "traduccion": "Dejá el arma. Llevate los cannoli",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Leave the gun Take the cannoli",
+        "canal": "knj8731"
+      }
+    },
+    {
+      "id": "frases-cine-061",
+      "mazo": "frases-cine",
+      "quien": "Peter Finch (Howard Beale)",
+      "frase": "I'm as mad as hell, and I'm not going to take this anymore!",
+      "anio": 1976,
+      "youtube": "ZwMVMbmQBug",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Poder que mata (Network)», al aire en el noticiero",
+      "traduccion": "¡Estoy furioso y no lo voy a soportar más!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I'm as mad as hell, and I'm not going to take this anymore! Speech from Network (1976)",
+        "canal": "lbtve"
+      }
+    },
+    {
+      "id": "frases-cine-062",
+      "mazo": "frases-cine",
+      "quien": "Carrie Fisher (Leia)",
+      "frase": "Help me, Obi-Wan Kenobi. You're my only hope",
+      "anio": 1977,
+      "youtube": "zGwszApFEcY",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«La guerra de las galaxias», en el holograma de R2-D2",
+      "traduccion": "Ayudame, Obi-Wan Kenobi. Sos mi única esperanza",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "“Help Me Obi-Wan Kenobi, You’re My Only Hope.”",
+        "canal": "Empire Fan Productions"
+      }
+    },
+    {
+      "id": "frases-cine-063",
+      "mazo": "frases-cine",
+      "quien": "Michael Biehn (Kyle Reese)",
+      "frase": "Come with me if you want to live",
+      "anio": 1984,
+      "youtube": "ieaOaqClhPk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Terminator»",
+      "traduccion": "Vení conmigo si querés vivir",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Terminator:  \"... Come with me if you want to live...\"",
+        "canal": "Zahh Man"
+      }
+    },
+    {
+      "id": "frases-cine-064",
+      "mazo": "frases-cine",
+      "quien": "Ray Liotta y Joe Pesci (Tommy)",
+      "frase": "Funny how? I mean, funny like I'm a clown? I amuse you?",
+      "anio": 1990,
+      "youtube": "yL9rSwrsMHw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Buenos muchachos (Goodfellas)»",
+      "traduccion": "¿Gracioso cómo? ¿Gracioso como un payaso? ¿Te divierto?",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "GoodFellas Tommy DeVito \"Funny How?\"",
+        "canal": "ItalianTerror"
+      }
+    },
+    {
+      "id": "frases-cine-065",
+      "mazo": "frases-cine",
+      "quien": "Estelle Reiner (clienta)",
+      "frase": "I'll have what she's having",
+      "anio": 1989,
+      "youtube": "D-jGDF_4p7M",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Cuando Harry conoció a Sally», en el restaurante",
+      "traduccion": "Quiero lo mismo que ella",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "When Harry Met Sally - I'll have what she's having",
+        "canal": "LoveMovieQuotes"
+      }
+    },
+    {
+      "id": "frases-cine-066",
+      "mazo": "frases-cine",
+      "quien": "Ray Liotta (voz) / Kevin Costner (Ray)",
+      "frase": "If you build it, he will come",
+      "anio": 1989,
+      "youtube": "5Ay5GqJwHF8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El campo de los sueños»",
+      "traduccion": "Si lo construís, él vendrá",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "If You Build It, He Will Come - Field of Dreams (1/9) Movie CLIP (1989) HD",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-067",
+      "mazo": "frases-cine",
+      "quien": "Robin Williams (John Keating)",
+      "frase": "Carpe diem. Seize the day, boys. Make your lives extraordinary",
+      "anio": 1989,
+      "youtube": "vi0Lbjs5ECI",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«La sociedad de los poetas muertos»",
+      "traduccion": "Carpe diem. Aprovechen el día, muchachos. Hagan que sus vidas sean extraordinarias",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Carpe diem. Seize the day.\" - Dead Poets Society",
+        "canal": "Say It Like You Mean It"
+      }
+    },
+    {
+      "id": "frases-cine-068",
+      "mazo": "frases-cine",
+      "quien": "Samuel L. Jackson (Jules)",
+      "frase": "Say «what» again. Say «what» again, I dare you, I double dare you!",
+      "anio": 1994,
+      "youtube": "qo5jnBJvGUs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Tiempos violentos (Pulp Fiction)»",
+      "traduccion": "Decí «qué» otra vez. Decí «qué» otra vez, te desafío, ¡te re desafío!",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Pulp Fiction | 'Say What Again' (HD) - Samuel L. Jackson, John Travolta | MIRAMAX",
+        "canal": "Miramax"
+      }
+    },
+    {
+      "id": "frases-cine-069",
+      "mazo": "frases-cine",
+      "quien": "Ed Harris (Gene Kranz)",
+      "frase": "We've never lost an American in space, we're sure as hell not gonna lose one on my watch. Failure is not an option",
+      "anio": 1995,
+      "youtube": "Tid44iy6Rjs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Apollo 13»",
+      "traduccion": "Nunca perdimos a un estadounidense en el espacio, y no vamos a perder uno mientras yo esté a cargo. Fallar no es una opción",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Apollo 13 (1995) - Failure Is Not an Option Scene (6/11) | Movieclips",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-070",
+      "mazo": "frases-cine",
+      "quien": "Tom Cruise (Jerry Maguire)",
+      "frase": "You complete me",
+      "anio": 1996,
+      "youtube": "3MP5qHvuHE0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Jerry Maguire»",
+      "traduccion": "Vos me completás",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Jerry Maguire | You Complete Me",
+        "canal": "NOW PLAYING"
+      }
+    },
+    {
+      "id": "frases-cine-071",
+      "mazo": "frases-cine",
+      "quien": "Robin Williams (Sean)",
+      "frase": "It's not your fault",
+      "anio": 1997,
+      "youtube": "6tqPK8nJL2U",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«En busca del destino (Good Will Hunting)»",
+      "traduccion": "No es tu culpa",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Good Will Hunting: It’s not your fault (HD CLIP)",
+        "canal": "Binge Society"
+      }
+    },
+    {
+      "id": "frases-cine-072",
+      "mazo": "frases-cine",
+      "quien": "Brad Pitt (Tyler Durden)",
+      "frase": "The first rule of Fight Club is: you do not talk about Fight Club",
+      "anio": 1999,
+      "youtube": "zngeSzH3cFk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El club de la pelea»",
+      "traduccion": "La primera regla del Club de la Pelea es: no se habla del Club de la Pelea",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Fight Club Tyler Durden Speech First rule of Fight Club ( High Quality )",
+        "canal": "aciduzzu21"
+      }
+    },
+    {
+      "id": "frases-cine-073",
+      "mazo": "frases-cine",
+      "quien": "Andy Serkis (Gollum)",
+      "frase": "My precious",
+      "anio": 2003,
+      "youtube": "Om8iSXUAKh0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El señor de los anillos: el retorno del rey»",
+      "traduccion": "Mi tesoro",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Lord of the Rings: The Return of the King (2003) - My Precious Scene | Movieclips",
+        "canal": "Movieclips"
+      }
+    },
+    {
+      "id": "frases-cine-074",
+      "mazo": "frases-cine",
+      "quien": "Sylvester Stallone (Rocky)",
+      "frase": "It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward",
+      "anio": 2006,
+      "youtube": "vJHkTtvnUqA",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Rocky Balboa», hablándole a su hijo",
+      "traduccion": "No se trata de qué tan fuerte pegás. Se trata de qué tan fuerte te pueden pegar y seguir avanzando",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"It ain't about how hard you hit\" - Rocky Balboa Motivational Speech - 60s",
+        "canal": "pi1.com"
+      }
+    },
+    {
+      "id": "frases-cine-075",
+      "mazo": "frases-cine",
+      "quien": "Mark Ruffalo (Hulk)",
+      "frase": "Puny god",
+      "anio": 2012,
+      "youtube": "31ZjnrHR8EA",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Los Vengadores», después de revolear a Loki",
+      "traduccion": "Dios enclenque",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Hulk vs Loki - \"Puny God\"- Hulk Smashing Loki - The Avengers | Movie CLIP HD",
+        "canal": "TopMovieClips"
+      }
+    },
+    {
+      "id": "frases-cine-076",
+      "mazo": "frases-cine",
+      "quien": "Leonardo DiCaprio (Jordan Belfort)",
+      "frase": "Sell me this pen",
+      "anio": 2013,
+      "youtube": "9UspZGJ-TrI",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«El lobo de Wall Street»",
+      "traduccion": "Vendeme esta lapicera",
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sell me this pen - Wolf Of Wallstreet",
+        "canal": "AkwGibbs"
+      }
+    },
+    {
+      "id": "frases-cine-077",
+      "mazo": "frases-cine",
+      "quien": "Antonio Gasalla (Mamá Cora)",
+      "frase": "Hombres así ya no quedan",
+      "anio": 1985,
+      "youtube": "BU0Rhvbmuxc",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Esperando la carroza»",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Hombres así ya no quedan HD- Esperando la carroza- Mamá cora",
+        "canal": "MuyTincho"
+      }
+    },
+    {
+      "id": "frases-cine-078",
+      "mazo": "frases-cine",
+      "quien": "Luis Luque (Alfredo)",
+      "frase": "Tu mujer te engaña",
+      "anio": 2005,
+      "youtube": "N-kSyvp43vg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Tiempo de valientes»",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Tiempo de valientes - Tu mujer te engaña (2005)",
+        "canal": "Quiero Cine"
+      }
+    },
+    {
+      "id": "frases-cine-079",
+      "mazo": "frases-cine",
+      "quien": "Ricardo Darín (Roberto)",
+      "frase": "Pedime disculpas",
+      "anio": 2011,
+      "youtube": "Pi1uRUc7vkg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Un cuento chino»",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Un cuento chino: Pedime disculpas",
+        "canal": "yomartin92"
+      }
+    },
+    {
+      "id": "frases-cine-080",
+      "mazo": "frases-cine",
+      "quien": "Ricardo Darín (Strassera)",
+      "frase": "Señores jueces: nunca más",
+      "anio": 2022,
+      "youtube": "CJxhOLam4Bg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "«Argentina, 1985», en el alegato del Juicio a las Juntas",
+      "traduccion": null,
+      "pregunta": "de qué película es",
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nunca más   Argentina 1985",
+        "canal": "nicolás guglielmetti"
+      }
+    },
+    {
       "id": "frases-deporte-001",
       "mazo": "frases-deporte",
       "quien": "Muhammad Ali",
@@ -2100,6 +2583,69 @@
         "ok": true,
         "titulo": "ROMPIÓ EN LLANTO. Lionel Messi se despidió del FC Barcelona con ganas de regresar | La Liga",
         "canal": "ESPN Deportes"
+      }
+    },
+    {
+      "id": "frases-deporte-043",
+      "mazo": "frases-deporte",
+      "quien": "Víctor Hugo Morales",
+      "frase": "¡Genio! ¡Genio! ¡Genio! ¡Ta-ta-ta-ta-ta-ta-ta! ¡Gooool! ¡Quiero llorar!",
+      "anio": 1986,
+      "youtube": "O8G9ytZg-bM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Relatando el gol de Maradona a Inglaterra en el Mundial de México",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maradona - El mejor gol del siglo relatado por Victor Hugo Morales",
+        "canal": "Ariel Sebastian"
+      }
+    },
+    {
+      "id": "frases-deporte-044",
+      "mazo": "frases-deporte",
+      "quien": "Carlos Tevez",
+      "frase": "Volví para sentir esta emoción",
+      "anio": 2015,
+      "youtube": "5xxOZFE-LXM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Después de salir campeón con Boca en su regreso al club",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Carlos Tevez, luego del título con Boca: \"Volví para sentir esta emoción\"",
+        "canal": "TyC Sports"
+      }
+    },
+    {
+      "id": "frases-deporte-045",
+      "mazo": "frases-deporte",
+      "quien": "Juan Martín del Potro",
+      "frase": "Ni en mis sueños lo imaginaba",
+      "anio": 2016,
+      "youtube": "cnpML60sxC8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Después de ganarle a Nadal y llegar a la final de los Juegos Olímpicos de Río",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Del Potro y su emoción tras alcanzar la final: \"Ni en mis sueños lo imaginaba\"",
+        "canal": "América TV"
       }
     },
     {
@@ -3003,6 +3549,48 @@
         "ok": true,
         "titulo": "Alberto: Prefiero 10% mas pobres que 100 mil muertos",
         "canal": "Cosme Fulanito Fernandez"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-044",
+      "mazo": "frases-historia-argentina",
+      "quien": "Juan Domingo Perón",
+      "frase": "Y cuando uno de los nuestros caiga, caerán cinco de los de ellos",
+      "anio": 1955,
+      "youtube": "GejVVvC6p8Y",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En el discurso del «cinco por uno», desde el balcón de la Casa Rosada, semanas antes de ser derrocado",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Juan Perón: Discurso del cinco por uno (31/8/1955)",
+        "canal": "Rancor Ranner"
+      }
+    },
+    {
+      "id": "frases-historia-argentina-045",
+      "mazo": "frases-historia-argentina",
+      "quien": "Juan Domingo Perón",
+      "frase": "Hoy resulta que algunos imberbes pretenden tener más méritos que los que durante veinte años lucharon",
+      "anio": 1974,
+      "youtube": "uCzpf3YPML8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "El 1° de mayo, cuando echó a los Montoneros de la Plaza",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Perón echa a los Montoneros (restaurado)",
+        "canal": "jonysniuk"
       }
     },
     {
@@ -3969,6 +4557,279 @@
         "ok": true,
         "titulo": "Trump: Clinton such a nasty woman",
         "canal": "CNN"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-047",
+      "mazo": "frases-historia-mundo",
+      "quien": "John F. Kennedy",
+      "frase": "It shall be the policy of this nation to regard any nuclear missile launched from Cuba against any nation in the Western Hemisphere as an attack by the Soviet Union on the United States",
+      "anio": 1962,
+      "youtube": "ZLxgeINIBEM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Por televisión, en la crisis de los misiles en Cuba",
+      "traduccion": "Será política de esta nación considerar cualquier misil nuclear lanzado desde Cuba contra cualquier país del hemisferio occidental como un ataque de la Unión Soviética a los Estados Unidos",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "John F. Kennedy - Cuban Missile Crisis speech",
+        "canal": "Max Power"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-048",
+      "mazo": "frases-historia-mundo",
+      "quien": "Lyndon B. Johnson",
+      "frase": "And we shall overcome",
+      "anio": 1965,
+      "youtube": "TmWntN1M4UY",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Ante el Congreso, por la ley del derecho al voto de los afroamericanos",
+      "traduccion": "Y venceremos",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "LBJ We Shall Overcome",
+        "canal": "DANIELLE WALLACE"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-049",
+      "mazo": "frases-historia-mundo",
+      "quien": "Robert F. Kennedy",
+      "frase": "I have some very sad news for all of you: Martin Luther King was shot and killed tonight",
+      "anio": 1968,
+      "youtube": "_bDlET_gK68",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Subido a un camión en un acto en Indianápolis, en plena campaña",
+      "traduccion": "Tengo una noticia muy triste para todos ustedes: esta noche le dispararon y mataron a Martin Luther King",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "RFK Speaks After MLK Killed | Flashback | History",
+        "canal": "HISTORY"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-050",
+      "mazo": "frases-historia-mundo",
+      "quien": "Augusto Pinochet",
+      "frase": "La realidad y el destino de Chile",
+      "anio": 1973,
+      "youtube": "LDzgBTUG7ws",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su primer discurso después del golpe de Estado en Chile",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "1º Discurso del General Pinochet \"Realidad y destino de Chile\" (11 de Octubre de 1973)",
+        "canal": "Cirujano Videla"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-051",
+      "mazo": "frases-historia-mundo",
+      "quien": "Ronald Reagan",
+      "frase": "My fellow Americans, I'm pleased to tell you today that I've signed legislation that will outlaw Russia forever. We begin bombing in five minutes",
+      "anio": 1984,
+      "youtube": "WnQNfigv7-w",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Haciendo una «prueba de micrófono» antes de su discurso de radio, sin saber que lo estaban grabando",
+      "traduccion": "Compatriotas, me complace decirles que firmé una ley que declara ilegal a Rusia para siempre. Empezamos a bombardear en cinco minutos",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "When Reagan Joked 'We Begin Bombing Russia in 5 Minutes'",
+        "canal": "Major Mike"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-052",
+      "mazo": "frases-historia-mundo",
+      "quien": "Ronald Reagan",
+      "frase": "We will never forget them, nor the last time we saw them, as they «slipped the surly bonds of earth to touch the face of God»",
+      "anio": 1986,
+      "youtube": "JQDs_v8TYYU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Por televisión, el día que explotó el transbordador Challenger",
+      "traduccion": "Nunca los olvidaremos, ni la última vez que los vimos, cuando «se soltaron de las ásperas ataduras de la Tierra para tocar el rostro de Dios»",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "...and slipped the surly bonds of earth to touch the face of God.",
+        "canal": "armyman 1986"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-053",
+      "mazo": "frases-historia-mundo",
+      "quien": "Bill Clinton",
+      "frase": "I experimented with marijuana a time or two, and I didn't like it. I didn't inhale",
+      "anio": 1992,
+      "youtube": "CeXGnSpjgNM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la campaña presidencial de Estados Unidos",
+      "traduccion": "Probé marihuana una o dos veces y no me gustó. No inhalé",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Marijauna Quotes: Bill Clinton - I didnt inhale",
+        "canal": "MarijuanaSafe"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-054",
+      "mazo": "frases-historia-mundo",
+      "quien": "Hillary Clinton",
+      "frase": "Human rights are women's rights, and women's rights are human rights",
+      "anio": 1995,
+      "youtube": "L7evFMipVZE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como primera dama de Estados Unidos, en la conferencia de la ONU sobre la mujer en Pekín",
+      "traduccion": "Los derechos humanos son derechos de las mujeres, y los derechos de las mujeres son derechos humanos",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "On This Day: Secretary Clinton's 1995 United Nations Speech - \"Women's rights are human rights\"",
+        "canal": "Clinton Foundation"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-055",
+      "mazo": "frases-historia-mundo",
+      "quien": "Donald Trump",
+      "frase": "I will build a great, great wall on our southern border, and I will have Mexico pay for that wall",
+      "anio": 2015,
+      "youtube": "-yfIxBjOw3o",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Anunciando su candidatura a presidente",
+      "traduccion": "Voy a construir un gran, gran muro en nuestra frontera sur, y voy a hacer que México pague ese muro",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Donald Trump says he will make Mexico pay for wall",
+        "canal": "CNN"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-056",
+      "mazo": "frases-historia-mundo",
+      "quien": "Jair Bolsonaro",
+      "frase": "E daí? Lamento. Quer que eu faça o quê?",
+      "anio": 2020,
+      "youtube": "St37KyzI1qE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Como presidente de Brasil, cuando le preguntaron por el récord de muertos por coronavirus",
+      "traduccion": "¿Y qué? Lo lamento. ¿Qué quieren que haga?",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "'E daí? Lamento. Quer que eu faça o quê?', zomba Bolsonaro sobre recorde de mortes",
+        "canal": "DomTotal"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-057",
+      "mazo": "frases-historia-mundo",
+      "quien": "Isabel II",
+      "frase": "We will be with our friends again, we will be with our families again: we will meet again",
+      "anio": 2020,
+      "youtube": "BgatTGlW6L8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su mensaje por televisión durante la pandemia de coronavirus",
+      "traduccion": "Volveremos a estar con nuestros amigos, volveremos a estar con nuestras familias: nos volveremos a ver",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Covid-19 - Queen Elizabeth: 'We will meet again'",
+        "canal": "FRANCE 24 English"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-058",
+      "mazo": "frases-historia-mundo",
+      "quien": "Joe Biden",
+      "frase": "Will you shut up, man?",
+      "anio": 2020,
+      "youtube": "RKYhj8fEbWM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En el primer debate presidencial, harto de que Trump lo interrumpiera",
+      "traduccion": "¿Te vas a callar, hombre?",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Joe Biden “Would you shut up man”",
+        "canal": "Dae"
+      }
+    },
+    {
+      "id": "frases-historia-mundo-059",
+      "mazo": "frases-historia-mundo",
+      "quien": "Volodímir Zelenski",
+      "frase": "Ми тут. Ми в Києві. Ми захищаємо Україну",
+      "anio": 2022,
+      "youtube": "WkNiYYzHeDs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En un video desde Kiev, en los primeros días de la invasión rusa",
+      "traduccion": "Estamos acá. Estamos en Kiev. Estamos defendiendo a Ucrania",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "‘We Are All Here,’ Ukraine’s Zelensky Says In Video From Kyiv",
+        "canal": "Channels Television"
       }
     },
     {
@@ -5542,6 +6403,279 @@
         "ok": true,
         "titulo": "Game of Thrones 1x1 - Winter Is Coming | King Arrived Winterfell",
         "canal": "Best Scenes"
+      }
+    },
+    {
+      "id": "frases-tele-041",
+      "mazo": "frases-tele",
+      "quien": "Don Ramón (Ramón Valdés)",
+      "frase": "¡Toma! Y no te doy otra nomás porque…",
+      "anio": 1973,
+      "youtube": "Z4RfHCSMBW8",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «El Chavo del 8», después de darle un coscorrón a Kiko",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Don Ramon - Toma!... no te doy otra nomás porque...",
+        "canal": "Pablo Vejar"
+      }
+    },
+    {
+      "id": "frases-tele-042",
+      "mazo": "frases-tele",
+      "quien": "Ralph Wiggum",
+      "frase": "Me fail English? That's unpossible!",
+      "anio": 1994,
+      "youtube": "JXFGy10b7Js",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «Los Simpson»",
+      "traduccion": "¿Yo, reprobado en inglés? ¡Eso es imposiblemente!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Me fail English? That's unpossible",
+        "canal": "provi"
+      }
+    },
+    {
+      "id": "frases-tele-043",
+      "mazo": "frases-tele",
+      "quien": "George Costanza (Jason Alexander) y Frank Costanza",
+      "frase": "Serenity now!",
+      "anio": 1997,
+      "youtube": "auNAvO4NQnY",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Seinfeld»",
+      "traduccion": "¡Serenidad ya!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Seinfeld - The Serenity Now",
+        "canal": "heavyinfashion"
+      }
+    },
+    {
+      "id": "frases-tele-044",
+      "mazo": "frases-tele",
+      "quien": "Elaine (Julia Louis-Dreyfus)",
+      "frase": "Yada, yada, yada",
+      "anio": 1997,
+      "youtube": "3CKyWu87W78",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Seinfeld»",
+      "traduccion": "Bla, bla, bla",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Seinfeld: The Yada Yada (Clip) | TBS",
+        "canal": "TBS"
+      }
+    },
+    {
+      "id": "frases-tele-045",
+      "mazo": "frases-tele",
+      "quien": "Joey (Matt LeBlanc)",
+      "frase": "How you doin'?",
+      "anio": 1998,
+      "youtube": "Iht75-LF7mE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Friends»",
+      "traduccion": "¿Cómo andás?",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Joey - Hey, How You Doin?",
+        "canal": "MrSirViking"
+      }
+    },
+    {
+      "id": "frases-tele-046",
+      "mazo": "frases-tele",
+      "quien": "Carrie Bradshaw (Sarah Jessica Parker)",
+      "frase": "I couldn't help but wonder…",
+      "anio": 1998,
+      "youtube": "OaCcm0neDhk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Sex and the City»",
+      "traduccion": "No pude evitar preguntarme…",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Every Time Carrie \"Couldn't Help But Wonder\" on Sex and The City",
+        "canal": "Emily Baker"
+      }
+    },
+    {
+      "id": "frases-tele-047",
+      "mazo": "frases-tele",
+      "quien": "Ross (David Schwimmer)",
+      "frase": "Pivot! Pivot! Pivot!",
+      "anio": 1999,
+      "youtube": "L_PWbnHABsM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Friends», subiendo un sillón por la escalera",
+      "traduccion": "¡Girá! ¡Girá! ¡Girá!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Friends | Ross' New Couch Pivot FULL SCENE",
+        "canal": "Still Watching Netflix"
+      }
+    },
+    {
+      "id": "frases-tele-048",
+      "mazo": "frases-tele",
+      "quien": "Michael Scott (Steve Carell)",
+      "frase": "That's what she said!",
+      "anio": 2005,
+      "youtube": "KXlkmPXDvqU",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «The Office»",
+      "traduccion": "¡Eso es lo que ella dijo!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Office - Michael Scott' Thats what she said.",
+        "canal": "gammkrab"
+      }
+    },
+    {
+      "id": "frases-tele-049",
+      "mazo": "frases-tele",
+      "quien": "Jesse Pinkman (Aaron Paul)",
+      "frase": "Yeah, science!",
+      "anio": 2008,
+      "youtube": "-iUVhv_sDhA",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Breaking Bad»",
+      "traduccion": "¡Sí, ciencia!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Yeah, Science! | Breaking Bad | Netflix India",
+        "canal": "Netflix India"
+      }
+    },
+    {
+      "id": "frases-tele-050",
+      "mazo": "frases-tele",
+      "quien": "Sheldon Cooper (Jim Parsons)",
+      "frase": "Bazinga!",
+      "anio": 2010,
+      "youtube": "qH1VOy7HKRs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «The Big Bang Theory», en la pileta de pelotitas",
+      "traduccion": "¡Bazinga!",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Big Bang Theory Sheldon Bazinga! in ball pit",
+        "canal": "Warmax"
+      }
+    },
+    {
+      "id": "frases-tele-051",
+      "mazo": "frases-tele",
+      "quien": "Ygritte (Rose Leslie)",
+      "frase": "You know nothing, Jon Snow",
+      "anio": 2013,
+      "youtube": "Pkyy57iMaB0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Game of Thrones»",
+      "traduccion": "No sabés nada, Jon Snow",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "You Know Nothing Jon Snow Part 1",
+        "canal": "Sammy"
+      }
+    },
+    {
+      "id": "frases-tele-052",
+      "mazo": "frases-tele",
+      "quien": "Eleven (Millie Bobby Brown)",
+      "frase": "Friends don't lie",
+      "anio": 2017,
+      "youtube": "4kL4IxCaN0s",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la serie «Stranger Things»",
+      "traduccion": "Los amigos no mienten",
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Stranger Things - 2x04 Hopper & Eleven \"Friends don't lie\"",
+        "canal": "Beeism"
+      }
+    },
+    {
+      "id": "frases-tele-053",
+      "mazo": "frases-tele",
+      "quien": "Mauro Viale",
+      "frase": "Usted se tiene que arrepentir de lo que dijo",
+      "anio": 2004,
+      "youtube": "RcAP6hl7T0g",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su programa, en la pelea en vivo con Alberto Samid",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Viale vs Samid usted se tiene que arrepentir de lo que dijo",
+        "canal": "FALOPA SPORTS TV"
       }
     }
   ]
