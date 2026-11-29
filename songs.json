@@ -4970,9 +4970,9 @@
       "titulo": "Chariots of Fire",
       "anio": 1981,
       "pelicula": "Carrozas de fuego / Chariots of Fire",
-      "fuera": false,
+      "fuera": true,
       "opciones": {
-        "fuera": false,
+        "fuera": true,
         "reserva": false,
         "okAnio": false,
         "okVersion": true,

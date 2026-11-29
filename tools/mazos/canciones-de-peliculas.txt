@@ -121,7 +121,7 @@ Monty Norman | James Bond Theme | 1962 | ok-año, ok-versión, spotify:14GqpIDY8
 Henry Mancini | The Pink Panther Theme | 1963 | spotify:0juPSJLFnLFim7BK6VzTes | La pantera rosa / The Pink Panther
 Ennio Morricone | The Good, the Bad and the Ugly | 1966 | ok-año, ok-versión, spotify:150bCeASorH3nlZHCrWWz9 | El bueno, el malo y el feo / The Good, the Bad and the Ugly
 John Williams | Star Wars (Main Title) | 1977 | spotify:3ZSf1TJZyRb0rnWYuUtdX4, ok-año, ok-versión | La guerra de las galaxias / Star Wars
-Vangelis | Chariots of Fire | 1981 | spotify:2JsQOAw8XVii6RMxiPmVZj, ok-versión | Carrozas de fuego / Chariots of Fire
+Vangelis | Chariots of Fire | 1981 | fuera, spotify:2JsQOAw8XVii6RMxiPmVZj, ok-versión | Carrozas de fuego / Chariots of Fire
 Harold Faltermeyer | Axel F | 1984 | spotify:3pgTnWleIriTapci1F71Fz | Un detective suelto en Hollywood / Beverly Hills Cop
 Prince | Purple Rain | 1984 | spotify:1uvyZBs4IZYRebHIB1747m | Purple Rain
 Klaus Badelt | He's a Pirate | 2003 | fuera, spotify:2lDWq3rUnYGLjr2CymZluh | Piratas del Caribe / Pirates of the Caribbean

@@ -1,8 +1,8 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-11-28 por `node tools/biblioteca.mjs`.
+Generado el 2026-11-29 por `node tools/biblioteca.mjs`.
 
-**1835 temas** en 17 mazo(s) · **1662 listos para jugar** · 37 para revisar · 0 sin procesar · 101 fuera del mazo · 35 en reserva.
+**1835 temas** en 17 mazo(s) · **1661 listos para jugar** · 37 para revisar · 0 sin procesar · 102 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -213,7 +213,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (101)
+## Fuera del mazo (102)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -230,6 +230,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Phil Collins | You'll Be in My Heart | 1999 | disco posterior |
 | Idina Menzel | Let It Go | 2013 | version dudosa: título con agregado |
 | Dick Dale & His Del-Tones | Misirlou | 1962 | no musicbrainz |
+| Vangelis | Chariots of Fire | 1981 | — |
 | Klaus Badelt | He's a Pirate | 2003 | disco posterior |
 | La Mona Jiménez | Quién se ha tomado todo el vino | 1984 | version dudosa: vivo/versión, anio distinto |
 | Los Charros | Una calle nos separa | 1996 | no spotify, no musicbrainz |

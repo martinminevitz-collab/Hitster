@@ -187,6 +187,10 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
   box-shadow:0 0 0 4px var(--paper),0 0 0 6px var(--red),0 5px 12px var(--shadow);transition:transform .15s;flex:none}
 .hitster:not(:disabled):hover{transform:scale(1.06)}
 .hitster:not(:disabled):active{transform:scale(.95)}
+.ultima{display:inline-block;background:var(--red);color:var(--paper);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;animation:pulso 1.2s ease-in-out infinite}
+@keyframes pulso{50%{transform:scale(1.07)}}
+.errflash{position:fixed;inset:0;z-index:30;pointer-events:none;box-shadow:inset 0 0 0 14px var(--bad),inset 0 0 120px 40px rgba(180,40,30,.55)}
+#fuegos{position:fixed;inset:0;z-index:30;pointer-events:none}
 .result{font-family:var(--f-display);font-weight:800;font-size:clamp(17px,2.2vw,23px);line-height:1.15}
 .result.ok{color:var(--good)} .result.ko{color:var(--bad)}
 .tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
@@ -268,12 +272,19 @@ let LIB={mazos:[],temas:[]},MAZOS=[],MAZO="rock-nacional",MAZO_NOMBRE="",SONGS=[
 const esMix=id=>String(id).startsWith("mix:");
 const mixIds=id=>esMix(id)?id.slice(4).split("+"):[id];
 const mixId=ids=>ids.length>1?"mix:"+ids.slice().sort().join("+"):ids[0];
+const nrm=x=>String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están en el artista de la carta
+  const sp=t.verificacion&&t.verificacion.spotify;if(t.youtube||!sp||!sp.artistas||/feat|\bft\./i.test(t.titulo))return "";
+  const k=v=>nrm(v).replace(/\band\b|&|\bthe\b|[^a-z0-9]/g,""),a=k(t.artista);
+  const x=sp.artistas.split(", ").filter(n=>n&&!/^disney$/i.test(n)&&k(n)&&!a.includes(k(n))&&!k(n).includes(a));
+  return x.length&&x.length<=3?` (feat. ${x.join(", ")})`:"";
+}
 function buildDeck(id){
   const en=esMix(id)?new Set(mixIds(id)):null;
   const deck=LIB.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos
   return deck.filter(t=>{const k=t.spotify||"yt:"+t.youtube;if(vistos.has(k))return false;vistos.add(k);return true})
-    .map((t,i)=>({id:i,key:t.id,t:t.titulo,a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
+    .map((t,i)=>({id:i,key:t.id,t:t.titulo+feats(t),a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo})); // en el mix no hay ficha extra por la película
 }
 function useMazo(id){
   if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):TODOS}
@@ -353,7 +364,7 @@ function newGame(){
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
   state.equipos=EQ();
   if(!state.equipos)Ranking.registrar(names);
-  state.current=Math.floor(Math.random()*state.players.length);
+  state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;
   ui.angle=null;keepAwake();startTurn();
 }
 function startTurn(){
@@ -441,9 +452,20 @@ function nextTurn(){
   // tema y artista: +1 ficha; en temas de películas, decir la película: +1 más (con el tope del mazo)
   if(state.guess===true)st(a).temas++;
   a.tokens=Math.min(maxTok(),a.tokens+(state.guess===true?1:0)+(state.guessMovie===true?1:0));
-  const w=state.players.find(p=>p.timeline.length>=state.target);
-  if(w){state.phase="win";state.winner=w.id;stopMusic();render();return}
+  if(checkWin())return;
   state.current=(state.current+1)%state.players.length;startTurn();
+}
+/* gana el que llega a las cartas, pero recién al cerrar la vuelta: así todos jugaron la misma cantidad de turnos */
+function checkWin(){
+  const n=state.players.length,max=Math.max(...state.players.map(p=>p.timeline.length));
+  if(max<state.target)return false;
+  const sig=(state.current+1)%n;
+  if(state.first!=null&&sig!==state.first){
+    if(!state.ultima){state.ultima=true;const l=state.players.find(p=>p.timeline.length===max);toast(`${l.name} llegó a ${max}: última vuelta para empatar`)}
+    return false;
+  }
+  const top=state.players.filter(p=>p.timeline.length===max);
+  state.phase="win";state.winner=top.length===1?top[0].id:null;state.empate=top.length>1?top.map(p=>p.id):null;stopMusic();render();return true;
 }
 function skip(){
   const a=cur();if(a.tokens<1||state.placement!==null)return;
@@ -456,7 +478,6 @@ function buy(){
   const c=draw();if(c===null){toast("No quedan cartas en el mazo");return}
   a.tokens-=3;insertSorted(a.timeline,c);
   toast(`${a.name} canjeó 3 fichas: suma “${song(c).t}” (${song(c).y})`);
-  if(a.timeline.length>=state.target){state.phase="win";state.winner=a.id;stopMusic()}
   render();
 }
 
@@ -615,6 +636,7 @@ function stageInner(cw){
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown("wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
     <div class="note" style="--pc:${a.color}">
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
+      ${state.ultima?`<span class="ultima">Última vuelta: ¡a empatar!</span>`:""}
       <h2>Turno de <span>${esc(a.name)}</span></h2>
       <p>${msg}</p>
       ${choosing?`<div><button class="btn small" data-act="cancelpend">Cancelar Hitster</button></div>`:""}
@@ -766,8 +788,8 @@ function viewWin(){
   const ranked=state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
   const top=w||ranked[0];
   return `<div class="page winpage" style="--pc:${top.color}"><div class="panel">
-    <h1>${w?`¡Ganó <span>${esc(w.name)}</span>!`:"Se terminó el mazo"}</h1>
-    ${w?"":`<p class="soft">Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.</p>`}
+    <h1>${w?`¡Ganó <span>${esc(w.name)}</span>!`:state.empate?"¡Empate!":"Se terminó el mazo"}</h1>
+    ${state.empate?`<p class="soft">Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.</p>`:w?"":`<p class="soft">Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.</p>`}
     <div class="standings">${ranked.map(p=>`<span class="stand" style="--pc:${p.color}"><b>${esc(p.name)}</b><span class="mono">${p.timeline.length}</span></span>`).join("")}</div>
     <div class="wline">${top.timeline.map(id=>cardUp(id)).join("")}</div>
     <div class="btnrow" style="justify-content:center"><button class="btn dark" data-act="again">Jugar de nuevo</button><button class="btn" data-act="quit">Cambiar jugadores</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -782,6 +804,7 @@ function render(){
   const turno=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current&&!reduce,antes={};
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();
+  if(state&&state.phase==="win"&&(state.winner!==null||state.empate)&&!state.fuegos){state.fuegos=true;save();setTimeout(fuegos,300)}
   $app.innerHTML=ui.screen==="ranking"?viewRanking():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
   ui.lastCurrent=inGame?state.current:null;
   if(turno){
@@ -840,8 +863,38 @@ function render(){
     if(el){el.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>el.classList.add("flipped")))}
     ui.flipDone=true;
     // si alguien la robó: cuando termina de darse vuelta, vuela hasta la línea del que cantó Hitster
+    if(state.result&&state.result.type!=="active"&&!reduce)setTimeout(errada,950);
     if(!ui.stealDone){clearTimeout(ui.stealT);ui.stealT=setTimeout(steal,reduce?0:1050)}
   } else if(state.phase==="reveal"&&!ui.stealDone&&!ui.stealT){ui.stealDone=true;render()}
+}
+function errada(){
+  if(!state||state.phase!=="reveal")return;
+  const sh=[{transform:"translateX(0)"},{transform:"translateX(-14px)"},{transform:"translateX(12px)"},{transform:"translateX(-9px)"},{transform:"translateX(6px)"},{transform:"translateX(0)"}];
+  const c=document.querySelector('[data-anchor="reveal"]');if(c&&c.parentElement)c.parentElement.animate(sh,{duration:550,easing:"ease-out"});
+  const h=document.querySelector(".result.ko");if(h)h.animate([{transform:"scale(1)"},{transform:"scale(1.25)"},{transform:"scale(1)"}],{duration:500,easing:"ease-out"});
+  const f=document.createElement("div");f.className="errflash";document.body.appendChild(f);
+  f.animate([{opacity:0},{opacity:1,offset:.25},{opacity:0}],{duration:900}).onfinish=()=>f.remove();
+  navigator.vibrate?.(200);
+}
+/* fuegos artificiales en la pantalla del ganador */
+function fuegos(){
+  if(reduce||document.getElementById("fuegos"))return;
+  const cv=document.createElement("canvas");cv.id="fuegos";document.body.appendChild(cv);
+  const ctx=cv.getContext("2d"),dpr=devicePixelRatio||1;let W,H;
+  const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};size();
+  const cols=PCOLORS.concat(["#FFD54A","#FFFFFF"]),parts=[],cohetes=[],fin=Date.now()+6500;let ult=0;
+  const tick=t=>{
+    if(!document.getElementById("fuegos"))return;
+    if(Date.now()<fin&&t-ult>380){ult=t;cohetes.push({x:W*(.15+Math.random()*.7),y:H,vy:-(H*.012+Math.random()*H*.006),c:cols[Math.random()*cols.length|0],top:H*(.15+Math.random()*.35)})}
+    ctx.clearRect(0,0,W,H);
+    for(let i=cohetes.length-1;i>=0;i--){const k=cohetes[i];k.y+=k.vy;ctx.fillStyle=k.c;ctx.fillRect(k.x-1.5,k.y,3,10);
+      if(k.y<=k.top){cohetes.splice(i,1);const n=60+Math.random()*40|0;for(let j=0;j<n;j++){const a=Math.PI*2*j/n,v=2+Math.random()*3.5;parts.push({x:k.x,y:k.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,c:Math.random()<.3?"#FFFFFF":k.c,l:1})}}}
+    for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.06;p.l-=.012;
+      if(p.l<=0){parts.splice(i,1);continue}ctx.globalAlpha=p.l;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,2.4,0,7);ctx.fill()}
+    ctx.globalAlpha=1;
+    if(Date.now()<fin||parts.length||cohetes.length)requestAnimationFrame(tick);else cv.remove();
+  };
+  requestAnimationFrame(tick);
 }
 function steal(){
   ui.stealT=null;
