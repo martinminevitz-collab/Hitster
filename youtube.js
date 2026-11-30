@@ -74,6 +74,8 @@ const YouTube = (() => {
     return { pos: 0, dur: ((hasta || dur / 1000) - desde) * 1000 };
   }
 
+  /* adelanta o atrasa desde donde está sonando (en segundos) */
+  function mover(s) { if (player && player.getCurrentTime) player.seekTo(Math.max(0, player.getCurrentTime() + s), true); }
   function seek(ms) { if (player) player.seekTo(Math.max(0, ms) / 1000, true); }
   function pause() { corte = null; alCortar = null; try { if (player) player.pauseVideo(); } catch (e) {} }
 
@@ -88,5 +90,5 @@ const YouTube = (() => {
     Object.assign(caja.style, { left: "-10px", top: "", bottom: "0", width: "1px", height: "1px", opacity: "0", transform: "" });
   }
 
-  return { play, clip, seek, pause, mostrar, ocultar };
+  return { play, clip, seek, mover, pause, mostrar, ocultar };
 })();

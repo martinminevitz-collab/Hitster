@@ -469,7 +469,7 @@ function audioHTML(){
   const a=ui.audio;
   if(state&&state.card!==null&&song(state.card).fr){
     if(a.st==="playing"){const p=nowPos(a);return `<span class="playing"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Escuchen la frase</span>
-      <div class="player"><div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*Math.min(1,p/a.dur)).toFixed(1):0}%"></i></span></div><button class="btn small" data-act="replay">De nuevo</button></div>`}
+      <div class="player"><button class="btn small" data-act="frseek" data-d="-2" aria-label="Atrasar 2 segundos">−2s</button><div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*Math.min(1,p/a.dur)).toFixed(1):0}%"></i></span></div><button class="btn small" data-act="frseek" data-d="2" aria-label="Adelantar 2 segundos">+2s</button></div><div><button class="btn small" data-act="replay">De nuevo</button></div>`}
     if(a.st==="cortada")return `<span class="playing">¿Cómo sigue?</span><div><button class="btn small" data-act="replay">Escuchar de nuevo</button></div>`;
     if(a.st==="error")return `<span style="font-size:13px;color:var(--bad);font-weight:600">${esc(a.msg)}</span><div><button class="btn small" data-act="replay">Reintentar</button></div>`;
     return `<span class="playing">Poniendo la frase…</span>`;
@@ -700,7 +700,7 @@ function stageInner(cw){
           ${s.tr?`<div class="soft" style="font-size:13px;font-style:italic">${esc(s.tr)}</div>`:""}
           <div><b>${esc(s.a)}</b> · <span class="mono">${s.y}</span>${s.ctx?` <span class="soft" style="font-size:14px">· ${esc(s.ctx)}</span>`:""}</div>
           <div class="vid" id="vid" style="width:${vw}px">${ui.vid==="error"?`<span>No se pudo mostrar el video</span>`:""}</div>
-          <div><button class="btn small" data-act="vidagain">Ver de nuevo</button></div>
+          <div class="btnrow" style="justify-content:center"><button class="btn small" data-act="frseek" data-d="-2" aria-label="Atrasar 2 segundos">−2s</button><button class="btn small" data-act="vidagain">Ver de nuevo</button><button class="btn small" data-act="frseek" data-d="2" aria-label="Adelantar 2 segundos">+2s</button></div>
         </div>
         <div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
           ${siNo("guess",`¿${esc(a.name)} completó la frase?`)}
@@ -1092,6 +1092,7 @@ document.addEventListener("click",e=>{
     case "device":{const v=ui.dev.list.find(x=>x.id===b.dataset.id);if(!v)break;setup.device={id:v.id,name:v.name};Spotify.rememberDevice(v);ui.screen=null;newGame();break}
     case "replay":playCurrent();break;
     case "seek":seekBy(+b.dataset.d);break;
+    case "frseek":{const d=+b.dataset.d;YouTube.mover(d);const a=ui.audio;if(a.st==="playing"){a.pos=Math.max(0,nowPos(a)+d*1000);a.t0=Date.now();updateAudio()}break}
     case "vista":setVista(vista()==="pantalla"?"mesa":"pantalla");ui.flipDone=true;if(!ui.stealT)ui.stealDone=true;render();break;
     case "vistaset":setVista(b.dataset.v);render();break;
     case "orient":setOrient(b.dataset.v);render();break;
