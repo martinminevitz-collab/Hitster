@@ -206,6 +206,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
   box-shadow:0 0 0 4px var(--paper),0 0 0 6px var(--red),0 5px 12px var(--shadow);transition:transform .15s;flex:none}
 .hitster:not(:disabled):hover{transform:scale(1.06)}
 .hitster:not(:disabled):active{transform:scale(.95)}
+.catfr{display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--ink);color:var(--paper);border-radius:14px;padding:8px 16px;margin:2px 0 4px}.catfr .cn{font-family:var(--f-display);font-weight:800;font-size:20px;line-height:1.1}.catfr .cq{font-size:15px}.catfr .cq b{color:#F6C453}
 .ultima{display:inline-block;background:var(--red);color:var(--paper);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;animation:pulso 1.2s ease-in-out infinite}
 @keyframes pulso{50%{transform:scale(1.07)}}
 .errflash{position:fixed;inset:0;z-index:30;pointer-events:none;box-shadow:inset 0 0 0 14px var(--bad),inset 0 0 120px 40px rgba(180,40,30,.55)}
@@ -728,6 +729,7 @@ function stageInner(cw){
     <div class="note" style="--pc:${a.color}">
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
       ${state.ultima?`<span class="ultima">Última vuelta: ¡a empatar!</span>`:""}
+      ${FR()&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
       <h2>Turno de <span>${esc(a.name)}</span></h2>
       <p>${msg}</p>
       ${choosing?`<div><button class="btn small" data-act="cancelpend">Cancelar Hitster</button></div>`:""}
