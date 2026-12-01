@@ -1,6 +1,10 @@
 {
   "mazos": [
     {
+      "id": "frases-chimentos",
+      "nombre": "Chimentos"
+    },
+    {
       "id": "frases-cine",
       "nombre": "Cine"
     },
@@ -26,6 +30,405 @@
     }
   ],
   "frases": [
+    {
+      "id": "frases-chimentos-001",
+      "mazo": "frases-chimentos",
+      "quien": "Mirtha Legrand",
+      "frase": "Como te ven, te tratan; y si te ven mal, te maltratan",
+      "anio": 2017,
+      "youtube": "qRqFcQnIsPc",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Su frase de siempre para cerrar el programa",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Mirtha Legrand frase de cierre del programa",
+        "canal": "Néstor Arispe"
+      }
+    },
+    {
+      "id": "frases-chimentos-002",
+      "mazo": "frases-chimentos",
+      "quien": "Mirtha Legrand",
+      "frase": "¿Vos te hiciste algo en la carita?",
+      "anio": 2025,
+      "youtube": "MUuhhlllsRY",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «La noche de Mirtha»",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MIRTHA SIENDO MIRTHA, CAPÍTULO UN MILLÓN: \"¿Vos te hiciste algo en la carita?\"",
+        "canal": "eltrece"
+      }
+    },
+    {
+      "id": "frases-chimentos-003",
+      "mazo": "frases-chimentos",
+      "quien": "Mirtha Legrand",
+      "frase": "Yo soy prehistórica",
+      "anio": 2025,
+      "youtube": "BcJoHD0_3xo",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «La noche de Mirtha», bromeando sobre su edad y sus comienzos en la radio",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"YO SOY PREHISTÓRICA\": La broma de Mirtha sobre su edad y sus inicios en la radio junto a Goldy",
+        "canal": "eltrece"
+      }
+    },
+    {
+      "id": "frases-chimentos-004",
+      "mazo": "frases-chimentos",
+      "quien": "Susana Giménez",
+      "frase": "El que mata tiene que morir",
+      "anio": 2009,
+      "youtube": "xG1a5eozVp4",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En su programa, furiosa después del asesinato de un amigo florista",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Susana: El que mata debe morir",
+        "canal": "La Tele que miramos"
+      }
+    },
+    {
+      "id": "frases-chimentos-005",
+      "mazo": "frases-chimentos",
+      "quien": "Susana Giménez",
+      "frase": "Me defendí y le tiré un cenicero",
+      "anio": 1998,
+      "youtube": "EdZV2KAgRtQ",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la conferencia de prensa por la pelea con Huberto Roviralta",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Susana Gimenez escandalo con Huberto Roviralta 1998",
+        "canal": "DiFilm"
+      }
+    },
+    {
+      "id": "frases-chimentos-006",
+      "mazo": "frases-chimentos",
+      "quien": "Moria Casán",
+      "frase": "Decime cómo se dice en inglés: soy una atrevida, caradura, que quiere fama",
+      "anio": 2014,
+      "youtube": "K0oFKPzao8w",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En Showmatch, peleando con María Eugenia Ritó",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Moria Casan - Decime como se dice en ingles: atrevida caradura que quiere fama?",
+        "canal": "Moria Reactions"
+      }
+    },
+    {
+      "id": "frases-chimentos-007",
+      "mazo": "frases-chimentos",
+      "quien": "Moria Casán",
+      "frase": "Andate, María",
+      "anio": 2014,
+      "youtube": "nIZlAiAORlM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En Showmatch, echando a María Eugenia Ritó",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Moria Casan vs Maria Eugenia Rito - Andate Maria",
+        "canal": "Segu Gutier"
+      }
+    },
+    {
+      "id": "frases-chimentos-008",
+      "mazo": "frases-chimentos",
+      "quien": "Moria Casán",
+      "frase": "¡Qué reflexión, Aristóteles!",
+      "anio": 2018,
+      "youtube": "C3q-00mIBBk",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Contestándole a Susana Giménez por lo que había dicho de Tinelli y de Macri",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "💣 Moria Casán vs. Susana Giménez: ¡Qué reflexión, Aristóteles!",
+        "canal": "América TV"
+      }
+    },
+    {
+      "id": "frases-chimentos-009",
+      "mazo": "frases-chimentos",
+      "quien": "Moria Casán",
+      "frase": "El jamón era japaleta, todo berreta",
+      "anio": 2015,
+      "youtube": "B3Ki7sOw8Pg",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En un móvil con «Infama», quejándose de un restaurante de Mar del Plata",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Reviví este HISTÓRICO MÓVIL de Moria Casán en #Infama \"El jamón era japaleta, todo berreta\"",
+        "canal": "América TV"
+      }
+    },
+    {
+      "id": "frases-chimentos-010",
+      "mazo": "frases-chimentos",
+      "quien": "Ricardo Fort",
+      "frase": "¡Maiameee!",
+      "anio": 2010,
+      "youtube": "WHkjVL_3UcE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Su grito de guerra, cada vez que hablaba de Miami",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Ricardo Fort -  Miami | #AndanRepitiendo",
+        "canal": "Andan Repitiendo"
+      }
+    },
+    {
+      "id": "frases-chimentos-011",
+      "mazo": "frases-chimentos",
+      "quien": "Ricardo Fort",
+      "frase": "Basta, chicos",
+      "anio": 2010,
+      "youtube": "sYUbEBA1fEw",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En televisión",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Hahaha ...Basta chicos - Ricardo Fort",
+        "canal": "Maicol llacson"
+      }
+    },
+    {
+      "id": "frases-chimentos-012",
+      "mazo": "frases-chimentos",
+      "quien": "Ricardo Fort",
+      "frase": "Yo manejo un Rolls Royce",
+      "anio": 2009,
+      "youtube": "9DLBgokaIe0",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En televisión",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Yo manejo un Rolls Royce - Ricardo Fort",
+        "canal": "Julian Carnelos"
+      }
+    },
+    {
+      "id": "frases-chimentos-013",
+      "mazo": "frases-chimentos",
+      "quien": "Ricardo Fort",
+      "frase": "Pasen la mitad de la cancha",
+      "anio": 2010,
+      "youtube": "v5V7pNLXMfA",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En televisión",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Pasen la mitad de la cancha\" El comandante, Ricky Fort.",
+        "canal": "Facundo Curie"
+      }
+    },
+    {
+      "id": "frases-chimentos-014",
+      "mazo": "frases-chimentos",
+      "quien": "Zulma Lobato",
+      "frase": "¡Conmigo no te metas, porque yo no te lo voy a permitir!",
+      "anio": 2011,
+      "youtube": "kPBn1l2Y8-E",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En la pelea en vivo con Evelyn",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Conmigo no te metas porque yo no te lo voy a permitir!",
+        "canal": "Diego13618"
+      }
+    },
+    {
+      "id": "frases-chimentos-015",
+      "mazo": "frases-chimentos",
+      "quien": "Graciela Alfano",
+      "frase": "No, no, no, ya eso es too much, ya estás hablando tonterías",
+      "anio": 2012,
+      "youtube": "2ZarR55Ah7I",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En televisión",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Graciela Alfano  No no no! ya eso es too much ya estas hablando tonterías - By Mandrake Ja!",
+        "canal": "Mandrake Ja"
+      }
+    },
+    {
+      "id": "frases-chimentos-016",
+      "mazo": "frases-chimentos",
+      "quien": "Karina Jelinek",
+      "frase": "Mirá que no pertenezco a la generación de leer libros",
+      "anio": 2012,
+      "youtube": "tXG2NH-fmbs",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En televisión",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Karina Jelinek - Mirá que no pertenezco de la generación de leer libros",
+        "canal": "Dario Sullivan"
+      }
+    },
+    {
+      "id": "frases-chimentos-017",
+      "mazo": "frases-chimentos",
+      "quien": "Karina Jelinek",
+      "frase": "¡Ábranme, quiero votar!",
+      "anio": 2025,
+      "youtube": "Lq7n0EW1yFE",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "El día de las elecciones, en la puerta de la escuela",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Karina Jelinek ¡Ábranme, quiero votar!",
+        "canal": "Vulgarcite"
+      }
+    },
+    {
+      "id": "frases-chimentos-018",
+      "mazo": "frases-chimentos",
+      "quien": "Jorge Rial",
+      "frase": "No sos importante, sos parte del decorado",
+      "anio": 2026,
+      "youtube": "X_FKsbJaMrM",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "En «Puro Show», contra Laura Ubfal",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"NO SOS IMPORTANTE, SOS PARTE DEL DECORADO\": RIAL PRENDIÓ FUEGO A LAURA UBFAL POR LA GUERRA DE PASES",
+        "canal": "eltrece"
+      }
+    },
+    {
+      "id": "frases-chimentos-019",
+      "mazo": "frases-chimentos",
+      "quien": "Silvia Süller",
+      "frase": "El chizito de Jacobo",
+      "anio": 1999,
+      "youtube": "6yxsP4YKL2M",
+      "desde": 0,
+      "corta": null,
+      "hasta": null,
+      "contexto": "Cantándola en vivo en «La noche de Moria», con Jacobo Winograd al lado",
+      "traduccion": null,
+      "pregunta": null,
+      "fuera": false,
+      "pendiente": true,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Silvia Süller: Chizito (En Vivo) - La Noche de Moria 1999",
+        "canal": "Archivo Silvia Süller"
+      }
+    },
     {
       "id": "frases-cine-001",
       "mazo": "frases-cine",

@@ -1,0 +1,21 @@
+# nombre: Chimentos
+# formato: quién | frase completa | año | youtube:ID, desde:S, corta:S, hasta:S (segundos del video) | contexto | traducción
+Mirtha Legrand | Como te ven, te tratan; y si te ven mal, te maltratan | 2017 | youtube:qRqFcQnIsPc, pendiente | Su frase de siempre para cerrar el programa
+Mirtha Legrand | ¿Vos te hiciste algo en la carita? | 2025 | youtube:MUuhhlllsRY, pendiente | En «La noche de Mirtha»
+Mirtha Legrand | Yo soy prehistórica | 2025 | youtube:BcJoHD0_3xo, pendiente | En «La noche de Mirtha», bromeando sobre su edad y sus comienzos en la radio
+Susana Giménez | El que mata tiene que morir | 2009 | youtube:xG1a5eozVp4, pendiente | En su programa, furiosa después del asesinato de un amigo florista
+Susana Giménez | Me defendí y le tiré un cenicero | 1998 | youtube:EdZV2KAgRtQ, pendiente | En la conferencia de prensa por la pelea con Huberto Roviralta
+Moria Casán | Decime cómo se dice en inglés: soy una atrevida, caradura, que quiere fama | 2014 | youtube:K0oFKPzao8w, pendiente | En Showmatch, peleando con María Eugenia Ritó
+Moria Casán | Andate, María | 2014 | youtube:nIZlAiAORlM, pendiente | En Showmatch, echando a María Eugenia Ritó
+Moria Casán | ¡Qué reflexión, Aristóteles! | 2018 | youtube:C3q-00mIBBk, pendiente | Contestándole a Susana Giménez por lo que había dicho de Tinelli y de Macri
+Moria Casán | El jamón era japaleta, todo berreta | 2015 | youtube:B3Ki7sOw8Pg, pendiente | En un móvil con «Infama», quejándose de un restaurante de Mar del Plata
+Ricardo Fort | ¡Maiameee! | 2010 | youtube:WHkjVL_3UcE, pendiente | Su grito de guerra, cada vez que hablaba de Miami
+Ricardo Fort | Basta, chicos | 2010 | youtube:sYUbEBA1fEw, pendiente | En televisión
+Ricardo Fort | Yo manejo un Rolls Royce | 2009 | youtube:9DLBgokaIe0, pendiente | En televisión
+Ricardo Fort | Pasen la mitad de la cancha | 2010 | youtube:v5V7pNLXMfA, pendiente | En televisión
+Zulma Lobato | ¡Conmigo no te metas, porque yo no te lo voy a permitir! | 2011 | youtube:kPBn1l2Y8-E, pendiente | En la pelea en vivo con Evelyn
+Graciela Alfano | No, no, no, ya eso es too much, ya estás hablando tonterías | 2012 | youtube:2ZarR55Ah7I, pendiente | En televisión
+Karina Jelinek | Mirá que no pertenezco a la generación de leer libros | 2012 | youtube:tXG2NH-fmbs, pendiente | En televisión
+Karina Jelinek | ¡Ábranme, quiero votar! | 2025 | youtube:Lq7n0EW1yFE, pendiente | El día de las elecciones, en la puerta de la escuela
+Jorge Rial | No sos importante, sos parte del decorado | 2026 | youtube:X_FKsbJaMrM, pendiente | En «Puro Show», contra Laura Ubfal
+Silvia Süller | El chizito de Jacobo | 1999 | youtube:6yxsP4YKL2M, pendiente | Cantándola en vivo en «La noche de Moria», con Jacobo Winograd al lado
