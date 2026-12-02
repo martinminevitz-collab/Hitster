@@ -157,6 +157,50 @@ h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
 @media (max-width:640px),(max-height:700px){.note{display:none}}
 .toast{position:absolute;left:50%;top:18px;transform:translate(-50%,-80px);z-index:70;background:#fff;color:#000;font-weight:700;font-size:14px;padding:10px 16px;border-radius:8px;transition:transform .35s var(--ease)}
 .toast.show{transform:translate(-50%,0)}
+/* ---------- ranking ---------- */
+.rkbtn{height:44px;padding:0 16px 0 12px;border-radius:999px;background:var(--s2);display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;margin-left:auto;flex:none;transition:background .2s}
+.rkbtn:hover{background:var(--s3)}
+.rkbtn svg{width:20px;height:20px;color:var(--g)}
+.top5{display:flex;gap:6px;overflow-x:auto;padding:0 16px 6px;scrollbar-width:none}
+.top5::-webkit-scrollbar{display:none}
+.pl{flex:none;width:112px;padding:8px 6px;border-radius:10px;text-align:center;transition:background .2s;opacity:0;transform:translateY(10px);animation:row .45s var(--ease) forwards}
+.pl:hover{background:var(--s1)}
+.av{--c:#555;position:relative;width:84px;height:84px;margin:0 auto;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.28),transparent 55%),var(--c);display:grid;place-items:center;font-weight:800;font-size:30px;color:#fff;letter-spacing:-.02em;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.av .md{position:absolute;right:-2px;bottom:-2px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#111;border:3px solid var(--bg)}
+.md.p1{background:#F5C542}.md.p2{background:#C9D1D9}.md.p3{background:#D9915A}.md.pn{background:#3a3a3a;color:#fff}
+.pl b{display:block;margin-top:9px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl small{color:var(--mu);font-size:12.5px}
+.pl small em{font-style:normal;color:var(--g);font-weight:700}
+.rkview{position:absolute;inset:0;z-index:15;background:var(--bg);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .45s var(--ease);visibility:hidden}
+.rkview.open{transform:none;visibility:visible}
+.rkview .hd{position:relative;padding:62px 24px 18px;background:linear-gradient(180deg,#1E6B3E,var(--bg))}
+.rkview h1{font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-.03em;margin:0}
+.rkview .hd p{margin:6px 0 0;color:#d7e7dc;font-size:14px}
+.rkview .body{flex:1;overflow:auto;padding:4px 0 40px}
+.rkview .row{display:flex;gap:8px;overflow-x:auto;padding:6px 24px;scrollbar-width:none}
+.rkview .row::-webkit-scrollbar{display:none}
+.rkview .row .chip{flex:none}
+.chip.sm{height:30px;padding:0 13px;font-size:13px}
+.rkview .lbl{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mu2);padding:12px 24px 0}
+.rkview .why{color:var(--mu);font-size:13px;padding:8px 24px 6px;margin:0}
+.rl{padding:4px 14px}
+.rr{display:grid;grid-template-columns:30px 48px 1fr auto;gap:12px;align-items:center;padding:8px 10px;border-radius:8px;opacity:0;transform:translateY(8px);animation:row .4s var(--ease) forwards}
+.rr:hover{background:rgba(255,255,255,.06)}
+.rr .n{color:var(--mu);font-size:15px;text-align:center;font-variant-numeric:tabular-nums}
+.rr .av{width:48px;height:48px;font-size:17px;box-shadow:none}
+.rr .nm b{display:block;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rr .nm small{color:var(--mu);font-size:12.5px}
+.rr .pc{text-align:right}
+.rr .pc b{display:block;font-size:18px;color:var(--g);font-variant-numeric:tabular-nums}
+.rr .pc small{color:var(--mu);font-size:11.5px;font-variant-numeric:tabular-nums}
+.rr.p1 .n,.rr.p2 .n,.rr.p3 .n{font-weight:800;color:#fff}
+.rr.sin .pc b{color:var(--mu2)}
+.rkview .vacio{color:var(--mu);padding:20px 24px}
+.rkview .sync{color:var(--mu2);font-size:12.5px;padding:14px 24px 0}
+.mejores{position:relative;padding:4px 28px 8px}
+.mejores h3{font-size:18px;margin:6px 0 6px}
+.mejores .rl{padding:0}
+@media (max-width:640px){.rkbtn span{display:none}.rkbtn{padding:0 12px}.rkview .hd{padding:58px 16px 14px}.rkview .row{padding:6px 16px}.rkview .lbl,.rkview .why{padding-left:16px;padding-right:16px}.rl{padding:4px 6px}.rr{grid-template-columns:24px 42px 1fr auto;gap:10px;padding:7px 8px}.rr .av{width:42px;height:42px;font-size:15px}.pl{width:96px}.av{width:72px;height:72px;font-size:26px}.mejores{padding:4px 12px 8px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
 </style>
 <style id="dorsos"></style>
@@ -171,6 +215,7 @@ h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
     <header>
       <div class="brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#04140A"><path d="M8 5.5v13l11-6.5z"/></svg></div>
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="¿Qué querés jugar?" autocomplete="off"></label>
+      <button class="rkbtn" data-rk aria-label="Ver el ranking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8"/></svg><span>Ranking</span></button>
     </header>
     <div class="chips" role="group" aria-label="Juego">
       <button class="chip" data-j="todo" aria-pressed="true">Todo</button>
@@ -180,10 +225,12 @@ h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
     <main id="main"></main>
   </div>
   <div class="detail" id="detail" aria-hidden="true"></div>
+  <div class="rkview" id="rkview" aria-hidden="true"></div>
   <div class="bar" id="bar"></div>
   <div class="toast" id="toast"></div>
 </div>
 <div class="note">Prueba del menú · no cambia el juego</div>
+<script src="ranking.js"></script>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const IC={info:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>',play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',check:'<svg viewBox="0 0 24 24" fill="none" stroke="#04140A" stroke-width="3.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',back:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg>',x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><path d="M6 6l12 12M18 6 6 18"/></svg>'};
@@ -214,7 +261,7 @@ function render(){
   let i=0;
   const pick=z=>`<div class="pick ${elegidos.includes(z.id)?"on":""}" style="animation-delay:${Math.min(.03*i++,.5)}s" data-id="${esc(z.id)}" role="checkbox" tabindex="0" aria-checked="${elegidos.includes(z.id)}" aria-label="${esc(nombre(z))}, ${z.n} ${unidad(z)}"><span class="cvw">${cover(z)}<span class="check" aria-hidden="true">${IC.check}</span><button class="ver" data-ver="${esc(z.id)}" aria-label="Ver ${esc(nombre(z))}">${IC.info}</button></span><b>${esc(nombre(z))}</b><small>${z.n} ${unidad(z)}</small></div>`;
   const sec=(t,s,zs,j)=>zs.length?`<div class="sec"><h2>${t}</h2><button class="all" data-all="${j}">${zs.every(z=>elegidos.includes(z.id))?"Sacar todos":"Elegir todos"}</button></div><p class="sub">${s}</p><div class="grid">${zs.map(pick).join("")}</div>`:"";
-  main.innerHTML=`<h2 style="margin-top:14px">¿Qué jugamos?</h2><p class="sub">Tocá los mazos que quieras: podés elegir uno o varios.</p>`+
+  main.innerHTML=`<h2 style="margin-top:14px">¿Qué jugamos?</h2><p class="sub">Tocá los mazos que quieras: podés elegir uno o varios.</p>`+top5()+
     sec("Música","Adiviná el año de cada canción",L.filter(z=>z.j==="musica"),"musica")+
     sec("Frases","Completá la frase y decí quién la dijo",L.filter(z=>z.j==="frases"),"frases");
 }
@@ -249,7 +296,7 @@ function abrir(id,desde){
   d.innerHTML=`<div class="bg"></div><button class="back" data-cerrar aria-label="Volver">${IC.back}</button>
     <div class="top">${cover(z,"big")}<div class="info"><div class="kind">${z.j==="frases"?"Mazo de frases":"Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="meta"><b>${z.n} ${unidad(z)}</b>${rango(z)?" · "+rango(z):""}${z.nombre!==nombre(z)?" · "+esc(z.nombre):""}</div></div></div>
     <div class="acts"><button class="play" data-jugar1="${esc(id)}" aria-label="Jugar">${IC.play}</button><button class="ghost ${elegidos.includes(id)?"on":""}" data-mix="${esc(id)}">${elegidos.includes(id)?"✓ Elegido":"+ Elegir"}</button></div>
-    <div class="sample">${muestra.map((x,i)=>`<div class="r"><span>${i+1}</span><span><b class="hide">${esc(x.b)}</b><span class="hide">${esc(x.a)}</span></span><span class="hide">${x.y||""}</span></div>`).join("")}</div>`;
+    ${mejores(id)}<div class="sample">${muestra.map((x,i)=>`<div class="r"><span>${i+1}</span><span><b class="hide">${esc(x.b)}</b><span class="hide">${esc(x.a)}</span></span><span class="hide">${x.y||""}</span></div>`).join("")}</div>`;
   d.setAttribute("aria-hidden","false");
   const big=d.querySelector(".big"); big.style.visibility="hidden";
   requestAnimationFrame(()=>{d.classList.add("open");
@@ -264,7 +311,59 @@ function abrir(id,desde){
 function cerrar(){const d=$("#detail");d.classList.remove("open");d.setAttribute("aria-hidden","true");setTimeout(()=>{if(!d.classList.contains("open"))d.innerHTML=""},450);abierto=null}
 function tint(id){if(TINT[id])return TINT[id];const e=document.createElement("span");e.dataset.th=id;e.style.display="none";document.body.appendChild(e);const c=getComputedStyle(e).getPropertyValue("--back").trim()||"#333";e.remove();return TINT[id]=c}
 
+/* ---------- ranking: los mismos datos y cuentas que el juego (ranking.js) ---------- */
+const COLS=[
+  {id:"acierto",n:"Aciertos en su turno",d:"cartas bien ubicadas sobre turnos jugados",v:f=>f.turnos?f.enTurno/f.turnos:null,x:f=>f.enTurno+"/"+f.turnos},
+  {id:"ganadas",n:"Partidas ganadas",d:"partidas ganadas sobre partidas jugadas",v:f=>f.jugadas?f.ganadas/f.jugadas:null,x:f=>f.ganadas+"/"+f.jugadas},
+  {id:"robos",n:"Hitster con robo",d:"veces que cantó Hitster y se llevó la carta",v:f=>f.hitsters?f.robosH/f.hitsters:null,x:f=>f.robosH+"/"+f.hitsters},
+  {id:"temas",n:"Temas adivinados",nf:"Frases completadas",d:"turnos en que dijo tema y artista",df:"turnos en que completó la frase",v:f=>f.turnos?f.temasT/f.turnos:null,x:f=>f.temasT+"/"+f.turnos}];
+let RK={juego:"musica",orden:"acierto",mazo:null};
+const esFr=id=>String(id).replace(/^mix:/,"").startsWith("frases-");
+const colN=c=>RK.juego==="frases"&&c.nf||c.n, colD=c=>RK.juego==="frases"&&c.df||c.d;
+function nombreId(id){
+  if(id==="todos")return "Todos mezclados"; if(id==="frases-todos")return "Mix de frases";
+  if(String(id).startsWith("mix:"))return id.slice(4).split("+").map(nombreId).join(" + ");
+  const z=MAZOS.find(x=>x.id===id); if(z)return nombre(z);
+  const s=String(id).replace(/^frases-/,"").replace(/-/g," "); return s.charAt(0).toUpperCase()+s.slice(1);
+}
+function filas(juego,mazo,orden){
+  const col=COLS.find(c=>c.id===orden)||COLS[0];
+  return Ranking.tabla(mazo,id=>esFr(id)===(juego==="frases")).map(f=>({...f,v:col.v(f),x:col.x(f)}))
+    .sort((a,b)=>{if(a.v===null||b.v===null)return (a.v===null)-(b.v===null);return b.v-a.v||b.jugadas-a.jugadas||a.nombre.localeCompare(b.nombre,"es")});
+}
+const COLORES=["#E13300","#1E3264","#8D67AB","#E8115B","#148A08","#BA5D07","#509BF5","#AF2896","#27856A","#D84000","#7358FF","#477D95"];
+function avatar(n,pos){let s=0;for(const c of n)s=(s*31+c.charCodeAt(0))>>>0;const ini=n.trim().split(/s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+  return `<span class="av" style="--c:${COLORES[s%COLORES.length]}">${esc(ini)}${pos?`<span class="md ${pos<=3?"p"+pos:"pn"}">${pos}</span>`:""}</span>`}
+const pct=v=>v===null?"–":Math.round(100*v)+"%";
+const filaR=(f,i)=>`<div class="rr ${i<3?"p"+(i+1):""} ${f.v===null?"sin":""}" style="animation-delay:${Math.min(.04*i,.6)}s"><span class="n">${i+1}</span>${avatar(f.nombre)}<span class="nm"><b>${esc(f.nombre)}</b><small>${f.jugadas} ${f.jugadas===1?"partida":"partidas"} · ${f.ganadas} ${f.ganadas===1?"ganada":"ganadas"}</small></span><span class="pc"><b>${pct(f.v)}</b><small>${f.v===null?"sin datos":f.x}</small></span></div>`;
+function top5(){
+  const j=juego==="frases"?"frases":"musica", F=filas(j,null,"acierto").filter(f=>f.v!==null).slice(0,8);
+  if(!F.length)return "";
+  return `<div class="sec"><h2>Los que más saben</h2><button class="all" data-rk="${j}">Ver ranking</button></div><p class="sub">${j==="frases"?"Frases":"Música"} · aciertos en su turno</p><div class="top5">${F.map((f,i)=>`<button class="pl" style="animation-delay:${.05*i}s" data-rk="${j}">${avatar(f.nombre,i+1)}<b>${esc(f.nombre)}</b><small><em>${pct(f.v)}</em> · ${f.jugadas} ${f.jugadas===1?"partida":"partidas"}</small></button>`).join("")}</div>`;
+}
+function mejores(id){const j=esFr(id)?"frases":"musica";let o="acierto",F=filas(j,id,o).filter(f=>f.v!==null);if(!F.length){o="ganadas";F=filas(j,id,o).filter(f=>f.v!==null)}F=F.slice(0,3);return F.length?`<div class="mejores"><h3>Los que más saben de este mazo</h3><p class="sub" style="margin:0 0 4px">${o==="ganadas"?"Partidas ganadas":"Aciertos en su turno"}</p><div class="rl">${F.map(filaR).join("")}</div></div>`:`<div class="mejores"><p class="sub" style="margin:0">Todavía nadie terminó una partida con este mazo.</p></div>`}
+function verRanking(){
+  const v=$("#rkview"), col=COLS.find(c=>c.id===RK.orden)||COLS[0], F=filas(RK.juego,RK.mazo,RK.orden), e=Ranking.estado();
+  const mz=Ranking.mazosJugados().filter(id=>id&&esFr(id)===(RK.juego==="frases")).sort((a,b)=>nombreId(a).localeCompare(nombreId(b),"es"));
+  const chip=(attr,val,act,txt,cls="")=>`<button class="chip ${cls}" ${attr}="${esc(val)}" aria-pressed="${act}">${esc(txt)}</button>`;
+  v.innerHTML=`<button class="back" data-rkcerrar aria-label="Volver" style="opacity:1;z-index:2">${IC.back}</button>
+   <div class="hd"><h1>Ranking</h1><p>Todo en porcentaje: jugar más no te sube solo.</p></div>
+   <div class="body">
+    <div class="row">${chip("data-rkj","musica",RK.juego==="musica","Música")}${chip("data-rkj","frases",RK.juego==="frases","Frases")}</div>
+    <div class="lbl">Ordenar por</div><div class="row">${COLS.map(c=>chip("data-rko",c.id,c===col,colN(c),"sm")).join("")}</div>
+    ${mz.length?`<div class="lbl">Mazo</div><div class="row">${chip("data-rkm","",!RK.mazo,"General","sm")}${mz.map(id=>chip("data-rkm",id,RK.mazo===id,nombreId(id),"sm")).join("")}</div>`:""}
+    <p class="why"><b>${esc(colN(col))}</b>: ${esc(colD(col))}. Con pocas partidas los números saltan mucho.</p>
+    ${F.length?`<div class="rl">${F.map(filaR).join("")}</div>`:`<p class="vacio">Todavía no hay partidas terminadas${RK.mazo?" con este mazo":""}. Cuando alguien gane una, aparece acá.</p>`}
+    <p class="sync">${e.sync==="error"?esc(e.error):e.sync==="sincronizando"?"Actualizando el ranking online…":Ranking.online()?"Ranking online: el mismo en la tablet y en la compu.":"Por ahora el ranking se guarda solo en este dispositivo."}</p>
+   </div>`;
+}
+function abrirRanking(j){RK.juego=j||(juego==="frases"?"frases":"musica");RK.mazo=null;verRanking();const v=$("#rkview");v.classList.add("open");v.setAttribute("aria-hidden","false");Ranking.sincronizar()}
+function cerrarRanking(){const v=$("#rkview");v.classList.remove("open");v.setAttribute("aria-hidden","true")}
+Ranking.alCambiar(()=>{if($("#rkview").classList.contains("open"))verRanking();else if(!abierto&&MAZOS.length)render()});
+
 document.addEventListener("click",e=>{
+  const r=e.target.closest("[data-rk],[data-rkcerrar],[data-rkj],[data-rko],[data-rkm]");
+  if(r){if(r.hasAttribute("data-rkcerrar"))cerrarRanking();else if(r.hasAttribute("data-rk"))abrirRanking(r.dataset.rk);else{if(r.dataset.rkj){RK.juego=r.dataset.rkj;RK.mazo=null}if(r.dataset.rko)RK.orden=r.dataset.rko;if(r.hasAttribute("data-rkm"))RK.mazo=r.dataset.rkm||null;verRanking()}return}
   const t=e.target.closest("[data-ver],[data-mix],[data-all],[data-jugar],[data-jugar1],[data-clear],[data-cerrar],[data-id],.chip"); if(!t)return;
   if(t.matches(".chip")){juego=t.dataset.j;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===t));render();return}
   if(t.dataset.ver){abrir(t.dataset.ver,t.closest(".pick").querySelector(".cv"));return}
@@ -276,10 +375,10 @@ document.addEventListener("click",e=>{
   if(t.hasAttribute("data-cerrar")){cerrar();return}
   if(t.dataset.id){const id=t.dataset.id;elegir([id],!elegidos.includes(id))}
 });
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&abierto)cerrar();const p=e.target.closest&&e.target.closest(".pick");if(p&&e.target===p&&(e.key===" "||e.key==="Enter")){e.preventDefault();p.click()}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#rkview").classList.contains("open"))cerrarRanking();else if(abierto)cerrar()}const p=e.target.closest&&e.target.closest(".pick");if(p&&e.target===p&&(e.key===" "||e.key==="Enter")){e.preventDefault();p.click()}});
 $("#q").addEventListener("input",render);
 if(new URLSearchParams(location.search).has("sin-intro"))$("#stage").classList.add("skip");
-Promise.all([dorsos(),datos()]).then(render).catch(e=>{$("#main").innerHTML=`<h2>No pude cargar los mazos</h2><p class="sub">${esc(e.message)}</p>`});
+Promise.all([dorsos(),datos()]).then(()=>{render();Ranking.sincronizar()}).catch(e=>{$("#main").innerHTML=`<h2>No pude cargar los mazos</h2><p class="sub">${esc(e.message)}</p>`});
 </script>
 </body>
 </html>
