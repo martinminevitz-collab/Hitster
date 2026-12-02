@@ -68,41 +68,37 @@ main{flex:1;overflow-y:auto;overflow-x:hidden;padding:8px 0 120px;scrollbar-widt
 h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
 .sub{color:var(--mu);font-size:14px;margin:0 22px 14px}
 
-/* atajos: grilla de 2–4 columnas con tapa chica, como "escuchados recientemente" */
-.quick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,40vw),1fr));gap:8px;padding:0 22px}
-.qk{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border-radius:6px;overflow:hidden;height:56px;text-align:left;position:relative;transition:background .2s;opacity:0;transform:translateY(10px);animation:row .45s var(--ease) forwards}
-.qk:hover{background:rgba(255,255,255,.14)}
-.qk .cv{width:56px;height:56px;flex:none;border-radius:0}
-.qk b{font-size:13.5px;font-weight:700;line-height:1.2;flex:1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.qk .play{width:34px;height:34px;margin-right:10px;opacity:0;transform:translateY(4px)}
-.qk:hover .play,.qk:focus-visible .play{opacity:1;transform:none}
+/* todos los mazos a la vista: grilla que se acomoda al ancho (3 columnas en el celular) */
+.sec{display:flex;align-items:baseline;gap:12px;margin:22px 22px 12px}
+.sec h2{margin:0}
+.sec .all{margin-left:auto;font-size:13px;font-weight:700;color:var(--mu);white-space:nowrap}
+.sec .all:hover{color:#fff;text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px 10px;padding:0 22px}
+.pick{position:relative;text-align:left;border-radius:10px;padding:8px;transition:background .2s;opacity:0;transform:translateY(12px);animation:row .45s var(--ease) forwards}
+.pick:hover{background:var(--s1)}
+.pick .cvw{position:relative;display:block}
+.pick .cv{width:100%;aspect-ratio:1;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.45);transition:transform .25s var(--ease),box-shadow .25s}
+.pick.on .cv{transform:scale(.92);box-shadow:0 0 0 3px var(--g),0 6px 18px rgba(0,0,0,.45)}
+.pick b{display:block;margin-top:8px;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick.on b{color:var(--g)}
+.pick small{display:block;color:var(--mu);font-size:12.5px;margin-top:1px}
+.check{position:absolute;right:7px;top:7px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.5);display:grid;place-items:center;border:2px solid rgba(255,255,255,.85);transition:background .2s,border-color .2s,transform .25s var(--ease)}
+.check svg{width:14px;height:14px;opacity:0;transition:opacity .15s}
+.pick.on .check{background:var(--g);border-color:var(--g);transform:scale(1.08)}
+.pick.on .check svg{opacity:1}
+.ver{position:absolute;left:6px;top:6px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;color:#fff;opacity:.9}
+.ver:hover{background:rgba(0,0,0,.8)}
+.ver svg{width:16px;height:16px}
+.cv .k{display:none}
 @keyframes row{to{opacity:1;transform:none}}
-@media (max-width:640px){.qk{gap:9px;height:50px}.qk .cv{width:50px;height:50px}.qk .play{display:none}.qk b{font-size:13px;padding-right:8px}header,.chips{padding-left:16px;padding-right:16px}h2{margin-left:16px}.sub{margin-left:16px}.quick{padding:0 16px}.shelf{padding-left:16px}.tile{width:150px;padding:8px}.tile .cv{width:134px;height:134px}}
-
-/* estante horizontal: tapas grandes que se cortan contra el borde */
-.shelf{display:flex;gap:18px;overflow-x:auto;padding:4px 22px 10px;scroll-snap-type:x mandatory;scroll-padding:22px;scrollbar-width:none}
-.shelf::-webkit-scrollbar{display:none}
-.tile{flex:none;width:176px;padding:12px;border-radius:10px;text-align:left;scroll-snap-align:start;transition:background .25s;position:relative}
-.tile:hover{background:var(--s1)}
-.tile .cvw{position:relative}
-.tile .cv{width:152px;height:152px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
-.tile .play{position:absolute;right:8px;bottom:8px;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s var(--ease)}
-.tile:hover .play,.tile:focus-visible .play{opacity:1;transform:none}
-.tile b{display:block;margin-top:10px;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tile small{display:block;color:var(--mu);font-size:13px;margin-top:2px}
-.tile.in{opacity:0;transform:translateX(40px);animation:slide .6s var(--ease) forwards}
-@keyframes slide{to{opacity:1;transform:none}}
-.check{position:absolute;right:8px;top:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.7);opacity:0;transition:opacity .2s}
-.tile:hover .check,.tile .check.on{opacity:1}
-.check.on{background:var(--g);border-color:var(--g)}
-.check svg{width:14px;height:14px}
+@media (max-width:640px){header,.chips{padding-left:14px;padding-right:14px}.sec{margin:18px 14px 10px}.sec h2{font-size:19px}.grid{grid-template-columns:repeat(3,1fr);gap:10px 6px;padding:0 10px}.pick{padding:4px}.pick b{font-size:12.5px}.pick small{font-size:11.5px}.cv .t{font-size:12.5px}.check{width:22px;height:22px;right:5px;top:5px}.ver{width:26px;height:26px}}
 
 /* tapa: el dorso del mazo hecho cuadrado, con el nombre abajo a la izquierda */
 .cv{position:relative;overflow:hidden;background:var(--motif),var(--back);display:block}
 .cv[data-th^="frases-"]{background-size:78% auto,cover;background-repeat:no-repeat,repeat;background-position:50% 28%,center}
-.cv .t{position:absolute;left:9%;right:9%;bottom:8%;font-family:var(--f-display);font-weight:800;font-size:17px;line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
+.cv .t{position:absolute;left:9%;right:9%;bottom:8%;font-family:var(--f-display);font-weight:800;font-size:clamp(12px,1.4vw,17px);line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
 .cv .k{position:absolute;left:9%;top:8%;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:.85;text-shadow:0 1px 3px rgba(0,0,0,.6)}
-.qk .cv .t,.qk .cv .k,.bar .cv .t,.bar .cv .k{display:none}
+.bar .cv .t{display:none}
 .cv[data-th="frases-maradona"] .t{color:#102A5C;text-shadow:0 0 6px #fff,0 0 3px #fff}
 .cv[data-th="frases-maradona"] .k{color:#102A5C;text-shadow:0 0 4px #fff}
 
@@ -151,7 +147,8 @@ h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
 .bar .stack .cv+.cv{margin-left:-18px}
 .bar .txt{flex:1;min-width:0}
 .bar .txt b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar .txt small{color:var(--mu);font-size:12.5px}
+.bar .txt small{display:block;color:var(--mu);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:640px){.bar{left:8px;right:8px;bottom:8px;height:64px;gap:10px}.bar .stack .cv{width:38px;height:38px}.bar .stack .cv+.cv{margin-left:-24px}.bar .go{padding:0 16px}}
 .bar .go{height:44px;padding:0 22px;border-radius:999px;background:var(--g);color:var(--g-ink);font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px}
 .bar .go svg{width:14px;height:14px}
 .bar .x{width:32px;height:32px;border-radius:50%;color:var(--mu);display:grid;place-items:center}
@@ -189,7 +186,7 @@ h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
 <div class="note">Prueba del menú · no cambia el juego</div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const IC={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',check:'<svg viewBox="0 0 24 24" fill="none" stroke="#04140A" stroke-width="3.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',back:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg>',x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><path d="M6 6l12 12M18 6 6 18"/></svg>'};
+const IC={info:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>',play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',check:'<svg viewBox="0 0 24 24" fill="none" stroke="#04140A" stroke-width="3.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',back:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg>',x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><path d="M6 6l12 12M18 6 6 18"/></svg>'};
 const CORTO={"rock-nacional":"Rock Nacional","rock-en-ingles":"Rock en inglés","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia y cuarteto","canciones-de-peliculas":"Películas","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit wonders","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series y TV","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","himnos-del-orgullo":"Orgullo","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-tele":"Tele"};
 let MAZOS=[], juego="todo", elegidos=[], abierto=null;
 
@@ -214,27 +211,34 @@ function lista(){const q=$("#q").value.trim().toLowerCase();return MAZOS.filter(
 function render(){
   const L=lista(), main=$("#main");
   if(!L.length){main.innerHTML=`<h2>Nada por acá</h2><p class="sub">Probá con otra palabra.</p>`;return}
-  const tile=(z,i)=>`<button class="tile in" style="animation-delay:${.05*i}s" data-id="${esc(z.id)}"><span class="cvw">${cover(z)}<span class="check ${elegidos.includes(z.id)?"on":""}" data-mix="${esc(z.id)}" role="checkbox" aria-checked="${elegidos.includes(z.id)}" aria-label="Sumar ${esc(nombre(z))} a la mezcla">${IC.check}</span><span class="play" data-go="${esc(z.id)}" aria-label="Jugar ${esc(nombre(z))}">${IC.play}</span></span><b>${esc(nombre(z))}</b><small>${z.n} ${unidad(z)}</small></button>`;
-  const mus=L.filter(z=>z.j==="musica"), fr=L.filter(z=>z.j==="frases");
-  main.innerHTML=
-    `<h2 style="margin-top:14px">Hola, ¿qué jugamos?</h2><p class="sub">Tocá un mazo para verlo, o marcá varios para mezclarlos.</p>
-     <div class="quick">${L.slice(0,8).map((z,i)=>`<button class="qk" style="animation-delay:${.04*i}s" data-id="${esc(z.id)}">${cover(z)}<b>${esc(nombre(z))}</b><span class="play" data-go="${esc(z.id)}">${IC.play}</span></button>`).join("")}</div>`+
-    (mus.length?`<h2>Para cantar</h2><p class="sub">Adiviná el año de cada canción</p><div class="shelf">${mus.map(tile).join("")}</div>`:"")+
-    (fr.length?`<h2>Frases que quedaron</h2><p class="sub">Completá la frase y decí quién la dijo</p><div class="shelf">${fr.map(tile).join("")}</div>`:"");
+  let i=0;
+  const pick=z=>`<div class="pick ${elegidos.includes(z.id)?"on":""}" style="animation-delay:${Math.min(.03*i++,.5)}s" data-id="${esc(z.id)}" role="checkbox" tabindex="0" aria-checked="${elegidos.includes(z.id)}" aria-label="${esc(nombre(z))}, ${z.n} ${unidad(z)}"><span class="cvw">${cover(z)}<span class="check" aria-hidden="true">${IC.check}</span><button class="ver" data-ver="${esc(z.id)}" aria-label="Ver ${esc(nombre(z))}">${IC.info}</button></span><b>${esc(nombre(z))}</b><small>${z.n} ${unidad(z)}</small></div>`;
+  const sec=(t,s,zs,j)=>zs.length?`<div class="sec"><h2>${t}</h2><button class="all" data-all="${j}">${zs.every(z=>elegidos.includes(z.id))?"Sacar todos":"Elegir todos"}</button></div><p class="sub">${s}</p><div class="grid">${zs.map(pick).join("")}</div>`:"";
+  main.innerHTML=`<h2 style="margin-top:14px">¿Qué jugamos?</h2><p class="sub">Tocá los mazos que quieras: podés elegir uno o varios.</p>`+
+    sec("Música","Adiviná el año de cada canción",L.filter(z=>z.j==="musica"),"musica")+
+    sec("Frases","Completá la frase y decí quién la dijo",L.filter(z=>z.j==="frases"),"frases");
 }
 function bar(){
   const b=$("#bar"), zs=elegidos.map(id=>MAZOS.find(z=>z.id===id)).filter(Boolean);
   b.classList.toggle("show",zs.length>0);
   if(!zs.length)return;
   const n=zs.reduce((s,z)=>s+z.n,0);
-  b.innerHTML=`<span class="stack">${zs.slice(0,4).map(z=>cover(z)).join("")}</span><span class="txt"><b>${zs.length===1?esc(nombre(zs[0])):"Mezcla: "+zs.map(z=>esc(nombre(z))).join(" + ")}</b><small>${n} cartas</small></span><button class="x" data-clear aria-label="Vaciar la mezcla">${IC.x}</button><button class="go" data-jugar>${IC.play} Jugar</button>`;
+  b.innerHTML=`<span class="stack">${zs.slice(0,4).map(z=>cover(z)).join("")}</span><span class="txt"><b>${zs.length===1?esc(nombre(zs[0])):zs.length+" mazos elegidos"}</b><small>${n} cartas${zs.length>1?" · "+zs.map(z=>esc(nombre(z))).join(", "):""}</small></span><button class="x" data-clear aria-label="Sacar todos los elegidos">${IC.x}</button><button class="go" data-jugar>${IC.play} Jugar</button>`;
 }
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),1800)}
-function mix(id){const z=MAZOS.find(x=>x.id===id); if(elegidos.length&&!elegidos.includes(id)&&MAZOS.find(x=>x.id===elegidos[0]).j!==z.j){toast("No se pueden mezclar Música y Frases");return}
-  elegidos=elegidos.includes(id)?elegidos.filter(x=>x!==id):[...elegidos,id];
-  document.querySelectorAll(`[data-mix="${CSS.escape(id)}"]`).forEach(c=>{c.classList.toggle("on",elegidos.includes(id));c.setAttribute("aria-checked",elegidos.includes(id))});
-  const g=$("#detail .ghost"); if(g){g.classList.toggle("on",elegidos.includes(id));g.textContent=elegidos.includes(id)?"✓ En la mezcla":"+ Sumar a la mezcla"}
-  bar()}
+/* elegir: Música y Frases no se mezclan; si elegís del otro juego, la mezcla arranca de nuevo */
+function elegir(ids,on){
+  const z0=MAZOS.find(x=>x.id===ids[0]);
+  if(on&&elegidos.length&&MAZOS.find(x=>x.id===elegidos[0]).j!==z0.j){elegidos=[];toast(z0.j==="frases"?"Cambiaste a Frases (no se mezclan con Música)":"Cambiaste a Música (no se mezclan con Frases)")}
+  elegidos=on?[...elegidos,...ids.filter(x=>!elegidos.includes(x))]:elegidos.filter(x=>!ids.includes(x));
+  pintar();
+}
+function pintar(){
+  document.querySelectorAll(".pick").forEach(p=>{const on=elegidos.includes(p.dataset.id);p.classList.toggle("on",on);p.setAttribute("aria-checked",on)});
+  document.querySelectorAll("[data-all]").forEach(b=>{const zs=lista().filter(z=>z.j===b.dataset.all);b.textContent=zs.every(z=>elegidos.includes(z.id))?"Sacar todos":"Elegir todos"});
+  const g=$("#detail .ghost"); if(g){const on=elegidos.includes(g.dataset.mix);g.classList.toggle("on",on);g.textContent=on?"✓ Elegido":"+ Elegir"}
+  bar();
+}
 
 /* abrir un mazo: la tapa vuela desde donde estaba hasta la tapa grande (misma posición de arranque y llegada) */
 const TINT={};
@@ -244,7 +248,7 @@ function abrir(id,desde){
   d.style.setProperty("--tint",tint(id));
   d.innerHTML=`<div class="bg"></div><button class="back" data-cerrar aria-label="Volver">${IC.back}</button>
     <div class="top">${cover(z,"big")}<div class="info"><div class="kind">${z.j==="frases"?"Mazo de frases":"Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="meta"><b>${z.n} ${unidad(z)}</b>${rango(z)?" · "+rango(z):""}${z.nombre!==nombre(z)?" · "+esc(z.nombre):""}</div></div></div>
-    <div class="acts"><button class="play" data-jugar1="${esc(id)}" aria-label="Jugar">${IC.play}</button><button class="ghost ${elegidos.includes(id)?"on":""}" data-mix="${esc(id)}">${elegidos.includes(id)?"✓ En la mezcla":"+ Sumar a la mezcla"}</button></div>
+    <div class="acts"><button class="play" data-jugar1="${esc(id)}" aria-label="Jugar">${IC.play}</button><button class="ghost ${elegidos.includes(id)?"on":""}" data-mix="${esc(id)}">${elegidos.includes(id)?"✓ Elegido":"+ Elegir"}</button></div>
     <div class="sample">${muestra.map((x,i)=>`<div class="r"><span>${i+1}</span><span><b class="hide">${esc(x.b)}</b><span class="hide">${esc(x.a)}</span></span><span class="hide">${x.y||""}</span></div>`).join("")}</div>`;
   d.setAttribute("aria-hidden","false");
   const big=d.querySelector(".big"); big.style.visibility="hidden";
@@ -261,16 +265,18 @@ function cerrar(){const d=$("#detail");d.classList.remove("open");d.setAttribute
 function tint(id){if(TINT[id])return TINT[id];const e=document.createElement("span");e.dataset.th=id;e.style.display="none";document.body.appendChild(e);const c=getComputedStyle(e).getPropertyValue("--back").trim()||"#333";e.remove();return TINT[id]=c}
 
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-mix],[data-go],[data-jugar],[data-jugar1],[data-clear],[data-cerrar],[data-id],.chip"); if(!t)return;
+  const t=e.target.closest("[data-ver],[data-mix],[data-all],[data-jugar],[data-jugar1],[data-clear],[data-cerrar],[data-id],.chip"); if(!t)return;
   if(t.matches(".chip")){juego=t.dataset.j;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===t));render();return}
-  if(t.dataset.mix){e.stopPropagation();mix(t.dataset.mix);return}
-  if(t.dataset.go||t.dataset.jugar1){const z=MAZOS.find(x=>x.id===(t.dataset.go||t.dataset.jugar1));toast("Acá arrancaría la partida con "+nombre(z));return}
-  if(t.hasAttribute("data-jugar")){toast("Acá arrancaría la partida con la mezcla");return}
-  if(t.hasAttribute("data-clear")){elegidos=[];document.querySelectorAll(".check.on").forEach(c=>c.classList.remove("on"));bar();return}
+  if(t.dataset.ver){abrir(t.dataset.ver,t.closest(".pick").querySelector(".cv"));return}
+  if(t.dataset.mix){const id=t.dataset.mix;elegir([id],!elegidos.includes(id));return}
+  if(t.dataset.all){const ids=lista().filter(z=>z.j===t.dataset.all).map(z=>z.id);elegir(ids,!ids.every(x=>elegidos.includes(x)));return}
+  if(t.dataset.jugar1){toast("Acá arrancaría la partida con "+nombre(MAZOS.find(x=>x.id===t.dataset.jugar1)));return}
+  if(t.hasAttribute("data-jugar")){toast(elegidos.length>1?"Acá arrancaría la partida con la mezcla":"Acá arrancaría la partida");return}
+  if(t.hasAttribute("data-clear")){elegir([...elegidos],false);return}
   if(t.hasAttribute("data-cerrar")){cerrar();return}
-  if(t.dataset.id)abrir(t.dataset.id,t.querySelector(".cv"));
+  if(t.dataset.id){const id=t.dataset.id;elegir([id],!elegidos.includes(id))}
 });
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&abierto)cerrar()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&abierto)cerrar();const p=e.target.closest&&e.target.closest(".pick");if(p&&e.target===p&&(e.key===" "||e.key==="Enter")){e.preventDefault();p.click()}});
 $("#q").addEventListener("input",render);
 if(new URLSearchParams(location.search).has("sin-intro"))$("#stage").classList.add("skip");
 Promise.all([dorsos(),datos()]).then(render).catch(e=>{$("#main").innerHTML=`<h2>No pude cargar los mazos</h2><p class="sub">${esc(e.message)}</p>`});
