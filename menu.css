@@ -15,8 +15,8 @@
 
 /* entrada */
 .m-intro{position:absolute;inset:0;display:grid;place-items:center;z-index:30;background:var(--m-bg);pointer-events:none;animation:m-introOut .45s var(--m-ease) 1.65s forwards}
-.m-logo{width:84px;height:84px;border-radius:50%;background:var(--m-g);display:grid;place-items:center;transform:scale(0);animation:m-pop .6s var(--m-ease) forwards,m-logoUp .5s var(--m-ease) .55s forwards}
-.m-logo svg{width:46px;height:46px}
+.m-logo{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;transform:scale(0);animation:m-pop .6s var(--m-ease) forwards,m-logoUp .5s var(--m-ease) .55s forwards}
+.m-logo img{width:100%;height:100%;display:block}
 .m-lines{position:absolute;top:calc(50% + 60px);text-align:center;font-weight:800;font-size:clamp(28px,5vw,44px);line-height:1.08;letter-spacing:-.02em}
 .m-ln{display:block;overflow:hidden}
 .m-ln span{display:block;transform:translateY(105%);animation:m-up .5s var(--m-ease) forwards}
@@ -32,8 +32,8 @@
 
 /* arriba */
 .m-head{display:flex;align-items:center;gap:14px;padding:18px 22px 10px}
-.m-brand{width:34px;height:34px;border-radius:50%;background:var(--m-g);display:grid;place-items:center;flex:none}
-.m-brand svg{width:19px;height:19px}
+.m-brand{width:38px;height:38px;flex:none}
+.m-brand img{width:100%;height:100%;display:block}
 .m-search{flex:1;max-width:420px;display:flex;align-items:center;gap:10px;background:var(--m-s2);border-radius:999px;padding:0 16px;height:44px;border:1px solid transparent;transition:border-color .2s,background .2s;min-width:0}
 .m-search:focus-within{border-color:#fff;background:var(--m-s3)}
 .m-search svg{width:18px;height:18px;flex:none;color:var(--m-mu)}
@@ -215,3 +215,36 @@
   .m-rr{grid-template-columns:24px 42px 1fr auto;gap:10px;padding:7px 8px}.m-rr .m-av{width:42px;height:42px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){.m-stage *,.m-stage *::before,.m-stage *::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+
+/* ---------- pantallas antes de jugar (jugadores, dónde suena): las mismas piezas del juego, en oscuro ---------- */
+.m-oscuro .m-head{padding:14px 18px 8px}
+.m-atras{width:38px;height:38px;border-radius:50%;background:var(--m-s2)!important;display:grid;place-items:center;flex:none}
+.m-atras:hover{background:var(--m-s3)!important}
+.m-atras svg{width:18px;height:18px}
+.m-marca{width:34px;height:34px;flex:none}
+.m-titulo{font-size:18px;font-weight:800;letter-spacing:-.01em}
+.m-scroll{flex:1;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#444 transparent}
+.m-oscuro .page{max-width:780px;margin:0 auto;padding:6px 18px 36px;display:grid;gap:14px}
+.m-oscuro .panel{background:var(--m-s1);color:var(--m-tx);box-shadow:none;border:1px solid rgba(255,255,255,.06);border-radius:16px}
+.m-oscuro h1,.m-oscuro h3{color:var(--m-tx);font-family:var(--m-f);font-weight:800;letter-spacing:-.02em}
+.m-oscuro .hero{background:linear-gradient(160deg,#1E6B3E 0%,var(--m-s1) 70%)}
+.m-oscuro .hero h1 span{color:var(--m-g)}
+.m-oscuro .hero p,.m-oscuro .soft,.m-oscuro .rules{color:var(--m-mu)}
+.m-oscuro .rules b,.m-oscuro .fuerte,.m-oscuro .mazoelegido b{color:var(--m-tx)}
+.m-oscuro .mazoelegido b{font-family:var(--m-f);font-weight:800}
+.m-oscuro .hint{color:var(--m-mu);border-left-color:var(--m-g)}
+.m-oscuro .opt label{color:var(--m-mu2);font-weight:700;letter-spacing:.1em}
+.m-oscuro .btn{background:var(--m-s2);border:1px solid #3a3a3a;color:var(--m-tx);box-shadow:none;padding:8px 16px;font-weight:700}
+.m-oscuro .btn:not(:disabled):hover{background:var(--m-s3);border-color:#555}
+.m-oscuro .btn.small{padding:5px 13px}
+.m-oscuro .btn.sel,.m-oscuro .btn.dark{background:var(--m-g);border-color:var(--m-g);color:var(--m-gi)}
+.m-oscuro .btn.sel:not(:disabled):hover,.m-oscuro .btn.dark:not(:disabled):hover{background:#3BE477;border-color:#3BE477}
+.m-oscuro .btn.start{background:var(--m-g);border-color:var(--m-g);color:var(--m-gi);font-family:var(--m-f);font-weight:800;padding:12px 40px;box-shadow:0 8px 24px rgba(30,215,96,.25)}
+.m-oscuro .btn.start:not(:disabled):hover{background:#3BE477;filter:none}
+.m-oscuro .prow input{background:var(--m-s2);border:1px solid #3a3a3a;color:var(--m-tx)}
+.m-oscuro .prow input:focus{border-color:#fff;outline:none}
+.m-oscuro .prow .dot{border-color:var(--m-s1);box-shadow:none}
+.m-oscuro .uchip{background:var(--m-s2);border:1px solid #3a3a3a;color:var(--m-tx);padding:5px 13px}
+.m-oscuro .uchip:hover{border-color:var(--m-g)}
+.m-oscuro .stepper output{color:var(--m-tx)}
+.m-oscuro :focus-visible{outline:2px solid var(--m-g);outline-offset:2px}

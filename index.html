@@ -1,10 +1,11 @@
 <title>Hitster</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#CC9356">
+<meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="menu.css">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -266,6 +267,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .uchip{border:1.5px solid var(--line);background:var(--cream);color:var(--ink);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;min-height:32px;cursor:pointer}
 .uchip:hover{border-color:var(--red)}
+.fuerte{color:var(--ink)}
 .tabs{display:flex;flex-wrap:wrap;gap:6px}
 .rk-wrap{overflow-x:auto;max-width:100%}
 .rk{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
@@ -752,14 +754,16 @@ function stageInner(cw){
 function spotifyPanel(){
   const s=Spotify.status;
   let body;
-  if(s.state==="connected")body=`<p class="soft" style="margin:0">Conectado como <b style="color:var(--ink)">${esc(s.name)}</b>.</p><div class="btnrow"><button class="btn small" data-act="spdisconnect">Desconectar Spotify</button></div>`;
+  if(s.state==="connected")body=`<p class="soft" style="margin:0">Conectado como <b class="fuerte">${esc(s.name)}</b>.</p><div class="btnrow"><button class="btn small" data-act="spdisconnect">Desconectar Spotify</button></div>`;
   else if(s.state==="working")body=`<p class="soft" style="margin:0">Conectando con Spotify…</p>`;
   else body=`${s.error?`<p class="hint">${esc(s.error)}</p>`:`<p class="soft" style="margin:0">Hace falta una sola vez en esta tablet: después entra solo.</p>`}<div class="btnrow"><button class="btn dark" data-act="spconnect">Conectar Spotify</button>${s.state==="error"?`<button class="btn small" data-act="spdisconnect">Borrar sesión guardada</button>`:""}</div>`;
   return `<div class="panel"><h3>Spotify</h3>${body}</div>`;
 }
+/* pantallas antes de jugar: mismo estilo oscuro que el menú (menu.css, clase m-oscuro) */
+const oscuro=(titulo,atras,html)=>`<div class="m-fondo"></div><div class="m-stage m-oscuro"><div class="m-head"><button class="m-atras" data-act="${atras}" aria-label="Volver"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg></button><img class="m-marca" src="icons/marca.svg" alt=""><b class="m-titulo">${titulo}</b></div><div class="m-scroll">${html}</div></div>`;
 function viewSetup(){
   const saved=loadSaved();
-  return `<div class="page">
+  return oscuro("Armá la partida","menu",`<div class="page">
   <div class="panel hero">
     <div class="fan">${SONGS.length?[0,1,2,3,4,5].map(k=>cardUp(SONGS.slice().sort((a,b)=>a.y-b.y)[Math.floor(k*(SONGS.length-1)/5)].id)).join(""):""}</div>
     <h1>${FR()?"Hitster <span>de frases</span>":"Hitster"}</h1>
@@ -804,7 +808,7 @@ function viewSetup(){
     </ul>
     <p class="hint">La música suena por Spotify en el dispositivo que elijan antes de arrancar. El tema y el artista no aparecen hasta que se da vuelta la carta.</p>
   </div>`}
-</div>`;
+</div>`);
 }
 
 const DEVTYPE={Smartphone:"Celular",Tablet:"Tablet",Computer:"Computadora",Speaker:"Parlante",TV:"Tele",CastAudio:"Parlante",CastVideo:"Tele",AVR:"Equipo de audio",Automobile:"Auto"};
@@ -816,12 +820,12 @@ function viewDevices(){
   else if(d.error)body=`<p class="hint">${esc(d.error)}</p>`;
   else if(!d.list.length)body=`<p class="hint">No aparece ningún dispositivo. Abrí la app de Spotify en la tablet (si sigue sin aparecer, poné cualquier tema un segundo y pausalo) y tocá Actualizar.</p>`;
   else body=`<div class="plist">${d.list.map(v=>`<button class="btn" style="justify-content:space-between;border-radius:14px;text-align:left;flex-wrap:wrap" data-act="device" data-id="${esc(v.id)}" ${v.is_restricted||!v.id?"disabled":""}><b>${esc(v.name)}</b><span class="soft" style="font-size:13px">${esc(DEVTYPE[v.type]||v.type)}${last&&last.id===v.id?" · el último que usaron":""}${v.is_restricted?" · no se puede controlar":""}</span></button>`).join("")}</div>`;
-  return `<div class="page"><div class="panel">
+  return oscuro("¿Dónde suena?","devback",`<div class="page"><div class="panel">
     <h3>¿Dónde suena la música?</h3>
     <p class="hint">Elegí la tablet que queda en el medio de la mesa (la que tiene el parlante bluetooth conectado). La app de Spotify tiene que estar abierta en ella.</p>
     ${body}
     <div class="btnrow">${Spotify.connected()?`<button class="btn small" data-act="devrefresh">Actualizar</button>`:""}<button class="btn small" data-act="devback">Volver</button></div>
-  </div></div>`;
+  </div></div>`);
 }
 
 let geo=null,stageAngle=0;

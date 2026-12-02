@@ -15,7 +15,7 @@ const Menu = (() => {
     cam: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 4 7.5 6H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2.5L15 4zm3 4.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z"/></svg>',
     trofeo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8"/></svg>',
     lupa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
-    logo: '<svg viewBox="0 0 24 24" fill="#04140A"><path d="M8 5.5v13l11-6.5z"/></svg>'
+    logo: '<img src="icons/marca.svg" alt="">'
   };
   const CORTO = { "rock-nacional": "Rock Nacional", "rock-en-ingles": "Rock en inglés", "pop-internacional": "Pop", "pop-y-rock-latino": "Latino", "cumbia-y-cuarteto": "Cumbia y cuarteto", "canciones-de-peliculas": "Películas", "fiesta-y-casamiento": "Fiesta", "one-hit-wonders": "One hit wonders", "hip-hop-rap-y-trap": "Hip hop", "futbol-y-mundiales": "Fútbol", "series-y-tv": "Series y TV", "dibujitos-e-infantiles": "Dibujitos", "videojuegos": "Videojuegos", "lentos-y-baladas": "Lentos", "rock-pesado-y-metal": "Metal", "himnos-del-orgullo": "Orgullo", "frases-historia-argentina": "Argentina", "frases-historia-mundo": "Mundo", "frases-tele": "Tele" };
   const COLORES = ["#E13300", "#1E3264", "#8D67AB", "#E8115B", "#148A08", "#BA5D07", "#509BF5", "#AF2896", "#27856A", "#D84000", "#7358FF", "#477D95"];
