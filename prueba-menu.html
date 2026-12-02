@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Hitster · prueba del menú</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B3B24">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Figtree:wght@400;500;600;700;800&display=swap">
+<style>
+/* Prueba aparte: menú para elegir mazos con estilo de app de música (oscuro, verde, tapas cuadradas).
+   No toca el juego. Los dorsos de cada mazo se leen de index.html para que queden iguales. */
+:root{
+  --bg:#121212; --s1:#181818; --s2:#242424; --s3:#2E2E2E; --tx:#FFFFFF; --mu:#B3B3B3; --mu2:#7A7A7A;
+  --g:#1ED760; --g-ink:#04140A;
+  --f:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --f-display:"Bitter",Georgia,serif;
+  --paper:#FFFDF7; --motif:linear-gradient(transparent,transparent); --back:#1F4E56;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:var(--f);color:var(--tx);overflow:hidden;
+  background:radial-gradient(ellipse 70% 60% at 8% 0%,#1C8A4E 0%,transparent 60%),radial-gradient(ellipse 80% 70% at 100% 30%,#0D4A2C 0%,transparent 65%),linear-gradient(180deg,#0B3B24,#050806 85%)}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+
+/* el "escenario": la app en un rectángulo negro redondeado */
+.stage{position:fixed;left:50%;top:50%;width:min(1180px,calc(100vw - 32px));height:min(820px,calc(100dvh - 32px));transform:translate(-50%,-50%);
+  background:var(--bg);border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);display:flex;flex-direction:column}
+@media (max-width:640px){.stage{width:100vw;height:100dvh;border-radius:0}}
+
+/* ---------- intro ---------- */
+.intro{position:absolute;inset:0;display:grid;place-items:center;z-index:30;background:var(--bg);pointer-events:none}
+.intro .logo{width:84px;height:84px;border-radius:50%;background:var(--g);display:grid;place-items:center;transform:scale(0);animation:pop .6s var(--ease) forwards}
+.intro .logo svg{width:46px;height:46px}
+.intro .lines{position:absolute;top:calc(50% + 60px);text-align:center;font-weight:800;font-size:clamp(28px,5vw,44px);line-height:1.08;letter-spacing:-.02em}
+.intro .ln{display:block;overflow:hidden}
+.intro .ln span{display:block;transform:translateY(105%);animation:up .5s var(--ease) forwards}
+.intro .ln:nth-child(1) span{animation-delay:.6s}
+.intro .ln:nth-child(2) span{animation-delay:.72s;color:var(--g)}
+.intro{animation:introOut .45s var(--ease) 1.65s forwards}
+.intro .logo{animation:pop .6s var(--ease) forwards,logoUp .5s var(--ease) .55s forwards}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes logoUp{to{transform:translateY(-40px) scale(.72)}}
+@keyframes up{to{transform:none}}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+.app{flex:1;display:flex;flex-direction:column;min-height:0;transform-origin:50% 100%;opacity:0;transform:perspective(1200px) translateY(70px) rotateX(14deg) scale(.96);animation:rise .8s var(--ease) 1.75s forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.skip .intro{display:none}.skip .app{animation:none;opacity:1;transform:none}
+
+/* ---------- arriba ---------- */
+header{display:flex;align-items:center;gap:14px;padding:18px 22px 10px}
+.brand{width:34px;height:34px;border-radius:50%;background:var(--g);display:grid;place-items:center;flex:none}
+.brand svg{width:19px;height:19px}
+.search{flex:1;max-width:420px;display:flex;align-items:center;gap:10px;background:var(--s2);border-radius:999px;padding:0 16px;height:44px;border:1px solid transparent;transition:border-color .2s,background .2s}
+.search:focus-within{border-color:#fff;background:var(--s3)}
+.search svg{width:18px;height:18px;flex:none;color:var(--mu)}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--tx);font:inherit;font-size:15px;min-width:0}
+.search input::placeholder{color:var(--mu)}
+.chips{display:flex;gap:8px;padding:6px 22px 4px}
+.chip{height:34px;padding:0 16px;border-radius:999px;background:var(--s2);font-size:14px;font-weight:600;transition:background .2s,color .2s}
+.chip:hover{background:var(--s3)}
+.chip[aria-pressed="true"]{background:var(--g);color:var(--g-ink)}
+
+main{flex:1;overflow-y:auto;overflow-x:hidden;padding:8px 0 120px;scrollbar-width:thin;scrollbar-color:#444 transparent}
+h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px}
+.sub{color:var(--mu);font-size:14px;margin:0 22px 14px}
+
+/* atajos: grilla de 2–4 columnas con tapa chica, como "escuchados recientemente" */
+.quick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,40vw),1fr));gap:8px;padding:0 22px}
+.qk{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border-radius:6px;overflow:hidden;height:56px;text-align:left;position:relative;transition:background .2s;opacity:0;transform:translateY(10px);animation:row .45s var(--ease) forwards}
+.qk:hover{background:rgba(255,255,255,.14)}
+.qk .cv{width:56px;height:56px;flex:none;border-radius:0}
+.qk b{font-size:13.5px;font-weight:700;line-height:1.2;flex:1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.qk .play{width:34px;height:34px;margin-right:10px;opacity:0;transform:translateY(4px)}
+.qk:hover .play,.qk:focus-visible .play{opacity:1;transform:none}
+@keyframes row{to{opacity:1;transform:none}}
+@media (max-width:640px){.qk{gap:9px;height:50px}.qk .cv{width:50px;height:50px}.qk .play{display:none}.qk b{font-size:13px;padding-right:8px}header,.chips{padding-left:16px;padding-right:16px}h2{margin-left:16px}.sub{margin-left:16px}.quick{padding:0 16px}.shelf{padding-left:16px}.tile{width:150px;padding:8px}.tile .cv{width:134px;height:134px}}
+
+/* estante horizontal: tapas grandes que se cortan contra el borde */
+.shelf{display:flex;gap:18px;overflow-x:auto;padding:4px 22px 10px;scroll-snap-type:x mandatory;scroll-padding:22px;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+.tile{flex:none;width:176px;padding:12px;border-radius:10px;text-align:left;scroll-snap-align:start;transition:background .25s;position:relative}
+.tile:hover{background:var(--s1)}
+.tile .cvw{position:relative}
+.tile .cv{width:152px;height:152px;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.tile .play{position:absolute;right:8px;bottom:8px;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s var(--ease)}
+.tile:hover .play,.tile:focus-visible .play{opacity:1;transform:none}
+.tile b{display:block;margin-top:10px;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile small{display:block;color:var(--mu);font-size:13px;margin-top:2px}
+.tile.in{opacity:0;transform:translateX(40px);animation:slide .6s var(--ease) forwards}
+@keyframes slide{to{opacity:1;transform:none}}
+.check{position:absolute;right:8px;top:8px;width:26px;height:26px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.7);opacity:0;transition:opacity .2s}
+.tile:hover .check,.tile .check.on{opacity:1}
+.check.on{background:var(--g);border-color:var(--g)}
+.check svg{width:14px;height:14px}
+
+/* tapa: el dorso del mazo hecho cuadrado, con el nombre abajo a la izquierda */
+.cv{position:relative;overflow:hidden;background:var(--motif),var(--back);display:block}
+.cv[data-th^="frases-"]{background-size:78% auto,cover;background-repeat:no-repeat,repeat;background-position:50% 28%,center}
+.cv .t{position:absolute;left:9%;right:9%;bottom:8%;font-family:var(--f-display);font-weight:800;font-size:17px;line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
+.cv .k{position:absolute;left:9%;top:8%;font-size:9px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fff;opacity:.85;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.qk .cv .t,.qk .cv .k,.bar .cv .t,.bar .cv .k{display:none}
+.cv[data-th="frases-maradona"] .t{color:#102A5C;text-shadow:0 0 6px #fff,0 0 3px #fff}
+.cv[data-th="frases-maradona"] .k{color:#102A5C;text-shadow:0 0 4px #fff}
+
+.play{width:48px;height:48px;border-radius:50%;background:var(--g);color:var(--g-ink);display:grid;place-items:center;box-shadow:0 8px 18px rgba(0,0,0,.45);flex:none;transition:transform .15s}
+.play:hover{transform:scale(1.05)!important}
+.play svg{width:45%;height:45%;margin-left:6%}
+
+/* ---------- detalle de un mazo ---------- */
+.detail{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;pointer-events:none}
+.detail .bg{position:absolute;inset:0;background:linear-gradient(180deg,var(--tint,#333) 0%,var(--bg) 62%);opacity:0;transition:opacity .45s var(--ease)}
+.detail.open{pointer-events:auto}.detail.open .bg{opacity:1}
+.detail .top{position:relative;display:flex;gap:28px;align-items:flex-end;padding:64px 28px 22px}
+.detail .big{width:min(232px,38vw);aspect-ratio:1;flex:none;border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.detail .big .t{font-size:clamp(18px,3vw,26px)}
+.detail .info{min-width:0}
+.detail .info>*{opacity:0;transform:translateY(12px);transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.detail.open .info>*{opacity:1;transform:none}
+.detail.open .info>*:nth-child(2){transition-delay:.06s}.detail.open .info>*:nth-child(3){transition-delay:.12s}.detail.open .info>*:nth-child(4){transition-delay:.18s}
+.detail .kind{font-size:13px;font-weight:700}
+.detail h1{font-size:clamp(30px,6vw,64px);font-weight:800;letter-spacing:-.03em;line-height:1;margin:8px 0 12px}
+.detail .meta{color:var(--mu);font-size:14px}
+.detail .meta b{color:var(--tx)}
+.detail .acts{position:relative;display:flex;align-items:center;gap:18px;padding:6px 28px 18px;opacity:0;transition:opacity .35s .2s}
+.detail.open .acts{opacity:1}
+.detail .acts .play{width:58px;height:58px}
+.ghost{height:36px;padding:0 16px;border-radius:999px;border:1px solid var(--mu2);font-size:14px;font-weight:700;color:var(--tx)}
+.ghost:hover{border-color:#fff}
+.ghost.on{border-color:var(--g);color:var(--g)}
+.back{position:absolute;left:20px;top:16px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.5);display:grid;place-items:center;opacity:0;transition:opacity .3s}
+.detail.open .back{opacity:1}
+.back svg{width:18px;height:18px}
+.sample{position:relative;flex:1;overflow:auto;padding:0 28px 120px;opacity:0;transition:opacity .4s .25s}
+.detail.open .sample{opacity:1}
+.sample .r{display:grid;grid-template-columns:28px 1fr auto;gap:14px;align-items:center;padding:8px 10px;border-radius:6px;color:var(--mu);font-size:14px}
+.sample .r:hover{background:rgba(255,255,255,.07)}
+.sample .r b{display:block;color:var(--tx);font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sample .r span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.sample .hide{filter:blur(5px);user-select:none}
+.fly{position:fixed;z-index:50;border-radius:8px;pointer-events:none;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+
+/* ---------- barra de abajo: la mezcla elegida, siempre a mano ---------- */
+.bar{position:absolute;left:12px;right:12px;bottom:12px;z-index:20;height:72px;border-radius:14px;background:rgba(30,30,30,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;gap:14px;padding:0 12px 0 14px;transform:translateY(110px);transition:transform .45s var(--ease)}
+.bar.show{transform:none}
+.bar .stack{display:flex}
+.bar .stack .cv{width:44px;height:44px;border-radius:5px;box-shadow:0 0 0 2px #1e1e1e}
+.bar .stack .cv+.cv{margin-left:-18px}
+.bar .txt{flex:1;min-width:0}
+.bar .txt b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .txt small{color:var(--mu);font-size:12.5px}
+.bar .go{height:44px;padding:0 22px;border-radius:999px;background:var(--g);color:var(--g-ink);font-weight:800;font-size:15px;display:flex;align-items:center;gap:8px}
+.bar .go svg{width:14px;height:14px}
+.bar .x{width:32px;height:32px;border-radius:50%;color:var(--mu);display:grid;place-items:center}
+.bar .x:hover{color:#fff}
+.note{position:fixed;right:14px;top:6px;font-size:12px;color:rgba(255,255,255,.55);z-index:60;pointer-events:none;text-align:center}
+@media (max-width:640px),(max-height:700px){.note{display:none}}
+.toast{position:absolute;left:50%;top:18px;transform:translate(-50%,-80px);z-index:70;background:#fff;color:#000;font-weight:700;font-size:14px;padding:10px 16px;border-radius:8px;transition:transform .35s var(--ease)}
+.toast.show{transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+</style>
+<style id="dorsos"></style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="intro" aria-hidden="true">
+    <div class="logo"><svg viewBox="0 0 24 24" fill="#04140A"><path d="M8 5.5v13l11-6.5z"/></svg></div>
+    <div class="lines"><span class="ln"><span>Elegí</span></span><span class="ln"><span>qué jugar</span></span></div>
+  </div>
+  <div class="app">
+    <header>
+      <div class="brand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#04140A"><path d="M8 5.5v13l11-6.5z"/></svg></div>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="¿Qué querés jugar?" autocomplete="off"></label>
+    </header>
+    <div class="chips" role="group" aria-label="Juego">
+      <button class="chip" data-j="todo" aria-pressed="true">Todo</button>
+      <button class="chip" data-j="musica" aria-pressed="false">Música</button>
+      <button class="chip" data-j="frases" aria-pressed="false">Frases</button>
+    </div>
+    <main id="main"></main>
+  </div>
+  <div class="detail" id="detail" aria-hidden="true"></div>
+  <div class="bar" id="bar"></div>
+  <div class="toast" id="toast"></div>
+</div>
+<div class="note">Prueba del menú · no cambia el juego</div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const IC={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',check:'<svg viewBox="0 0 24 24" fill="none" stroke="#04140A" stroke-width="3.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',back:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg>',x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><path d="M6 6l12 12M18 6 6 18"/></svg>'};
+const CORTO={"rock-nacional":"Rock Nacional","rock-en-ingles":"Rock en inglés","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia y cuarteto","canciones-de-peliculas":"Películas","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit wonders","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series y TV","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","himnos-del-orgullo":"Orgullo","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-tele":"Tele"};
+let MAZOS=[], juego="todo", elegidos=[], abierto=null;
+
+/* los dorsos de los mazos se copian de index.html (una regla por línea) */
+async function dorsos(){
+  const h=await fetch("index.html").then(r=>r.text());
+  const css=h.split("\n").filter(l=>/^\[data-th/.test(l)).join("\n");
+  $("#dorsos").textContent=css.replace(/\.(q|lb|nm)\b/g,".x-$1");
+}
+async function datos(){
+  const [m,f]=await Promise.all([fetch("songs.json").then(r=>r.json()),fetch("frases.json").then(r=>r.json())]);
+  const mus=m.mazos.filter(z=>!z.oculto).map(z=>{const t=m.temas.filter(x=>x.mazo===z.id&&!x.fuera&&(x.spotify||x.youtube));return {...z,j:"musica",n:t.length,items:t.map(x=>({a:x.artista,b:x.titulo,y:x.anio})),yrs:t.map(x=>x.anio).filter(Boolean)}});
+  const fr=f.mazos.map(z=>{const t=f.frases.filter(x=>x.mazo===z.id&&!x.fuera&&!x.pendiente&&x.youtube&&x.corta!=null&&!(x.verificacion&&x.verificacion.ok===false));return {...z,j:"frases",n:t.length,items:t.map(x=>({a:x.quien,b:x.frase,y:x.anio})),yrs:t.map(x=>x.anio).filter(Boolean)}});
+  MAZOS=[...mus,...fr].filter(z=>z.n>0).sort((a,b)=>b.n-a.n);
+}
+const nombre=z=>CORTO[z.id]||z.nombre;
+const unidad=z=>z.j==="frases"?"frases":"canciones";
+const rango=z=>z.yrs.length?Math.min(...z.yrs)+"–"+Math.max(...z.yrs):"";
+const cover=(z,cls="")=>`<span class="cv ${cls}" data-th="${esc(z.id)}"><span class="k">${z.j==="frases"?"Frases":"Hitster"}</span><span class="t">${esc(nombre(z))}</span></span>`;
+
+function lista(){const q=$("#q").value.trim().toLowerCase();return MAZOS.filter(z=>(juego==="todo"||z.j===juego)&&(!q||(z.nombre+" "+nombre(z)).toLowerCase().includes(q)))}
+function render(){
+  const L=lista(), main=$("#main");
+  if(!L.length){main.innerHTML=`<h2>Nada por acá</h2><p class="sub">Probá con otra palabra.</p>`;return}
+  const tile=(z,i)=>`<button class="tile in" style="animation-delay:${.05*i}s" data-id="${esc(z.id)}"><span class="cvw">${cover(z)}<span class="check ${elegidos.includes(z.id)?"on":""}" data-mix="${esc(z.id)}" role="checkbox" aria-checked="${elegidos.includes(z.id)}" aria-label="Sumar ${esc(nombre(z))} a la mezcla">${IC.check}</span><span class="play" data-go="${esc(z.id)}" aria-label="Jugar ${esc(nombre(z))}">${IC.play}</span></span><b>${esc(nombre(z))}</b><small>${z.n} ${unidad(z)}</small></button>`;
+  const mus=L.filter(z=>z.j==="musica"), fr=L.filter(z=>z.j==="frases");
+  main.innerHTML=
+    `<h2 style="margin-top:14px">Hola, ¿qué jugamos?</h2><p class="sub">Tocá un mazo para verlo, o marcá varios para mezclarlos.</p>
+     <div class="quick">${L.slice(0,8).map((z,i)=>`<button class="qk" style="animation-delay:${.04*i}s" data-id="${esc(z.id)}">${cover(z)}<b>${esc(nombre(z))}</b><span class="play" data-go="${esc(z.id)}">${IC.play}</span></button>`).join("")}</div>`+
+    (mus.length?`<h2>Para cantar</h2><p class="sub">Adiviná el año de cada canción</p><div class="shelf">${mus.map(tile).join("")}</div>`:"")+
+    (fr.length?`<h2>Frases que quedaron</h2><p class="sub">Completá la frase y decí quién la dijo</p><div class="shelf">${fr.map(tile).join("")}</div>`:"");
+}
+function bar(){
+  const b=$("#bar"), zs=elegidos.map(id=>MAZOS.find(z=>z.id===id)).filter(Boolean);
+  b.classList.toggle("show",zs.length>0);
+  if(!zs.length)return;
+  const n=zs.reduce((s,z)=>s+z.n,0);
+  b.innerHTML=`<span class="stack">${zs.slice(0,4).map(z=>cover(z)).join("")}</span><span class="txt"><b>${zs.length===1?esc(nombre(zs[0])):"Mezcla: "+zs.map(z=>esc(nombre(z))).join(" + ")}</b><small>${n} cartas</small></span><button class="x" data-clear aria-label="Vaciar la mezcla">${IC.x}</button><button class="go" data-jugar>${IC.play} Jugar</button>`;
+}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("show"),1800)}
+function mix(id){const z=MAZOS.find(x=>x.id===id); if(elegidos.length&&!elegidos.includes(id)&&MAZOS.find(x=>x.id===elegidos[0]).j!==z.j){toast("No se pueden mezclar Música y Frases");return}
+  elegidos=elegidos.includes(id)?elegidos.filter(x=>x!==id):[...elegidos,id];
+  document.querySelectorAll(`[data-mix="${CSS.escape(id)}"]`).forEach(c=>{c.classList.toggle("on",elegidos.includes(id));c.setAttribute("aria-checked",elegidos.includes(id))});
+  const g=$("#detail .ghost"); if(g){g.classList.toggle("on",elegidos.includes(id));g.textContent=elegidos.includes(id)?"✓ En la mezcla":"+ Sumar a la mezcla"}
+  bar()}
+
+/* abrir un mazo: la tapa vuela desde donde estaba hasta la tapa grande (misma posición de arranque y llegada) */
+const TINT={};
+function abrir(id,desde){
+  const z=MAZOS.find(x=>x.id===id); abierto=id;
+  const d=$("#detail"), muestra=[...z.items].sort(()=>Math.random()-.5).slice(0,12);
+  d.style.setProperty("--tint",tint(id));
+  d.innerHTML=`<div class="bg"></div><button class="back" data-cerrar aria-label="Volver">${IC.back}</button>
+    <div class="top">${cover(z,"big")}<div class="info"><div class="kind">${z.j==="frases"?"Mazo de frases":"Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="meta"><b>${z.n} ${unidad(z)}</b>${rango(z)?" · "+rango(z):""}${z.nombre!==nombre(z)?" · "+esc(z.nombre):""}</div></div></div>
+    <div class="acts"><button class="play" data-jugar1="${esc(id)}" aria-label="Jugar">${IC.play}</button><button class="ghost ${elegidos.includes(id)?"on":""}" data-mix="${esc(id)}">${elegidos.includes(id)?"✓ En la mezcla":"+ Sumar a la mezcla"}</button></div>
+    <div class="sample">${muestra.map((x,i)=>`<div class="r"><span>${i+1}</span><span><b class="hide">${esc(x.b)}</b><span class="hide">${esc(x.a)}</span></span><span class="hide">${x.y||""}</span></div>`).join("")}</div>`;
+  d.setAttribute("aria-hidden","false");
+  const big=d.querySelector(".big"); big.style.visibility="hidden";
+  requestAnimationFrame(()=>{d.classList.add("open");
+    const src=desde&&desde.getBoundingClientRect(), dst=big.getBoundingClientRect();
+    if(!src||matchMedia("(prefers-reduced-motion:reduce)").matches){big.style.visibility="";return}
+    const f=desde.cloneNode(true); f.className="cv fly"; f.querySelectorAll(".t,.k").forEach(e=>e.style.display="none");
+    Object.assign(f.style,{left:src.left+"px",top:src.top+"px",width:src.width+"px",height:src.height+"px"}); document.body.appendChild(f);
+    f.animate([{transform:"none"},{transform:`translate(${dst.left-src.left}px,${dst.top-src.top}px) scale(${dst.width/src.width})`}],{duration:520,easing:"cubic-bezier(.22,1,.36,1)",fill:"forwards"}).onfinish=()=>{big.style.visibility="";f.remove()};
+    f.style.transformOrigin="0 0";
+  });
+}
+function cerrar(){const d=$("#detail");d.classList.remove("open");d.setAttribute("aria-hidden","true");setTimeout(()=>{if(!d.classList.contains("open"))d.innerHTML=""},450);abierto=null}
+function tint(id){if(TINT[id])return TINT[id];const e=document.createElement("span");e.dataset.th=id;e.style.display="none";document.body.appendChild(e);const c=getComputedStyle(e).getPropertyValue("--back").trim()||"#333";e.remove();return TINT[id]=c}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-mix],[data-go],[data-jugar],[data-jugar1],[data-clear],[data-cerrar],[data-id],.chip"); if(!t)return;
+  if(t.matches(".chip")){juego=t.dataset.j;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===t));render();return}
+  if(t.dataset.mix){e.stopPropagation();mix(t.dataset.mix);return}
+  if(t.dataset.go||t.dataset.jugar1){const z=MAZOS.find(x=>x.id===(t.dataset.go||t.dataset.jugar1));toast("Acá arrancaría la partida con "+nombre(z));return}
+  if(t.hasAttribute("data-jugar")){toast("Acá arrancaría la partida con la mezcla");return}
+  if(t.hasAttribute("data-clear")){elegidos=[];document.querySelectorAll(".check.on").forEach(c=>c.classList.remove("on"));bar();return}
+  if(t.hasAttribute("data-cerrar")){cerrar();return}
+  if(t.dataset.id)abrir(t.dataset.id,t.querySelector(".cv"));
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&abierto)cerrar()});
+$("#q").addEventListener("input",render);
+if(new URLSearchParams(location.search).has("sin-intro"))$("#stage").classList.add("skip");
+Promise.all([dorsos(),datos()]).then(render).catch(e=>{$("#main").innerHTML=`<h2>No pude cargar los mazos</h2><p class="sub">${esc(e.message)}</p>`});
+</script>
+</body>
+</html>
