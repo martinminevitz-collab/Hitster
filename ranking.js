@@ -104,9 +104,14 @@ const Ranking = (() => {
     return [...filas.values()].sort((a, b) => b.acertadas - a.acertadas || b.ganadas - a.ganadas || a.nombre.localeCompare(b.nombre, "es"));
   }
 
+  // fotos de los jugadores: solo en este dispositivo (no se suben al ranking online)
+  const FOTOS = "hitster-fotos";
+  const foto = n => leer(FOTOS, {})[clave(n)] || null;
+  function ponerFoto(n, dataUrl) { const f = leer(FOTOS, {}); if (dataUrl) f[clave(n)] = dataUrl; else delete f[clave(n)]; escribir(FOTOS, f); avisar(); }
+
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => p.mazo))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, mazosJugados, partidas, clave,
+  return { registrar, guardarPartida, sincronizar, usuarios, tabla, mazosJugados, partidas, clave, foto, ponerFoto,
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();
