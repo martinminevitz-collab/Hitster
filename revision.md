@@ -1,12 +1,12 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-11-29 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-02 por `node tools/biblioteca.mjs`.
 
-**1943 temas** en 18 mazo(s) · **1766 listos para jugar** · 37 para revisar · 0 sin procesar · 105 fuera del mazo · 35 en reserva.
+**1913 temas** en 17 mazo(s) · **1741 listos para jugar** · 33 para revisar · 0 sin procesar · 104 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
-## No los encontré en Spotify (17)
+## No los encontré en Spotify (14)
 
 Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que no estén en Spotify.
 
@@ -19,9 +19,6 @@ Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que
 | Daryl Hall | Gloryland | 1994 |
 | Kernkraft 400 | Zombie Nation | 1999 |
 | Pink | Get the Party Started | 2001 |
-| Britney Spears | We Will Rock You | 2004 |
-| CeeLo Green | Open Happiness | 2009 |
-| Lucchetti | Mamá Lucchetti | 2008 |
 | Marius Constant | The Twilight Zone | 1959 |
 | Delia Derbyshire | Doctor Who Theme | 1963 |
 | Nerf Herder | Buffy the Vampire Slayer Theme | 1997 |
@@ -49,7 +46,7 @@ El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí
 | Nerf Herder | Buffy the Vampire Slayer Theme | 1997 | 1999-10-19 | — |
 | Masato Nakamura | Green Hill Zone | 1991 | 2008-01-31 | Green Hill Zone - Sonic (Orchestral Cover) (2015-01-12) |
 
-## Versión dudosa en Spotify (8)
+## Versión dudosa en Spotify (7)
 
 No encontré una versión de estudio limpia: lo que quedó parece vivo, compilado, remix o con invitado.
 
@@ -59,7 +56,6 @@ No encontré una versión de estudio limpia: lo que quedó parece vivo, compilad
 | Hoyt Curtin | Meet the Flintstones | otro artista primero, artistas de más | Meet the Flintstones | Midt I Blinken – Altsaxofon – Lærebok 1 (2018-01-01) |
 | Village People | Y.M.C.A. | compilado | Y.M.C.A | 83 Seoul International Song Festival (1983-10-07) |
 | Village People | Y.M.C.A. | compilado | Y.M.C.A | 83 Seoul International Song Festival (1983-10-07) |
-| Stiltskin | Inside | otro artista primero, vivo/versión | Inside - Live | She - Live (2011-09-09) |
 | Mike Post | The A-Team | otro artista primero, artistas de más, título con agregado | The A-Team - Theme from the TV Series | The "A" Team - Theme from the Television Series (Mike Post) (2012-04-03) |
 | Masato Nakamura | Green Hill Zone | título con agregado | Green Hill Zone - Sonic (Orchestral Cover) | Green Hill Zone - Sonic (Orchestral Cover) (2015-01-12) |
 | Lena Raine | Pigstep | otro artista primero | Pigstep (From "Minecraft") | Pigstep (From "Minecraft") (2021-04-27) |
@@ -78,7 +74,7 @@ El track elegido es de un disco más nuevo que el primer lanzamiento. Puede ser 
 | Simply Red | Holding Back the Years | 1985-10-11 | Holding Back the Years | I'll Keep Holding On (2023-02-03) |
 | Procol Harum | A Whiter Shade of Pale | 1975 | A Whiter Shade of Pale | Retro Rock (2007-10-30) |
 
-## No encontré el año en MusicBrainz (10)
+## No encontré el año en MusicBrainz (9)
 
 No hay dato para verificar: queda el año del juego.
 
@@ -86,7 +82,6 @@ No hay dato para verificar: queda el año del juego.
 |---|---|---|---|
 | Hoyt Curtin | The Jetsons Main Theme | 1962 | — |
 | Shuki Levy | Inspector Gadget Main Title | 1983 | — |
-| Lucchetti | Mamá Lucchetti | 2008 | — |
 | Divididos | Spaghetti del rock | 1991 | Narigón del Siglo, Yo Te Dejo Perfumado en la Esquina para Siempre (2000-02-14) |
 | Delia Derbyshire | Doctor Who Theme | 1963 | — |
 | Gaby Moreno | Parks and Recreation Theme | 2009 | — |
@@ -219,7 +214,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (105)
+## Fuera del mazo (104)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -291,7 +286,6 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Enrique Iglesias | Bailando | 2014 | version dudosa: vivo/versión |
 | Hombres G | Venecia | 1985 | version dudosa: compilado, anio distinto |
 | Maldita Vecindad y los Hijos del Quinto Patio | Pachuco | 1991 | no spotify |
-| Samsung | Over the Horizon | 2011 | version dudosa: otro artista primero, artistas de más, anio distinto |
 | The Beatles | Hey Jude | 1968 | version dudosa: compilado |
 | Led Zeppelin | Stairway to Heaven | 1971 | disco posterior |
 | David Bowie | Space Oddity | 1969 | disco posterior |
