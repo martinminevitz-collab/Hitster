@@ -121,13 +121,12 @@ const Menu = (() => {
   function tinte(id) { const e = document.createElement("span"); e.dataset.th = id; e.style.display = "none"; document.body.appendChild(e); const c = getComputedStyle(e).getPropertyValue("--back").trim() || "#333"; e.remove(); return c; }
   function verMazo(id, desde) {
     const z = MAZOS.find(x => x.id === id); if (!z) return; abierto = id;
-    const d = $("#m-detail"), muestra = [...z.items].sort(() => Math.random() - .5).slice(0, 12);
+    const d = $("#m-detail");
     d.style.setProperty("--m-tint", tinte(id));
     d.innerHTML = `<div class="m-dbg"></div><button class="m-back" data-m="cerrar" aria-label="Volver">${IC.back}</button>
       <div class="m-dtop">${cover(z, "m-big")}<div class="m-info"><div class="m-kind">${z.j === "frases" ? "Mazo de frases" : "Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="m-meta"><b>${z.n} ${unidad(z)}</b>${z.desde ? " · " + z.desde + "–" + z.hasta : ""}${z.nombre !== nombre(z) ? " · " + esc(z.nombre) : ""}</div></div></div>
       <div class="m-acts"><button class="m-play" data-m="jugaruno" data-id="${esc(id)}" aria-label="Jugar con ${esc(nombre(z))}">${IC.play}</button><button class="m-ghost ${elegidos.includes(id) ? "m-on" : ""}" data-m="elegir1" data-id="${esc(id)}">${elegidos.includes(id) ? "✓ Elegido" : "+ Elegir"}</button></div>
-      ${mejores(id)}
-      <div class="m-sample">${muestra.map((x, i) => `<div class="m-r"><span>${i + 1}</span><span><b class="m-hide">${esc(x.t)}</b><span class="m-hide">${esc(x.a)}</span></span><span class="m-hide">${x.y || ""}</span></div>`).join("")}</div>`;
+      ${mejores(id)}`;
     d.setAttribute("aria-hidden", "false");
     const big = d.querySelector(".m-big"); big.style.visibility = "hidden";
     requestAnimationFrame(() => {
@@ -157,7 +156,7 @@ const Menu = (() => {
   function mejores(id) {
     const j = esFr(id) ? "frases" : "musica"; let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);
     if (!F.length) { o = "ganadas"; F = filas(j, id, o).filter(f => f.v !== null); }
-    F = F.slice(0, 3);
+    F = F.slice(0, 10);
     return F.length ? `<div class="m-mejores"><h3>Los que más saben de este mazo</h3><p class="m-sub">${o === "ganadas" ? "Partidas ganadas" : "Aciertos en su turno"}</p><div class="m-rl">${F.map(filaR).join("")}</div></div>` : `<div class="m-mejores"><p class="m-sub" style="margin:0">Todavía nadie terminó una partida con este mazo.</p></div>`;
   }
   function ranking() {
