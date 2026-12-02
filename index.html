@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#CC9356">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="menu.css">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,6 +59,10 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 @media (max-width:520px){.btn.start{width:100%}}
 /* temáticas como cartas */
 .decks{display:flex;flex-wrap:wrap;gap:14px 12px}
+.mazoelegido{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mazoelegido>div:nth-child(2){flex:1;min-width:150px;display:grid;gap:2px}
+.mazoelegido b{font-family:var(--f-display);font-size:17px;line-height:1.15}
+.mazoelegido .soft{font-size:13px}
 .deckcard{display:grid;justify-items:center;gap:6px;font-size:12px;color:var(--ink-soft);border-radius:12px;padding:6px 4px}
 .deckcard .card{transition:transform .2s,box-shadow .2s}
 .deckcard:hover .card{transform:translateY(-3px)}
@@ -289,6 +294,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
 <script src="ranking.js"></script>
+<script src="menu.js"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Dos juegos: Música (songs.json) y Frases (frases.json, la arma tools/frases.mjs). Los mazos de frases empiezan con "frases-". */
@@ -756,7 +762,6 @@ function viewSetup(){
   return `<div class="page">
   <div class="panel hero">
     <div class="fan">${SONGS.length?[0,1,2,3,4,5].map(k=>cardUp(SONGS.slice().sort((a,b)=>a.y-b.y)[Math.floor(k*(SONGS.length-1)/5)].id)).join(""):""}</div>
-    <div class="juegos" role="radiogroup" aria-label="Qué jugar">${[["musica","🎵 Música"],["frases","💬 Frases"]].map(([v,n])=>`<button class="btn ${JUEGO===v?"sel":""}" role="radio" aria-checked="${JUEGO===v}" data-act="juego" data-v="${v}">${n}</button>`).join("")}</div>
     <h1>${FR()?"Hitster <span>de frases</span>":"Hitster"}</h1>
     <p>${FR()?"Suena una frase famosa y se corta justo antes del final. Hay que ubicarla en la línea del tiempo, y para ganar fichas, completarla y decir quién la dijo. Al darla vuelta se ve el video.":"La tablet va en el medio de la mesa y hace de DJ. Cada uno tiene su línea del tiempo de su lado, mirando hacia él, y la carta del centro gira hacia el que le toca."} ${SONGS.length?`${esTodos(MAZO)?(FR()?"Mix de todos los mazos":"Todos los mazos mezclados"):esMix(MAZO)?"Mezcla de "+esc(MAZO_NOMBRE):"Mazo "+esc(MAZO_NOMBRE)}: ${SONGS.length} ${FR()?"frases":"temas"}, de ${Math.min(...SONGS.map(s=>s.y))} a ${Math.max(...SONGS.map(s=>s.y))}.`:FR()?"Todavía no hay frases cargadas.":"Cargando temas…"}</p>
   </div>
@@ -769,7 +774,7 @@ function viewSetup(){
     <div class="plist">${setup.names.map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}"><span class="dot"></span><input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del ${EQ()?"equipo":"jugador"} ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar ${EQ()?"equipo":"jugador"}">✕</button>`:""}</div>`).join("")}</div>
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
     ${(()=>{const en=new Set(setup.names.map(n=>Ranking.clave(n))),us=Ranking.usuarios().filter(u=>!en.has(Ranking.clave(u)));return !EQ()&&us.length&&setup.names.length<=8?`<div class="opt"><label>Jugadores guardados (tocá para sumar)</label><div class="chips">${us.map(u=>`<button class="uchip" data-act="adduser" data-v="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>`:""})()}
-    ${MAZOS.length?`<div class="opt"><label>Temática</label><div class="btnrow" style="align-items:center"><button class="btn small ${ui.mezclar?"sel":""}" data-act="mezclar" aria-pressed="${!!ui.mezclar}">${ui.mezclar?"✓ Mezclando varias":"Mezclar varias"}</button>${ui.mezclar?`<span class="soft" style="font-size:13px">${esMix(MAZO)?`${mixIds(MAZO).length} temáticas juntas · ${SONGS.length} ${FR()?"frases":"temas"}`:"Tocá dos o más temáticas para juntarlas"}</span>`:""}</div><div class="decks" role="${ui.mezclar?"group":"radiogroup"}" aria-label="Temática">${[...MAZOS,...(MAZOS.length>1&&!ui.mezclar?[{id:todosDe(),nombre:FR()?"Mix":"Todos mezclados",n:buildDeck(todosDe()).length}]:[])].map(m=>{const on=ui.mezclar?mixIds(MAZO).includes(m.id):MAZO===m.id;return `<button class="deckcard ${on?"sel":""}" role="${ui.mezclar?"checkbox":"radio"}" aria-checked="${on}" data-act="mazo" data-v="${esc(m.id)}"><div class="card" style="--w:92px">${deckFace(esTodos(m.id)?(FR()?"frases-todos":"todos"):m.id,m.nombre)}</div><span class="mono">${m.n} ${FR()?"frases":"temas"}</span></button>`}).join("")}</div></div>`:""}
+    <div class="opt"><label>${FR()?"Mazo de frases":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
@@ -862,35 +867,6 @@ function registrarFin(){
     jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id}))});
 }
 const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":esMix(id)?"Mezcla: "+mixIds(id).map(mazoNombre).join(" + "):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
-/* columnas del ranking: todo en porcentaje, así el que juega más no queda arriba por cantidad */
-const RK_COLS=[
-  {id:"acierto",n:"Aciertos en su turno",d:"cartas bien ubicadas sobre turnos jugados",v:f=>f.turnos?f.enTurno/f.turnos:null,x:f=>`${f.enTurno}/${f.turnos}`},
-  {id:"ganadas",n:"Partidas ganadas",d:"partidas ganadas sobre partidas jugadas",v:f=>f.jugadas?f.ganadas/f.jugadas:null,x:f=>`${f.ganadas}/${f.jugadas}`},
-  {id:"robos",n:"Hitster con robo",d:"veces que cantó Hitster y se llevó la carta",v:f=>f.hitsters?f.robosH/f.hitsters:null,x:f=>`${f.robosH}/${f.hitsters}`},
-  {id:"temas",n:"Temas adivinados",nf:"Frases completadas",d:"turnos en que dijo tema y artista",df:"turnos en que completó la frase",v:f=>f.turnos?f.temasT/f.turnos:null,x:f=>`${f.temasT}/${f.turnos}`}];
-const colN=c=>ui.rkJuego==="frases"&&c.nf||c.n,colD=c=>ui.rkJuego==="frases"&&c.df||c.d;
-function viewRanking(){
-  const fj=ui.rkJuego==="frases",enJuego=id=>esFrases(id)===fj; // música y frases tienen rankings separados
-  const sel=ui.rk||null,mz=Ranking.mazosJugados().filter(enJuego),e=Ranking.estado();
-  const col=RK_COLS.find(c=>c.id===ui.rkSort)||RK_COLS[0];
-  // sin datos para esa columna va al fondo; empate: el que más jugó
-  const filas=Ranking.tabla(sel,enJuego).sort((a,b)=>{const x=col.v(a),y=col.v(b);if(x===null||y===null)return (x===null)-(y===null);return y-x||b.jugadas-a.jugadas||a.nombre.localeCompare(b.nombre,"es")});
-  const tabs=[{id:null,n:"General"},...mz.sort((a,b)=>mazoNombre(a).localeCompare(mazoNombre(b),"es")).map(id=>({id,n:mazoNombre(id)}))];
-  const cell=(c,f)=>{const v=c.v(f);return v===null?`<span class="soft">–</span>`:`${Math.round(100*v)}% <span class="soft" style="font-size:11px">${c.x(f)}</span>`};
-  return `<div class="page"><div class="panel">
-    <h3>Ranking</h3>
-    <div class="tabs" role="radiogroup" aria-label="Qué juego">${[["musica","🎵 Música"],["frases","💬 Frases"]].map(([v,n])=>`<button class="btn small ${(ui.rkJuego||"musica")===v?"sel":""}" role="radio" aria-checked="${(ui.rkJuego||"musica")===v}" data-act="rkjuego" data-v="${v}">${n}</button>`).join("")}</div>
-    <div class="tabs" role="radiogroup" aria-label="Ordenar por">${RK_COLS.map(c=>`<button class="btn small ${c===col?"sel":""}" role="radio" aria-checked="${c===col}" data-act="rksort" data-v="${c.id}">${colN(c)}</button>`).join("")}</div>
-    <p class="hint">Ordenado por <b>${colN(col).toLowerCase()}</b>: ${colD(col)}. Todo va en porcentaje, así jugar más no te sube solo. Con pocas partidas los números saltan mucho.</p>
-    ${tabs.length>2||sel?`<div class="tabs" role="tablist">${tabs.map(t=>`<button class="btn small ${(t.id||null)===sel?"sel":""}" role="tab" aria-selected="${(t.id||null)===sel}" data-act="rktab" data-v="${esc(t.id||"")}">${esc(t.n)}</button>`).join("")}</div>`:""}
-    ${filas.length?`<div class="rk-wrap"><table class="rk"><thead><tr><th></th><th>Jugador</th>${RK_COLS.map(c=>`<th><button data-act="rksort" data-v="${c.id}" style="font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit">${colN(c)}${c===col?" ▼":""}</button></th>`).join("")}<th>Jugadas</th></tr></thead><tbody>
-      ${filas.map((f,i)=>`<tr class="${i===0?"top":""}"><td class="pos">${i+1}</td><td>${esc(f.nombre)}</td>${RK_COLS.map(c=>`<td class="${c===col?"main":""}">${cell(c,f)}</td>`).join("")}<td>${f.jugadas}</td></tr>`).join("")}
-    </tbody></table></div>
-    <p class="soft" style="margin:0;font-size:12px">"–" = todavía sin datos. Los aciertos, robos y temas en porcentaje se cuentan desde esta versión; las partidas viejas solo suman a "partidas ganadas".</p>`:`<p class="soft" style="margin:0">Todavía no hay partidas terminadas${sel?" con este mazo":""}. Cuando alguien gane una, aparece acá.</p>`}
-    ${e.sync==="error"?`<p class="hint">${esc(e.error)}</p>`:e.sync==="sincronizando"?`<p class="soft" style="margin:0;font-size:13px">Actualizando el ranking online…</p>`:Ranking.online()?"":`<p class="soft" style="margin:0;font-size:13px">Por ahora el ranking se guarda solo en este dispositivo.</p>`}
-    <div class="btnrow"><button class="btn dark" data-act="rkback">Volver</button></div>
-  </div></div>`;
-}
 function viewWin(){
   const w=state.winner!==null?P(state.winner):null;
   const ranked=state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
@@ -913,7 +889,9 @@ function render(){
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();
   if(state&&state.phase==="win"&&(state.winner!==null||state.empate)&&!state.fuegos){state.fuegos=true;save();setTimeout(fuegos,300)}
-  $app.innerHTML=ui.screen==="ranking"?viewRanking():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
+  const menu=ui.screen==="menu"||ui.screen==="ranking";
+  $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
+  if(menu)Menu.montar();
   ui.lastCurrent=inGame?state.current:null;
   if(turno){
     // la mesa gira: cada línea viaja en arco alrededor del centro, todas en el mismo sentido
@@ -942,7 +920,7 @@ function render(){
     if(st&&giro&&ronda)st.animate([{rotate:`${-giro*180/Math.PI}deg`},{rotate:"0deg"}],{duration:DUR,easing:"cubic-bezier(.65,0,.35,1)"});
     const tag=document.querySelector(".rail.on .tag");if(tag)tag.classList.add("turn-in");
   }
-  save();
+  if(state)save(); // sin partida no se borra lo guardado: así se puede seguir una partida a medias (discard y quit borran a propósito)
   if(!inGame){YouTube.ocultar();return}
   // la carta del centro gira hacia el jugador de turno
   const st=document.getElementById("stage");
@@ -1069,10 +1047,8 @@ document.addEventListener("click",e=>{
   if(act==="closemodal"&&b.classList.contains("modal")&&e.target!==b)return;
   switch(act){
     case "adduser":{const v=b.dataset.v,i=setup.names.findIndex(n=>!n.trim()||/^Jugador \d+$/.test(n.trim()));if(i>=0)setup.names[i]=v;else if(setup.names.length<8)setup.names.push(v);else{toast("Ya hay 8 jugadores");break}render();break}
-    case "ranking":ui.screen="ranking";ui.rk=null;ui.rkJuego=state?juegoDe(state.mazo):JUEGO;render();Ranking.sincronizar();break;
-    case "rksort":ui.rkSort=b.dataset.v;render();break;
-    case "rkjuego":ui.rkJuego=b.dataset.v;ui.rk=null;render();break;
-    case "rktab":ui.rk=b.dataset.v||null;render();break;
+    case "ranking":Menu.abrirRanking(state?juegoDe(state.mazo):JUEGO,"afuera");ui.screen="ranking";render();Ranking.sincronizar();break;
+    case "menu":Menu.abrir(MAZO);ui.screen="menu";render();break;
     case "rkback":ui.screen=null;render();break;
     case "add":setup.names.push(`${EQ()?"Equipo":"Jugador"} ${setup.names.length+1}`);render();break;
     case "modo":cambiarModo(b.dataset.v);render();break;
@@ -1082,12 +1058,8 @@ document.addEventListener("click",e=>{
     case "start":if(setup.names.filter(n=>n.trim()).length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");break}
       if(FR()){newGame();break} // las frases suenan por YouTube en la tablet: no hace falta Spotify
       ui.screen="devices";loadDevices();break;
-    case "juego":if(b.dataset.v!==JUEGO){setJuego(b.dataset.v);render()}break;
     case "vidagain":ui.vid=null;render();playReveal();break;
     case "smode":setup.start=b.dataset.v;render();break;
-    case "mezclar":ui.mezclar=!ui.mezclar;if(ui.mezclar&&esTodos(MAZO))useMazo((MAZOS[0]||{}).id);if(!ui.mezclar&&esMix(MAZO))useMazo(mixIds(MAZO)[0]);render();break;
-    case "mazo":if(ui.mezclar&&!esTodos(b.dataset.v)){const sel=new Set(esTodos(MAZO)?[]:mixIds(MAZO)),v=b.dataset.v;if(sel.has(v)){if(sel.size===1)break;sel.delete(v)}else sel.add(v);useMazo(mixId([...sel]));setup.tokens=Math.min(setup.tokens,maxTok());render();break}
-      useMazo(b.dataset.v);setup.tokens=Math.min(setup.tokens,maxTok());render();break;
     case "devrefresh":loadDevices();break;
     case "devback":ui.screen=null;render();break;
     case "device":{const v=ui.dev.list.find(x=>x.id===b.dataset.id);if(!v)break;setup.device={id:v.id,name:v.name};Spotify.rememberDevice(v);ui.screen=null;newGame();break}
@@ -1100,7 +1072,7 @@ document.addEventListener("click",e=>{
     case "orientgame":setOrient(orient()==="abajo"?"jugador":"abajo");ui.flipDone=true;if(!ui.stealT)ui.stealDone=true;render();break;
     case "spconnect":Spotify.login();break;
     case "spdisconnect":Spotify.logout();break;
-    case "resume":state=loadSaved();if(!state){render();break}useMazo(state.mazo||"rock-nacional");ui.flipDone=true;ui.stealDone=true;ui.angle=null;keepAwake();render();playCurrent();break;
+    case "resume":state=loadSaved();if(!state){render();break}ui.screen=null;useMazo(state.mazo||"rock-nacional");ui.flipDone=true;ui.stealDone=true;ui.angle=null;keepAwake();render();playCurrent();break;
     case "discard":state=null;save();render();break;
     case "place":place(+b.dataset.slot);break;
     case "hitster":ui.modal="hitster";render();break;
@@ -1120,8 +1092,10 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&ui.modal){ui.modal=null;render()}});
 let rz;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(state&&state.phase!=="win"){ui.flipDone=true;if(!ui.stealT)ui.stealDone=true;render()}},150)});
 
-Ranking.alCambiar(()=>{if(ui.screen==="ranking"||!state)render()});
-async function start(data){await loadSongs();Ranking.sincronizar();if(data&&data.state){state=data.state;useMazo(state.mazo||"rock-nacional");ui.flipDone=true}render();Spotify.init(()=>{if(!state)render()})}
+Ranking.alCambiar(()=>{if(ui.screen==="menu"||ui.screen==="ranking")Menu.alCambiarRanking();else if(!state)render()});
+/* el menú (menu.js) avisa qué se eligió: un mazo, una mezcla o todos */
+Menu.alJugar=id=>{if(!id)return;useMazo(id);ui.mezclar=esMix(MAZO);setup.tokens=Math.min(setup.tokens,maxTok());ui.screen=null;render();$app.scrollTop=0};
+async function start(data){await loadSongs();Ranking.sincronizar();if(data&&data.state){state=data.state;useMazo(state.mazo||"rock-nacional");ui.flipDone=true}else{Menu.abrir(MAZO);ui.screen="menu"}render();Spotify.init(()=>{if(!state)render()})}
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 window.claude?.hot?.snapshot?.(()=>({state}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});

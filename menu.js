@@ -1,0 +1,257 @@
+/* Menú para elegir mazos y ranking, con estilo de app de música.
+   Lo dibuja el juego (index.html) cuando ui.screen es "menu" o "ranking": Menu.view() da el HTML y Menu.montar() lo prepara.
+   Para hablar con el juego: Menu.alJugar(idDelMazo) (lo define el juego) y data-act "resume", "discard" y "rkback" (los atiende el click del juego).
+   Usa del juego: LIBS, mazosDe, buildDeck, loadSaved, TODOS, TODOS_F; y Ranking (ranking.js). */
+const Menu = (() => {
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const IC = {
+    play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="#04140A" stroke-width="3.2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+    back: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="18" height="18"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    info: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>',
+    izq: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m15 5-7 7 7 7"/></svg>',
+    der: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m9 5 7 7-7 7"/></svg>',
+    cam: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 4 7.5 6H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-2.5L15 4zm3 4.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z"/></svg>',
+    trofeo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8"/></svg>',
+    lupa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
+    logo: '<svg viewBox="0 0 24 24" fill="#04140A"><path d="M8 5.5v13l11-6.5z"/></svg>'
+  };
+  const CORTO = { "rock-nacional": "Rock Nacional", "rock-en-ingles": "Rock en inglés", "pop-internacional": "Pop", "pop-y-rock-latino": "Latino", "cumbia-y-cuarteto": "Cumbia y cuarteto", "canciones-de-peliculas": "Películas", "fiesta-y-casamiento": "Fiesta", "one-hit-wonders": "One hit wonders", "hip-hop-rap-y-trap": "Hip hop", "futbol-y-mundiales": "Fútbol", "series-y-tv": "Series y TV", "dibujitos-e-infantiles": "Dibujitos", "videojuegos": "Videojuegos", "lentos-y-baladas": "Lentos", "rock-pesado-y-metal": "Metal", "himnos-del-orgullo": "Orgullo", "frases-historia-argentina": "Argentina", "frases-historia-mundo": "Mundo", "frases-tele": "Tele" };
+  const COLORES = ["#E13300", "#1E3264", "#8D67AB", "#E8115B", "#148A08", "#BA5D07", "#509BF5", "#AF2896", "#27856A", "#D84000", "#7358FF", "#477D95"];
+  const COLS = [
+    { id: "acierto", n: "Aciertos en su turno", d: "cartas bien ubicadas sobre turnos jugados", v: f => f.turnos ? f.enTurno / f.turnos : null, x: f => f.enTurno + "/" + f.turnos },
+    { id: "ganadas", n: "Partidas ganadas", d: "partidas ganadas sobre partidas jugadas", v: f => f.jugadas ? f.ganadas / f.jugadas : null, x: f => f.ganadas + "/" + f.jugadas },
+    { id: "robos", n: "Hitster con robo", d: "veces que cantó Hitster y se llevó la carta", v: f => f.hitsters ? f.robosH / f.hitsters : null, x: f => f.robosH + "/" + f.hitsters },
+    { id: "temas", n: "Temas adivinados", nf: "Frases completadas", d: "turnos en que dijo tema y artista", df: "turnos en que completó la frase", v: f => f.turnos ? f.temasT / f.turnos : null, x: f => f.temasT + "/" + f.turnos }];
+
+  let MAZOS = [], filtro = "todo", q = "", elegidos = [], abierto = null, introHecha = false, conIntro = false;
+  let RK = { abierto: false, desde: "menu", juego: "musica", orden: "acierto", mazo: null }, fotoDe = null;
+  const $ = s => document.querySelector(s);
+  const esFr = id => String(id).replace(/^mix:/, "").startsWith("frases-");
+
+  function cargar() {
+    const arma = j => mazosDe(j).map(m => { const it = buildDeck(m.id); const ys = it.map(x => x.y).filter(Boolean); return { ...m, j, items: it, desde: ys.length ? Math.min(...ys) : null, hasta: ys.length ? Math.max(...ys) : null }; });
+    MAZOS = [...arma("musica"), ...arma("frases")].sort((a, b) => b.n - a.n);
+  }
+  const nombre = z => CORTO[z.id] || z.nombre;
+  const unidad = z => z.j === "frases" ? "frases" : "canciones";
+  const cover = (z, cls = "") => `<span class="m-cv ${cls}" data-th="${esc(z.id)}"><span class="m-t">${esc(nombre(z))}</span></span>`;
+  const lista = () => MAZOS.filter(z => (filtro === "todo" || z.j === filtro) && (!q || (z.nombre + " " + nombre(z)).toLowerCase().includes(q)));
+  function nombreId(id) {
+    if (id === TODOS) return "Todos mezclados"; if (id === TODOS_F) return "Mix de frases";
+    if (String(id).startsWith("mix:")) return id.slice(4).split("+").map(nombreId).join(" + ");
+    const z = MAZOS.find(x => x.id === id); if (z) return nombre(z);
+    const s = String(id).replace(/^frases-/, "").replace(/-/g, " "); return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+
+  /* ---------- lo que pide el juego ---------- */
+  // abrir el menú con lo que está elegido ahora (un mazo, una mezcla o "todos")
+  function abrir(mazoActual) {
+    cargar(); abierto = null; RK.abierto = false;
+    const ids = mazoActual === TODOS ? MAZOS.filter(z => z.j === "musica").map(z => z.id) : mazoActual === TODOS_F ? MAZOS.filter(z => z.j === "frases").map(z => z.id) : String(mazoActual || "").replace(/^mix:/, "").split("+");
+    elegidos = ids.filter(id => MAZOS.some(z => z.id === id));
+  }
+  function abrirRanking(juego, desde) { cargar(); RK = { ...RK, abierto: true, desde: desde || "menu", juego: juego || "musica", mazo: null }; }
+  // lo elegido, como id de mazo del juego
+  function eleccion() {
+    if (!elegidos.length) return null;
+    const j = esFr(elegidos[0]) ? "frases" : "musica", todos = MAZOS.filter(z => z.j === j).map(z => z.id);
+    if (elegidos.length === todos.length && todos.every(id => elegidos.includes(id))) return j === "frases" ? TODOS_F : TODOS;
+    return elegidos.length > 1 ? "mix:" + elegidos.slice().sort().join("+") : elegidos[0];
+  }
+
+  function view() {
+    if (!MAZOS.length) cargar();
+    conIntro = !introHecha && !RK.abierto && !matchMedia("(prefers-reduced-motion:reduce)").matches; introHecha = true;
+    return `<div class="m-fondo"></div><div class="m-stage ${conIntro ? "m-con-intro" : ""}" id="mn">
+      ${conIntro ? `<div class="m-intro" aria-hidden="true"><div class="m-logo">${IC.logo}</div><div class="m-lines"><span class="m-ln"><span>Elegí</span></span><span class="m-ln"><span>qué jugar</span></span></div></div>` : ""}
+      <div class="m-app">
+        <div class="m-head">
+          <div class="m-brand" aria-hidden="true">${IC.logo}</div>
+          <label class="m-search">${IC.lupa}<input id="m-q" placeholder="¿Qué querés jugar?" autocomplete="off" value="${esc(q)}" aria-label="Buscar mazo"></label>
+          <button class="m-rkbtn" data-m="rk" aria-label="Ver el ranking">${IC.trofeo}<span>Ranking</span></button>
+        </div>
+        <div class="m-chips" role="group" aria-label="Juego">${[["todo", "Todo"], ["musica", "Música"], ["frases", "Frases"]].map(([v, n]) => `<button class="m-chip" data-m="filtro" data-v="${v}" aria-pressed="${filtro === v}">${n}</button>`).join("")}</div>
+        <div class="m-main" id="m-main">${principal()}</div>
+      </div>
+      <div class="m-detail" id="m-detail" aria-hidden="true"></div>
+      <div class="m-rkview ${RK.abierto ? "m-open m-quieto" : ""}" id="m-rk" aria-hidden="${!RK.abierto}">${RK.abierto ? ranking() : ""}</div>
+      <div class="m-bar" id="m-bar"></div>
+      <div class="m-hoja" id="m-hoja" aria-hidden="true"></div>
+      <input type="file" id="m-archivo" accept="image/*" hidden>
+      <div class="m-toast" id="m-toast" role="status"></div>
+    </div>`;
+  }
+  function montar() { barra(); flechas(); const r = $("#m-rk"); if (r) requestAnimationFrame(() => r.classList.remove("m-quieto")); }
+
+  /* ---------- inicio: todos los mazos ---------- */
+  function principal() {
+    const L = lista(); let i = 0, saved = null; try { saved = loadSaved(); } catch (e) {}
+    const medias = saved && !RK.abierto ? `<div class="m-medias"><b>Hay una partida a medias</b><button class="m-si" data-act="resume">Seguir partida</button><button class="m-no" data-act="discard">Descartarla</button></div>` : "";
+    if (!L.length) return medias + `<h2 class="m-h2">Nada por acá</h2><p class="m-sub">Probá con otra palabra.</p>`;
+    const pick = z => `<div class="m-pick ${elegidos.includes(z.id) ? "m-on" : ""}" style="animation-delay:${conIntro ? 1.9 + Math.min(.03 * i, .5) : Math.min(.03 * i, .5)}s" data-m="pick" data-id="${esc(z.id)}" role="checkbox" tabindex="0" aria-checked="${elegidos.includes(z.id)}" aria-label="${esc(nombre(z))}, ${z.n} ${unidad(z)}">${(i++, "")}<span class="m-cvw">${cover(z)}<span class="m-check" aria-hidden="true">${IC.check}</span><button class="m-ver" data-m="ver" data-id="${esc(z.id)}" aria-label="Ver ${esc(nombre(z))}">${IC.info}</button></span><b>${esc(nombre(z))}</b><small>${z.n} ${unidad(z)}</small></div>`;
+    const sec = (t, s, zs, j) => zs.length ? `<div class="m-sec"><h2 class="m-h2">${t}</h2><button class="m-all" data-m="todos" data-v="${j}">${zs.every(z => elegidos.includes(z.id)) ? "Sacar todos" : "Elegir todos"}</button></div><p class="m-sub">${s}</p><div class="m-grid">${zs.map(pick).join("")}</div>` : "";
+    return medias + `<h2 class="m-h2" style="margin-top:14px">¿Qué jugamos?</h2><p class="m-sub">Tocá los mazos que quieras: podés elegir uno o varios.</p>` +
+      sec("Música", "Adiviná el año de cada canción", L.filter(z => z.j === "musica"), "musica") +
+      sec("Frases", "Completá la frase y decí quién la dijo", L.filter(z => z.j === "frases"), "frases");
+  }
+  function repintar() { const m = $("#m-main"); if (m) { conIntro = false; m.innerHTML = principal(); } }
+  function barra() {
+    const b = $("#m-bar"); if (!b) return;
+    const zs = elegidos.map(id => MAZOS.find(z => z.id === id)).filter(Boolean);
+    b.classList.toggle("m-show", zs.length > 0 && !RK.abierto);
+    if (!zs.length) { b.innerHTML = ""; return; }
+    const n = zs.reduce((s, z) => s + z.n, 0);
+    b.innerHTML = `<span class="m-stack">${zs.slice(0, 4).map(z => cover(z)).join("")}</span><span class="m-btxt"><b>${zs.length === 1 ? esc(nombre(zs[0])) : zs.length + " mazos elegidos"}</b><small>${n} cartas${zs.length > 1 ? " · " + zs.map(z => esc(nombre(z))).join(", ") : ""}</small></span><button class="m-x" data-m="vaciar" aria-label="Sacar todos los elegidos">${IC.x}</button><button class="m-go" data-m="jugar">${IC.play} Jugar</button>`;
+  }
+  function toast(t) { const e = $("#m-toast"); if (!e) return; e.textContent = t; e.classList.add("m-show"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("m-show"), 1900); }
+  /* Música y Frases no se mezclan: si elegís del otro juego, la selección arranca de nuevo */
+  function elegir(ids, on) {
+    const z0 = MAZOS.find(x => x.id === ids[0]); if (!z0) return;
+    if (on && elegidos.length && esFr(elegidos[0]) !== (z0.j === "frases")) { elegidos = []; toast(z0.j === "frases" ? "Cambiaste a Frases (no se mezclan con Música)" : "Cambiaste a Música (no se mezclan con Frases)"); }
+    elegidos = on ? [...elegidos, ...ids.filter(x => !elegidos.includes(x))] : elegidos.filter(x => !ids.includes(x));
+    document.querySelectorAll(".m-pick").forEach(p => { const s = elegidos.includes(p.dataset.id); p.classList.toggle("m-on", s); p.setAttribute("aria-checked", s); });
+    document.querySelectorAll(".m-all").forEach(b => { const zs = lista().filter(z => z.j === b.dataset.v); b.textContent = zs.every(z => elegidos.includes(z.id)) ? "Sacar todos" : "Elegir todos"; });
+    const g = $("#m-detail .m-ghost"); if (g) { const s = elegidos.includes(g.dataset.id); g.classList.toggle("m-on", s); g.textContent = s ? "✓ Elegido" : "+ Elegir"; }
+    barra();
+  }
+
+  /* ---------- un mazo por dentro: la tapa vuela desde la grilla hasta la tapa grande ---------- */
+  function tinte(id) { const e = document.createElement("span"); e.dataset.th = id; e.style.display = "none"; document.body.appendChild(e); const c = getComputedStyle(e).getPropertyValue("--back").trim() || "#333"; e.remove(); return c; }
+  function verMazo(id, desde) {
+    const z = MAZOS.find(x => x.id === id); if (!z) return; abierto = id;
+    const d = $("#m-detail"), muestra = [...z.items].sort(() => Math.random() - .5).slice(0, 12);
+    d.style.setProperty("--m-tint", tinte(id));
+    d.innerHTML = `<div class="m-dbg"></div><button class="m-back" data-m="cerrar" aria-label="Volver">${IC.back}</button>
+      <div class="m-dtop">${cover(z, "m-big")}<div class="m-info"><div class="m-kind">${z.j === "frases" ? "Mazo de frases" : "Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="m-meta"><b>${z.n} ${unidad(z)}</b>${z.desde ? " · " + z.desde + "–" + z.hasta : ""}${z.nombre !== nombre(z) ? " · " + esc(z.nombre) : ""}</div></div></div>
+      <div class="m-acts"><button class="m-play" data-m="jugaruno" data-id="${esc(id)}" aria-label="Jugar con ${esc(nombre(z))}">${IC.play}</button><button class="m-ghost ${elegidos.includes(id) ? "m-on" : ""}" data-m="elegir1" data-id="${esc(id)}">${elegidos.includes(id) ? "✓ Elegido" : "+ Elegir"}</button></div>
+      ${mejores(id)}
+      <div class="m-sample">${muestra.map((x, i) => `<div class="m-r"><span>${i + 1}</span><span><b class="m-hide">${esc(x.t)}</b><span class="m-hide">${esc(x.a)}</span></span><span class="m-hide">${x.y || ""}</span></div>`).join("")}</div>`;
+    d.setAttribute("aria-hidden", "false");
+    const big = d.querySelector(".m-big"); big.style.visibility = "hidden";
+    requestAnimationFrame(() => {
+      d.classList.add("m-open");
+      const src = desde && desde.getBoundingClientRect(), dst = big.getBoundingClientRect();
+      if (!src || matchMedia("(prefers-reduced-motion:reduce)").matches) { big.style.visibility = ""; return; }
+      const f = desde.cloneNode(true); f.className = "m-cv m-fly";
+      Object.assign(f.style, { left: src.left + "px", top: src.top + "px", width: src.width + "px", height: src.height + "px" }); document.body.appendChild(f);
+      f.animate([{ transform: "none" }, { transform: `translate(${dst.left - src.left}px,${dst.top - src.top}px) scale(${dst.width / src.width})` }], { duration: 520, easing: "cubic-bezier(.22,1,.36,1)", fill: "forwards" }).onfinish = () => { big.style.visibility = ""; f.remove(); };
+    });
+  }
+  function cerrarMazo() { const d = $("#m-detail"); if (!d) return; d.classList.remove("m-open"); d.setAttribute("aria-hidden", "true"); setTimeout(() => { if (!d.classList.contains("m-open")) d.innerHTML = ""; }, 450); abierto = null; }
+
+  /* ---------- ranking (mismas cuentas que antes, de ranking.js) ---------- */
+  function filas(juego, mazo, orden) {
+    const col = COLS.find(c => c.id === orden) || COLS[0];
+    return Ranking.tabla(mazo, id => esFr(id) === (juego === "frases")).map(f => ({ ...f, v: col.v(f), x: col.x(f) }))
+      .sort((a, b) => { if (a.v === null || b.v === null) return (a.v === null) - (b.v === null); return b.v - a.v || b.jugadas - a.jugadas || a.nombre.localeCompare(b.nombre, "es"); });
+  }
+  function avatar(n, pos, edit) {
+    let s = 0; for (const c of n) s = (s * 31 + c.charCodeAt(0)) >>> 0;
+    const ini = n.trim().split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase(), f = Ranking.foto(n);
+    return `<span class="m-av ${f ? "m-foto" : ""} ${edit ? "m-edit" : ""}" ${edit ? `data-m="foto" data-v="${esc(n)}" role="button" tabindex="0" aria-label="Foto de ${esc(n)}"` : ""} style="--c:${COLORES[s % COLORES.length]}${f ? `;background-image:url(${f})` : ""}">${esc(ini)}${edit && !f ? `<span class="m-cam">${IC.cam}</span>` : ""}</span>`;
+  }
+  const pct = v => v === null ? "–" : Math.round(100 * v) + "%";
+  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.jugadas} ${f.jugadas === 1 ? "partida" : "partidas"} · ${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"}</small></span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
+  function mejores(id) {
+    const j = esFr(id) ? "frases" : "musica"; let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);
+    if (!F.length) { o = "ganadas"; F = filas(j, id, o).filter(f => f.v !== null); }
+    F = F.slice(0, 3);
+    return F.length ? `<div class="m-mejores"><h3>Los que más saben de este mazo</h3><p class="m-sub">${o === "ganadas" ? "Partidas ganadas" : "Aciertos en su turno"}</p><div class="m-rl">${F.map(filaR).join("")}</div></div>` : `<div class="m-mejores"><p class="m-sub" style="margin:0">Todavía nadie terminó una partida con este mazo.</p></div>`;
+  }
+  function ranking() {
+    const col = COLS.find(c => c.id === RK.orden) || COLS[0], F = filas(RK.juego, RK.mazo, RK.orden), e = Ranking.estado();
+    const colN = c => RK.juego === "frases" && c.nf || c.n, colD = c => RK.juego === "frases" && c.df || c.d;
+    const mz = Ranking.mazosJugados().filter(id => id && esFr(id) === (RK.juego === "frases")).sort((a, b) => nombreId(a).localeCompare(nombreId(b), "es"));
+    const chip = (k, v, act, txt, cls = "") => `<button class="m-chip ${cls}" data-m="${k}" data-v="${esc(v)}" aria-pressed="${act}">${esc(txt)}</button>`;
+    const fila = x => `<div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${x}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>`;
+    return `<button class="m-back" ${RK.desde === "menu" ? 'data-m="rkcerrar"' : 'data-act="rkback"'} aria-label="Volver">${IC.back}</button>
+     <div class="m-rkhd"><h1>Ranking</h1><p>Todo en porcentaje: jugar más no te sube solo.</p></div>
+     <div class="m-rkbody">
+      ${fila(chip("rkj", "musica", RK.juego === "musica", "Música") + chip("rkj", "frases", RK.juego === "frases", "Frases"))}
+      <div class="m-lbl">Ordenar por</div>${fila(COLS.map(c => chip("rko", c.id, c === col, colN(c), "m-sm")).join(""))}
+      ${mz.length ? `<div class="m-lbl">Mazo</div>${fila(chip("rkm", "", !RK.mazo, "General", "m-sm") + mz.map(id => chip("rkm", id, RK.mazo === id, nombreId(id), "m-sm")).join(""))}` : ""}
+      <p class="m-why"><b>${esc(colN(col))}</b>: ${esc(colD(col))}. Con pocas partidas los números saltan mucho. Tocá la foto de un jugador para cambiarla.</p>
+      ${F.length ? `<div class="m-rl">${F.map(filaR).join("")}</div>` : `<p class="m-vacio">Todavía no hay partidas terminadas${RK.mazo ? " con este mazo" : ""}. Cuando alguien gane una, aparece acá.</p>`}
+      <p class="m-sync">${e.sync === "error" ? esc(e.error) : e.sync === "sincronizando" ? "Actualizando el ranking online…" : Ranking.online() ? "Ranking online: el mismo en la tablet y en la compu." : "Por ahora el ranking se guarda solo en este dispositivo."}</p>
+     </div>`;
+  }
+  function repintarRanking() { const v = $("#m-rk"); if (v && RK.abierto) { const b = v.querySelector(".m-rkbody"), y = b ? b.scrollTop : 0; v.innerHTML = ranking(); const b2 = v.querySelector(".m-rkbody"); if (b2) b2.scrollTop = y; flechas(); } }
+  function abrirRk() { RK.abierto = true; RK.desde = "menu"; const v = $("#m-rk"); v.innerHTML = ranking(); v.classList.add("m-open"); v.setAttribute("aria-hidden", "false"); barra(); flechas(); Ranking.sincronizar(); }
+  function cerrarRk() { RK.abierto = false; const v = $("#m-rk"); v.classList.remove("m-open"); v.setAttribute("aria-hidden", "true"); repintar(); barra(); }
+  // lo llama el juego cuando cambia el ranking (llegó lo online o una foto nueva)
+  function alCambiarRanking() { repintarRanking(); }
+
+  /* flechitas: aparecen solo si la fila no entra entera, y del lado donde queda algo por ver */
+  function flechas() {
+    document.querySelectorAll(".m-hsw").forEach(w => {
+      const s = w.querySelector(".m-fila"); if (!s) return;
+      const act = () => { const l = s.scrollLeft > 4, r = s.scrollLeft + s.clientWidth < s.scrollWidth - 4; w.querySelector(".m-izq").classList.toggle("m-vis", l); w.querySelector(".m-der").classList.toggle("m-vis", r); w.classList.toggle("m-hay-izq", l); w.classList.toggle("m-hay-der", r); };
+      if (!s.dataset.f) { s.dataset.f = 1; s.addEventListener("scroll", act, { passive: true }); }
+      const sel = s.querySelector(".m-sm[aria-pressed=true]"); if (sel && !s.dataset.c) { s.dataset.c = 1; const x = sel.offsetLeft - s.clientWidth / 2 + sel.offsetWidth / 2; if (x > 0) s.scrollLeft = x; }
+      act();
+    });
+  }
+  addEventListener("resize", () => { if ($("#mn")) flechas(); });
+
+  /* fotos de los jugadores (solo en este dispositivo): se recortan cuadradas y chiquitas */
+  function hoja(n) {
+    fotoDe = n; const s = $("#m-hoja"), f = Ranking.foto(n);
+    s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Foto de ${esc(n)}"><div class="m-quien">${avatar(n)}<b>${esc(n)}</b></div><button class="m-op m-gr" data-m="elegirfoto">${f ? "Cambiar la foto" : "Elegir una foto"}</button>${f ? '<button class="m-op m-del" data-m="sacarfoto">Sacar la foto</button>' : ""}<button class="m-op" data-m="cerrarhoja">Cancelar</button><small>La foto queda guardada solo en este dispositivo.</small></div>`;
+    s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
+  }
+  function cerrarHoja() { const s = $("#m-hoja"); if (s) { s.classList.remove("m-open"); s.setAttribute("aria-hidden", "true"); } }
+  function achicar(file) {
+    return new Promise((ok, mal) => {
+      const img = new Image(), u = URL.createObjectURL(file);
+      img.onload = () => { const L = 192, c = document.createElement("canvas"); c.width = c.height = L; const m = Math.min(img.width, img.height); c.getContext("2d").drawImage(img, (img.width - m) / 2, (img.height - m) / 2, m, m, 0, 0, L, L); URL.revokeObjectURL(u); ok(c.toDataURL("image/jpeg", .82)); };
+      img.onerror = () => { URL.revokeObjectURL(u); mal(new Error("No pude leer esa imagen")); };
+      img.src = u;
+    });
+  }
+
+  /* ---------- clicks, teclas y buscador ---------- */
+  document.addEventListener("change", async e => {
+    if (e.target.id !== "m-archivo") return;
+    const f = e.target.files[0]; e.target.value = ""; if (!f || !fotoDe) return;
+    try { Ranking.ponerFoto(fotoDe, await achicar(f)); cerrarHoja(); toast("¡Foto lista!"); } catch (err) { toast(err.message); }
+  });
+  document.addEventListener("input", e => { if (e.target.id === "m-q") { q = e.target.value.trim().toLowerCase(); repintar(); } });
+  document.addEventListener("click", e => {
+    if (!e.target.closest || !e.target.closest("#mn")) return;
+    if (e.target.id === "m-hoja") { cerrarHoja(); return; }
+    const t = e.target.closest("[data-m]"); if (!t) return;
+    const m = t.dataset.m, id = t.dataset.id, v = t.dataset.v;
+    switch (m) {
+      case "filtro": filtro = v; document.querySelectorAll('.m-chips .m-chip').forEach(c => c.setAttribute("aria-pressed", c === t)); repintar(); break;
+      case "pick": elegir([id], !elegidos.includes(id)); break;
+      case "ver": e.stopPropagation(); verMazo(id, t.closest(".m-pick").querySelector(".m-cv")); break;
+      case "todos": { const ids = lista().filter(z => z.j === v).map(z => z.id); elegir(ids, !ids.every(x => elegidos.includes(x))); break; }
+      case "vaciar": elegir([...elegidos], false); break;
+      case "elegir1": elegir([id], !elegidos.includes(id)); break;
+      case "jugaruno": elegidos = [id]; api.alJugar(eleccion()); break;
+      case "jugar": api.alJugar(eleccion()); break;
+      case "cerrar": cerrarMazo(); break;
+      case "rk": abrirRk(); break;
+      case "rkcerrar": cerrarRk(); break;
+      case "rkj": RK.juego = v; RK.mazo = null; repintarRanking(); break;
+      case "rko": RK.orden = v; repintarRanking(); break;
+      case "rkm": RK.mazo = v || null; repintarRanking(); break;
+      case "flecha": { const s = t.parentElement.querySelector(".m-fila"); s.scrollBy({ left: +v * s.clientWidth * .7, behavior: "smooth" }); break; }
+      case "foto": hoja(v); break;
+      case "elegirfoto": $("#m-archivo").click(); break;
+      case "sacarfoto": Ranking.ponerFoto(fotoDe, null); cerrarHoja(); toast("Foto sacada"); break;
+      case "cerrarhoja": cerrarHoja(); break;
+    }
+  });
+  document.addEventListener("keydown", e => {
+    if (!$("#mn")) return;
+    if (e.key === "Escape") { if ($("#m-hoja.m-open")) cerrarHoja(); else if (abierto) cerrarMazo(); else if (RK.abierto && RK.desde === "menu") cerrarRk(); return; }
+    const t = e.target.closest && e.target.closest('[data-m="pick"],[data-m="foto"]');
+    if (t && e.target === t && (e.key === " " || e.key === "Enter")) { e.preventDefault(); t.click(); }
+  });
+
+  const api = { view, montar, abrir, abrirRanking, eleccion, alCambiarRanking, toast, rankingAbierto: () => RK.abierto, alJugar: () => {} };
+  return api;
+})();
