@@ -62,8 +62,10 @@ const Ranking = (() => {
         if (!r.ok) throw new Error("La base respondió " + r.status);
         const remoto = (await r.json()) || {};
         const d = datos();
-        Object.assign(d.usuarios, remoto.usuarios || {});
-        Object.assign(d.partidas, remoto.partidas || {});
+        // lo de online manda (así lo que se borra online se borra también acá), más lo que todavía falta subir
+        const falta = leer(PEND, {}), deCola = t => Object.fromEntries(Object.entries(falta).filter(([k]) => k.startsWith(t + "/")).map(([k, v]) => [k.slice(t.length + 1), v]));
+        d.usuarios = { ...(remoto.usuarios || {}), ...deCola("usuarios") };
+        d.partidas = { ...(remoto.partidas || {}), ...deCola("partidas") };
         escribir(LOCAL, d);
         estado = { sync: "ok", error: null };
       } catch (e) {
@@ -78,7 +80,7 @@ const Ranking = (() => {
 
   function usuarios() {
     const d = datos(), vistos = new Map();
-    for (const u of Object.values(d.usuarios)) vistos.set(clave(u.nombre), u.nombre);
+    for (const u of Object.values(d.usuarios)) if (!porDefecto(u.nombre)) vistos.set(clave(u.nombre), u.nombre);
     for (const p of Object.values(d.partidas)) for (const j of p.jugadores || []) if (!porDefecto(j.nombre) && !vistos.has(clave(j.nombre))) vistos.set(clave(j.nombre), j.nombre);
     return [...vistos.values()].sort((a, b) => a.localeCompare(b, "es"));
   }

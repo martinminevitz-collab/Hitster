@@ -80,9 +80,9 @@
 @keyframes m-row{to{opacity:1;transform:none}}
 
 /* tapa: el dorso del mazo hecho cuadrado (los colores y dibujos vienen de las reglas [data-th] del juego) */
-.m-cv{position:relative;overflow:hidden;background:var(--motif),var(--back);display:block}
+.m-cv{position:relative;overflow:hidden;background:var(--motif),var(--back);display:block;container-type:inline-size}
 .m-cv[data-th^="frases-"]{background-size:78% auto,cover;background-repeat:no-repeat,repeat;background-position:50% 28%,center}
-.m-cv .m-t{position:absolute;left:9%;right:9%;bottom:8%;font-family:"Bitter",Georgia,serif;font-weight:800;font-size:clamp(12px,1.4vw,17px);line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
+.m-cv .m-t{position:absolute;left:9%;right:9%;bottom:8%;font-family:"Bitter",Georgia,serif;font-weight:800;font-size:min(17px,11cqi);line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
 .m-cv[data-th="frases-maradona"] .m-t{color:#102A5C;text-shadow:0 0 6px #fff,0 0 3px #fff}
 .m-bar .m-cv .m-t{display:none}
 
@@ -206,7 +206,7 @@
   .m-h2{margin-left:14px;font-size:20px}.m-sub{margin-left:14px;margin-right:14px}
   .m-sec{margin:18px 14px 4px}.m-sec .m-h2{font-size:19px}
   .m-grid{grid-template-columns:repeat(3,1fr);gap:10px 6px;padding:0 10px}
-  .m-pick{padding:4px}.m-pick b{font-size:12.5px}.m-pick small{font-size:11.5px}.m-cv .m-t{font-size:12.5px}
+  .m-pick{padding:4px}.m-pick b{font-size:12.5px}.m-pick small{font-size:11.5px}.m-cv .m-t{font-size:min(12.5px,11cqi)}
   .m-check{width:22px;height:22px;right:5px;top:5px}.m-ver{width:26px;height:26px}
   .m-medias{margin:12px 14px 0}
   .m-bar{left:8px;right:8px;bottom:8px;height:64px;gap:10px}.m-stack .m-cv{width:38px;height:38px}.m-stack .m-cv+.m-cv{margin-left:-24px}.m-go{padding:0 16px!important}
