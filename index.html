@@ -875,13 +875,13 @@ function viewWin(){
   const w=state.winner!==null?P(state.winner):null;
   const ranked=state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
   const top=w||ranked[0];
-  return `<div class="page winpage" style="--pc:${top.color}"><div class="panel">
+  return oscuro("Fin de la partida","quit",`<div class="page winpage" style="--pc:${top.color}"><div class="panel">
     <h1>${w?`¡Ganó <span>${esc(w.name)}</span>!`:state.empate?"¡Empate!":"Se terminó el mazo"}</h1>
     ${state.empate?`<p class="soft">Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.</p>`:w?"":`<p class="soft">Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.</p>`}
     <div class="standings">${ranked.map(p=>`<span class="stand" style="--pc:${p.color}"><b>${esc(p.name)}</b><span class="mono">${p.timeline.length}</span></span>`).join("")}</div>
     <div class="wline">${top.timeline.map(id=>cardUp(id)).join("")}</div>
     <div class="btnrow" style="justify-content:center"><button class="btn dark" data-act="again">Jugar de nuevo</button><button class="btn" data-act="quit">Cambiar jugadores</button><button class="btn" data-act="ranking">Ver ranking</button></div>
-  </div></div>`;
+  </div></div>`);
 }
 
 /* ---------- render + animaciones ---------- */

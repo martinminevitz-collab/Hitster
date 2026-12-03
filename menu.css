@@ -1,6 +1,6 @@
 /* Menú para elegir mazos y ranking, con estilo de app de música (oscuro, verde, tapas cuadradas).
    Todas las clases empiezan con "m-" para no chocar con las del juego. */
-.m-stage,.m-fly{
+:root,.m-stage,.m-fly{
   --m-bg:#121212; --m-s1:#181818; --m-s2:#242424; --m-s3:#2E2E2E; --m-tx:#FFFFFF; --m-mu:#B3B3B3; --m-mu2:#7A7A7A;
   --m-g:#1ED760; --m-gi:#04140A; --m-f:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --m-ease:cubic-bezier(.22,1,.36,1);
 }
@@ -248,3 +248,45 @@
 .m-oscuro .uchip:hover{border-color:var(--m-g)}
 .m-oscuro .stepper output{color:var(--m-tx)}
 .m-oscuro :focus-visible{outline:2px solid var(--m-g);outline-offset:2px}
+
+/* ---------- mesa de juego: mismo estilo oscuro (va con "body" adelante para ganarle al estilo viejo de index.html) ---------- */
+html body{background:radial-gradient(ellipse 70% 55% at 50% 50%,#13301f 0%,transparent 70%),radial-gradient(ellipse 80% 60% at 8% 0%,rgba(28,138,78,.35),transparent 60%),linear-gradient(180deg,#0d1a12,#060807);background-color:#060807;background-attachment:fixed}
+body #fuegos{z-index:60}
+/* lo de texto en el centro y en la ventanita del Hitster pasa a blanco; las cartas siguen de papel */
+body .stage,body .sheet{--ink:#FFFFFF;--ink-soft:#B3B3B3;--line:#3a3a3a;--good:#1ED760;font-family:var(--m-f)}
+body .stage .front{--ink:#2B1D10;--ink-soft:#6A5540;color:#2B1D10}
+body .card{box-shadow:0 6px 16px rgba(0,0,0,.55),0 0 0 .5px rgba(255,255,255,.06)}
+body .tag{background:var(--m-s2);color:var(--m-tx);box-shadow:0 2px 8px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08);font-family:var(--m-f)}
+body .rail.on .tag{box-shadow:0 0 0 2px var(--pc),0 0 18px color-mix(in srgb,var(--pc) 60%,transparent)}
+body .rail.on::before{background:radial-gradient(ellipse 60% 75% at 50% 70%,rgba(30,215,96,.16),transparent 75%)}
+body .tokens i{border-color:#777}
+body .tokens i.f{background:var(--m-g);border-color:var(--m-g)}
+body .note{background:rgba(24,24,24,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);box-shadow:0 12px 30px rgba(0,0,0,.55);color:var(--m-tx);border-radius:16px}
+body .note h2,body .note .result,body .note .frase{font-family:var(--m-f);letter-spacing:-.02em}
+body .note h2{color:var(--m-tx)}
+body .note p,body .playing,body .stage .soft{color:var(--m-mu)}
+body .result.ok{color:var(--m-g)}
+body .result.ko{color:#FF6B5E}
+body .catfr{background:var(--m-s3);color:var(--m-tx)}
+body .catfr .cn{font-family:var(--m-f)}
+body .pbar i,body .eq i{background:var(--m-g)}
+body .ultima{background:var(--m-g);color:var(--m-gi)}
+body .pile-n{color:var(--m-mu)}
+body .stage .btn,body .sheet .btn{background:var(--m-s2);border:1px solid #3a3a3a;color:var(--m-tx);box-shadow:none;font-weight:700}
+body .stage .btn:not(:disabled):hover,body .sheet .btn:not(:disabled):hover{background:var(--m-s3)}
+body .stage .btn.dark,body .stage .btn.sel{background:var(--m-g);border-color:var(--m-g);color:var(--m-gi)}
+body .stage .btn .cost{color:#9a9a9a}
+body .hitster{background:var(--m-g);color:var(--m-gi);font-family:var(--m-f);box-shadow:0 0 0 4px rgba(30,215,96,.18),0 8px 22px rgba(0,0,0,.5)}
+body .quit{background:rgba(36,36,36,.85);color:var(--m-tx);border:1px solid rgba(255,255,255,.08)}
+body button.slot{border-color:rgba(255,255,255,.25);color:#ddd;background:rgba(255,255,255,.06)}
+body button.slot:not(:disabled):hover{background:rgba(255,255,255,.16)}
+body button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,255,255,.1)}
+body .slot.should{background:rgba(30,215,96,.12);color:var(--m-g);border-color:var(--m-g)}
+body .modal{background:rgba(0,0,0,.6)}
+body .sheet{background:var(--m-s1);color:var(--m-tx);border:1px solid rgba(255,255,255,.08);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+body .sheet h3{color:var(--m-g);font-family:var(--m-f)}
+body .sheet .soft{color:var(--m-mu)}
+body .sheet .who .btn{border-color:var(--pc)}
+/* pantalla final */
+.m-oscuro .winpage h1 span{color:var(--pc)}
+.m-oscuro .stand{background:var(--m-s2);color:var(--m-tx)}
