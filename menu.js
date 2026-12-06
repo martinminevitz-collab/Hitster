@@ -17,7 +17,7 @@ const Menu = (() => {
     lupa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
     logo: '<img src="icons/marca.svg" alt="">'
   };
-  const CORTO = { "rock-nacional": "Rock Nacional", "rock-en-ingles": "Rock en inglés", "pop-internacional": "Pop", "pop-y-rock-latino": "Latino", "cumbia-y-cuarteto": "Cumbia y cuarteto", "canciones-de-peliculas": "Películas", "fiesta-y-casamiento": "Fiesta", "one-hit-wonders": "One hit wonders", "hip-hop-rap-y-trap": "Hip hop", "futbol-y-mundiales": "Fútbol", "series-y-tv": "Series y TV", "dibujitos-e-infantiles": "Dibujitos", "videojuegos": "Videojuegos", "lentos-y-baladas": "Lentos", "rock-pesado-y-metal": "Metal", "himnos-del-orgullo": "Orgullo", "frases-historia-argentina": "Argentina", "frases-historia-mundo": "Mundo", "frases-tele": "Tele" };
+  const CORTO = { "rock-nacional": "Rock Nacional", "rock-en-ingles": "Rock en inglés", "pop-internacional": "Pop", "pop-y-rock-latino": "Latino", "cumbia-y-cuarteto": "Cumbia y cuarteto", "canciones-de-peliculas": "Películas", "fiesta-y-casamiento": "Fiesta", "one-hit-wonders": "One hit wonders", "hip-hop-rap-y-trap": "Hip hop", "futbol-y-mundiales": "Fútbol", "series-y-tv": "Series y TV", "dibujitos-e-infantiles": "Dibujitos", "videojuegos": "Videojuegos", "lentos-y-baladas": "Lentos", "rock-pesado-y-metal": "Metal", "nuevo-milenio": "Nuevo Milenio", "himnos-del-orgullo": "Orgullo", "frases-historia-argentina": "Argentina", "frases-historia-mundo": "Mundo", "frases-tele": "Tele" };
   const COLORES = ["#E13300", "#1E3264", "#8D67AB", "#E8115B", "#148A08", "#BA5D07", "#509BF5", "#AF2896", "#27856A", "#D84000", "#7358FF", "#477D95"];
   const COLS = [
     { id: "acierto", n: "Aciertos en su turno", d: "cartas bien ubicadas sobre turnos jugados", v: f => f.turnos ? f.enTurno / f.turnos : null, x: f => f.enTurno + "/" + f.turnos },
@@ -159,6 +159,10 @@ const Menu = (() => {
     F = F.slice(0, 10);
     return F.length ? `<div class="m-mejores"><h3>Los que más saben de este mazo</h3><p class="m-sub">${o === "ganadas" ? "Partidas ganadas" : "Aciertos en su turno"}</p><div class="m-rl">${F.map(filaR).join("")}</div></div>` : `<div class="m-mejores"><p class="m-sub" style="margin:0">Todavía nadie terminó una partida con este mazo.</p></div>`;
   }
+  function recordsHTML() {
+    const R = Ranking.records(RK.mazo, id => esFr(id) === (RK.juego === "frases"), RK.juego === "frases");
+    return R.length ? `<div class="m-lbl">Récords curiosos</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${R.map(r => `<div class="m-rec">${avatar(r.nombre, 0, false)}<span><small>${esc(r.titulo)}</small><b>${esc(r.nombre)}</b><em>${esc(r.texto)}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>` : "";
+  }
   function ranking() {
     const col = COLS.find(c => c.id === RK.orden) || COLS[0], F = filas(RK.juego, RK.mazo, RK.orden), e = Ranking.estado();
     const colN = c => RK.juego === "frases" && c.nf || c.n, colD = c => RK.juego === "frases" && c.df || c.d;
@@ -172,6 +176,7 @@ const Menu = (() => {
       <div class="m-lbl">Ordenar por</div>${fila(COLS.map(c => chip("rko", c.id, c === col, colN(c), "m-sm")).join(""))}
       ${mz.length ? `<div class="m-lbl">Mazo</div>${fila(chip("rkm", "", !RK.mazo, "General", "m-sm") + mz.map(id => chip("rkm", id, RK.mazo === id, nombreId(id), "m-sm")).join(""))}` : ""}
       <p class="m-why"><b>${esc(colN(col))}</b>: ${esc(colD(col))}. Con pocas partidas los números saltan mucho. Tocá la foto de un jugador para cambiarla.</p>
+      ${recordsHTML()}
       ${F.length ? `<div class="m-rl">${F.map(filaR).join("")}</div>` : `<p class="m-vacio">Todavía no hay partidas terminadas${RK.mazo ? " con este mazo" : ""}. Cuando alguien gane una, aparece acá.</p>`}
       <p class="m-sync">${e.sync === "error" ? esc(e.error) : e.sync === "sincronizando" ? "Actualizando el ranking online…" : Ranking.online() ? "Ranking online: el mismo en la tablet y en la compu." : "Por ahora el ranking se guarda solo en este dispositivo."}</p>
      </div>`;

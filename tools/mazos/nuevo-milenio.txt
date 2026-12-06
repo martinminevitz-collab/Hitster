@@ -1,0 +1,119 @@
+# nombre: Nuevo Milenio
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Coldplay | Yellow | 2000 | spotify:3e0wYnFxkqinmtXebYPMSt
+Bon Jovi | It's My Life | 2000 | spotify:0v1XpBHnsbkCn7iJ9Ucr1l, ok-año, ok-versión
+Britney Spears | Oops!... I Did It Again | 2000
+Los Piojos | Como Alí | 2003 | spotify:0cM9sRFZWDVUJRiPS7UXnX
+Daft Punk | One More Time | 2000 | spotify:5F0fiSkDxZL5V3SlnTNhKh
+Shakira | Suerte | 2001 | ok-versión
+Linkin Park | In the End | 2000 | spotify:60a0Rd6pjrkxjPbaKzXjfq
+Gorillaz | Clint Eastwood | 2001 | ok-año
+The Strokes | Last Nite | 2001 | spotify:7kzKAuUzOITUauHAhoMoxA, ok-año
+Kylie Minogue | Can't Get You Out of My Head | 2001 | spotify:3E7ZwUMJFqpsDOJzEkBrQ7
+Juanes | A Dios le pido | 2002 | spotify:129lYDVKnWtlJc2PZJviuA
+Avril Lavigne | Complicated | 2002 | spotify:5xEM5hIgJ1jjgcEBfpkt2F
+Eminem | Lose Yourself | 2002 | spotify:1v7L65Lzy0j0vdpRjJewt1, ok-versión
+Las Ketchup | Aserejé | 2002 | spotify:1LWcT4pjjNjOVNw50VlkbK, ok-versión
+Coldplay | The Scientist | 2002 | spotify:2LTl1pU074hnzAdy0SpHAb
+Beyoncé | Crazy in Love | 2003 | spotify:5IVuqXILoxVWvWEPm82Jxr
+The White Stripes | Seven Nation Army | 2003 | spotify:3dPQuX8Gs42Y7b454ybpMR
+OutKast | Hey Ya! | 2003 | spotify:2PpruBYCo4H7WOBJ7Q2EwM
+Black Eyed Peas | Where Is the Love? | 2003 | spotify:0xmjwnQ3FNE6HuWCt2nHdZ
+Daddy Yankee | Gasolina | 2004 | spotify:69cXDbXgsneAJcKgbJx9jI
+The Killers | Mr. Brightside | 2003 | spotify:003vvx7Niy0yvhvHt4a68B, ok-año, ok-versión
+Usher | Yeah! | 2004 | spotify:5rb9QrpfcKFHM1EUbSIurX, ok-año, ok-versión
+Green Day | American Idiot | 2004
+Franz Ferdinand | Take Me Out | 2004 | spotify:4YWQy3UEKgFCOGIF0Sg72B, ok-año
+Miranda! | Don | 2004 | spotify:4q7gVEuLB1FtIaxGYccUFy
+Vicentico | Los caminos de la vida | 2004 | spotify:1crk0MXXyFQ1zVow6YTJOo
+Gorillaz | Feel Good Inc. | 2005 | spotify:0d28khcov6AiegSCpG5TuT, ok-año
+Kelly Clarkson | Since U Been Gone | 2004 | spotify:6JY1IdkZGeIcPegKxjSKeb, ok-año
+Shakira | La tortura | 2005 | spotify:7klcjsUjOT35E862g1BlSC, ok-versión
+James Blunt | You're Beautiful | 2004 | spotify:0vg4WnUWvze6pBOJDTq99k
+Calle 13 | Atrévete-te-te | 2005 | spotify:68w7WU7ak4ApUBiwx0HnpY
+Gnarls Barkley | Crazy | 2006 | spotify:1vxw6aYJls2oq3gW0DujAo
+Nelly Furtado | Promiscuous | 2006 | spotify:2gam98EZKrF9XuOkU13ApN
+Shakira | Hips Don't Lie | 2006 | spotify:3d0WouFnFmr0K3kjeza3fF, ok-año, ok-versión
+Gustavo Cerati | Crimen | 2006 | spotify:3oqWr0jDWNXxWufNogGREp
+Amy Winehouse | Rehab | 2006 | spotify:1L5tZi0izXsi5Kk5OJf4W0
+Rihanna | Umbrella | 2007 | spotify:49FYlytm3dAAraYgpoJZux
+Babasónicos | Irresponsables | 2003 | spotify:0dsViRiDTIuexAL42Nc1Kh
+Coldplay | Viva la Vida | 2008 | spotify:1mea3bSkSGXuIRvnydlB5b
+Katy Perry | I Kissed a Girl | 2008 | spotify:4EvigHSRUMwU3ZBn3YnLPH
+Lady Gaga | Just Dance | 2008 | spotify:1dzQoRqT5ucxXVaAhTcT0J
+Kings of Leon | Sex on Fire | 2008 | spotify:0ntQJM78wzOLVeCUAW7Y45
+Taylor Swift | Love Story | 2008 | spotify:1D4PL9B8gOg78jiHg3FvBb
+Black Eyed Peas | I Gotta Feeling | 2009 | spotify:2H1047e0oMSj10dgp7p2VG, ok-año
+Lady Gaga | Bad Romance | 2009 | spotify:0kv8hQMkkfBlJxHTBIUvhP
+Kesha | TiK ToK | 2009 | spotify:0HPD5WQqrq7wPWR7P7Dw1i
+Shakira | Waka Waka (Esto es África) | 2010 | spotify:0W8nDs4H2cqxxAgszNMYO3, ok-versión
+Bruno Mars | Just the Way You Are | 2010 | spotify:47Slg6LuqLaX0VodpSCvPt
+Katy Perry | Firework | 2010 | spotify:3lXbHd0EoryoQh3vpevNEP
+Eminem | Love the Way You Lie | 2010
+Don Omar | Danza Kuduro | 2010 | spotify:2a1o6ZejUi8U3wzzOtCOYw
+Adele | Rolling in the Deep | 2010 | spotify:3GkqnS8Lt8LDZV565ITUwh
+LMFAO | Party Rock Anthem | 2011 | spotify:7mitXLIMCflkhZiD34uEQI
+Foster the People | Pumped Up Kicks | 2010 | spotify:7w87IxuO7BDcJ3YUqCyMTT
+Maroon 5 | Moves like Jagger | 2011 | spotify:1YsMJDSKkkyHcEvs52GXAe, ok-año, ok-versión
+Gotye | Somebody That I Used to Know | 2011 | spotify:1qDrWA6lyx8cLECdZE7TV7
+Carly Rae Jepsen | Call Me Maybe | 2011 | spotify:20I6sIOMTCkB6w7ryavxtO
+Michel Teló | Ai se eu te pego | 2011 | spotify:0INaMqjJJe1BZpnWuCxDzt, ok-versión
+fun. | We Are Young | 2011 | spotify:0PKlQYEEYgaQ30tisNBj7i, ok-versión
+PSY | Gangnam Style | 2012 | spotify:03UrZgTINDqvnUMbbIMhql
+Imagine Dragons | Radioactive | 2012 | spotify:62yJjFtgkhUrXktIoSjgP2
+Daft Punk | Get Lucky | 2013 | spotify:2Foc5Q5nqNiosCNqttzHof, ok-versión
+Pharrell Williams | Happy | 2013 | spotify:60nZcImufyMA1MKQY3dcCH
+Avicii | Wake Me Up | 2013 | spotify:0nrRP2bk19rLc0orkWPQk2
+Arctic Monkeys | Do I Wanna Know? | 2013 | spotify:7xmwLmkoWpghkq8jyEhtbx
+Lorde | Royals | 2013 | ok-año
+Tan Biónica | Ciudad mágica | 2012 | ok-año
+Mark Ronson | Uptown Funk | 2014 | spotify:0EI7zP0JAnUEVsUISYaVS7, ok-versión
+Enrique Iglesias | Bailando | 2014 | spotify:6PSKhwo0mVcOdjUOhVJd5p, ok-versión
+Taylor Swift | Shake It Off | 2014 | spotify:0cqRj7pUJDkTCEsJkx8snD
+Sam Smith | Stay with Me | 2014 | spotify:3Iw3nzrDdEuW4ypiZCgCtE
+Adele | Hello | 2015 | spotify:3AuzZHPlohKLpildLyORSM
+The Weeknd | Can't Feel My Face | 2015
+Justin Bieber | Sorry | 2015 | spotify:09CtPGIpYB4BrO8qb1RGsF
+Nicky Jam | El perdón | 2015 | spotify:7qCAVkHWZkF44OzOUKf8Cr, ok-versión
+Drake | One Dance | 2016 | spotify:1zi7xx7UVEFkmKfv06H8x0, ok-versión
+Shakira | Chantaje | 2016 | spotify:6mICuAdrwEjh6Y6lroV2Kg, ok-año
+Sia | Cheap Thrills | 2016 | spotify:27SdWb2rFzO6GWiYDBTD9j, ok-año
+The Chainsmokers | Closer | 2016
+Luis Fonsi | Despacito | 2017 | spotify:6habFhsOp2NvshLv26DqMb, ok-versión
+Ed Sheeran | Shape of You | 2017 | spotify:7qiZfU4dY1lWllzX7mPBI3
+J Balvin | Mi gente | 2017 | spotify:4ipnJyDU3Lq15qBAYNqlqK
+Dua Lipa | New Rules | 2017 | spotify:5fVcK4ibJpRsjvG5aIYTb7
+Lady Gaga | Shallow | 2018 | spotify:2VxeLyX666F8uXCJ0dZF8B
+Paulo Londra | Adán y Eva | 2018 | spotify:6FyRXC8tJUh863JCkyWqtk
+Duki | She Don't Give a FO | 2018 | spotify:03a359wbiUsjN9h6yzXvmS
+Lewis Capaldi | Someone You Loved | 2018 | spotify:3nOeRG2FMaqBLvmGKaMgbU
+Billie Eilish | bad guy | 2019 | spotify:2Fxmhks0bxGSBdJ92vM42m
+Lil Nas X | Old Town Road | 2019 | spotify:0F7FA14euOIX8KcbEturGH, ok-año
+Tones and I | Dance Monkey | 2019 | spotify:2XU0oxnq2qxCpomAAuJY8K
+Wos | Canguro | 2019 | spotify:4wyNKAZe82BNlp2lHiR1FX
+The Weeknd | Blinding Lights | 2019 | spotify:0VjIjW4GlUZAMYd2vXMi3b
+Harry Styles | Watermelon Sugar | 2019
+Dua Lipa | Levitating | 2020 | spotify:39LLxExYz6ewLAcYrzQQyP
+Bad Bunny | Dákiti | 2020
+Glass Animals | Heat Waves | 2020 | spotify:3USxtqRwSYz57Ewm6wWRMp
+Olivia Rodrigo | drivers license | 2021 | spotify:7lPN2DXiMsVn7XUKtOW1CS
+Ed Sheeran | Bad Habits | 2021
+Harry Styles | As It Was | 2022 | spotify:4Dvkj6JhhA12EX05fT7y2e
+Bizarrap | Quevedo: Bzrp Music Sessions, Vol. 52 | 2022 | spotify:2tTmW7RDtMQtBk7m2rYeSw
+Rosalía | DESPECHÁ | 2022 | spotify:5ildQOEKmJuWGl2vRkFdYc
+Bad Bunny | Tití Me Preguntó | 2022 | spotify:1IHWl5LamUGEuP4ozKQSXZ
+María Becerra | Corazón vacío | 2023 | ok-año
+SZA | Kill Bill | 2022
+Miley Cyrus | Flowers | 2023 | spotify:7DSAEUvxU8FajXtRloy8M0
+Bizarrap | Shakira: Bzrp Music Sessions, Vol. 53 | 2023
+Peso Pluma | Ella baila sola | 2023 | ok-versión
+Emilia | La_Original.mp3 | 2023
+Sabrina Carpenter | Espresso | 2024 | spotify:2qSkIjg1o9h3YT9RAgYN75
+Billie Eilish | BIRDS OF A FEATHER | 2024
+Chappell Roan | Good Luck, Babe! | 2024 | spotify:0WbMK4wrZ1wFSty9F7FCgu
+Lady Gaga | Die With A Smile | 2024
+Benson Boone | Beautiful Things | 2024 | spotify:6tNQ70jh4OwmPGpYy6R2o9
+ROSÉ | APT. | 2024
+Bad Bunny | DtMF | 2025
+Lady Gaga | Abracadabra | 2025
+Alex Warren | Ordinary | 2025 | ok-año

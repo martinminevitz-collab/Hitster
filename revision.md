@@ -1,8 +1,8 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-02 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-06 por `node tools/biblioteca.mjs`.
 
-**1913 temas** en 17 mazo(s) · **1741 listos para jugar** · 33 para revisar · 0 sin procesar · 104 fuera del mazo · 35 en reserva.
+**2093 temas** en 20 mazo(s) · **1913 listos para jugar** · 35 para revisar · 0 sin procesar · 110 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -90,7 +90,7 @@ No hay dato para verificar: queda el año del juego.
 | Koji Kondo | Super Mario Bros. Theme | 1985 | Super Mario Bros. Theme (2026-03-13) |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | — |
 
-## Solo hay remaster (aviso) (75)
+## Solo hay remaster (aviso) (76)
 
 No hay versión sin remasterizar: se usa el remaster del disco original. No hace falta hacer nada.
 
@@ -100,6 +100,7 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | The Cardigans | Lovefool | Lovefool | First Band On The Moon (Remastered) (1996-01-01) |
 | Robin Williams | Friend Like Me | Friend Like Me - Remastered 2022 | Walt Disney Records The Legacy Collection: Aladdin (2022-09-16) |
 | Robin Williams | Prince Ali | Prince Ali - Remastered 2022 | Walt Disney Records The Legacy Collection: Aladdin (2022-09-16) |
+| Modjo | Lady (Hear Me Tonight) | Lady (Hear Me Tonight) | Modjo (Remastered) (2001) |
 | Sister Sledge | We Are Family | We Are Family - 1995 Remaster | We Are Family (1995 Remaster) (1979) |
 | Kaoma | Lambada | Lambada - Remastered 2022 | Lambada (Remastered 2022) (2022-09-01) |
 | Pet Shop Boys | Go West | Go West - 2018 Remaster; Hidden Track | Very (2018 Remaster) (1993-09-27) |
@@ -214,7 +215,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (104)
+## Fuera del mazo (110)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -263,6 +264,13 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Ricky Maravilla | Qué tendrá el petiso | 1990 | no musicbrainz |
 | Proyecto Uno | El tiburón | 1993 | disco posterior |
 | Tom Jones | Sex Bomb | 1999 | version dudosa: vivo/versión, anio distinto |
+| Julio Sosa | Cambalache | 1959 | disco posterior, anio distinto |
+| Jorge Cafrune | Zamba de mi esperanza | 1965 | disco posterior, anio distinto |
+| Atahualpa Yupanqui | Los ejes de mi carreta | 1960 | anio distinto |
+| Mercedes Sosa | Como la cigarra | 1985 | disco posterior, anio distinto |
+| Soledad | Tren del cielo | 1997 | disco posterior, anio distinto |
+| Los Nocheros | Amor salvaje | 1999 | version dudosa: otro artista primero, artistas de más, vivo/versión, compilado, no musicbrainz |
+| Chaqueño Palavecino | Amor de mis amores | 2000 | no spotify, no musicbrainz |
 | Herbert Grönemeyer | Zeit, dass sich was dreht | 2006 | version dudosa: artistas de más, título con agregado |
 | Gloria Gaynor | I Am What I Am | 1983 | disco posterior, anio distinto |
 | Grandmaster Flash & The Furious Five | The Message | 1982 | anio distinto |
@@ -275,7 +283,6 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Hanson | MMMBop | 1997 | disco posterior, anio distinto |
 | Trio | Da Da Da | 1982 | no spotify, anio distinto |
 | MARRS | Pump Up the Volume | 1987 | no spotify |
-| Beyoncé | Crazy in Love | 2003 | disco posterior, anio distinto |
 | Chic | Le Freak | 1978 | disco posterior, anio distinto |
 | Olivia Newton-John | Physical | 1981 | disco posterior |
 | Spandau Ballet | True | 1983 | disco posterior |
@@ -283,7 +290,6 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Clean Bandit | Rather Be | 2014 | version dudosa: título con agregado |
 | Santana | Smooth | 1999 | disco posterior |
 | Zoé | Labios rotos | 2006 | version dudosa: vivo/versión, anio distinto |
-| Enrique Iglesias | Bailando | 2014 | version dudosa: vivo/versión |
 | Hombres G | Venecia | 1985 | version dudosa: compilado, anio distinto |
 | Maldita Vecindad y los Hijos del Quinto Patio | Pachuco | 1991 | no spotify |
 | The Beatles | Hey Jude | 1968 | version dudosa: compilado |
@@ -324,7 +330,10 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Cheap Trick | In the Street | 1998 | no spotify, no musicbrainz |
 | The Scrantones | The Office Theme | 2005 | no spotify, no musicbrainz |
 | Run-DMC | Walk This Way | 1986 | no spotify, anio distinto |
+| Nobuo Uematsu | To Zanarkand | 2001 | disco posterior, anio distinto |
 
 - Error con Patrick Swayze – She's Like the Wind: error en MusicBrainz: MusicBrainz 400
 - Error con Chuck Lorre – Teenage Mutant Ninja Turtles: error en MusicBrainz: MusicBrainz 400
+- Error con Los Carabajal – Entre a mi pago sin golpear: error en MusicBrainz: MusicBrainz 400
 - Error con Zombie Nation – Kernkraft 400: error en MusicBrainz: MusicBrainz 400
+- Error con Yoko Shimomura – Dearly Beloved: error en MusicBrainz: fetch failed

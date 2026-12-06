@@ -111,9 +111,40 @@ const Ranking = (() => {
   const foto = n => leer(FOTOS, {})[clave(n)] || null;
   function ponerFoto(n, dataUrl) { const f = leer(FOTOS, {}); if (dataUrl) f[clave(n)] = dataUrl; else delete f[clave(n)]; escribir(FOTOS, f); avisar(); }
 
+  /* Récords curiosos: lo mejor que alguien hizo alguna vez (con los mismos filtros que la tabla).
+     Si hay empate, se queda el que lo logró primero. */
+  function records(mazo, filtro, frases) {
+    const ps = Object.values(datos().partidas)
+      .filter(p => (!mazo || p.mazo === mazo) && (!filtro || filtro(p.mazo || "")))
+      .sort((a, b) => String(a.fecha).localeCompare(String(b.fecha)));
+    const mejor = {}, poner = (id, j, valor) => { if (valor > 0 && (!mejor[id] || valor > mejor[id].valor)) mejor[id] = { nombre: j.nombre, valor }; };
+    const racha = new Map(), jugadas = new Map();
+    for (const p of ps) for (const j of p.jugadores || []) {
+      if (porDefecto(j.nombre)) continue;
+      const k = clave(j.nombre);
+      poner("cartas", j, j.acertadas || 0);
+      poner("robos", j, j.robos || 0);
+      poner("temas", j, j.temas || 0);
+      poner("hitsters", j, j.hitsters || 0);
+      const r = j.gano ? (racha.get(k) || 0) + 1 : 0; racha.set(k, r); poner("racha", j, r);
+      jugadas.set(k, { nombre: j.nombre, n: (jugadas.get(k) || { n: 0 }).n + 1 });
+    }
+    for (const j of jugadas.values()) poner("jugadas", { nombre: j.nombre }, j.n);
+    const s = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
+    const R = [
+      ["racha", "Racha ganadora", v => s(v, "partida ganada seguida", "partidas ganadas seguidas")],
+      ["cartas", "Mejor partida", v => s(v, "carta acertada", "cartas acertadas")],
+      ["temas", frases ? "Completa frases" : "Sabelotodo", v => frases ? s(v, "frase completada", "frases completadas") + " en una partida" : s(v, "tema y artista", "temas y artistas") + " en una partida"],
+      ["robos", "Ladrón de cartas", v => s(v, "carta robada", "cartas robadas") + " con Hitster en una partida"],
+      ["hitsters", "Gritón", v => s(v, "Hitster cantado", "Hitsters cantados") + " en una partida"],
+      ["jugadas", "No se pierde una", v => s(v, "partida jugada", "partidas jugadas")],
+    ];
+    return R.filter(([id]) => mejor[id]).map(([id, titulo, txt]) => ({ id, titulo, nombre: mejor[id].nombre, texto: txt(mejor[id].valor) }));
+  }
+
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => p.mazo))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, mazosJugados, partidas, clave, foto, ponerFoto,
+  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto,
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

@@ -1,0 +1,25 @@
+# nombre: Electrónica y dance
+# oculto: si
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Inner City | Good Life | 1988
+Black Box | Ride on Time | 1989 | ok-versión
+Faithless | Insomnia | 1995 | ok-versión
+Robert Miles | Children | 1995
+The Prodigy | Firestarter | 1996 | ok-año, ok-versión
+Daft Punk | Around the World | 1997 | ok-año
+Fatboy Slim | Praise You | 1998
+ATB | 9 PM (Till I Come) | 1998
+The Chemical Brothers | Hey Boy Hey Girl | 1999
+Modjo | Lady (Hear Me Tonight) | 2000
+Daft Punk | Harder, Better, Faster, Stronger | 2001 | ok-año
+Benny Benassi | Satisfaction | 2002 | ok-versión
+Tiësto | Adagio for Strings | 2004
+David Guetta | Love Is Gone | 2007
+Paul Kalkbrenner | Sky and Sand | 2008 | ok-año, ok-versión
+deadmau5 | Ghosts 'n' Stuff | 2008
+Calvin Harris | Feel So Close | 2011 | spotify:6Wtc1K3dvTIEsWU3rSIZXn
+Skrillex | Bangarang | 2011 | ok-versión
+Zedd | Clarity | 2012
+Disclosure | Latch | 2012
+Martin Garrix | Animals | 2013
+Kygo | Firestone | 2014 | ok-versión

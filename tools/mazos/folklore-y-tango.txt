@@ -1,0 +1,22 @@
+# nombre: Folklore y tango
+# oculto: si
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Carlos Gardel | El día que me quieras | 1935
+Tita Merello | Se dice de mí | 1954 | ok-versión
+Julio Sosa | Cambalache | 1959 | fuera
+Astor Piazzolla | Adiós Nonino | 1974 | ok-año
+Jorge Cafrune | Zamba de mi esperanza | 1965 | fuera
+Amelita Baltar | Balada para un loco | 1969 | spotify:3TyN2AYpHcRrzAaUwWOVMx, ok-año
+Atahualpa Yupanqui | Los ejes de mi carreta | 1960 | fuera
+Horacio Guarany | Si se calla el cantor | 1970 | ok-año
+Los Carabajal | Entre a mi pago sin golpear | 1985 | ok-año
+Los Kjarkas | Llorando se fue | 1981
+Astor Piazzolla | Oblivion | 1984 | ok-año, ok-versión
+Mercedes Sosa | Como la cigarra | 1985 | fuera
+Soledad | Tren del cielo | 1997 | fuera
+Los Nocheros | Amor salvaje | 1999 | fuera
+Chaqueño Palavecino | Amor de mis amores | 2000 | fuera
+Gotan Project | Diferente | 2006
+Raly Barrionuevo | Zamba de usted | 2009 | ok-año
+Luciano Pereyra | Como tú | 2017 | ok-año, ok-versión
+Abel Pintos | Aquí te espero | 2013 | ok-año
