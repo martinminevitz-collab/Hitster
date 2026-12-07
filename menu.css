@@ -4,7 +4,7 @@
   --m-bg:#121212; --m-s1:#181818; --m-s2:#242424; --m-s3:#2E2E2E; --m-tx:#FFFFFF; --m-mu:#B3B3B3; --m-mu2:#7A7A7A;
   --m-g:#1ED760; --m-gi:#04140A; --m-f:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --m-ease:cubic-bezier(.22,1,.36,1);
 }
-.m-fondo{position:fixed;inset:0;z-index:50;background:radial-gradient(ellipse 70% 60% at 8% 0%,#1C8A4E 0%,transparent 60%),radial-gradient(ellipse 80% 70% at 100% 30%,#0D4A2C 0%,transparent 65%),linear-gradient(180deg,#0B3B24,#050806 85%)}
+.m-fondo{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 92% 4%,#1ED760 0 22vmax,transparent calc(22vmax + 1px)),radial-gradient(circle at 4% 96%,#2F7BFF 0 18vmax,transparent calc(18vmax + 1px)),radial-gradient(circle at 70% 112%,#B04DFF 0 12vmax,transparent calc(12vmax + 1px)),#080808}
 .m-stage{position:fixed;left:50%;top:50%;z-index:51;width:min(1180px,calc(100vw - 32px));height:min(820px,calc(100dvh - 32px));transform:translate(-50%,-50%);
   background:var(--m-bg);color:var(--m-tx);font-family:var(--m-f);font-size:15px;line-height:1.4;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.06);display:flex;flex-direction:column}
 @media (max-width:640px){.m-stage{width:100vw;height:100dvh;border-radius:0}}
@@ -250,7 +250,7 @@
 .m-oscuro :focus-visible{outline:2px solid var(--m-g);outline-offset:2px}
 
 /* ---------- mesa de juego: mismo estilo oscuro (va con "body" adelante para ganarle al estilo viejo de index.html) ---------- */
-html body{background:radial-gradient(ellipse 70% 55% at 50% 50%,#13301f 0%,transparent 70%),radial-gradient(ellipse 80% 60% at 8% 0%,rgba(28,138,78,.35),transparent 60%),linear-gradient(180deg,#0d1a12,#060807);background-color:#060807;background-attachment:fixed}
+html body{background:radial-gradient(circle at 96% 0%,rgba(30,215,96,.20) 0 26vmax,transparent calc(26vmax + 1px)),radial-gradient(circle at 0% 100%,rgba(47,123,255,.18) 0 22vmax,transparent calc(22vmax + 1px)),radial-gradient(ellipse 70% 55% at 50% 50%,#11251a 0%,transparent 70%),linear-gradient(180deg,#0b120e,#060807);background-color:#060807;background-attachment:fixed}
 body #fuegos{z-index:60}
 /* lo de texto en el centro y en la ventanita del Hitster pasa a blanco; las cartas siguen de papel */
 body .stage,body .sheet{--ink:#FFFFFF;--ink-soft:#B3B3B3;--line:#3a3a3a;--good:#1ED760;font-family:var(--m-f)}
@@ -297,3 +297,46 @@ body .sheet .who .btn{border-color:var(--pc)}
 .m-rec small{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--m-g)}
 .m-rec b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .m-rec em{font-style:normal;font-size:12.5px;line-height:1.25;color:var(--m-mu)}
+/* etiquetas de jugador como "pestañas": rótulo chico, nombre en mayúsculas y barrita de progreso hacia la victoria */
+body .tag{border-radius:12px;padding:4px 12px 6px 5px;gap:8px;overflow:hidden}
+body .tag .dot{width:26px;height:26px;border-radius:50%;background:var(--pc) center/cover no-repeat;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;flex:none;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+body .tag .tg{display:grid;line-height:1.12;min-width:0}
+body .tag .tg small{font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--m-mu);font-weight:700;white-space:nowrap}
+body .tag .tg small .mono{letter-spacing:0;font-size:9.5px}
+body .tag .tg b{font-size:13px;text-transform:uppercase;letter-spacing:.03em;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body .rail.on .tag .tg small{color:var(--m-g)}
+body .tag .tprog{position:absolute;left:0;bottom:0;height:3px;background:var(--pc);border-radius:0 3px 3px 0;transition:width .6s var(--m-ease)}
+body .tag .eq{height:14px}
+body .tag .eq i{background:var(--m-g)}
+/* cuadro del centro como barra de reproductor: rótulo verde con ecualizador, botones redondos, barra fina con perilla y franja en degradé abajo */
+body .stage .note{position:relative;padding:12px 18px 16px}
+body .stage .note::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:0 0 16px 16px;background:linear-gradient(90deg,#1ED760,#2FD3E0,#5B6CFF,#B04DFF,#FF5DA2);opacity:.9}
+body .stage .playing{color:var(--m-g);font-weight:800;letter-spacing:.16em;font-size:10.5px}
+body .stage .note h2{font-size:clamp(20px,2.6vw,28px);font-weight:800;line-height:1.1}
+body .player{gap:10px}
+body .player .btn.small{width:40px;height:40px;min-height:0;padding:0!important;border-radius:50%;font-size:11px;flex:none}
+body .pbar{height:4px;background:#3a3a3a;overflow:visible;position:relative}
+body .pbar i{background:var(--m-g);position:relative}
+body .pbar i::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;border-radius:50%;background:#fff;transform:translateY(-50%);box-shadow:0 1px 4px rgba(0,0,0,.5)}
+body .ptime{color:var(--m-mu)}
+/* pantalla final tipo fiesta */
+.m-oscuro .fiesta .fhero{padding:14px 4px 6px;display:grid;gap:12px}
+.m-oscuro .flbl{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--m-mu)}
+.m-oscuro .fvivo{color:#FF4D5E}
+.m-oscuro h1.fgrad{font-size:clamp(44px,8.5vw,92px);font-weight:900;letter-spacing:-.035em;line-height:1;padding-bottom:.08em;background:linear-gradient(90deg,#2FD3E0,#5B6CFF 55%,#B04DFF);-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
+.m-oscuro .frow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.m-oscuro .caras{display:flex}
+.m-oscuro .fcara{width:46px;height:46px;border-radius:50%;background:var(--pc) center/cover no-repeat;display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff;border:3px solid var(--m-bg);margin-left:-14px;flex:none;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.m-oscuro .caras .fcara:first-child{margin-left:0}
+.m-oscuro .frow .btn.start{margin-left:auto}
+@media (max-width:520px){.m-oscuro .frow .btn.start{margin-left:0}}
+.m-oscuro .flist{display:grid}
+.m-oscuro .frr{position:relative;display:grid;grid-template-columns:22px 38px 1fr auto auto;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.07);text-align:left}
+.m-oscuro .frr .fcara{width:38px;height:38px;margin:0;border:0;font-size:14px}
+.m-oscuro .frr .fn{color:var(--m-mu)}
+.m-oscuro .frr b{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m-oscuro .frr .soft{font-size:13px}
+.m-oscuro .frr.top b,.m-oscuro .frr.top .fc{color:var(--m-g)}
+.m-oscuro .fbar{position:absolute;left:0;bottom:-1px;height:2px;background:var(--pc);border-radius:2px}
+.m-oscuro .fiesta .wline{justify-content:flex-start}
+.m-oscuro .frr .fc{font-family:var(--m-f);font-weight:800;font-size:14px}
