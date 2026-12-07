@@ -664,23 +664,24 @@ function currentLine(fit){
 }
 
 /* Cuánto mide cada carta en una línea. Si a tamaño normal quedarían de menos de 50 px, pasan a angostas. */
+const TAGV=92,tagH=seat=>seat.T<110?38:52; // lugar que ocupa la etiqueta del jugador en una línea vertical y en una horizontal (en las líneas bajitas, como en el celu, va la etiqueta chica: sin el rótulo de arriba)
 function fitLine(n,on,seat){
   if(seat.vert){ // línea vertical: cartas una abajo de la otra
     const placed=on&&state.placement!==null,big=Math.min(seat.T-20,60),slotsN=on?n+1:0,k=n+(placed?1:0);
-    const wn=Math.min(seat.T-24,(seat.L-70-slotsN*22-k*5)/Math.max(1,k)/1.36);
+    const wn=Math.min(seat.T-24,(seat.L-TAGV-slotsN*22-k*5)/Math.max(1,k)/1.36);
     if(wn>=50)return{slim:false,cw:Math.round(wn)}; // entran como cartas normales, con artista y tema
     // si no entran, apaisadas con el año grande
-    const avail=seat.L-70-(placed?Math.round(big*1.36)+3:0); // la etiqueta del jugador ocupa dos renglones en una línea angosta
+    const avail=seat.L-TAGV-(placed?Math.round(big*1.36)+3:0); // la etiqueta del jugador ocupa dos renglones en una línea angosta
     const h=Math.round(clamp((avail-slotsN*17-n*3)/Math.max(1,n),16,40));
     return{bar:true,slim:true,cw:big,big,w:Math.round(seat.T-16),h,fs:Math.round(Math.min(h*.62,18))};
   }
-  const T=seat.T,maxW=(T-38)/1.36,slotsN=on?n+1:0,avail=seat.L-24;
+  const T=seat.T,TAGH=tagH(seat),maxW=(T-TAGH)/1.36,slotsN=on?n+1:0,avail=seat.L-24;
   const k=Math.max(1,n+(on&&state.placement!==null?1:0));
   const cw=Math.min(maxW,(avail-slotsN*25-k*5)/k);
   if(cw>=50||cw>=maxW)return{slim:false,cw:Math.max(32,cw)};
   const big=Math.min(maxW,60),rest=avail-(on&&state.placement!==null?big+6:0);
   const w=Math.max(22,Math.min(maxW,(rest-slotsN*17-n*3)/Math.max(1,n))); // en modo angosto cada "+" ocupa 14 px más 3 de separación
-  const h=Math.round(T-38);
+  const h=Math.round(T-TAGH);
   return{slim:true,cw:big,big,w:Math.round(w),h,fs:Math.round(Math.min(w*.72,(h-10)/2.5,20))};
 }
 /* carita del jugador: su foto si tiene (guardada en este dispositivo), si no la inicial sobre su color */
@@ -693,7 +694,7 @@ function railHTML(p,seat){
   const inner=on?currentLine(fit):p.timeline.map(id=>id===stolen
     ?lineCard(id,fit,'data-anchor="stolen"',"tilt",`--r:${jitter(id)};${ui.stealDone?"":"visibility:hidden"}`)
     :lineCard(id,fit,"","tilt",`--r:${jitter(id)}`)).join("");
-  return `<div class="rail ${on?"on":""} ${seat.vert?"vert":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px">
+  return `<div class="rail ${on?"on":""} ${seat.vert?"vert":seat.T<110?"mini":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px">
     <div class="row ${fit.slim?"tight":""}">${inner}</div>
     <div class="tag">${caraHTML(p)}<span class="tg"><small>${on?"Juega ahora":state.equipos?"Equipo":"Jugador"} · <span class="mono">${p.timeline.length}/${state.target}</span></small><b>${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${tokensHTML(p.tokens)}<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>
   </div>`;
