@@ -39,6 +39,10 @@
       "nombre": "Hip hop, rap y trap"
     },
     {
+      "id": "hits-del-verano",
+      "nombre": "Hits del verano"
+    },
+    {
       "id": "lentos-y-baladas",
       "nombre": "Lentos y baladas"
     },
@@ -32541,6 +32545,3161 @@
         "anio_mb": 2023
       },
       "youtube": null
+    },
+    {
+      "id": "hits-del-verano-001",
+      "mazo": "hits-del-verano",
+      "artista": "Kaoma",
+      "titulo": "Lambada",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "4qjP4I4vrWls9crwHrWd4x",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4qjP4I4vrWls9crwHrWd4x",
+      "duracion_ms": 205794,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4qjP4I4vrWls9crwHrWd4x",
+          "nombre": "Lambada - Remastered 2022",
+          "artistas": "Kaoma",
+          "disco": "Lambada (Remastered 2022)",
+          "tipo": "single",
+          "fecha": "2022-09-01",
+          "isrc": "GBBXS2202870"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "8ece45fe-d853-4334-a9a9-c2e909a7700b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "hits-del-verano-002",
+      "mazo": "hits-del-verano",
+      "artista": "Banda Blanca",
+      "titulo": "Sopa de caracol",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6snQUV9V5XHaLL1S0KoxlJ",
+      "duracion_ms": 289018,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6snQUV9V5XHaLL1S0KoxlJ",
+          "nombre": "Sopa de Caracol",
+          "artistas": "Banda Blanca",
+          "disco": "Lo Mas Caliente de...",
+          "tipo": "album",
+          "fecha": "1995-10-07",
+          "isrc": "USJ3V2045681"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "534f96ba-b0c6-4c0f-96ae-0b122d855013",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "hits-del-verano-003",
+      "mazo": "hits-del-verano",
+      "artista": "Proyecto Uno",
+      "titulo": "El Tiburón",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1rJfSlWIcQENzTPq7tcCvB",
+      "duracion_ms": 260472,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "1rJfSlWIcQENzTPq7tcCvB",
+          "nombre": "El Tiburon",
+          "artistas": "Proyecto Uno",
+          "disco": "Aniversario",
+          "tipo": "album",
+          "fecha": "2022-07-29",
+          "isrc": "TCAGE2237414"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "fe3d52e2-705f-42ae-84ad-3662a80bf670",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "hits-del-verano-004",
+      "mazo": "hits-del-verano",
+      "artista": "Whigfield",
+      "titulo": "Saturday Night",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "5vu0SrOmfXVZfRCBl8sABH",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5vu0SrOmfXVZfRCBl8sABH",
+      "duracion_ms": 240133,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "5vu0SrOmfXVZfRCBl8sABH",
+          "nombre": "Saturday Night",
+          "artistas": "Whigfield",
+          "disco": "All In One",
+          "tipo": "album",
+          "fecha": "2007-10-09",
+          "isrc": "IT0210711201"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "255e1d0d-ce78-4717-89ed-f559c3a0304d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "hits-del-verano-005",
+      "mazo": "hits-del-verano",
+      "artista": "Los del Río",
+      "titulo": "Macarena (Bayside Boys Remix)",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "07DcH2UllHvVRKjD2HEJuC",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "07DcH2UllHvVRKjD2HEJuC",
+      "duracion_ms": 224626,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "07DcH2UllHvVRKjD2HEJuC",
+          "nombre": "Macarena - Bayside Boys Remix",
+          "artistas": "Los Del Rio",
+          "disco": "Macarena (EP)",
+          "tipo": "single",
+          "fecha": "1995",
+          "isrc": "ES5109500537"
+        },
+        "musicbrainz": {
+          "fecha": "1995",
+          "grabacion": "529097b0-2b30-458b-b369-219e1d59fcbb",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "hits-del-verano-006",
+      "mazo": "hits-del-verano",
+      "artista": "Paradisio",
+      "titulo": "Bailando",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6PwbVXIomkvk4YcafiOc6i",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6PwbVXIomkvk4YcafiOc6i",
+      "duracion_ms": 229333,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6PwbVXIomkvk4YcafiOc6i",
+          "nombre": "Bailando",
+          "artistas": "Paradisio",
+          "disco": "Tarpeia",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "BEP789688132"
+        },
+        "musicbrainz": {
+          "fecha": "1995",
+          "grabacion": "e228c0e7-59ee-4b4f-b3ed-2ccd67c5a09d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "hits-del-verano-007",
+      "mazo": "hits-del-verano",
+      "artista": "Carrapicho",
+      "titulo": "Tic Tic Tac",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5EBcsCVr6FTBZNWbZnZwjK",
+      "duracion_ms": 299014,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5EBcsCVr6FTBZNWbZnZwjK",
+          "nombre": "Tic Tic Tac",
+          "artistas": "Carrapicho",
+          "disco": "Tic Tic Tac",
+          "tipo": "single",
+          "fecha": "1996-10-01",
+          "isrc": "US3DF2548422"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "108a6978-c7a7-4351-b373-1a0919415a63",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "hits-del-verano-008",
+      "mazo": "hits-del-verano",
+      "artista": "Chocolate",
+      "titulo": "Mayonesa",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "54bstVYK3m9LlQbGAwvCBI",
+      "duracion_ms": 235466,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "54bstVYK3m9LlQbGAwvCBI",
+          "nombre": "Mayonesa",
+          "artistas": "Chocolate",
+          "disco": "Cumbias Inolvidables 2022",
+          "tipo": "album",
+          "fecha": "2017",
+          "isrc": "UYM120802625"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "1b3c0ab4-fb87-4b7b-8185-77ceb58ce746",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "hits-del-verano-009",
+      "mazo": "hits-del-verano",
+      "artista": "Mr. President",
+      "titulo": "Coco Jamboo",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1vXB0If9PfpM5mcTShrQQU",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1vXB0If9PfpM5mcTShrQQU",
+      "duracion_ms": 217946,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1vXB0If9PfpM5mcTShrQQU",
+          "nombre": "Coco Jamboo",
+          "artistas": "Mr. President",
+          "disco": "We See The Same Sun",
+          "tipo": "album",
+          "fecha": "1996-05-17",
+          "isrc": "DEBS80500020"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "189144a2-3bf7-4199-bf7a-19aaabc26600",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "hits-del-verano-010",
+      "mazo": "hits-del-verano",
+      "artista": "Celia Cruz",
+      "titulo": "La vida es un carnaval",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "7rWOuBzhjHdiR7RPz9YH7L",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7rWOuBzhjHdiR7RPz9YH7L",
+      "duracion_ms": 275000,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7rWOuBzhjHdiR7RPz9YH7L",
+          "nombre": "La Vida Es Un Carnaval",
+          "artistas": "Celia Cruz",
+          "disco": "Mi Vida Es Cantar",
+          "tipo": "album",
+          "fecha": "1998-01-01",
+          "isrc": "USUL10110340"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09-22",
+          "grabacion": "124631db-8241-4cee-ba43-4901190ee6b6",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "hits-del-verano-011",
+      "mazo": "hits-del-verano",
+      "artista": "Ricky Martin",
+      "titulo": "Livin' la Vida Loca",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "0Ph6L4l8dYUuXFmb71Ajnd",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0Ph6L4l8dYUuXFmb71Ajnd",
+      "duracion_ms": 243160,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0Ph6L4l8dYUuXFmb71Ajnd",
+          "nombre": "Livin' la Vida Loca",
+          "artistas": "Ricky Martin",
+          "disco": "Ricky Martin",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "NLB639920005"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "871d601d-136c-463f-a3dd-4e1a035c94ad",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "hits-del-verano-012",
+      "mazo": "hits-del-verano",
+      "artista": "Lou Bega",
+      "titulo": "Mambo No. 5 (a Little Bit of...)",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3l8WwsQTLPysuRph7WIRYq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3l8WwsQTLPysuRph7WIRYq",
+      "duracion_ms": 220293,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3l8WwsQTLPysuRph7WIRYq",
+          "nombre": "Mambo No. 5 (A Little Bit Of...)",
+          "artistas": "Lou Bega",
+          "disco": "Mambo No. 5 (A Little Bit Of...)",
+          "tipo": "single",
+          "fecha": "1999-04-19",
+          "isrc": "DEH259900010"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "c79e2c9a-437b-47c6-bebd-a150a68ecc34",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "hits-del-verano-013",
+      "mazo": "hits-del-verano",
+      "artista": "Ricky Martin",
+      "titulo": "La copa de la vida",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "5PrGG8gAKXl4bi1odVla7l",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5PrGG8gAKXl4bi1odVla7l",
+      "duracion_ms": 267658,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5PrGG8gAKXl4bi1odVla7l",
+          "nombre": "La Copa de la Vida (La Canción Oficial de la Copa Mundial, Francia '98) - Spanish Version",
+          "artistas": "Ricky Martin",
+          "disco": "Vuelve",
+          "tipo": "album",
+          "fecha": "1998-02-10",
+          "isrc": "NLB639810015"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "9ffdba43-5a42-4e09-84c8-2fa489f71468",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "hits-del-verano-014",
+      "mazo": "hits-del-verano",
+      "artista": "King Africa",
+      "titulo": "La bomba",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "27PX39s143e1NVFNB7UhJb",
+      "duracion_ms": 199106,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "27PX39s143e1NVFNB7UhJb",
+          "nombre": "La Bomba",
+          "artistas": "King Africa",
+          "disco": "La Bomba",
+          "tipo": "single",
+          "fecha": "2000-03-27",
+          "isrc": "FR2X41558844"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "df469073-46b8-4114-ad7e-7e0355abe9e8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "hits-del-verano-015",
+      "mazo": "hits-del-verano",
+      "artista": "Manu Chao",
+      "titulo": "Me gustas tú",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "6b37xrsNCWYIUphFBazqD6",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6b37xrsNCWYIUphFBazqD6",
+      "duracion_ms": 239986,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6b37xrsNCWYIUphFBazqD6",
+          "nombre": "Me Gustas Tu",
+          "artistas": "Manu Chao",
+          "disco": "Próxima Estación: Esperanza",
+          "tipo": "album",
+          "fecha": "2001-06-01",
+          "isrc": "FR84R0000004"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "415de345-ea70-4d7d-bbfb-0d29305aa563",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "hits-del-verano-016",
+      "mazo": "hits-del-verano",
+      "artista": "Las Ketchup",
+      "titulo": "Aserejé",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "1LWcT4pjjNjOVNw50VlkbK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1LWcT4pjjNjOVNw50VlkbK",
+      "duracion_ms": 214355,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "1LWcT4pjjNjOVNw50VlkbK",
+          "nombre": "Asereje",
+          "artistas": "Las Ketchup, Manuel Ruez Quoco",
+          "disco": "Bomba latina - Balli di gruppo merenghe e salsa, Vol.1",
+          "tipo": "compilation",
+          "fecha": "2025-04-10",
+          "isrc": "USA2P2517477"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "a57a2a26-cd29-4ed9-bd98-58f143deb914",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "hits-del-verano-017",
+      "mazo": "hits-del-verano",
+      "artista": "Shakira",
+      "titulo": "Suerte",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "1YIoEGlYIrlir1FOdWmSe8",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1YIoEGlYIrlir1FOdWmSe8",
+      "duracion_ms": 194733,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1YIoEGlYIrlir1FOdWmSe8",
+          "nombre": "Suerte (Whenever, Wherever)",
+          "artistas": "Shakira",
+          "disco": "Servicio De Lavandería",
+          "tipo": "album",
+          "fecha": "2001",
+          "isrc": "NLB630100326"
+        },
+        "musicbrainz": {
+          "fecha": "2001-11-13",
+          "grabacion": "eb75aa97-b7bd-47c5-a7c3-85e28da40f23",
+          "via": "isrc"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "hits-del-verano-018",
+      "mazo": "hits-del-verano",
+      "artista": "O-Zone",
+      "titulo": "Dragostea din tei",
+      "anio": 2003,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "52Zr0sinhWTCRrQhRRY4EP",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "52Zr0sinhWTCRrQhRRY4EP",
+      "duracion_ms": 215386,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "52Zr0sinhWTCRrQhRRY4EP",
+          "nombre": "Dragostea din tei",
+          "artistas": "O-Zone",
+          "disco": "DiscO-Zone",
+          "tipo": "album",
+          "fecha": "2004-02-23",
+          "isrc": "ROMSA0600487"
+        },
+        "musicbrainz": {
+          "fecha": "2003-08-13",
+          "grabacion": "3db50625-51cf-4eea-b4de-df99193537ed",
+          "via": "isrc"
+        },
+        "anio_mb": 2003
+      }
+    },
+    {
+      "id": "hits-del-verano-019",
+      "mazo": "hits-del-verano",
+      "artista": "Daddy Yankee",
+      "titulo": "Gasolina",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "69cXDbXgsneAJcKgbJx9jI",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "69cXDbXgsneAJcKgbJx9jI",
+      "duracion_ms": 192600,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "69cXDbXgsneAJcKgbJx9jI",
+          "nombre": "Gasolina",
+          "artistas": "Daddy Yankee",
+          "disco": "Gasolina",
+          "tipo": "single",
+          "fecha": "2004-07-13",
+          "isrc": "QM6N21759342"
+        },
+        "musicbrainz": {
+          "fecha": "2004-06-13",
+          "grabacion": "f4992365-73ee-40fe-9502-5eb6e7b9d67c",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "hits-del-verano-020",
+      "mazo": "hits-del-verano",
+      "artista": "Daddy Yankee",
+      "titulo": "Lo que pasó, pasó",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "0OVRKlCVPlnJtvOGPhWNRr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0OVRKlCVPlnJtvOGPhWNRr",
+      "duracion_ms": 209580,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "0OVRKlCVPlnJtvOGPhWNRr",
+          "nombre": "Lo Que Paso Paso",
+          "artistas": "Made famous by Daddy Yankee",
+          "disco": "Best Reggaeton Ranking",
+          "tipo": "album",
+          "fecha": "2010-10-25",
+          "isrc": "ARG991009395"
+        },
+        "musicbrainz": {
+          "fecha": "2004-06-13",
+          "grabacion": "d45edf79-1bc6-4860-89f4-2b1d8320e06b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "hits-del-verano-021",
+      "mazo": "hits-del-verano",
+      "artista": "Wisin & Yandel",
+      "titulo": "Rakata",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1kQqiC1rS1FiuVpeBKN0QN",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1kQqiC1rS1FiuVpeBKN0QN",
+      "duracion_ms": 172680,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1kQqiC1rS1FiuVpeBKN0QN",
+          "nombre": "Rakata",
+          "artistas": "Wisin & Yandel",
+          "disco": "Pa'l Mundo",
+          "tipo": "album",
+          "fecha": "2005-01-01",
+          "isrc": "US3B90500021"
+        },
+        "musicbrainz": {
+          "fecha": "2005-01-27",
+          "grabacion": "64baf7ff-8f38-47f1-b1b9-b29db15bfd5a",
+          "via": "isrc"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "hits-del-verano-022",
+      "mazo": "hits-del-verano",
+      "artista": "Shakira",
+      "titulo": "Hips Don't Lie",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3d0WouFnFmr0K3kjeza3fF",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3d0WouFnFmr0K3kjeza3fF",
+      "duracion_ms": 220360,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3d0WouFnFmr0K3kjeza3fF",
+          "nombre": "Hips Don't Lie (feat. Wyclef Jean)",
+          "artistas": "Shakira, Wyclef Jean",
+          "disco": "Oral Fixation, Vol. 2 (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "2005-11-28",
+          "isrc": "USSM10600677"
+        },
+        "musicbrainz": {
+          "fecha": "2005-05-05",
+          "grabacion": "72b5a857-b809-4e82-a058-00a826873583",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "hits-del-verano-023",
+      "mazo": "hits-del-verano",
+      "artista": "Don Omar",
+      "titulo": "Salió el sol",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "48NXpYRuvv9izul4oXhqS9",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "48NXpYRuvv9izul4oXhqS9",
+      "duracion_ms": 315293,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "48NXpYRuvv9izul4oXhqS9",
+          "nombre": "Salió El Sol",
+          "artistas": "Don Omar",
+          "disco": "King Of Kings",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "USUM70603099"
+        },
+        "musicbrainz": {
+          "fecha": "2006-05-23",
+          "grabacion": "4a7aaf8b-8413-4a37-88e0-874675095735",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "hits-del-verano-024",
+      "mazo": "hits-del-verano",
+      "artista": "Shakira",
+      "titulo": "Waka Waka (Esto es África)",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "0W8nDs4H2cqxxAgszNMYO3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0W8nDs4H2cqxxAgszNMYO3",
+      "duracion_ms": 202653,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0W8nDs4H2cqxxAgszNMYO3",
+          "nombre": "Waka Waka (Esto es Africa) (feat. Freshlyground)",
+          "artistas": "Shakira, Freshlyground",
+          "disco": "Waka Waka (Esto es Africa) (feat. Freshlyground)",
+          "tipo": "single",
+          "fecha": "2010-04-29",
+          "isrc": "USSM11001354"
+        },
+        "musicbrainz": {
+          "fecha": "2010",
+          "grabacion": "5337a556-5572-4c28-bd9c-1607cc683c33",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "hits-del-verano-025",
+      "mazo": "hits-del-verano",
+      "artista": "Shakira",
+      "titulo": "Loca",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "42k1KeBehAd83lrGt1okiC",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "42k1KeBehAd83lrGt1okiC",
+      "duracion_ms": 183693,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "42k1KeBehAd83lrGt1okiC",
+          "nombre": "Loca (feat. El Cata)",
+          "artistas": "Shakira, El Cata",
+          "disco": "Sale el Sol",
+          "tipo": "album",
+          "fecha": "2010-10-19",
+          "isrc": "USSD11000332"
+        },
+        "musicbrainz": {
+          "fecha": "2010",
+          "grabacion": "da23a6dd-ba8e-4a5c-8e4e-c62d9d1bbaff",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "hits-del-verano-026",
+      "mazo": "hits-del-verano",
+      "artista": "Don Omar",
+      "titulo": "Danza Kuduro",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "2a1o6ZejUi8U3wzzOtCOYw",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2a1o6ZejUi8U3wzzOtCOYw",
+      "duracion_ms": 198773,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2a1o6ZejUi8U3wzzOtCOYw",
+          "nombre": "Danza Kuduro",
+          "artistas": "Don Omar, Lucenzo",
+          "disco": "Meet The Orphans",
+          "tipo": "album",
+          "fecha": "2010-01-01",
+          "isrc": "USUM71020778"
+        },
+        "musicbrainz": {
+          "fecha": "2010-01-01",
+          "grabacion": "da585d52-389a-4282-bdce-5b9939fef76a",
+          "via": "isrc"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "hits-del-verano-027",
+      "mazo": "hits-del-verano",
+      "artista": "Pitbull",
+      "titulo": "Give Me Everything",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "3QFbOgWOqXEtOD02FMcX7K",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3QFbOgWOqXEtOD02FMcX7K",
+      "duracion_ms": 252306,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3QFbOgWOqXEtOD02FMcX7K",
+          "nombre": "Give Me Everything (feat. Nayer)",
+          "artistas": "Pitbull, AFROJACK, Ne-Yo, Nayer",
+          "disco": "Planet Pit",
+          "tipo": "album",
+          "fecha": "2011-06-17",
+          "isrc": "USJAY1100032"
+        },
+        "musicbrainz": {
+          "fecha": "2011",
+          "grabacion": "c84df804-9696-4779-ba3a-bd189b851caf",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "hits-del-verano-028",
+      "mazo": "hits-del-verano",
+      "artista": "Michel Teló",
+      "titulo": "Ai se eu te pego",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "0INaMqjJJe1BZpnWuCxDzt",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0INaMqjJJe1BZpnWuCxDzt",
+      "duracion_ms": 170893,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "0INaMqjJJe1BZpnWuCxDzt",
+          "nombre": "Ai Se Eu Te Pego",
+          "artistas": "Michel Teló",
+          "disco": "Só Sucesso 40+",
+          "tipo": "compilation",
+          "fecha": "2019-08-01",
+          "isrc": "BRIMT1100076"
+        },
+        "musicbrainz": {
+          "fecha": "2011-10-20",
+          "grabacion": "734d6354-515e-4e8d-85e8-82a99b534657",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "hits-del-verano-029",
+      "mazo": "hits-del-verano",
+      "artista": "Gusttavo Lima",
+      "titulo": "Balada (Tchê tcherere tchê tchê)",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "561KH32varxPqqwIY4gA7z",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "561KH32varxPqqwIY4gA7z",
+      "duracion_ms": 201720,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado"
+        ],
+        "spotify": {
+          "id": "561KH32varxPqqwIY4gA7z",
+          "nombre": "Balada",
+          "artistas": "Gusttavo Lima",
+          "disco": "Caribe 2012: Ai Se o Verão Te Pega!",
+          "tipo": "compilation",
+          "fecha": "2012-06-22",
+          "isrc": "USA561215539"
+        },
+        "musicbrainz": {
+          "fecha": "2011",
+          "grabacion": "d2936a04-f55c-4b8e-b235-7b7631313835",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "hits-del-verano-030",
+      "mazo": "hits-del-verano",
+      "artista": "Daddy Yankee",
+      "titulo": "Limbo",
+      "anio": 2012,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3pDhN3qB33AOPhQEkUCaWt",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3pDhN3qB33AOPhQEkUCaWt",
+      "duracion_ms": 224693,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3pDhN3qB33AOPhQEkUCaWt",
+          "nombre": "Limbo",
+          "artistas": "Daddy Yankee",
+          "disco": "Prestige",
+          "tipo": "album",
+          "fecha": "2012-01-01",
+          "isrc": "USNPD1200128"
+        },
+        "musicbrainz": {
+          "fecha": "2012-07-09",
+          "grabacion": "a770e314-1116-4716-98c3-37c3f41c4a12",
+          "via": "isrc"
+        },
+        "anio_mb": 2012
+      }
+    },
+    {
+      "id": "hits-del-verano-031",
+      "mazo": "hits-del-verano",
+      "artista": "PSY",
+      "titulo": "Gangnam Style",
+      "anio": 2012,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "03UrZgTINDqvnUMbbIMhql",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "03UrZgTINDqvnUMbbIMhql",
+      "duracion_ms": 219493,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "03UrZgTINDqvnUMbbIMhql",
+          "nombre": "Gangnam Style (강남스타일)",
+          "artistas": "PSY",
+          "disco": "Gangnam Style (강남스타일)",
+          "tipo": "single",
+          "fecha": "2012-01-01",
+          "isrc": "USUM71210283"
+        },
+        "musicbrainz": {
+          "fecha": "2012",
+          "grabacion": "98fa4577-2380-4cf6-923b-00694189c525",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2012
+      }
+    },
+    {
+      "id": "hits-del-verano-032",
+      "mazo": "hits-del-verano",
+      "artista": "Marc Anthony",
+      "titulo": "Vivir mi vida",
+      "anio": 2013,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3QHMxEOAGD51PDlbFPHLyJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3QHMxEOAGD51PDlbFPHLyJ",
+      "duracion_ms": 252359,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3QHMxEOAGD51PDlbFPHLyJ",
+          "nombre": "Vivir Mi Vida",
+          "artistas": "Marc Anthony",
+          "disco": "3.0",
+          "tipo": "album",
+          "fecha": "2013-07-23",
+          "isrc": "USSD11300112"
+        },
+        "musicbrainz": {
+          "fecha": "2013-04-27",
+          "grabacion": "76c722da-1da8-4931-90a3-c846de8c2fac",
+          "via": "isrc"
+        },
+        "anio_mb": 2013
+      }
+    },
+    {
+      "id": "hits-del-verano-033",
+      "mazo": "hits-del-verano",
+      "artista": "Enrique Iglesias",
+      "titulo": "Bailando",
+      "anio": 2014,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "6PSKhwo0mVcOdjUOhVJd5p",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6PSKhwo0mVcOdjUOhVJd5p",
+      "duracion_ms": 242920,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6PSKhwo0mVcOdjUOhVJd5p",
+          "nombre": "Bailando - Spanish Version",
+          "artistas": "Enrique Iglesias, Descemer Bueno, Gente De Zona",
+          "disco": "SEX AND LOVE",
+          "tipo": "album",
+          "fecha": "2014-03-14",
+          "isrc": "GBUM71400955"
+        },
+        "musicbrainz": {
+          "fecha": "2014",
+          "grabacion": "7c3b71b0-55d0-48c7-b2fb-4beb572c1787",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2014
+      }
+    },
+    {
+      "id": "hits-del-verano-034",
+      "mazo": "hits-del-verano",
+      "artista": "J Balvin",
+      "titulo": "6 AM",
+      "anio": 2013,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "7mPwkbaoiQ5bf8FPbRJzUr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7mPwkbaoiQ5bf8FPbRJzUr",
+      "duracion_ms": 243226,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7mPwkbaoiQ5bf8FPbRJzUr",
+          "nombre": "6 AM",
+          "artistas": "J Balvin, Farruko",
+          "disco": "La Familia",
+          "tipo": "album",
+          "fecha": "2013-07-15",
+          "isrc": "MXUM71300426"
+        },
+        "musicbrainz": {
+          "fecha": "2013-10-15",
+          "grabacion": "27f5ea24-5598-48b5-9c45-fdf16b76e1a5",
+          "via": "isrc"
+        },
+        "anio_mb": 2013
+      }
+    },
+    {
+      "id": "hits-del-verano-035",
+      "mazo": "hits-del-verano",
+      "artista": "Nicky Jam",
+      "titulo": "El perdón",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "7qCAVkHWZkF44OzOUKf8Cr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7qCAVkHWZkF44OzOUKf8Cr",
+      "duracion_ms": 205906,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "7qCAVkHWZkF44OzOUKf8Cr",
+          "nombre": "El Perdón (with Enrique Iglesias)",
+          "artistas": "Nicky Jam, Enrique Iglesias",
+          "disco": "Fénix",
+          "tipo": "album",
+          "fecha": "2017-01-20",
+          "isrc": "USSD11500005"
+        },
+        "musicbrainz": {
+          "fecha": "2015-01-20",
+          "grabacion": "01ca6e75-15f9-4fa5-b503-7bbb9f94edcb",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "hits-del-verano-036",
+      "mazo": "hits-del-verano",
+      "artista": "Gente de Zona",
+      "titulo": "La gozadera",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "13tkOdNK5AW8AFgN8O7nFh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "13tkOdNK5AW8AFgN8O7nFh",
+      "duracion_ms": 202640,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "13tkOdNK5AW8AFgN8O7nFh",
+          "nombre": "La Gozadera - The Official 2021 Conmebol Copa America (TM) Song",
+          "artistas": "Gente De Zona",
+          "disco": "La Gozadera [The Official 2021 Conmebol Copa America (TM) Song]",
+          "tipo": "single",
+          "fecha": "2021-06-10",
+          "isrc": "USSD12100199"
+        },
+        "musicbrainz": {
+          "fecha": "2015-04-30",
+          "grabacion": "f059ab20-b506-4c14-b2af-b07f098c7272",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "hits-del-verano-037",
+      "mazo": "hits-del-verano",
+      "artista": "J Balvin",
+      "titulo": "Ginza",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "2C2TGgFzrTRIOdQS1vUN5h",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2C2TGgFzrTRIOdQS1vUN5h",
+      "duracion_ms": 171093,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2C2TGgFzrTRIOdQS1vUN5h",
+          "nombre": "Ginza",
+          "artistas": "J Balvin",
+          "disco": "Energía",
+          "tipo": "album",
+          "fecha": "2016-06-24",
+          "isrc": "MXUM71501907"
+        },
+        "musicbrainz": {
+          "fecha": "2015-07-16",
+          "grabacion": "9a11e482-0a06-4104-951d-bdb20a5fd326",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "hits-del-verano-038",
+      "mazo": "hits-del-verano",
+      "artista": "Carlos Vives",
+      "titulo": "La Bicicleta",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "0sXvAOmXgjR2QUqLK1MltU",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0sXvAOmXgjR2QUqLK1MltU",
+      "duracion_ms": 228467,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0sXvAOmXgjR2QUqLK1MltU",
+          "nombre": "La Bicicleta",
+          "artistas": "Carlos Vives, Shakira",
+          "disco": "El Dorado",
+          "tipo": "album",
+          "fecha": "2017-05-26",
+          "isrc": "USSD11600112"
+        },
+        "musicbrainz": {
+          "fecha": "2016-05-27",
+          "grabacion": "f49fccde-c2b6-4e7a-9a8e-972ceda7304d",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "hits-del-verano-039",
+      "mazo": "hits-del-verano",
+      "artista": "Shakira",
+      "titulo": "Chantaje",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": "6mICuAdrwEjh6Y6lroV2Kg",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6mICuAdrwEjh6Y6lroV2Kg",
+      "duracion_ms": 195840,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6mICuAdrwEjh6Y6lroV2Kg",
+          "nombre": "Chantaje (feat. Maluma)",
+          "artistas": "Shakira, Maluma",
+          "disco": "El Dorado",
+          "tipo": "album",
+          "fecha": "2017-05-26",
+          "isrc": "USSD11600299"
+        },
+        "musicbrainz": {
+          "fecha": "2016-10-28",
+          "grabacion": "e33b7f0d-b8d2-4d65-a045-197c66716b29",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "hits-del-verano-040",
+      "mazo": "hits-del-verano",
+      "artista": "Luis Fonsi",
+      "titulo": "Despacito",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "6habFhsOp2NvshLv26DqMb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6habFhsOp2NvshLv26DqMb",
+      "duracion_ms": 229360,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "6habFhsOp2NvshLv26DqMb",
+          "nombre": "Despacito",
+          "artistas": "Luis Fonsi, Daddy Yankee",
+          "disco": "VIDA",
+          "tipo": "album",
+          "fecha": "2019-02-01",
+          "isrc": "USUM71607007"
+        },
+        "musicbrainz": {
+          "fecha": "2017",
+          "grabacion": "da5339d7-38a5-46c6-a4a8-e8fe3b6345b5",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "hits-del-verano-041",
+      "mazo": "hits-del-verano",
+      "artista": "Shakira",
+      "titulo": "Me enamoré",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4qknM1pQz53QOyfDVTjcM9",
+      "duracion_ms": 226733,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4qknM1pQz53QOyfDVTjcM9",
+          "nombre": "Me Enamoré",
+          "artistas": "Shakira",
+          "disco": "El Dorado",
+          "tipo": "album",
+          "fecha": "2017-05-26",
+          "isrc": "USSD11700088"
+        },
+        "musicbrainz": {
+          "fecha": "2017",
+          "grabacion": "ad5e7418-3faf-4b7d-a0ef-de22e0477ccd",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "hits-del-verano-042",
+      "mazo": "hits-del-verano",
+      "artista": "Maluma",
+      "titulo": "Felices los 4",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1RouRzlg8OKFeqc6LvdxmB",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1RouRzlg8OKFeqc6LvdxmB",
+      "duracion_ms": 229848,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1RouRzlg8OKFeqc6LvdxmB",
+          "nombre": "Felices los 4",
+          "artistas": "Maluma",
+          "disco": "F.A.M.E.",
+          "tipo": "album",
+          "fecha": "2018-05-18",
+          "isrc": "USSD11700134"
+        },
+        "musicbrainz": {
+          "fecha": "2017",
+          "grabacion": "869f0682-7573-4cf8-8ec8-59b97b341114",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "hits-del-verano-043",
+      "mazo": "hits-del-verano",
+      "artista": "J Balvin",
+      "titulo": "Mi gente",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "4ipnJyDU3Lq15qBAYNqlqK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4ipnJyDU3Lq15qBAYNqlqK",
+      "duracion_ms": 189440,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4ipnJyDU3Lq15qBAYNqlqK",
+          "nombre": "Mi Gente",
+          "artistas": "J Balvin, Willy William",
+          "disco": "Mi Gente",
+          "tipo": "single",
+          "fecha": "2017-06-30",
+          "isrc": "FR22F1701790"
+        },
+        "musicbrainz": {
+          "fecha": "2017-06-30",
+          "grabacion": "efffd9f8-298c-4ce8-9770-ef385b0d1832",
+          "via": "isrc"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "hits-del-verano-044",
+      "mazo": "hits-del-verano",
+      "artista": "Luis Fonsi",
+      "titulo": "Échame la culpa",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "2hl6q70unbviGo3g1R7uFx",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2hl6q70unbviGo3g1R7uFx",
+      "duracion_ms": 173720,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2hl6q70unbviGo3g1R7uFx",
+          "nombre": "Échame La Culpa",
+          "artistas": "Luis Fonsi, Demi Lovato",
+          "disco": "Échame La Culpa",
+          "tipo": "single",
+          "fecha": "2017-11-17",
+          "isrc": "USUM71712163"
+        },
+        "musicbrainz": {
+          "fecha": "2017-11-17",
+          "grabacion": "9335dbd6-099e-4a10-87eb-a230e16d9a08",
+          "via": "isrc"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "hits-del-verano-045",
+      "mazo": "hits-del-verano",
+      "artista": "Daddy Yankee",
+      "titulo": "Dura",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "6KuqAtoeVzxAYOaMveLNpH",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6KuqAtoeVzxAYOaMveLNpH",
+      "duracion_ms": 200480,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6KuqAtoeVzxAYOaMveLNpH",
+          "nombre": "Dura",
+          "artistas": "Daddy Yankee",
+          "disco": "Dura",
+          "tipo": "single",
+          "fecha": "2018-01-18",
+          "isrc": "US2BU1700200"
+        },
+        "musicbrainz": {
+          "fecha": "2018",
+          "grabacion": "4bf468f4-8ea6-48ef-ba90-b5caf6feab8d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2018
+      }
+    },
+    {
+      "id": "hits-del-verano-046",
+      "mazo": "hits-del-verano",
+      "artista": "DJ Snake",
+      "titulo": "Taki Taki",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "4w8niZpiMy6qz1mntFA5uM",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4w8niZpiMy6qz1mntFA5uM",
+      "duracion_ms": 212500,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4w8niZpiMy6qz1mntFA5uM",
+          "nombre": "Taki Taki (with Selena Gomez, Ozuna & Cardi B)",
+          "artistas": "DJ Snake, Selena Gomez, Ozuna, Cardi B",
+          "disco": "Taki Taki (with Selena Gomez, Ozuna & Cardi B)",
+          "tipo": "single",
+          "fecha": "2018-09-28",
+          "isrc": "USUG11801723"
+        },
+        "musicbrainz": {
+          "fecha": "2018-09-28",
+          "grabacion": "8465396e-65c0-4979-89a8-c7417e83156d",
+          "via": "isrc"
+        },
+        "anio_mb": 2018
+      }
+    },
+    {
+      "id": "hits-del-verano-047",
+      "mazo": "hits-del-verano",
+      "artista": "Pedro Capó",
+      "titulo": "Calma (Remix)",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6aLJnupvPpT9HLv3xaUhe1",
+      "duracion_ms": 180065,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6aLJnupvPpT9HLv3xaUhe1",
+          "nombre": "Calma",
+          "artistas": "Pedro Capó",
+          "disco": "Calma",
+          "tipo": "single",
+          "fecha": "2018-07-20",
+          "isrc": "USSD11800288"
+        },
+        "musicbrainz": {
+          "fecha": "2018-07-20",
+          "grabacion": "bb0dff6a-7a87-40ba-82b9-049e9c130a14",
+          "via": "isrc"
+        },
+        "anio_mb": 2018
+      }
+    },
+    {
+      "id": "hits-del-verano-048",
+      "mazo": "hits-del-verano",
+      "artista": "Daddy Yankee",
+      "titulo": "Con calma",
+      "anio": 2019,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5w9c2J52mkdntKOmRLeM2m",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5w9c2J52mkdntKOmRLeM2m",
+      "duracion_ms": 193226,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5w9c2J52mkdntKOmRLeM2m",
+          "nombre": "Con Calma",
+          "artistas": "Daddy Yankee, Snow",
+          "disco": "Con Calma",
+          "tipo": "single",
+          "fecha": "2019-01-24",
+          "isrc": "US2BU1900125"
+        },
+        "musicbrainz": {
+          "fecha": "2019-01-24",
+          "grabacion": "f7804162-6ca7-4f8e-8bdf-029b6636f29e",
+          "via": "isrc"
+        },
+        "anio_mb": 2019
+      }
+    },
+    {
+      "id": "hits-del-verano-049",
+      "mazo": "hits-del-verano",
+      "artista": "KAROL G",
+      "titulo": "Tusa",
+      "anio": 2019,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "7k4t7uLgtOxPwTpFmtJNTY",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7k4t7uLgtOxPwTpFmtJNTY",
+      "duracion_ms": 200960,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7k4t7uLgtOxPwTpFmtJNTY",
+          "nombre": "Tusa",
+          "artistas": "KAROL G, Nicki Minaj",
+          "disco": "Tusa",
+          "tipo": "single",
+          "fecha": "2019-11-07",
+          "isrc": "USUM71921183"
+        },
+        "musicbrainz": {
+          "fecha": "2019-11-07",
+          "grabacion": "5032af34-43ea-4c49-a906-f0b69b5805e2",
+          "via": "isrc"
+        },
+        "anio_mb": 2019
+      }
+    },
+    {
+      "id": "hits-del-verano-050",
+      "mazo": "hits-del-verano",
+      "artista": "Bad Bunny",
+      "titulo": "Dákiti",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "47EiUVwUp4C9fGccaPuUCS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "47EiUVwUp4C9fGccaPuUCS",
+      "duracion_ms": 205090,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "47EiUVwUp4C9fGccaPuUCS",
+          "nombre": "DÁKITI",
+          "artistas": "Bad Bunny, JHAYCO",
+          "disco": "DÁKITI",
+          "tipo": "single",
+          "fecha": "2020-10-30",
+          "isrc": "QMFME2004132"
+        },
+        "musicbrainz": {
+          "fecha": "2020-10-30",
+          "grabacion": "b6e10c60-9abb-4b67-860b-876d2a2eeaec",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "hits-del-verano-051",
+      "mazo": "hits-del-verano",
+      "artista": "Farruko",
+      "titulo": "Pepas",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5fwSHlTEWpluwOM0Sxnh5k",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fwSHlTEWpluwOM0Sxnh5k",
+      "duracion_ms": 287120,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5fwSHlTEWpluwOM0Sxnh5k",
+          "nombre": "Pepas",
+          "artistas": "Farruko",
+          "disco": "Pepas",
+          "tipo": "single",
+          "fecha": "2021-06-24",
+          "isrc": "USSD12100307"
+        },
+        "musicbrainz": {
+          "fecha": "2021-06-24",
+          "grabacion": "0140c969-784c-434f-96fb-031fff0ee296",
+          "via": "isrc"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "hits-del-verano-052",
+      "mazo": "hits-del-verano",
+      "artista": "La Mosca Tsé-Tsé",
+      "titulo": "Muchachos, esta noche me emborracho",
+      "anio": 2003,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "0tKdc5LRn5omaRRJJQ5wlh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0tKdc5LRn5omaRRJJQ5wlh",
+      "duracion_ms": 229066,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0tKdc5LRn5omaRRJJQ5wlh",
+          "nombre": "Muchachos Esta Noche Me Emborracho",
+          "artistas": "La Mosca",
+          "disco": "Tango Latino",
+          "tipo": "album",
+          "fecha": "2003-01-01",
+          "isrc": "ARF040300017"
+        },
+        "musicbrainz": {
+          "fecha": "2003-05-20",
+          "grabacion": "02aae118-b84b-47a7-8bf5-d467937e14c9",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2003
+      }
+    },
+    {
+      "id": "hits-del-verano-053",
+      "mazo": "hits-del-verano",
+      "artista": "Manuel Turizo",
+      "titulo": "La bachata",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5ww2BF9slyYgNOk37BlC4u",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5ww2BF9slyYgNOk37BlC4u",
+      "duracion_ms": 162637,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5ww2BF9slyYgNOk37BlC4u",
+          "nombre": "La Bachata",
+          "artistas": "Manuel Turizo",
+          "disco": "La Bachata",
+          "tipo": "single",
+          "fecha": "2022-05-26",
+          "isrc": "QZDYA1800087"
+        },
+        "musicbrainz": {
+          "fecha": "2022-05-26",
+          "grabacion": "1c698f74-2500-422d-8e98-5ecc3c34c238",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "hits-del-verano-054",
+      "mazo": "hits-del-verano",
+      "artista": "Bad Bunny",
+      "titulo": "Tití Me Preguntó",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1IHWl5LamUGEuP4ozKQSXZ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1IHWl5LamUGEuP4ozKQSXZ",
+      "duracion_ms": 243716,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1IHWl5LamUGEuP4ozKQSXZ",
+          "nombre": "Tití Me Preguntó",
+          "artistas": "Bad Bunny",
+          "disco": "Un Verano Sin Ti",
+          "tipo": "album",
+          "fecha": "2022-05-06",
+          "isrc": "QM6MZ2214878"
+        },
+        "musicbrainz": {
+          "fecha": "2022-05-06",
+          "grabacion": "f094b32c-d8ec-46a0-a1b6-b4f3a9fc8d83",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "hits-del-verano-055",
+      "mazo": "hits-del-verano",
+      "artista": "Bizarrap",
+      "titulo": "Quevedo: Bzrp Music Sessions, Vol. 52",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "2tTmW7RDtMQtBk7m2rYeSw",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2tTmW7RDtMQtBk7m2rYeSw",
+      "duracion_ms": 198937,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2tTmW7RDtMQtBk7m2rYeSw",
+          "nombre": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+          "artistas": "Bizarrap, Quevedo",
+          "disco": "Quevedo: Bzrp Music Sessions, Vol. 52/66",
+          "tipo": "single",
+          "fecha": "2022-07-06",
+          "isrc": "UYB282201028"
+        },
+        "musicbrainz": {
+          "fecha": "2022-07-06",
+          "grabacion": "ceb41ddc-6fce-469e-b5b5-36106ca4aa18",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "hits-del-verano-056",
+      "mazo": "hits-del-verano",
+      "artista": "Bizarrap",
+      "titulo": "Shakira: Bzrp Music Sessions, Vol. 53",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3MhdQkxCOkM41Q7oPFIABJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3MhdQkxCOkM41Q7oPFIABJ",
+      "duracion_ms": 217133,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3MhdQkxCOkM41Q7oPFIABJ",
+          "nombre": "Shakira: Bzrp Music Sessions, Vol. 53",
+          "artistas": "Bizarrap, Shakira",
+          "disco": "Las Mujeres Ya No Lloran",
+          "tipo": "album",
+          "fecha": "2024-03-22",
+          "isrc": "UYB282301031"
+        },
+        "musicbrainz": {
+          "fecha": "2023-01-27",
+          "grabacion": "ed5abecd-e8dc-4e82-8d87-f19c86d27dbc",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "hits-del-verano-057",
+      "mazo": "hits-del-verano",
+      "artista": "KAROL G",
+      "titulo": "TQG",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2oMjKuKUEJFuLiVmTq7Vjx",
+      "duracion_ms": 198360,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2oMjKuKUEJFuLiVmTq7Vjx",
+          "nombre": "TQG",
+          "artistas": "KAROL G, Shakira",
+          "disco": "TQG",
+          "tipo": "single",
+          "fecha": "2023-02-23",
+          "isrc": "USUM72222541"
+        },
+        "musicbrainz": {
+          "fecha": "2023-02-23",
+          "grabacion": "31586003-9935-439d-bbe9-41029504a60b",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "hits-del-verano-058",
+      "mazo": "hits-del-verano",
+      "artista": "Peso Pluma",
+      "titulo": "Ella baila sola",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "3dnP0JxCgygwQH9Gm7q7nb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3dnP0JxCgygwQH9Gm7q7nb",
+      "duracion_ms": 165671,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3dnP0JxCgygwQH9Gm7q7nb",
+          "nombre": "Ella Baila Sola",
+          "artistas": "Eslabon Armado, Peso Pluma",
+          "disco": "Ella Baila Sola",
+          "tipo": "single",
+          "fecha": "2023-03-16",
+          "isrc": "USE7D2300007"
+        },
+        "musicbrainz": {
+          "fecha": "2023-03-16",
+          "grabacion": "7bd7e036-57af-41f3-a424-63456df8c2f9",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "hits-del-verano-059",
+      "mazo": "hits-del-verano",
+      "artista": "KAROL G",
+      "titulo": "Si Antes Te Hubiera Conocido",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "6WatFBLVB0x077xWeoVc2k",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6WatFBLVB0x077xWeoVc2k",
+      "duracion_ms": 195824,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6WatFBLVB0x077xWeoVc2k",
+          "nombre": "Si Antes Te Hubiera Conocido",
+          "artistas": "KAROL G",
+          "disco": "Si Antes Te Hubiera Conocido",
+          "tipo": "single",
+          "fecha": "2024-06-21",
+          "isrc": "USUG12400968"
+        },
+        "musicbrainz": {
+          "fecha": "2024-06-21",
+          "grabacion": "34f3715c-2ae9-42cf-a1ac-908aa758ddeb",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "hits-del-verano-060",
+      "mazo": "hits-del-verano",
+      "artista": "Bad Bunny",
+      "titulo": "DtMF",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3sK8wGT43QFpWrvNQsrQya",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3sK8wGT43QFpWrvNQsrQya",
+      "duracion_ms": 237117,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3sK8wGT43QFpWrvNQsrQya",
+          "nombre": "DtMF",
+          "artistas": "Bad Bunny",
+          "disco": "DeBÍ TiRAR MáS FOToS",
+          "tipo": "album",
+          "fecha": "2025-01-05",
+          "isrc": "QMFMF2447070"
+        },
+        "musicbrainz": {
+          "fecha": "2025-01-05",
+          "grabacion": "5098d5cd-7f48-4cd7-8928-43e4f84cae0f",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "hits-del-verano-061",
+      "mazo": "hits-del-verano",
+      "artista": "Rodrigo",
+      "titulo": "Soy cordobés",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5wG4J1UECH0c42YhMhSkcS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5wG4J1UECH0c42YhMhSkcS",
+      "duracion_ms": 302800,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5wG4J1UECH0c42YhMhSkcS",
+          "nombre": "Soy Cordobes",
+          "artistas": "Rodrigo",
+          "disco": "Cuarteto Característico (A2000)",
+          "tipo": "album",
+          "fecha": "2000-08-12",
+          "isrc": "ARG991012361"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "cd6fb33f-aea5-4f88-98cb-261b4ef2530e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "hits-del-verano-062",
+      "mazo": "hits-del-verano",
+      "artista": "Gilda",
+      "titulo": "No me arrepiento de este amor",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7GuBriHu6rqrrT7YgVIf0W",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7GuBriHu6rqrrT7YgVIf0W",
+      "duracion_ms": 224306,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "7GuBriHu6rqrrT7YgVIf0W",
+          "nombre": "No Me Arrepiento De Este Amor",
+          "artistas": "Gilda",
+          "disco": "Por Siempre Gilda",
+          "tipo": "album",
+          "fecha": "1997-01-01",
+          "isrc": "ARUM72600028"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "26d52450-f2dd-415c-87aa-87ed8ce5710b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "hits-del-verano-063",
+      "mazo": "hits-del-verano",
+      "artista": "Ráfaga",
+      "titulo": "Mentirosa",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": "3Iw4UVS7fo2TdD6Spmgqaj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3Iw4UVS7fo2TdD6Spmgqaj",
+      "duracion_ms": 194800,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3Iw4UVS7fo2TdD6Spmgqaj",
+          "nombre": "Mentirosa",
+          "artistas": "Rafaga",
+          "disco": "Imparables",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "ARF060500251"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "e3277ca1-e95d-4d2e-be61-d78c8564925c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "hits-del-verano-064",
+      "mazo": "hits-del-verano",
+      "artista": "Los Palmeras",
+      "titulo": "El bombón",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "68drjp77R32xEkzP1vxlF6",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "68drjp77R32xEkzP1vxlF6",
+      "duracion_ms": 203933,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "68drjp77R32xEkzP1vxlF6",
+          "nombre": "El Bombón",
+          "artistas": "Los Palmeras",
+          "disco": "Un Sentimiento",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "ARF061600397"
+        },
+        "musicbrainz": {
+          "fecha": "2006",
+          "grabacion": "01ca0a7c-4173-41cb-abea-f5fd5c222555",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "hits-del-verano-065",
+      "mazo": "hits-del-verano",
+      "artista": "Agapornis",
+      "titulo": "Tan enamorados",
+      "anio": 2014,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0wbmaCTNiM7PwRylQCzbOS",
+      "duracion_ms": 136586,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "revisar",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "0wbmaCTNiM7PwRylQCzbOS",
+          "nombre": "Tan Enamorados",
+          "artistas": "Agapornis",
+          "disco": "Cumbia Pop",
+          "tipo": "single",
+          "fecha": "2023-08-04",
+          "isrc": "ARF102300193"
+        }
+      }
+    },
+    {
+      "id": "hits-del-verano-066",
+      "mazo": "hits-del-verano",
+      "artista": "Márama",
+      "titulo": "Todo comenzó bailando",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2rrWhFrcSZcZQ2SDKPGKQ6",
+      "duracion_ms": 146506,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2rrWhFrcSZcZQ2SDKPGKQ6",
+          "nombre": "Todo Comenzó Bailando",
+          "artistas": "Marama",
+          "disco": "Todo Comenzó Bailando",
+          "tipo": "album",
+          "fecha": "2015-11-16",
+          "isrc": "UYM121501381"
+        },
+        "musicbrainz": {
+          "fecha": "2015-11-16",
+          "grabacion": "8333e4b9-3c52-4f4f-af85-f77485e1ca62",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "hits-del-verano-067",
+      "mazo": "hits-del-verano",
+      "artista": "Rombai",
+      "titulo": "Locuras contigo",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1l2PePdQTozcTqYom0hf70",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1l2PePdQTozcTqYom0hf70",
+      "duracion_ms": 131004,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1l2PePdQTozcTqYom0hf70",
+          "nombre": "Locuras contigo",
+          "artistas": "Rombai",
+          "disco": "Locuras Contigo",
+          "tipo": "single",
+          "fecha": "2015-07-02",
+          "isrc": "UYM121501951"
+        },
+        "musicbrainz": {
+          "fecha": "2016",
+          "grabacion": "b8fba16c-3dce-4ccf-8784-41aef7d506ec",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "hits-del-verano-068",
+      "mazo": "hits-del-verano",
+      "artista": "Los Wachiturros",
+      "titulo": "Tírate un paso",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7ETzBU5Ey1hHHXiKkb9x99",
+      "duracion_ms": 151646,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7ETzBU5Ey1hHHXiKkb9x99",
+          "nombre": "Tirate un Paso",
+          "artistas": "Los Wachiturros, El Adri Music",
+          "disco": "Suena el Bajo",
+          "tipo": "album",
+          "fecha": "2011-01-07",
+          "isrc": "ARG991046181"
+        },
+        "musicbrainz": {
+          "fecha": "2011-08-03",
+          "grabacion": "208e3630-962b-4a9c-9776-ebdbb4a2ea8e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "hits-del-verano-069",
+      "mazo": "hits-del-verano",
+      "artista": "Bizarrap",
+      "titulo": "L-Gante: Bzrp Music Sessions, Vol. 38",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1Crj1zkRMpsEjb9NOR6Zof",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Crj1zkRMpsEjb9NOR6Zof",
+      "duracion_ms": 192347,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1Crj1zkRMpsEjb9NOR6Zof",
+          "nombre": "L-Gante: Bzrp Music Sessions, Vol. 38/66",
+          "artistas": "Bizarrap, L-Gante",
+          "disco": "L-Gante: Bzrp Music Sessions, Vol. 38/66",
+          "tipo": "single",
+          "fecha": "2021-03-10",
+          "isrc": "UYB282101014"
+        },
+        "musicbrainz": {
+          "fecha": "2021-03-10",
+          "grabacion": "1cc7c01c-463f-4ad0-81c2-6cb0c3412014",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "hits-del-verano-070",
+      "mazo": "hits-del-verano",
+      "artista": "Nicki Nicole",
+      "titulo": "Wapo Traketero",
+      "anio": 2019,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5ctNuquTVDsfMb9jKzsYu0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5ctNuquTVDsfMb9jKzsYu0",
+      "duracion_ms": 181000,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5ctNuquTVDsfMb9jKzsYu0",
+          "nombre": "Wapo Traketero",
+          "artistas": "Nicki Nicole",
+          "disco": "Wapo Traketero",
+          "tipo": "single",
+          "fecha": "2019-04-26",
+          "isrc": "ARBEC1800075"
+        },
+        "musicbrainz": {
+          "fecha": "2019",
+          "grabacion": "59406c83-2ae3-4c9d-9169-f9ec832b9152",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2019
+      }
+    },
+    {
+      "id": "hits-del-verano-071",
+      "mazo": "hits-del-verano",
+      "artista": "Rusherking",
+      "titulo": "Además de mí (Remix)",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5GQcE24XOR8LaJNX3LEvQk",
+      "duracion_ms": 188800,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: artistas de más"
+        ],
+        "spotify": {
+          "id": "5GQcE24XOR8LaJNX3LEvQk",
+          "nombre": "Además de Mí",
+          "artistas": "Rusherking, Tiago PZK, Big One",
+          "disco": "Además de Mí",
+          "tipo": "single",
+          "fecha": "2020-12-01",
+          "isrc": "QMFME2076752"
+        },
+        "musicbrainz": {
+          "fecha": "2020",
+          "grabacion": "ee3cd84b-177d-4109-b820-02f02747644b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "hits-del-verano-072",
+      "mazo": "hits-del-verano",
+      "artista": "María Becerra",
+      "titulo": "Automático",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3Ne5uYDFzHEFYAPbaBMIck",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3Ne5uYDFzHEFYAPbaBMIck",
+      "duracion_ms": 175317,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3Ne5uYDFzHEFYAPbaBMIck",
+          "nombre": "AUTOMÁTICO",
+          "artistas": "Maria Becerra",
+          "disco": "AUTOMÁTICO",
+          "tipo": "single",
+          "fecha": "2022-09-08",
+          "isrc": "USAT22213513"
+        },
+        "musicbrainz": {
+          "fecha": "2022-09-08",
+          "grabacion": "4774eac6-df73-438a-98b3-74462bc6f0c4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "hits-del-verano-073",
+      "mazo": "hits-del-verano",
+      "artista": "Tini",
+      "titulo": "Cupido",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "2xVcCDRgG3TrH69TatsUxp",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2xVcCDRgG3TrH69TatsUxp",
+      "duracion_ms": 174369,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2xVcCDRgG3TrH69TatsUxp",
+          "nombre": "Cupido",
+          "artistas": "TINI",
+          "disco": "Cupido",
+          "tipo": "single",
+          "fecha": "2023-02-14",
+          "isrc": "USHR12245118"
+        },
+        "musicbrainz": {
+          "fecha": "2023-02-16",
+          "grabacion": "6dece0e7-1d9f-444d-bcf4-20a22c69b820",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "hits-del-verano-074",
+      "mazo": "hits-del-verano",
+      "artista": "Los Fabulosos Cadillacs",
+      "titulo": "Matador",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "3EsjrObXPhXA79Cr4QixY8",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3EsjrObXPhXA79Cr4QixY8",
+      "duracion_ms": 274093,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "3EsjrObXPhXA79Cr4QixY8",
+          "nombre": "El Matador",
+          "artistas": "Los Fabulosos Cadillacs",
+          "disco": "20 Grandes Exitos",
+          "tipo": "compilation",
+          "fecha": "1998-06-05",
+          "isrc": "ARF109700582"
+        },
+        "musicbrainz": {
+          "fecha": "1993-09-23",
+          "grabacion": "72db51cf-d099-4e69-9975-83c6d71c4aed",
+          "via": "isrc"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "hits-del-verano-075",
+      "mazo": "hits-del-verano",
+      "artista": "Bomba Estéreo",
+      "titulo": "Fuego",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "4MvZ76WfNDmkVeQKmqzkah",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4MvZ76WfNDmkVeQKmqzkah",
+      "duracion_ms": 276893,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4MvZ76WfNDmkVeQKmqzkah",
+          "nombre": "Fuego",
+          "artistas": "Bomba Estéreo",
+          "disco": "Estalla",
+          "tipo": "album",
+          "fecha": "2008-10-21",
+          "isrc": "DEAF70931294"
+        },
+        "musicbrainz": {
+          "fecha": "2008-10-21",
+          "grabacion": "8a23646b-48ed-41cd-865e-a4a62d968ff2",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "hits-del-verano-076",
+      "mazo": "hits-del-verano",
+      "artista": "Jennifer Lopez",
+      "titulo": "On the Floor",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3C0nOe05EIt1390bVABLyN",
+      "duracion_ms": 284866,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3C0nOe05EIt1390bVABLyN",
+          "nombre": "On The Floor",
+          "artistas": "Jennifer Lopez, Pitbull",
+          "disco": "Love?",
+          "tipo": "album",
+          "fecha": "2011-04-29",
+          "isrc": "USUM71104034"
+        },
+        "musicbrainz": {
+          "fecha": "2011",
+          "grabacion": "6d780d68-b97f-4bc6-8c91-f406c26ea2e4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "hits-del-verano-077",
+      "mazo": "hits-del-verano",
+      "artista": "Sean Paul",
+      "titulo": "Temperature",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "0k2GOhqsrxDTAbFFSdNJjT",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0k2GOhqsrxDTAbFFSdNJjT",
+      "duracion_ms": 216320,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0k2GOhqsrxDTAbFFSdNJjT",
+          "nombre": "Temperature",
+          "artistas": "Sean Paul",
+          "disco": "The Trinity",
+          "tipo": "album",
+          "fecha": "2005-09-27",
+          "isrc": "USAT20505520"
+        },
+        "musicbrainz": {
+          "fecha": "2005-07-12",
+          "grabacion": "771bc77f-0924-4390-a23d-0b6318c697ac",
+          "via": "isrc"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "hits-del-verano-078",
+      "mazo": "hits-del-verano",
+      "artista": "Black Eyed Peas",
+      "titulo": "Pump It",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4HuHoYjNcbGIHFpRVbRj2T",
+      "duracion_ms": 213613,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4HuHoYjNcbGIHFpRVbRj2T",
+          "nombre": "Pump It",
+          "artistas": "Black Eyed Peas",
+          "disco": "Pump It",
+          "tipo": "single",
+          "fecha": "2005-01-01",
+          "isrc": "USIR10500407"
+        },
+        "musicbrainz": {
+          "fecha": "2005",
+          "grabacion": "53924d37-9372-4a5d-a46d-5f9360dae18c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2005
+      }
     },
     {
       "id": "lentos-y-baladas-001",

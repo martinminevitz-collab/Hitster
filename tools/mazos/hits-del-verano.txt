@@ -1,0 +1,80 @@
+# nombre: Hits del verano
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Kaoma | Lambada | 1989 | spotify:4qjP4I4vrWls9crwHrWd4x
+Banda Blanca | Sopa de caracol | 1991 | ok-año, ok-versión
+Proyecto Uno | El Tiburón | 1993 | ok-versión
+Whigfield | Saturday Night | 1994 | spotify:5vu0SrOmfXVZfRCBl8sABH, ok-versión
+Los del Río | Macarena (Bayside Boys Remix) | 1995 | spotify:07DcH2UllHvVRKjD2HEJuC, ok-versión
+Paradisio | Bailando | 1996 | spotify:6PwbVXIomkvk4YcafiOc6i, ok-año, ok-versión
+Carrapicho | Tic Tic Tac | 1996
+Chocolate | Mayonesa | 2000 | ok-versión
+Mr. President | Coco Jamboo | 1996 | spotify:1vXB0If9PfpM5mcTShrQQU
+Celia Cruz | La vida es un carnaval | 1998 | spotify:7rWOuBzhjHdiR7RPz9YH7L
+Ricky Martin | Livin' la Vida Loca | 1999 | spotify:0Ph6L4l8dYUuXFmb71Ajnd
+Lou Bega | Mambo No. 5 (a Little Bit of...) | 1999 | spotify:3l8WwsQTLPysuRph7WIRYq
+Ricky Martin | La copa de la vida | 1998 | spotify:5PrGG8gAKXl4bi1odVla7l, ok-versión
+King Africa | La bomba | 2000
+Manu Chao | Me gustas tú | 2001 | spotify:6b37xrsNCWYIUphFBazqD6
+Las Ketchup | Aserejé | 2002 | spotify:1LWcT4pjjNjOVNw50VlkbK, ok-versión
+Shakira | Suerte | 2001 | spotify:1YIoEGlYIrlir1FOdWmSe8, ok-versión
+O-Zone | Dragostea din tei | 2003 | spotify:52Zr0sinhWTCRrQhRRY4EP
+Daddy Yankee | Gasolina | 2004 | spotify:69cXDbXgsneAJcKgbJx9jI
+Daddy Yankee | Lo que pasó, pasó | 2004 | spotify:0OVRKlCVPlnJtvOGPhWNRr, ok-versión
+Wisin & Yandel | Rakata | 2005 | spotify:1kQqiC1rS1FiuVpeBKN0QN
+Shakira | Hips Don't Lie | 2006 | spotify:3d0WouFnFmr0K3kjeza3fF, ok-año, ok-versión
+Don Omar | Salió el sol | 2006 | spotify:48NXpYRuvv9izul4oXhqS9
+Shakira | Waka Waka (Esto es África) | 2010 | spotify:0W8nDs4H2cqxxAgszNMYO3, ok-versión
+Shakira | Loca | 2010 | spotify:42k1KeBehAd83lrGt1okiC
+Don Omar | Danza Kuduro | 2010 | spotify:2a1o6ZejUi8U3wzzOtCOYw
+Pitbull | Give Me Everything | 2011 | spotify:3QFbOgWOqXEtOD02FMcX7K, ok-versión
+Michel Teló | Ai se eu te pego | 2011 | spotify:0INaMqjJJe1BZpnWuCxDzt, ok-versión
+Gusttavo Lima | Balada (Tchê tcherere tchê tchê) | 2011 | spotify:561KH32varxPqqwIY4gA7z, ok-año, ok-versión
+Daddy Yankee | Limbo | 2012 | spotify:3pDhN3qB33AOPhQEkUCaWt
+PSY | Gangnam Style | 2012 | spotify:03UrZgTINDqvnUMbbIMhql
+Marc Anthony | Vivir mi vida | 2013 | spotify:3QHMxEOAGD51PDlbFPHLyJ
+Enrique Iglesias | Bailando | 2014 | spotify:6PSKhwo0mVcOdjUOhVJd5p, ok-versión
+J Balvin | 6 AM | 2013 | spotify:7mPwkbaoiQ5bf8FPbRJzUr
+Nicky Jam | El perdón | 2015 | spotify:7qCAVkHWZkF44OzOUKf8Cr, ok-versión
+Gente de Zona | La gozadera | 2015 | spotify:13tkOdNK5AW8AFgN8O7nFh, ok-versión
+J Balvin | Ginza | 2015 | spotify:2C2TGgFzrTRIOdQS1vUN5h
+Carlos Vives | La Bicicleta | 2016 | spotify:0sXvAOmXgjR2QUqLK1MltU
+Shakira | Chantaje | 2016 | spotify:6mICuAdrwEjh6Y6lroV2Kg, ok-año
+Luis Fonsi | Despacito | 2017 | spotify:6habFhsOp2NvshLv26DqMb, ok-versión
+Shakira | Me enamoré | 2017
+Maluma | Felices los 4 | 2017 | spotify:1RouRzlg8OKFeqc6LvdxmB
+J Balvin | Mi gente | 2017 | spotify:4ipnJyDU3Lq15qBAYNqlqK
+Luis Fonsi | Échame la culpa | 2017 | spotify:2hl6q70unbviGo3g1R7uFx
+Daddy Yankee | Dura | 2018 | spotify:6KuqAtoeVzxAYOaMveLNpH
+DJ Snake | Taki Taki | 2018 | spotify:4w8niZpiMy6qz1mntFA5uM, ok-versión
+Pedro Capó | Calma (Remix) | 2018
+Daddy Yankee | Con calma | 2019 | spotify:5w9c2J52mkdntKOmRLeM2m
+KAROL G | Tusa | 2019 | spotify:7k4t7uLgtOxPwTpFmtJNTY
+Bad Bunny | Dákiti | 2020 | spotify:47EiUVwUp4C9fGccaPuUCS
+Farruko | Pepas | 2021 | spotify:5fwSHlTEWpluwOM0Sxnh5k
+La Mosca Tsé-Tsé | Muchachos, esta noche me emborracho | 2003 | spotify:0tKdc5LRn5omaRRJJQ5wlh
+Manuel Turizo | La bachata | 2022 | spotify:5ww2BF9slyYgNOk37BlC4u
+Bad Bunny | Tití Me Preguntó | 2022 | spotify:1IHWl5LamUGEuP4ozKQSXZ
+Bizarrap | Quevedo: Bzrp Music Sessions, Vol. 52 | 2022 | spotify:2tTmW7RDtMQtBk7m2rYeSw
+Bizarrap | Shakira: Bzrp Music Sessions, Vol. 53 | 2023 | spotify:3MhdQkxCOkM41Q7oPFIABJ
+KAROL G | TQG | 2023
+Peso Pluma | Ella baila sola | 2023 | spotify:3dnP0JxCgygwQH9Gm7q7nb, ok-versión
+KAROL G | Si Antes Te Hubiera Conocido | 2024 | spotify:6WatFBLVB0x077xWeoVc2k
+Bad Bunny | DtMF | 2025 | spotify:3sK8wGT43QFpWrvNQsrQya
+Rodrigo | Soy cordobés | 2000 | spotify:5wG4J1UECH0c42YhMhSkcS
+Gilda | No me arrepiento de este amor | 1995 | spotify:7GuBriHu6rqrrT7YgVIf0W, ok-año, ok-versión
+Ráfaga | Mentirosa | 1999 | spotify:3Iw4UVS7fo2TdD6Spmgqaj, ok-año
+Los Palmeras | El bombón | 2004 | spotify:68drjp77R32xEkzP1vxlF6, ok-año, ok-versión
+Agapornis | Tan enamorados | 2014 | fuera
+Márama | Todo comenzó bailando | 2015
+Rombai | Locuras contigo | 2016 | spotify:1l2PePdQTozcTqYom0hf70
+Los Wachiturros | Tírate un paso | 2011
+Bizarrap | L-Gante: Bzrp Music Sessions, Vol. 38 | 2021 | spotify:1Crj1zkRMpsEjb9NOR6Zof
+Nicki Nicole | Wapo Traketero | 2019 | spotify:5ctNuquTVDsfMb9jKzsYu0
+Rusherking | Además de mí (Remix) | 2020 | ok-versión
+María Becerra | Automático | 2022 | spotify:3Ne5uYDFzHEFYAPbaBMIck
+Tini | Cupido | 2023 | spotify:2xVcCDRgG3TrH69TatsUxp
+Los Fabulosos Cadillacs | Matador | 1993 | spotify:3EsjrObXPhXA79Cr4QixY8, ok-versión
+Bomba Estéreo | Fuego | 2008 | spotify:4MvZ76WfNDmkVeQKmqzkah
+Jennifer Lopez | On the Floor | 2011
+Sean Paul | Temperature | 2005 | spotify:0k2GOhqsrxDTAbFFSdNJjT
+Black Eyed Peas | Pump It | 2005

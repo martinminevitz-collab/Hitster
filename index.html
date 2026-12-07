@@ -101,6 +101,8 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 [data-th="videojuegos"]{--back:#1B1340;--back-line:#39FF88;--accent:#7B5CFF;--motif:linear-gradient(90deg,#FF4D6D 0 25%,#FFD23F 25% 50%,#39FF88 50% 75%,#4CC9F0 75%) 0 100%/100% 9% no-repeat,linear-gradient(90deg,transparent 0 12.5%,#7B5CFF 12.5% 37.5%,transparent 37.5% 62.5%,#FF4D6D 62.5% 87.5%,transparent 87.5%) 0 91%/100% 9% no-repeat,linear-gradient(90deg,transparent 0 37.5%,#FFD23F 37.5% 62.5%,transparent 62.5%) 0 18%/100% 9% no-repeat,repeating-linear-gradient(90deg,rgba(123,92,255,.22) 0 1px,transparent 1px 8px),repeating-linear-gradient(180deg,rgba(123,92,255,.22) 0 1px,transparent 1px 8px),linear-gradient(160deg,#2A1D63,#120B2E)}
 /* Publicidades: afiche pop rojo y amarillo con trama de puntos */
 [data-th="publicidades-y-jingles"]{--back:#D7263D;--back-line:#FFE066;--accent:#F46036;--motif:radial-gradient(circle,rgba(255,224,102,.55) 0 1.4px,transparent 1.8px) 0 0/9px 9px,radial-gradient(circle at 50% 50%,rgba(255,224,102,.0) 0 30%,rgba(255,224,102,.25) 30% 32%,transparent 32%),repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.10) 0 8deg,transparent 8deg 20deg),linear-gradient(160deg,#E63946,#A4161A)}
+/* Hits del verano: sol sobre el mar, con rayas de reposera abajo */
+[data-th="hits-del-verano"]{--back:#FF7A3D;--back-line:#FFF4C2;--accent:#FFB627;--motif:linear-gradient(180deg,transparent 0 62%,#14B8C4 62% 66%,#0E8FA8 66% 70%,transparent 70%),repeating-linear-gradient(90deg,#FFF4C2 0 10%,#FF5D73 10% 20%) 0 100%/100% 30% no-repeat,radial-gradient(circle closest-side at 50% 52%,#FFE14D 0 46%,rgba(255,225,77,.35) 46% 60%,transparent 61%) 50% 0/100% 62% no-repeat,linear-gradient(180deg,#FF5E62,#FF9A3D 60%)}
 /* Nuevo Milenio: un CD tornasolado sobre azul noche */
 [data-th="nuevo-milenio"]{--back:#141B4D;--back-line:#9EE7FF;--accent:#5B8CFF;--motif:radial-gradient(circle closest-side at 50% 50%,#141B4D 0 13%,rgba(255,255,255,.9) 13% 15%,rgba(255,255,255,.18) 15% 32%,transparent 32% 74%,rgba(255,255,255,.7) 74% 76%,rgba(20,27,77,.0) 76.5%),radial-gradient(circle closest-side at 50% 50%,transparent 0 76%,#141B4D 76.5%),conic-gradient(from 20deg at 50% 50%,#9EE7FF,#FF8FD6,#FFE68C,#8CFFBE,#9EE7FF)}
 /* Lentos: rosa y bordó, con un corazón suave al medio */
@@ -221,6 +223,10 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .errflash{position:fixed;inset:0;z-index:30;pointer-events:none;box-shadow:inset 0 0 0 14px var(--bad),inset 0 0 120px 40px rgba(180,40,30,.55)}
 #fuegos{position:fixed;inset:0;z-index:30;pointer-events:none}
 .result{font-family:var(--f-display);font-weight:800;font-size:clamp(17px,2.2vw,23px);line-height:1.15}
+.revela{display:flex;align-items:center;justify-content:center;gap:12px}
+.revtx{display:grid;gap:4px;text-align:left;min-width:0}
+.tapa{width:76px;height:76px;flex:none;border-radius:8px;object-fit:cover;background:rgba(255,255,255,.08);box-shadow:0 4px 14px rgba(0,0,0,.45);opacity:0;transform:scale(.85);transition:opacity .4s,transform .5s cubic-bezier(.3,1.5,.5,1)}
+.tapa.ok{opacity:1;transform:none}
 .result.ok{color:var(--good)} .result.ko{color:var(--bad)}
 .tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
 .quit{position:absolute;top:2px;right:2px;font-size:12px;color:var(--ink);background:rgba(255,250,235,.6);border-radius:999px;padding:3px 10px;z-index:3}
@@ -691,6 +697,25 @@ function railHTML(p,seat){
   </div>`;
 }
 
+/* tapa del disco al darla vuelta: se le pide a Spotify apenas sale la carta y queda guardada en este dispositivo */
+const TAPAS_KEY="hitster-tapas";let tapas=null;const pidiendo=new Set();
+const tapasMem=()=>tapas||(tapas=(()=>{try{return JSON.parse(localStorage.getItem(TAPAS_KEY))||{}}catch(e){return{}}})());
+const tapaURL=s=>!s||s.fr?null:tapasMem()[s.sk]||(!s.spotify&&s.yt?`https://i.ytimg.com/vi/${s.yt}/mqdefault.jpg`:null);
+function pedirTapa(s){
+  if(!s||s.fr||!s.spotify||tapasMem()[s.sk]||pidiendo.has(s.sk)||!Spotify.connected())return;
+  pidiendo.add(s.sk);
+  Spotify.api("/tracks/"+s.spotify).then(d=>{
+    const im=(d&&d.album&&d.album.images)||[],u=(im.find(i=>i.width>=200&&i.width<=320)||im[1]||im[0]||{}).url;if(!u)return;
+    const m=tapasMem();m[s.sk]=u;const ks=Object.keys(m);if(ks.length>800)delete m[ks[0]];
+    try{localStorage.setItem(TAPAS_KEY,JSON.stringify(m))}catch(e){}
+    document.querySelectorAll("img.tapa").forEach(i=>{if(i.dataset.sk===s.sk)i.src=u});
+  }).catch(()=>{}).finally(()=>pidiendo.delete(s.sk));
+}
+function tapaHTML(s){
+  const u=tapaURL(s);if(!u)pedirTapa(s);
+  if(!u&&!(s.spotify&&Spotify.connected()))return "";
+  return `<img class="tapa" data-sk="${esc(s.sk)}" alt="Tapa del disco" ${u?`src="${u}"`:""} onload="this.classList.add('ok')" onerror="this.remove()">`;
+}
 function stageInner(cw){
   const a=cur();
   const pile=`<div class="pile">${cardDown()}${cardDown()}${state.deck.length?cardDown():""}<span class="pile-n"><span class="mono">${state.deck.length}</span> en el mazo</span></div>`;
@@ -721,8 +746,8 @@ function stageInner(cw){
     }
     return `<div class="note" style="--pc:${a.color}">
         <div class="result ${cls}">${head}</div>
-        <div><b>${esc(s.t)}</b> · ${esc(s.a)} · <span class="mono">${s.y}</span></div>
-        ${s.pe||s.og?`<div class="soft" style="font-size:14px">${ORIGEN(s.mz).de} ${(([es,en])=>`<b style="color:var(--ink)">${esc(es)}</b>${en?` <span style="font-style:italic">(${esc(en)})</span>`:""}`)(String(s.pe||s.og).split(" / "))}</div>`:""}
+        <div class="revela">${tapaHTML(s)}<div class="revtx"><div><b>${esc(s.t)}</b> · ${esc(s.a)} · <span class="mono">${s.y}</span></div>
+        ${s.pe||s.og?`<div class="soft" style="font-size:14px">${ORIGEN(s.mz).de} ${(([es,en])=>`<b style="color:var(--ink)">${esc(es)}</b>${en?` <span style="font-style:italic">(${esc(en)})</span>`:""}`)(String(s.pe||s.og).split(" / "))}</div>`:""}</div></div>
       </div>
       <div class="note"><span class="soft" style="font-size:13px">¿${esc(a.name)} dijo tema y artista antes de darla vuelta?${full?` (ya tiene ${maxTok()} fichas)`:""}</span>
         <div class="tools"><button class="btn small ${state.guess===true?"sel":""}" data-act="guess" data-v="1" ${sinLugar(state.guess)?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state.guess===false?"sel":""}" data-act="guess" data-v="0">No</button></div>
@@ -894,6 +919,7 @@ function render(){
   const turno=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current&&!reduce,antes={};
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();
+  if(state&&state.phase!=="win"&&state.card!=null&&!FR())pedirTapa(song(state.card)); // así al darla vuelta ya está
   if(state&&state.phase==="win"&&(state.winner!==null||state.empate)&&!state.fuegos){state.fuegos=true;save();setTimeout(fuegos,300)}
   const menu=ui.screen==="menu"||ui.screen==="ranking";
   $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();

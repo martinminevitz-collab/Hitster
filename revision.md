@@ -1,8 +1,8 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-06 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-07 por `node tools/biblioteca.mjs`.
 
-**2093 temas** en 20 mazo(s) · **1913 listos para jugar** · 35 para revisar · 0 sin procesar · 110 fuera del mazo · 35 en reserva.
+**2171 temas** en 21 mazo(s) · **1990 listos para jugar** · 35 para revisar · 0 sin procesar · 111 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -215,7 +215,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (110)
+## Fuera del mazo (111)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -278,6 +278,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Young MC | Bust a Move | 1989 | version dudosa: título con agregado |
 | Puff Daddy | I'll Be Missing You | 1997 | no spotify |
 | Illya Kuryaki and the Valderramas | Coolo | 1995 | no spotify, anio distinto |
+| Agapornis | Tan enamorados | 2014 | no musicbrainz |
 | Gazebo | I Like Chopin | 1983 | disco posterior |
 | Opus | Live Is Life | 1984 | version dudosa: vivo/versión, no musicbrainz |
 | Hanson | MMMBop | 1997 | disco posterior, anio distinto |
