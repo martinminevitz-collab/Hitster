@@ -932,7 +932,10 @@ function render(){
   if(state&&state.phase!=="win"&&state.card!=null&&!FR())pedirTapa(song(state.card)); // así al darla vuelta ya está
   if(state&&state.phase==="win"&&(state.winner!==null||state.empate)&&!state.fuegos){state.fuegos=true;save();setTimeout(fuegos,300)}
   const menu=ui.screen==="menu"||ui.screen==="ranking";
+  // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
+  const pant=menu?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
   $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
+  ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
   ui.lastCurrent=inGame?state.current:null;
   if(turno){
