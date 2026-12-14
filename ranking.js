@@ -14,12 +14,11 @@ const Ranking = (() => {
   const idDe = k => k.replace(/[.#$/\[\]]/g, "_"); // las claves de Firebase no admiten esos caracteres
   const porDefecto = n => /^jugador ?\d+$/.test(clave(n)) || /^(equipo|team)\b/.test(clave(n)); // "Jugador 3" o cualquier "Equipo …" no es nadie: no entra al ranking
 
-  /* En el ranking, las mezclas de 3 mazos o más (y "todos mezclados") van juntas en una sola categoría: Mix.
-     Las de 2 mazos siguen siendo su propia categoría. */
+  /* En el ranking, todas las mezclas de mazos (y "todos mezclados") van juntas en una sola categoría: Mix. */
   const grupo = id => {
     id = String(id || "");
     const fr = id.replace(/^mix:/, "").startsWith("frases-");
-    if (id === "todos" || id === "frases-todos" || (id.startsWith("mix:") && id.split("+").length >= 3)) return fr ? "frases-mix" : "mix";
+    if (id === "todos" || id === "frases-todos" || id.startsWith("mix:")) return fr ? "frases-mix" : "mix";
     return id;
   };
 
