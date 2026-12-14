@@ -39,7 +39,7 @@ const Menu = (() => {
   const cover = (z, cls = "") => `<span class="m-cv ${cls}" data-th="${esc(z.id)}"><span class="m-t">${esc(nombre(z))}</span></span>`;
   const lista = () => MAZOS.filter(z => (filtro === "todo" || z.j === filtro) && (!q || (z.nombre + " " + nombre(z)).toLowerCase().includes(q)));
   function nombreId(id) {
-    if (id === TODOS) return "Todos mezclados"; if (id === TODOS_F) return "Mix de frases";
+    if (id === TODOS) return "Todos mezclados"; if (id === TODOS_F) return "Mix de frases"; if (id === "mix" || id === "frases-mix") return "Mix";
     if (String(id).startsWith("mix:")) return id.slice(4).split("+").map(nombreId).join(" + ");
     const z = MAZOS.find(x => x.id === id); if (z) return nombre(z);
     const s = String(id).replace(/^frases-/, "").replace(/-/g, " "); return s.charAt(0).toUpperCase() + s.slice(1);

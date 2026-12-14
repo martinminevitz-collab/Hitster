@@ -14,6 +14,15 @@ const Ranking = (() => {
   const idDe = k => k.replace(/[.#$/\[\]]/g, "_"); // las claves de Firebase no admiten esos caracteres
   const porDefecto = n => /^jugador ?\d+$/.test(clave(n)) || /^(equipo|team)\b/.test(clave(n)); // "Jugador 3" o cualquier "Equipo …" no es nadie: no entra al ranking
 
+  /* En el ranking, las mezclas de 3 mazos o más (y "todos mezclados") van juntas en una sola categoría: Mix.
+     Las de 2 mazos siguen siendo su propia categoría. */
+  const grupo = id => {
+    id = String(id || "");
+    const fr = id.replace(/^mix:/, "").startsWith("frases-");
+    if (id === "todos" || id === "frases-todos" || (id.startsWith("mix:") && id.split("+").length >= 3)) return fr ? "frases-mix" : "mix";
+    return id;
+  };
+
   let estado = { sync: DB_URL ? "pendiente" : "local", error: null };
   const avisos = new Set();
   const avisar = () => avisos.forEach(f => { try { f(); } catch (e) {} });
@@ -89,7 +98,7 @@ const Ranking = (() => {
   function tabla(mazo, filtro) {
     const filas = new Map();
     for (const p of Object.values(datos().partidas)) {
-      if (mazo && p.mazo !== mazo) continue;
+      if (mazo && grupo(p.mazo) !== mazo) continue;
       if (filtro && !filtro(p.mazo || "")) continue;
       for (const j of p.jugadores || []) {
         const k = clave(j.nombre);
@@ -115,7 +124,7 @@ const Ranking = (() => {
      Si hay empate, se queda el que lo logró primero. */
   function records(mazo, filtro, frases) {
     const ps = Object.values(datos().partidas)
-      .filter(p => (!mazo || p.mazo === mazo) && (!filtro || filtro(p.mazo || "")))
+      .filter(p => (!mazo || grupo(p.mazo) === mazo) && (!filtro || filtro(p.mazo || "")))
       .sort((a, b) => String(a.fecha).localeCompare(String(b.fecha)));
     const mejor = {}, poner = (id, j, valor) => { if (valor > 0 && (!mejor[id] || valor > mejor[id].valor)) mejor[id] = { nombre: j.nombre, valor }; };
     const racha = new Map(), jugadas = new Map();
@@ -142,7 +151,7 @@ const Ranking = (() => {
     return R.filter(([id]) => mejor[id]).map(([id, titulo, txt]) => ({ id, titulo, nombre: mejor[id].nombre, texto: txt(mejor[id].valor) }));
   }
 
-  function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => p.mazo))]; }
+  function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
   return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto,
