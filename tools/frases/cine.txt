@@ -56,7 +56,7 @@ Tim Allen (Buzz) y Tom Hanks (Woody) | You are a toy! You aren't the real Buzz L
 Kate Winslet (Rose) | I'll never let go, Jack. I'll never let go | 1997 | youtube:ohox-eiFBKw, desde:14, corta:27.1, hasta:31 | «Titanic», en el agua helada | Nunca te voy a soltar, Jack. Nunca te voy a soltar
 Keanu Reeves (Neo) | I know kung fu | 1999 | youtube:0YhJxJZOWBw, desde:47, corta:54.9, hasta:59 | «Matrix», después de que le cargan el programa en la cabeza | Sé kung fu
 Russell Crowe (Máximo) | Are you not entertained? Are you not entertained? Is this not why you are here? | 2000 | youtube:Of_jyeDZ3Sg, desde:7.4, corta:14.4, hasta:18.9 | «Gladiador», en la arena | ¿No se divierten? ¿No se divierten? ¿No es para esto que vinieron?
-Ellen DeGeneres (voz de Dory) | Just keep swimming, just keep swimming, just keep swimming, swimming, swimming | 2003 | youtube:rBpN752FZQM, pendiente, fuera | «Buscando a Nemo» | Sigue nadando, sigue nadando, sigue nadando
+Ellen DeGeneres (voz de Dory) | Just keep swimming, just keep swimming, just keep swimming, swimming, swimming | 2003 | youtube:N2j7IKkZz_s, desde:167, corta:178.5, hasta:184 | «Buscando a Nemo» | Sigue nadando, sigue nadando, sigue nadando
 Johnny Depp (Jack Sparrow) | But why is the rum gone? | 2003 | youtube:B_AJ__5Jj_A, desde:20.9, corta:44.4, hasta:46.8 | «Piratas del Caribe: la maldición del Perla Negra» | ¿Pero por qué se acabó el ron?
 Liam Neeson (Bryan Mills) | I will look for you, I will find you, and I will kill you | 2008 | youtube:jZOywn1qArI, desde:16.5, corta:35.4, hasta:43.8 | «Búsqueda implacable (Taken)», por teléfono con el secuestrador | Te voy a buscar, te voy a encontrar y te voy a matar
 Gloria Swanson (Norma Desmond) | All right, Mr. DeMille, I'm ready for my close-up | 1950 | youtube:jMTT0LW0M_Y, desde:106, corta:115.7, hasta:120 | «El ocaso de una vida (Sunset Boulevard)», en la escena final | Muy bien, señor DeMille, estoy lista para mi primer plano
@@ -87,3 +87,25 @@ Woody (doblaje latino) | ¡Eres un juguete! | 1995 | youtube:Ugf3xTMqnDQ, desde:
 Shrek (doblaje latino) | Los ogros son como las cebollas. ¡Capas! Las cebollas tienen capas, los ogros tienen capas | 2001 | youtube:CNg0JO3xk40, desde:8, corta:24.5, hasta:29 | «Shrek», charlando con el Burro
 Dory (doblaje latino) | Sigue nadando, sigue nadando, sigue nadando, nadando, nadando | 2003 | youtube:_S9rdl4UKyk, desde:0, corta:6.2, hasta:11 | «Buscando a Nemo»
 Estelle Reiner (clienta) | I'll have what she's having | 1989 | youtube:6pQgbEEFPq0, desde:170, corta:178, hasta:183 | «Cuando Harry conoció a Sally», en el restaurante, después de que Meg Ryan finge el orgasmo | Quiero lo mismo que ella
+Marlon Brando (Terry Malloy) | I coulda had class. I coulda been a contender. I coulda been somebody | 1954 | youtube:Mafetl4fhcQ, desde:253, corta:265.9, hasta:271 | «Nido de ratas (On the Waterfront)», en el taxi con su hermano | Podría haber tenido clase. Podría haber sido un contendiente. Podría haber sido alguien
+Tom Hanks (Jimmy Dugan) | Are you crying? There's no crying! There's no crying in baseball! | 1992 | youtube:cx2Sps9aMcY, desde:2, corta:15.3, hasta:20 | «Un equipo muy especial (A League of Their Own)» | ¿Estás llorando? ¡No se llora! ¡En el béisbol no se llora!
+Bette Davis (Margo Channing) | Fasten your seatbelts. It's going to be a bumpy night | 1950 | youtube:qRwXGlJJFuQ, desde:67, corta:79.3, hasta:83 | «La malvada (All About Eve)» | Abróchense los cinturones: va a ser una noche movida
+Jack Nicholson (coronel Jessup) | You want the truth? You can't handle the truth! | 1992 | pendiente | «Cuestión de honor (A Few Good Men)», en el juicio | ¿Querés la verdad? ¡No podés con la verdad!
+Arnold Schwarzenegger (Dutch) | Get to the chopper! | 1987 | pendiente | «Depredador» | ¡Al helicóptero!
+Tom Hanks (Forrest Gump) | Stupid is as stupid does | 1994 | pendiente | «Forrest Gump» | Tonto es el que hace tonterías
+Daniel Day-Lewis (Daniel Plainview) | I drink your milkshake! I drink it up! | 2007 | pendiente | «Petróleo sangriento (There Will Be Blood)» | ¡Me tomo tu licuado! ¡Me lo tomo todo!
+Matthew McConaughey (Wooderson) | Alright, alright, alright | 1993 | pendiente | «Rebeldes y confundidos (Dazed and Confused)» | Bueno, bueno, bueno
+Renée Zellweger (Dorothy) | Shut up. Just shut up. You had me at hello | 1996 | pendiente | «Jerry Maguire» | Callate. Callate. Me conquistaste con el «hola»
+Michael Keaton (Batman) | I'm Batman | 1989 | pendiente | «Batman», en la terraza | Soy Batman
+Sean Connery (James Bond) | Bond. James Bond | 1962 | pendiente | «El satánico Dr. No», en el casino, la primera vez que se presenta | Bond. James Bond
+Gene Wilder (Willy Wonka) | You get nothing! You lose! Good day, sir! | 1971 | pendiente | «Willy Wonka y la fábrica de chocolate» | ¡No te llevás nada! ¡Perdiste! ¡Buenos días, señor!
+Ewan McGregor (Obi-Wan Kenobi) | You were the chosen one! It was said that you would destroy the Sith, not join them! | 2005 | pendiente | «Star Wars: La venganza de los Sith», en Mustafar | ¡Eras el elegido! ¡Se decía que ibas a destruir a los Sith, no a unirte a ellos!
+Jim Carrey (Truman) | Good morning! And in case I don't see ya, good afternoon, good evening, and good night! | 1998 | pendiente | «The Truman Show» | ¡Buen día! Y por si no los veo: ¡buenas tardes, buenas noches y que descansen!
+Matt Damon (Mark Watney) | I'm gonna have to science the shit out of this | 2015 | pendiente | «Misión rescate (The Martian)» | Voy a tener que resolver esto a pura ciencia
+Sigourney Weaver (Ripley) | Get away from her, you bitch! | 1986 | pendiente | «Aliens» | ¡Alejate de ella, maldita!
+Tom Hanks (Chuck Noland) | Wilson! Wilson! I'm sorry! | 2000 | pendiente | «Náufrago», cuando se le escapa la pelota en el mar | ¡Wilson! ¡Wilson! ¡Perdón!
+Burro (doblaje latino) | ¿Ya llegamos? | 2004 | pendiente | «Shrek 2», en el viaje a Muy Muy Lejano
+Edna Moda (doblaje latino) | ¡Sin capas! | 2004 | pendiente | «Los Increíbles»
+Maestro Oogway (doblaje latino) | El ayer es historia, el mañana es un misterio, pero el hoy es un obsequio: por eso se llama presente | 2008 | pendiente | «Kung Fu Panda»
+Roz (doblaje latino) | Te estoy vigilando, Wazowski. Siempre vigilando | 2001 | pendiente | «Monsters, Inc.»
+Scar (doblaje latino) | ¡Larga vida al rey! | 1994 | pendiente | «El rey león», antes de soltar a Mufasa

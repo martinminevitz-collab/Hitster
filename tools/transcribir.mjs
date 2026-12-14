@@ -110,13 +110,13 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
     const tiene = o.some(x => x.startsWith("corta:"));
     if (COMPARAR ? (!tiene || o.includes("pendiente") || o.includes("fuera")) : (!o.includes("pendiente") || (o.includes("fuera") && !BUSCAR) || tiene)) continue;
     const yt = ((o.find(x => x.startsWith("youtube:")) || "").match(/([\w-]{11})/) || [])[1];
-    if (!yt) continue;
+    if (!yt && !BUSCAR) continue; // sin video: con --buscar se le busca uno
     hechas++;
     process.stdout.write(`${mazo}: ${p[0]} — «${p[1]}» … `);
     let r = null, error = null, video = yt;
     const sirve = x => x && x.corta - x.desde >= 1.5; // tiene que quedar algo para escuchar antes del corte
     const probar = id => { try { const x = buscar(p[1], transcribir(id)); return sirve(x) ? x : null; } catch (e) { error = String(e.stderr || e.message).split("\n").find(Boolean); return null; } };
-    if (!o.includes("fuera")) r = probar(yt);
+    if (yt && !o.includes("fuera")) r = probar(yt);
     if (!r && BUSCAR) for (const id of await candidatos(p[1], p[0], [yt])) { if ((r = probar(id))) { video = id; error = null; break; } }
     if (!r) { console.log(error ? "no se pudo: " + error : `no la encontré en los primeros ${MIN} minutos`); res.push({ mazo, quien: p[0], frase: p[1], yt, error: error || "no encontrada" }); continue; }
     if (video !== yt) process.stdout.write(`(video nuevo ${video}) `);
