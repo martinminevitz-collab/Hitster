@@ -1,0 +1,36 @@
+# nombre: Dibujos y series
+# pregunta: de qué dibujo o serie es
+# formato: quién | frase completa | año | youtube:ID, desde:S, corta:S, hasta:S (segundos del video) | contexto | traducción
+# Los dibujos van doblados al castellano; las series, en su idioma original con la traducción.
+Bob Esponja | ¡Estoy listo, estoy listo, estoy listo! | 1999 | youtube:ehkmeKQ0-oY, desde:0, corta:9.9, hasta:14 | «Bob Esponja», yendo a pedir trabajo al Crustáceo Cascarudo
+Patricio Estrella | No, ¡este es Patricio! | 2001 | youtube:EX6JVFOLpnY, desde:0, corta:5.4, hasta:10 | «Bob Esponja», atendiendo el teléfono del Crustáceo Cascarudo
+Patricio Estrella | ¿La mayonesa es un instrumento? | 2001 | youtube:l5XdjvmTABU, desde:0, corta:8.1, hasta:13 | «Bob Esponja», ensayando con la banda de Calamardo
+Pinky y Cerebro | —¿Qué vamos a hacer mañana en la noche, Cerebro? —Lo mismo que hacemos todas las noches, Pinky: ¡tratar de conquistar el mundo! | 1995 | youtube:25O-gK8D_z8, desde:0, corta:14.5, hasta:19 | «Pinky y Cerebro», al empezar cada capítulo
+El villano de turno | ¡Y me hubiera salido con la mía, si no fuera por ustedes, chicos entrometidos! | 1969 | youtube:qBIpQcjSyOk, pendiente | «Scooby-Doo», cuando le sacan la máscara al fantasma
+Jessie y James (Equipo Rocket) | ¡Prepárense para los problemas! ¡Y más vale que teman! | 1997 | youtube:rHKYut9dXF4, desde:0, corta:2.1, hasta:6 | «Pokémon», el lema del Equipo Rocket
+Vegeta | ¡Es de más de 8000! | 1989 | youtube:PoXIBzzxmpA, desde:0, corta:11.7, hasta:15 | «Dragon Ball Z», midiendo el poder de Goku con el rastreador
+Sailor Moon | ¡Te castigaré en el nombre de la Luna! | 1992 | youtube:xFsPJDtCVoY, desde:2, corta:13.8, hasta:18 | «Sailor Moon», antes de cada pelea
+Seiya | ¡Meteoro de Pegaso! | 1986 | youtube:5V5Y9Dh4LAM, desde:93, corta:102.6, hasta:107 | «Los Caballeros del Zodíaco», peleando contra Aldebarán
+Doña Florinda | ¡Vámonos, tesoro! No te juntes con esta chusma | 1973 | youtube:8pqsrd2whag, desde:0, corta:1.7, hasta:6 | «El Chavo del 8», llevándose a Quico
+Quico | ¡Cállate, cállate, cállate, que me desesperas! | 1973 | youtube:AEJdx03YcrU, desde:0, corta:15.7, hasta:19 | «El Chavo del 8»
+Señor Barriga | ¡Tenía que ser el Chavo del 8! | 1973 | youtube:r2DNyYTxOs4, pendiente | «El Chavo del 8», cada vez que llega a la vecindad
+El Chavo | Se me chispoteó | 1973 | youtube:09umycdTN4A, pendiente | «El Chavo del 8», cuando se le escapa algo que no tenía que decir
+Chapulín Colorado | ¡Síganme los buenos! | 1973 | youtube:yhL4R0X9rfA, desde:0, corta:0.3, hasta:4 | «El Chapulín Colorado»
+Apu | ¡Gracias, vuelva prontos! | 1990 | youtube:S61QvaLNxeI, desde:0, corta:5.6, hasta:9 | «Los Simpson», despidiendo a los clientes del Kwik-E-Mart
+Bart Simpson | ¡Multiplícate por cero! | 1997 | youtube:CqNGA4_ZJPc, desde:0, corta:8, hasta:12 | «Los Simpson»
+Homero Simpson | Sin televisión y sin cerveza, Homero pierde la cabeza | 1994 | youtube:9MhEFyp545I, pendiente | «Los Simpson», en el especial de terror que imita a «El resplandor»
+Homero Simpson | A la grande le puse Cuca | 1997 | youtube:tRHmH9rvLd0, desde:15, corta:24.1, hasta:28 | «Los Simpson»
+Phineas | Ferb, ya sé lo que vamos a hacer hoy | 2007 | youtube:DdIJTlYGubQ, desde:0, corta:1.9, hasta:7 | «Phineas y Ferb», al arrancar cada aventura
+Doofenshmirtz | ¡Maldito seas, Perry el ornitorrinco! | 2007 | youtube:OQ65epyb8KQ, pendiente | «Phineas y Ferb», cada vez que Perry le arruina un plan
+Bugs Bunny | ¿Qué hay de nuevo, viejo? | 1940 | youtube:H6PnUCdbnn4, desde:0, corta:6.9, hasta:11 | «Looney Tunes», comiendo una zanahoria
+Porky | ¡Eso es todo, amigos! | 1937 | youtube:mDr7mTrYthU, desde:0, corta:2.4, hasta:6 | «Looney Tunes», al final de cada corto
+Barney Stinson (Neil Patrick Harris) | Legen… wait for it… dary! | 2005 | youtube:yoMp1l16uZo, desde:0, corta:2.3, hasta:6 | «How I Met Your Mother» | Legen… esperá… dario
+Michael Scott (Steve Carell) | No, God! No, God, please, no! No! No! Nooo! | 2009 | youtube:31g0YE61PLQ, desde:0, corta:5.7, hasta:11 | «The Office», cuando vuelve Toby | ¡No, Dios! ¡No, Dios, por favor, no! ¡No! ¡No! ¡Nooo!
+Dwight Schrute (Rainn Wilson) | Identity theft is not a joke, Jim! Millions of families suffer every year! | 2007 | youtube:5f5ni0zpl5E, desde:0, corta:7.9, hasta:13 | «The Office», cuando Jim se disfraza de él | ¡Robar una identidad no es un chiste, Jim! ¡Millones de familias sufren cada año!
+Dr. House (Hugh Laurie) | Everybody lies | 2004 | youtube:CZR2k5c_198, desde:0, corta:6.2, hasta:10 | «Dr. House» | Todos mienten
+Hodor | Hold the door! Hold the door! Hold the door… Hodor | 2016 | youtube:5DoBY8M_bCg, desde:22, corta:45.6, hasta:50 | «Game of Thrones», cuando se descubre de dónde viene su nombre | ¡Sostené la puerta!
+Cersei Lannister (Lena Headey) | When you play the game of thrones, you win or you die | 2011 | youtube:RzRbFDWy_lE, desde:0, corta:2.9, hasta:8 | «Game of Thrones», hablando con Ned Stark | Cuando jugás al juego de tronos, ganás o morís
+Tyrion Lannister (Peter Dinklage) | That's what I do: I drink and I know things | 2016 | youtube:GYh7smM6YpM, desde:0, corta:6.1, hasta:10 | «Game of Thrones» | Eso es lo que hago: tomo y sé cosas
+Kramer (Michael Richards) | These pretzels are making me thirsty! | 1993 | youtube:nIypMI_zXSQ, desde:6, corta:15.3, hasta:19 | «Seinfeld», ensayando su única línea en una película de Woody Allen | ¡Estos pretzels me están dando sed!
+Jack Shephard (Matthew Fox) | We have to go back, Kate! We have to go back! | 2007 | youtube:83S03C_7OLU, desde:220, corta:267.3, hasta:272 | «Lost», en el final de la tercera temporada | ¡Tenemos que volver, Kate! ¡Tenemos que volver!
+Nairobi (Alba Flores) | ¡Que empiece el matriarcado! | 2019 | youtube:3FLkErCSEk4, pendiente | «La casa de papel», tomando el mando del atraco

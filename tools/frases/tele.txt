@@ -21,35 +21,35 @@ Charlie Sheen | I have a different brain, I have a different heart. I got tiger 
 Jennifer Lawrence | You guys are just standing up 'cause you feel bad that I fell, and that's really embarrassing | 2013 | youtube:WDU7zLAd2-U, desde:95, corta:110.2, hasta:116, fuera | Al ganar el Oscar a mejor actriz, después de caerse en la escalera del escenario | Ustedes se paran nada más porque les da lástima que me caí, y eso da muchísima vergüenza
 Matthew McConaughey | Somebody asked me: who's your hero? And I said: it's me in ten years | 2014 | youtube:wD2cVhC-63I, desde:206, corta:221, hasta:225 | Al ganar el Oscar a mejor actor por «El club de los desahuciados» | Alguien me preguntó: ¿quién es tu héroe? Y le dije: soy yo dentro de diez años
 Kanye West | Yo, Taylor, I'm really happy for you, I'mma let you finish, but Beyoncé had one of the best videos of all time! | 2009 | youtube:PwTx1VuMlqo, desde:0.7, corta:12, hasta:16.4 | Subiendo al escenario de los premios MTV mientras hablaba Taylor Swift | Taylor, me alegro mucho por vos, te voy a dejar terminar, ¡pero Beyoncé tuvo uno de los mejores videos de todos los tiempos!
-Ed Sullivan | Ladies and gentlemen… the Beatles! | 1964 | youtube:Qxn36MbVu34, pendiente | Presentando a los Beatles en su primera vez en la televisión de Estados Unidos | Damas y caballeros… ¡los Beatles!
+Ed Sullivan | Ladies and gentlemen… the Beatles! | 1964 | youtube:Qxn36MbVu34, desde:10, corta:18.7, hasta:23 | Presentando a los Beatles en su primera vez en la televisión de Estados Unidos | Damas y caballeros… ¡los Beatles!
 Richard Nixon | Sock it to me? | 1968 | youtube:GXf9FsjLcOM, pendiente | Apareciendo por sorpresa en el programa de humor «Laugh-In», en plena campaña presidencial | ¿Me la dan a mí?
-Príncipe Carlos | —And I suppose in love? —Of course. —Whatever «in love» means | 1981 | youtube:eUtF034h41Q, pendiente | En la entrevista por su compromiso con Lady Di | —¿Y supongo que enamorados? —Por supuesto. —Lo que sea que signifique «enamorados»
-Lady Di | Well, there were three of us in this marriage, so it was a bit crowded | 1995 | youtube:Ocw_OXfZckU, pendiente | En la famosa entrevista de la BBC, hablando de Camilla | Bueno, éramos tres en este matrimonio, así que estaba un poco lleno
-Seinfeld (el nazi de la sopa) | No soup for you! | 1995 | youtube:ryNxl-lpOME, pendiente | En la serie «Seinfeld» | ¡No hay sopa para vos!
-Ross (David Schwimmer) | We were on a break! | 1997 | youtube:6OHTvBhwHdo, pendiente | En la serie «Friends», peleando con Rachel | ¡Nos habíamos dado un tiempo!
-Anne Robinson | You are the weakest link. Goodbye! | 2000 | youtube:1Q-F27sA9G4, pendiente | Conduciendo el programa de preguntas «The Weakest Link» | Sos el eslabón más débil. ¡Adiós!
-Donald Trump | You're fired! | 2010 | youtube:ekUJPxMqteY, pendiente | Conduciendo el reality «The Celebrity Apprentice» | ¡Estás despedido!
-Walter White (Bryan Cranston) | I am not in danger, Skyler. I am the danger. A guy opens his door and gets shot, and you think that of me? No. I am the one who knocks! | 2011 | youtube:Ca3kPemW2CE, pendiente | En la serie «Breaking Bad» | No estoy en peligro, Skyler. Yo soy el peligro. ¿Un tipo abre la puerta y le disparan, y pensás eso de mí? No. ¡Yo soy el que golpea la puerta!
-Walter White (Bryan Cranston) | —Say my name. —Heisenberg. —You're goddamn right | 2012 | youtube:MPYlxeG-8_w, pendiente | En la serie «Breaking Bad» | —Decí mi nombre. —Heisenberg. —Exactamente
-Anne Hathaway | It came true! | 2013 | youtube:k_b5xav1jls, pendiente | Al ganar el Oscar a mejor actriz de reparto por «Los miserables» | ¡Se hizo realidad!
-Frances McDormand | I have two words to leave with you tonight, ladies and gentlemen: inclusion rider | 2018 | youtube:4gU6CpQk6BE, pendiente | Al ganar el Oscar a mejor actriz, después de pedir que se pararan todas las mujeres nominadas | Les dejo dos palabras esta noche, damas y caballeros: cláusula de inclusión
+Príncipe Carlos | —And I suppose in love? —Of course. —Whatever «in love» means | 1981 | youtube:eUtF034h41Q, desde:0, corta:5.7, hasta:10 | En la entrevista por su compromiso con Lady Di | —¿Y supongo que enamorados? —Por supuesto. —Lo que sea que signifique «enamorados»
+Lady Di | Well, there were three of us in this marriage, so it was a bit crowded | 1995 | youtube:Ocw_OXfZckU, desde:0, corta:10.7, hasta:15 | En la famosa entrevista de la BBC, hablando de Camilla | Bueno, éramos tres en este matrimonio, así que estaba un poco lleno
+Seinfeld (el nazi de la sopa) | No soup for you! | 1995 | youtube:ryNxl-lpOME, desde:110, corta:119.4, hasta:123 | En la serie «Seinfeld» | ¡No hay sopa para vos!
+Ross (David Schwimmer) | We were on a break! | 1997 | youtube:6OHTvBhwHdo, desde:42, corta:50.8, hasta:56 | En la serie «Friends», peleando con Rachel | ¡Nos habíamos dado un tiempo!
+Anne Robinson | You are the weakest link. Goodbye! | 2000 | youtube:1Q-F27sA9G4, desde:0, corta:2.7, hasta:8 | Conduciendo el programa de preguntas «The Weakest Link» | Sos el eslabón más débil. ¡Adiós!
+Donald Trump | You're fired! | 2010 | youtube:ekUJPxMqteY, desde:1, corta:10, hasta:14 | Conduciendo el reality «The Celebrity Apprentice» | ¡Estás despedido!
+Walter White (Bryan Cranston) | I am not in danger, Skyler. I am the danger. A guy opens his door and gets shot, and you think that of me? No. I am the one who knocks! | 2011 | youtube:Ca3kPemW2CE, desde:35, corta:52.5, hasta:61 | En la serie «Breaking Bad» | No estoy en peligro, Skyler. Yo soy el peligro. ¿Un tipo abre la puerta y le disparan, y pensás eso de mí? No. ¡Yo soy el que golpea la puerta!
+Walter White (Bryan Cranston) | —Say my name. —Heisenberg. —You're goddamn right | 2012 | youtube:MPYlxeG-8_w, desde:155, corta:174.7, hasta:179 | En la serie «Breaking Bad» | —Decí mi nombre. —Heisenberg. —Exactamente
+Anne Hathaway | It came true! | 2013 | youtube:k_b5xav1jls, desde:122, corta:131.3, hasta:135 | Al ganar el Oscar a mejor actriz de reparto por «Los miserables» | ¡Se hizo realidad!
+Frances McDormand | I have two words to leave with you tonight, ladies and gentlemen: inclusion rider | 2018 | youtube:4gU6CpQk6BE, desde:247, corta:257.9, hasta:269 | Al ganar el Oscar a mejor actriz, después de pedir que se pararan todas las mujeres nominadas | Les dejo dos palabras esta noche, damas y caballeros: cláusula de inclusión
 Bong Joon-ho | I'm ready to drink tonight, until next morning | 2020 | youtube:ekMl5VHBH4I, pendiente | Al ganar el Oscar a mejor director por «Parásitos» | Estoy listo para tomar esta noche, hasta mañana a la mañana
-Chapulín Colorado (Roberto Gómez Bolaños) | ¡No contaban con mi astucia! | 1973 | youtube:TvioHO4ps2g, pendiente | En «El Chapulín Colorado»
-Chavo del 8 (Roberto Gómez Bolaños) | Fue sin querer queriendo | 1973 | youtube:gMtQrSIfMKs, pendiente | En «El Chavo del 8»
+Chapulín Colorado (Roberto Gómez Bolaños) | ¡No contaban con mi astucia! | 1973 | youtube:TvioHO4ps2g, desde:7, corta:17.7, hasta:22 | En «El Chapulín Colorado»
+Chavo del 8 (Roberto Gómez Bolaños) | Fue sin querer queriendo | 1973 | youtube:gMtQrSIfMKs, desde:0, corta:4.4, hasta:9 | En «El Chavo del 8»
 Homero Simpson | D'oh! | 1989 | youtube:cnaeIAEp2pU, pendiente | En «Los Simpson»
-Bart Simpson | ¡Ay, caramba! | 1990 | youtube:pCH1YHzlWZw, pendiente | En «Los Simpson»
-Pepe Argento (Guillermo Francella) | ¡Pedazo de boludo! | 2005 | youtube:4aYIQvQDg5Q, pendiente | En «Casados con hijos»
-Ned Stark (Sean Bean) | Winter is coming | 2011 | youtube:DuG5B_SyqKw, pendiente | En el primer capítulo de «Game of Thrones» | Se viene el invierno
-Don Ramón (Ramón Valdés) | ¡Toma! Y no te doy otra nomás porque… | 1973 | youtube:Z4RfHCSMBW8, pendiente | En «El Chavo del 8», después de darle un coscorrón a Kiko
-Ralph Wiggum | Me fail English? That's unpossible! | 1994 | youtube:JXFGy10b7Js, pendiente | En «Los Simpson» | ¿Yo, reprobado en inglés? ¡Eso es imposiblemente!
-George Costanza (Jason Alexander) y Frank Costanza | Serenity now! | 1997 | youtube:auNAvO4NQnY, pendiente | En la serie «Seinfeld» | ¡Serenidad ya!
-Elaine (Julia Louis-Dreyfus) | Yada, yada, yada | 1997 | youtube:3CKyWu87W78, pendiente | En la serie «Seinfeld» | Bla, bla, bla
-Joey (Matt LeBlanc) | How you doin'? | 1998 | youtube:Iht75-LF7mE, pendiente | En la serie «Friends» | ¿Cómo andás?
-Carrie Bradshaw (Sarah Jessica Parker) | I couldn't help but wonder… | 1998 | youtube:OaCcm0neDhk, pendiente | En la serie «Sex and the City» | No pude evitar preguntarme…
-Ross (David Schwimmer) | Pivot! Pivot! Pivot! | 1999 | youtube:L_PWbnHABsM, pendiente | En la serie «Friends», subiendo un sillón por la escalera | ¡Girá! ¡Girá! ¡Girá!
-Michael Scott (Steve Carell) | That's what she said! | 2005 | youtube:KXlkmPXDvqU, pendiente | En la serie «The Office» | ¡Eso es lo que ella dijo!
-Jesse Pinkman (Aaron Paul) | Yeah, science! | 2008 | youtube:-iUVhv_sDhA, pendiente | En la serie «Breaking Bad» | ¡Sí, ciencia!
-Sheldon Cooper (Jim Parsons) | Bazinga! | 2010 | youtube:qH1VOy7HKRs, pendiente | En la serie «The Big Bang Theory», en la pileta de pelotitas | ¡Bazinga!
-Ygritte (Rose Leslie) | You know nothing, Jon Snow | 2013 | youtube:Pkyy57iMaB0, pendiente | En la serie «Game of Thrones» | No sabés nada, Jon Snow
-Eleven (Millie Bobby Brown) | Friends don't lie | 2017 | youtube:4kL4IxCaN0s, pendiente | En la serie «Stranger Things» | Los amigos no mienten
-Mauro Viale | Usted se tiene que arrepentir de lo que dijo | 2004 | youtube:RcAP6hl7T0g, pendiente | En su programa, en la pelea en vivo con Alberto Samid
+Bart Simpson | ¡Ay, caramba! | 1990 | youtube:pCH1YHzlWZw, desde:2, corta:10.4, hasta:15 | En «Los Simpson»
+Pepe Argento (Guillermo Francella) | ¡Pedazo de boludo! | 2005 | youtube:4aYIQvQDg5Q, desde:0, corta:6.4, hasta:11 | En «Casados con hijos»
+Ned Stark (Sean Bean) | Winter is coming | 2011 | youtube:DuG5B_SyqKw, desde:168, corta:176, hasta:180 | En el primer capítulo de «Game of Thrones» | Se viene el invierno
+Don Ramón (Ramón Valdés) | ¡Toma! Y no te doy otra nomás porque… | 1973 | youtube:Z4RfHCSMBW8, desde:0, corta:8.6, hasta:12 | En «El Chavo del 8», después de darle un coscorrón a Kiko
+Ralph Wiggum | Me fail English? That's unpossible! | 1994 | youtube:JXFGy10b7Js, desde:2, corta:11.9, hasta:17 | En «Los Simpson» | ¿Yo, reprobado en inglés? ¡Eso es imposiblemente!
+George Costanza (Jason Alexander) y Frank Costanza | Serenity now! | 1997 | youtube:auNAvO4NQnY, desde:14, corta:22.8, hasta:26 | En la serie «Seinfeld» | ¡Serenidad ya!
+Elaine (Julia Louis-Dreyfus) | Yada, yada, yada | 1997 | youtube:3CKyWu87W78, desde:53, corta:61.7, hasta:65 | En la serie «Seinfeld» | Bla, bla, bla
+Joey (Matt LeBlanc) | How you doin'? | 1998 | youtube:Iht75-LF7mE, desde:0, corta:2.7, hasta:7 | En la serie «Friends» | ¿Cómo andás?
+Carrie Bradshaw (Sarah Jessica Parker) | I couldn't help but wonder… | 1998 | youtube:OaCcm0neDhk, desde:0, corta:11.8, hasta:33 | En la serie «Sex and the City» | No pude evitar preguntarme…
+Ross (David Schwimmer) | Pivot! Pivot! Pivot! | 1999 | youtube:L_PWbnHABsM, desde:71, corta:85.1, hasta:89 | En la serie «Friends», subiendo un sillón por la escalera | ¡Girá! ¡Girá! ¡Girá!
+Michael Scott (Steve Carell) | That's what she said! | 2005 | youtube:KXlkmPXDvqU, desde:0, corta:7.5, hasta:11 | En la serie «The Office» | ¡Eso es lo que ella dijo!
+Jesse Pinkman (Aaron Paul) | Yeah, science! | 2008 | youtube:-iUVhv_sDhA, desde:20, corta:30.6, hasta:35 | En la serie «Breaking Bad» | ¡Sí, ciencia!
+Sheldon Cooper (Jim Parsons) | Bazinga! | 2010 | youtube:qH1VOy7HKRs, desde:89, corta:97, hasta:102 | En la serie «The Big Bang Theory», en la pileta de pelotitas | ¡Bazinga!
+Ygritte (Rose Leslie) | You know nothing, Jon Snow | 2013 | youtube:Pkyy57iMaB0, desde:0, corta:2.3, hasta:7 | En la serie «Game of Thrones» | No sabés nada, Jon Snow
+Eleven (Millie Bobby Brown) | Friends don't lie | 2017 | youtube:4kL4IxCaN0s, desde:0, corta:3.8, hasta:7 | En la serie «Stranger Things» | Los amigos no mienten
+Mauro Viale | Usted se tiene que arrepentir de lo que dijo | 2004 | youtube:RcAP6hl7T0g, desde:39, corta:48.5, hasta:52 | En su programa, en la pelea en vivo con Alberto Samid

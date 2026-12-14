@@ -15,6 +15,7 @@
  *
  * Uso:
  *   node tools/transcribir.mjs [--mazo chimentos] [--max 5] [--minutos 5] [--guardar]
+ *   --activar   con --guardar: además les saca «pendiente», así entran directo al juego
  *   --comparar  en vez de las pendientes, prueba con las que ya están marcadas a mano y muestra las dos cosas
  */
 import fs from "node:fs";
@@ -27,7 +28,7 @@ const DIR = path.join(ROOT, "tools", "frases");
 const H = process.env.HITSTER_HERRAMIENTAS || "C:\\Users\\100po\\hitster-herramientas";
 const AUDIO = path.join(H, "audio");
 const arg = (k, def) => { const i = process.argv.indexOf("--" + k); return i > 0 ? process.argv[i + 1] : def; };
-const MAZO = arg("mazo", null), MAX = Number(arg("max", 1e9)), MIN = Number(arg("minutos", 5)), GUARDAR = process.argv.includes("--guardar"), COMPARAR = process.argv.includes("--comparar");
+const MAZO = arg("mazo", null), MAX = Number(arg("max", 1e9)), MIN = Number(arg("minutos", 5)), GUARDAR = process.argv.includes("--guardar"), COMPARAR = process.argv.includes("--comparar"), ACTIVAR = process.argv.includes("--activar");
 fs.mkdirSync(AUDIO, { recursive: true });
 
 const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9ñ' ]+/g, " ").replace(/'/g, "").trim();
@@ -102,7 +103,7 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
     if (COMPARAR) console.log(`    marcado a mano: ${o.filter(x => /^(desde|corta|hasta):/.test(x)).join(", ")}`);
     res.push({ mazo, quien: p[0], frase: p[1], yt, ...r });
     if (GUARDAR && !COMPARAR) {
-      const yo = o.find(x => x.startsWith("youtube:")), resto = o.filter(x => !x.startsWith("youtube:") && !/^(desde|corta|hasta):/.test(x));
+      const yo = o.find(x => x.startsWith("youtube:")), resto = o.filter(x => !x.startsWith("youtube:") && !/^(desde|corta|hasta):/.test(x) && !(ACTIVAR && x === "pendiente"));
       p[3] = [yo, "desde:" + r.desde, "corta:" + r.corta, "hasta:" + r.hasta, ...resto].join(", ");
       lineas[i] = p.join(" | ");
       cambio = true;
