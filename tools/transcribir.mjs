@@ -17,6 +17,8 @@
  *   node tools/transcribir.mjs [--mazo chimentos] [--max 5] [--minutos 5] [--guardar]
  *   --activar   con --guardar: además les saca «pendiente», así entran directo al juego
  *   --comparar  en vez de las pendientes, prueba con las que ya están marcadas a mano y muestra las dos cosas
+ *   --buscar    si la frase no aparece en su video (o el video no se puede ver en el juego), busca otros videos
+ *               cortos en YouTube con la frase y prueba hasta encontrarla; si la encuentra, cambia el video
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -28,7 +30,7 @@ const DIR = path.join(ROOT, "tools", "frases");
 const H = process.env.HITSTER_HERRAMIENTAS || "C:\\Users\\100po\\hitster-herramientas";
 const AUDIO = path.join(H, "audio");
 const arg = (k, def) => { const i = process.argv.indexOf("--" + k); return i > 0 ? process.argv[i + 1] : def; };
-const MAZO = arg("mazo", null), MAX = Number(arg("max", 1e9)), MIN = Number(arg("minutos", 5)), GUARDAR = process.argv.includes("--guardar"), COMPARAR = process.argv.includes("--comparar"), ACTIVAR = process.argv.includes("--activar");
+const MAZO = arg("mazo", null), MAX = Number(arg("max", 1e9)), MIN = Number(arg("minutos", 5)), GUARDAR = process.argv.includes("--guardar"), COMPARAR = process.argv.includes("--comparar"), ACTIVAR = process.argv.includes("--activar"), BUSCAR = process.argv.includes("--buscar");
 fs.mkdirSync(AUDIO, { recursive: true });
 
 const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9ñ' ]+/g, " ").replace(/'/g, "").trim();
@@ -62,6 +64,22 @@ function buscar(frase, ws) {
   return { ok: mejor.ok, desde: Math.max(0, Math.floor(ini - 8)), corta: Math.round(corta * 10) / 10, hasta: Math.ceil(fin + 2.5), oido: ws.slice(idx[0], idx[idx.length - 1] + 1).map(w => w.t).join(" "), falta: fr.slice(-k).join(" ") };
 }
 
+/* videos de YouTube con la frase: cortos y que se puedan ver dentro del juego */
+async function candidatos(frase, quien, sacar) {
+  let out = "";
+  try { out = execFileSync(path.join(H, "yt-dlp.exe"), ["-q", "--no-warnings", "--flat-playlist", "--print", "%(id)s|%(duration)s",
+    "ytsearch8:" + frase + " " + quien.replace(/[()]/g, " ")], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }); } catch { return []; }
+  const ids = [];
+  for (const l of out.split(/\r?\n/)) {
+    const [id, d] = l.split("|");
+    if (!/^[\w-]{11}$/.test(id) || sacar.includes(id) || !(Number(d) > 0 && Number(d) <= 480)) continue;
+    const r = await fetch("https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent("https://www.youtube.com/watch?v=" + id)).catch(() => null);
+    if (r && r.ok) ids.push(id);
+    if (ids.length >= 4) break;
+  }
+  return ids;
+}
+
 function transcribir(yt) {
   const wav = path.join(AUDIO, yt + ".wav"), json = path.join(AUDIO, yt + ".json");
   if (!fs.existsSync(json)) {
@@ -90,20 +108,24 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
     const p = t.split("|").map(x => x.trim());
     const o = (p[3] || "").split(",").map(x => x.trim()).filter(Boolean);
     const tiene = o.some(x => x.startsWith("corta:"));
-    if (COMPARAR ? (!tiene || o.includes("pendiente") || o.includes("fuera")) : (!o.includes("pendiente") || o.includes("fuera") || tiene)) continue;
+    if (COMPARAR ? (!tiene || o.includes("pendiente") || o.includes("fuera")) : (!o.includes("pendiente") || (o.includes("fuera") && !BUSCAR) || tiene)) continue;
     const yt = ((o.find(x => x.startsWith("youtube:")) || "").match(/([\w-]{11})/) || [])[1];
     if (!yt) continue;
     hechas++;
     process.stdout.write(`${mazo}: ${p[0]} — «${p[1]}» … `);
-    let r = null, error = null;
-    try { r = buscar(p[1], transcribir(yt)); } catch (e) { error = String(e.stderr || e.message).split("\n").find(Boolean); }
+    let r = null, error = null, video = yt;
+    const sirve = x => x && x.corta - x.desde >= 1.5; // tiene que quedar algo para escuchar antes del corte
+    const probar = id => { try { const x = buscar(p[1], transcribir(id)); return sirve(x) ? x : null; } catch (e) { error = String(e.stderr || e.message).split("\n").find(Boolean); return null; } };
+    if (!o.includes("fuera")) r = probar(yt);
+    if (!r && BUSCAR) for (const id of await candidatos(p[1], p[0], [yt])) { if ((r = probar(id))) { video = id; error = null; break; } }
     if (!r) { console.log(error ? "no se pudo: " + error : `no la encontré en los primeros ${MIN} minutos`); res.push({ mazo, quien: p[0], frase: p[1], yt, error: error || "no encontrada" }); continue; }
+    if (video !== yt) process.stdout.write(`(video nuevo ${video}) `);
     console.log(`desde ${r.desde} · corta ${r.corta} (falta «${r.falta}») · hasta ${r.hasta} · coincide ${Math.round(r.ok * 100)}%`);
     console.log(`    se oye: ${r.oido}`);
     if (COMPARAR) console.log(`    marcado a mano: ${o.filter(x => /^(desde|corta|hasta):/.test(x)).join(", ")}`);
-    res.push({ mazo, quien: p[0], frase: p[1], yt, ...r });
+    res.push({ mazo, quien: p[0], frase: p[1], yt: video, ...r });
     if (GUARDAR && !COMPARAR) {
-      const yo = o.find(x => x.startsWith("youtube:")), resto = o.filter(x => !x.startsWith("youtube:") && !/^(desde|corta|hasta):/.test(x) && !(ACTIVAR && x === "pendiente"));
+      const yo = "youtube:" + video, resto = o.filter(x => !x.startsWith("youtube:") && !/^(desde|corta|hasta):/.test(x) && !(ACTIVAR && x === "pendiente") && !(video !== yt && x === "fuera"));
       p[3] = [yo, "desde:" + r.desde, "corta:" + r.corta, "hasta:" + r.hasta, ...resto].join(", ");
       lineas[i] = p.join(" | ");
       cambio = true;
