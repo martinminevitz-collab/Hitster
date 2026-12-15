@@ -152,7 +152,7 @@ const Menu = (() => {
     return `<span class="m-av ${f ? "m-foto" : ""} ${edit ? "m-edit" : ""}" ${edit ? `data-m="foto" data-v="${esc(n)}" role="button" tabindex="0" aria-label="Foto de ${esc(n)}"` : ""} style="--c:${COLORES[s % COLORES.length]}${f ? `;background-image:url(${f})` : ""}">${esc(ini)}${edit && !f ? `<span class="m-cam">${IC.cam}</span>` : ""}</span>`;
   }
   const pct = v => v === null ? "–" : Math.round(100 * v) + "%";
-  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.jugadas} ${f.jugadas === 1 ? "partida" : "partidas"} · ${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"}</small></span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
+  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"} · ${f.empatadas} ${f.empatadas === 1 ? "empatada" : "empatadas"} · ${f.jugadas - f.ganadas - f.empatadas} ${f.jugadas - f.ganadas - f.empatadas === 1 ? "perdida" : "perdidas"}</small></span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
   function mejores(id) {
     const j = esFr(id) ? "frases" : "musica"; let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);
     if (!F.length) { o = "ganadas"; F = filas(j, id, o).filter(f => f.v !== null); }
@@ -246,8 +246,10 @@ const Menu = (() => {
   function recortar() {
     const { img } = ED, k = ED.base * ED.z, L = 192, c = document.createElement("canvas"); c.width = c.height = L;
     const sx = ((img.width * k - V) / 2 - ED.x) / k, sy = ((img.height * k - V) / 2 - ED.y) / k;
-    c.getContext("2d").drawImage(img, sx, sy, V / k, V / k, 0, 0, L, L);
-    return c.toDataURL("image/jpeg", .85);
+    const g = c.getContext("2d"); g.drawImage(img, sx, sy, V / k, V / k, 0, 0, L, L);
+    // si la foto no tiene fondo (PNG transparente) se guarda así, para que en grande la cabeza salga del círculo como un sticker
+    const px = g.getImageData(0, 0, L, L).data; let trans = 0; for (let i = 3; i < px.length; i += 4) if (px[i] < 200) trans++;
+    return trans > L * L * .04 ? c.toDataURL("image/png") : c.toDataURL("image/jpeg", .85);
   }
 
   /* ---------- clicks, teclas y buscador ---------- */

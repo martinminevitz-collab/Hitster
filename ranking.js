@@ -93,18 +93,29 @@ const Ranking = (() => {
     return [...vistos.values()].sort((a, b) => a.localeCompare(b, "es"));
   }
 
+  /* quiénes empataron en una partida. Desde dic 2026 se guarda "empato"; en las viejas se deduce:
+     nadie ganó y dos o más llegaron a la meta con las mismas cartas */
+  function empatados(p) {
+    const js = p.jugadores || [];
+    if (js.some(j => j.gano)) return new Set();
+    if (js.some(j => j.empato != null)) return new Set(js.filter(j => j.empato).map(j => clave(j.nombre)));
+    const max = Math.max(0, ...js.map(j => j.cartas || 0)), top = js.filter(j => (j.cartas || 0) === max);
+    return top.length > 1 && p.objetivo && max >= p.objetivo ? new Set(top.map(j => clave(j.nombre))) : new Set();
+  }
+
   // mazo: null = todas las partidas (las que pasen el filtro, si hay: así música y frases van separados)
   function tabla(mazo, filtro) {
     const filas = new Map();
     for (const p of Object.values(datos().partidas)) {
       if (mazo && grupo(p.mazo) !== mazo) continue;
       if (filtro && !filtro(p.mazo || "")) continue;
+      const emp = empatados(p);
       for (const j of p.jugadores || []) {
         const k = clave(j.nombre);
         if (porDefecto(j.nombre)) continue; // "Jugador 3" no es nadie: no entra al ranking
-        const f = filas.get(k) || { nombre: j.nombre, acertadas: 0, jugadas: 0, ganadas: 0, robos: 0, temas: 0,
+        const f = filas.get(k) || { nombre: j.nombre, acertadas: 0, jugadas: 0, ganadas: 0, empatadas: 0, robos: 0, temas: 0,
           turnos: 0, enTurno: 0, temasT: 0, hitsters: 0, robosH: 0 };
-        f.acertadas += j.acertadas || 0; f.jugadas++; f.ganadas += j.gano ? 1 : 0; f.robos += j.robos || 0; f.temas += j.temas || 0;
+        f.acertadas += j.acertadas || 0; f.jugadas++; f.ganadas += j.gano ? 1 : 0; f.empatadas += emp.has(k) ? 1 : 0; f.robos += j.robos || 0; f.temas += j.temas || 0;
         // para los porcentajes solo sirven las partidas que guardaron turnos y Hitsters cantados (desde nov 2026)
         if (j.turnos != null) { f.turnos += j.turnos; f.enTurno += (j.acertadas || 0) - (j.robos || 0); f.temasT += j.temas || 0; }
         if (j.hitsters != null) { f.hitsters += j.hitsters; f.robosH += j.robos || 0; }

@@ -347,10 +347,39 @@ body .ptime{color:var(--m-mu)}
 .m-oscuro .frr .fc{font-family:var(--m-f);font-weight:800;font-size:14px}
 /* editor de la foto (zoom y posición) */
 .m-edt{font-size:17px;text-align:center;padding-bottom:4px}
-.m-ed{position:relative;width:260px;height:260px;margin:4px auto;overflow:hidden;border-radius:12px;background:#111;touch-action:none;cursor:grab;user-select:none}
+.m-ed{position:relative;width:260px;height:260px;margin:4px auto;overflow:hidden;border-radius:12px;background:#1b1b1b repeating-conic-gradient(#2a2a2a 0 25%,#1b1b1b 0 50%) 0 0/20px 20px;touch-action:none;cursor:grab;user-select:none}
 .m-ed:active{cursor:grabbing}
 .m-ed img{position:absolute;left:0;top:0;max-width:none;pointer-events:none}
 .m-edr{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 999px rgba(0,0,0,.55);outline:2px solid rgba(255,255,255,.8);pointer-events:none}
 .m-edz{display:flex;align-items:center;gap:10px;padding:4px 8px;color:var(--m-mu);font-weight:700}
 .m-edz input{flex:1;accent-color:var(--m-g)}
 .m-hbox small.m-edh{text-align:center;padding:0 4px 6px}
+/* caritas más grandes en la mesa */
+body .tag .dot{width:34px;height:34px;font-size:14px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
+body .rail.on .tag .dot{box-shadow:0 0 0 2px var(--pc)}
+body .rail.mini .tag .dot{width:24px;height:24px;font-size:11px}
+/* foto en grande (cartel de turno, robo, ganador) */
+.xl{--s:150px;position:relative;display:inline-block;width:var(--s);height:var(--s);flex:none}
+.xl.st{height:calc(var(--s)*1.2)}
+.xlc{position:absolute;left:0;bottom:0;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.3),transparent 55%),var(--pc);display:grid;place-items:center;font-style:normal;font-size:calc(var(--s)*.42);font-weight:900;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.3);box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 0 4px rgba(255,255,255,.92)}
+.xli{position:absolute;left:0;bottom:0;width:var(--s);height:var(--s);border-radius:50%;object-fit:cover}
+.xlw{position:absolute;left:0;bottom:0;width:var(--s);height:calc(var(--s)*1.2);overflow:hidden;border-radius:0 0 calc(var(--s)/2) calc(var(--s)/2)}
+.xlw img{position:absolute;left:0;bottom:0;width:100%;aspect-ratio:1;transform:scale(1.18);transform-origin:50% 100%;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+.cartel{position:fixed;inset:0;z-index:90;display:grid;place-items:center;pointer-events:none;background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--pc) 35%,transparent),rgba(0,0,0,.55) 70%)}
+.cbox{display:grid;justify-items:center;gap:4px;text-align:center;color:#fff}
+.cbox .xl{--s:min(42vw,40vh,220px);margin-bottom:10px}
+.cbox small{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.cbox b{font-size:clamp(30px,7vw,56px);font-weight:900;letter-spacing:-.02em;line-height:1;text-shadow:0 3px 16px rgba(0,0,0,.5)}
+.cartel.robo small{color:#FFD54A;opacity:1}
+/* ganador en grande */
+.m-oscuro .fxl{display:flex;justify-content:center;gap:clamp(14px,4vw,40px);flex-wrap:wrap;padding:20px 0 4px}
+.m-oscuro .fxw{position:relative;display:grid;justify-items:center;gap:8px;animation:fxin .8s var(--m-ease) both}
+.m-oscuro .fxw:nth-child(2){animation-delay:.15s}.m-oscuro .fxw:nth-child(3){animation-delay:.3s}
+.m-oscuro .fxw .xl{--s:clamp(130px,34vw,220px)}
+.m-oscuro .fxl .fxw:nth-child(n+2) .xl,.m-oscuro .fxl:has(.fxw:nth-child(2)) .xl{--s:clamp(110px,26vw,180px)}
+.m-oscuro .fxw b{font-size:18px}
+.m-oscuro .corona{position:absolute;z-index:2;top:-.55em;left:50%;font-size:clamp(40px,9vw,64px);transform:translateX(-50%) rotate(-12deg);filter:drop-shadow(0 4px 8px rgba(0,0,0,.4));animation:corona 1s .5s var(--m-ease) both}
+@keyframes fxin{from{opacity:0;transform:scale(.4) translateY(40px)}to{opacity:1;transform:none}}
+@keyframes corona{from{opacity:0;transform:translateX(-50%) translateY(-60px) rotate(-40deg)}to{opacity:1;transform:translateX(-50%) rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.m-oscuro .fxw,.m-oscuro .corona{animation:none}}
+.crot{transform:rotate(var(--rot,0deg))}

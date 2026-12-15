@@ -690,6 +690,21 @@ function fitLine(n,on,seat){
 }
 /* carita del jugador: su foto si tiene (guardada en este dispositivo), si no la inicial sobre su color */
 const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f})`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
+/* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
+const fotoXL=(p,cls="")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null,st=f&&f.startsWith("data:image/png");
+  return `<span class="xl ${st?"st":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+/* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
+function cartel(p,arriba,cls,dur){
+  document.querySelectorAll(".cartel").forEach(c=>c.remove());
+  const c=document.createElement("div");c.className="cartel "+(cls||"");c.style.setProperty("--pc",p.color);
+  const rail=document.querySelector(`.rail[data-pid="${p.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg"); // que mire hacia ese jugador
+  c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p)}<small>${esc(arriba)}</small><b>${esc(p.name)}</b></div></div>`;
+  document.body.appendChild(c);
+  if(reduce){setTimeout(()=>c.remove(),dur);return}
+  const b=c.querySelector(".cbox");
+  c.animate([{opacity:0},{opacity:1,offset:.15},{opacity:1,offset:.82},{opacity:0}],{duration:dur,easing:"ease-out"}).onfinish=()=>c.remove();
+  b.animate([{transform:"scale(.5) translateY(30px)"},{transform:"scale(1.06)",offset:.18},{transform:"scale(1)",offset:.26},{transform:"scale(1)",offset:.82},{transform:"scale(.9) translateY(-20px)"}],{duration:dur,easing:"ease-out"});
+}
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const tl=on&&state.phase==="reveal"?state.snap:p.timeline;
@@ -902,7 +917,7 @@ function registrarFin(){
   if(state.equipos)return; // las partidas por equipos no van al ranking
   if(!state.players.some(p=>st(p).ok||st(p).robos))return; // partida sin jugadas: no cuenta
   Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
-    jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id}))});
+    jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
 }
 const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":esMix(id)?"Mezcla: "+mixIds(id).map(mazoNombre).join(" + "):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
@@ -913,6 +928,7 @@ function viewWin(){
   const sub=state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
+    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).map(p=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p)}${state.empate?`<b>${esc(p.name)}</b>`:""}</span>`).join("")}</div>`:""}
     <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · a ${state.target} cartas</div>
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}</p>
@@ -930,7 +946,7 @@ function render(){
   const inGame=state&&state.phase!=="win";
   $app.style.overflowY=inGame?"hidden":"auto";$app.style.overflowX=inGame?"hidden":""; // durante el giro de la mesa las líneas pasan por las esquinas
   // para animar el cambio de turno: dónde estaba cada línea antes de redibujar
-  const turno=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current&&!reduce,antes={};
+  const cambio=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current,turno=cambio&&!reduce,antes={};
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();
   if(state&&state.phase!=="win"&&state.card!=null&&!FR())pedirTapa(song(state.card)); // así al darla vuelta ya está
@@ -942,6 +958,7 @@ function render(){
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
   ui.lastCurrent=inGame?state.current:null;
+  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win")cartel(cur(),state.equipos?"Le toca al equipo":"Le toca a","",1500)},turno?250:0);
   if(turno){
     // la mesa gira: cada línea viaja en arco alrededor del centro, todas en el mismo sentido
     const box=$app.getBoundingClientRect(),cx=box.left+box.width/2,cy=box.top+box.height/2;
@@ -1064,6 +1081,7 @@ function steal(){
   ui.stealT=null;
   if(!state||state.phase!=="reveal"||ui.stealDone)return;
   ui.stealDone=true;
+  if(state.result&&state.result.type==="challenger")cartel(P(state.result.pid),"¡Hitster! Se la robó","robo",2000);
   const src=document.querySelector('[data-anchor="reveal"]'),dst=document.querySelector('[data-anchor="stolen"]');
   if(reduce||!src||!dst){render();return}
   const row=dst.closest(".row");if(row){row.scrollLeft=dst.offsetLeft-row.clientWidth/2+dst.offsetWidth/2;row.scrollTop=dst.offsetTop-row.clientHeight/2+dst.offsetHeight/2} // solo esa fila, no la mesa
