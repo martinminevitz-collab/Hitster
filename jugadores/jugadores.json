@@ -1,19 +1,27 @@
 {
  "fede": {
   "nombre": "Fede",
-  "foto": "fede.webp"
+  "foto": "fede.webp",
+  "festejo": "fede-festejo.mp4",
+  "robo": "fede-robo.mp4"
  },
  "fran": {
   "nombre": "Fran",
-  "foto": "fran.webp"
+  "foto": "fran.webp",
+  "festejo": "fran-festejo.mp4",
+  "robo": "fran-robo.mp4"
  },
  "giuly": {
   "nombre": "Giuly",
-  "foto": "giuly.webp"
+  "foto": "giuly.webp",
+  "festejo": "giuly-festejo.mp4",
+  "robo": "giuly-robo.mp4"
  },
  "maggie": {
   "nombre": "Maggie",
-  "foto": "maggie.webp"
+  "foto": "maggie.webp",
+  "festejo": "maggie-festejo.mp4",
+  "robo": "maggie-robo.mp4"
  },
  "marto": {
   "nombre": "Marto",
@@ -23,14 +31,20 @@
  },
  "nahue": {
   "nombre": "Nahue",
-  "foto": "nahue.webp"
+  "foto": "nahue.webp",
+  "festejo": "nahue-festejo.mp4",
+  "robo": "nahue-robo.mp4"
  },
  "sofi": {
   "nombre": "Sofi",
-  "foto": "sofi.webp"
+  "foto": "sofi.webp",
+  "festejo": "sofi-festejo.mp4",
+  "robo": "sofi-robo.mp4"
  },
  "tano": {
   "nombre": "Tano",
-  "foto": "tano.webp"
+  "foto": "tano.webp",
+  "festejo": "tano-festejo.mp4",
+  "robo": "tano-robo.mp4"
  }
 }
