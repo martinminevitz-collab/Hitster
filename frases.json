@@ -2370,15 +2370,20 @@
       "quien": "Jack Nicholson (coronel Jessup)",
       "frase": "You want the truth? You can't handle the truth!",
       "anio": 1992,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "9FnO3igOkOk",
+      "desde": 33,
+      "corta": 44.8,
+      "hasta": 49,
       "contexto": "«Cuestión de honor (A Few Good Men)», en el juicio",
       "traduccion": "¿Querés la verdad? ¡No podés con la verdad!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "You Can't Handle the Truth! - A Few Good Men (7/8) Movie CLIP (1992) HD",
+        "canal": "Movieclips"
+      }
     },
     {
       "id": "frases-cine-090",
@@ -2386,15 +2391,20 @@
       "quien": "Arnold Schwarzenegger (Dutch)",
       "frase": "Get to the chopper!",
       "anio": 1987,
-      "youtube": null,
+      "youtube": "wWf7wD6kHyo",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 4.4,
+      "hasta": 9,
       "contexto": "«Depredador»",
       "traduccion": "¡Al helicóptero!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Arnold Schwarzenegger - Compilation - Get To The Choppa!",
+        "canal": "Arnold Schwarzenegger Forever"
+      }
     },
     {
       "id": "frases-cine-091",
@@ -2402,15 +2412,20 @@
       "quien": "Tom Hanks (Forrest Gump)",
       "frase": "Stupid is as stupid does",
       "anio": 1994,
-      "youtube": null,
+      "youtube": "tldGgGFe194",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 2.7,
+      "hasta": 10,
       "contexto": "«Forrest Gump»",
       "traduccion": "Tonto es el que hace tonterías",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Forrest Gump Stupid Is As Stupid Does",
+        "canal": "Netflix Reviews Online"
+      }
     },
     {
       "id": "frases-cine-092",
@@ -2418,15 +2433,20 @@
       "quien": "Daniel Day-Lewis (Daniel Plainview)",
       "frase": "I drink your milkshake! I drink it up!",
       "anio": 2007,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "Qajb3Y4tjuA",
+      "desde": 83,
+      "corta": 95.3,
+      "hasta": 99,
       "contexto": "«Petróleo sangriento (There Will Be Blood)»",
       "traduccion": "¡Me tomo tu licuado! ¡Me lo tomo todo!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Daniel Plainview's I Drink Your Milkshake - SNL",
+        "canal": "Saturday Night Live"
+      }
     },
     {
       "id": "frases-cine-093",
@@ -2434,15 +2454,20 @@
       "quien": "Matthew McConaughey (Wooderson)",
       "frase": "Alright, alright, alright",
       "anio": 1993,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "oVsSHkukhig",
+      "desde": 33,
+      "corta": 41.8,
+      "hasta": 47,
       "contexto": "«Rebeldes y confundidos (Dazed and Confused)»",
       "traduccion": "Bueno, bueno, bueno",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Dazed and Confused | Alright, Alright, Alright (Full Scene)",
+        "canal": "Focus Features"
+      }
     },
     {
       "id": "frases-cine-094",
@@ -2450,15 +2475,20 @@
       "quien": "Renée Zellweger (Dorothy)",
       "frase": "Shut up. Just shut up. You had me at hello",
       "anio": 1996,
-      "youtube": null,
+      "youtube": "Ly3Vs1K_74g",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 6.7,
+      "hasta": 12,
       "contexto": "«Jerry Maguire»",
       "traduccion": "Callate. Callate. Me conquistaste con el «hola»",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "You Had Me at Hello - Jerry Maguire",
+        "canal": "Melvin Fishburne"
+      }
     },
     {
       "id": "frases-cine-095",
@@ -2466,15 +2496,20 @@
       "quien": "Michael Keaton (Batman)",
       "frase": "I'm Batman",
       "anio": 1989,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "t2CjYRuSB3U",
+      "desde": 136,
+      "corta": 144.1,
+      "hasta": 148,
       "contexto": "«Batman», en la terraza",
       "traduccion": "Soy Batman",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"I'm Batman\" Scene - Batman (1989) Movie CLIP HD",
+        "canal": "TopMovieClips"
+      }
     },
     {
       "id": "frases-cine-096",
@@ -2482,15 +2517,20 @@
       "quien": "Sean Connery (James Bond)",
       "frase": "Bond. James Bond",
       "anio": 1962,
-      "youtube": null,
+      "youtube": "83wO_d4Jp9M",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 10.9,
+      "hasta": 15,
       "contexto": "«El satánico Dr. No», en el casino, la primera vez que se presenta",
       "traduccion": "Bond. James Bond",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "BOND, JAMES BOND",
+        "canal": "James Bond 007"
+      }
     },
     {
       "id": "frases-cine-097",
@@ -2498,15 +2538,20 @@
       "quien": "Gene Wilder (Willy Wonka)",
       "frase": "You get nothing! You lose! Good day, sir!",
       "anio": 1971,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "zSQNl4V_R88",
+      "desde": 50,
+      "corta": 62.4,
+      "hasta": 67,
       "contexto": "«Willy Wonka y la fábrica de chocolate»",
       "traduccion": "¡No te llevás nada! ¡Perdiste! ¡Buenos días, señor!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Gene Wilder Willy Wonka's famous rant - YOU LOSE!  GOOD DAY, SIR!",
+        "canal": "AStandsForFrench"
+      }
     },
     {
       "id": "frases-cine-098",
@@ -2514,15 +2559,20 @@
       "quien": "Ewan McGregor (Obi-Wan Kenobi)",
       "frase": "You were the chosen one! It was said that you would destroy the Sith, not join them!",
       "anio": 2005,
-      "youtube": null,
+      "youtube": "QiZNSzWIaLo",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 6.1,
+      "hasta": 11,
       "contexto": "«Star Wars: La venganza de los Sith», en Mustafar",
       "traduccion": "¡Eras el elegido! ¡Se decía que ibas a destruir a los Sith, no a unirte a ellos!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "You were the chosen one!",
+        "canal": "Jaqb"
+      }
     },
     {
       "id": "frases-cine-099",
@@ -2530,15 +2580,20 @@
       "quien": "Jim Carrey (Truman)",
       "frase": "Good morning! And in case I don't see ya, good afternoon, good evening, and good night!",
       "anio": 1998,
-      "youtube": null,
+      "youtube": "xzQZy7fGuNM",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 4.3,
+      "hasta": 10,
       "contexto": "«The Truman Show»",
       "traduccion": "¡Buen día! Y por si no los veo: ¡buenas tardes, buenas noches y que descansen!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "“Good morning! Oh, in case I don’t see you, good afternoon, good evening and good night.”",
+        "canal": "dr725"
+      }
     },
     {
       "id": "frases-cine-100",
@@ -2546,15 +2601,20 @@
       "quien": "Matt Damon (Mark Watney)",
       "frase": "I'm gonna have to science the shit out of this",
       "anio": 2015,
-      "youtube": null,
+      "youtube": "L7CJrnaauHM",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 9,
+      "hasta": 14,
       "contexto": "«Misión rescate (The Martian)»",
       "traduccion": "Voy a tener que resolver esto a pura ciencia",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Martian - I'm gonna have to science the s**t out of this",
+        "canal": "myfavouritefilmscenes"
+      }
     },
     {
       "id": "frases-cine-101",
@@ -2562,15 +2622,20 @@
       "quien": "Sigourney Weaver (Ripley)",
       "frase": "Get away from her, you bitch!",
       "anio": 1986,
-      "youtube": null,
+      "youtube": "cStRa4OiUlQ",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 11.2,
+      "hasta": 20,
       "contexto": "«Aliens»",
       "traduccion": "¡Alejate de ella, maldita!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Aliens - Get Away From Her, You Bitch!",
+        "canal": "S3r3nityNow"
+      }
     },
     {
       "id": "frases-cine-102",
@@ -2578,15 +2643,20 @@
       "quien": "Tom Hanks (Chuck Noland)",
       "frase": "Wilson! Wilson! I'm sorry!",
       "anio": 2000,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "LHtgKIFoQfE",
+      "desde": 85,
+      "corta": 109.9,
+      "hasta": 115,
       "contexto": "«Náufrago», cuando se le escapa la pelota en el mar",
       "traduccion": "¡Wilson! ¡Wilson! ¡Perdón!",
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Cast Away (6/8) Movie CLIP - I'm Sorry, Wilson! (2000) HD",
+        "canal": "Movieclips"
+      }
     },
     {
       "id": "frases-cine-103",
@@ -2594,15 +2664,20 @@
       "quien": "Burro (doblaje latino)",
       "frase": "¿Ya llegamos?",
       "anio": 2004,
-      "youtube": null,
+      "youtube": "IOk7inlKUj0",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 2,
+      "hasta": 9,
       "contexto": "«Shrek 2», en el viaje a Muy Muy Lejano",
       "traduccion": null,
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Shrek, Ya merito llegamos (Audio Latino).wmv",
+        "canal": "Paolo Hernán Vielma Miranda"
+      }
     },
     {
       "id": "frases-cine-104",
@@ -2610,15 +2685,20 @@
       "quien": "Edna Moda (doblaje latino)",
       "frase": "¡Sin capas!",
       "anio": 2004,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "80l35K28ihs",
+      "desde": 23,
+      "corta": 32.2,
+      "hasta": 36,
       "contexto": "«Los Increíbles»",
       "traduccion": null,
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Edna Moda ¡SIN CAPA!",
+        "canal": "Señor Increíble"
+      }
     },
     {
       "id": "frases-cine-105",
@@ -2626,15 +2706,20 @@
       "quien": "Maestro Oogway (doblaje latino)",
       "frase": "El ayer es historia, el mañana es un misterio, pero el hoy es un obsequio: por eso se llama presente",
       "anio": 2008,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "jcUk7ZSMvOs",
+      "desde": 21,
+      "corta": 37.7,
+      "hasta": 43,
       "contexto": "«Kung Fu Panda»",
       "traduccion": null,
       "pregunta": "de qué película es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sobre el Presente | Oogway | Kung Fu Panda",
+        "canal": "jorlutz"
+      }
     },
     {
       "id": "frases-cine-106",
@@ -3491,19 +3576,19 @@
       "quien": "Martin Tyler",
       "frase": "Agüerooo! I swear you'll never see anything like this ever again! So watch it, drink it in!",
       "anio": 2012,
-      "youtube": "Tebn04AwYMw",
+      "youtube": "2tRPedhVKgQ",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 25.2,
+      "hasta": 29,
       "contexto": "Relatando el gol del Kun Agüero que le dio la Premier League al Manchester City en el último minuto",
       "traduccion": "¡Agüerooo! ¡Les juro que nunca van a ver algo así otra vez! ¡Así que mírenlo, disfrútenlo!",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
-        "titulo": "\"AGUEROOOOO! swear you'll never see anything like this ever again,\" Sports commentator Martin Tyler",
-        "canal": "ABC Mundial TV"
+        "titulo": "Agueroooooooooo",
+        "canal": "Manchester is Blue"
       }
     },
     {
@@ -3649,15 +3734,20 @@
       "quien": "Dennis Green",
       "frase": "They are who we thought they were! And we let 'em off the hook!",
       "anio": 2006,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "SWmQbk5h86w",
+      "desde": 18,
+      "corta": 31.5,
+      "hasta": 35,
       "contexto": "En la conferencia de prensa después de perder con Chicago",
       "traduccion": "¡Son lo que pensábamos que eran! ¡Y los dejamos escapar!",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Dennis Green \"They are what we thought they were, and we let them off the hook!\"",
+        "canal": "aarondesmarais"
+      }
     },
     {
       "id": "frases-deporte-049",
@@ -3665,15 +3755,20 @@
       "quien": "Jim Mora",
       "frase": "Playoffs? Don't talk about playoffs! You kidding me? Playoffs?",
       "anio": 2001,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "NK3Jx2yvtVE",
+      "desde": 9,
+      "corta": 20.7,
+      "hasta": 25,
       "contexto": "En una conferencia de prensa de los Indianapolis Colts",
       "traduccion": "¿Playoffs? ¡No me hablen de playoffs! ¿Me están cargando? ¿Playoffs?",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Playoffs? Playoffs?! Jim Mora’s Infamous Quote After Colts lose to 49ers",
+        "canal": "Inside the 49ers - 49ers Film Room"
+      }
     },
     {
       "id": "frases-deporte-050",
@@ -3681,15 +3776,20 @@
       "quien": "Herm Edwards",
       "frase": "You play to win the game!",
       "anio": 2002,
-      "youtube": null,
+      "youtube": "b5-iJUuPWis",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 5.2,
+      "hasta": 10,
       "contexto": "En una conferencia de prensa de los New York Jets",
       "traduccion": "¡Se juega para ganar el partido!",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Herm Edwards   You Play To Win",
+        "canal": "topdoggjb"
+      }
     },
     {
       "id": "frases-deporte-051",
@@ -3697,15 +3797,20 @@
       "quien": "Javier Mascherano",
       "frase": "Hoy te convertís en héroe",
       "anio": 2014,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "6qxt-HcfHhE",
+      "desde": 5,
+      "corta": 14.8,
+      "hasta": 19,
       "contexto": "A Sergio Romero, antes de los penales contra Holanda en el Mundial",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Hoy, hoy te convertís en héroe\" convenio entre Mascherano y Roundten",
+        "canal": "Marca en Zona"
+      }
     },
     {
       "id": "frases-deporte-052",
@@ -3713,15 +3818,20 @@
       "quien": "Toto Wolff",
       "frase": "No, Michael, no! No, Mike, that was so not right!",
       "anio": 2021,
-      "youtube": null,
+      "youtube": "HNvBdyocYFo",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 3.4,
+      "hasta": 7,
       "contexto": "Por la radio, en la última vuelta de Abu Dabi",
       "traduccion": "¡No, Michael, no! ¡No, Mike, eso estuvo muy mal!",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Toto Wolf '' NO mike  NO NOO #shortsvideo  #shorts #f1",
+        "canal": "cesar"
+      }
     },
     {
       "id": "frases-dibujos-y-series-001",
@@ -4401,15 +4511,20 @@
       "quien": "Ned Flanders",
       "frase": "¡Hola, holita, vecinito!",
       "anio": 1990,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "0d1jcHu3UVg",
+      "desde": 165,
+      "corta": 174,
+      "hasta": 178,
       "contexto": "Saludando a Homero",
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "MEJORES MOMENTOS NED FLANDERS |CASTELLANO (LOS SIMPSON)",
+        "canal": "EL MENDA"
+      }
     },
     {
       "id": "frases-dibujos-y-series-034",
@@ -4465,15 +4580,20 @@
       "quien": "Speedy González",
       "frase": "¡Ándale, ándale! ¡Arriba, arriba!",
       "anio": 1955,
-      "youtube": null,
+      "youtube": "DDZBzvTDhGU",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 8.8,
+      "hasta": 13,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Speedy Gonzalez",
+        "canal": "Francisco Grosso"
+      }
     },
     {
       "id": "frases-dibujos-y-series-038",
@@ -4481,15 +4601,20 @@
       "quien": "Pato Lucas",
       "frase": "¡Eres despreciable!",
       "anio": 1950,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "wIMc185G0Bc",
+      "desde": 28,
+      "corta": 36.7,
+      "hasta": 42,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "JOKER: ERES DESPRECIABLE",
+        "canal": "JOSELOHYENA "
+      }
     },
     {
       "id": "frases-dibujos-y-series-039",
@@ -4497,15 +4622,20 @@
       "quien": "Piolín",
       "frase": "Me pareció ver un lindo gatito",
       "anio": 1947,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "06QhQt59D4k",
+      "desde": 5,
+      "corta": 13.4,
+      "hasta": 19,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "CREO QUE VI UN LINDO GATITO   SHORT  SILVESTRE Y PIOLIN - LOONEY TUNES",
+        "canal": "TOPPluz"
+      }
     },
     {
       "id": "frases-dibujos-y-series-040",
@@ -4513,15 +4643,20 @@
       "quien": "Goku",
       "frase": "¡Hola! ¡Soy Goku!",
       "anio": 1989,
-      "youtube": null,
+      "youtube": "qR8-HDuiwyE",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 3.7,
+      "hasta": 8,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Hola, yo soy Goku |Épica frase de mi amigo goku| (DBS)",
+        "canal": "Estilo Urbano /FREESTYLE"
+      }
     },
     {
       "id": "frases-dibujos-y-series-041",
@@ -4529,15 +4664,20 @@
       "quien": "El Chavo",
       "frase": "Es que no me tienen paciencia",
       "anio": 1973,
-      "youtube": null,
+      "youtube": "ORuOhXWSQ_o",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 2.9,
+      "hasta": 8,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El Chavo: Es Que No Me Tienen Paciencia",
+        "canal": "Yo Soy Cristian"
+      }
     },
     {
       "id": "frases-dibujos-y-series-042",
@@ -4545,15 +4685,20 @@
       "quien": "El Chavo",
       "frase": "Bueno, pero no se enoje",
       "anio": 1973,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "vvSQhp2ZM-I",
+      "desde": 5,
+      "corta": 13.2,
+      "hasta": 17,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El Chavo Animado - El Chavo diciendo = \"Bueno, pero no se enoje\"",
+        "canal": "Andrés Madrigal"
+      }
     },
     {
       "id": "frases-dibujos-y-series-043",
@@ -4561,15 +4706,20 @@
       "quien": "Chapulín Colorado",
       "frase": "—¡Oh! ¿Y ahora quién podrá defenderme? —¡Yo! ¡El Chapulín Colorado!",
       "anio": 1973,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "IMZt2hocabs",
+      "desde": 38,
+      "corta": 54.5,
+      "hasta": 60,
       "contexto": null,
       "traduccion": null,
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El Chapulín Colorado 1981 - Oh y Ahora Quien Podrá Defenderme ???",
+        "canal": "Mauro Ma Ag"
+      }
     },
     {
       "id": "frases-dibujos-y-series-044",
@@ -4577,15 +4727,20 @@
       "quien": "Janice (Maggie Wheeler)",
       "frase": "Oh. My. God!",
       "anio": 1995,
-      "youtube": null,
+      "youtube": "vs7MTA0_FFo",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 1.9,
+      "hasta": 7,
       "contexto": "En «Friends»",
       "traduccion": "¡Ay, Dios mío!",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "'Friends': Maggie Wheeler (AKA Janice) Reveals How She Came Up With Her Character's Iconic Voice",
+        "canal": "Access Hollywood"
+      }
     },
     {
       "id": "frases-dibujos-y-series-045",
@@ -4593,15 +4748,20 @@
       "quien": "Joey Tribbiani (Matt LeBlanc)",
       "frase": "Joey doesn't share food!",
       "anio": 2000,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "G48Lg4YLOIc",
+      "desde": 94,
+      "corta": 103.8,
+      "hasta": 107,
       "contexto": "En «Friends», en la cita",
       "traduccion": "¡Joey no comparte la comida!",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Friends - Joey doesnt share food part 1",
+        "canal": "Laughs Only"
+      }
     },
     {
       "id": "frases-dibujos-y-series-046",
@@ -4609,15 +4769,20 @@
       "quien": "Michael Scott (Steve Carell)",
       "frase": "I declare bankruptcy!",
       "anio": 2008,
-      "youtube": null,
+      "youtube": "HuGIgf-ICHM",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 1.9,
+      "hasta": 9,
       "contexto": "En «The Office»",
       "traduccion": "¡Me declaro en bancarrota!",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Office - I declare bankruptcy! Michael Scott",
+        "canal": "SinisterMinister"
+      }
     },
     {
       "id": "frases-dibujos-y-series-047",
@@ -4625,15 +4790,20 @@
       "quien": "Jim Halpert (John Krasinski)",
       "frase": "Bears. Beets. Battlestar Galactica",
       "anio": 2007,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "WaaANll8h18",
+      "desde": 29,
+      "corta": 42.3,
+      "hasta": 46,
       "contexto": "En «The Office», imitando a Dwight",
       "traduccion": "Osos. Remolachas. Battlestar Galactica",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Office US - Jim vs Dwight - Jim Impersonates Dwight",
+        "canal": "The Office"
+      }
     },
     {
       "id": "frases-dibujos-y-series-048",
@@ -4641,15 +4811,20 @@
       "quien": "Saul Goodman (Bob Odenkirk)",
       "frase": "Better call Saul!",
       "anio": 2009,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "KKSACGWTKjI",
+      "desde": 134,
+      "corta": 142.9,
+      "hasta": 146,
       "contexto": "En «Breaking Bad», en su publicidad",
       "traduccion": "¡Mejor llamá a Saul!",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Moment Jimmy Becomes Saul Goodman - BETTER CALL SAUL Clip | Bob Odenkirk",
+        "canal": "Clip"
+      }
     },
     {
       "id": "frases-dibujos-y-series-049",
@@ -4657,15 +4832,20 @@
       "quien": "Septa Unella",
       "frase": "Shame! Shame! Shame!",
       "anio": 2015,
-      "youtube": null,
+      "youtube": "1GiPcP30cFc",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 5.3,
+      "hasta": 11,
       "contexto": "En «Game of Thrones», durante la caminata de Cersei",
       "traduccion": "¡Vergüenza! ¡Vergüenza! ¡Vergüenza!",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Shame Bell",
+        "canal": "Layne"
+      }
     },
     {
       "id": "frases-dibujos-y-series-050",
@@ -4673,15 +4853,20 @@
       "quien": "Arya Stark (Maisie Williams)",
       "frase": "A girl has no name",
       "anio": 2015,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "n4_JN-OewAY",
+      "desde": 169,
+      "corta": 178.7,
+      "hasta": 183,
       "contexto": "En «Game of Thrones»",
       "traduccion": "Una chica no tiene nombre",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Look What You Made Me Do - Arya Stark/A Girl Has No Name Mix",
+        "canal": "chanstriste"
+      }
     },
     {
       "id": "frases-dibujos-y-series-051",
@@ -4689,15 +4874,20 @@
       "quien": "Sheldon Cooper (Jim Parsons)",
       "frase": "That's my spot",
       "anio": 2007,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "RnRraEC8RaU",
+      "desde": 18,
+      "corta": 26.3,
+      "hasta": 30,
       "contexto": "En «The Big Bang Theory», en el sillón",
       "traduccion": "Ese es mi lugar",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "The Big Bang Theory - That's my spot",
+        "canal": "REEM BN"
+      }
     },
     {
       "id": "frases-dibujos-y-series-052",
@@ -4705,15 +4895,20 @@
       "quien": "Barney Stinson (Neil Patrick Harris)",
       "frase": "Suit up!",
       "anio": 2005,
-      "youtube": null,
+      "youtube": "mYb0B_-jaBU",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 1.9,
+      "hasta": 5,
       "contexto": "En «How I Met Your Mother»",
       "traduccion": "¡Ponete el traje!",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Suit Up - How I Met Your Mother",
+        "canal": "iedittvshowsforfun"
+      }
     },
     {
       "id": "frases-dibujos-y-series-053",
@@ -4721,15 +4916,20 @@
       "quien": "Jake Peralta (Andy Samberg)",
       "frase": "Cool. Cool cool cool cool cool. No doubt no doubt no doubt",
       "anio": 2014,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "a0qaXIl5dDI",
+      "desde": 30,
+      "corta": 41.5,
+      "hasta": 45,
       "contexto": "En «Brooklyn Nine-Nine»",
       "traduccion": "Bien. Bien bien bien bien bien. Sin duda sin duda sin duda",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "cool cool cool no doubt no doubt no doubt | Brooklyn Nine-Nine | Comedy Bites",
+        "canal": "Comedy Bites"
+      }
     },
     {
       "id": "frases-dibujos-y-series-054",
@@ -4737,15 +4937,20 @@
       "quien": "Din Djarin (Pedro Pascal)",
       "frase": "This is the way",
       "anio": 2019,
-      "youtube": null,
+      "youtube": "ySuI54relpo",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 1.9,
+      "hasta": 6,
       "contexto": "En «The Mandalorian»",
       "traduccion": "Este es el camino",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Star Wars The Mandalorian: \"This is The Way\"",
+        "canal": "darky grevious"
+      }
     },
     {
       "id": "frases-dibujos-y-series-055",
@@ -4753,15 +4958,20 @@
       "quien": "Sherlock Holmes (Benedict Cumberbatch)",
       "frase": "I'm not a psychopath, I'm a high-functioning sociopath. Do your research",
       "anio": 2010,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "MkHmdA4OeCc",
+      "desde": 77,
+      "corta": 89.4,
+      "hasta": 93,
       "contexto": "En «Sherlock»",
       "traduccion": "No soy un psicópata, soy un sociópata de alto rendimiento. Infórmense",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sherlock: I'm not a hero, I'm a high-functioning sociopath!",
+        "canal": "LazeR"
+      }
     },
     {
       "id": "frases-dibujos-y-series-056",
@@ -4769,15 +4979,20 @@
       "quien": "Cristina Yang (Sandra Oh)",
       "frase": "You're my person",
       "anio": 2006,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "kYFalDl46wY",
+      "desde": 5,
+      "corta": 13.9,
+      "hasta": 18,
       "contexto": "En «Grey's Anatomy»",
       "traduccion": "Sos mi persona",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"You are my person, you will always be my person\" Grey's Anatomy Temporada 9 capítulo 2",
+        "canal": "Romina Díaz"
+      }
     },
     {
       "id": "frases-dibujos-y-series-057",
@@ -4785,15 +5000,20 @@
       "quien": "Gossip Girl (voz de Kristen Bell)",
       "frase": "You know you love me. XOXO, Gossip Girl",
       "anio": 2007,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "FanRQuIlzCQ",
+      "desde": 187,
+      "corta": 197.1,
+      "hasta": 203,
       "contexto": "En «Gossip Girl»",
       "traduccion": "Sabés que me amás. Besos y abrazos, Gossip Girl",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "My favorite Gossip Girl voiceovers",
+        "canal": "Arthur's Galaxy"
+      }
     },
     {
       "id": "frases-dibujos-y-series-058",
@@ -4801,15 +5021,20 @@
       "quien": "Tommy Shelby (Cillian Murphy)",
       "frase": "By order of the Peaky Blinders",
       "anio": 2013,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "8Z6YW6R0mXY",
+      "desde": 1,
+      "corta": 9.2,
+      "hasta": 15,
       "contexto": "En «Peaky Blinders»",
       "traduccion": "Por orden de los Peaky Blinders",
       "pregunta": "de qué dibujo o serie es",
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "By Order of The Peaky Blinders",
+        "canal": "ad123br"
+      }
     },
     {
       "id": "frases-historia-argentina-001",
@@ -5636,19 +5861,19 @@
       "quien": "Cristina Fernández de Kirchner",
       "frase": "Vamos por todo",
       "anio": 2012,
-      "youtube": "A6YlRKDCpV4",
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "D-1NV9u4Y-Y",
+      "desde": 37,
+      "corta": 46.2,
+      "hasta": 50,
       "contexto": "En el acto por el bicentenario de la Bandera, en Rosario",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
-        "titulo": "27 Febrero 2012 Cristina Acto Rosario 200 años jura bandera discurso completo",
-        "canal": "militantesperonistas"
+        "titulo": "El ¨Vamos por todo¨ de Cristina Fernández analizado por Nelson Castro",
+        "canal": "GeniolTV"
       }
     },
     {
@@ -5776,17 +6001,22 @@
       "id": "frases-historia-argentina-047",
       "mazo": "frases-historia-argentina",
       "quien": "Juan Domingo Perón",
-      "frase": "Para un argentino no hay nada mejor que otro argentino",
+      "frase": "Para un peronista no debe haber nada mejor que otro peronista",
       "anio": 1973,
-      "youtube": null,
+      "youtube": "CkRRb0RRGrI",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 4.1,
+      "hasta": 8,
       "contexto": null,
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Para un peronista no hay nada mejor que otro peronista\"",
+        "canal": "Federico"
+      }
     },
     {
       "id": "frases-historia-argentina-048",
@@ -5810,15 +6040,20 @@
       "quien": "Carlos Menem",
       "frase": "Síganme, no los voy a defraudar",
       "anio": 1989,
-      "youtube": null,
+      "youtube": "gZSsHbk5JLk",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 5.3,
+      "hasta": 10,
       "contexto": "En la campaña presidencial",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Siganme (Menem)",
+        "canal": "jonysniuk"
+      }
     },
     {
       "id": "frases-historia-argentina-050",
@@ -5826,15 +6061,20 @@
       "quien": "Carlos Menem",
       "frase": "Estamos mal, pero vamos bien",
       "anio": 1990,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "0ZdQdvz5hOc",
+      "desde": 45,
+      "corta": 54,
+      "hasta": 58,
       "contexto": null,
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Estamos mal, pero vamos bien",
+        "canal": "La Hora de Maquiavelo"
+      }
     },
     {
       "id": "frases-historia-argentina-051",
@@ -5842,15 +6082,20 @@
       "quien": "Carlos Menem",
       "frase": "Si decía lo que iba a hacer, no me votaba nadie",
       "anio": 1990,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "c5PuqdgKswg",
+      "desde": 19,
+      "corta": 28.3,
+      "hasta": 32,
       "contexto": null,
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Moyano \"Si decía lo que iba a hacer no lo votaba nadie\" | Plan M",
+        "canal": "Plan M - Maxi Montenegro"
+      }
     },
     {
       "id": "frases-historia-argentina-052",
@@ -5858,15 +6103,20 @@
       "quien": "Néstor Kirchner",
       "frase": "Vengo a proponerles un sueño",
       "anio": 2003,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "wx-XRB5vVuQ",
+      "desde": 48,
+      "corta": 58.1,
+      "hasta": 62,
       "contexto": "En su discurso al asumir la presidencia",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Homenaje a Néstor Kirchner - \"Vengo a proponer un sueño\"",
+        "canal": "Canal Siete"
+      }
     },
     {
       "id": "frases-historia-argentina-053",
@@ -5874,15 +6124,20 @@
       "quien": "Alberto Fernández",
       "frase": "Volvimos, y vamos a ser mejores",
       "anio": 2019,
-      "youtube": null,
+      "youtube": "Vsq0hiZ1jfI",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 10.9,
+      "hasta": 16,
       "contexto": "La noche en que ganó las elecciones",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Volvimos y vamos a ser mujeres\"",
+        "canal": "El Cohete a la luna"
+      }
     },
     {
       "id": "frases-historia-argentina-054",
@@ -5890,15 +6145,20 @@
       "quien": "Javier Milei",
       "frase": "¡Viva la libertad, carajo!",
       "anio": 2021,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "DwZ2wawmK44",
+      "desde": 8,
+      "corta": 17.6,
+      "hasta": 21,
       "contexto": null,
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Javier Milei | La arenga libertaria | \"Viva la libertad carajo!\"",
+        "canal": "Liberalismo Argentina"
+      }
     },
     {
       "id": "frases-historia-argentina-055",
@@ -5906,15 +6166,20 @@
       "quien": "Javier Milei",
       "frase": "No hay plata",
       "anio": 2023,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "EhBzyb99Zdo",
+      "desde": 2,
+      "corta": 10.4,
+      "hasta": 15,
       "contexto": null,
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "NO HAY PLATA - Milei REMIX Dj Icho - Cumbia",
+        "canal": "Dj Icho"
+      }
     },
     {
       "id": "frases-historia-mundo-001",
@@ -6741,19 +7006,19 @@
       "quien": "Nelson Mandela",
       "frase": "I stand here before you not as a prophet but as a humble servant of you, the people",
       "anio": 1990,
-      "youtube": "YHqdLb5rduE",
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "lCAfoFPvTJU",
+      "desde": 5,
+      "corta": 25.4,
+      "hasta": 31,
       "contexto": "En su primer discurso al salir de la cárcel, después de 27 años preso",
       "traduccion": "Estoy ante ustedes no como un profeta, sino como un humilde servidor de ustedes, el pueblo",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
-        "titulo": "Nelson Mandela's Freedom Speech on the day of his release.",
-        "canal": "CAPE TOWN LIVE"
+        "titulo": "Nelson Mandela's words of wisdom",
+        "canal": "euronews"
       }
     },
     {
@@ -7161,15 +7426,20 @@
       "quien": "Steve Jobs",
       "frase": "An iPod, a phone and an internet communicator. Are you getting it?",
       "anio": 2007,
-      "youtube": null,
+      "youtube": "GK55ElsVzxM",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 14.6,
+      "hasta": 20,
       "contexto": "Presentando el primer iPhone",
       "traduccion": "Un iPod, un teléfono y un comunicador de internet. ¿Lo van entendiendo?",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "An iPod, a Phone, and an Internet Communicator",
+        "canal": "pedrocandrade"
+      }
     },
     {
       "id": "frases-historia-mundo-061",
@@ -7177,15 +7447,20 @@
       "quien": "Barack Obama",
       "frase": "Yes we can",
       "anio": 2008,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "47MKGOPP4Zo",
+      "desde": 75,
+      "corta": 83.4,
+      "hasta": 87,
       "contexto": "En la campaña presidencial",
       "traduccion": "Sí, podemos",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Barack Obama:  \"Yes We Can\"",
+        "canal": "Barack Obama"
+      }
     },
     {
       "id": "frases-historia-mundo-062",
@@ -7193,15 +7468,20 @@
       "quien": "Donald Trump",
       "frase": "Nobody knew health care could be so complicated",
       "anio": 2017,
-      "youtube": null,
+      "youtube": "pXwwl5cEk7E",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 9.1,
+      "hasta": 13,
       "contexto": "Hablando de la reforma del sistema de salud",
       "traduccion": "Nadie sabía que la salud podía ser algo tan complicado",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Nobody knew that health care could be so complicated.",
+        "canal": "TrumpInsideOut"
+      }
     },
     {
       "id": "frases-historia-mundo-063",
@@ -7209,15 +7489,20 @@
       "quien": "George W. Bush",
       "frase": "I'm the decider, and I decide what is best",
       "anio": 2006,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "FNSLq7wgld0",
+      "desde": 36,
+      "corta": 45.2,
+      "hasta": 49,
       "contexto": "Defendiendo a su secretario de Defensa",
       "traduccion": "Soy el que decide, y decido lo que es mejor",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Bush - Im the decider",
+        "canal": "madmercenary"
+      }
     },
     {
       "id": "frases-historia-mundo-064",
@@ -7225,15 +7510,20 @@
       "quien": "Ronald Reagan",
       "frase": "There you go again",
       "anio": 1980,
-      "youtube": null,
+      "youtube": "ohHJ8pyKofw",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 5.7,
+      "hasta": 10,
       "contexto": "En el debate presidencial contra Jimmy Carter",
       "traduccion": "Ahí va de nuevo",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Ronald Reagan Says \"There You Go Again\"",
+        "canal": "Michael Bradley"
+      }
     },
     {
       "id": "frases-historia-mundo-065",
@@ -7241,15 +7531,20 @@
       "quien": "John F. Kennedy",
       "frase": "Ich bin ein Berliner",
       "anio": 1963,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "2Ha9GJwlus8",
+      "desde": 5,
+      "corta": 13.7,
+      "hasta": 18,
       "contexto": "En Berlín Occidental",
       "traduccion": "Soy un berlinés",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Ich bin ein Berliner\"",
+        "canal": "American Experience | PBS"
+      }
     },
     {
       "id": "frases-historia-mundo-066",
@@ -7257,15 +7552,20 @@
       "quien": "Winston Churchill",
       "frase": "I have nothing to offer but blood, toil, tears and sweat",
       "anio": 1940,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "80_HXIHa724",
+      "desde": 201,
+      "corta": 214.9,
+      "hasta": 220,
       "contexto": "En su primer discurso como primer ministro",
       "traduccion": "No tengo nada que ofrecer más que sangre, esfuerzo, lágrimas y sudor",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "BLOOD, TOIL, TEARS AND SWEAT speech Winston Churchill",
+        "canal": "Winston Churchill Speeches"
+      }
     },
     {
       "id": "frases-historia-mundo-067",
@@ -7273,15 +7573,20 @@
       "quien": "Martin Luther King",
       "frase": "I've seen the promised land. I may not get there with you",
       "anio": 1968,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "Oehry1JC9Rk",
+      "desde": 111,
+      "corta": 126.9,
+      "hasta": 132,
       "contexto": "En su último discurso, la noche antes de que lo mataran",
       "traduccion": "Vi la tierra prometida. Puede que no llegue ahí con ustedes",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Martin Luther King's Last Speech: \"I've Been To The Mountaintop\"",
+        "canal": "Screen Prism"
+      }
     },
     {
       "id": "frases-historia-mundo-068",
@@ -7289,15 +7594,20 @@
       "quien": "Fidel Castro",
       "frase": "¡Patria o muerte! ¡Venceremos!",
       "anio": 1960,
-      "youtube": null,
+      "youtube": "5AoiXG6hBKM",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 3.1,
+      "hasta": 9,
       "contexto": "Cerrando un discurso",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Fidel Castro: ❝Patria o Muerte, Venceremos❞",
+        "canal": "Antifa Ultras"
+      }
     },
     {
       "id": "frases-historia-mundo-069",
@@ -7305,15 +7615,20 @@
       "quien": "Nicolás Maduro",
       "frase": "Se me apareció un pajarito chiquitico",
       "anio": 2013,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "0wuhKSR999c",
+      "desde": 35,
+      "corta": 48.2,
+      "hasta": 55,
       "contexto": "Contando que se le apareció Chávez",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Maduro dice que Chávez se le apareció en forma de \"pajarito chiquitico\" y lo bendijo",
+        "canal": "Jose Antonio Buergo"
+      }
     },
     {
       "id": "frases-historia-mundo-070",
@@ -7321,15 +7636,20 @@
       "quien": "Juan Carlos I",
       "frase": "Lo siento mucho. Me he equivocado y no volverá a ocurrir",
       "anio": 2012,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "Pdx1WdxsjVk",
+      "desde": 4,
+      "corta": 15.5,
+      "hasta": 20,
       "contexto": "Después de la cacería de elefantes en Botsuana",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "El Rey: 'Lo siento mucho, me he equivocado y no volverá a ocurrir'",
+        "canal": "Castilla y León Televisión"
+      }
     },
     {
       "id": "frases-historia-mundo-071",
@@ -7337,15 +7657,20 @@
       "quien": "Charles de Gaulle",
       "frase": "Vive le Québec libre!",
       "anio": 1967,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "8H7s7gmF9Ng",
+      "desde": 57,
+      "corta": 68.6,
+      "hasta": 74,
       "contexto": "En Montreal",
       "traduccion": "¡Viva el Quebec libre!",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "ARCHIVES De Gaulle au Québec en 1967: \"Vive le Québec libre!\"",
+        "canal": "AFP"
+      }
     },
     {
       "id": "frases-historia-mundo-072",
@@ -7353,15 +7678,20 @@
       "quien": "Papa Francisco",
       "frase": "Si una persona es gay y busca al Señor y tiene buena voluntad, ¿quién soy yo para juzgarla?",
       "anio": 2013,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "ea8Q1BjS7so",
+      "desde": 28,
+      "corta": 42.8,
+      "hasta": 48,
       "contexto": "Volviendo de Brasil, con los periodistas en el avión",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "¿Qué dice el Papa sobre la homosexualidad? - 05/07/2015",
+        "canal": "Telefuturo"
+      }
     },
     {
       "id": "frases-historia-mundo-073",
@@ -7369,15 +7699,20 @@
       "quien": "Nicolas Sarkozy",
       "frase": "Casse-toi, pauvre con",
       "anio": 2008,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "wV9zS5K_pKg",
+      "desde": 3,
+      "corta": 11.7,
+      "hasta": 15,
       "contexto": "En una feria, a un hombre que no le quiso dar la mano",
       "traduccion": "Andate, pobre idiota",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Sarkozy : casse toi pauvre con - Tum Sally",
+        "canal": "Tum Sally"
+      }
     },
     {
       "id": "frases-historia-mundo-074",
@@ -7385,15 +7720,20 @@
       "quien": "Hillary Clinton",
       "frase": "What difference, at this point, does it make?",
       "anio": 2013,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "PAud1KdlE1Q",
+      "desde": 12,
+      "corta": 22.2,
+      "hasta": 26,
       "contexto": "En el Senado, por el ataque en Bengasi",
       "traduccion": "¿Qué diferencia hace, a esta altura?",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Hillary Clinton says: What difference at this point does it make?",
+        "canal": "vonveezil2"
+      }
     },
     {
       "id": "frases-historia-mundo-075",
@@ -7401,15 +7741,20 @@
       "quien": "Bernie Sanders",
       "frase": "I am once again asking for your financial support",
       "anio": 2020,
-      "youtube": null,
+      "youtube": "Fexsxz8nLVw",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 8.1,
+      "hasta": 13,
       "contexto": "Pidiendo donaciones para su campaña",
       "traduccion": "Una vez más les pido su apoyo económico",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "I am once again asking for your financial support (Original)",
+        "canal": "M E M E S"
+      }
     },
     {
       "id": "frases-historia-mundo-076",
@@ -7417,15 +7762,20 @@
       "quien": "Kamala Harris",
       "frase": "You think you just fell out of a coconut tree?",
       "anio": 2023,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "0bSTqokjNEE",
+      "desde": 46,
+      "corta": 57.3,
+      "hasta": 61,
       "contexto": "Contando lo que le decía su mamá",
       "traduccion": "¿Te pensás que te caíste de un cocotero?",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Watch Kamala Harris' viral \"coconut tree\" remarks",
+        "canal": "CBS News"
+      }
     },
     {
       "id": "frases-historia-mundo-077",
@@ -8142,19 +8492,19 @@
       "quien": "Diego Maradona",
       "frase": "Buonasera, napoletani. Sono molto felice di essere con voi",
       "anio": 1984,
-      "youtube": "P82FC6tTPoE",
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "EyRFj-JrgGY",
+      "desde": 46,
+      "corta": 57.9,
+      "hasta": 62,
       "contexto": "En su presentación en el estadio San Paolo como jugador del Napoli",
       "traduccion": "Buenas noches, napolitanos. Estoy muy feliz de estar con ustedes",
       "pregunta": "dónde o cuándo lo dijo",
       "fuera": false,
-      "pendiente": true,
+      "pendiente": false,
       "verificacion": {
         "ok": true,
-        "titulo": "Buonasera Napoletani (1984)",
-        "canal": "Diego Maradona Oficial"
+        "titulo": "Quando MARADONA arrivò al NAPOLI ♥",
+        "canal": "Vito Panzella"
       }
     },
     {
@@ -9311,15 +9661,20 @@
       "quien": "Tato Bores",
       "frase": "Vermouth con papas fritas y good show",
       "anio": 1990,
-      "youtube": null,
+      "youtube": "jA56PG0cySk",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 5.9,
+      "hasta": 10,
       "contexto": "El saludo con que cerraba sus monólogos",
       "traduccion": null,
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Tato Bores - Vermouth con papas fritas y Good Show - Planeta Tato Bores",
+        "canal": "Planeta Tato Bores"
+      }
     },
     {
       "id": "frases-tele-055",
@@ -9375,15 +9730,20 @@
       "quien": "Kanye West",
       "frase": "George Bush doesn't care about black people",
       "anio": 2005,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "QmPRFqzr7PA",
+      "desde": 11,
+      "corta": 21,
+      "hasta": 25,
       "contexto": "En vivo en un programa a beneficio por el huracán Katrina",
       "traduccion": "A George Bush no le importa la gente negra",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "George Bush Responds To Kanye West's Bush Doesn't Care About Black People Comments",
+        "canal": "AlofokeMusicVEVO"
+      }
     },
     {
       "id": "frases-tele-059",
@@ -9391,15 +9751,20 @@
       "quien": "Brian Collins",
       "frase": "Boom goes the dynamite",
       "anio": 2005,
-      "youtube": null,
-      "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "youtube": "2QCkiwLAvbU",
+      "desde": 34,
+      "corta": 42.9,
+      "hasta": 47,
       "contexto": "En su primera vez como presentador de deportes en un canal universitario",
       "traduccion": "Y ¡bum!, explota la dinamita",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "Interview",
+        "canal": "bizbuzz4"
+      }
     },
     {
       "id": "frases-tele-060",
@@ -9407,15 +9772,20 @@
       "quien": "Bob Barker",
       "frase": "Help control the pet population. Have your pet spayed or neutered",
       "anio": 1982,
-      "youtube": null,
+      "youtube": "IrrBoaJKTeI",
       "desde": 0,
-      "corta": null,
-      "hasta": null,
+      "corta": 5.2,
+      "hasta": 9,
       "contexto": "El cierre de «The Price Is Right»",
       "traduccion": "Ayuden a controlar la población de mascotas: castren a su mascota",
       "pregunta": null,
       "fuera": false,
-      "pendiente": true
+      "pendiente": false,
+      "verificacion": {
+        "ok": true,
+        "titulo": "\"Have your pets spayed or neutered.\" — Bob Barker from the \"Price is Right\"",
+        "canal": "Living with Animals - Substack - Grey Woods"
+      }
     },
     {
       "id": "frases-tele-061",

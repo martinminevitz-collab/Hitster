@@ -128,7 +128,7 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
       const yo = "youtube:" + video, resto = o.filter(x => !x.startsWith("youtube:") && !/^(desde|corta|hasta):/.test(x) && !(ACTIVAR && x === "pendiente") && !(video !== yt && x === "fuera"));
       p[3] = [yo, "desde:" + r.desde, "corta:" + r.corta, "hasta:" + r.hasta, ...resto].join(", ");
       lineas[i] = p.join(" | ");
-      cambio = true;
+      cambio = true; fs.writeFileSync(path.join(DIR, f), lineas.join("\n")); // se guarda enseguida, por si se corta
     }
   }
   if (cambio) fs.writeFileSync(path.join(DIR, f), lineas.join("\n"));
