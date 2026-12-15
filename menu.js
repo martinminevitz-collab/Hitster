@@ -201,25 +201,60 @@ const Menu = (() => {
 
   /* fotos de los jugadores (solo en este dispositivo): se recortan cuadradas y chiquitas */
   function hoja(n) {
-    fotoDe = n; const s = $("#m-hoja"), f = Ranking.foto(n);
-    s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Foto de ${esc(n)}"><div class="m-quien">${avatar(n)}<b>${esc(n)}</b></div><button class="m-op m-gr" data-m="elegirfoto">${f ? "Cambiar la foto" : "Elegir una foto"}</button>${f ? '<button class="m-op m-del" data-m="sacarfoto">Sacar la foto</button>' : ""}<button class="m-op" data-m="cerrarhoja">Cancelar</button><small>La foto queda guardada solo en este dispositivo.</small></div>`;
+    fotoDe = n; ED = null; const s = $("#m-hoja"), f = Ranking.foto(n);
+    s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Foto de ${esc(n)}"><div class="m-quien">${avatar(n)}<b>${esc(n)}</b></div><button class="m-op m-gr" data-m="elegirfoto">${f ? "Cambiar la foto" : "Elegir una foto"}</button>${f ? '<button class="m-op" data-m="reacomodar">Reacomodar la foto</button><button class="m-op m-del" data-m="sacarfoto">Sacar la foto</button>' : ""}<button class="m-op" data-m="cerrarhoja">Cancelar</button><small>La foto queda guardada solo en este dispositivo.</small></div>`;
     s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
   }
-  function cerrarHoja() { const s = $("#m-hoja"); if (s) { s.classList.remove("m-open"); s.setAttribute("aria-hidden", "true"); } }
-  function achicar(file) {
-    return new Promise((ok, mal) => {
-      const img = new Image(), u = URL.createObjectURL(file);
-      img.onload = () => { const L = 192, c = document.createElement("canvas"); c.width = c.height = L; const m = Math.min(img.width, img.height); c.getContext("2d").drawImage(img, (img.width - m) / 2, (img.height - m) / 2, m, m, 0, 0, L, L); URL.revokeObjectURL(u); ok(c.toDataURL("image/jpeg", .82)); };
-      img.onerror = () => { URL.revokeObjectURL(u); mal(new Error("No pude leer esa imagen")); };
-      img.src = u;
+  function cerrarHoja() { const s = $("#m-hoja"); if (s) { s.classList.remove("m-open"); s.setAttribute("aria-hidden", "true"); } soltarEd(); }
+
+  /* editor: arrastrar para mover, pellizcar / rueda / barrita para el zoom */
+  let ED = null;
+  const V = 260, ZMAX = 4;
+  function soltarEd() { if (ED && ED.u) URL.revokeObjectURL(ED.u); ED = null; }
+  function cargar(src) {
+    return new Promise((ok, mal) => { const img = new Image(); img.onload = () => ok(img); img.onerror = () => mal(new Error("No pude leer esa imagen")); img.src = src; });
+  }
+  async function editar(src, u) {
+    let img; try { img = await cargar(src); } catch (err) { if (u) URL.revokeObjectURL(u); toast(err.message); return; }
+    soltarEd(); ED = { img, u, z: 1, x: 0, y: 0, base: V / Math.min(img.width, img.height), p: new Map() };
+    const s = $("#m-hoja");
+    s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Acomodar la foto de ${esc(fotoDe)}"><b class="m-edt">Acomodá la foto</b><div class="m-ed" id="m-ed"><img id="m-edi" alt="" draggable="false"><span class="m-edr"></span></div><label class="m-edz"><span>−</span><input type="range" id="m-edz" min="1" max="${ZMAX}" step="0.01" value="1" aria-label="Zoom"><span>+</span></label><small class="m-edh">Arrastrá para moverla y usá la barrita (o pellizcá) para acercar.</small><button class="m-op m-gr" data-m="guardarfoto">Listo</button><button class="m-op" data-m="cerrarhoja">Cancelar</button></div>`;
+    $("#m-edi").src = src; s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
+    const ed = $("#m-ed");
+    ed.addEventListener("pointerdown", e => { ed.setPointerCapture(e.pointerId); ED.p.set(e.pointerId, { x: e.clientX, y: e.clientY }); });
+    ed.addEventListener("pointermove", e => {
+      if (!ED || !ED.p.has(e.pointerId)) return;
+      const antes = [...ED.p.values()].map(q => ({ ...q })), q = ED.p.get(e.pointerId);
+      const dx = e.clientX - q.x, dy = e.clientY - q.y; q.x = e.clientX; q.y = e.clientY;
+      if (ED.p.size === 1) { ED.x += dx; ED.y += dy; }
+      else { const d = (a, b) => Math.hypot(a.x - b.x, a.y - b.y), ahora = [...ED.p.values()], d0 = d(antes[0], antes[1]); if (d0 > 0) zoom(ED.z * d(ahora[0], ahora[1]) / d0); }
+      pintarEd();
     });
+    const fin = e => ED && ED.p.delete(e.pointerId);
+    ed.addEventListener("pointerup", fin); ed.addEventListener("pointercancel", fin);
+    ed.addEventListener("wheel", e => { e.preventDefault(); zoom(ED.z * Math.exp(-e.deltaY / 400)); pintarEd(); }, { passive: false });
+    $("#m-edz").addEventListener("input", e => { zoom(+e.target.value); pintarEd(); });
+    pintarEd();
+  }
+  function zoom(z) { const v = Math.min(ZMAX, Math.max(1, z)), r = v / ED.z; ED.x *= r; ED.y *= r; ED.z = v; const b = $("#m-edz"); if (b) b.value = v; }
+  function pintarEd() {
+    const { img } = ED, k = ED.base * ED.z, w = img.width * k, h = img.height * k;
+    ED.x = Math.max(-(w - V) / 2, Math.min((w - V) / 2, ED.x)); ED.y = Math.max(-(h - V) / 2, Math.min((h - V) / 2, ED.y));
+    const el = $("#m-edi"); el.style.width = w + "px"; el.style.height = h + "px";
+    el.style.transform = `translate(${(V - w) / 2 + ED.x}px,${(V - h) / 2 + ED.y}px)`;
+  }
+  function recortar() {
+    const { img } = ED, k = ED.base * ED.z, L = 192, c = document.createElement("canvas"); c.width = c.height = L;
+    const sx = ((img.width * k - V) / 2 - ED.x) / k, sy = ((img.height * k - V) / 2 - ED.y) / k;
+    c.getContext("2d").drawImage(img, sx, sy, V / k, V / k, 0, 0, L, L);
+    return c.toDataURL("image/jpeg", .85);
   }
 
   /* ---------- clicks, teclas y buscador ---------- */
   document.addEventListener("change", async e => {
     if (e.target.id !== "m-archivo") return;
     const f = e.target.files[0]; e.target.value = ""; if (!f || !fotoDe) return;
-    try { Ranking.ponerFoto(fotoDe, await achicar(f)); cerrarHoja(); toast("¡Foto lista!"); } catch (err) { toast(err.message); }
+    const u = URL.createObjectURL(f); editar(u, u);
   });
   document.addEventListener("input", e => { if (e.target.id === "m-q") { q = e.target.value.trim().toLowerCase(); repintar(); } });
   document.addEventListener("click", e => {
@@ -245,6 +280,8 @@ const Menu = (() => {
       case "flecha": { const s = t.parentElement.querySelector(".m-fila"); s.scrollBy({ left: +v * s.clientWidth * .7, behavior: "smooth" }); break; }
       case "foto": hoja(v); break;
       case "elegirfoto": $("#m-archivo").click(); break;
+      case "reacomodar": editar(Ranking.foto(fotoDe)); break;
+      case "guardarfoto": if (ED) { Ranking.ponerFoto(fotoDe, recortar()); cerrarHoja(); toast("¡Foto lista!"); } break;
       case "sacarfoto": Ranking.ponerFoto(fotoDe, null); cerrarHoja(); toast("Foto sacada"); break;
       case "cerrarhoja": cerrarHoja(); break;
     }

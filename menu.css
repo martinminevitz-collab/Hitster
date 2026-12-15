@@ -345,3 +345,12 @@ body .ptime{color:var(--m-mu)}
 .m-oscuro .fbar{position:absolute;left:0;bottom:-1px;height:2px;background:var(--pc);border-radius:2px}
 .m-oscuro .fiesta .wline{justify-content:flex-start}
 .m-oscuro .frr .fc{font-family:var(--m-f);font-weight:800;font-size:14px}
+/* editor de la foto (zoom y posición) */
+.m-edt{font-size:17px;text-align:center;padding-bottom:4px}
+.m-ed{position:relative;width:260px;height:260px;margin:4px auto;overflow:hidden;border-radius:12px;background:#111;touch-action:none;cursor:grab;user-select:none}
+.m-ed:active{cursor:grabbing}
+.m-ed img{position:absolute;left:0;top:0;max-width:none;pointer-events:none}
+.m-edr{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 999px rgba(0,0,0,.55);outline:2px solid rgba(255,255,255,.8);pointer-events:none}
+.m-edz{display:flex;align-items:center;gap:10px;padding:4px 8px;color:var(--m-mu);font-weight:700}
+.m-edz input{flex:1;accent-color:var(--m-g)}
+.m-hbox small.m-edh{text-align:center;padding:0 4px 6px}
