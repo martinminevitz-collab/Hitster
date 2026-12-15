@@ -125,9 +125,19 @@ const Ranking = (() => {
     return [...filas.values()].sort((a, b) => b.acertadas - a.acertadas || b.ganadas - a.ganadas || a.nombre.localeCompare(b.nombre, "es"));
   }
 
-  // fotos de los jugadores: solo en este dispositivo (no se suben al ranking online)
-  const FOTOS = "hitster-fotos";
-  const foto = n => leer(FOTOS, {})[clave(n)] || null;
+  /* fotos de los jugadores. Las que vienen con el juego (carpeta jugadores/, las arma tools/jugadores.mjs)
+     se ven en todos los dispositivos, con sus animaciones de robo y festejo.
+     Si en un dispositivo se elige otra foto, esa queda solo ahí y tiene prioridad. */
+  const FOTOS = "hitster-fotos", COMP = "hitster-jugadores", BASE = "jugadores/";
+  let comp = leer(COMP, {});
+  fetch(BASE + "jugadores.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null)
+    .then(j => { if (j && JSON.stringify(j) !== JSON.stringify(comp)) { comp = j; escribir(COMP, j); avisar(); } }).catch(() => {});
+  const local = n => leer(FOTOS, {})[clave(n)] || null;
+  const deJuego = n => { const c = comp[clave(n)]; return c && c.foto ? BASE + c.foto : null; };
+  const foto = n => local(n) || deJuego(n);
+  // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
+  const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!deJuego(n); };
+  const video = (n, tipo) => { const c = comp[clave(n)]; return c && c[tipo] ? BASE + c[tipo] : null; };
   function ponerFoto(n, dataUrl) { const f = leer(FOTOS, {}); if (dataUrl) f[clave(n)] = dataUrl; else delete f[clave(n)]; escribir(FOTOS, f); avisar(); }
 
   /* Récords curiosos: lo mejor que alguien hizo alguna vez (con los mismos filtros que la tabla).
@@ -164,6 +174,6 @@ const Ranking = (() => {
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto,
+  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

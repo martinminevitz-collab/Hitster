@@ -202,7 +202,7 @@ const Menu = (() => {
   /* fotos de los jugadores (solo en este dispositivo): se recortan cuadradas y chiquitas */
   function hoja(n) {
     fotoDe = n; ED = null; const s = $("#m-hoja"), f = Ranking.foto(n);
-    s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Foto de ${esc(n)}"><div class="m-quien">${avatar(n)}<b>${esc(n)}</b></div><button class="m-op m-gr" data-m="elegirfoto">${f ? "Cambiar la foto" : "Elegir una foto"}</button>${f ? '<button class="m-op" data-m="reacomodar">Reacomodar la foto</button><button class="m-op m-del" data-m="sacarfoto">Sacar la foto</button>' : ""}<button class="m-op" data-m="cerrarhoja">Cancelar</button><small>La foto queda guardada solo en este dispositivo.</small></div>`;
+    s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Foto de ${esc(n)}"><div class="m-quien">${avatar(n)}<b>${esc(n)}</b></div><button class="m-op m-gr" data-m="elegirfoto">${f ? "Cambiar la foto" : "Elegir una foto"}</button>${f ? '<button class="m-op" data-m="reacomodar">Reacomodar la foto</button>' : ""}${Ranking.fotoLocal(n) ? `<button class="m-op m-del" data-m="sacarfoto">${Ranking.fotoDelJuego(n) ? "Volver a la foto del juego" : "Sacar la foto"}</button>` : ""}<button class="m-op" data-m="cerrarhoja">Cancelar</button><small>${Ranking.fotoDelJuego(n) && !Ranking.fotoLocal(n) ? "Esta foto viene con el juego y se ve en todos los dispositivos. Si la cambiás, el cambio queda solo en este." : "La foto que elijas queda guardada solo en este dispositivo."}</small></div>`;
     s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
   }
   function cerrarHoja() { const s = $("#m-hoja"); if (s) { s.classList.remove("m-open"); s.setAttribute("aria-hidden", "true"); } soltarEd(); }
@@ -284,7 +284,7 @@ const Menu = (() => {
       case "elegirfoto": $("#m-archivo").click(); break;
       case "reacomodar": editar(Ranking.foto(fotoDe)); break;
       case "guardarfoto": if (ED) { Ranking.ponerFoto(fotoDe, recortar()); cerrarHoja(); toast("¡Foto lista!"); } break;
-      case "sacarfoto": Ranking.ponerFoto(fotoDe, null); cerrarHoja(); toast("Foto sacada"); break;
+      case "sacarfoto": Ranking.ponerFoto(fotoDe, null); cerrarHoja(); toast(Ranking.fotoDelJuego(fotoDe) ? "Volvió la foto del juego" : "Foto sacada"); break;
       case "cerrarhoja": cerrarHoja(); break;
     }
   });

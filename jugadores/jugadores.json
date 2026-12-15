@@ -1,0 +1,34 @@
+{
+ "fede": {
+  "nombre": "Fede",
+  "foto": "fede.webp"
+ },
+ "fran": {
+  "nombre": "Fran",
+  "foto": "fran.webp"
+ },
+ "giuly": {
+  "nombre": "Giuly",
+  "foto": "giuly.webp"
+ },
+ "maggie": {
+  "nombre": "Maggie",
+  "foto": "maggie.webp"
+ },
+ "marto": {
+  "nombre": "Marto",
+  "foto": "marto.webp"
+ },
+ "nahue": {
+  "nombre": "Nahue",
+  "foto": "nahue.webp"
+ },
+ "sofi": {
+  "nombre": "Sofi",
+  "foto": "sofi.webp"
+ },
+ "tano": {
+  "nombre": "Tano",
+  "foto": "tano.webp"
+ }
+}

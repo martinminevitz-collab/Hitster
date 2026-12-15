@@ -383,3 +383,4 @@ body .rail.mini .tag .dot{width:24px;height:24px;font-size:11px}
 @keyframes corona{from{opacity:0;transform:translateX(-50%) translateY(-60px) rotate(-40deg)}to{opacity:1;transform:translateX(-50%) rotate(-12deg)}}
 @media (prefers-reduced-motion:reduce){.m-oscuro .fxw,.m-oscuro .corona{animation:none}}
 .crot{transform:rotate(var(--rot,0deg))}
+.cartel.toca{pointer-events:auto;cursor:pointer}

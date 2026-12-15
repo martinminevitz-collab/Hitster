@@ -691,15 +691,16 @@ function fitLine(n,on,seat){
 /* carita del jugador: su foto si tiene (guardada en este dispositivo), si no la inicial sobre su color */
 const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f})`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
 /* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
-const fotoXL=(p,cls="")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null,st=f&&f.startsWith("data:image/png");
-  return `<span class="xl ${st?"st":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+const fotoXL=(p,cls="",tipo)=>{const yo=!state||!state.equipos,f=yo?Ranking.foto(p.name):null,st=f&&Ranking.sticker(p.name),v=yo&&tipo?Ranking.video(p.name,tipo):null;
+  return `<span class="xl ${st&&!v?"st":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" ${f?`poster="${f}"`:""} autoplay muted loop playsinline></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
-function cartel(p,arriba,cls,dur){
+function cartel(p,arriba,cls,dur,tipo){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel "+(cls||"");c.style.setProperty("--pc",p.color);
   const rail=document.querySelector(`.rail[data-pid="${p.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg"); // que mire hacia ese jugador
-  c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p)}<small>${esc(arriba)}</small><b>${esc(p.name)}</b></div></div>`;
+  c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p,"",tipo)}<small>${esc(arriba)}</small><b>${esc(p.name)}</b></div></div>`;
   document.body.appendChild(c);
+  c.addEventListener("click",()=>c.remove()); // tocándolo se va antes
   if(reduce){setTimeout(()=>c.remove(),dur);return}
   const b=c.querySelector(".cbox");
   c.animate([{opacity:0},{opacity:1,offset:.15},{opacity:1,offset:.82},{opacity:0}],{duration:dur,easing:"ease-out"}).onfinish=()=>c.remove();
@@ -928,7 +929,7 @@ function viewWin(){
   const sub=state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
-    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).map(p=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p)}${state.empate?`<b>${esc(p.name)}</b>`:""}</span>`).join("")}</div>`:""}
+    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).map(p=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo")}${state.empate?`<b>${esc(p.name)}</b>`:""}</span>`).join("")}</div>`:""}
     <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · a ${state.target} cartas</div>
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}</p>
@@ -1081,7 +1082,7 @@ function steal(){
   ui.stealT=null;
   if(!state||state.phase!=="reveal"||ui.stealDone)return;
   ui.stealDone=true;
-  if(state.result&&state.result.type==="challenger")cartel(P(state.result.pid),"¡Hitster! Se la robó","robo",2000);
+  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),v=!state.equipos&&Ranking.video(l.name,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?4500:2000,"robo")}
   const src=document.querySelector('[data-anchor="reveal"]'),dst=document.querySelector('[data-anchor="stolen"]');
   if(reduce||!src||!dst){render();return}
   const row=dst.closest(".row");if(row){row.scrollLeft=dst.offsetLeft-row.clientWidth/2+dst.offsetWidth/2;row.scrollTop=dst.offsetTop-row.clientHeight/2+dst.offsetHeight/2} // solo esa fila, no la mesa
