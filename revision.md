@@ -1,12 +1,12 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-07 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-15 por `node tools/biblioteca.mjs`.
 
-**2171 temas** en 21 mazo(s) · **1990 listos para jugar** · 35 para revisar · 0 sin procesar · 111 fuera del mazo · 35 en reserva.
+**2345 temas** en 21 mazo(s) · **2060 listos para jugar** · 139 para revisar · 0 sin procesar · 111 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
-## No los encontré en Spotify (14)
+## No los encontré en Spotify (30)
 
 Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que no estén en Spotify.
 
@@ -16,6 +16,22 @@ Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que
 | Shuki Levy | Inspector Gadget Main Title | 1983 |
 | Make-Up | Pegasus Fantasy | 1986 |
 | King Africa | El Humahuaqueño | 1999 |
+| Gotan Project | La revancha del tango | 2001 |
+| Bajofondo | Montserrat | 2007 |
+| Los Fronterizos | Zamba de Balderrama | 1964 |
+| Los Fronterizos | Zamba de mi esperanza | 1964 |
+| Los Tucu Tucu | Diamante | 1970 |
+| Los Huanca Huá | Zamba del grillo | 1962 |
+| Soledad | Para cantar he nacido | 1996 |
+| Soledad | ¿Qué tendrá el petiso? | 1996 |
+| Los Nocheros | Señor de las alturas | 2001 |
+| Chaqueño Palavecino | Ojitos de miel | 2000 |
+| Los Tekis | Chuncho del Abra | 2001 |
+| Los Tekis | Valentina | 2009 |
+| Jorge Rojas | Ay, mi Dios | 2005 |
+| Luciano Pereyra | Hasta mañana | 2007 |
+| Luciano Pereyra | Enséñame | 2005 |
+| Raly Barrionuevo | Mariposas de madera | 2009 |
 | Daryl Hall | Gloryland | 1994 |
 | Kernkraft 400 | Zombie Nation | 1999 |
 | Pink | Get the Party Started | 2001 |
@@ -27,7 +43,7 @@ Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que
 | Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 |
 
-## El año no coincide (12)
+## El año no coincide (66)
 
 El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí cuál queda.
 
@@ -35,8 +51,40 @@ El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí
 |---|---|---|---|---|
 | Paul McCartney & Wings | Live and Let Die | 1973 | 2018-12-07 | Red Rose Speedway (Archive Collection) (1973-04-30) |
 | Hoyt Curtin | Meet the Flintstones | 1960 | 2000 | Midt I Blinken – Altsaxofon – Lærebok 1 (2018-01-01) |
+| Eiffel 65 | Blue (Da Ba Dee) | 1998 | 1999 | Blue (Da Ba Dee) (1998-11-11) |
+| The Chemical Brothers | Galvanize | 2005 | 2004-11 | Push The Button (2005-01-01) |
+| Air | Sexy Boy | 1998 | 1997 | Moon Safari (1998-01-16) |
+| Justice | D.A.N.C.E. | 2007 | 2006-12 | Justice (2007-06-11) |
+| Cassius | 1999 | 1999 | 2006 | 1999 (Deluxe Edition) (1999) |
+| Haddaway | What Is Love | 1993 | 1992 | What Is Love (1992-01-18) |
+| Jean-Michel Jarre | Oxygène, Pt. 4 | 1976 | 2026-11-20 | Oxygène (1976-12-05) |
 | Village People | Y.M.C.A. | 1978 | 1979 | 83 Seoul International Song Festival (1983-10-07) |
 | King Africa | El Humahuaqueño | 1999 | 2001 | — |
+| Astor Piazzolla | Libertango | 1974 | 1990 | Libertango (1974-01-01) |
+| Carlos Gardel | Cuesta abajo | 1934 | 1976 | Mi Buenos Aires Querido (1946-10-12) |
+| Carlos Gardel | Soledad | 1934 | 1990 | Canta El Zorzal (1981-07-01) |
+| Carlos Gardel | Sus ojos se cerraron | 1935 | 1984 | Carlos Gardel En Música Y En Fotos (2002-08-18) |
+| Carlos Gardel | Melodía de arrabal | 1932 | 1984 | Su Buenos Aires Querido - Su Obra Integral, Vol. 1 (1990-04-17) |
+| Osvaldo Pugliese | La yumba | 1946 | 1943 | Osvaldo Pugliese con Alberto Moran y Roberto Chanel (2001-02-24) |
+| Juan D'Arienzo | La cumparsita | 1951 | 1963-11-06 | Pensarlo Bien (1934-01-09) |
+| Carlos Di Sarli | Bahía Blanca | 1957 | 1980 | Tango Classics 213: Indio Manso (2012-05-11) |
+| Julio Sosa | Mano a mano | 1961 | 1976 | Julio Sosa El Varon del Tango (1934-01-01) |
+| Edmundo Rivero | Sur | 1960 | 1991-01-01 | Rivero 1980 (1980-06-02) |
+| Roberto Goyeneche | Naranjo en flor | 1968 | 1997 | Personalidad y Tango (1974) |
+| Roberto Goyeneche | La última curda | 1956 | 1996 | La Última Curda (1993) |
+| Astor Piazzolla | Verano porteño | 1965 | 1982 | Edición Crítica: Música Popular Contemporanea De La Ciudad De Buenos Aires Vol.2 (1972-06-27) |
+| Astor Piazzolla | La muerte del ángel | 1962 | 1982 | Suite del Angel (2005) |
+| Amelita Baltar | Chiquilín de Bachín | 1969 | 1970 | Todo Piazzolla (1997-11-20) |
+| Susana Rinaldi | Sur | 1971 | 1992 | Susana Rinaldi (1997-07-01) |
+| Gotan Project | La revancha del tango | 2001 | 2004 | — |
+| Mercedes Sosa | La maza | 1984 | 1972-03-06 | 30 años (1993-01-01) |
+| Atahualpa Yupanqui | Luna tucumana | 1957 | 1958 | Donde La Piedra Aprende A Callar (1936-05-28) |
+| Los Chalchaleros | La López Pereyra | 1960 | 1999 | Siempre Chalcha (1985-08-22) |
+| Facundo Cabral | No soy de aquí ni soy de allá | 1970 | 1972 | Facundo Cabral (1971-06-05) |
+| Horacio Guarany | Caballo que no galopa | 1966 | 1994 | Cuando Estabamos Lejos (1984-01-01) |
+| Jorge Cafrune | Virgen india | 1965 | 1971 | Labrador del Canto (1971-11-12) |
+| Teresa Parodi | Pedro canoero | 1984 | 1987 | El Purajhei De Teresa Parodi (1985-01-01) |
+| Abel Pintos | Motivos | 2014 | 2013 | Abel (2013-10-08) |
 | Kernkraft 400 | Zombie Nation | 1999 | 2000 | — |
 | Village People | Y.M.C.A. | 1978 | 1979 | 83 Seoul International Song Festival (1983-10-07) |
 | Eiffel 65 | Blue (Da Ba Dee) | 1998 | 1999 | Blue (2025-02-07) |
@@ -44,9 +92,31 @@ El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí
 | Marius Constant | The Twilight Zone | 1959 | 1984 | — |
 | Mike Post | The A-Team | 1983 | 1984 | The "A" Team - Theme from the Television Series (Mike Post) (2012-04-03) |
 | Nerf Herder | Buffy the Vampire Slayer Theme | 1997 | 1999-10-19 | — |
+| Aretha Franklin | (You Make Me Feel Like) A Natural Woman | 1967 | 1968-01-22 | Lady Soul (With Bonus Selections) (1968-01-22) |
+| Ben E. King | Stand by Me | 1961 | 1962 | Don't Play That Song (Mono) (1962-08-20) |
+| Martha and the Vandellas | Dancing in the Street | 1964 | 1965-04-12 | Heatwave - Best of Martha Reeves and The Vandellas (2019-07-24) |
+| The Isley Brothers | Shout | 1959 | 1979 | Happy Days Jukebox (1996-09-27) |
+| Ray Charles | Georgia on My Mind | 1960 | 1987 | Ray Sings, Basie Swings (2006-10-03) |
+| Ray Charles | I Got a Woman | 1954 | 1958 | The Genious of Soul - Ray Charles (2011-03-29) |
+| James Brown | Papa's Got a Brand New Bag | 1965 | 1982 | Everybody's Doin' The Hustle & Dead On The Double Bump (1976-07-22) |
+| Curtis Mayfield | Move On Up | 1970 | 1988 | The Berlin Sessions (2001) |
+| Louis Armstrong | La vie en rose | 1950 | 1960 | BD Music Presents Louis Armstrong (2003-04-25) |
+| Ella Fitzgerald & Louis Armstrong | Dream a Little Dream of Me | 1950 | 1977 | Evr’y Time We Say Goodbye - All-Time Romantic Duets (2012-03-13) |
+| Billie Holiday | Strange Fruit | 1939 | 1964 | Lady Sings The Blues (1956-01-01) |
+| Duke Ellington | Take the "A" Train | 1941 | 1953 | Ellington Uptown (Expanded Edition) (1948) |
+| Glenn Miller | In the Mood | 1939 | 1986 | Pure Gold (1980-04-09) |
+| Benny Goodman | Sing, Sing, Sing | 1937 | 1956 | Ken Burns Jazz-Benny Goodman (1928) |
+| Nat King Cole | L-O-V-E | 1965 | 1964-12 | L-O-V-E (1965-01-11) |
+| Bob Marley & The Wailers | One Love | 1977 | 1966 | Exodus (1977-06-03) |
+| Bob Marley & The Wailers | Is This Love | 1978 | 1977 | Kaya (1978) |
+| Bob Marley & The Wailers | Redemption Song | 1980 | 1979 | Uprising (1980-06-10) |
+| Toots & The Maytals | Pressure Drop | 1969 | 1968 | Sweet And Dandy (1969-01-01) |
+| The Platters | Only You (And You Alone) | 1955 | 1979 | I Love You 1000 Times (1966) |
+| The Drifters | Save the Last Dance for Me | 1960 | 1987 | Under The Boardwalk Lights (1960-06-07) |
+| The Penguins | Earth Angel | 1954 | 1981 | The Last Slow Dance Home (1954-09-15) |
 | Masato Nakamura | Green Hill Zone | 1991 | 2008-01-31 | Green Hill Zone - Sonic (Orchestral Cover) (2015-01-12) |
 
-## Versión dudosa en Spotify (7)
+## Versión dudosa en Spotify (22)
 
 No encontré una versión de estudio limpia: lo que quedó parece vivo, compilado, remix o con invitado.
 
@@ -54,13 +124,28 @@ No encontré una versión de estudio limpia: lo que quedó parece vivo, compilad
 |---|---|---|---|---|
 | Paul McCartney & Wings | Live and Let Die | vivo/versión | Live And Let Die - Group Only/Take 10 | Red Rose Speedway (Archive Collection) (1973-04-30) |
 | Hoyt Curtin | Meet the Flintstones | otro artista primero, artistas de más | Meet the Flintstones | Midt I Blinken – Altsaxofon – Lærebok 1 (2018-01-01) |
+| Stardust | Music Sounds Better with You | artistas de más | Music Sounds Better With You | Music Sounds Better With You (1998-07-20) |
+| Eric Prydz | Call on Me | compilado | Call on Me | Throwback Summer Hits (2021-05-28) |
+| Eric Prydz | Pjanoo | vivo/versión | Pjanoo - Radio Edit | Pjanoo (2008-08-29) |
+| Avicii | Levels | vivo/versión | Levels - Original Version | Levels (2011-10-28) |
+| Swedish House Mafia | Don't You Worry Child | compilado | Don't You Worry Child | Fascinating Rhythms (Sound Systems & Dancefloor) (2013-01-01) |
+| Underworld | Born Slippy .NUXX | compilado, remaster | Born Slippy.Nuxx - Deep Pan / Remastered | Second Toughest In The Infants (Super Deluxe / Remastered) (1996) |
+| Duck Sauce | Barbra Streisand | artistas de más | Barbra Streisand | Quack (2014-04-14) |
+| Fedde Le Grand | Put Your Hands Up for Detroit | vivo/versión | Put Your Hands Up For Detroit - Radio Edit | Put Your Hands Up For Detroit (2006-06-26) |
+| Robin Schulz | Prayer in C | otro artista primero, vivo/versión | Prayer in C - Robin Schulz Radio Edit | Prayer in C (2014-05-16) |
+| Haddaway | What Is Love | vivo/versión | What Is Love - 7" Mix | What Is Love (1992-01-18) |
+| Giorgio Moroder | Chase | compilado | Chase | Midnight Express (Original Motion Picture Soundtrack) (1978-10-06) |
 | Village People | Y.M.C.A. | compilado | Y.M.C.A | 83 Seoul International Song Festival (1983-10-07) |
+| Ramona Galarza | Merceditas | compilado | Merceditas | Coleccion Aniversario (1999-01-01) |
 | Village People | Y.M.C.A. | compilado | Y.M.C.A | 83 Seoul International Song Festival (1983-10-07) |
 | Mike Post | The A-Team | otro artista primero, artistas de más, título con agregado | The A-Team - Theme from the TV Series | The "A" Team - Theme from the Television Series (Mike Post) (2012-04-03) |
+| The Supremes | Stop! In the Name of Love | otro artista primero | Stop! In The Name Of Love | A Bit Of Liverpool / TCB (1968) |
+| Martha and the Vandellas | Dancing in the Street | otro artista primero, compilado | Dancing in the Street | Heatwave - Best of Martha Reeves and The Vandellas (2019-07-24) |
+| The Isley Brothers | Shout | compilado | Shout | Happy Days Jukebox (1996-09-27) |
 | Masato Nakamura | Green Hill Zone | título con agregado | Green Hill Zone - Sonic (Orchestral Cover) | Green Hill Zone - Sonic (Orchestral Cover) (2015-01-12) |
 | Lena Raine | Pigstep | otro artista primero | Pigstep (From "Minecraft") | Pigstep (From "Minecraft") (2021-04-27) |
 
-## El disco de Spotify es posterior al original (7)
+## El disco de Spotify es posterior al original (40)
 
 El track elegido es de un disco más nuevo que el primer lanzamiento. Puede ser una regrabación o una reedición.
 
@@ -70,11 +155,44 @@ El track elegido es de un disco más nuevo que el primer lanzamiento. Puede ser 
 | Bonnie Tyler | Holding Out for a Hero | 1984 | Holding Out For A Hero | Simply Believe (2004-04-13) |
 | Kenny Loggins | Danger Zone | 1986-05-07 | Danger Zone | Archer: Cherlene (Songs from the TV Series) (2014-01-13) |
 | Christina Aguilera | Lady Marmalade | 2001 | Lady Marmalade | Smooth Sax Tribute To Christina Aguilera (2006-10-10) |
+| Mylo | Drop the Pressure | 2004 | Drop the Pressure | Drop the Pressure (2022-04-23) |
+| Real McCoy | Another Night | 1993 | Another Night | Another Night (1995-03-14) |
+| Kraftwerk | Autobahn | 1974 | Autobahn | 3-D The Catalogue (2017-05-26) |
+| New Order | Blue Monday | 1983 | Blue Monday | Substance (1987-08-17) |
+| Yello | Oh Yeah | 1985-01-29 | Oh Yeah | Hands On Yello (1995-01-01) |
+| Carlos Gardel | Sus ojos se cerraron | 1984 | Sus Ojos Se Cerraron | Carlos Gardel En Música Y En Fotos (2002-08-18) |
+| Carlos Gardel | Melodía de arrabal | 1984 | Melodía de Arrabal | Su Buenos Aires Querido - Su Obra Integral, Vol. 1 (1990-04-17) |
+| Osvaldo Pugliese | La yumba | 1943 | La yumba | Osvaldo Pugliese con Alberto Moran y Roberto Chanel (2001-02-24) |
+| Carlos Di Sarli | Bahía Blanca | 1980 | Bahia Blanca | Tango Classics 213: Indio Manso (2012-05-11) |
+| Astor Piazzolla | La muerte del ángel | 1982 | La Muerte del Angel | Suite del Angel (2005) |
+| Amelita Baltar | Chiquilín de Bachín | 1970 | Chiquilin De Bachin | Todo Piazzolla (1997-11-20) |
+| Susana Rinaldi | Sur | 1992 | Sur | Susana Rinaldi (1997-07-01) |
+| Mercedes Sosa | Solo le pido a Dios | 1982 | Solo Le Pido a Dios | Mercedes Sosa En Nuestra Casa (2024-07-08) |
+| Mercedes Sosa | Zamba para no morir | 1966 | Zamba Para No Morir | Yo No Canto Por Cantar (Slidepack) (2010-01-01) |
+| Mercedes Sosa | Duerme negrito | 1970 | Duerme, Negrito | 30 años (1993-01-01) |
+| Mercedes Sosa | La maza | 1972-03-06 | La Maza | 30 años (1993-01-01) |
+| Mercedes Sosa | Canción con todos | 1970 | Canción Con Todos | 30 años (1993-01-01) |
+| Peteco Carabajal | Digo la mazamorra | 1986 | Digo la Mazamorra | Encuentro (1991-05-03) |
 | Eiffel 65 | Blue (Da Ba Dee) | 1999 | Blue | Blue (2025-02-07) |
 | Simply Red | Holding Back the Years | 1985-10-11 | Holding Back the Years | I'll Keep Holding On (2023-02-03) |
 | Procol Harum | A Whiter Shade of Pale | 1975 | A Whiter Shade of Pale | Retro Rock (2007-10-30) |
+| Ray Charles | Georgia on My Mind | 1987 | Georgia On My Mind | Ray Sings, Basie Swings (2006-10-03) |
+| Ray Charles | I Got a Woman | 1958 | I Got a Woman | The Genious of Soul - Ray Charles (2011-03-29) |
+| Curtis Mayfield | Move On Up | 1988 | Move On Up | The Berlin Sessions (2001) |
+| Louis Armstrong | La vie en rose | 1960 | La vie en rose | BD Music Presents Louis Armstrong (2003-04-25) |
+| Louis Armstrong | Hello, Dolly! | 1964 | Hello Dolly | Louis Armstrong Sparks, Nevada 1964! (2018-06-22) |
+| Ella Fitzgerald & Louis Armstrong | Dream a Little Dream of Me | 1977 | Dream a Little Dream of Me | Evr’y Time We Say Goodbye - All-Time Romantic Duets (2012-03-13) |
+| Miles Davis | So What | 1959-08-17 | So what | Stockholm 1960 Complete (1992) |
+| Dean Martin | That's Amore | 1953-12-07 | That's Amore | Dean Martin Sings (1955-01-01) |
+| Dean Martin | Volare | 1958-07 | Volare | Georgia On My Mind (2023-08-22) |
+| Nat King Cole | Unforgettable | 1951-10-08 | Unforgettable | Unforgettable (1954-01-01) |
+| Chet Baker | My Funny Valentine | 1954 | My Funny Valentine | Chet Baker Sings (1956) |
+| Nina Simone | My Baby Just Cares for Me | 1958-06-24 | My Baby Just Cares For Me | Sinnerman (1965-10-01) |
+| Tony Bennett | I Left My Heart in San Francisco | 1962 | I Left My Heart in San Francisco | Duets An American Classic (2006-09-26) |
+| The Platters | The Great Pretender | 1955-11-03 | The Great Pretender | Platters 10th Anniversary Album (1964-10-15) |
+| Paul Anka | Diana | 1957-06 | Diana | Sings His Favorites (1966) |
 
-## No encontré el año en MusicBrainz (9)
+## No encontré el año en MusicBrainz (28)
 
 No hay dato para verificar: queda el año del juego.
 
@@ -82,6 +200,25 @@ No hay dato para verificar: queda el año del juego.
 |---|---|---|---|
 | Hoyt Curtin | The Jetsons Main Theme | 1962 | — |
 | Shuki Levy | Inspector Gadget Main Title | 1983 | — |
+| Alberto Castillo | Así se baila el tango | 1942 | Qué Saben los Pitucos (1973-07-15) |
+| Bajofondo | Montserrat | 2007 | — |
+| Los Fronterizos | Zamba de Balderrama | 1964 | — |
+| Los Fronterizos | Zamba de mi esperanza | 1964 | — |
+| Ramona Galarza | Merceditas | 1965 | Coleccion Aniversario (1999-01-01) |
+| Los Tucu Tucu | Diamante | 1970 | — |
+| Los Huanca Huá | Zamba del grillo | 1962 | — |
+| Soledad | Para cantar he nacido | 1996 | — |
+| Soledad | ¿Qué tendrá el petiso? | 1996 | — |
+| Los Nocheros | Señor de las alturas | 2001 | — |
+| Chaqueño Palavecino | Ojitos de miel | 2000 | — |
+| Los Tekis | Chuncho del Abra | 2001 | — |
+| Los Tekis | Valentina | 2009 | — |
+| Jorge Rojas | Ay, mi Dios | 2005 | — |
+| Los Alonsitos | Merceditas | 1972 | Chamame (2015-12-04) |
+| Los Carabajal | La olvidada | 1985 | Serie De Oro (2004-01-01) |
+| Luciano Pereyra | Hasta mañana | 2007 | — |
+| Luciano Pereyra | Enséñame | 2005 | — |
+| Raly Barrionuevo | Mariposas de madera | 2009 | — |
 | Divididos | Spaghetti del rock | 1991 | Narigón del Siglo, Yo Te Dejo Perfumado en la Esquina para Siempre (2000-02-14) |
 | Delia Derbyshire | Doctor Who Theme | 1963 | — |
 | Gaby Moreno | Parks and Recreation Theme | 2009 | — |
@@ -271,6 +408,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Soledad | Tren del cielo | 1997 | disco posterior, anio distinto |
 | Los Nocheros | Amor salvaje | 1999 | version dudosa: otro artista primero, artistas de más, vivo/versión, compilado, no musicbrainz |
 | Chaqueño Palavecino | Amor de mis amores | 2000 | no spotify, no musicbrainz |
+| Mercedes Sosa | Volver a los 17 | 1984 | version dudosa: otro artista primero, anio distinto |
 | Herbert Grönemeyer | Zeit, dass sich was dreht | 2006 | version dudosa: artistas de más, título con agregado |
 | Gloria Gaynor | I Am What I Am | 1983 | disco posterior, anio distinto |
 | Grandmaster Flash & The Furious Five | The Message | 1982 | anio distinto |
@@ -330,7 +468,6 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Love Spit Love | How Soon Is Now? | 1997 | no spotify, anio distinto |
 | Cheap Trick | In the Street | 1998 | no spotify, no musicbrainz |
 | The Scrantones | The Office Theme | 2005 | no spotify, no musicbrainz |
-| Run-DMC | Walk This Way | 1986 | no spotify, anio distinto |
 | Nobuo Uematsu | To Zanarkand | 2001 | disco posterior, anio distinto |
 
 - Error con Patrick Swayze – She's Like the Wind: error en MusicBrainz: MusicBrainz 400

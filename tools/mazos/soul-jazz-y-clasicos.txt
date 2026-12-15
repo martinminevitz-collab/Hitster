@@ -1,0 +1,82 @@
+# nombre: Soul, jazz y clásicos
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Etta James | At Last | 1960
+Ray Charles | Hit the Road Jack | 1961 | ok-año, ok-versión
+Astrud Gilberto | The Girl from Ipanema | 1964 | ok-año
+Frank Sinatra | Fly Me to the Moon | 1964
+James Brown | I Got You (I Feel Good) | 1965
+Nina Simone | Feeling Good | 1965
+Sergio Mendes & Brasil '66 | Mas que nada | 1966
+Louis Armstrong | What a Wonderful World | 1967
+Marvin Gaye | Ain't No Mountain High Enough | 1967
+Stevie Wonder | Superstition | 1972
+Bob Marley & The Wailers | Three Little Birds | 1977
+Bob Marley & The Wailers | Could You Be Loved | 1980 | ok-año
+Aretha Franklin | Respect | 1967
+Aretha Franklin | Think | 1968
+Aretha Franklin | (You Make Me Feel Like) A Natural Woman | 1967
+Otis Redding | (Sittin' On) The Dock of the Bay | 1968
+Sam Cooke | A Change Is Gonna Come | 1964
+Ben E. King | Stand by Me | 1961
+The Temptations | My Girl | 1964
+Marvin Gaye | What's Going On | 1971
+Marvin Gaye | I Heard It Through the Grapevine | 1968
+Al Green | Let's Stay Together | 1971
+Bill Withers | Ain't No Sunshine | 1971
+Bill Withers | Lean on Me | 1972
+Stevie Wonder | Sir Duke | 1976
+Stevie Wonder | Isn't She Lovely | 1976
+The Supremes | Baby Love | 1964
+The Supremes | Stop! In the Name of Love | 1965
+The Jackson 5 | ABC | 1970
+Wilson Pickett | In the Midnight Hour | 1965
+Sam & Dave | Soul Man | 1967
+Percy Sledge | When a Man Loves a Woman | 1966
+Martha and the Vandellas | Dancing in the Street | 1964
+The Isley Brothers | Shout | 1959
+Ray Charles | Georgia on My Mind | 1960
+Ray Charles | I Got a Woman | 1954
+James Brown | Papa's Got a Brand New Bag | 1965
+James Brown | Get Up (I Feel Like Being a) Sex Machine | 1970 | spotify:6Bne501HS96nEeNq8Gn87R, ok-versión
+Curtis Mayfield | Move On Up | 1970
+Barry White | You're the First, the Last, My Everything | 1974
+Gladys Knight & The Pips | Midnight Train to Georgia | 1973
+Etta James | I'd Rather Go Blind | 1967
+Louis Armstrong | La vie en rose | 1950
+Louis Armstrong | Hello, Dolly! | 1964
+Ella Fitzgerald & Louis Armstrong | Dream a Little Dream of Me | 1950
+Billie Holiday | Strange Fruit | 1939
+The Dave Brubeck Quartet | Take Five | 1959
+Miles Davis | So What | 1959
+John Coltrane | My Favorite Things | 1961
+Duke Ellington | Take the "A" Train | 1941
+Glenn Miller | In the Mood | 1939
+Benny Goodman | Sing, Sing, Sing | 1937
+Frank Sinatra | My Way | 1969
+Frank Sinatra | Strangers in the Night | 1966
+Frank Sinatra | Theme from New York, New York | 1980
+Dean Martin | That's Amore | 1953
+Dean Martin | Volare | 1958
+Nat King Cole | Unforgettable | 1951
+Nat King Cole | L-O-V-E | 1965
+Bobby Darin | Beyond the Sea | 1959
+Bobby Darin | Mack the Knife | 1959
+Chet Baker | My Funny Valentine | 1954
+Peggy Lee | Fever | 1958
+Nina Simone | My Baby Just Cares for Me | 1958
+Tony Bennett | I Left My Heart in San Francisco | 1962
+João Gilberto | Chega de Saudade | 1959
+Elis Regina & Tom Jobim | Águas de Março | 1974
+Bob Marley & The Wailers | One Love | 1977 | spotify:7oNgPClUYdscWWHa5PF1gT, ok-versión
+Bob Marley & The Wailers | Is This Love | 1978
+Bob Marley & The Wailers | Buffalo Soldier | 1983
+Bob Marley & The Wailers | Get Up, Stand Up | 1973
+Bob Marley & The Wailers | Redemption Song | 1980
+Jimmy Cliff | The Harder They Come | 1972
+Toots & The Maytals | Pressure Drop | 1969
+Peter Tosh | Legalize It | 1976
+The Platters | Only You (And You Alone) | 1955
+The Platters | The Great Pretender | 1955
+The Drifters | Save the Last Dance for Me | 1960
+The Penguins | Earth Angel | 1954
+Paul Anka | Diana | 1957

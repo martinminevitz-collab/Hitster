@@ -1,5 +1,4 @@
 # nombre: Electrónica y dance
-# oculto: si
 # formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
 Inner City | Good Life | 1988
 Black Box | Ride on Time | 1989 | ok-versión
@@ -12,7 +11,7 @@ ATB | 9 PM (Till I Come) | 1998
 The Chemical Brothers | Hey Boy Hey Girl | 1999
 Modjo | Lady (Hear Me Tonight) | 2000
 Daft Punk | Harder, Better, Faster, Stronger | 2001 | ok-año
-Benny Benassi | Satisfaction | 2002 | ok-versión
+Benny Benassi | Satisfaction | 2002 | spotify:2mRNUz2RbAFf0AkPeQWelt, ok-versión
 Tiësto | Adagio for Strings | 2004
 David Guetta | Love Is Gone | 2007
 Paul Kalkbrenner | Sky and Sand | 2008 | ok-año, ok-versión
@@ -23,3 +22,67 @@ Zedd | Clarity | 2012
 Disclosure | Latch | 2012
 Martin Garrix | Animals | 2013
 Kygo | Firestone | 2014 | ok-versión
+Darude | Sandstorm | 1999
+Eiffel 65 | Blue (Da Ba Dee) | 1998 | spotify:7lMIJ4EFWRVoAIPDpeGyM3, ok-versión
+Alice Deejay | Better Off Alone | 1999
+Stardust | Music Sounds Better with You | 1998
+Daft Punk | One More Time | 2000
+Daft Punk | Da Funk | 1995
+Bob Sinclar | Love Generation | 2005
+Eric Prydz | Call on Me | 2004
+Eric Prydz | Pjanoo | 2008
+Avicii | Levels | 2011
+Swedish House Mafia | Don't You Worry Child | 2012
+Swedish House Mafia | Save the World | 2011
+Armin van Buuren | This Is What It Feels Like | 2013
+Tiësto | Red Lights | 2013
+Alesso | Heroes (We Could Be) | 2014
+Paul van Dyk | For an Angel | 1994
+Underworld | Born Slippy .NUXX | 1995
+Moby | Porcelain | 1999
+Moby | Natural Blues | 1999
+The Prodigy | Breathe | 1996
+The Chemical Brothers | Block Rockin' Beats | 1997
+The Chemical Brothers | Galvanize | 2005
+Basement Jaxx | Where's Your Head At | 2001
+Röyksopp | Eple | 2001
+Air | Sexy Boy | 1998
+Justice | D.A.N.C.E. | 2007
+Cassius | 1999 | 1999 | spotify:4CHGyhVoq5AVpG47klsVrL, ok-versión
+Martin Solveig | Hello | 2010
+Duck Sauce | Barbra Streisand | 2010
+deadmau5 | Strobe | 2009
+Fedde Le Grand | Put Your Hands Up for Detroit | 2006
+Mylo | Drop the Pressure | 2004
+Robin Schulz | Prayer in C | 2014
+Lost Frequencies | Are You with Me | 2014
+Felix Jaehn | Ain't Nobody (Loves Me Better) | 2015
+Klingande | Jubel | 2013
+Kygo | Stole the Show | 2015
+Marshmello | Alone | 2016
+Alan Walker | Faded | 2015
+Major Lazer | Lean On | 2015
+Disclosure | White Noise | 2013
+Flume | Never Be Like You | 2016
+Fred again.. | Marea (We've Lost Dancing) | 2021
+Peggy Gou | (It Goes Like) Nanana | 2023
+Meduza | Piece of Your Heart | 2019
+Purple Disco Machine | Hypnotized | 2020
+Gigi D'Agostino | L'amour toujours | 1999
+Gigi D'Agostino | Bla Bla Bla | 1999
+Haddaway | What Is Love | 1993
+Corona | The Rhythm of the Night | 1993
+2 Unlimited | No Limit | 1993
+Culture Beat | Mr. Vain | 1993
+Snap! | Rhythm Is a Dancer | 1992
+Technotronic | Pump Up the Jam | 1989
+Real McCoy | Another Night | 1993
+Dr. Alban | It's My Life | 1992
+Vengaboys | Boom, Boom, Boom, Boom!! | 1998
+Kraftwerk | Das Model | 1978 | spotify:5xf5uP70cZB1YPHS52IMex, ok-versión
+Kraftwerk | Autobahn | 1974
+Donna Summer | I Feel Love | 1977
+Giorgio Moroder | Chase | 1978
+New Order | Blue Monday | 1983
+Yello | Oh Yeah | 1985
+Jean-Michel Jarre | Oxygène, Pt. 4 | 1976

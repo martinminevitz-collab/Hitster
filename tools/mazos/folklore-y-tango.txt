@@ -1,5 +1,4 @@
 # nombre: Folklore y tango
-# oculto: si
 # formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
 Carlos Gardel | El día que me quieras | 1935
 Tita Merello | Se dice de mí | 1954 | ok-versión
@@ -20,3 +19,73 @@ Gotan Project | Diferente | 2006
 Raly Barrionuevo | Zamba de usted | 2009 | ok-año
 Luciano Pereyra | Como tú | 2017 | ok-año, ok-versión
 Abel Pintos | Aquí te espero | 2013 | ok-año
+Carlos Gardel | Mi Buenos Aires querido | 1934 | ok-año, ok-versión
+Carlos Gardel | Volver | 1935 | ok-año, ok-versión
+Carlos Gardel | Por una cabeza | 1935 | ok-año, ok-versión
+Mercedes Sosa | Alfonsina y el mar | 1969 | ok-versión
+Mercedes Sosa | Gracias a la vida | 1971 | ok-versión
+Astor Piazzolla | Libertango | 1974
+Mercedes Sosa | Todo cambia | 1984
+Soledad | A Don Ata | 1996
+Los Nocheros | Entre la tierra y el cielo | 1998
+Gotan Project | Santa María (del Buen Ayre) | 2001
+Bajofondo | Pa' bailar | 2007
+Abel Pintos | Sueño dorado | 2004
+Carlos Gardel | Cuesta abajo | 1934
+Carlos Gardel | Soledad | 1934
+Carlos Gardel | Volvió una noche | 1935
+Carlos Gardel | Sus ojos se cerraron | 1935
+Carlos Gardel | Melodía de arrabal | 1932
+Alberto Castillo | Así se baila el tango | 1942
+Osvaldo Pugliese | La yumba | 1946
+Juan D'Arienzo | La cumparsita | 1951
+Carlos Di Sarli | Bahía Blanca | 1957
+Julio Sosa | Mano a mano | 1961
+Edmundo Rivero | Sur | 1960
+Roberto Goyeneche | Naranjo en flor | 1968
+Roberto Goyeneche | La última curda | 1956
+Astor Piazzolla | Verano porteño | 1965
+Astor Piazzolla | La muerte del ángel | 1962
+Amelita Baltar | Chiquilín de Bachín | 1969
+Susana Rinaldi | Sur | 1971
+Adriana Varela | Malena | 1993
+Gotan Project | Época | 2001
+Gotan Project | La revancha del tango | 2001
+Bajofondo | Montserrat | 2007
+Mercedes Sosa | Volver a los 17 | 1984 | fuera
+Mercedes Sosa | Solo le pido a Dios | 1982
+Mercedes Sosa | Zamba para no morir | 1966
+Mercedes Sosa | Duerme negrito | 1970
+Mercedes Sosa | La maza | 1984
+Mercedes Sosa | Canción con todos | 1970
+Atahualpa Yupanqui | Luna tucumana | 1957
+Los Chalchaleros | La López Pereyra | 1960
+Los Fronterizos | Zamba de Balderrama | 1964
+Los Fronterizos | Zamba de mi esperanza | 1964
+Facundo Cabral | No soy de aquí ni soy de allá | 1970
+Horacio Guarany | Caballo que no galopa | 1966
+Ramona Galarza | Merceditas | 1965
+Jorge Cafrune | Virgen india | 1965
+Los Tucu Tucu | Diamante | 1970
+Los Huanca Huá | Zamba del grillo | 1962
+Teresa Parodi | Pedro canoero | 1984
+Chango Spasiuk | Kilómetro 11 | 1989
+Soledad | Para cantar he nacido | 1996
+Soledad | ¿Qué tendrá el petiso? | 1996
+Los Nocheros | No saber de ti | 2001
+Los Nocheros | Señor de las alturas | 2001
+Chaqueño Palavecino | La ley y la trampa | 2001
+Chaqueño Palavecino | Ojitos de miel | 2000
+Los Tekis | Chuncho del Abra | 2001
+Los Tekis | Valentina | 2009
+Jorge Rojas | Ay, mi Dios | 2005
+Los Alonsitos | Merceditas | 1972
+Peteco Carabajal | Digo la mazamorra | 1986
+Los Carabajal | La olvidada | 1985
+Abel Pintos | Oncemil | 2016
+Abel Pintos | Motivos | 2014
+Luciano Pereyra | Hasta mañana | 2007
+Luciano Pereyra | Enséñame | 2005
+Raly Barrionuevo | Mariposas de madera | 2009
+Los Kjarkas | Wayayay | 1996
+Divididos | El arriero | 1993
