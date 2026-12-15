@@ -17,7 +17,9 @@
  },
  "marto": {
   "nombre": "Marto",
-  "foto": "marto.webp"
+  "foto": "marto.webp",
+  "festejo": "marto-festejo.mp4",
+  "robo": "marto-robo.mp4"
  },
  "nahue": {
   "nombre": "Nahue",
