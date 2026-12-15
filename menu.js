@@ -211,11 +211,11 @@ const Menu = (() => {
   let ED = null;
   const V = 260, ZMAX = 4;
   function soltarEd() { if (ED && ED.u) URL.revokeObjectURL(ED.u); ED = null; }
-  function cargar(src) {
+  function leerImg(src) {
     return new Promise((ok, mal) => { const img = new Image(); img.onload = () => ok(img); img.onerror = () => mal(new Error("No pude leer esa imagen")); img.src = src; });
   }
   async function editar(src, u) {
-    let img; try { img = await cargar(src); } catch (err) { if (u) URL.revokeObjectURL(u); toast(err.message); return; }
+    let img; try { img = await leerImg(src); } catch (err) { if (u) URL.revokeObjectURL(u); toast(err.message); return; }
     soltarEd(); ED = { img, u, z: 1, x: 0, y: 0, base: V / Math.min(img.width, img.height), p: new Map() };
     const s = $("#m-hoja");
     s.innerHTML = `<div class="m-hbox" role="dialog" aria-label="Acomodar la foto de ${esc(fotoDe)}"><b class="m-edt">Acomodá la foto</b><div class="m-ed" id="m-ed"><img id="m-edi" alt="" draggable="false"><span class="m-edr"></span></div><label class="m-edz"><span>−</span><input type="range" id="m-edz" min="1" max="${ZMAX}" step="0.01" value="1" aria-label="Zoom"><span>+</span></label><small class="m-edh">Arrastrá para moverla y usá la barrita (o pellizcá) para acercar.</small><button class="m-op m-gr" data-m="guardarfoto">Listo</button><button class="m-op" data-m="cerrarhoja">Cancelar</button></div>`;
