@@ -700,11 +700,18 @@ function cartel(p,arriba,cls,dur,tipo){
   const rail=document.querySelector(`.rail[data-pid="${p.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg"); // que mire hacia ese jugador
   c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p,"",tipo)}<small>${esc(arriba)}</small><b>${esc(p.name)}</b></div></div>`;
   document.body.appendChild(c);
-  c.addEventListener("click",()=>c.remove()); // tocándolo se va antes
-  if(reduce){setTimeout(()=>c.remove(),dur);return}
-  const b=c.querySelector(".cbox");
-  c.animate([{opacity:0},{opacity:1,offset:.15},{opacity:1,offset:.82},{opacity:0}],{duration:dur,easing:"ease-out"}).onfinish=()=>c.remove();
-  b.animate([{transform:"scale(.5) translateY(30px)"},{transform:"scale(1.06)",offset:.18},{transform:"scale(1)",offset:.26},{transform:"scale(1)",offset:.82},{transform:"scale(.9) translateY(-20px)"}],{duration:dur,easing:"ease-out"});
+  const b=c.querySelector(".cbox"),v=c.querySelector("video");
+  let ido=false;const irse=()=>{if(ido)return;ido=true;if(reduce){c.remove();return}
+    c.animate([{opacity:1},{opacity:0}],{duration:300,easing:"ease-in"}).onfinish=()=>c.remove();
+    b.animate([{transform:"scale(1)"},{transform:"scale(.9) translateY(-20px)"}],{duration:300,easing:"ease-in",fill:"forwards"})};
+  c.addEventListener("click",irse); // tocándolo se va antes
+  if(!reduce){c.animate([{opacity:0},{opacity:1}],{duration:250,easing:"ease-out"});
+    b.animate([{transform:"scale(.5) translateY(30px)"},{transform:"scale(1.06)",offset:.7},{transform:"scale(1)"}],{duration:420,easing:"ease-out"})}
+  if(v){ // con animación: dura lo mismo que el video (una sola vez)
+    v.loop=false;v.addEventListener("ended",irse);
+    setTimeout(()=>{if(v.paused&&!v.ended)irse()},dur); // si el video no arrancó (sin conexión, por ejemplo)
+    setTimeout(irse,15000);
+  } else setTimeout(irse,dur-300);
 }
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
@@ -1082,7 +1089,7 @@ function steal(){
   ui.stealT=null;
   if(!state||state.phase!=="reveal"||ui.stealDone)return;
   ui.stealDone=true;
-  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),v=!state.equipos&&Ranking.video(l.name,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?4500:2000,"robo")}
+  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),v=!state.equipos&&Ranking.video(l.name,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?2500:2000,"robo")}
   const src=document.querySelector('[data-anchor="reveal"]'),dst=document.querySelector('[data-anchor="stolen"]');
   if(reduce||!src||!dst){render();return}
   const row=dst.closest(".row");if(row){row.scrollLeft=dst.offsetLeft-row.clientWidth/2+dst.offsetWidth/2;row.scrollTop=dst.offsetTop-row.clientHeight/2+dst.offsetHeight/2} // solo esa fila, no la mesa
