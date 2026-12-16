@@ -1,7 +1,7 @@
 // Prepara las fotos y animaciones de los jugadores que vienen con el juego (carpeta jugadores/).
 // Uso: node tools/jugadores.mjs [carpeta]   (por defecto Documentos\fotos-hitster)
 //  - Fotos: <carpeta>/sin-fondo/<Nombre>.png (sin fondo). Se recortan cuadradas con la cabeza arriba y se achican.
-//  - Videos: <carpeta>/<Nombre>-robo.mp4 y <Nombre>-festejo.mp4 (también .mov o .webm, o dentro de <carpeta>/videos).
+//  - Videos: <carpeta>/<Nombre>-robo.mp4, <Nombre>-festejo.mp4 y <Nombre>-canje.mp4 (también .mov o .webm, o dentro de <carpeta>/videos).
 //    Se recortan cuadrados, se achican y se les saca el sonido.
 // Escribe jugadores/jugadores.json con lo que hay de cada uno.
 import fs from "node:fs";
@@ -46,7 +46,7 @@ for (const f of fs.existsSync(dirFotos) ? fs.readdirSync(dirFotos) : []) {
 // videos
 const dirsV = [ORIGEN, path.join(ORIGEN, "videos")].filter(d => fs.existsSync(d));
 for (const d of dirsV) for (const f of fs.readdirSync(d)) {
-  const m = f.match(/^(.+?)[ _-](robo|festejo)\.(mp4|mov|webm|m4v)$/i);
+  const m = f.match(/^(.+?)[ _-](robo|festejo|canje)\.(mp4|mov|webm|m4v)$/i);
   if (!m) continue;
   const n = m[1], tipo = m[2].toLowerCase(), sal = `${archivo(n)}-${tipo}.mp4`;
   ff(["-i", path.join(d, f), "-an", "-vf", `crop='min(iw,ih)':'min(iw,ih)':(iw-min(iw\\,ih))/2:0,scale=${VLADO}:${VLADO},fps=24,format=yuv420p`,

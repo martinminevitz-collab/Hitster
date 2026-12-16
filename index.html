@@ -575,6 +575,7 @@ function buy(){
   a.tokens-=k;insertSorted(a.timeline,c);
   toast(`${a.name} canjeó ${k} fichas: suma “${song(c).t}” (${song(c).y})`);
   render();
+  const v=!state.equipos&&Ranking.video(a.name,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje");
 }
 
 /* ---------- geometría de la mesa ---------- */
@@ -714,7 +715,7 @@ function cartel(p,arriba,cls,dur,tipo){
   } else setTimeout(irse,dur-300);
 }
 const precargados=new Set();
-function precargarVideos(){if(!state||state.equipos)return;for(const p of state.players)for(const t of ["robo","festejo"]){const u=Ranking.video(p.name,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
+function precargarVideos(){if(!state||state.equipos)return;for(const p of state.players)for(const t of ["robo","festejo","canje"]){const u=Ranking.video(p.name,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const tl=on&&state.phase==="reveal"?state.snap:p.timeline;
