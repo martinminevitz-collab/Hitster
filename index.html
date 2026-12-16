@@ -225,7 +225,6 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .ultima{display:inline-block;background:var(--red);color:var(--paper);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;animation:pulso 1.2s ease-in-out infinite}
 @keyframes pulso{50%{transform:scale(1.07)}}
 .errflash{position:fixed;inset:0;z-index:30;pointer-events:none;box-shadow:inset 0 0 0 14px var(--bad),inset 0 0 120px 40px rgba(180,40,30,.55)}
-#fuegos{position:fixed;inset:0;z-index:30;pointer-events:none}
 .result{font-family:var(--f-display);font-weight:800;font-size:clamp(17px,2.2vw,23px);line-height:1.15}
 .revela{display:flex;align-items:center;justify-content:center;gap:12px}
 .revtx{display:grid;gap:4px;text-align:left;min-width:0}
@@ -693,7 +692,7 @@ function fitLine(n,on,seat){
 const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f})`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
 /* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
 const fotoXL=(p,cls="",tipo)=>{const yo=!state||!state.equipos,f=yo?Ranking.foto(p.name):null,st=f&&Ranking.sticker(p.name),v=yo&&tipo?Ranking.video(p.name,tipo):null;
-  return `<span class="xl ${st&&!v?"st":""} ${v?"vid":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+  return `<span class="xl ${st&&!v?"st":""} ${v?"xlv":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
 function cartel(p,arriba,cls,dur,tipo){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
@@ -962,7 +961,6 @@ function render(){
   registrarFin();
   if(inGame)precargarVideos();
   if(state&&state.phase!=="win"&&state.card!=null&&!FR())pedirTapa(song(state.card)); // así al darla vuelta ya está
-  if(state&&state.phase==="win"&&(state.winner!==null||state.empate)&&!state.fuegos){state.fuegos=true;save();setTimeout(fuegos,300)}
   const menu=ui.screen==="menu"||ui.screen==="ranking";
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
   const pant=menu?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
@@ -1042,52 +1040,6 @@ function errada(){
   const f=document.createElement("div");f.className="errflash";document.body.appendChild(f);
   f.animate([{opacity:0},{opacity:1,offset:.25},{opacity:0}],{duration:900}).onfinish=()=>f.remove();
   navigator.vibrate?.(200);
-}
-/* fuegos artificiales en la pantalla del ganador */
-function fuegos(){
-  if(reduce||document.getElementById("fuegos"))return;
-  const cv=document.createElement("canvas");cv.id="fuegos";document.body.appendChild(cv);
-  const ctx=cv.getContext("2d"),dpr=Math.min(2,devicePixelRatio||1);let W,H;
-  const size=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};size();addEventListener("resize",size);
-  const PAL=[["#FF4D4D","#FFB199"],["#FFD54A","#FFF3B0"],["#4DA3FF","#B8DCFF"],["#5BE37D","#C9F7D4"],["#C77DFF","#EBD4FF"],["#FF8A3D","#FFD2B0"],["#FF5FA2","#FFC6DE"],["#FFFFFF","#FFE9A8"]];
-  const R=(a,b)=>a+Math.random()*(b-a),parts=[],cohetes=[],fin=performance.now()+9000;
-  let prox=0,t0=performance.now(),flash=0;
-  // formas de la explosión: devuelve velocidades [vx,vy]
-  const FORMAS={
-    bola:n=>Array.from({length:n},()=>{const a=R(0,Math.PI*2),v=R(.3,1);return [Math.cos(a)*v,Math.sin(a)*v]}),
-    anillo:n=>Array.from({length:n},(_,i)=>{const a=Math.PI*2*i/n;return [Math.cos(a),Math.sin(a)]}),
-    corazon:n=>Array.from({length:n},(_,i)=>{const t=Math.PI*2*i/n;return [16*Math.sin(t)**3/17,-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))/17]}),
-    palmera:n=>Array.from({length:n},(_,i)=>{const a=-Math.PI/2+R(-1.3,1.3);return [Math.cos(a)*R(.6,1),Math.sin(a)*R(.6,1)]}),
-  };
-  const lanzar=()=>{const pal=PAL[Math.random()*PAL.length|0],f=Object.keys(FORMAS)[Math.random()*4|0];
-    cohetes.push({x:W*R(.12,.88),y:H+10,vx:R(-1,1),vy:-R(H*.016,H*.021),top:H*R(.12,.42),pal,f,tr:[]})};
-  const explotar=k=>{const n=k.f==="anillo"?70:k.f==="corazon"?80:k.f==="palmera"?60:120,vel=Math.min(W,H)*R(.009,.013);
-    flash=.18;
-    for(const [vx,vy] of FORMAS[k.f](n))parts.push({x:k.x,y:k.y,px:k.x,py:k.y,vx:vx*vel,vy:vy*vel,c:Math.random()<.25?k.pal[1]:k.pal[0],l:1,d:R(.008,.014),g:k.f==="palmera"?.09:.05,ch:Math.random()<.35});
-  };
-  const tick=t=>{
-    if(!document.getElementById("fuegos"))return;
-    if(t<fin&&t>prox){lanzar();if(Math.random()<.35)lanzar();prox=t+R(260,620)}
-    // estela: se borra de a poco lo anterior
-    ctx.globalCompositeOperation="destination-out";ctx.fillStyle="rgba(0,0,0,.22)";ctx.fillRect(0,0,W,H);
-    ctx.globalCompositeOperation="source-over";
-    // velo oscuro suave para que resalten (sube al principio, baja al final)
-    const vel=Math.min(1,(t-t0)/600)*Math.min(1,Math.max(0,(fin+1500-t)/1500));
-    cv.style.background=`rgba(20,10,30,${(.28*vel+flash).toFixed(3)})`;flash=Math.max(0,flash-.02);
-    ctx.globalCompositeOperation="lighter";
-    for(let i=cohetes.length-1;i>=0;i--){const k=cohetes[i];k.x+=k.vx;k.y+=k.vy;k.vy*=.985;
-      ctx.strokeStyle=k.pal[1];ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(k.x,k.y);ctx.lineTo(k.x-k.vx*3,k.y-k.vy*3);ctx.stroke();
-      if(Math.random()<.6)parts.push({x:k.x,y:k.y,px:k.x,py:k.y,vx:R(-.4,.4),vy:R(0,1),c:"#FFD9A0",l:.6,d:.04,g:.02});
-      if(k.y<=k.top||k.vy>-2){cohetes.splice(i,1);explotar(k)}}
-    for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.px=p.x;p.py=p.y;p.x+=p.vx;p.y+=p.vy;p.vx*=.975;p.vy=p.vy*.975+p.g;p.l-=p.d;
-      if(p.l<=0){parts.splice(i,1);continue}
-      const a=p.ch&&p.l<.5?(Math.random()<.5?0:p.l*2):p.l; // destellos al final
-      ctx.globalAlpha=a;ctx.strokeStyle=p.c;ctx.lineWidth=2.6;ctx.beginPath();ctx.moveTo(p.px,p.py);ctx.lineTo(p.x,p.y);ctx.stroke();}
-    ctx.globalAlpha=1;
-    if(t<fin||parts.length||cohetes.length)requestAnimationFrame(tick);else{removeEventListener("resize",size);cv.remove()}
-  };
-  requestAnimationFrame(tick);
-  cv.style.pointerEvents="none";
 }
 function steal(){
   ui.stealT=null;

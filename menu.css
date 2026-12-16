@@ -385,5 +385,6 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .crot{transform:rotate(var(--rot,0deg))}
 .cartel.toca{pointer-events:auto;cursor:pointer}
 /* con animación: arranca directo con el fondo oscuro del video (sin la foto de color antes) y el aro del color del jugador */
-.xl.vid .xlc{background:#0c0c0c;box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 0 4px var(--pc)}
+.xl.xlv .xlc{background:#0c0c0c;box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 0 4px var(--pc)}
 .cartel.canje small{color:#5BE37D;opacity:1}
+.xl video.xli{clip-path:circle(50% at 50% 50%);-webkit-clip-path:circle(50% at 50% 50%)} /* algunos navegadores no recortan el video con border-radius */
