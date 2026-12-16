@@ -20,12 +20,33 @@
   "robo": "giuly-robo.mp4",
   "canje": "giuly-canje.mp4"
  },
+ "gla": {
+  "nombre": "Gla",
+  "foto": "gla.webp",
+  "canje": "gla-canje.mp4",
+  "festejo": "gla-festejo.mp4",
+  "robo": "gla-robo.mp4"
+ },
+ "huevo": {
+  "nombre": "Huevo",
+  "foto": "huevo.webp",
+  "canje": "huevo-canje.mp4",
+  "festejo": "huevo-festejo.mp4",
+  "robo": "huevo-robo.mp4"
+ },
  "maggie": {
   "nombre": "Maggie",
   "foto": "maggie.webp",
   "festejo": "maggie-festejo.mp4",
   "robo": "maggie-robo.mp4",
   "canje": "maggie-canje.mp4"
+ },
+ "marcos": {
+  "nombre": "Marcos",
+  "foto": "marcos.webp",
+  "canje": "marcos-canje.mp4",
+  "festejo": "marcos-festejo.mp4",
+  "robo": "marcos-robo.mp4"
  },
  "marto": {
   "nombre": "Marto",
