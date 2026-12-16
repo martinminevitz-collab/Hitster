@@ -34,6 +34,13 @@
   "festejo": "huevo-festejo.mp4",
   "robo": "huevo-robo.mp4"
  },
+ "judith": {
+  "nombre": "Judith",
+  "foto": "judith.webp",
+  "canje": "judith-canje.mp4",
+  "festejo": "judith-festejo.mp4",
+  "robo": "judith-robo.mp4"
+ },
  "maggie": {
   "nombre": "Maggie",
   "foto": "maggie.webp",
@@ -61,6 +68,13 @@
   "festejo": "nahue-festejo.mp4",
   "robo": "nahue-robo.mp4",
   "canje": "nahue-canje.mp4"
+ },
+ "roxana": {
+  "nombre": "Roxana",
+  "foto": "roxana.webp",
+  "canje": "roxana-canje.mp4",
+  "festejo": "roxana-festejo.mp4",
+  "robo": "roxana-robo.mp4"
  },
  "sofi": {
   "nombre": "Sofi",
