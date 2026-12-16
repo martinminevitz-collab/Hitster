@@ -393,3 +393,34 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .m-oscuro .uchip.sel{background:var(--m-g);color:var(--m-gi);border-color:var(--m-g);font-weight:700}
 .m-oscuro .mchip{border-color:var(--pc)}
 .cbox em.ceq{font-style:normal;font-size:15px;font-weight:700;opacity:.8}
+/* grilla de personajes para elegir jugadores */
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:10px;margin-top:6px}
+.rtile{position:relative;padding:0;border:0;background:none;cursor:pointer;font:inherit;color:#fff;text-align:center;transition:transform .15s}
+.rtile .rfoto{display:block;position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#3a3a3a,#161616 75%);border:3px solid #2a2a2a;transition:border-color .15s,box-shadow .15s,background .15s}
+.rtile .rfoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.85) brightness(.6);transition:filter .2s,transform .2s}
+.rtile .rfoto.st img{object-fit:contain;object-position:50% 100%;top:8%;height:92%}
+.rtile .rfoto i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:40px;color:#777}
+.rtile b{position:absolute;left:3px;right:3px;bottom:3px;padding:16px 4px 6px;border-radius:0 0 11px 11px;background:linear-gradient(transparent,rgba(0,0,0,.85) 55%);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#bbb}
+.rtile em{position:absolute;top:-7px;left:-7px;min-width:26px;height:26px;padding:0 5px;border-radius:13px;background:var(--pc);color:#fff;font-style:normal;font-weight:800;font-size:14px;display:grid;place-items:center;box-shadow:0 0 0 3px #111;animation:fxin .25s}
+.rtile:hover{transform:translateY(-2px)}
+.rtile:hover .rfoto{border-color:#666}
+.rtile:hover .rfoto img{filter:grayscale(.3) brightness(.9)}
+.rtile.on .rfoto{border-color:var(--pc);box-shadow:0 0 0 2px var(--pc),0 0 22px color-mix(in srgb,var(--pc) 70%,transparent);background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--pc) 55%,#222),#141414 80%)}
+.rtile.on .rfoto img{filter:none;transform:scale(1.06);transform-origin:50% 100%}
+.rtile.on b{color:#fff}
+.rtile.on{transform:translateY(-3px)}
+.rtile:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:14px}
+.rmas .rfoto{border-style:dashed;background:#161616}
+/* foto en la fila del jugador */
+.prow .dot.conf{width:34px;height:34px;overflow:hidden;background:var(--pc);border:2px solid var(--pc)}
+.prow .dot.conf img{width:100%;height:100%;object-fit:cover;display:block}
+.mchip{display:inline-flex;align-items:center;gap:6px}
+.mchip img{width:24px;height:24px;border-radius:50%;object-fit:cover;margin-left:-7px;background:var(--pc)}
+@media (max-width:480px){.rtile b{font-size:11px;letter-spacing:.02em}.rtile em{min-width:22px;height:22px;font-size:12px}}
+/* grilla: cuadrados, con el nombre abajo */
+.roster{grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:12px 10px}
+.rtile .rfoto{aspect-ratio:1/1;border-radius:16px}
+.rtile .rfoto.st img{object-fit:cover;object-position:50% 0;top:0;height:100%}
+.rtile b{position:static;display:block;margin-top:5px;padding:0;background:none;border-radius:0;font-size:12px;color:#999}
+.rtile .rfoto i{font-size:32px}
+@media (max-width:480px){.rtile b{font-size:11px}}
