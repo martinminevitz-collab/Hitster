@@ -388,3 +388,8 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .xl.xlv .xlc{background:#0c0c0c;box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 0 4px var(--pc)}
 .cartel.canje small{color:#5BE37D;opacity:1}
 .xl video.xli{clip-path:circle(50% at 50% 50%);-webkit-clip-path:circle(50% at 50% 50%)} /* algunos navegadores no recortan el video con border-radius */
+/* integrantes de cada equipo en el armado */
+.m-oscuro .miem{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 8px 26px;align-items:center;font-size:13px}
+.m-oscuro .uchip.sel{background:var(--m-g);color:var(--m-gi);border-color:var(--m-g);font-weight:700}
+.m-oscuro .mchip{border-color:var(--pc)}
+.cbox em.ceq{font-style:normal;font-size:15px;font-weight:700;opacity:.8}

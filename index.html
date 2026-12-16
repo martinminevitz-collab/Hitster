@@ -379,9 +379,31 @@ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const SEATS={2:[1,0,1,0],3:[1,1,0,1],4:[1,1,1,1],5:[2,1,1,1],6:[2,1,2,1],7:[2,2,2,1],8:[2,2,2,2]};
 
 let state=null;
-let setup={names:["Jugador 1","Jugador 2","Jugador 3","Jugador 4"],target:10,tokens:2,start:"begin",device:null,modo:"individual",otros:["Equipo 1","Equipo 2"]};
+let setup={names:["Jugador 1","Jugador 2","Jugador 3","Jugador 4"],target:10,tokens:2,start:"begin",device:null,modo:"individual",otros:["Equipo 1","Equipo 2"],miembros:[[],[]]};
 const EQ=()=>setup.modo==="equipos"; // por equipos: cada línea es un equipo; no entra al ranking
-function cambiarModo(m){if(setup.modo===m)return;[setup.names,setup.otros]=[setup.otros,setup.names];setup.modo=m}
+function cambiarModo(m){if(setup.modo===m)return;[setup.names,setup.otros]=[setup.otros,setup.names];setup.modo=m;syncM()}
+/* equipos: quiénes están en cada uno (para las animaciones, que van rotando entre ellos) */
+const listaEq=()=>EQ()?setup.names:setup.otros;
+function syncM(){const k=listaEq().length;setup.miembros=setup.miembros||[];while(setup.miembros.length<k)setup.miembros.push([]);if(setup.miembros.length>k){const sobra=setup.miembros.splice(k).flat();sobra.forEach(n=>alMasChico(n))}}
+const alMasChico=n=>{const m=setup.miembros;let t=0;m.forEach((x,i)=>{if(x.length<m[t].length)t=i});m[t].push(n)};
+const enEquipo=n=>setup.miembros.findIndex(m=>m.some(x=>Ranking.clave(x)===Ranking.clave(n)));
+function sacarDeEquipo(n){setup.miembros.forEach((m,i)=>setup.miembros[i]=m.filter(x=>Ranking.clave(x)!==Ranking.clave(n)))}
+/* Arma equipos parejos con lo que dice el ranking (aciertos en su turno, o si no partidas ganadas).
+   Los que no tienen datos se reparten al azar entre los equipos con menos gente. */
+function armarParejos(){
+  syncM();const k=setup.names.length,todos=setup.miembros.flat();
+  if(todos.length<k){toast("Sumá al menos tantos jugadores como equipos");return}
+  const fr=FR(),filas=new Map(Ranking.tabla(null,id=>String(id).replace(/^mix:/,"").startsWith("frases-")===fr).map(f=>[Ranking.clave(f.nombre),f]));
+  const nivel=n=>{const f=filas.get(Ranking.clave(n));if(!f)return null;if(f.turnos>=5)return f.enTurno/f.turnos;if(f.jugadas>=2)return .2+.6*f.ganadas/f.jugadas;return null};
+  const con=[],sin=[];
+  for(const n of todos){const v=nivel(n);if(v==null)sin.push(n);else con.push([n,v*(.96+Math.random()*.08)])} // un poquito de azar: si lo tocan de nuevo, sale otra combinación pareja
+  con.sort((a,b)=>b[1]-a[1]);
+  const eq=Array.from({length:k},()=>({m:[],s:0}));
+  for(const [n,v] of con){const t=eq.slice().sort((a,b)=>a.m.length-b.m.length||a.s-b.s)[0];t.m.push(n);t.s+=v}
+  for(const n of shuffle(sin)){const t=eq.slice().sort((a,b)=>a.m.length-b.m.length||Math.random()-.5)[0];t.m.push(n)}
+  setup.miembros=eq.map(e=>e.m);
+  toast(con.length?"Equipos armados según el ranking"+(sin.length?" (los que no tienen partidas, al azar)":""):"Nadie tiene partidas en el ranking: equipos al azar");
+}
 let ui={modal:null,flyFrom:null,flipDone:false,dropPid:null,angle:null,screen:null,dev:{loading:false,list:[],error:null},audio:{st:"loading"}};
 
 const $app=document.getElementById("app");
@@ -430,6 +452,7 @@ function newGame(){
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
   state.equipos=EQ();
+  if(state.equipos){syncM();const idx=setup.names.map((n,i)=>n.trim()?i:-1).filter(i=>i>=0);state.players.forEach((p,j)=>p.miembros=(setup.miembros[idx[j]]||[]).slice())}
   if(!state.equipos)Ranking.registrar(names);
   state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;
   ui.angle=null;keepAwake();startTurn();
@@ -574,7 +597,7 @@ function buy(){
   a.tokens-=k;insertSorted(a.timeline,c);
   toast(`${a.name} canjeó ${k} fichas: suma “${song(c).t}” (${song(c).y})`);
   render();
-  const v=!state.equipos&&Ranking.video(a.name,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje");
+  const q=state.equipos?deEquipo(a,"canje"):a.name,v=q&&Ranking.video(q,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje",state.equipos?q:null);
 }
 
 /* ---------- geometría de la mesa ---------- */
@@ -691,14 +714,20 @@ function fitLine(n,on,seat){
 /* carita del jugador: su foto si tiene (guardada en este dispositivo), si no la inicial sobre su color */
 const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f})`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
 /* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
-const fotoXL=(p,cls="",tipo)=>{const yo=!state||!state.equipos,f=yo?Ranking.foto(p.name):null,st=f&&Ranking.sticker(p.name),v=yo&&tipo?Ranking.video(p.name,tipo):null;
-  return `<span class="xl ${st&&!v?"st":""} ${v?"xlv":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+const fotoXL=(p,cls="",tipo,quien)=>{quien=quien||(!state||!state.equipos?p.name:null);const f=quien?Ranking.foto(quien):null,st=f&&Ranking.sticker(quien),v=quien&&tipo?Ranking.video(quien,tipo):null;
+  return `<span class="xl ${st&&!v?"st":""} ${v?"xlv":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc(((quien||p.name).trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+/* en equipos, quién del equipo hace la animación: va rotando entre los integrantes (primero los que tienen esa animación) */
+function deEquipo(p,tipo){
+  const m=p.miembros||[];if(!m.length)return null;
+  const con=m.filter(n=>Ranking.video(n,tipo)),lista=con.length?con:m;
+  state.rota=state.rota||{};const k=p.id+tipo,i=(state.rota[k]||0)%lista.length;state.rota[k]=i+1;save();return lista[i];
+}
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
-function cartel(p,arriba,cls,dur,tipo){
+function cartel(p,arriba,cls,dur,tipo,quien){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel "+(cls||"");c.style.setProperty("--pc",p.color);
   const rail=document.querySelector(`.rail[data-pid="${p.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg"); // que mire hacia ese jugador
-  c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p,"",tipo)}<small>${esc(arriba)}</small><b>${esc(p.name)}</b></div></div>`;
+  c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p,"",tipo,quien)}<small>${esc(arriba)}</small><b>${esc(quien||p.name)}</b>${quien&&quien!==p.name?`<em class="ceq">${esc(p.name)}</em>`:""}</div></div>`;
   document.body.appendChild(c);
   const b=c.querySelector(".cbox"),v=c.querySelector("video");
   let ido=false;const irse=()=>{if(ido)return;ido=true;if(reduce){c.remove();return}
@@ -714,7 +743,7 @@ function cartel(p,arriba,cls,dur,tipo){
   } else setTimeout(irse,dur-300);
 }
 const precargados=new Set();
-function precargarVideos(){if(!state||state.equipos)return;for(const p of state.players)for(const t of ["robo","festejo","canje"]){const u=Ranking.video(p.name,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
+function precargarVideos(){if(!state)return;for(const n of state.players.flatMap(p=>state.equipos?p.miembros||[]:[p.name]))for(const t of ["robo","festejo","canje"]){const u=Ranking.video(n,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const tl=on&&state.phase==="reveal"?state.snap:p.timeline;
@@ -834,7 +863,8 @@ function viewSetup(){
     <div class="btnrow" role="radiogroup" aria-label="Cómo se juega"><button class="btn small ${EQ()?"":"sel"}" role="radio" aria-checked="${!EQ()}" data-act="modo" data-v="individual">Individual</button><button class="btn small ${EQ()?"sel":""}" role="radio" aria-checked="${EQ()}" data-act="modo" data-v="equipos">Por equipos</button></div>
     <h3>${EQ()?"Equipos":"Jugadores"}, en el orden de la ronda</h3>
     <p class="hint">${EQ()?"Cada equipo tiene su línea del tiempo. Poné los equipos empezando por el que tiene enfrente el lado de abajo de la tablet, y después como las agujas del reloj. Las partidas por equipos no suman al ranking.":"Primero el que tiene enfrente el lado de abajo de la tablet, y después siguiendo como las agujas del reloj. Así cada línea queda mirando a su dueño y los turnos van en ronda."}</p>
-    <div class="plist">${setup.names.map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}"><span class="dot"></span><input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del ${EQ()?"equipo":"jugador"} ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar ${EQ()?"equipo":"jugador"}">✕</button>`:""}</div>`).join("")}</div>
+    <div class="plist">${(EQ()&&syncM(),setup.names).map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}"><span class="dot"></span><input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del ${EQ()?"equipo":"jugador"} ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar ${EQ()?"equipo":"jugador"}">✕</button>`:""}</div>${EQ()?`<div class="miem" style="--pc:${PCOLORS[i]}">${setup.miembros[i].length?setup.miembros[i].map((m,j)=>`<button class="uchip mchip" data-act="eqmover" data-t="${i}" data-j="${j}" title="Pasar al otro equipo">${esc(m)} ⇄</button>`).join(""):'<span class="soft">Sin integrantes</span>'}</div>`:""}`).join("")}</div>
+    ${EQ()?(()=>{const en=new Set(setup.miembros.flat().map(Ranking.clave)),us=[...new Set([...Ranking.usuarios(),...setup.miembros.flat()])];return `<div class="opt"><label>Quiénes juegan (tocá para sumar o sacar; tocá a alguien en su equipo para pasarlo al otro)</label><div class="chips">${us.map(u=>`<button class="uchip ${en.has(Ranking.clave(u))?"sel":""}" data-act="eqj" data-v="${esc(u)}" aria-pressed="${en.has(Ranking.clave(u))}">${esc(u)}</button>`).join("")}<button class="uchip" data-act="eqotro">+ Otro</button></div></div><div><button class="btn small" data-act="eqarmar">Armar equipos parejos</button> <span class="soft" style="font-size:13px">según el ranking; los que no tienen partidas, al azar</span></div>`})():""}
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
     ${(()=>{const en=new Set(setup.names.map(n=>Ranking.clave(n))),us=Ranking.usuarios().filter(u=>!en.has(Ranking.clave(u)));return !EQ()&&us.length&&setup.names.length<=8?`<div class="opt"><label>Jugadores guardados (tocá para sumar)</label><div class="chips">${us.map(u=>`<button class="uchip" data-act="adduser" data-v="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>`:""})()}
     <div class="opt"><label>${FR()?"Mazo de frases":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
@@ -938,7 +968,7 @@ function viewWin(){
   const sub=state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
-    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).map(p=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo")}${state.empate?`<b>${esc(p.name)}</b>`:""}</span>`).join("")}</div>`:""}
+    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).map(([p,m])=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
     <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · a ${state.target} cartas</div>
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}</p>
@@ -1045,7 +1075,7 @@ function steal(){
   ui.stealT=null;
   if(!state||state.phase!=="reveal"||ui.stealDone)return;
   ui.stealDone=true;
-  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),v=!state.equipos&&Ranking.video(l.name,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?2500:2000,"robo")}
+  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),q=state.equipos?deEquipo(l,"robo"):l.name,v=q&&Ranking.video(q,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?2500:2000,"robo",state.equipos?q:null)}
   const src=document.querySelector('[data-anchor="reveal"]'),dst=document.querySelector('[data-anchor="stolen"]');
   if(reduce||!src||!dst){render();return}
   const row=dst.closest(".row");if(row){row.scrollLeft=dst.offsetLeft-row.clientWidth/2+dst.offsetWidth/2;row.scrollTop=dst.offsetTop-row.clientHeight/2+dst.offsetHeight/2} // solo esa fila, no la mesa
@@ -1081,9 +1111,13 @@ document.addEventListener("click",e=>{
     case "ranking":Menu.abrirRanking(state?juegoDe(state.mazo):JUEGO,"afuera");ui.screen="ranking";render();Ranking.sincronizar();break;
     case "menu":Menu.abrir(MAZO);ui.screen="menu";render();break;
     case "rkback":ui.screen=null;render();break;
-    case "add":setup.names.push(`${EQ()?"Equipo":"Jugador"} ${setup.names.length+1}`);render();break;
+    case "add":setup.names.push(`${EQ()?"Equipo":"Jugador"} ${setup.names.length+1}`);if(EQ())syncM();render();break;
+    case "eqj":{const v=b.dataset.v;if(enEquipo(v)>=0)sacarDeEquipo(v);else{syncM();alMasChico(v)}render();break}
+    case "eqotro":{const v=(prompt("Nombre del jugador")||"").trim().slice(0,14);if(v&&enEquipo(v)<0){syncM();alMasChico(v);render()}break}
+    case "eqmover":{const t=+b.dataset.t,j=+b.dataset.j,m=setup.miembros,[n]=m[t].splice(j,1);m[(t+1)%m.length].push(n);render();break}
+    case "eqarmar":armarParejos();render();break;
     case "modo":cambiarModo(b.dataset.v);render();break;
-    case "rm":setup.names.splice(+b.dataset.i,1);render();break;
+    case "rm":{const i=+b.dataset.i;setup.names.splice(i,1);if(EQ()){const [sale]=setup.miembros.splice(i,1);(sale||[]).forEach(alMasChico)}render();break}
     case "tgt":setup.target=Math.min(20,Math.max(3,setup.target+ +b.dataset.d));render();break;
     case "tok":setup.tokens=Math.min(maxTok(),Math.max(0,setup.tokens+ +b.dataset.d));render();break;
     case "start":if(setup.names.filter(n=>n.trim()).length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");break}
@@ -1116,8 +1150,8 @@ document.addEventListener("click",e=>{
     case "next":nextTurn();break;
     case "skip":skip();break;
     case "buy":buy();break;
-    case "again":cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
-    case "quit":if(state){cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
+    case "again":cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
+    case "quit":if(state){cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
   }
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&ui.modal){ui.modal=null;render()}});
