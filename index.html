@@ -668,7 +668,7 @@ function currentLine(fit){
 }
 
 /* Cuánto mide cada carta en una línea. Si a tamaño normal quedarían de menos de 50 px, pasan a angostas. */
-const TAGV=92,tagH=seat=>seat.T<110?38:52; // lugar que ocupa la etiqueta del jugador en una línea vertical y en una horizontal (en las líneas bajitas, como en el celu, va la etiqueta chica: sin el rótulo de arriba)
+const TAGV=92,tagH=seat=>seat.T<110?46:66; // lugar que ocupa la etiqueta del jugador en una línea vertical y en una horizontal (en las líneas bajitas, como en el celu, va la etiqueta chica: sin el rótulo de arriba)
 function fitLine(n,on,seat){
   if(seat.vert){ // línea vertical: cartas una abajo de la otra
     const placed=on&&state.placement!==null,big=Math.min(seat.T-20,60),slotsN=on?n+1:0,k=n+(placed?1:0);
@@ -682,7 +682,7 @@ function fitLine(n,on,seat){
   const T=seat.T,TAGH=tagH(seat),maxW=(T-TAGH)/1.36,slotsN=on?n+1:0,avail=seat.L-24;
   const k=Math.max(1,n+(on&&state.placement!==null?1:0));
   const cw=Math.min(maxW,(avail-slotsN*25-k*5)/k);
-  if(cw>=50||cw>=maxW)return{slim:false,cw:Math.max(32,cw)};
+  if(cw>=50||cw>=maxW)return{slim:false,cw:Math.max(Math.min(32,maxW),cw)}; // nunca más alta que el lugar (si no, se corta)
   const big=Math.min(maxW,60),rest=avail-(on&&state.placement!==null?big+6:0);
   const w=Math.max(22,Math.min(maxW,(rest-slotsN*17-n*3)/Math.max(1,n))); // en modo angosto cada "+" ocupa 14 px más 3 de separación
   const h=Math.round(T-TAGH);
@@ -692,7 +692,7 @@ function fitLine(n,on,seat){
 const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f})`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
 /* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
 const fotoXL=(p,cls="",tipo)=>{const yo=!state||!state.equipos,f=yo?Ranking.foto(p.name):null,st=f&&Ranking.sticker(p.name),v=yo&&tipo?Ranking.video(p.name,tipo):null;
-  return `<span class="xl ${st&&!v?"st":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" ${f?`poster="${f}"`:""} autoplay muted loop playsinline></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+  return `<span class="xl ${st&&!v?"st":""} ${v?"vid":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc((p.name.trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}" autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
 function cartel(p,arriba,cls,dur,tipo){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
@@ -713,6 +713,8 @@ function cartel(p,arriba,cls,dur,tipo){
     setTimeout(irse,15000);
   } else setTimeout(irse,dur-300);
 }
+const precargados=new Set();
+function precargarVideos(){if(!state||state.equipos)return;for(const p of state.players)for(const t of ["robo","festejo"]){const u=Ranking.video(p.name,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const tl=on&&state.phase==="reveal"?state.snap:p.timeline;
@@ -957,6 +959,7 @@ function render(){
   const cambio=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current,turno=cambio&&!reduce,antes={};
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();
+  if(inGame)precargarVideos();
   if(state&&state.phase!=="win"&&state.card!=null&&!FR())pedirTapa(song(state.card)); // así al darla vuelta ya está
   if(state&&state.phase==="win"&&(state.winner!==null||state.empate)&&!state.fuegos){state.fuegos=true;save();setTimeout(fuegos,300)}
   const menu=ui.screen==="menu"||ui.screen==="ranking";

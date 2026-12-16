@@ -357,7 +357,7 @@ body .ptime{color:var(--m-mu)}
 /* caritas más grandes en la mesa */
 body .tag .dot{width:34px;height:34px;font-size:14px;box-shadow:0 0 0 2px rgba(255,255,255,.12)}
 body .rail.on .tag .dot{box-shadow:0 0 0 2px var(--pc)}
-body .rail.mini .tag .dot{width:24px;height:24px;font-size:11px}
+body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 /* foto en grande (cartel de turno, robo, ganador) */
 .xl{--s:150px;position:relative;display:inline-block;width:var(--s);height:var(--s);flex:none}
 .xl.st{height:calc(var(--s)*1.2)}
@@ -384,3 +384,5 @@ body .rail.mini .tag .dot{width:24px;height:24px;font-size:11px}
 @media (prefers-reduced-motion:reduce){.m-oscuro .fxw,.m-oscuro .corona{animation:none}}
 .crot{transform:rotate(var(--rot,0deg))}
 .cartel.toca{pointer-events:auto;cursor:pointer}
+/* con animación: arranca directo con el fondo oscuro del video (sin la foto de color antes) y el aro del color del jugador */
+.xl.vid .xlc{background:#0c0c0c;box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 0 4px var(--pc)}
