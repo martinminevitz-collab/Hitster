@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261216b">
+<link rel="stylesheet" href="menu.css?v=20261216d">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -306,8 +306,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261216b"></script>
-<script src="menu.js?v=20261216b"></script>
+<script src="ranking.js?v=20261216d"></script>
+<script src="menu.js?v=20261216d"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Dos juegos: Música (songs.json) y Frases (frases.json, la arma tools/frases.mjs). Los mazos de frases empiezan con "frases-". */
@@ -385,8 +385,8 @@ function cambiarModo(m){if(setup.modo===m)return;[setup.names,setup.otros]=[setu
 /* grilla para elegir jugadores, con las fotos (como elegir personaje) */
 function grilla(act,elegido,otro){
   const vistos=new Map();
-  for(const u of [...Ranking.usuarios(),...setup.names.filter(n=>n.trim()&&!/^(Jugador|Equipo) \d+$/.test(n.trim())&&!EQ()),...(EQ()?setup.miembros.flat():[])])if(!vistos.has(Ranking.clave(u)))vistos.set(Ranking.clave(u),u);
-  const us=[...vistos.values()].sort((a,b)=>!!Ranking.foto(b)-!!Ranking.foto(a));
+  for(const u of [...Ranking.usuarios(),...Ranking.delJuego(),...setup.names.filter(n=>n.trim()&&!/^(Jugador|Equipo) \d+$/.test(n.trim())&&!EQ()),...(EQ()?setup.miembros.flat():[])])if(!vistos.has(Ranking.clave(u)))vistos.set(Ranking.clave(u),u);
+  const us=[...vistos.values()].sort((a,b)=>!!Ranking.foto(b)-!!Ranking.foto(a)||a.localeCompare(b,"es"));
   return `<div class="roster">${us.map(u=>{const e=elegido(u),f=Ranking.foto(u),st=f&&Ranking.sticker(u);
     return `<button class="rtile ${e?"on":""}" style="--pc:${e?e.color:"#555"}" data-act="${act}" data-v="${esc(u)}" aria-pressed="${!!e}"><span class="rfoto ${st?"st":""}">${f?`<img src="${f}" alt="" loading="lazy">`:`<i>${esc((u.trim()[0]||"?").toUpperCase())}</i>`}</span><b>${esc(u)}</b>${e?`<em>${e.badge}</em>`:""}</button>`}).join("")}<button class="rtile rmas" data-act="${otro}"><span class="rfoto"><i>+</i></span><b>Otro</b></button></div>`;
 }
@@ -860,12 +860,6 @@ const oscuro=(titulo,atras,html)=>`<div class="m-fondo"></div><div class="m-stag
 function viewSetup(){
   const saved=loadSaved();
   return oscuro("Armá la partida","menu",`<div class="page">
-  <div class="panel hero">
-    <div class="fan">${SONGS.length?[0,1,2,3,4,5].map(k=>cardUp(SONGS.slice().sort((a,b)=>a.y-b.y)[Math.floor(k*(SONGS.length-1)/5)].id)).join(""):""}</div>
-    <h1>${FR()?"Hitster <span>de frases</span>":"Hitster"}</h1>
-    <p>${FR()?"Suena una frase famosa y se corta justo antes del final. Hay que ubicarla en la línea del tiempo, y para ganar fichas, completarla y decir quién la dijo. Al darla vuelta se ve el video.":"La tablet va en el medio de la mesa y hace de DJ. Cada uno tiene su línea del tiempo de su lado, mirando hacia él, y la carta del centro gira hacia el que le toca."} ${SONGS.length?`${esTodos(MAZO)?(FR()?"Mix de todos los mazos":"Todos los mazos mezclados"):esMix(MAZO)?"Mezcla de "+esc(MAZO_NOMBRE):"Mazo "+esc(MAZO_NOMBRE)}: ${SONGS.length} ${FR()?"frases":"temas"}, de ${Math.min(...SONGS.map(s=>s.y))} a ${Math.max(...SONGS.map(s=>s.y))}.`:FR()?"Todavía no hay frases cargadas.":"Cargando temas…"}</p>
-  </div>
-  ${FR()?"":spotifyPanel()}
   ${saved?`<div class="panel"><h3>Hay una partida a medias</h3><div class="btnrow"><button class="btn dark" data-act="resume">Seguir partida</button><button class="btn" data-act="discard">Empezar de cero</button></div></div>`:""}
   <div class="panel">
     <div class="btnrow" role="radiogroup" aria-label="Cómo se juega"><button class="btn small ${EQ()?"":"sel"}" role="radio" aria-checked="${!EQ()}" data-act="modo" data-v="individual">Individual</button><button class="btn small ${EQ()?"sel":""}" role="radio" aria-checked="${EQ()}" data-act="modo" data-v="equipos">Por equipos</button></div>
@@ -884,6 +878,7 @@ function viewSetup(){
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
   </div>
+  ${FR()?"":spotifyPanel()}
   ${FR()?`<div class="panel">
     <h3>Reglas</h3>
     <ul class="rules">

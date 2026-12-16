@@ -174,6 +174,6 @@ const Ranking = (() => {
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n),
+  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();
