@@ -7,7 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, "$1")), "..");
 const ORIGEN = process.argv[2] || path.join(os.homedir(), "Documents", "fotos-hitster");
@@ -52,6 +52,9 @@ for (const d of dirsV) for (const f of fs.readdirSync(d)) {
   ff(["-i", path.join(d, f), "-an", "-vf", `scale=${VLADO}:-2,fps=24,format=yuv420p`,
     "-c:v", "libopenh264", "-b:v", "800k", "-movflags", "+faststart", path.join(DESTINO, sal)]);
   de(n)[tipo] = sal;
+  // medida del video, para que el juego arme la carta con su forma antes de que cargue
+  const tam = spawnSync(FF, ["-i", path.join(DESTINO, sal)], { encoding: "utf8" }).stderr;
+  de(n)[tipo + "Tam"] = (String(tam).match(/Video:.*?(\d{2,4})x(\d{2,4})/) || []).slice(1).join("x") || undefined;
   console.log("video", n, tipo, `(${Math.round(fs.statSync(path.join(DESTINO, sal)).size / 1024)} KB)`);
 }
 

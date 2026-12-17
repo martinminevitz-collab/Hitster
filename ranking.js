@@ -138,6 +138,7 @@ const Ranking = (() => {
   // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
   const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!deJuego(n); };
   const video = (n, tipo) => { const c = comp[clave(n)]; return c && c[tipo] ? BASE + c[tipo] : null; };
+  const videoTam = (n, tipo) => { const c = comp[clave(n)], t = c && c[tipo + "Tam"]; return t ? t.split("x") : null; };
   function ponerFoto(n, dataUrl) { const f = leer(FOTOS, {}); if (dataUrl) f[clave(n)] = dataUrl; else delete f[clave(n)]; escribir(FOTOS, f); avisar(); }
 
   /* Récords curiosos: lo mejor que alguien hizo alguna vez (con los mismos filtros que la tabla).
@@ -174,6 +175,6 @@ const Ranking = (() => {
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();
