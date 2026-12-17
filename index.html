@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261217b">
+<link rel="stylesheet" href="menu.css?v=20261217c">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -306,8 +306,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261217b"></script>
-<script src="menu.js?v=20261217b"></script>
+<script src="ranking.js?v=20261217c"></script>
+<script src="menu.js?v=20261217c"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Dos juegos: Música (songs.json) y Frases (frases.json, la arma tools/frases.mjs). Los mazos de frases empiezan con "frases-". */
@@ -605,7 +605,7 @@ function buy(){
   a.tokens-=k;insertSorted(a.timeline,c);
   toast(`${a.name} canjeó ${k} fichas: suma “${song(c).t}” (${song(c).y})`);
   render();
-  const q=state.equipos?deEquipo(a,"canje"):a.name,v=q&&Ranking.video(q,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje",state.equipos?q:null);
+  const q=conAcomp(state.equipos?deEquipo(a,"canje"):a.name,"canje"),v=q&&Ranking.video(q,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje",q!==a.name?q:null);
 }
 
 /* ---------- geometría de la mesa ---------- */
@@ -730,6 +730,8 @@ function deEquipo(p,tipo){
   const con=m.filter(n=>Ranking.video(n,tipo)),lista=con.length?con:m;
   state.rota=state.rota||{};const k=p.id+tipo,i=(state.rota[k]||0)%lista.length;state.rota[k]=i+1;save();return lista[i];
 }
+/* a veces la animación la hace alguien que no juega y acompaña a este jugador (Pipe con Marto o Sofi): una de cada tres */
+function conAcomp(q,tipo){if(!q)return q;const a=Ranking.acompanantes(q).filter(n=>Ranking.video(n,tipo));return a.length&&Math.random()<1/3?a[Math.floor(Math.random()*a.length)]:q}
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
 function cartel(p,arriba,cls,dur,tipo,quien){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
@@ -751,7 +753,7 @@ function cartel(p,arriba,cls,dur,tipo,quien){
   } else setTimeout(irse,dur-300);
 }
 const precargados=new Set();
-function precargarVideos(){if(!state)return;for(const n of state.players.flatMap(p=>state.equipos?p.miembros||[]:[p.name]))for(const t of ["robo","festejo","canje"]){const u=Ranking.video(n,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
+function precargarVideos(){if(!state)return;for(const n of state.players.flatMap(p=>state.equipos?p.miembros||[]:[p.name]).flatMap(n=>[n,...Ranking.acompanantes(n)]))for(const t of ["robo","festejo","canje"]){const u=Ranking.video(n,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const tl=on&&state.phase==="reveal"?state.snap:p.timeline;
@@ -972,7 +974,7 @@ function viewWin(){
   const sub=state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
-    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).map(([p,m])=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
+    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).flatMap(([p,m])=>[[p,m],...Ranking.acompanantes(m||p.name).filter(n=>Ranking.video(n,"festejo")).map(n=>[p,n,1])]).map(([p,m,ac],i,todos)=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m||todos.length>1?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
     <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · a ${state.target} cartas</div>
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}</p>
@@ -1079,7 +1081,7 @@ function steal(){
   ui.stealT=null;
   if(!state||state.phase!=="reveal"||ui.stealDone)return;
   ui.stealDone=true;
-  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),q=state.equipos?deEquipo(l,"robo"):l.name,v=q&&Ranking.video(q,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?2500:2000,"robo",state.equipos?q:null)}
+  if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),q=conAcomp(state.equipos?deEquipo(l,"robo"):l.name,"robo"),v=q&&Ranking.video(q,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?2500:2000,"robo",q!==l.name?q:null)}
   const src=document.querySelector('[data-anchor="reveal"]'),dst=document.querySelector('[data-anchor="stolen"]');
   if(reduce||!src||!dst){render();return}
   const row=dst.closest(".row");if(row){row.scrollLeft=dst.offsetLeft-row.clientWidth/2+dst.offsetWidth/2;row.scrollTop=dst.offsetTop-row.clientHeight/2+dst.offsetHeight/2} // solo esa fila, no la mesa

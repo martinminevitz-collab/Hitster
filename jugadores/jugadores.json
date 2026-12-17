@@ -99,6 +99,19 @@
   "festejoTam": "360x454",
   "canjeTam": "360x454"
  },
+ "pipe": {
+  "nombre": "Pipe",
+  "canje": "pipe-canje.mp4",
+  "canjeTam": "360x454",
+  "festejo": "pipe-festejo.mp4",
+  "festejoTam": "360x454",
+  "robo": "pipe-robo.mp4",
+  "roboTam": "360x454",
+  "acompana": [
+   "Marto",
+   "Sofi"
+  ]
+ },
  "roxana": {
   "nombre": "Roxana",
   "foto": "roxana.webp",
