@@ -49,8 +49,8 @@ for (const d of dirsV) for (const f of fs.readdirSync(d)) {
   const m = f.match(/^(.+?)[ _-](robo|festejo|canje)\.(mp4|mov|webm|m4v)$/i);
   if (!m) continue;
   const n = m[1], tipo = m[2].toLowerCase(), sal = `${archivo(n)}-${tipo}.mp4`;
-  ff(["-i", path.join(d, f), "-an", "-vf", `crop='min(iw,ih)':'min(iw,ih)':(iw-min(iw\\,ih))/2:0,scale=${VLADO}:${VLADO},fps=24,format=yuv420p`,
-    "-c:v", "libopenh264", "-b:v", "700k", "-movflags", "+faststart", path.join(DESTINO, sal)]);
+  ff(["-i", path.join(d, f), "-an", "-vf", `scale=${VLADO}:-2,fps=24,format=yuv420p`,
+    "-c:v", "libopenh264", "-b:v", "800k", "-movflags", "+faststart", path.join(DESTINO, sal)]);
   de(n)[tipo] = sal;
   console.log("video", n, tipo, `(${Math.round(fs.statSync(path.join(DESTINO, sal)).size / 1024)} KB)`);
 }

@@ -424,3 +424,7 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .rtile b{position:static;display:block;margin-top:5px;padding:0;background:none;border-radius:0;font-size:12px;color:#999}
 .rtile .rfoto i{font-size:32px}
 @media (max-width:480px){.rtile b{font-size:11px}}
+/* animaciones tipo carta: el video entero en un rectángulo redondeado, un poco inclinado */
+.xl.xlv{width:calc(var(--s)*.9);height:auto;display:block}
+.xl.xlv .xlc{display:none}
+.xl.xlv video.xli{position:static;display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:calc(var(--s)*.1);clip-path:none;-webkit-clip-path:none;background:#0c0c0c;box-shadow:0 0 0 4px var(--pc),0 14px 34px rgba(0,0,0,.5);transform:rotate(-2deg)}
