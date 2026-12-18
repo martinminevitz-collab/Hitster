@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261218c">
+<link rel="stylesheet" href="menu.css?v=20261218d">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -329,8 +329,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261218c"></script>
-<script src="menu.js?v=20261218c"></script>
+<script src="ranking.js?v=20261218d"></script>
+<script src="menu.js?v=20261218d"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -546,9 +546,15 @@ function elegirVoz(){
   vozElegida=es.sort((a,b)=>pt(b)-pt(a))[0]||null;
 }
 if(window.speechSynthesis){elegirVoz();speechSynthesis.addEventListener?.("voiceschanged",elegirVoz)}
+// la lista de voces llega tarde en algunos navegadores (y en el iPad no avisa): se busca de nuevo justo antes de hablar
+const vozEs=()=>{if(!vozElegida)elegirVoz();return vozElegida};
+let avisoSinVoz=false;
 function leer(txt,forzar){
   if(!window.speechSynthesis||!txt||!vozOn()&&!forzar)return;
-  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=vozElegida?vozElegida.lang:"es-AR";if(vozElegida)u.voice=vozElegida;u.rate=.95;speechSynthesis.speak(u)}catch(e){}
+  const v=vozEs();
+  if(!v){ // sin voz en castellano no habla: una voz en inglés leyendo castellano no se entiende
+    if(forzar||!avisoSinVoz){avisoSinVoz=true;toast("Este dispositivo no tiene una voz en castellano")}return}
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.voice=v;u.lang=v.lang;u.rate=.95;speechSynthesis.speak(u)}catch(e){}
 }
 const callar=()=>{try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}};
 function stopMusic(){callar();playSeq++;ui.audio={st:"stopped"};YouTube.pause();if(state&&state.device)Spotify.pause(state.device.id)}
@@ -952,7 +958,7 @@ function viewSetup(){
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
-      ${HE()&&window.speechSynthesis?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div></div>`:""}
+      ${HE()&&window.speechSynthesis?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" title="${esc(vozEs()?vozEs().name:"Sin voz en castellano")}">🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1244,6 +1250,7 @@ document.addEventListener("click",e=>{
     case "closemodal":ui.modal=null;render();break;
     case "cancelpend":state.pending=null;render();break;
     case "reveal":reveal();break;
+    case "probarvoz":leer("Hola. Así suena la voz que lee las cartas.",true);break;
     case "leer":if(state&&state.card!=null)leer(song(state.card).tit,true);break;
     case "voz":try{localStorage.setItem(VOZ_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}if(b.dataset.v!=="1")callar();render();break;
     case "guess":state.guess=b.dataset.v==="1";render();break;
