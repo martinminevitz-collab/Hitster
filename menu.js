@@ -23,41 +23,43 @@ const Menu = (() => {
     { id: "acierto", n: "Aciertos en su turno", d: "cartas bien ubicadas sobre turnos jugados", v: f => f.turnos ? f.enTurno / f.turnos : null, x: f => f.enTurno + "/" + f.turnos },
     { id: "ganadas", n: "Partidas ganadas", d: "partidas ganadas sobre partidas jugadas", v: f => f.jugadas ? f.ganadas / f.jugadas : null, x: f => f.ganadas + "/" + f.jugadas },
     { id: "robos", n: "Hitster con robo", d: "veces que cantó Hitster y se llevó la carta", v: f => f.hitsters ? f.robosH / f.hitsters : null, x: f => f.robosH + "/" + f.hitsters },
-    { id: "temas", n: "Temas adivinados", nf: "Frases completadas", d: "turnos en que dijo tema y artista", df: "turnos en que completó la frase", v: f => f.turnos ? f.temasT / f.turnos : null, x: f => f.temasT + "/" + f.turnos }];
+    { id: "temas", n: "Temas adivinados", nf: "Frases completadas", nh: "Años exactos", d: "turnos en que dijo tema y artista", df: "turnos en que completó la frase", dh: "turnos en que dijo el año exacto", v: f => f.turnos ? f.temasT / f.turnos : null, x: f => f.temasT + "/" + f.turnos }];
 
   let MAZOS = [], filtro = "todo", q = "", elegidos = [], abierto = null, introHecha = false, conIntro = false;
   let RK = { abierto: false, desde: "menu", juego: "musica", orden: "acierto", mazo: null }, fotoDe = null;
   const $ = s => document.querySelector(s);
   const esFr = id => String(id).replace(/^mix:/, "").startsWith("frases-");
+  const juegoId = id => { const s = String(id).replace(/^mix:/, ""); return s.startsWith("frases-") ? "frases" : s.startsWith("hechos-") ? "hechos" : "musica"; };
+  const JN = { musica: "Música", frases: "Frases", hechos: "¿Cuándo pasó?" };
 
   function cargar() {
     const arma = j => mazosDe(j).map(m => { const it = buildDeck(m.id); const ys = it.map(x => x.y).filter(Boolean); return { ...m, j, items: it, desde: ys.length ? Math.min(...ys) : null, hasta: ys.length ? Math.max(...ys) : null }; });
-    MAZOS = [...arma("musica"), ...arma("frases")].sort((a, b) => b.n - a.n);
+    MAZOS = [...arma("musica"), ...arma("frases"), ...arma("hechos")].sort((a, b) => b.n - a.n);
   }
   const nombre = z => CORTO[z.id] || z.nombre;
-  const unidad = z => z.j === "frases" ? "frases" : "canciones";
+  const unidad = z => z.j === "frases" ? "frases" : z.j === "hechos" ? "hechos" : "canciones";
   const cover = (z, cls = "") => `<span class="m-cv ${cls}" data-th="${esc(z.id)}"><span class="m-t">${esc(nombre(z))}</span></span>`;
   const lista = () => MAZOS.filter(z => (filtro === "todo" || z.j === filtro) && (!q || (z.nombre + " " + nombre(z)).toLowerCase().includes(q)));
   function nombreId(id) {
-    if (id === TODOS) return "Todos mezclados"; if (id === TODOS_F) return "Mix de frases"; if (id === "mix" || id === "frases-mix") return "Mix";
+    if (id === TODOS) return "Todos mezclados"; if (id === TODOS_F) return "Mix de frases"; if (id === TODOS_H) return "Mix de hechos"; if (id === "hechos-mix") return "Mix"; if (id === "mix" || id === "frases-mix") return "Mix";
     if (String(id).startsWith("mix:")) return id.slice(4).split("+").map(nombreId).join(" + ");
     const z = MAZOS.find(x => x.id === id); if (z) return nombre(z);
-    const s = String(id).replace(/^frases-/, "").replace(/-/g, " "); return s.charAt(0).toUpperCase() + s.slice(1);
+    const s = String(id).replace(/^(frases|hechos)-/, "").replace(/-/g, " "); return s.charAt(0).toUpperCase() + s.slice(1);
   }
 
   /* ---------- lo que pide el juego ---------- */
   // abrir el menú con lo que está elegido ahora (un mazo, una mezcla o "todos")
   function abrir(mazoActual) {
     cargar(); abierto = null; RK.abierto = false;
-    const ids = mazoActual === TODOS ? MAZOS.filter(z => z.j === "musica").map(z => z.id) : mazoActual === TODOS_F ? MAZOS.filter(z => z.j === "frases").map(z => z.id) : String(mazoActual || "").replace(/^mix:/, "").split("+");
+    const ids = mazoActual === TODOS ? MAZOS.filter(z => z.j === "musica").map(z => z.id) : mazoActual === TODOS_F ? MAZOS.filter(z => z.j === "frases").map(z => z.id) : mazoActual === TODOS_H ? MAZOS.filter(z => z.j === "hechos").map(z => z.id) : String(mazoActual || "").replace(/^mix:/, "").split("+");
     elegidos = ids.filter(id => MAZOS.some(z => z.id === id));
   }
   function abrirRanking(juego, desde) { cargar(); RK = { ...RK, abierto: true, desde: desde || "menu", juego: juego || "musica", mazo: null }; }
   // lo elegido, como id de mazo del juego
   function eleccion() {
     if (!elegidos.length) return null;
-    const j = esFr(elegidos[0]) ? "frases" : "musica", todos = MAZOS.filter(z => z.j === j).map(z => z.id);
-    if (elegidos.length === todos.length && todos.every(id => elegidos.includes(id))) return j === "frases" ? TODOS_F : TODOS;
+    const j = juegoId(elegidos[0]), todos = MAZOS.filter(z => z.j === j).map(z => z.id);
+    if (elegidos.length === todos.length && todos.every(id => elegidos.includes(id))) return j === "frases" ? TODOS_F : j === "hechos" ? TODOS_H : TODOS;
     return elegidos.length > 1 ? "mix:" + elegidos.slice().sort().join("+") : elegidos[0];
   }
 
@@ -72,7 +74,7 @@ const Menu = (() => {
           <label class="m-search">${IC.lupa}<input id="m-q" placeholder="¿Qué querés jugar?" autocomplete="off" value="${esc(q)}" aria-label="Buscar mazo"></label>
           <button class="m-rkbtn" data-m="rk" aria-label="Ver el ranking">${IC.trofeo}<span>Ranking</span></button>
         </div>
-        <div class="m-chips" role="group" aria-label="Juego">${[["todo", "Todo"], ["musica", "Música"], ["frases", "Frases"]].map(([v, n]) => `<button class="m-chip" data-m="filtro" data-v="${v}" aria-pressed="${filtro === v}">${n}</button>`).join("")}</div>
+        <div class="m-chips" role="group" aria-label="Juego">${[["todo", "Todo"], ["musica", "Música"], ["frases", "Frases"], ["hechos", "¿Cuándo pasó?"]].map(([v, n]) => `<button class="m-chip" data-m="filtro" data-v="${v}" aria-pressed="${filtro === v}">${n}</button>`).join("")}</div>
         <div class="m-main" id="m-main">${principal()}</div>
       </div>
       <div class="m-detail" id="m-detail" aria-hidden="true"></div>
@@ -94,7 +96,8 @@ const Menu = (() => {
     const sec = (t, s, zs, j) => zs.length ? `<div class="m-sec"><h2 class="m-h2">${t}</h2><button class="m-all" data-m="todos" data-v="${j}">${zs.every(z => elegidos.includes(z.id)) ? "Sacar todos" : "Elegir todos"}</button></div><p class="m-sub">${s}</p><div class="m-grid">${zs.map(pick).join("")}</div>` : "";
     return medias + `<h2 class="m-h2" style="margin-top:14px">¿Qué jugamos?</h2><p class="m-sub">Tocá los mazos que quieras: podés elegir uno o varios.</p>` +
       sec("Música", "Adiviná el año de cada canción", L.filter(z => z.j === "musica"), "musica") +
-      sec("Frases", "Completá la frase y decí quién la dijo", L.filter(z => z.j === "frases"), "frases");
+      sec("Frases", "Completá la frase y decí quién la dijo", L.filter(z => z.j === "frases"), "frases") +
+      sec("¿Cuándo pasó?", "Leé qué pasó y adiviná el año", L.filter(z => z.j === "hechos"), "hechos");
   }
   function repintar() { const m = $("#m-main"); if (m) { conIntro = false; m.innerHTML = principal(); } }
   function barra() {
@@ -109,7 +112,7 @@ const Menu = (() => {
   /* Música y Frases no se mezclan: si elegís del otro juego, la selección arranca de nuevo */
   function elegir(ids, on) {
     const z0 = MAZOS.find(x => x.id === ids[0]); if (!z0) return;
-    if (on && elegidos.length && esFr(elegidos[0]) !== (z0.j === "frases")) { elegidos = []; toast(z0.j === "frases" ? "Cambiaste a Frases (no se mezclan con Música)" : "Cambiaste a Música (no se mezclan con Frases)"); }
+    if (on && elegidos.length && juegoId(elegidos[0]) !== z0.j) { elegidos = []; toast(`Cambiaste a ${JN[z0.j]} (los juegos no se mezclan)`); }
     elegidos = on ? [...elegidos, ...ids.filter(x => !elegidos.includes(x))] : elegidos.filter(x => !ids.includes(x));
     document.querySelectorAll(".m-pick").forEach(p => { const s = elegidos.includes(p.dataset.id); p.classList.toggle("m-on", s); p.setAttribute("aria-checked", s); });
     document.querySelectorAll(".m-all").forEach(b => { const zs = lista().filter(z => z.j === b.dataset.v); b.textContent = zs.every(z => elegidos.includes(z.id)) ? "Sacar todos" : "Elegir todos"; });
@@ -124,7 +127,7 @@ const Menu = (() => {
     const d = $("#m-detail");
     d.style.setProperty("--m-tint", tinte(id));
     d.innerHTML = `<div class="m-dbg"></div><button class="m-back" data-m="cerrar" aria-label="Volver">${IC.back}</button>
-      <div class="m-dtop">${cover(z, "m-big")}<div class="m-info"><div class="m-kind">${z.j === "frases" ? "Mazo de frases" : "Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="m-meta"><b>${z.n} ${unidad(z)}</b>${z.desde ? " · " + z.desde + "–" + z.hasta : ""}${z.nombre !== nombre(z) ? " · " + esc(z.nombre) : ""}</div></div></div>
+      <div class="m-dtop">${cover(z, "m-big")}<div class="m-info"><div class="m-kind">${z.j === "frases" ? "Mazo de frases" : z.j === "hechos" ? "Mazo de hechos" : "Mazo de música"}</div><h1>${esc(nombre(z))}</h1><div class="m-meta"><b>${z.n} ${unidad(z)}</b>${z.desde ? " · " + z.desde + "–" + z.hasta : ""}${z.nombre !== nombre(z) ? " · " + esc(z.nombre) : ""}</div></div></div>
       <div class="m-acts"><button class="m-play" data-m="jugaruno" data-id="${esc(id)}" aria-label="Jugar con ${esc(nombre(z))}">${IC.play}</button><button class="m-ghost ${elegidos.includes(id) ? "m-on" : ""}" data-m="elegir1" data-id="${esc(id)}">${elegidos.includes(id) ? "✓ Elegido" : "+ Elegir"}</button></div>
       ${mejores(id)}`;
     d.setAttribute("aria-hidden", "false");
@@ -143,7 +146,7 @@ const Menu = (() => {
   /* ---------- ranking (mismas cuentas que antes, de ranking.js) ---------- */
   function filas(juego, mazo, orden) {
     const col = COLS.find(c => c.id === orden) || COLS[0];
-    return Ranking.tabla(mazo, id => esFr(id) === (juego === "frases")).map(f => ({ ...f, v: col.v(f), x: col.x(f) }))
+    return Ranking.tabla(mazo, id => juegoId(id) === juego).map(f => ({ ...f, v: col.v(f), x: col.x(f) }))
       .sort((a, b) => { if (a.v === null || b.v === null) return (a.v === null) - (b.v === null); return b.v - a.v || b.jugadas - a.jugadas || a.nombre.localeCompare(b.nombre, "es"); });
   }
   function avatar(n, pos, edit) {
@@ -154,25 +157,25 @@ const Menu = (() => {
   const pct = v => v === null ? "–" : Math.round(100 * v) + "%";
   const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"} · ${f.empatadas} ${f.empatadas === 1 ? "empatada" : "empatadas"} · ${f.jugadas - f.ganadas - f.empatadas} ${f.jugadas - f.ganadas - f.empatadas === 1 ? "perdida" : "perdidas"}</small></span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
   function mejores(id) {
-    const j = esFr(id) ? "frases" : "musica"; let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);
+    const j = juegoId(id); let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);
     if (!F.length) { o = "ganadas"; F = filas(j, id, o).filter(f => f.v !== null); }
     F = F.slice(0, 10);
     return F.length ? `<div class="m-mejores"><h3>Los que más saben de este mazo</h3><p class="m-sub">${o === "ganadas" ? "Partidas ganadas" : "Aciertos en su turno"}</p><div class="m-rl">${F.map(filaR).join("")}</div></div>` : `<div class="m-mejores"><p class="m-sub" style="margin:0">Todavía nadie terminó una partida con este mazo.</p></div>`;
   }
   function recordsHTML() {
-    const R = Ranking.records(RK.mazo, id => esFr(id) === (RK.juego === "frases"), RK.juego === "frases");
+    const R = Ranking.records(RK.mazo, id => juegoId(id) === RK.juego, RK.juego === "musica" ? false : RK.juego);
     return R.length ? `<div class="m-lbl">Récords curiosos</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${R.map(r => `<div class="m-rec">${avatar(r.nombre, 0, false)}<span><small>${esc(r.titulo)}</small><b>${esc(r.nombre)}</b><em>${esc(r.texto)}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>` : "";
   }
   function ranking() {
     const col = COLS.find(c => c.id === RK.orden) || COLS[0], F = filas(RK.juego, RK.mazo, RK.orden), e = Ranking.estado();
-    const colN = c => RK.juego === "frases" && c.nf || c.n, colD = c => RK.juego === "frases" && c.df || c.d;
-    const mz = Ranking.mazosJugados().filter(id => id && esFr(id) === (RK.juego === "frases")).sort((a, b) => nombreId(a).localeCompare(nombreId(b), "es"));
+    const colN = c => RK.juego === "frases" && c.nf || RK.juego === "hechos" && c.nh || c.n, colD = c => RK.juego === "frases" && c.df || RK.juego === "hechos" && c.dh || c.d;
+    const mz = Ranking.mazosJugados().filter(id => id && juegoId(id) === RK.juego).sort((a, b) => nombreId(a).localeCompare(nombreId(b), "es"));
     const chip = (k, v, act, txt, cls = "") => `<button class="m-chip ${cls}" data-m="${k}" data-v="${esc(v)}" aria-pressed="${act}">${esc(txt)}</button>`;
     const fila = x => `<div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${x}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>`;
     return `<button class="m-back" ${RK.desde === "menu" ? 'data-m="rkcerrar"' : 'data-act="rkback"'} aria-label="Volver">${IC.back}</button>
      <div class="m-rkhd"><h1>Ranking</h1><p>Todo en porcentaje: jugar más no te sube solo.</p></div>
      <div class="m-rkbody">
-      ${fila(chip("rkj", "musica", RK.juego === "musica", "Música") + chip("rkj", "frases", RK.juego === "frases", "Frases"))}
+      ${fila(Object.entries(JN).map(([v, n]) => chip("rkj", v, RK.juego === v, n)).join(""))}
       <div class="m-lbl">Ordenar por</div>${fila(COLS.map(c => chip("rko", c.id, c === col, colN(c), "m-sm")).join(""))}
       ${mz.length ? `<div class="m-lbl">Mazo</div>${fila(chip("rkm", "", !RK.mazo, "General", "m-sm") + mz.map(id => chip("rkm", id, RK.mazo === id, nombreId(id), "m-sm")).join(""))}` : ""}
       <p class="m-why"><b>${esc(colN(col))}</b>: ${esc(colD(col))}. Con pocas partidas los números saltan mucho. Tocá la foto de un jugador para cambiarla.</p>

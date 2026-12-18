@@ -1,0 +1,2289 @@
+{
+ "mazos": [
+  {
+   "id": "hechos-argentina",
+   "nombre": "Argentina"
+  },
+  {
+   "id": "hechos-deportes",
+   "nombre": "Deportes"
+  },
+  {
+   "id": "hechos-famosos",
+   "nombre": "Famosos"
+  },
+  {
+   "id": "hechos-memes",
+   "nombre": "Memes y virales"
+  },
+  {
+   "id": "hechos-mundo",
+   "nombre": "Mundo"
+  },
+  {
+   "id": "hechos-tecnologia",
+   "nombre": "Tecnología"
+  }
+ ],
+ "hechos": [
+  {
+   "id": "hechos-argentina-001",
+   "mazo": "hechos-argentina",
+   "titulo": "Vuelve la democracia",
+   "anio": 1983,
+   "titular": "Raúl Alfonsín asume como presidente y termina la dictadura",
+   "dato": "Asumió el 10 de diciembre, que hoy es el Día de la Democracia.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-002",
+   "mazo": "hechos-argentina",
+   "titulo": "El corralito",
+   "anio": 2001,
+   "titular": "El gobierno limita cuánta plata se puede sacar del banco: nace el «corralito»",
+   "dato": "Lo anunció Domingo Cavallo a principios de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-003",
+   "mazo": "hechos-argentina",
+   "titulo": "De la Rúa en helicóptero",
+   "anio": 2001,
+   "titular": "Renuncia Fernando de la Rúa y se va de la Casa Rosada en helicóptero",
+   "dato": "En los días siguientes pasaron cuatro presidentes más.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-004",
+   "mazo": "hechos-argentina",
+   "titulo": "Guerra de Malvinas",
+   "anio": 1982,
+   "titular": "Tropas argentinas desembarcan en las islas Malvinas",
+   "dato": "Fue el 2 de abril; la guerra terminó el 14 de junio.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-005",
+   "mazo": "hechos-argentina",
+   "titulo": "Golpe de Estado",
+   "anio": 1976,
+   "titular": "Un golpe militar derroca a Isabel Perón",
+   "dato": "El 24 de marzo, hoy Día de la Memoria.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-006",
+   "mazo": "hechos-argentina",
+   "titulo": "Juicio a las Juntas",
+   "anio": 1985,
+   "titular": "Los comandantes de la dictadura son juzgados y condenados en un juicio civil",
+   "dato": "El fiscal Julio Strassera cerró su alegato con «Nunca más».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-007",
+   "mazo": "hechos-argentina",
+   "titulo": "Hiperinflación",
+   "anio": 1989,
+   "titular": "Los precios suben casi 200 % en un solo mes y Alfonsín entrega el poder antes de tiempo",
+   "dato": "Carlos Menem asumió en julio, cinco meses antes de lo previsto.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-008",
+   "mazo": "hechos-argentina",
+   "titulo": "Un peso, un dólar",
+   "anio": 1991,
+   "titular": "Se aprueba por ley que un peso vale lo mismo que un dólar",
+   "dato": "La Ley de Convertibilidad, de Domingo Cavallo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-009",
+   "mazo": "hechos-argentina",
+   "titulo": "Atentado a la AMIA",
+   "anio": 1994,
+   "titular": "Una bomba destruye la sede de la AMIA en el barrio de Once",
+   "dato": "Murieron 85 personas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-010",
+   "mazo": "hechos-argentina",
+   "titulo": "Atentado a la Embajada",
+   "anio": 1992,
+   "titular": "Una bomba destruye la Embajada de Israel en Buenos Aires",
+   "dato": "Fue el 17 de marzo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-011",
+   "mazo": "hechos-argentina",
+   "titulo": "Reforma constitucional",
+   "anio": 1994,
+   "titular": "Se reforma la Constitución y se permite la reelección presidencial",
+   "dato": "Salió del Pacto de Olivos entre Menem y Alfonsín.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-012",
+   "mazo": "hechos-argentina",
+   "titulo": "Matrimonio igualitario",
+   "anio": 2010,
+   "titular": "Argentina es el primer país de América Latina en aprobar el matrimonio igualitario",
+   "dato": "Se aprobó el 15 de julio, de madrugada.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-013",
+   "mazo": "hechos-argentina",
+   "titulo": "Ley de Identidad de Género",
+   "anio": 2012,
+   "titular": "Se aprueba la Ley de Identidad de Género, una de las más avanzadas del mundo",
+   "dato": "Permite cambiar el nombre y el género en el DNI sin trámites judiciales.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-014",
+   "mazo": "hechos-argentina",
+   "titulo": "Aborto legal",
+   "anio": 2020,
+   "titular": "El Congreso aprueba la interrupción voluntaria del embarazo",
+   "dato": "Se votó en el Senado el 30 de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-015",
+   "mazo": "hechos-argentina",
+   "titulo": "Ni Una Menos",
+   "anio": 2015,
+   "titular": "Miles de personas marchan al Congreso en la primera «Ni una menos»",
+   "dato": "Fue el 3 de junio.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-016",
+   "mazo": "hechos-argentina",
+   "titulo": "Cromañón",
+   "anio": 2004,
+   "titular": "Un incendio en un recital de Callejeros en Once se convierte en tragedia",
+   "dato": "Murieron 194 personas, el 30 de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-017",
+   "mazo": "hechos-argentina",
+   "titulo": "Tragedia de Once",
+   "anio": 2012,
+   "titular": "Un tren del Sarmiento no frena y choca contra el andén en la estación Once",
+   "dato": "Murieron 51 personas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-018",
+   "mazo": "hechos-argentina",
+   "titulo": "Un Papa argentino",
+   "anio": 2013,
+   "titular": "Jorge Bergoglio es elegido Papa y elige llamarse Francisco",
+   "dato": "El primer Papa latinoamericano.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-019",
+   "mazo": "hechos-argentina",
+   "titulo": "Muere el Papa Francisco",
+   "anio": 2025,
+   "titular": "Muere el Papa Francisco en el Vaticano",
+   "dato": "Murió el lunes de Pascua, a los 88 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-020",
+   "mazo": "hechos-argentina",
+   "titulo": "Muere Néstor Kirchner",
+   "anio": 2010,
+   "titular": "Muere Néstor Kirchner el día del censo nacional",
+   "dato": "Fue el 27 de octubre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-021",
+   "mazo": "hechos-argentina",
+   "titulo": "El voto no positivo",
+   "anio": 2008,
+   "titular": "El vicepresidente Cobos desempata en el Senado contra su propio gobierno: «mi voto no es positivo»",
+   "dato": "Era la Resolución 125, en pleno conflicto con el campo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-022",
+   "mazo": "hechos-argentina",
+   "titulo": "Milei presidente",
+   "anio": 2023,
+   "titular": "Javier Milei gana el balotaje y es elegido presidente",
+   "dato": "Le ganó a Sergio Massa con el 55 % de los votos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-023",
+   "mazo": "hechos-argentina",
+   "titulo": "Macri presidente",
+   "anio": 2015,
+   "titular": "Mauricio Macri gana el primer balotaje presidencial de la historia argentina",
+   "dato": "Le ganó a Daniel Scioli.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-024",
+   "mazo": "hechos-argentina",
+   "titulo": "Empieza la cuarentena",
+   "anio": 2020,
+   "titular": "Empieza el aislamiento obligatorio por el coronavirus",
+   "dato": "Arrancó el 20 de marzo y se estiró durante meses.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-025",
+   "mazo": "hechos-argentina",
+   "titulo": "Muere Nisman",
+   "anio": 2015,
+   "titular": "Aparece muerto el fiscal Alberto Nisman, que investigaba el atentado a la AMIA",
+   "dato": "Fue cuatro días después de denunciar a la presidenta.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-026",
+   "mazo": "hechos-argentina",
+   "titulo": "Atentado a Cristina",
+   "anio": 2022,
+   "titular": "Un hombre le apunta con un arma a Cristina Kirchner en la puerta de su casa y la bala no sale",
+   "dato": "Fue en Recoleta, el 1.º de septiembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-027",
+   "mazo": "hechos-argentina",
+   "titulo": "Expropian YPF",
+   "anio": 2012,
+   "titular": "El Estado expropia la mayoría de las acciones de YPF a Repsol",
+   "dato": "Se quedó con el 51 % de la empresa.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-028",
+   "mazo": "hechos-argentina",
+   "titulo": "Santiago Maldonado",
+   "anio": 2017,
+   "titular": "Desaparece Santiago Maldonado durante una protesta mapuche en Chubut",
+   "dato": "Su cuerpo apareció 78 días después en el río Chubut.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-029",
+   "mazo": "hechos-argentina",
+   "titulo": "José Luis Cabezas",
+   "anio": 1997,
+   "titular": "Asesinan al reportero gráfico José Luis Cabezas en Pinamar",
+   "dato": "Nació la consigna «No se olviden de Cabezas».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-030",
+   "mazo": "hechos-argentina",
+   "titulo": "María Soledad",
+   "anio": 1990,
+   "titular": "El crimen de María Soledad Morales en Catamarca desata marchas del silencio",
+   "dato": "Las marchas terminaron con la intervención de la provincia.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-031",
+   "mazo": "hechos-argentina",
+   "titulo": "Bicentenario",
+   "anio": 2010,
+   "titular": "Millones de personas festejan en la 9 de Julio los 200 años de la Revolución de Mayo",
+   "dato": "Los festejos duraron cuatro días; el desfile de Fuerza Bruta fue lo más visto.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-032",
+   "mazo": "hechos-argentina",
+   "titulo": "Ley de Medios",
+   "anio": 2009,
+   "titular": "Se aprueba la Ley de Servicios de Comunicación Audiovisual",
+   "dato": "Reemplazó a la ley de radiodifusión de la dictadura.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-033",
+   "mazo": "hechos-argentina",
+   "titulo": "Asignación Universal",
+   "anio": 2009,
+   "titular": "Se crea la Asignación Universal por Hijo",
+   "dato": "Llega a millones de chicos de familias sin trabajo formal.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-034",
+   "mazo": "hechos-argentina",
+   "titulo": "Se inaugura el Obelisco",
+   "anio": 1936,
+   "titular": "Se inaugura el Obelisco de Buenos Aires",
+   "dato": "Se construyó en apenas 31 días.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-035",
+   "mazo": "hechos-argentina",
+   "titulo": "Voto femenino",
+   "anio": 1947,
+   "titular": "Se aprueba la ley que les da a las mujeres el derecho a votar",
+   "dato": "La impulsó Eva Perón; votaron por primera vez en 1951.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-036",
+   "mazo": "hechos-argentina",
+   "titulo": "Muere Perón",
+   "anio": 1974,
+   "titular": "Muere Juan Domingo Perón siendo presidente",
+   "dato": "Lo reemplazó su esposa y vicepresidenta, Isabel.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-037",
+   "mazo": "hechos-argentina",
+   "titulo": "Masacre de Ezeiza",
+   "anio": 1973,
+   "titular": "Perón vuelve definitivamente al país y hay tiroteos en Ezeiza",
+   "dato": "Su avión terminó aterrizando en Morón.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-038",
+   "mazo": "hechos-argentina",
+   "titulo": "Bombardeo de Plaza de Mayo",
+   "anio": 1955,
+   "titular": "Aviones de la Marina bombardean la Plaza de Mayo",
+   "dato": "Tres meses después, un golpe derrocó a Perón.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-039",
+   "mazo": "hechos-argentina",
+   "titulo": "Cordobazo",
+   "anio": 1969,
+   "titular": "Obreros y estudiantes toman las calles de Córdoba contra el gobierno de Onganía",
+   "dato": "Fue a fines de mayo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-040",
+   "mazo": "hechos-argentina",
+   "titulo": "Muere Evita",
+   "anio": 1952,
+   "titular": "Muere Eva Perón y el país entero hace duelo",
+   "dato": "La radio anunciaba «la hora en que Eva Perón pasó a la inmortalidad».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-argentina-041",
+   "mazo": "hechos-argentina",
+   "titulo": "Muere Alfonsín",
+   "anio": 2009,
+   "titular": "Muere Raúl Alfonsín y miles de personas lo despiden en el Congreso",
+   "dato": "Murió el 31 de marzo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-001",
+   "mazo": "hechos-deportes",
+   "titulo": "La mano de Dios",
+   "anio": 1986,
+   "titular": "Maradona le hace dos goles a Inglaterra: uno con la mano y el «gol del siglo»",
+   "dato": "Fue en los cuartos de final del Mundial de México.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-002",
+   "mazo": "hechos-deportes",
+   "titulo": "Campeones en Qatar",
+   "anio": 2022,
+   "titular": "Argentina le gana la final del Mundial a Francia por penales",
+   "dato": "Messi levantó la copa que le faltaba.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-003",
+   "mazo": "hechos-deportes",
+   "titulo": "Primer Mundial argentino",
+   "anio": 1978,
+   "titular": "Argentina gana su primer Mundial, jugando de local",
+   "dato": "Kempes fue el goleador del torneo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-004",
+   "mazo": "hechos-deportes",
+   "titulo": "Copa América en el Maracaná",
+   "anio": 2021,
+   "titular": "Argentina le gana a Brasil en el Maracaná y es campeona de América",
+   "dato": "Gol de Di María; se cortó una sequía de 28 años sin títulos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-005",
+   "mazo": "hechos-deportes",
+   "titulo": "«Me cortaron las piernas»",
+   "anio": 1994,
+   "titular": "Maradona da positivo en el control antidoping del Mundial de Estados Unidos",
+   "dato": "Fue después del partido contra Nigeria.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-006",
+   "mazo": "hechos-deportes",
+   "titulo": "Debut de Messi",
+   "anio": 2005,
+   "titular": "Messi debuta en la Selección mayor y lo echan a los pocos segundos",
+   "dato": "Fue contra Hungría; entró en el segundo tiempo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-007",
+   "mazo": "hechos-deportes",
+   "titulo": "Messi renuncia a la Selección",
+   "anio": 2016,
+   "titular": "Messi anuncia que deja la Selección después de perder otra final por penales",
+   "dato": "Fue en la Copa América Centenario; volvió dos meses después.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-008",
+   "mazo": "hechos-deportes",
+   "titulo": "Messi se va del Barcelona",
+   "anio": 2021,
+   "titular": "Messi llora en la conferencia en la que se despide del Barcelona",
+   "dato": "Se fue al PSG.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-009",
+   "mazo": "hechos-deportes",
+   "titulo": "Messi al Inter Miami",
+   "anio": 2023,
+   "titular": "Messi se va a jugar al Inter Miami",
+   "dato": "Ganó la Leagues Cup en su primer mes.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-010",
+   "mazo": "hechos-deportes",
+   "titulo": "La final de Madrid",
+   "anio": 2018,
+   "titular": "River le gana a Boca la final de la Libertadores… en Madrid",
+   "dato": "La revancha se mudó después del ataque al micro de Boca.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-011",
+   "mazo": "hechos-deportes",
+   "titulo": "River a la B",
+   "anio": 2011,
+   "titular": "River pierde la promoción contra Belgrano y se va al descenso",
+   "dato": "Volvió a Primera al año siguiente.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-012",
+   "mazo": "hechos-deportes",
+   "titulo": "Boca campeón del mundo",
+   "anio": 2000,
+   "titular": "Boca le gana la Intercontinental al Real Madrid con dos goles de Palermo",
+   "dato": "En Tokio.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-013",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro olímpico en básquet",
+   "anio": 2004,
+   "titular": "La Generación Dorada gana el oro olímpico en básquet",
+   "dato": "En Atenas; en la semifinal le ganaron a Estados Unidos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-014",
+   "mazo": "hechos-deportes",
+   "titulo": "Ginóbili campeón de la NBA",
+   "anio": 2003,
+   "titular": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs",
+   "dato": "Después ganó tres más.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-015",
+   "mazo": "hechos-deportes",
+   "titulo": "Del Potro en el US Open",
+   "anio": 2009,
+   "titular": "Juan Martín del Potro le gana la final del US Open a Federer",
+   "dato": "Tenía 20 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-016",
+   "mazo": "hechos-deportes",
+   "titulo": "Sabatini en el US Open",
+   "anio": 1990,
+   "titular": "Gabriela Sabatini gana el US Open",
+   "dato": "Le ganó la final a Steffi Graf.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-017",
+   "mazo": "hechos-deportes",
+   "titulo": "Copa Davis",
+   "anio": 2016,
+   "titular": "Argentina gana su primera Copa Davis",
+   "dato": "La final fue en Croacia; Del Potro remontó un partido de dos sets abajo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-018",
+   "mazo": "hechos-deportes",
+   "titulo": "Los Pumas de bronce",
+   "anio": 2007,
+   "titular": "Los Pumas terminan terceros en el Mundial de rugby",
+   "dato": "Le ganaron dos veces al local, Francia.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-019",
+   "mazo": "hechos-deportes",
+   "titulo": "Las Leonas campeonas",
+   "anio": 2002,
+   "titular": "Las Leonas ganan su primer Mundial de hockey",
+   "dato": "En Perth, Australia.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-020",
+   "mazo": "hechos-deportes",
+   "titulo": "Bolt vuela",
+   "anio": 2009,
+   "titular": "Usain Bolt corre los 100 metros en 9,58 segundos",
+   "dato": "Sigue siendo el récord mundial.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-021",
+   "mazo": "hechos-deportes",
+   "titulo": "Ocho oros de Phelps",
+   "anio": 2008,
+   "titular": "Michael Phelps gana ocho medallas de oro en unos mismos Juegos Olímpicos",
+   "dato": "En Beijing.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-022",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro de la Peque Pareto",
+   "anio": 2016,
+   "titular": "Paula Pareto gana el oro olímpico en judo",
+   "dato": "En Río de Janeiro.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-023",
+   "mazo": "hechos-deportes",
+   "titulo": "Muere Senna",
+   "anio": 1994,
+   "titular": "Ayrton Senna muere en una carrera de Fórmula 1 en Imola",
+   "dato": "Fue en el Gran Premio de San Marino.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-024",
+   "mazo": "hechos-deportes",
+   "titulo": "Quinto título de Fangio",
+   "anio": 1957,
+   "titular": "Fangio gana su quinto campeonato de Fórmula 1",
+   "dato": "Su récord de cinco títulos duró casi medio siglo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-025",
+   "mazo": "hechos-deportes",
+   "titulo": "Tyson muerde a Holyfield",
+   "anio": 1997,
+   "titular": "Mike Tyson le muerde la oreja a Evander Holyfield en plena pelea",
+   "dato": "Lo descalificaron.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-026",
+   "mazo": "hechos-deportes",
+   "titulo": "El último tiro de Jordan",
+   "anio": 1998,
+   "titular": "Michael Jordan gana su sexto anillo con los Chicago Bulls",
+   "dato": "Con un tiro sobre la hora, en Utah.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-027",
+   "mazo": "hechos-deportes",
+   "titulo": "Muere Kobe Bryant",
+   "anio": 2020,
+   "titular": "Kobe Bryant muere en un accidente de helicóptero",
+   "dato": "Viajaba con su hija Gianna.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-028",
+   "mazo": "hechos-deportes",
+   "titulo": "Muere Maradona",
+   "anio": 2020,
+   "titular": "Muere Diego Maradona y miles de personas lo despiden en la Casa Rosada",
+   "dato": "Murió el 25 de noviembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-029",
+   "mazo": "hechos-deportes",
+   "titulo": "Primer Balón de Oro de Messi",
+   "anio": 2009,
+   "titular": "Messi gana su primer Balón de Oro",
+   "dato": "Ese año ganó todo con el Barcelona de Guardiola.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-030",
+   "mazo": "hechos-deportes",
+   "titulo": "Alemania 7, Brasil 1",
+   "anio": 2014,
+   "titular": "Alemania le gana 7 a 1 a Brasil en su propio Mundial",
+   "dato": "Fue en la semifinal, en Belo Horizonte.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-031",
+   "mazo": "hechos-deportes",
+   "titulo": "Final en el Maracaná",
+   "anio": 2014,
+   "titular": "Argentina pierde la final del Mundial contra Alemania en el Maracaná",
+   "dato": "Gol de Götze en el alargue.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-032",
+   "mazo": "hechos-deportes",
+   "titulo": "El cabezazo de Zidane",
+   "anio": 2006,
+   "titular": "Zidane le da un cabezazo a Materazzi en la final del Mundial y lo echan",
+   "dato": "Italia ganó por penales.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-033",
+   "mazo": "hechos-deportes",
+   "titulo": "Racing campeón",
+   "anio": 2001,
+   "titular": "Racing sale campeón después de 35 años",
+   "dato": "Lo dirigía Reinaldo «Mostaza» Merlo: «paso a paso».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-034",
+   "mazo": "hechos-deportes",
+   "titulo": "Estudiantes de Verón",
+   "anio": 2009,
+   "titular": "Estudiantes, con la Brujita Verón, gana la Libertadores",
+   "dato": "Le ganó la final a Cruzeiro en Brasil.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-035",
+   "mazo": "hechos-deportes",
+   "titulo": "San Lorenzo en América",
+   "anio": 2014,
+   "titular": "San Lorenzo gana su primera Copa Libertadores",
+   "dato": "Le ganó la final a Nacional de Paraguay.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-036",
+   "mazo": "hechos-deportes",
+   "titulo": "El milagro del Leicester",
+   "anio": 2016,
+   "titular": "El Leicester, candidato a descender, sale campeón de la Premier League",
+   "dato": "Las apuestas lo pagaban 5000 a 1.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-037",
+   "mazo": "hechos-deportes",
+   "titulo": "Se retira Federer",
+   "anio": 2022,
+   "titular": "Roger Federer juega su último partido, llorando al lado de Nadal",
+   "dato": "Fue en la Laver Cup, en Londres.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-038",
+   "mazo": "hechos-deportes",
+   "titulo": "Maradona vuelve a Boca",
+   "anio": 1995,
+   "titular": "Maradona vuelve a jugar en Boca",
+   "dato": "Se retiró ahí dos años después.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-039",
+   "mazo": "hechos-deportes",
+   "titulo": "El Topo Gigio de Riquelme",
+   "anio": 2001,
+   "titular": "Riquelme le hace un gol a River y lo festeja como el Topo Gigio, mirando al palco",
+   "dato": "En la Libertadores, en la Bombonera.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-040",
+   "mazo": "hechos-deportes",
+   "titulo": "Tres penales errados",
+   "anio": 1999,
+   "titular": "Martín Palermo erra tres penales en un mismo partido",
+   "dato": "Contra Colombia, en la Copa América de Paraguay.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-041",
+   "mazo": "hechos-deportes",
+   "titulo": "El primer Mundial",
+   "anio": 1930,
+   "titular": "Se juega el primer Mundial de fútbol",
+   "dato": "En Uruguay; el local le ganó la final a Argentina.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-042",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro olímpico en fútbol",
+   "anio": 2008,
+   "titular": "Messi, Riquelme y Agüero ganan el oro olímpico en fútbol",
+   "dato": "En Beijing; le ganaron la final a Nigeria.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-deportes-043",
+   "mazo": "hechos-deportes",
+   "titulo": "Bicampeones de América",
+   "anio": 2024,
+   "titular": "Argentina le gana a Colombia la final y es bicampeona de América",
+   "dato": "Gol de Lautaro en el alargue, en Miami.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-001",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Michael Jackson",
+   "anio": 2009,
+   "titular": "Muere Michael Jackson, el rey del pop",
+   "dato": "Estaba ensayando para su gira de despedida.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-002",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Freddie Mercury",
+   "anio": 1991,
+   "titular": "Muere Freddie Mercury, el cantante de Queen",
+   "dato": "Un día antes había contado públicamente que tenía sida.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-003",
+   "mazo": "hechos-famosos",
+   "titulo": "Matan a John Lennon",
+   "anio": 1980,
+   "titular": "Asesinan a John Lennon en la puerta de su edificio en Nueva York",
+   "dato": "Frente al edificio Dakota.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-004",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Elvis",
+   "anio": 1977,
+   "titular": "Muere Elvis Presley en Graceland",
+   "dato": "Tenía 42 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-005",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Whitney Houston",
+   "anio": 2012,
+   "titular": "Muere Whitney Houston en un hotel de Los Ángeles",
+   "dato": "Fue la noche antes de los Grammy.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-006",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Amy Winehouse",
+   "anio": 2011,
+   "titular": "Muere Amy Winehouse",
+   "dato": "Tenía 27 años, como Janis Joplin, Hendrix y Cobain.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-007",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Cerati",
+   "anio": 2014,
+   "titular": "Muere Gustavo Cerati después de cuatro años en coma",
+   "dato": "Había tenido un ACV después de un show en Caracas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-008",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Sandro",
+   "anio": 2010,
+   "titular": "Muere Sandro y miles de personas lo despiden en el Congreso",
+   "dato": "Meses antes había recibido un trasplante de corazón y pulmones.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-009",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Rodrigo",
+   "anio": 2000,
+   "titular": "Muere el Potro Rodrigo en un accidente en la autopista",
+   "dato": "Tenía 27 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-010",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Gilda",
+   "anio": 1996,
+   "titular": "Muere Gilda en un accidente en la ruta",
+   "dato": "Sus fans le atribuyen milagros.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-011",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Mercedes Sosa",
+   "anio": 2009,
+   "titular": "Muere Mercedes Sosa, «la Negra»",
+   "dato": "La velaron en el Congreso.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-012",
+   "mazo": "hechos-famosos",
+   "titulo": "La despedida de Soda",
+   "anio": 1997,
+   "titular": "Soda Stereo hace su último concierto en River: «¡Gracias totales!»",
+   "dato": "Se llamó «El último concierto».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-013",
+   "mazo": "hechos-famosos",
+   "titulo": "Vuelve Soda Stereo",
+   "anio": 2007,
+   "titular": "Soda Stereo vuelve a tocar con la gira «Me verás volver»",
+   "dato": "Hicieron seis River seguidos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-014",
+   "mazo": "hechos-famosos",
+   "titulo": "El cenicero de Susana",
+   "anio": 1998,
+   "titular": "Susana Giménez y Huberto Roviralta se pelean y vuela un cenicero",
+   "dato": "Ella dijo «me defendí y le tiré un cenicero».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-015",
+   "mazo": "hechos-famosos",
+   "titulo": "Boda de Wanda e Icardi",
+   "anio": 2014,
+   "titular": "Wanda Nara se casa con Mauro Icardi",
+   "dato": "Había estado casada con Maxi López, amigo de Icardi.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-016",
+   "mazo": "hechos-famosos",
+   "titulo": "Messi y Antonela se casan",
+   "anio": 2017,
+   "titular": "Messi se casa con Antonela Roccuzzo en Rosario",
+   "dato": "La llamaron «la boda del siglo».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-017",
+   "mazo": "hechos-famosos",
+   "titulo": "Shakira y Piqué se separan",
+   "anio": 2022,
+   "titular": "Shakira y Piqué anuncian que se separan",
+   "dato": "Después vino «Clara-mente».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-018",
+   "mazo": "hechos-famosos",
+   "titulo": "La sesión de Shakira",
+   "anio": 2023,
+   "titular": "Shakira saca su sesión con Bizarrap contra Piqué",
+   "dato": "«Las mujeres ya no lloran, las mujeres facturan».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-019",
+   "mazo": "hechos-famosos",
+   "titulo": "La sesión de Quevedo",
+   "anio": 2022,
+   "titular": "Bizarrap y Quevedo sacan «Quédate» y es número uno en el mundo",
+   "dato": "Fue la sesión número 52.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-020",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Ricardo Fort",
+   "anio": 2013,
+   "titular": "Muere Ricardo Fort",
+   "dato": "Tenía 45 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-021",
+   "mazo": "hechos-famosos",
+   "titulo": "El primer Gran Hermano",
+   "anio": 2001,
+   "titular": "Empieza el primer Gran Hermano en Argentina",
+   "dato": "Lo ganó Marcelo Corazza.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-022",
+   "mazo": "hechos-famosos",
+   "titulo": "Empieza Videomatch",
+   "anio": 1990,
+   "titular": "Marcelo Tinelli estrena Videomatch",
+   "dato": "Lo hacía en un estudio chiquito, de noche.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-023",
+   "mazo": "hechos-famosos",
+   "titulo": "El primer Bailando",
+   "anio": 2006,
+   "titular": "Empieza el primer «Bailando por un sueño»",
+   "dato": "Era parte de «ShowMatch».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-024",
+   "mazo": "hechos-famosos",
+   "titulo": "Cachetada en los Oscar",
+   "anio": 2022,
+   "titular": "Will Smith le pega una cachetada a Chris Rock en los Oscar",
+   "dato": "Esa misma noche ganó el Oscar a mejor actor.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-025",
+   "mazo": "hechos-famosos",
+   "titulo": "Britney se rapa",
+   "anio": 2007,
+   "titular": "Britney Spears se rapa la cabeza en una peluquería",
+   "dato": "Los paparazzi la siguieron adentro.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-026",
+   "mazo": "hechos-famosos",
+   "titulo": "Se separan Brad y Jennifer",
+   "anio": 2005,
+   "titular": "Brad Pitt y Jennifer Aniston anuncian que se separan",
+   "dato": "Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-027",
+   "mazo": "hechos-famosos",
+   "titulo": "Se separan Brad y Angelina",
+   "anio": 2016,
+   "titular": "Angelina Jolie le pide el divorcio a Brad Pitt",
+   "dato": "Fin de «Brangelina».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-028",
+   "mazo": "hechos-famosos",
+   "titulo": "El primer Harry Potter",
+   "anio": 1997,
+   "titular": "Sale el primer libro de Harry Potter",
+   "dato": "J. K. Rowling lo escribió en cafés de Edimburgo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-029",
+   "mazo": "hechos-famosos",
+   "titulo": "Empieza Friends",
+   "anio": 1994,
+   "titular": "Se estrena «Friends»",
+   "dato": "Duró diez temporadas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-030",
+   "mazo": "hechos-famosos",
+   "titulo": "Estreno de Titanic",
+   "anio": 1997,
+   "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
+   "dato": "Ganó 11 premios Oscar.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-031",
+   "mazo": "hechos-famosos",
+   "titulo": "DiCaprio gana el Oscar",
+   "anio": 2016,
+   "titular": "Leonardo DiCaprio por fin gana el Oscar",
+   "dato": "Por «El renacido».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-032",
+   "mazo": "hechos-famosos",
+   "titulo": "Muñeca Brava",
+   "anio": 1998,
+   "titular": "Natalia Oreiro estrena «Muñeca Brava»",
+   "dato": "Fue un éxito en todo el mundo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-033",
+   "mazo": "hechos-famosos",
+   "titulo": "Casados con hijos",
+   "anio": 2005,
+   "titular": "Se estrena «Casados con hijos» con Guillermo Francella",
+   "dato": "La versión argentina de «Married with Children».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-034",
+   "mazo": "hechos-famosos",
+   "titulo": "Rebelde Way",
+   "anio": 2002,
+   "titular": "Se estrena «Rebelde Way»",
+   "dato": "De ahí salió la banda Erreway.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-035",
+   "mazo": "hechos-famosos",
+   "titulo": "Floricienta",
+   "anio": 2004,
+   "titular": "Se estrena «Floricienta» con Florencia Bertotti",
+   "dato": "Una Cenicienta moderna con canciones.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-036",
+   "mazo": "hechos-famosos",
+   "titulo": "Chiquititas",
+   "anio": 1995,
+   "titular": "Se estrena «Chiquititas», de Cris Morena",
+   "dato": "Arrancó con Romina Yan como Belén.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-037",
+   "mazo": "hechos-famosos",
+   "titulo": "Los Simuladores",
+   "anio": 2002,
+   "titular": "Se estrena «Los Simuladores»",
+   "dato": "Hicieron versiones en México, España, Chile y Rusia.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-038",
+   "mazo": "hechos-famosos",
+   "titulo": "Oscar para El secreto",
+   "anio": 2010,
+   "titular": "«El secreto de sus ojos» gana el Oscar a mejor película extranjera",
+   "dato": "Con Ricardo Darín y Soledad Villamil.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-039",
+   "mazo": "hechos-famosos",
+   "titulo": "Oscar para La historia oficial",
+   "anio": 1986,
+   "titular": "«La historia oficial» es la primera película argentina en ganar el Oscar",
+   "dato": "Con Norma Aleandro y Héctor Alterio.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-040",
+   "mazo": "hechos-famosos",
+   "titulo": "Relatos salvajes",
+   "anio": 2014,
+   "titular": "Se estrena «Relatos salvajes»",
+   "dato": "Estuvo nominada al Oscar.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-041",
+   "mazo": "hechos-famosos",
+   "titulo": "Taylor Swift en River",
+   "anio": 2023,
+   "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
+   "dato": "Travis Kelce la vino a ver.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-042",
+   "mazo": "hechos-famosos",
+   "titulo": "Coldplay hace diez River",
+   "anio": 2022,
+   "titular": "Coldplay toca diez veces en River",
+   "dato": "Un récord para una banda extranjera.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-043",
+   "mazo": "hechos-famosos",
+   "titulo": "Michael Jackson en River",
+   "anio": 1993,
+   "titular": "Michael Jackson toca en River",
+   "dato": "Con la gira «Dangerous».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-044",
+   "mazo": "hechos-famosos",
+   "titulo": "Los Stones en Argentina",
+   "anio": 1995,
+   "titular": "Los Rolling Stones tocan por primera vez en Argentina",
+   "dato": "Cinco shows en River.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-045",
+   "mazo": "hechos-famosos",
+   "titulo": "Queen en Vélez",
+   "anio": 1981,
+   "titular": "Queen toca en Vélez",
+   "dato": "Fue el primer gran recital de rock internacional en estadios argentinos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-046",
+   "mazo": "hechos-famosos",
+   "titulo": "El piletazo de Charly",
+   "anio": 2000,
+   "titular": "Charly García se tira del noveno piso de un hotel a la pileta",
+   "dato": "En Mendoza; salió ileso.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-famosos-047",
+   "mazo": "hechos-famosos",
+   "titulo": "El amor después del amor",
+   "anio": 1992,
+   "titular": "Fito Páez saca «El amor después del amor»",
+   "dato": "Es el disco más vendido del rock argentino.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-001",
+   "mazo": "hechos-memes",
+   "titulo": "El vestido",
+   "anio": 2015,
+   "titular": "Medio mundo discute si un vestido es azul y negro o blanco y dorado",
+   "dato": "Era azul y negro.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-002",
+   "mazo": "hechos-memes",
+   "titulo": "Ice Bucket Challenge",
+   "anio": 2014,
+   "titular": "Todo el mundo se tira un balde de agua helada en la cabeza",
+   "dato": "Era para juntar plata para investigar la ELA.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-003",
+   "mazo": "hechos-memes",
+   "titulo": "Gangnam Style",
+   "anio": 2012,
+   "titular": "Todo el mundo baila como si anduviera a caballo con «Gangnam Style»",
+   "dato": "Fue el primer video en pasar los mil millones de vistas en YouTube.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-004",
+   "mazo": "hechos-memes",
+   "titulo": "Harlem Shake",
+   "anio": 2013,
+   "titular": "Videos de 30 segundos: uno baila solo y de golpe todos enloquecen disfrazados",
+   "dato": "La canción es de Baauer.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-005",
+   "mazo": "hechos-memes",
+   "titulo": "Despacito",
+   "anio": 2017,
+   "titular": "«Despacito» se vuelve el video más visto de la historia de YouTube",
+   "dato": "De Luis Fonsi y Daddy Yankee.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-006",
+   "mazo": "hechos-memes",
+   "titulo": "Charlie me mordió",
+   "anio": 2007,
+   "titular": "Un bebé muerde el dedo de su hermano: «Charlie bit my finger»",
+   "dato": "Fue de los primeros videos virales de YouTube.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-007",
+   "mazo": "hechos-memes",
+   "titulo": "El Rickroll",
+   "anio": 2007,
+   "titular": "Te mandan un link y aparece Rick Astley cantando «Never Gonna Give You Up»",
+   "dato": "La canción era de 1987.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-008",
+   "mazo": "hechos-memes",
+   "titulo": "Nyan Cat",
+   "anio": 2011,
+   "titular": "Un gato con cuerpo de galletita vuela dejando un arcoíris",
+   "dato": "Con una canción que no se va más de la cabeza.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-009",
+   "mazo": "hechos-memes",
+   "titulo": "Grumpy Cat",
+   "anio": 2012,
+   "titular": "Una gata con cara de enojada se vuelve famosa en todo el mundo",
+   "dato": "Se llamaba Tardar Sauce.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-010",
+   "mazo": "hechos-memes",
+   "titulo": "El novio distraído",
+   "anio": 2017,
+   "titular": "Un novio se da vuelta a mirar a otra chica mientras la novia lo mira indignada",
+   "dato": "Era una foto de banco de imágenes.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-011",
+   "mazo": "hechos-memes",
+   "titulo": "Doge",
+   "anio": 2013,
+   "titular": "Un perro shiba inu con frases en Comic Sans: «much wow»",
+   "dato": "Después inspiró una criptomoneda.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-012",
+   "mazo": "hechos-memes",
+   "titulo": "Mannequin Challenge",
+   "anio": 2016,
+   "titular": "Grupos de personas se quedan congeladas como maniquíes mientras alguien filma",
+   "dato": "Lo hicieron hasta en la Casa Blanca.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-013",
+   "mazo": "hechos-memes",
+   "titulo": "Yanny o Laurel",
+   "anio": 2018,
+   "titular": "Un audio divide al mundo: ¿dice «Yanny» o «Laurel»?",
+   "dato": "Depende de qué frecuencias escucha cada uno.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-014",
+   "mazo": "hechos-memes",
+   "titulo": "El huevo de Instagram",
+   "anio": 2019,
+   "titular": "Una foto de un huevo se vuelve la publicación con más likes de Instagram",
+   "dato": "Le ganó a Kylie Jenner.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-015",
+   "mazo": "hechos-memes",
+   "titulo": "La mujer y el gato",
+   "anio": 2019,
+   "titular": "Una mujer le grita a un gato blanco sentado a la mesa",
+   "dato": "Mezclaron una foto de un reality con la de un gato con lechuga.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-016",
+   "mazo": "hechos-memes",
+   "titulo": "El baile del cajón",
+   "anio": 2020,
+   "titular": "Unos portadores de ataúdes de Ghana bailando se vuelven el meme de la pandemia",
+   "dato": "Con la canción «Astronomia».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-017",
+   "mazo": "hechos-memes",
+   "titulo": "El abogado gato",
+   "anio": 2021,
+   "titular": "Un abogado aparece con filtro de gatito en una audiencia por Zoom: «no soy un gato»",
+   "dato": "En Texas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-018",
+   "mazo": "hechos-memes",
+   "titulo": "Bernie y los guantes",
+   "anio": 2021,
+   "titular": "Bernie Sanders sentado con guantes de lana aparece en todos lados",
+   "dato": "En la asunción de Joe Biden.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-019",
+   "mazo": "hechos-memes",
+   "titulo": "Among Us",
+   "anio": 2020,
+   "titular": "Todo el mundo juega a descubrir quién es el impostor",
+   "dato": "El juego era de 2018, pero explotó en la pandemia.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-020",
+   "mazo": "hechos-memes",
+   "titulo": "El juego del calamar",
+   "anio": 2021,
+   "titular": "Todo el mundo habla de una serie coreana de juegos mortales",
+   "dato": "Es la serie más vista de la historia de Netflix.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-021",
+   "mazo": "hechos-memes",
+   "titulo": "Wordle",
+   "anio": 2022,
+   "titular": "Todo el mundo comparte cuadraditos verdes y amarillos de una palabra por día",
+   "dato": "Lo compró The New York Times.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-022",
+   "mazo": "hechos-memes",
+   "titulo": "Barbenheimer",
+   "anio": 2023,
+   "titular": "«Barbie» y «Oppenheimer» se estrenan el mismo día y la gente va a ver las dos",
+   "dato": "Se juntó rosa con bombas atómicas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-023",
+   "mazo": "hechos-memes",
+   "titulo": "La Macarena",
+   "anio": 1996,
+   "titular": "Todo el mundo baila «La Macarena» en las fiestas",
+   "dato": "De Los del Río, un dúo español.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-024",
+   "mazo": "hechos-memes",
+   "titulo": "«¿Qué mirás, bobo?»",
+   "anio": 2022,
+   "titular": "Messi, en una entrevista después de los penales con Países Bajos: «¿Qué mirás, bobo?»",
+   "dato": "«Andá pa' allá, bobo».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-025",
+   "mazo": "hechos-memes",
+   "titulo": "«Mirá que te como»",
+   "anio": 2021,
+   "titular": "El Dibu Martínez ataja tres penales y le dice a un colombiano «mirá que te como, hermano»",
+   "dato": "En la semifinal de la Copa América.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-026",
+   "mazo": "hechos-memes",
+   "titulo": "Aplausos a las nueve",
+   "anio": 2020,
+   "titular": "Todas las noches a las nueve la gente sale al balcón a aplaudir a los médicos",
+   "dato": "Fue en la cuarentena.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-027",
+   "mazo": "hechos-memes",
+   "titulo": "Planking",
+   "anio": 2011,
+   "titular": "La gente se saca fotos acostada boca abajo y dura como una tabla en lugares raros",
+   "dato": "Se llamó «planking».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-028",
+   "mazo": "hechos-memes",
+   "titulo": "Kiki Challenge",
+   "anio": 2018,
+   "titular": "Gente baja de un auto en movimiento para bailar «In My Feelings»",
+   "dato": "De Drake.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-029",
+   "mazo": "hechos-memes",
+   "titulo": "Bottle flip",
+   "anio": 2016,
+   "titular": "Todo el mundo tira una botella de agua para que caiga parada",
+   "dato": "Empezó con un video en un show escolar.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-memes-030",
+   "mazo": "hechos-memes",
+   "titulo": "Fidget spinner",
+   "anio": 2017,
+   "titular": "Todos los chicos tienen un fidget spinner girando en la mano",
+   "dato": "Hubo escuelas que los prohibieron.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-001",
+   "mazo": "hechos-mundo",
+   "titulo": "Cae el Muro de Berlín",
+   "anio": 1989,
+   "titular": "Cae el Muro de Berlín y se abre la frontera entre las dos Alemanias",
+   "dato": "Fue el 9 de noviembre, de noche.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-002",
+   "mazo": "hechos-mundo",
+   "titulo": "Atentado a las Torres Gemelas",
+   "anio": 2001,
+   "titular": "Dos aviones chocan contra las Torres Gemelas en Nueva York",
+   "dato": "Fue el 11 de septiembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-003",
+   "mazo": "hechos-mundo",
+   "titulo": "El hombre en la Luna",
+   "anio": 1969,
+   "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
+   "dato": "Con el Apolo 11.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-004",
+   "mazo": "hechos-mundo",
+   "titulo": "La OMS declara la pandemia",
+   "anio": 2020,
+   "titular": "La Organización Mundial de la Salud declara que el coronavirus es una pandemia",
+   "dato": "Fue el 11 de marzo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-005",
+   "mazo": "hechos-mundo",
+   "titulo": "Chernóbil",
+   "anio": 1986,
+   "titular": "Explota un reactor de la central nuclear de Chernóbil",
+   "dato": "Hoy queda en Ucrania; entonces era la Unión Soviética.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-006",
+   "mazo": "hechos-mundo",
+   "titulo": "Se hunde el Titanic",
+   "anio": 1912,
+   "titular": "Se hunde el Titanic en su primer viaje",
+   "dato": "Chocó contra un iceberg en el Atlántico Norte.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-007",
+   "mazo": "hechos-mundo",
+   "titulo": "Termina la Segunda Guerra",
+   "anio": 1945,
+   "titular": "Termina la Segunda Guerra Mundial",
+   "dato": "Alemania se rindió en mayo y Japón en septiembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-008",
+   "mazo": "hechos-mundo",
+   "titulo": "Bomba de Hiroshima",
+   "anio": 1945,
+   "titular": "Estados Unidos tira una bomba atómica sobre Hiroshima",
+   "dato": "Tres días después tiró otra sobre Nagasaki.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-009",
+   "mazo": "hechos-mundo",
+   "titulo": "Liberan a Mandela",
+   "anio": 1990,
+   "titular": "Nelson Mandela sale de la cárcel después de 27 años",
+   "dato": "Cuatro años después fue presidente de Sudáfrica.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-010",
+   "mazo": "hechos-mundo",
+   "titulo": "Mandela presidente",
+   "anio": 1994,
+   "titular": "Nelson Mandela es el primer presidente negro de Sudáfrica",
+   "dato": "Fueron las primeras elecciones en que votaron todos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-011",
+   "mazo": "hechos-mundo",
+   "titulo": "Obama presidente",
+   "anio": 2008,
+   "titular": "Barack Obama gana la elección y es el primer presidente negro de Estados Unidos",
+   "dato": "Asumió en enero del año siguiente.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-012",
+   "mazo": "hechos-mundo",
+   "titulo": "Gana Trump",
+   "anio": 2016,
+   "titular": "Donald Trump gana la presidencia de Estados Unidos por primera vez",
+   "dato": "Le ganó a Hillary Clinton.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-013",
+   "mazo": "hechos-mundo",
+   "titulo": "Muere la reina Isabel II",
+   "anio": 2022,
+   "titular": "Muere la reina Isabel II después de 70 años de reinado",
+   "dato": "Su hijo pasó a ser el rey Carlos III.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-014",
+   "mazo": "hechos-mundo",
+   "titulo": "Boda de Harry y Meghan",
+   "anio": 2018,
+   "titular": "El príncipe Harry se casa con la actriz Meghan Markle",
+   "dato": "En el castillo de Windsor.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-015",
+   "mazo": "hechos-mundo",
+   "titulo": "Muere Lady Di",
+   "anio": 1997,
+   "titular": "Muere la princesa Diana en un accidente de auto en París",
+   "dato": "Escapaban de los paparazzi.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-016",
+   "mazo": "hechos-mundo",
+   "titulo": "Boda de Carlos y Diana",
+   "anio": 1981,
+   "titular": "El príncipe Carlos se casa con Diana en la catedral de San Pablo",
+   "dato": "La vieron más de 700 millones de personas por televisión.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-017",
+   "mazo": "hechos-mundo",
+   "titulo": "Brexit",
+   "anio": 2016,
+   "titular": "El Reino Unido vota en un referéndum salir de la Unión Europea",
+   "dato": "Ganó el «sí» por poco: 52 a 48.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-018",
+   "mazo": "hechos-mundo",
+   "titulo": "Tsunami en Asia",
+   "anio": 2004,
+   "titular": "Un tsunami gigante arrasa las costas del océano Índico",
+   "dato": "Fue el 26 de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-019",
+   "mazo": "hechos-mundo",
+   "titulo": "Fukushima",
+   "anio": 2011,
+   "titular": "Un terremoto y un tsunami en Japón dañan la central nuclear de Fukushima",
+   "dato": "Fue el terremoto más fuerte registrado en Japón.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-020",
+   "mazo": "hechos-mundo",
+   "titulo": "Huracán Katrina",
+   "anio": 2005,
+   "titular": "El huracán Katrina inunda Nueva Orleans",
+   "dato": "La ciudad quedó bajo el agua en un 80 %.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-021",
+   "mazo": "hechos-mundo",
+   "titulo": "Llega el euro",
+   "anio": 2002,
+   "titular": "Empiezan a circular los billetes y monedas de euro",
+   "dato": "Reemplazaron al marco, la peseta, la lira y otras monedas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-022",
+   "mazo": "hechos-mundo",
+   "titulo": "Se disuelve la URSS",
+   "anio": 1991,
+   "titular": "Se disuelve la Unión Soviética",
+   "dato": "Gorbachov renunció el 25 de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-023",
+   "mazo": "hechos-mundo",
+   "titulo": "Asesinan a Kennedy",
+   "anio": 1963,
+   "titular": "Asesinan al presidente John F. Kennedy en Dallas",
+   "dato": "Iba en un auto descapotable.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-024",
+   "mazo": "hechos-mundo",
+   "titulo": "Muere Fidel Castro",
+   "anio": 2016,
+   "titular": "Muere Fidel Castro en La Habana",
+   "dato": "Tenía 90 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-025",
+   "mazo": "hechos-mundo",
+   "titulo": "Rusia invade Ucrania",
+   "anio": 2022,
+   "titular": "Rusia invade Ucrania",
+   "dato": "Empezó el 24 de febrero.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-026",
+   "mazo": "hechos-mundo",
+   "titulo": "Invasión a Irak",
+   "anio": 2003,
+   "titular": "Estados Unidos invade Irak",
+   "dato": "Buscaban armas de destrucción masiva que nunca aparecieron.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-027",
+   "mazo": "hechos-mundo",
+   "titulo": "Matan a Bin Laden",
+   "anio": 2011,
+   "titular": "Fuerzas de Estados Unidos matan a Osama bin Laden en Pakistán",
+   "dato": "Casi diez años después del 11S.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-028",
+   "mazo": "hechos-mundo",
+   "titulo": "Charlie Hebdo",
+   "anio": 2015,
+   "titular": "Atacan la redacción de la revista Charlie Hebdo en París",
+   "dato": "Nació el lema «Je suis Charlie».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-029",
+   "mazo": "hechos-mundo",
+   "titulo": "Incendio de Notre Dame",
+   "anio": 2019,
+   "titular": "Se incendia la catedral de Notre Dame y se cae su aguja",
+   "dato": "Volvió a abrir cinco años después.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-030",
+   "mazo": "hechos-mundo",
+   "titulo": "Rescate de los mineros",
+   "anio": 2010,
+   "titular": "Rescatan a los 33 mineros atrapados en una mina de Chile",
+   "dato": "Estuvieron 69 días bajo tierra.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-031",
+   "mazo": "hechos-mundo",
+   "titulo": "Terremoto en Chile",
+   "anio": 2010,
+   "titular": "Un terremoto de 8,8 sacude Chile",
+   "dato": "Fue de madrugada, el 27 de febrero.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-032",
+   "mazo": "hechos-mundo",
+   "titulo": "Muere Juan Pablo II",
+   "anio": 2005,
+   "titular": "Muere el Papa Juan Pablo II",
+   "dato": "Fue Papa durante casi 27 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-033",
+   "mazo": "hechos-mundo",
+   "titulo": "Renuncia Benedicto XVI",
+   "anio": 2013,
+   "titular": "El Papa Benedicto XVI renuncia",
+   "dato": "Ningún Papa renunciaba desde hacía casi 600 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-034",
+   "mazo": "hechos-mundo",
+   "titulo": "El primer avión",
+   "anio": 1903,
+   "titular": "Los hermanos Wright hacen el primer vuelo en avión",
+   "dato": "Duró 12 segundos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-035",
+   "mazo": "hechos-mundo",
+   "titulo": "Asesinan a Martin Luther King",
+   "anio": 1968,
+   "titular": "Asesinan a Martin Luther King en Memphis",
+   "dato": "Cinco años antes había dicho «Yo tengo un sueño».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-036",
+   "mazo": "hechos-mundo",
+   "titulo": "Revolución cubana",
+   "anio": 1959,
+   "titular": "Fidel Castro y los revolucionarios entran en La Habana",
+   "dato": "Batista se había escapado el 1.º de enero.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-037",
+   "mazo": "hechos-mundo",
+   "titulo": "Atentado en Madrid",
+   "anio": 2004,
+   "titular": "Explotan bombas en trenes de Madrid",
+   "dato": "Fue el 11 de marzo; murieron 193 personas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-038",
+   "mazo": "hechos-mundo",
+   "titulo": "Plaza Tiananmén",
+   "anio": 1989,
+   "titular": "Un hombre solo frena una fila de tanques en la plaza Tiananmén",
+   "dato": "Nunca se supo quién era.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-039",
+   "mazo": "hechos-mundo",
+   "titulo": "Pearl Harbor",
+   "anio": 1941,
+   "titular": "Japón ataca la base de Pearl Harbor y Estados Unidos entra en la Segunda Guerra",
+   "dato": "Fue el 7 de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-040",
+   "mazo": "hechos-mundo",
+   "titulo": "Empieza la Segunda Guerra",
+   "anio": 1939,
+   "titular": "Alemania invade Polonia y empieza la Segunda Guerra Mundial",
+   "dato": "Fue el 1.º de septiembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-041",
+   "mazo": "hechos-mundo",
+   "titulo": "Empieza la Primera Guerra",
+   "anio": 1914,
+   "titular": "Empieza la Primera Guerra Mundial",
+   "dato": "Después del asesinato del archiduque Francisco Fernando.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-042",
+   "mazo": "hechos-mundo",
+   "titulo": "Explota el Challenger",
+   "anio": 1986,
+   "titular": "Explota el transbordador espacial Challenger poco después de despegar",
+   "dato": "Viajaba una maestra que iba a dar clases desde el espacio.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-043",
+   "mazo": "hechos-mundo",
+   "titulo": "Asesinan a Gandhi",
+   "anio": 1948,
+   "titular": "Asesinan a Mahatma Gandhi",
+   "dato": "Pocos meses después de la independencia de la India.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-044",
+   "mazo": "hechos-mundo",
+   "titulo": "Costa Concordia",
+   "anio": 2012,
+   "titular": "El crucero Costa Concordia choca contra una roca y queda volcado en Italia",
+   "dato": "El capitán abandonó el barco antes que los pasajeros.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-045",
+   "mazo": "hechos-mundo",
+   "titulo": "Toma del Capitolio",
+   "anio": 2021,
+   "titular": "Seguidores de Trump toman el Capitolio de Estados Unidos",
+   "dato": "Fue el 6 de enero.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-mundo-046",
+   "mazo": "hechos-mundo",
+   "titulo": "George Floyd",
+   "anio": 2020,
+   "titular": "Muere George Floyd bajo la rodilla de un policía y estallan protestas en todo el mundo",
+   "dato": "Nació la consigna «Black Lives Matter» en las calles.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-001",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El primer iPhone",
+   "anio": 2007,
+   "titular": "Steve Jobs presenta el primer iPhone",
+   "dato": "«Un iPod, un teléfono y un comunicador de internet».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-002",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace WhatsApp",
+   "anio": 2009,
+   "titular": "Se lanza WhatsApp",
+   "dato": "Al principio solo servía para poner tu estado.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-003",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Facebook",
+   "anio": 2004,
+   "titular": "Mark Zuckerberg crea Facebook en su cuarto de la universidad",
+   "dato": "Al principio era solo para estudiantes de Harvard.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-004",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace YouTube",
+   "anio": 2005,
+   "titular": "Se sube el primer video a YouTube: un chico en el zoológico",
+   "dato": "El video se llama «Me at the zoo».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-005",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Google",
+   "anio": 1998,
+   "titular": "Dos estudiantes fundan Google en un garaje",
+   "dato": "Larry Page y Sergey Brin.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-006",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Twitter",
+   "anio": 2006,
+   "titular": "Se manda el primer tuit",
+   "dato": "Lo escribió Jack Dorsey, uno de los fundadores.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-007",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Instagram",
+   "anio": 2010,
+   "titular": "Se lanza Instagram, solo para iPhone",
+   "dato": "Dos años después lo compró Facebook.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-008",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Llega ChatGPT",
+   "anio": 2022,
+   "titular": "Sale ChatGPT y en cinco días lo usa un millón de personas",
+   "dato": "Lo hizo la empresa OpenAI.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-009",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Windows 95",
+   "anio": 1995,
+   "titular": "Sale Windows 95, con el botón de Inicio",
+   "dato": "Usaron «Start Me Up» de los Rolling Stones en la publicidad.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-010",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El primer mensaje de texto",
+   "anio": 1992,
+   "titular": "Se manda el primer SMS de la historia: «Merry Christmas»",
+   "dato": "Se mandó desde una computadora a un celular.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-011",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Netflix online",
+   "anio": 2007,
+   "titular": "Netflix empieza a ofrecer películas por internet",
+   "dato": "Hasta ahí alquilaba DVDs por correo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-012",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Spotify",
+   "anio": 2008,
+   "titular": "Se lanza Spotify en algunos países de Europa",
+   "dato": "Es una empresa sueca.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-013",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Wikipedia",
+   "anio": 2001,
+   "titular": "Se lanza Wikipedia, la enciclopedia que escribe cualquiera",
+   "dato": "Hoy tiene más de 60 millones de artículos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-014",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Bitcoin",
+   "anio": 2009,
+   "titular": "Se crea el primer bloque de Bitcoin",
+   "dato": "Su creador firma como Satoshi Nakamoto y nadie sabe quién es.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-015",
+   "mazo": "hechos-tecnologia",
+   "titulo": "La primera PlayStation",
+   "anio": 1994,
+   "titular": "Sony lanza la primera PlayStation en Japón",
+   "dato": "Fue la primera consola en vender 100 millones.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-016",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El Game Boy",
+   "anio": 1989,
+   "titular": "Nintendo lanza el Game Boy",
+   "dato": "Venía con el Tetris.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-017",
+   "mazo": "hechos-tecnologia",
+   "titulo": "La Wii",
+   "anio": 2006,
+   "titular": "Nintendo lanza la Wii, que se juega moviendo el control",
+   "dato": "El Wii Sports venía de regalo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-018",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Pokémon GO",
+   "anio": 2016,
+   "titular": "Todo el mundo sale a la calle a cazar Pokémon con el celular",
+   "dato": "Lo bajaron 500 millones de personas en dos meses.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-019",
+   "mazo": "hechos-tecnologia",
+   "titulo": "La primera Macintosh",
+   "anio": 1984,
+   "titular": "Apple lanza la primera Macintosh",
+   "dato": "Su publicidad se pasó en el Super Bowl.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-020",
+   "mazo": "hechos-tecnologia",
+   "titulo": "La World Wide Web",
+   "anio": 1991,
+   "titular": "La World Wide Web se abre al público",
+   "dato": "La inventó Tim Berners-Lee en el CERN, en Suiza.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-021",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Amazon",
+   "anio": 1994,
+   "titular": "Jeff Bezos funda Amazon, que vende libros por internet",
+   "dato": "Arrancó en su garaje.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-022",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Mercado Libre",
+   "anio": 1999,
+   "titular": "Se funda Mercado Libre en Argentina",
+   "dato": "Marcos Galperin lo armó mientras estudiaba en Estados Unidos.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-023",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El primer celular",
+   "anio": 1983,
+   "titular": "Sale a la venta el primer celular, que pesaba casi un kilo",
+   "dato": "El Motorola DynaTAC, «el ladrillo».",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-024",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El iPod",
+   "anio": 2001,
+   "titular": "Apple presenta el iPod: «mil canciones en tu bolsillo»",
+   "dato": "Tenía una ruedita para pasar los temas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-025",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El iPad",
+   "anio": 2010,
+   "titular": "Apple presenta el iPad",
+   "dato": "Lo presentó Steve Jobs sentado en un sillón.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-026",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El CD",
+   "anio": 1982,
+   "titular": "Sale a la venta el primer disco compacto",
+   "dato": "El primer CD fabricado fue un disco de ABBA.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-027",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El walkman",
+   "anio": 1979,
+   "titular": "Sony lanza el walkman",
+   "dato": "Fue el primer reproductor de casetes de bolsillo.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-028",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El primer Android",
+   "anio": 2008,
+   "titular": "Sale el primer celular con Android",
+   "dato": "Tenía teclado deslizable.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-029",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Google Maps",
+   "anio": 2005,
+   "titular": "Se lanza Google Maps",
+   "dato": "Ese mismo año salió Google Earth.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-030",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Último vuelo del Concorde",
+   "anio": 2003,
+   "titular": "El Concorde, el avión más rápido de pasajeros, hace su último vuelo",
+   "dato": "Cruzaba el Atlántico en tres horas y media.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-031",
+   "mazo": "hechos-tecnologia",
+   "titulo": "La oveja Dolly",
+   "anio": 1996,
+   "titular": "Nace la oveja Dolly, el primer mamífero clonado",
+   "dato": "Se llamó así por la cantante Dolly Parton.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-032",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Telescopio James Webb",
+   "anio": 2021,
+   "titular": "Lanzan el telescopio espacial James Webb",
+   "dato": "Despegó el 25 de diciembre.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-033",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El primer bebé de probeta",
+   "anio": 1978,
+   "titular": "Nace Louise Brown, la primera bebé de probeta",
+   "dato": "En Inglaterra.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-034",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Fortnite",
+   "anio": 2017,
+   "titular": "Sale Fortnite",
+   "dato": "Su modo «battle royale» explotó en pocos meses.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-035",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El Tetris",
+   "anio": 1984,
+   "titular": "Un programador ruso inventa el Tetris",
+   "dato": "Se llamaba Alekséi Pázhitnov.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-036",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El Pong",
+   "anio": 1972,
+   "titular": "Atari lanza el Pong, uno de los primeros videojuegos",
+   "dato": "Era un ping-pong con dos rayitas.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-037",
+   "mazo": "hechos-tecnologia",
+   "titulo": "MSN Messenger",
+   "anio": 1999,
+   "titular": "Microsoft lanza el MSN Messenger",
+   "dato": "Tenía zumbidos y emoticones.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-038",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El Tamagotchi",
+   "anio": 1996,
+   "titular": "Sale el Tamagotchi, la mascota virtual",
+   "dato": "Si no le dabas de comer, se moría.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-039",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El cohete que aterriza",
+   "anio": 2015,
+   "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
+   "dato": "Fue la primera vez que un cohete así volvía entero.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-040",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Twitter pasa a ser X",
+   "anio": 2023,
+   "titular": "Elon Musk le cambia el nombre a Twitter: ahora se llama X",
+   "dato": "El pajarito se reemplazó por una X.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-041",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El Sputnik",
+   "anio": 1957,
+   "titular": "La Unión Soviética lanza el Sputnik, el primer satélite artificial",
+   "dato": "Empezó la carrera espacial.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-042",
+   "mazo": "hechos-tecnologia",
+   "titulo": "El genoma humano",
+   "anio": 2003,
+   "titular": "Se termina de descifrar el genoma humano",
+   "dato": "Llevó 13 años.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-043",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Nace Gmail",
+   "anio": 2004,
+   "titular": "Google lanza Gmail con un giga de espacio",
+   "dato": "Lo anunció el 1.º de abril y muchos creyeron que era una broma.",
+   "fuera": false
+  },
+  {
+   "id": "hechos-tecnologia-044",
+   "mazo": "hechos-tecnologia",
+   "titulo": "Super Mario Bros.",
+   "anio": 1985,
+   "titular": "Sale el Super Mario Bros. para la Nintendo",
+   "dato": "Es uno de los juegos más vendidos de la historia.",
+   "fuera": false
+  }
+ ]
+}

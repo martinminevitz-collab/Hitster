@@ -1,0 +1,46 @@
+# nombre: Deportes
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+La mano de Dios | 1986 | Maradona le hace dos goles a Inglaterra: uno con la mano y el «gol del siglo» | Fue en los cuartos de final del Mundial de México.
+Campeones en Qatar | 2022 | Argentina le gana la final del Mundial a Francia por penales | Messi levantó la copa que le faltaba.
+Primer Mundial argentino | 1978 | Argentina gana su primer Mundial, jugando de local | Kempes fue el goleador del torneo.
+Copa América en el Maracaná | 2021 | Argentina le gana a Brasil en el Maracaná y es campeona de América | Gol de Di María; se cortó una sequía de 28 años sin títulos.
+«Me cortaron las piernas» | 1994 | Maradona da positivo en el control antidoping del Mundial de Estados Unidos | Fue después del partido contra Nigeria.
+Debut de Messi | 2005 | Messi debuta en la Selección mayor y lo echan a los pocos segundos | Fue contra Hungría; entró en el segundo tiempo.
+Messi renuncia a la Selección | 2016 | Messi anuncia que deja la Selección después de perder otra final por penales | Fue en la Copa América Centenario; volvió dos meses después.
+Messi se va del Barcelona | 2021 | Messi llora en la conferencia en la que se despide del Barcelona | Se fue al PSG.
+Messi al Inter Miami | 2023 | Messi se va a jugar al Inter Miami | Ganó la Leagues Cup en su primer mes.
+La final de Madrid | 2018 | River le gana a Boca la final de la Libertadores… en Madrid | La revancha se mudó después del ataque al micro de Boca.
+River a la B | 2011 | River pierde la promoción contra Belgrano y se va al descenso | Volvió a Primera al año siguiente.
+Boca campeón del mundo | 2000 | Boca le gana la Intercontinental al Real Madrid con dos goles de Palermo | En Tokio.
+Oro olímpico en básquet | 2004 | La Generación Dorada gana el oro olímpico en básquet | En Atenas; en la semifinal le ganaron a Estados Unidos.
+Ginóbili campeón de la NBA | 2003 | Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs | Después ganó tres más.
+Del Potro en el US Open | 2009 | Juan Martín del Potro le gana la final del US Open a Federer | Tenía 20 años.
+Sabatini en el US Open | 1990 | Gabriela Sabatini gana el US Open | Le ganó la final a Steffi Graf.
+Copa Davis | 2016 | Argentina gana su primera Copa Davis | La final fue en Croacia; Del Potro remontó un partido de dos sets abajo.
+Los Pumas de bronce | 2007 | Los Pumas terminan terceros en el Mundial de rugby | Le ganaron dos veces al local, Francia.
+Las Leonas campeonas | 2002 | Las Leonas ganan su primer Mundial de hockey | En Perth, Australia.
+Bolt vuela | 2009 | Usain Bolt corre los 100 metros en 9,58 segundos | Sigue siendo el récord mundial.
+Ocho oros de Phelps | 2008 | Michael Phelps gana ocho medallas de oro en unos mismos Juegos Olímpicos | En Beijing.
+Oro de la Peque Pareto | 2016 | Paula Pareto gana el oro olímpico en judo | En Río de Janeiro.
+Muere Senna | 1994 | Ayrton Senna muere en una carrera de Fórmula 1 en Imola | Fue en el Gran Premio de San Marino.
+Quinto título de Fangio | 1957 | Fangio gana su quinto campeonato de Fórmula 1 | Su récord de cinco títulos duró casi medio siglo.
+Tyson muerde a Holyfield | 1997 | Mike Tyson le muerde la oreja a Evander Holyfield en plena pelea | Lo descalificaron.
+El último tiro de Jordan | 1998 | Michael Jordan gana su sexto anillo con los Chicago Bulls | Con un tiro sobre la hora, en Utah.
+Muere Kobe Bryant | 2020 | Kobe Bryant muere en un accidente de helicóptero | Viajaba con su hija Gianna.
+Muere Maradona | 2020 | Muere Diego Maradona y miles de personas lo despiden en la Casa Rosada | Murió el 25 de noviembre.
+Primer Balón de Oro de Messi | 2009 | Messi gana su primer Balón de Oro | Ese año ganó todo con el Barcelona de Guardiola.
+Alemania 7, Brasil 1 | 2014 | Alemania le gana 7 a 1 a Brasil en su propio Mundial | Fue en la semifinal, en Belo Horizonte.
+Final en el Maracaná | 2014 | Argentina pierde la final del Mundial contra Alemania en el Maracaná | Gol de Götze en el alargue.
+El cabezazo de Zidane | 2006 | Zidane le da un cabezazo a Materazzi en la final del Mundial y lo echan | Italia ganó por penales.
+Racing campeón | 2001 | Racing sale campeón después de 35 años | Lo dirigía Reinaldo «Mostaza» Merlo: «paso a paso».
+Estudiantes de Verón | 2009 | Estudiantes, con la Brujita Verón, gana la Libertadores | Le ganó la final a Cruzeiro en Brasil.
+San Lorenzo en América | 2014 | San Lorenzo gana su primera Copa Libertadores | Le ganó la final a Nacional de Paraguay.
+El milagro del Leicester | 2016 | El Leicester, candidato a descender, sale campeón de la Premier League | Las apuestas lo pagaban 5000 a 1.
+Se retira Federer | 2022 | Roger Federer juega su último partido, llorando al lado de Nadal | Fue en la Laver Cup, en Londres.
+Maradona vuelve a Boca | 1995 | Maradona vuelve a jugar en Boca | Se retiró ahí dos años después.
+El Topo Gigio de Riquelme | 2001 | Riquelme le hace un gol a River y lo festeja como el Topo Gigio, mirando al palco | En la Libertadores, en la Bombonera.
+Tres penales errados | 1999 | Martín Palermo erra tres penales en un mismo partido | Contra Colombia, en la Copa América de Paraguay.
+El primer Mundial | 1930 | Se juega el primer Mundial de fútbol | En Uruguay; el local le ganó la final a Argentina.
+Oro olímpico en fútbol | 2008 | Messi, Riquelme y Agüero ganan el oro olímpico en fútbol | En Beijing; le ganaron la final a Nigeria.
+Bicampeones de América | 2024 | Argentina le gana a Colombia la final y es bicampeona de América | Gol de Lautaro en el alargue, en Miami.

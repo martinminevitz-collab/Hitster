@@ -17,8 +17,8 @@ const Ranking = (() => {
   /* En el ranking, todas las mezclas de mazos (y "todos mezclados") van juntas en una sola categoría: Mix. */
   const grupo = id => {
     id = String(id || "");
-    const fr = id.replace(/^mix:/, "").startsWith("frases-");
-    if (id === "todos" || id === "frases-todos" || id.startsWith("mix:")) return fr ? "frases-mix" : "mix";
+    const g = (id.replace(/^mix:/, "").match(/^(frases|hechos)-/) || [])[1];
+    if (id === "todos" || id === "frases-todos" || id === "hechos-todos" || id.startsWith("mix:")) return g ? g + "-mix" : "mix";
     return id;
   };
 
@@ -166,7 +166,7 @@ const Ranking = (() => {
     const R = [
       ["racha", "Racha ganadora", v => s(v, "partida ganada seguida", "partidas ganadas seguidas")],
       ["cartas", "Mejor partida", v => s(v, "carta acertada", "cartas acertadas")],
-      ["temas", frases ? "Completa frases" : "Sabelotodo", v => frases ? s(v, "frase completada", "frases completadas") + " en una partida" : s(v, "tema y artista", "temas y artistas") + " en una partida"],
+      ["temas", frases === "hechos" ? "Memoria de elefante" : frases ? "Completa frases" : "Sabelotodo", v => (frases === "hechos" ? s(v, "año exacto", "años exactos") : frases ? s(v, "frase completada", "frases completadas") : s(v, "tema y artista", "temas y artistas")) + " en una partida"],
       ["robos", "Ladrón de cartas", v => s(v, "carta robada", "cartas robadas") + " con Hitster en una partida"],
       ["hitsters", "Gritón", v => s(v, "Hitster cantado", "Hitsters cantados") + " en una partida"],
       ["jugadas", "No se pierde una", v => s(v, "partida jugada", "partidas jugadas")],

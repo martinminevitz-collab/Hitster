@@ -1,0 +1,44 @@
+# nombre: Argentina
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Vuelve la democracia | 1983 | Raúl Alfonsín asume como presidente y termina la dictadura | Asumió el 10 de diciembre, que hoy es el Día de la Democracia.
+El corralito | 2001 | El gobierno limita cuánta plata se puede sacar del banco: nace el «corralito» | Lo anunció Domingo Cavallo a principios de diciembre.
+De la Rúa en helicóptero | 2001 | Renuncia Fernando de la Rúa y se va de la Casa Rosada en helicóptero | En los días siguientes pasaron cuatro presidentes más.
+Guerra de Malvinas | 1982 | Tropas argentinas desembarcan en las islas Malvinas | Fue el 2 de abril; la guerra terminó el 14 de junio.
+Golpe de Estado | 1976 | Un golpe militar derroca a Isabel Perón | El 24 de marzo, hoy Día de la Memoria.
+Juicio a las Juntas | 1985 | Los comandantes de la dictadura son juzgados y condenados en un juicio civil | El fiscal Julio Strassera cerró su alegato con «Nunca más».
+Hiperinflación | 1989 | Los precios suben casi 200 % en un solo mes y Alfonsín entrega el poder antes de tiempo | Carlos Menem asumió en julio, cinco meses antes de lo previsto.
+Un peso, un dólar | 1991 | Se aprueba por ley que un peso vale lo mismo que un dólar | La Ley de Convertibilidad, de Domingo Cavallo.
+Atentado a la AMIA | 1994 | Una bomba destruye la sede de la AMIA en el barrio de Once | Murieron 85 personas.
+Atentado a la Embajada | 1992 | Una bomba destruye la Embajada de Israel en Buenos Aires | Fue el 17 de marzo.
+Reforma constitucional | 1994 | Se reforma la Constitución y se permite la reelección presidencial | Salió del Pacto de Olivos entre Menem y Alfonsín.
+Matrimonio igualitario | 2010 | Argentina es el primer país de América Latina en aprobar el matrimonio igualitario | Se aprobó el 15 de julio, de madrugada.
+Ley de Identidad de Género | 2012 | Se aprueba la Ley de Identidad de Género, una de las más avanzadas del mundo | Permite cambiar el nombre y el género en el DNI sin trámites judiciales.
+Aborto legal | 2020 | El Congreso aprueba la interrupción voluntaria del embarazo | Se votó en el Senado el 30 de diciembre.
+Ni Una Menos | 2015 | Miles de personas marchan al Congreso en la primera «Ni una menos» | Fue el 3 de junio.
+Cromañón | 2004 | Un incendio en un recital de Callejeros en Once se convierte en tragedia | Murieron 194 personas, el 30 de diciembre.
+Tragedia de Once | 2012 | Un tren del Sarmiento no frena y choca contra el andén en la estación Once | Murieron 51 personas.
+Un Papa argentino | 2013 | Jorge Bergoglio es elegido Papa y elige llamarse Francisco | El primer Papa latinoamericano.
+Muere el Papa Francisco | 2025 | Muere el Papa Francisco en el Vaticano | Murió el lunes de Pascua, a los 88 años.
+Muere Néstor Kirchner | 2010 | Muere Néstor Kirchner el día del censo nacional | Fue el 27 de octubre.
+El voto no positivo | 2008 | El vicepresidente Cobos desempata en el Senado contra su propio gobierno: «mi voto no es positivo» | Era la Resolución 125, en pleno conflicto con el campo.
+Milei presidente | 2023 | Javier Milei gana el balotaje y es elegido presidente | Le ganó a Sergio Massa con el 55 % de los votos.
+Macri presidente | 2015 | Mauricio Macri gana el primer balotaje presidencial de la historia argentina | Le ganó a Daniel Scioli.
+Empieza la cuarentena | 2020 | Empieza el aislamiento obligatorio por el coronavirus | Arrancó el 20 de marzo y se estiró durante meses.
+Muere Nisman | 2015 | Aparece muerto el fiscal Alberto Nisman, que investigaba el atentado a la AMIA | Fue cuatro días después de denunciar a la presidenta.
+Atentado a Cristina | 2022 | Un hombre le apunta con un arma a Cristina Kirchner en la puerta de su casa y la bala no sale | Fue en Recoleta, el 1.º de septiembre.
+Expropian YPF | 2012 | El Estado expropia la mayoría de las acciones de YPF a Repsol | Se quedó con el 51 % de la empresa.
+Santiago Maldonado | 2017 | Desaparece Santiago Maldonado durante una protesta mapuche en Chubut | Su cuerpo apareció 78 días después en el río Chubut.
+José Luis Cabezas | 1997 | Asesinan al reportero gráfico José Luis Cabezas en Pinamar | Nació la consigna «No se olviden de Cabezas».
+María Soledad | 1990 | El crimen de María Soledad Morales en Catamarca desata marchas del silencio | Las marchas terminaron con la intervención de la provincia.
+Bicentenario | 2010 | Millones de personas festejan en la 9 de Julio los 200 años de la Revolución de Mayo | Los festejos duraron cuatro días; el desfile de Fuerza Bruta fue lo más visto.
+Ley de Medios | 2009 | Se aprueba la Ley de Servicios de Comunicación Audiovisual | Reemplazó a la ley de radiodifusión de la dictadura.
+Asignación Universal | 2009 | Se crea la Asignación Universal por Hijo | Llega a millones de chicos de familias sin trabajo formal.
+Se inaugura el Obelisco | 1936 | Se inaugura el Obelisco de Buenos Aires | Se construyó en apenas 31 días.
+Voto femenino | 1947 | Se aprueba la ley que les da a las mujeres el derecho a votar | La impulsó Eva Perón; votaron por primera vez en 1951.
+Muere Perón | 1974 | Muere Juan Domingo Perón siendo presidente | Lo reemplazó su esposa y vicepresidenta, Isabel.
+Masacre de Ezeiza | 1973 | Perón vuelve definitivamente al país y hay tiroteos en Ezeiza | Su avión terminó aterrizando en Morón.
+Bombardeo de Plaza de Mayo | 1955 | Aviones de la Marina bombardean la Plaza de Mayo | Tres meses después, un golpe derrocó a Perón.
+Cordobazo | 1969 | Obreros y estudiantes toman las calles de Córdoba contra el gobierno de Onganía | Fue a fines de mayo.
+Muere Evita | 1952 | Muere Eva Perón y el país entero hace duelo | La radio anunciaba «la hora en que Eva Perón pasó a la inmortalidad».
+Muere Alfonsín | 2009 | Muere Raúl Alfonsín y miles de personas lo despiden en el Congreso | Murió el 31 de marzo.

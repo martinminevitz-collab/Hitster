@@ -1,0 +1,47 @@
+# nombre: Tecnología
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El primer iPhone | 2007 | Steve Jobs presenta el primer iPhone | «Un iPod, un teléfono y un comunicador de internet».
+Nace WhatsApp | 2009 | Se lanza WhatsApp | Al principio solo servía para poner tu estado.
+Nace Facebook | 2004 | Mark Zuckerberg crea Facebook en su cuarto de la universidad | Al principio era solo para estudiantes de Harvard.
+Nace YouTube | 2005 | Se sube el primer video a YouTube: un chico en el zoológico | El video se llama «Me at the zoo».
+Nace Google | 1998 | Dos estudiantes fundan Google en un garaje | Larry Page y Sergey Brin.
+Nace Twitter | 2006 | Se manda el primer tuit | Lo escribió Jack Dorsey, uno de los fundadores.
+Nace Instagram | 2010 | Se lanza Instagram, solo para iPhone | Dos años después lo compró Facebook.
+Llega ChatGPT | 2022 | Sale ChatGPT y en cinco días lo usa un millón de personas | Lo hizo la empresa OpenAI.
+Windows 95 | 1995 | Sale Windows 95, con el botón de Inicio | Usaron «Start Me Up» de los Rolling Stones en la publicidad.
+El primer mensaje de texto | 1992 | Se manda el primer SMS de la historia: «Merry Christmas» | Se mandó desde una computadora a un celular.
+Netflix online | 2007 | Netflix empieza a ofrecer películas por internet | Hasta ahí alquilaba DVDs por correo.
+Nace Spotify | 2008 | Se lanza Spotify en algunos países de Europa | Es una empresa sueca.
+Nace Wikipedia | 2001 | Se lanza Wikipedia, la enciclopedia que escribe cualquiera | Hoy tiene más de 60 millones de artículos.
+Nace Bitcoin | 2009 | Se crea el primer bloque de Bitcoin | Su creador firma como Satoshi Nakamoto y nadie sabe quién es.
+La primera PlayStation | 1994 | Sony lanza la primera PlayStation en Japón | Fue la primera consola en vender 100 millones.
+El Game Boy | 1989 | Nintendo lanza el Game Boy | Venía con el Tetris.
+La Wii | 2006 | Nintendo lanza la Wii, que se juega moviendo el control | El Wii Sports venía de regalo.
+Pokémon GO | 2016 | Todo el mundo sale a la calle a cazar Pokémon con el celular | Lo bajaron 500 millones de personas en dos meses.
+La primera Macintosh | 1984 | Apple lanza la primera Macintosh | Su publicidad se pasó en el Super Bowl.
+La World Wide Web | 1991 | La World Wide Web se abre al público | La inventó Tim Berners-Lee en el CERN, en Suiza.
+Nace Amazon | 1994 | Jeff Bezos funda Amazon, que vende libros por internet | Arrancó en su garaje.
+Nace Mercado Libre | 1999 | Se funda Mercado Libre en Argentina | Marcos Galperin lo armó mientras estudiaba en Estados Unidos.
+El primer celular | 1983 | Sale a la venta el primer celular, que pesaba casi un kilo | El Motorola DynaTAC, «el ladrillo».
+El iPod | 2001 | Apple presenta el iPod: «mil canciones en tu bolsillo» | Tenía una ruedita para pasar los temas.
+El iPad | 2010 | Apple presenta el iPad | Lo presentó Steve Jobs sentado en un sillón.
+El CD | 1982 | Sale a la venta el primer disco compacto | El primer CD fabricado fue un disco de ABBA.
+El walkman | 1979 | Sony lanza el walkman | Fue el primer reproductor de casetes de bolsillo.
+El primer Android | 2008 | Sale el primer celular con Android | Tenía teclado deslizable.
+Google Maps | 2005 | Se lanza Google Maps | Ese mismo año salió Google Earth.
+Último vuelo del Concorde | 2003 | El Concorde, el avión más rápido de pasajeros, hace su último vuelo | Cruzaba el Atlántico en tres horas y media.
+La oveja Dolly | 1996 | Nace la oveja Dolly, el primer mamífero clonado | Se llamó así por la cantante Dolly Parton.
+Telescopio James Webb | 2021 | Lanzan el telescopio espacial James Webb | Despegó el 25 de diciembre.
+El primer bebé de probeta | 1978 | Nace Louise Brown, la primera bebé de probeta | En Inglaterra.
+Fortnite | 2017 | Sale Fortnite | Su modo «battle royale» explotó en pocos meses.
+El Tetris | 1984 | Un programador ruso inventa el Tetris | Se llamaba Alekséi Pázhitnov.
+El Pong | 1972 | Atari lanza el Pong, uno de los primeros videojuegos | Era un ping-pong con dos rayitas.
+MSN Messenger | 1999 | Microsoft lanza el MSN Messenger | Tenía zumbidos y emoticones.
+El Tamagotchi | 1996 | Sale el Tamagotchi, la mascota virtual | Si no le dabas de comer, se moría.
+El cohete que aterriza | 2015 | Un cohete de SpaceX despega y vuelve a aterrizar parado | Fue la primera vez que un cohete así volvía entero.
+Twitter pasa a ser X | 2023 | Elon Musk le cambia el nombre a Twitter: ahora se llama X | El pajarito se reemplazó por una X.
+El Sputnik | 1957 | La Unión Soviética lanza el Sputnik, el primer satélite artificial | Empezó la carrera espacial.
+El genoma humano | 2003 | Se termina de descifrar el genoma humano | Llevó 13 años.
+Nace Gmail | 2004 | Google lanza Gmail con un giga de espacio | Lo anunció el 1.º de abril y muchos creyeron que era una broma.
+Super Mario Bros. | 1985 | Sale el Super Mario Bros. para la Nintendo | Es uno de los juegos más vendidos de la historia.

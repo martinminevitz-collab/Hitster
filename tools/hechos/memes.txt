@@ -1,0 +1,33 @@
+# nombre: Memes y virales
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El vestido | 2015 | Medio mundo discute si un vestido es azul y negro o blanco y dorado | Era azul y negro.
+Ice Bucket Challenge | 2014 | Todo el mundo se tira un balde de agua helada en la cabeza | Era para juntar plata para investigar la ELA.
+Gangnam Style | 2012 | Todo el mundo baila como si anduviera a caballo con «Gangnam Style» | Fue el primer video en pasar los mil millones de vistas en YouTube.
+Harlem Shake | 2013 | Videos de 30 segundos: uno baila solo y de golpe todos enloquecen disfrazados | La canción es de Baauer.
+Despacito | 2017 | «Despacito» se vuelve el video más visto de la historia de YouTube | De Luis Fonsi y Daddy Yankee.
+Charlie me mordió | 2007 | Un bebé muerde el dedo de su hermano: «Charlie bit my finger» | Fue de los primeros videos virales de YouTube.
+El Rickroll | 2007 | Te mandan un link y aparece Rick Astley cantando «Never Gonna Give You Up» | La canción era de 1987.
+Nyan Cat | 2011 | Un gato con cuerpo de galletita vuela dejando un arcoíris | Con una canción que no se va más de la cabeza.
+Grumpy Cat | 2012 | Una gata con cara de enojada se vuelve famosa en todo el mundo | Se llamaba Tardar Sauce.
+El novio distraído | 2017 | Un novio se da vuelta a mirar a otra chica mientras la novia lo mira indignada | Era una foto de banco de imágenes.
+Doge | 2013 | Un perro shiba inu con frases en Comic Sans: «much wow» | Después inspiró una criptomoneda.
+Mannequin Challenge | 2016 | Grupos de personas se quedan congeladas como maniquíes mientras alguien filma | Lo hicieron hasta en la Casa Blanca.
+Yanny o Laurel | 2018 | Un audio divide al mundo: ¿dice «Yanny» o «Laurel»? | Depende de qué frecuencias escucha cada uno.
+El huevo de Instagram | 2019 | Una foto de un huevo se vuelve la publicación con más likes de Instagram | Le ganó a Kylie Jenner.
+La mujer y el gato | 2019 | Una mujer le grita a un gato blanco sentado a la mesa | Mezclaron una foto de un reality con la de un gato con lechuga.
+El baile del cajón | 2020 | Unos portadores de ataúdes de Ghana bailando se vuelven el meme de la pandemia | Con la canción «Astronomia».
+El abogado gato | 2021 | Un abogado aparece con filtro de gatito en una audiencia por Zoom: «no soy un gato» | En Texas.
+Bernie y los guantes | 2021 | Bernie Sanders sentado con guantes de lana aparece en todos lados | En la asunción de Joe Biden.
+Among Us | 2020 | Todo el mundo juega a descubrir quién es el impostor | El juego era de 2018, pero explotó en la pandemia.
+El juego del calamar | 2021 | Todo el mundo habla de una serie coreana de juegos mortales | Es la serie más vista de la historia de Netflix.
+Wordle | 2022 | Todo el mundo comparte cuadraditos verdes y amarillos de una palabra por día | Lo compró The New York Times.
+Barbenheimer | 2023 | «Barbie» y «Oppenheimer» se estrenan el mismo día y la gente va a ver las dos | Se juntó rosa con bombas atómicas.
+La Macarena | 1996 | Todo el mundo baila «La Macarena» en las fiestas | De Los del Río, un dúo español.
+«¿Qué mirás, bobo?» | 2022 | Messi, en una entrevista después de los penales con Países Bajos: «¿Qué mirás, bobo?» | «Andá pa' allá, bobo».
+«Mirá que te como» | 2021 | El Dibu Martínez ataja tres penales y le dice a un colombiano «mirá que te como, hermano» | En la semifinal de la Copa América.
+Aplausos a las nueve | 2020 | Todas las noches a las nueve la gente sale al balcón a aplaudir a los médicos | Fue en la cuarentena.
+Planking | 2011 | La gente se saca fotos acostada boca abajo y dura como una tabla en lugares raros | Se llamó «planking».
+Kiki Challenge | 2018 | Gente baja de un auto en movimiento para bailar «In My Feelings» | De Drake.
+Bottle flip | 2016 | Todo el mundo tira una botella de agua para que caiga parada | Empezó con un video en un show escolar.
+Fidget spinner | 2017 | Todos los chicos tienen un fidget spinner girando en la mano | Hubo escuelas que los prohibieron.
