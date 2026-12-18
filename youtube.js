@@ -80,6 +80,9 @@ const YouTube = (() => {
   function pause() { corte = null; alCortar = null; try { if (player) player.pauseVideo(); } catch (e) {} }
 
   /* Muestra el video encima de un elemento de la página (girado igual que la mesa), o lo vuelve a esconder */
+  // pausa corta (por una animación) sin perder dónde se corta la frase
+  function pausar() { try { if (player) player.pauseVideo(); } catch (e) {} }
+  function seguir() { try { if (player) player.playVideo(); } catch (e) {} }
   function mostrar(el, rot) {
     if (!caja) return;
     const r = el.getBoundingClientRect(), w = el.offsetWidth, h = el.offsetHeight;
@@ -90,5 +93,5 @@ const YouTube = (() => {
     Object.assign(caja.style, { left: "-10px", top: "", bottom: "0", width: "1px", height: "1px", opacity: "0", transform: "" });
   }
 
-  return { play, clip, seek, mover, pause, mostrar, ocultar };
+  return { play, clip, seek, mover, pause, pausar, seguir, mostrar, ocultar };
 })();

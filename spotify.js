@@ -188,6 +188,10 @@ const Spotify = (() => {
     try { await api("/me/player/pause?device_id=" + encodeURIComponent(deviceId), { method: "PUT" }); } catch (e) {}
   }
 
+  // sigue desde donde quedó (después de pausar un ratito por una animación)
+  async function resume(deviceId) {
+    try { await api("/me/player/play?device_id=" + encodeURIComponent(deviceId), { method: "PUT" }); } catch (e) {}
+  }
   function playError(e) {
     if (e.notFound) return "No encontré este tema en Spotify.";
     if (e.status === 404) return "No encuentro el dispositivo. Abrí la app de Spotify en la tablet y reintentá.";
@@ -196,5 +200,5 @@ const Spotify = (() => {
   }
 
   return { init, login, logout, api, status, connected: () => status.state === "connected",
-    devices, play, pause, seek, playError, lastDevice, rememberDevice, resolve };
+    devices, play, pause, resume, seek, playError, lastDevice, rememberDevice, resolve };
 })();

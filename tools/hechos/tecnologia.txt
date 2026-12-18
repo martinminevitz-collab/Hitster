@@ -45,3 +45,22 @@ El Sputnik | 1957 | La Unión Soviética lanza el Sputnik, el primer satélite a
 El genoma humano | 2003 | Se termina de descifrar el genoma humano | Llevó 13 años.
 Nace Gmail | 2004 | Google lanza Gmail con un giga de espacio | Lo anunció el 1.º de abril y muchos creyeron que era una broma.
 Super Mario Bros. | 1985 | Sale el Super Mario Bros. para la Nintendo | Es uno de los juegos más vendidos de la historia.
+El teléfono | 1876 | Graham Bell patenta el teléfono | La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».
+La lamparita | 1879 | Edison presenta una lamparita eléctrica que dura muchas horas | Su filamento era de carbón.
+Los locos de la azotea | 1920 | Desde la terraza del Teatro Coliseo se hace la primera transmisión de radio en Argentina | Transmitieron la ópera «Parsifal».
+La penicilina | 1928 | Alexander Fleming descubre la penicilina por accidente | Por un hongo que creció en una placa olvidada.
+El bypass de Favaloro | 1967 | René Favaloro hace el primer bypass coronario | Fue en Cleveland, Estados Unidos.
+La primera computadora | 1946 | Presentan la ENIAC, una de las primeras computadoras | Ocupaba una habitación entera.
+El primer mail | 1971 | Se manda el primer correo electrónico | Ahí se empezó a usar la arroba en las direcciones.
+La PlayStation 2 | 2000 | Sony lanza la PlayStation 2 | Es la consola más vendida de la historia.
+La primera Xbox | 2001 | Microsoft lanza su primera consola, la Xbox | Su juego estrella fue el «Halo».
+La Nintendo Switch | 2017 | Nintendo lanza la Switch, que se usa en la tele o en la mano | Se separan los controles a los costados.
+El Kindle | 2007 | Amazon lanza el Kindle, el lector de libros electrónicos | Se agotó en cinco horas y media.
+El Apple Watch | 2015 | Sale a la venta el Apple Watch | El primer reloj de Apple.
+Nace Tinder | 2012 | Se lanza Tinder: deslizar a la derecha o a la izquierda | Al principio funcionaba solo en universidades.
+Nace Snapchat | 2011 | Se lanza Snapchat, con fotos que se borran solas | Su logo es un fantasmita.
+Napster | 1999 | Napster permite bajar música gratis de otras computadoras | Lo cerraron por juicios de las discográficas y de Metallica.
+Nace Fotolog | 2002 | Se lanza Fotolog: una foto por día y comentarios | En Argentina fue furor entre los adolescentes.
+Nace Taringa | 2004 | Nace Taringa!, la comunidad argentina de «posts» | «Inteligencia colectiva».
+La foto del agujero negro | 2019 | Se publica la primera foto de un agujero negro | Parecía una dona naranja.
+Curiosity en Marte | 2012 | El robot Curiosity aterriza en Marte | Lo bajaron colgando de una «grúa» con cohetes.

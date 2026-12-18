@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261218a">
+<link rel="stylesheet" href="menu.css?v=20261218b">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -329,8 +329,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261218a"></script>
-<script src="menu.js?v=20261218a"></script>
+<script src="ranking.js?v=20261218b"></script>
+<script src="menu.js?v=20261218b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -508,7 +508,7 @@ function playCurrent(){
   if(!state||state.phase!=="turn"||state.card===null)return;
   const seq=++playSeq,id=state.card;
   const s=song(id),yt=s.yt&&!s.spotify; // sin Spotify: suena por YouTube en la tablet
-  if(s.he){YouTube.pause();ui.audio={st:"hecho"};updateAudio();return} // hechos: no suena nada, se lee la carta
+  if(s.he){YouTube.pause();ui.audio={st:"hecho"};updateAudio();setTimeout(()=>{if(seq===playSeq)leer(s.tit)},500);return} // hechos: no suena música; la voz lee la carta
   if(s.fr){ // frase: suena hasta justo antes del final y se corta sola
     ui.audio={st:"loading"};updateAudio();
     YouTube.clip(s.yt,s.desde,s.corta,()=>{if(seq===playSeq){ui.audio={st:"cortada"};updateAudio()}})
@@ -524,7 +524,34 @@ function playCurrent(){
     .catch(e=>{if(seq===playSeq){ui.audio={st:"error",msg:yt?e.message:Spotify.playError(e)};updateAudio()}});
   if(yt&&state.device)Spotify.pause(state.device.id); // que no se superpongan
 }
-function stopMusic(){playSeq++;ui.audio={st:"stopped"};YouTube.pause();if(state&&state.device)Spotify.pause(state.device.id)}
+/* mientras suena una animación, la música (o la frase) se pausa; devuelve con qué seguir después */
+function pausarAudio(){
+  const nada=()=>{};if(!state||state.card==null)return nada;
+  const s=song(state.card);if(!s||s.he)return nada;
+  const a=ui.audio,seq=playSeq,yt=!!(s.fr||s.yt&&!s.spotify);
+  if(!(a.st==="playing"||s.fr&&ui.vid==="playing"))return nada;
+  if(!yt&&!state.device)return nada;
+  const t=Date.now();if(yt)YouTube.pausar();else Spotify.pause(state.device.id);
+  return ()=>{if(seq!==playSeq||!state)return;if(a.st==="playing")a.t0+=Date.now()-t;if(yt)YouTube.seguir();else Spotify.resume(state.device.id)};
+}
+/* que el video suene; si el navegador no deja, queda mudo como antes */
+function conSonido(v){if(!v)return;v.muted=false;const p=v.play();if(p&&p.catch)p.catch(()=>{v.muted=true;v.play().catch(()=>{})})}
+/* voz que lee las cartas de ¿Cuándo pasó? (se apaga en el armado de la partida) */
+const VOZ_KEY="hitster-voz";
+const vozOn=()=>{try{return localStorage.getItem(VOZ_KEY)!=="no"}catch(e){return true}};
+let vozElegida=null;
+function elegirVoz(){
+  const vs=(window.speechSynthesis&&speechSynthesis.getVoices())||[],es=vs.filter(v=>/^es/i.test(v.lang));
+  const pt=v=>(/es[-_]AR/i.test(v.lang)?40:/es[-_](US|MX|419|CO|CL|UY)/i.test(v.lang)?30:/es[-_]ES/i.test(v.lang)?10:20)+(/natural|online|google|neural/i.test(v.name)?15:0);
+  vozElegida=es.sort((a,b)=>pt(b)-pt(a))[0]||null;
+}
+if(window.speechSynthesis){elegirVoz();speechSynthesis.addEventListener?.("voiceschanged",elegirVoz)}
+function leer(txt,forzar){
+  if(!window.speechSynthesis||!txt||!vozOn()&&!forzar)return;
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang=vozElegida?vozElegida.lang:"es-AR";if(vozElegida)u.voice=vozElegida;u.rate=.95;speechSynthesis.speak(u)}catch(e){}
+}
+const callar=()=>{try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}};
+function stopMusic(){callar();playSeq++;ui.audio={st:"stopped"};YouTube.pause();if(state&&state.device)Spotify.pause(state.device.id)}
 /* línea de reproducción: el tiempo se calcula acá (no se le pregunta a Spotify cada segundo) */
 const nowPos=a=>{const p=a.pos+(Date.now()-a.t0);return a.dur?Math.min(a.dur,p):p};
 const mmss=ms=>{const t=Math.floor(ms/1000);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
@@ -552,7 +579,7 @@ function playReveal(){
 const hechoHTML=(s,rev)=>`<div class="hecho ${rev?"rev":""}" data-th="${esc(s.mz)}"><div class="hk"><i>${esc(s.t)}</i><span>¿Cuándo pasó?</span></div><div class="ht">${esc(s.tit)}</div><div class="hp"><span>${rev?"Pasó en":"¿En qué año?"}</span><b>${rev?s.y:"····"}</b></div></div>`;
 function audioHTML(){
   const a=ui.audio;
-  if(state&&state.card!==null&&song(state.card).he)return hechoHTML(song(state.card),false);
+  if(state&&state.card!==null&&song(state.card).he)return hechoHTML(song(state.card),false)+`<div><button class="btn small" data-act="leer">🔊 Leer de nuevo</button></div>`;
   if(state&&state.card!==null&&song(state.card).fr){
     if(a.st==="playing"){const p=nowPos(a);return `<span class="playing"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Escuchen la frase</span>
       <div class="player"><button class="btn small" data-act="frseek" data-d="-2" aria-label="Atrasar 2 segundos">−2s</button><div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*Math.min(1,p/a.dur)).toFixed(1):0}%"></i></span></div><button class="btn small" data-act="frseek" data-d="2" aria-label="Adelantar 2 segundos">+2s</button></div><div><button class="btn small" data-act="replay">De nuevo</button></div>`}
@@ -589,6 +616,7 @@ function place(slot){
 }
 function reveal(){
   const a=cur(),y=song(state.card).y,tl=a.timeline.slice();
+  if(song(state.card).he){const s=song(state.card),seq=playSeq,t0=Date.now();const dec=()=>{if(seq!==playSeq)return;if(document.querySelector(".cartel video")&&Date.now()-t0<6000){setTimeout(dec,300);return}leer(`Pasó en ${y}. ${s.dato||""}`)};setTimeout(dec,600)} // si hay animación, espera que termine
   state.snap=tl;
   st(a).turnos=(st(a).turnos||0)+1;state.challenges.forEach(c=>{const x=st(P(c.pid));x.hitsters=(x.hitsters||0)+1});
   let r;
@@ -775,7 +803,8 @@ function cartel(p,arriba,cls,dur,tipo,quien){
   c.innerHTML=`<div class="crot"><div class="cbox">${fotoXL(p,"",tipo,quien)}<small>${esc(arriba)}</small><b>${esc(quien||p.name)}</b>${quien&&quien!==p.name?`<em class="ceq">${esc(p.name)}</em>`:""}</div></div>`;
   document.body.appendChild(c);
   const b=c.querySelector(".cbox"),v=c.querySelector("video");
-  let ido=false;const irse=()=>{if(ido)return;ido=true;if(reduce){c.remove();return}
+  let seguir=()=>{};
+  let ido=false;const irse=()=>{if(ido)return;ido=true;seguir();seguir=()=>{};if(reduce){c.remove();return}
     c.animate([{opacity:1},{opacity:0}],{duration:300,easing:"ease-in"}).onfinish=()=>c.remove();
     b.animate([{transform:"scale(1)"},{transform:"scale(.9) translateY(-20px)"}],{duration:300,easing:"ease-in",fill:"forwards"})};
   c.addEventListener("click",irse); // tocándolo se va antes
@@ -783,6 +812,7 @@ function cartel(p,arriba,cls,dur,tipo,quien){
     b.animate([{transform:"scale(.5) translateY(30px)"},{transform:"scale(1.06)",offset:.7},{transform:"scale(1)"}],{duration:420,easing:"ease-out"})}
   if(v){ // con animación: dura lo mismo que el video (una sola vez)
     v.loop=false;v.addEventListener("ended",irse);
+    seguir=pausarAudio();callar();conSonido(v); // la música se pausa mientras suena la animación
     setTimeout(()=>{if(v.paused&&!v.ended)irse()},dur); // si el video no arrancó (sin conexión, por ejemplo)
     setTimeout(irse,15000);
   } else setTimeout(irse,dur-300);
@@ -922,6 +952,7 @@ function viewSetup(){
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
+      ${HE()&&window.speechSynthesis?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div></div>`:""}
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1059,6 +1090,7 @@ function render(){
   $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
+  if(state&&state.phase==="win"&&!state.festejoSono){const v=$app.querySelector(".fxl video");if(v){state.festejoSono=true;callar();conSonido(v);setTimeout(()=>{v.muted=true},3300)}} // el festejo suena una vez; después sigue mudo
   ui.lastCurrent=inGame?state.current:null;
   if(cambio)setTimeout(()=>{if(state&&state.phase!=="win")cartel(cur(),state.equipos?"Le toca al equipo":"Le toca a","",1500)},turno?250:0);
   if(turno){
@@ -1212,6 +1244,8 @@ document.addEventListener("click",e=>{
     case "closemodal":ui.modal=null;render();break;
     case "cancelpend":state.pending=null;render();break;
     case "reveal":reveal();break;
+    case "leer":if(state&&state.card!=null)leer(song(state.card).tit,true);break;
+    case "voz":try{localStorage.setItem(VOZ_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}if(b.dataset.v!=="1")callar();render();break;
     case "guess":state.guess=b.dataset.v==="1";render();break;
     case "guessm":state.guessMovie=b.dataset.v==="1";render();break;
     case "next":nextTurn();break;

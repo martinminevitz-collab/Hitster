@@ -49,8 +49,8 @@ for (const d of dirsV) for (const f of fs.readdirSync(d)) {
   const m = f.match(/^(.+?)[ _-](robo|festejo|canje)\.(mp4|mov|webm|m4v)$/i);
   if (!m) continue;
   const n = m[1], tipo = m[2].toLowerCase(), sal = `${archivo(n)}-${tipo}.mp4`;
-  ff(["-i", path.join(d, f), "-an", "-vf", `scale=${VLADO}:-2,fps=24,format=yuv420p`,
-    "-c:v", "libopenh264", "-b:v", "800k", "-movflags", "+faststart", path.join(DESTINO, sal)]);
+  ff(["-i", path.join(d, f), "-vf", `scale=${VLADO}:-2,fps=24,format=yuv420p`,
+    "-c:v", "libopenh264", "-b:v", "800k", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", path.join(DESTINO, sal)]);
   de(n)[tipo] = sal;
   // medida del video, para que el juego arme la carta con su forma antes de que cargue
   const tam = spawnSync(FF, ["-i", path.join(DESTINO, sal)], { encoding: "utf8" }).stderr;
