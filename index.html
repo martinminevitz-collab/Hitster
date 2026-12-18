@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261218d">
+<link rel="stylesheet" href="menu.css?v=20261218e">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -329,8 +329,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261218d"></script>
-<script src="menu.js?v=20261218d"></script>
+<script src="ranking.js?v=20261218e"></script>
+<script src="menu.js?v=20261218e"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -361,7 +361,7 @@ function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están
 function buildDeck(id){
   const en=esMix(id)?new Set(mixIds(id)):null;
   if(esHechos(id))return LIBS.hechos.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera)
-    .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,dato:t.dato,sk:"h:"+t.id,mz:t.mazo}));
+    .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,dato:t.dato,voz:t.voz||null,sk:"h:"+t.id,mz:t.mazo}));
   if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&!t.pendiente&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
     .map((t,i)=>({id:i,key:t.id,fr:true,t:t.frase,a:t.quien,y:t.anio,yt:t.youtube,desde:t.desde||0,corta:t.corta,hasta:t.hasta,sk:"f:"+t.id,mz:t.mazo,ctx:t.contexto,tr:t.traduccion,q2:t.pregunta||"quién lo dijo"}));
   const deck=LIBS.musica.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&!t.fuera&&(t.spotify||t.youtube));
@@ -390,7 +390,7 @@ async function loadSongs(){
   const [m,f,h]=await Promise.all([leer("songs.json"),leer("frases.json"),leer("hechos.json")]);
   LIBS.musica=m||{mazos:[],temas:[]};
   LIBS.frases=f?{mazos:f.mazos||[],temas:f.frases||[]}:{mazos:[],temas:[]};
-  LIBS.hechos=h?{mazos:h.mazos||[],temas:h.hechos||[]}:{mazos:[],temas:[]};
+  LIBS.hechos=h?{mazos:h.mazos||[],temas:h.hechos||[],vozPrueba:h.vozPrueba||null}:{mazos:[],temas:[]};
   let j="musica";try{const g=localStorage.getItem(JUEGO_KEY);if(g==="frases"||g==="hechos")j=g}catch(e){}
   setJuego(j);
 }
@@ -508,7 +508,7 @@ function playCurrent(){
   if(!state||state.phase!=="turn"||state.card===null)return;
   const seq=++playSeq,id=state.card;
   const s=song(id),yt=s.yt&&!s.spotify; // sin Spotify: suena por YouTube en la tablet
-  if(s.he){YouTube.pause();ui.audio={st:"hecho"};updateAudio();setTimeout(()=>{if(seq===playSeq)leer(s.tit)},500);return} // hechos: no suena música; la voz lee la carta
+  if(s.he){YouTube.pause();ui.audio={st:"hecho"};updateAudio();setTimeout(()=>{if(seq===playSeq)leerHecho(s)},500);return} // hechos: no suena música; la voz lee la carta
   if(s.fr){ // frase: suena hasta justo antes del final y se corta sola
     ui.audio={st:"loading"};updateAudio();
     YouTube.clip(s.yt,s.desde,s.corta,()=>{if(seq===playSeq){ui.audio={st:"cortada"};updateAudio()}})
@@ -556,7 +556,16 @@ function leer(txt,forzar){
     if(forzar||!avisoSinVoz){avisoSinVoz=true;toast("Este dispositivo no tiene una voz en castellano")}return}
   try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.voice=v;u.lang=v.lang;u.rate=.95;speechSynthesis.speak(u)}catch(e){}
 }
-const callar=()=>{try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}};
+/* las cartas de ¿Cuándo pasó? vienen grabadas con una voz argentina (tools/hechos.mjs); si alguna no tiene audio, lee la voz del navegador */
+let vozAudio=null;
+function sonarVoz(url,txt,forzar){
+  if(!vozOn()&&!forzar)return;
+  if(!url){leer(txt,forzar);return}
+  callar();const a=new Audio(url);vozAudio=a;a.play().catch(()=>{if(vozAudio===a)leer(txt,forzar)});
+}
+const leerHecho=(s,forzar)=>sonarVoz(s.voz,s.tit,forzar);
+const vozGrabada=()=>!!LIBS.hechos.vozPrueba;
+const callar=()=>{try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}if(vozAudio){try{vozAudio.pause()}catch(e){}vozAudio=null}};
 function stopMusic(){callar();playSeq++;ui.audio={st:"stopped"};YouTube.pause();if(state&&state.device)Spotify.pause(state.device.id)}
 /* línea de reproducción: el tiempo se calcula acá (no se le pregunta a Spotify cada segundo) */
 const nowPos=a=>{const p=a.pos+(Date.now()-a.t0);return a.dur?Math.min(a.dur,p):p};
@@ -622,7 +631,7 @@ function place(slot){
 }
 function reveal(){
   const a=cur(),y=song(state.card).y,tl=a.timeline.slice();
-  if(song(state.card).he){const s=song(state.card),seq=playSeq,t0=Date.now();const dec=()=>{if(seq!==playSeq)return;if(document.querySelector(".cartel video")&&Date.now()-t0<6000){setTimeout(dec,300);return}leer(`Pasó en ${y}. ${s.dato||""}`)};setTimeout(dec,600)} // si hay animación, espera que termine
+  if(song(state.card).he)callar(); // al darla vuelta la voz no dice nada
   state.snap=tl;
   st(a).turnos=(st(a).turnos||0)+1;state.challenges.forEach(c=>{const x=st(P(c.pid));x.hitsters=(x.hitsters||0)+1});
   let r;
@@ -958,7 +967,7 @@ function viewSetup(){
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
-      ${HE()&&window.speechSynthesis?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" title="${esc(vozEs()?vozEs().name:"Sin voz en castellano")}">🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
+      ${HE()&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1250,8 +1259,8 @@ document.addEventListener("click",e=>{
     case "closemodal":ui.modal=null;render();break;
     case "cancelpend":state.pending=null;render();break;
     case "reveal":reveal();break;
-    case "probarvoz":leer("Hola. Así suena la voz que lee las cartas.",true);break;
-    case "leer":if(state&&state.card!=null)leer(song(state.card).tit,true);break;
+    case "probarvoz":sonarVoz(LIBS.hechos.vozPrueba,"Hola. Así suena la voz que lee las cartas.",true);break;
+    case "leer":if(state&&state.card!=null)leerHecho(song(state.card),true);break;
     case "voz":try{localStorage.setItem(VOZ_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}if(b.dataset.v!=="1")callar();render();break;
     case "guess":state.guess=b.dataset.v==="1";render();break;
     case "guessm":state.guessMovie=b.dataset.v==="1";render();break;

@@ -33,7 +33,8 @@
    "anio": 1983,
    "titular": "Raúl Alfonsín asume como presidente y termina la dictadura",
    "dato": "Asumió el 10 de diciembre, que hoy es el Día de la Democracia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-001.mp3?h=0abe4129"
   },
   {
    "id": "hechos-argentina-002",
@@ -42,7 +43,8 @@
    "anio": 2001,
    "titular": "El gobierno limita cuánta plata se puede sacar del banco: nace el «corralito»",
    "dato": "Lo anunció Domingo Cavallo a principios de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-002.mp3?h=97e79687"
   },
   {
    "id": "hechos-argentina-003",
@@ -51,7 +53,8 @@
    "anio": 2001,
    "titular": "Renuncia Fernando de la Rúa y se va de la Casa Rosada en helicóptero",
    "dato": "En los días siguientes pasaron cuatro presidentes más.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-003.mp3?h=892e7388"
   },
   {
    "id": "hechos-argentina-004",
@@ -60,7 +63,8 @@
    "anio": 1982,
    "titular": "Tropas argentinas desembarcan en las islas Malvinas",
    "dato": "Fue el 2 de abril; la guerra terminó el 14 de junio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-004.mp3?h=1d05f875"
   },
   {
    "id": "hechos-argentina-005",
@@ -69,7 +73,8 @@
    "anio": 1976,
    "titular": "Un golpe militar derroca a Isabel Perón",
    "dato": "El 24 de marzo, hoy Día de la Memoria.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-005.mp3?h=5e813463"
   },
   {
    "id": "hechos-argentina-006",
@@ -78,7 +83,8 @@
    "anio": 1985,
    "titular": "Los comandantes de la dictadura son juzgados y condenados en un juicio civil",
    "dato": "El fiscal Julio Strassera cerró su alegato con «Nunca más».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-006.mp3?h=a84f1b24"
   },
   {
    "id": "hechos-argentina-007",
@@ -87,7 +93,8 @@
    "anio": 1989,
    "titular": "Los precios suben casi 200 % en un solo mes y Alfonsín entrega el poder antes de tiempo",
    "dato": "Carlos Menem asumió en julio, cinco meses antes de lo previsto.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-007.mp3?h=daa9e97c"
   },
   {
    "id": "hechos-argentina-008",
@@ -96,7 +103,8 @@
    "anio": 1991,
    "titular": "Se aprueba por ley que un peso vale lo mismo que un dólar",
    "dato": "La Ley de Convertibilidad, de Domingo Cavallo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-008.mp3?h=35c9896a"
   },
   {
    "id": "hechos-argentina-009",
@@ -105,7 +113,8 @@
    "anio": 1994,
    "titular": "Una bomba destruye la sede de la AMIA en el barrio de Once",
    "dato": "Murieron 85 personas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-009.mp3?h=65de5131"
   },
   {
    "id": "hechos-argentina-010",
@@ -114,7 +123,8 @@
    "anio": 1992,
    "titular": "Una bomba destruye la Embajada de Israel en Buenos Aires",
    "dato": "Fue el 17 de marzo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-010.mp3?h=ab591988"
   },
   {
    "id": "hechos-argentina-011",
@@ -123,7 +133,8 @@
    "anio": 1994,
    "titular": "Se reforma la Constitución y se permite la reelección presidencial",
    "dato": "Salió del Pacto de Olivos entre Menem y Alfonsín.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-011.mp3?h=a011a37e"
   },
   {
    "id": "hechos-argentina-012",
@@ -132,7 +143,8 @@
    "anio": 2010,
    "titular": "Argentina es el primer país de América Latina en aprobar el matrimonio igualitario",
    "dato": "Se aprobó el 15 de julio, de madrugada.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-012.mp3?h=73f6f3c2"
   },
   {
    "id": "hechos-argentina-013",
@@ -141,7 +153,8 @@
    "anio": 2012,
    "titular": "Se aprueba la Ley de Identidad de Género, una de las más avanzadas del mundo",
    "dato": "Permite cambiar el nombre y el género en el DNI sin trámites judiciales.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-013.mp3?h=d401b5be"
   },
   {
    "id": "hechos-argentina-014",
@@ -150,7 +163,8 @@
    "anio": 2020,
    "titular": "El Congreso aprueba la interrupción voluntaria del embarazo",
    "dato": "Se votó en el Senado el 30 de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-014.mp3?h=29bb785c"
   },
   {
    "id": "hechos-argentina-015",
@@ -159,7 +173,8 @@
    "anio": 2015,
    "titular": "Miles de personas marchan al Congreso en la primera «Ni una menos»",
    "dato": "Fue el 3 de junio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-015.mp3?h=01b48411"
   },
   {
    "id": "hechos-argentina-016",
@@ -168,7 +183,8 @@
    "anio": 2004,
    "titular": "Un incendio en un recital de Callejeros en Once se convierte en tragedia",
    "dato": "Murieron 194 personas, el 30 de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-016.mp3?h=27feca47"
   },
   {
    "id": "hechos-argentina-017",
@@ -177,7 +193,8 @@
    "anio": 2012,
    "titular": "Un tren del Sarmiento no frena y choca contra el andén en la estación Once",
    "dato": "Murieron 51 personas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-017.mp3?h=c6595ed9"
   },
   {
    "id": "hechos-argentina-018",
@@ -186,7 +203,8 @@
    "anio": 2013,
    "titular": "Jorge Bergoglio es elegido Papa y elige llamarse Francisco",
    "dato": "El primer Papa latinoamericano.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-018.mp3?h=015a088f"
   },
   {
    "id": "hechos-argentina-019",
@@ -195,7 +213,8 @@
    "anio": 2025,
    "titular": "Muere el Papa Francisco en el Vaticano",
    "dato": "Murió el lunes de Pascua, a los 88 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-019.mp3?h=1022add4"
   },
   {
    "id": "hechos-argentina-020",
@@ -204,7 +223,8 @@
    "anio": 2010,
    "titular": "Muere Néstor Kirchner el día del censo nacional",
    "dato": "Fue el 27 de octubre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-020.mp3?h=b022b2d3"
   },
   {
    "id": "hechos-argentina-021",
@@ -213,7 +233,8 @@
    "anio": 2008,
    "titular": "El vicepresidente Cobos desempata en el Senado contra su propio gobierno: «mi voto no es positivo»",
    "dato": "Era la Resolución 125, en pleno conflicto con el campo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-021.mp3?h=5650c50a"
   },
   {
    "id": "hechos-argentina-022",
@@ -222,7 +243,8 @@
    "anio": 2023,
    "titular": "Javier Milei gana el balotaje y es elegido presidente",
    "dato": "Le ganó a Sergio Massa con el 55 % de los votos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-022.mp3?h=ff48d98a"
   },
   {
    "id": "hechos-argentina-023",
@@ -231,7 +253,8 @@
    "anio": 2015,
    "titular": "Mauricio Macri gana el primer balotaje presidencial de la historia argentina",
    "dato": "Le ganó a Daniel Scioli.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-023.mp3?h=4dd8f49f"
   },
   {
    "id": "hechos-argentina-024",
@@ -240,7 +263,8 @@
    "anio": 2020,
    "titular": "Empieza el aislamiento obligatorio por el coronavirus",
    "dato": "Arrancó el 20 de marzo y se estiró durante meses.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-024.mp3?h=0757661b"
   },
   {
    "id": "hechos-argentina-025",
@@ -249,7 +273,8 @@
    "anio": 2015,
    "titular": "Aparece muerto el fiscal Alberto Nisman, que investigaba el atentado a la AMIA",
    "dato": "Fue cuatro días después de denunciar a la presidenta.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-025.mp3?h=300ac11f"
   },
   {
    "id": "hechos-argentina-026",
@@ -258,7 +283,8 @@
    "anio": 2022,
    "titular": "Un hombre le apunta con un arma a Cristina Kirchner en la puerta de su casa y la bala no sale",
    "dato": "Fue en Recoleta, el 1.º de septiembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-026.mp3?h=ac710c4e"
   },
   {
    "id": "hechos-argentina-027",
@@ -267,7 +293,8 @@
    "anio": 2012,
    "titular": "El Estado expropia la mayoría de las acciones de YPF a Repsol",
    "dato": "Se quedó con el 51 % de la empresa.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-027.mp3?h=a40a16e3"
   },
   {
    "id": "hechos-argentina-028",
@@ -276,7 +303,8 @@
    "anio": 2017,
    "titular": "Desaparece Santiago Maldonado durante una protesta mapuche en Chubut",
    "dato": "Su cuerpo apareció 78 días después en el río Chubut.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-028.mp3?h=3dc2c38e"
   },
   {
    "id": "hechos-argentina-029",
@@ -285,7 +313,8 @@
    "anio": 1997,
    "titular": "Asesinan al reportero gráfico José Luis Cabezas en Pinamar",
    "dato": "Nació la consigna «No se olviden de Cabezas».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-029.mp3?h=96321189"
   },
   {
    "id": "hechos-argentina-030",
@@ -294,7 +323,8 @@
    "anio": 1990,
    "titular": "El crimen de María Soledad Morales en Catamarca desata marchas del silencio",
    "dato": "Las marchas terminaron con la intervención de la provincia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-030.mp3?h=738c13b0"
   },
   {
    "id": "hechos-argentina-031",
@@ -303,7 +333,8 @@
    "anio": 2010,
    "titular": "Millones de personas festejan en la 9 de Julio los 200 años de la Revolución de Mayo",
    "dato": "Los festejos duraron cuatro días; el desfile de Fuerza Bruta fue lo más visto.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-031.mp3?h=96feb826"
   },
   {
    "id": "hechos-argentina-032",
@@ -312,7 +343,8 @@
    "anio": 2009,
    "titular": "Se aprueba la Ley de Servicios de Comunicación Audiovisual",
    "dato": "Reemplazó a la ley de radiodifusión de la dictadura.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-032.mp3?h=90ce0835"
   },
   {
    "id": "hechos-argentina-033",
@@ -321,7 +353,8 @@
    "anio": 2009,
    "titular": "Se crea la Asignación Universal por Hijo",
    "dato": "Llega a millones de chicos de familias sin trabajo formal.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-033.mp3?h=4370611c"
   },
   {
    "id": "hechos-argentina-034",
@@ -330,7 +363,8 @@
    "anio": 1936,
    "titular": "Se inaugura el Obelisco de Buenos Aires",
    "dato": "Se construyó en apenas 31 días.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-034.mp3?h=983bdfb1"
   },
   {
    "id": "hechos-argentina-035",
@@ -339,7 +373,8 @@
    "anio": 1947,
    "titular": "Se aprueba la ley que les da a las mujeres el derecho a votar",
    "dato": "La impulsó Eva Perón; votaron por primera vez en 1951.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-035.mp3?h=a31ada39"
   },
   {
    "id": "hechos-argentina-036",
@@ -348,7 +383,8 @@
    "anio": 1974,
    "titular": "Muere Juan Domingo Perón siendo presidente",
    "dato": "Lo reemplazó su esposa y vicepresidenta, Isabel.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-036.mp3?h=f81ea2a1"
   },
   {
    "id": "hechos-argentina-037",
@@ -357,7 +393,8 @@
    "anio": 1973,
    "titular": "Perón vuelve definitivamente al país y hay tiroteos en Ezeiza",
    "dato": "Su avión terminó aterrizando en Morón.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-037.mp3?h=771f6c87"
   },
   {
    "id": "hechos-argentina-038",
@@ -366,7 +403,8 @@
    "anio": 1955,
    "titular": "Aviones de la Marina bombardean la Plaza de Mayo",
    "dato": "Tres meses después, un golpe derrocó a Perón.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-038.mp3?h=760e21f0"
   },
   {
    "id": "hechos-argentina-039",
@@ -375,7 +413,8 @@
    "anio": 1969,
    "titular": "Obreros y estudiantes toman las calles de Córdoba contra el gobierno de Onganía",
    "dato": "Fue a fines de mayo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-039.mp3?h=ee181cb7"
   },
   {
    "id": "hechos-argentina-040",
@@ -384,7 +423,8 @@
    "anio": 1952,
    "titular": "Muere Eva Perón y el país entero hace duelo",
    "dato": "La radio anunciaba «la hora en que Eva Perón pasó a la inmortalidad».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-040.mp3?h=a9d2e48d"
   },
   {
    "id": "hechos-argentina-041",
@@ -393,7 +433,8 @@
    "anio": 2009,
    "titular": "Muere Raúl Alfonsín y miles de personas lo despiden en el Congreso",
    "dato": "Murió el 31 de marzo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-041.mp3?h=aa3d2c43"
   },
   {
    "id": "hechos-argentina-042",
@@ -402,7 +443,8 @@
    "anio": 1810,
    "titular": "Se forma la Primera Junta de gobierno en el Cabildo de Buenos Aires",
    "dato": "La presidía Cornelio Saavedra.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-042.mp3?h=a93ea567"
   },
   {
    "id": "hechos-argentina-043",
@@ -411,7 +453,8 @@
    "anio": 1816,
    "titular": "El Congreso de Tucumán declara la independencia",
    "dato": "Fue el 9 de julio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-043.mp3?h=4882643f"
   },
   {
    "id": "hechos-argentina-044",
@@ -420,7 +463,8 @@
    "anio": 1853,
    "titular": "Se sanciona la Constitución Nacional",
    "dato": "Se firmó en Santa Fe.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-044.mp3?h=7286c6bf"
   },
   {
    "id": "hechos-argentina-045",
@@ -429,7 +473,8 @@
    "anio": 1884,
    "titular": "Se aprueba la ley 1420: educación primaria gratuita, obligatoria y laica",
    "dato": "Durante el gobierno de Roca.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-045.mp3?h=4460803d"
   },
   {
    "id": "hechos-argentina-046",
@@ -438,7 +483,8 @@
    "anio": 1912,
    "titular": "Se aprueba la ley del voto secreto y obligatorio para los varones",
    "dato": "Lleva el nombre del presidente que la impulsó.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-046.mp3?h=19cfd9c0"
   },
   {
    "id": "hechos-argentina-047",
@@ -447,7 +493,8 @@
    "anio": 1916,
    "titular": "Hipólito Yrigoyen es el primer presidente elegido con voto secreto",
    "dato": "Era el líder de la Unión Cívica Radical.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-047.mp3?h=d9209c9a"
   },
   {
    "id": "hechos-argentina-048",
@@ -456,7 +503,8 @@
    "anio": 1930,
    "titular": "Un golpe militar derroca a Hipólito Yrigoyen",
    "dato": "Lo encabezó el general Uriburu.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-048.mp3?h=1c789f9c"
   },
   {
    "id": "hechos-argentina-049",
@@ -465,7 +513,8 @@
    "anio": 1945,
    "titular": "Una multitud llena la Plaza de Mayo para pedir la libertad de Perón",
    "dato": "Hoy es el Día de la Lealtad para el peronismo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-049.mp3?h=ab2c7cc0"
   },
   {
    "id": "hechos-argentina-050",
@@ -474,7 +523,8 @@
    "anio": 1951,
    "titular": "Se hace la primera transmisión de televisión en Argentina",
    "dato": "Fue un acto en Plaza de Mayo, por Canal 7.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-050.mp3?h=2a388233"
   },
   {
    "id": "hechos-argentina-051",
@@ -483,7 +533,8 @@
    "anio": 1966,
    "titular": "La policía desaloja a palazos facultades de la UBA",
    "dato": "Muchos científicos se fueron del país después.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-051.mp3?h=8d60830d"
   },
   {
    "id": "hechos-argentina-052",
@@ -492,7 +543,8 @@
    "anio": 1977,
    "titular": "Un grupo de madres empieza a reunirse en Plaza de Mayo para preguntar por sus hijos desaparecidos",
    "dato": "Como no las dejaban quedarse quietas, empezaron a caminar en ronda.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-052.mp3?h=277cf6fc"
   },
   {
    "id": "hechos-argentina-053",
@@ -501,7 +553,8 @@
    "anio": 1987,
    "titular": "Se aprueba la ley de divorcio vincular",
    "dato": "Hasta ahí, separarse no permitía volver a casarse.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-053.mp3?h=451dfa26"
   },
   {
    "id": "hechos-argentina-054",
@@ -510,7 +563,8 @@
    "anio": 1987,
    "titular": "En Semana Santa se levantan militares carapintadas y Alfonsín dice «la casa está en orden»",
    "dato": "Lo dijo desde el balcón de la Casa Rosada.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-054.mp3?h=91e43415"
   },
   {
    "id": "hechos-argentina-055",
@@ -519,7 +573,8 @@
    "anio": 1990,
    "titular": "Menem indulta a los comandantes condenados en el Juicio a las Juntas",
    "dato": "Los indultos se anularon años después.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-055.mp3?h=0cfc5523"
   },
   {
    "id": "hechos-argentina-056",
@@ -528,7 +583,8 @@
    "anio": 1990,
    "titular": "Se privatiza Aerolíneas Argentinas",
    "dato": "Se la quedó Iberia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-056.mp3?h=09f16b6d"
   },
   {
    "id": "hechos-argentina-057",
@@ -537,7 +593,8 @@
    "anio": 2002,
    "titular": "La policía mata a Maximiliano Kosteki y Darío Santillán en el Puente Pueyrredón",
    "dato": "Fue en una protesta piquetera en Avellaneda.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-057.mp3?h=f2f5dbfe"
   },
   {
    "id": "hechos-argentina-058",
@@ -546,7 +603,8 @@
    "anio": 2003,
    "titular": "Néstor Kirchner llega a presidente porque Menem se baja del balotaje",
    "dato": "Había sacado el 22 % de los votos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-058.mp3?h=f3713265"
   },
   {
    "id": "hechos-argentina-059",
@@ -555,7 +613,8 @@
    "anio": 2004,
    "titular": "Kirchner ordena bajar el cuadro de Videla del Colegio Militar",
    "dato": "Fue el 24 de marzo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-059.mp3?h=3d6ecac6"
   },
   {
    "id": "hechos-argentina-060",
@@ -564,7 +623,8 @@
    "anio": 2007,
    "titular": "Cristina Fernández es la primera mujer elegida presidenta en Argentina",
    "dato": "Sucedió a su esposo, Néstor Kirchner.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-060.mp3?h=87a4a9c7"
   },
   {
    "id": "hechos-argentina-061",
@@ -573,7 +633,8 @@
    "anio": 2011,
    "titular": "Empieza el «cepo»: hace falta permiso para comprar dólares",
    "dato": "Al poco tiempo apareció el «dólar blue».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-061.mp3?h=893c7ba1"
   },
   {
    "id": "hechos-argentina-062",
@@ -582,7 +643,8 @@
    "anio": 2013,
    "titular": "Una lluvia récord inunda la ciudad de La Plata",
    "dato": "Cayeron casi 400 milímetros en pocas horas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-062.mp3?h=16995dfd"
   },
   {
    "id": "hechos-argentina-063",
@@ -591,7 +653,8 @@
    "anio": 2017,
    "titular": "Desaparece el submarino ARA San Juan con 44 tripulantes",
    "dato": "Lo encontraron un año después, en el fondo del mar.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-063.mp3?h=4b3a1137"
   },
   {
    "id": "hechos-argentina-064",
@@ -600,7 +663,8 @@
    "anio": 2020,
    "titular": "Un grupo de rugbiers mata a golpes a Fernando Báez Sosa en Villa Gesell",
    "dato": "Fue a la salida de un boliche.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-064.mp3?h=413d142b"
   },
   {
    "id": "hechos-argentina-065",
@@ -609,7 +673,8 @@
    "anio": 2021,
    "titular": "Se descubre un «vacunatorio VIP» para funcionarios y amigos del gobierno",
    "dato": "Renunció el ministro de Salud, Ginés González García.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-argentina-065.mp3?h=861354d7"
   },
   {
    "id": "hechos-deportes-001",
@@ -618,7 +683,8 @@
    "anio": 1986,
    "titular": "Maradona le hace dos goles a Inglaterra: uno con la mano y el «gol del siglo»",
    "dato": "Fue en los cuartos de final del Mundial de México.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-001.mp3?h=ed1caf92"
   },
   {
    "id": "hechos-deportes-002",
@@ -627,7 +693,8 @@
    "anio": 2022,
    "titular": "Argentina le gana la final del Mundial a Francia por penales",
    "dato": "Messi levantó la copa que le faltaba.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-002.mp3?h=809ccfca"
   },
   {
    "id": "hechos-deportes-003",
@@ -636,7 +703,8 @@
    "anio": 1978,
    "titular": "Argentina gana su primer Mundial, jugando de local",
    "dato": "Kempes fue el goleador del torneo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-003.mp3?h=e03e2a5b"
   },
   {
    "id": "hechos-deportes-004",
@@ -645,7 +713,8 @@
    "anio": 2021,
    "titular": "Argentina le gana a Brasil en el Maracaná y es campeona de América",
    "dato": "Gol de Di María; se cortó una sequía de 28 años sin títulos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-004.mp3?h=2658722a"
   },
   {
    "id": "hechos-deportes-005",
@@ -654,7 +723,8 @@
    "anio": 1994,
    "titular": "Maradona da positivo en el control antidoping del Mundial de Estados Unidos",
    "dato": "Fue después del partido contra Nigeria.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-005.mp3?h=394533b1"
   },
   {
    "id": "hechos-deportes-006",
@@ -663,7 +733,8 @@
    "anio": 2005,
    "titular": "Messi debuta en la Selección mayor y lo echan a los pocos segundos",
    "dato": "Fue contra Hungría; entró en el segundo tiempo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-006.mp3?h=4dbadc71"
   },
   {
    "id": "hechos-deportes-007",
@@ -672,7 +743,8 @@
    "anio": 2016,
    "titular": "Messi anuncia que deja la Selección después de perder otra final por penales",
    "dato": "Fue en la Copa América Centenario; volvió dos meses después.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-007.mp3?h=b4ffa8b9"
   },
   {
    "id": "hechos-deportes-008",
@@ -681,7 +753,8 @@
    "anio": 2021,
    "titular": "Messi llora en la conferencia en la que se despide del Barcelona",
    "dato": "Se fue al PSG.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-008.mp3?h=0239cf5f"
   },
   {
    "id": "hechos-deportes-009",
@@ -690,7 +763,8 @@
    "anio": 2023,
    "titular": "Messi se va a jugar al Inter Miami",
    "dato": "Ganó la Leagues Cup en su primer mes.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-009.mp3?h=16b8937e"
   },
   {
    "id": "hechos-deportes-010",
@@ -699,7 +773,8 @@
    "anio": 2018,
    "titular": "River le gana a Boca la final de la Libertadores… en Madrid",
    "dato": "La revancha se mudó después del ataque al micro de Boca.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-010.mp3?h=73454e51"
   },
   {
    "id": "hechos-deportes-011",
@@ -708,7 +783,8 @@
    "anio": 2011,
    "titular": "River pierde la promoción contra Belgrano y se va al descenso",
    "dato": "Volvió a Primera al año siguiente.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-011.mp3?h=0a641d75"
   },
   {
    "id": "hechos-deportes-012",
@@ -717,7 +793,8 @@
    "anio": 2000,
    "titular": "Boca le gana la Intercontinental al Real Madrid con dos goles de Palermo",
    "dato": "En Tokio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-012.mp3?h=f1804d6a"
   },
   {
    "id": "hechos-deportes-013",
@@ -726,7 +803,8 @@
    "anio": 2004,
    "titular": "La Generación Dorada gana el oro olímpico en básquet",
    "dato": "En Atenas; en la semifinal le ganaron a Estados Unidos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-013.mp3?h=a4ff2729"
   },
   {
    "id": "hechos-deportes-014",
@@ -735,7 +813,8 @@
    "anio": 2003,
    "titular": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs",
    "dato": "Después ganó tres más.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-014.mp3?h=510d80c7"
   },
   {
    "id": "hechos-deportes-015",
@@ -744,7 +823,8 @@
    "anio": 2009,
    "titular": "Juan Martín del Potro le gana la final del US Open a Federer",
    "dato": "Tenía 20 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-015.mp3?h=2c711515"
   },
   {
    "id": "hechos-deportes-016",
@@ -753,7 +833,8 @@
    "anio": 1990,
    "titular": "Gabriela Sabatini gana el US Open",
    "dato": "Le ganó la final a Steffi Graf.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-016.mp3?h=1c288598"
   },
   {
    "id": "hechos-deportes-017",
@@ -762,7 +843,8 @@
    "anio": 2016,
    "titular": "Argentina gana su primera Copa Davis",
    "dato": "La final fue en Croacia; Del Potro remontó un partido de dos sets abajo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-017.mp3?h=a56047dd"
   },
   {
    "id": "hechos-deportes-018",
@@ -771,7 +853,8 @@
    "anio": 2007,
    "titular": "Los Pumas terminan terceros en el Mundial de rugby",
    "dato": "Le ganaron dos veces al local, Francia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-018.mp3?h=a4437c36"
   },
   {
    "id": "hechos-deportes-019",
@@ -780,7 +863,8 @@
    "anio": 2002,
    "titular": "Las Leonas ganan su primer Mundial de hockey",
    "dato": "En Perth, Australia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-019.mp3?h=947875e5"
   },
   {
    "id": "hechos-deportes-020",
@@ -789,7 +873,8 @@
    "anio": 2009,
    "titular": "Usain Bolt corre los 100 metros en 9,58 segundos",
    "dato": "Sigue siendo el récord mundial.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-020.mp3?h=59cca085"
   },
   {
    "id": "hechos-deportes-021",
@@ -798,7 +883,8 @@
    "anio": 2008,
    "titular": "Michael Phelps gana ocho medallas de oro en unos mismos Juegos Olímpicos",
    "dato": "En Beijing.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-021.mp3?h=4ebad4f4"
   },
   {
    "id": "hechos-deportes-022",
@@ -807,7 +893,8 @@
    "anio": 2016,
    "titular": "Paula Pareto gana el oro olímpico en judo",
    "dato": "En Río de Janeiro.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-022.mp3?h=c8bd095b"
   },
   {
    "id": "hechos-deportes-023",
@@ -816,7 +903,8 @@
    "anio": 1994,
    "titular": "Ayrton Senna muere en una carrera de Fórmula 1 en Imola",
    "dato": "Fue en el Gran Premio de San Marino.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-023.mp3?h=8ccc4ed3"
   },
   {
    "id": "hechos-deportes-024",
@@ -825,7 +913,8 @@
    "anio": 1957,
    "titular": "Fangio gana su quinto campeonato de Fórmula 1",
    "dato": "Su récord de cinco títulos duró casi medio siglo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-024.mp3?h=fd356822"
   },
   {
    "id": "hechos-deportes-025",
@@ -834,7 +923,8 @@
    "anio": 1997,
    "titular": "Mike Tyson le muerde la oreja a Evander Holyfield en plena pelea",
    "dato": "Lo descalificaron.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-025.mp3?h=43e412dc"
   },
   {
    "id": "hechos-deportes-026",
@@ -843,7 +933,8 @@
    "anio": 1998,
    "titular": "Michael Jordan gana su sexto anillo con los Chicago Bulls",
    "dato": "Con un tiro sobre la hora, en Utah.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-026.mp3?h=b389924e"
   },
   {
    "id": "hechos-deportes-027",
@@ -852,7 +943,8 @@
    "anio": 2020,
    "titular": "Kobe Bryant muere en un accidente de helicóptero",
    "dato": "Viajaba con su hija Gianna.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-027.mp3?h=26c58b8a"
   },
   {
    "id": "hechos-deportes-028",
@@ -861,7 +953,8 @@
    "anio": 2020,
    "titular": "Muere Diego Maradona y miles de personas lo despiden en la Casa Rosada",
    "dato": "Murió el 25 de noviembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-028.mp3?h=9d160588"
   },
   {
    "id": "hechos-deportes-029",
@@ -870,7 +963,8 @@
    "anio": 2009,
    "titular": "Messi gana su primer Balón de Oro",
    "dato": "Ese año ganó todo con el Barcelona de Guardiola.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-029.mp3?h=6d87ba21"
   },
   {
    "id": "hechos-deportes-030",
@@ -879,7 +973,8 @@
    "anio": 2014,
    "titular": "Alemania le gana 7 a 1 a Brasil en su propio Mundial",
    "dato": "Fue en la semifinal, en Belo Horizonte.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-030.mp3?h=07f349bb"
   },
   {
    "id": "hechos-deportes-031",
@@ -888,7 +983,8 @@
    "anio": 2014,
    "titular": "Argentina pierde la final del Mundial contra Alemania en el Maracaná",
    "dato": "Gol de Götze en el alargue.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-031.mp3?h=6bcaad5f"
   },
   {
    "id": "hechos-deportes-032",
@@ -897,7 +993,8 @@
    "anio": 2006,
    "titular": "Zidane le da un cabezazo a Materazzi en la final del Mundial y lo echan",
    "dato": "Italia ganó por penales.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-032.mp3?h=70243305"
   },
   {
    "id": "hechos-deportes-033",
@@ -906,7 +1003,8 @@
    "anio": 2001,
    "titular": "Racing sale campeón después de 35 años",
    "dato": "Lo dirigía Reinaldo «Mostaza» Merlo: «paso a paso».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-033.mp3?h=2da95973"
   },
   {
    "id": "hechos-deportes-034",
@@ -915,7 +1013,8 @@
    "anio": 2009,
    "titular": "Estudiantes, con la Brujita Verón, gana la Libertadores",
    "dato": "Le ganó la final a Cruzeiro en Brasil.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-034.mp3?h=0c58b460"
   },
   {
    "id": "hechos-deportes-035",
@@ -924,7 +1023,8 @@
    "anio": 2014,
    "titular": "San Lorenzo gana su primera Copa Libertadores",
    "dato": "Le ganó la final a Nacional de Paraguay.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-035.mp3?h=53b5abf7"
   },
   {
    "id": "hechos-deportes-036",
@@ -933,7 +1033,8 @@
    "anio": 2016,
    "titular": "El Leicester, candidato a descender, sale campeón de la Premier League",
    "dato": "Las apuestas lo pagaban 5000 a 1.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-036.mp3?h=6a219cb8"
   },
   {
    "id": "hechos-deportes-037",
@@ -942,7 +1043,8 @@
    "anio": 2022,
    "titular": "Roger Federer juega su último partido, llorando al lado de Nadal",
    "dato": "Fue en la Laver Cup, en Londres.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-037.mp3?h=7fe09026"
   },
   {
    "id": "hechos-deportes-038",
@@ -951,7 +1053,8 @@
    "anio": 1995,
    "titular": "Maradona vuelve a jugar en Boca",
    "dato": "Se retiró ahí dos años después.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-038.mp3?h=c3aeb3a8"
   },
   {
    "id": "hechos-deportes-039",
@@ -960,7 +1063,8 @@
    "anio": 2001,
    "titular": "Riquelme le hace un gol a River y lo festeja como el Topo Gigio, mirando al palco",
    "dato": "En la Libertadores, en la Bombonera.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-039.mp3?h=c1660c50"
   },
   {
    "id": "hechos-deportes-040",
@@ -969,7 +1073,8 @@
    "anio": 1999,
    "titular": "Martín Palermo erra tres penales en un mismo partido",
    "dato": "Contra Colombia, en la Copa América de Paraguay.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-040.mp3?h=ad89bbec"
   },
   {
    "id": "hechos-deportes-041",
@@ -978,7 +1083,8 @@
    "anio": 1930,
    "titular": "Se juega el primer Mundial de fútbol",
    "dato": "En Uruguay; el local le ganó la final a Argentina.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-041.mp3?h=d68acfd4"
   },
   {
    "id": "hechos-deportes-042",
@@ -987,7 +1093,8 @@
    "anio": 2008,
    "titular": "Messi, Riquelme y Agüero ganan el oro olímpico en fútbol",
    "dato": "En Beijing; le ganaron la final a Nigeria.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-042.mp3?h=de7fca5e"
   },
   {
    "id": "hechos-deportes-043",
@@ -996,7 +1103,8 @@
    "anio": 2024,
    "titular": "Argentina le gana a Colombia la final y es bicampeona de América",
    "dato": "Gol de Lautaro en el alargue, en Miami.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-043.mp3?h=8101cf7d"
   },
   {
    "id": "hechos-deportes-044",
@@ -1005,7 +1113,8 @@
    "anio": 1950,
    "titular": "Uruguay le gana a Brasil la final del Mundial en el Maracaná",
    "dato": "Ese día había 200.000 personas en la cancha.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-044.mp3?h=a84df304"
   },
   {
    "id": "hechos-deportes-045",
@@ -1014,7 +1123,8 @@
    "anio": 1958,
    "titular": "Pelé gana su primer Mundial con 17 años",
    "dato": "En Suecia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-045.mp3?h=d35f0ba1"
   },
   {
    "id": "hechos-deportes-046",
@@ -1023,7 +1133,8 @@
    "anio": 1966,
    "titular": "Inglaterra gana su único Mundial, de local",
    "dato": "En Wembley.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-046.mp3?h=bb3c737c"
   },
   {
    "id": "hechos-deportes-047",
@@ -1032,7 +1143,8 @@
    "anio": 1998,
    "titular": "Francia gana su primer Mundial, de local, con dos goles de Zidane en la final",
    "dato": "Le ganó 3 a 0 a Brasil.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-047.mp3?h=64a92421"
   },
   {
    "id": "hechos-deportes-048",
@@ -1041,7 +1153,8 @@
    "anio": 2010,
    "titular": "España gana su primer Mundial con un gol de Iniesta",
    "dato": "En Sudáfrica.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-048.mp3?h=42003eb5"
   },
   {
    "id": "hechos-deportes-049",
@@ -1050,7 +1163,8 @@
    "anio": 2010,
    "titular": "La Selección de Maradona como técnico pierde 4 a 0 con Alemania",
    "dato": "En los cuartos de final, en Sudáfrica.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-049.mp3?h=a6906cd0"
   },
   {
    "id": "hechos-deportes-050",
@@ -1059,7 +1173,8 @@
    "anio": 2012,
    "titular": "Messi hace 91 goles en un año y rompe un récord de Gerd Müller",
    "dato": "El récord anterior era de 85.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-050.mp3?h=2c0be896"
   },
   {
    "id": "hechos-deportes-051",
@@ -1068,7 +1183,8 @@
    "anio": 2023,
    "titular": "Messi gana su octavo Balón de Oro",
    "dato": "Nadie ganó tantos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-051.mp3?h=317e8f76"
   },
   {
    "id": "hechos-deportes-052",
@@ -1077,7 +1193,8 @@
    "anio": 1993,
    "titular": "Argentina gana la Copa América en Ecuador",
    "dato": "Fue el último título de la mayor hasta 2021.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-052.mp3?h=2d083d82"
   },
   {
    "id": "hechos-deportes-053",
@@ -1086,7 +1203,8 @@
    "anio": 2007,
    "titular": "Boca gana la Libertadores con un Riquelme intratable",
    "dato": "Le ganó la final a Gremio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-053.mp3?h=f726c452"
   },
   {
    "id": "hechos-deportes-054",
@@ -1095,7 +1213,8 @@
    "anio": 2015,
    "titular": "River le gana la final de la Libertadores a Tigres",
    "dato": "Era su tercera Libertadores.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-054.mp3?h=0d19702a"
   },
   {
    "id": "hechos-deportes-055",
@@ -1104,7 +1223,8 @@
    "anio": 1994,
    "titular": "Vélez le gana la Intercontinental al Milan",
    "dato": "En Tokio, con Bianchi de técnico.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-055.mp3?h=a9daa337"
   },
   {
    "id": "hechos-deportes-056",
@@ -1113,7 +1233,8 @@
    "anio": 2013,
    "titular": "Lanús gana la Copa Sudamericana",
    "dato": "Le ganó la final a Ponte Preta.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-056.mp3?h=7a5bc7c9"
   },
   {
    "id": "hechos-deportes-057",
@@ -1122,7 +1243,8 @@
    "anio": 2005,
    "titular": "Rafael Nadal gana su primer Roland Garros",
    "dato": "Terminó ganando catorce.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-057.mp3?h=4745824f"
   },
   {
    "id": "hechos-deportes-058",
@@ -1131,7 +1253,8 @@
    "anio": 2003,
    "titular": "Roger Federer gana su primer Wimbledon",
    "dato": "Terminó ganando ocho.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-058.mp3?h=d3b070e7"
   },
   {
    "id": "hechos-deportes-059",
@@ -1140,7 +1263,8 @@
    "anio": 2023,
    "titular": "Djokovic gana su Grand Slam número 24, un récord entre los hombres",
    "dato": "Fue en el US Open.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-059.mp3?h=4808539f"
   },
   {
    "id": "hechos-deportes-060",
@@ -1149,7 +1273,8 @@
    "anio": 1997,
    "titular": "Tiger Woods gana su primer Masters de Augusta con 21 años",
    "dato": "Por doce golpes de diferencia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-060.mp3?h=553d9f85"
   },
   {
    "id": "hechos-deportes-061",
@@ -1158,7 +1283,8 @@
    "anio": 1976,
    "titular": "Nadia Comaneci saca el primer 10 perfecto en gimnasia olímpica",
    "dato": "El tablero no tenía lugar para el 10 y mostró «1.00».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-061.mp3?h=6a9cbe6a"
   },
   {
    "id": "hechos-deportes-062",
@@ -1167,7 +1293,8 @@
    "anio": 1936,
    "titular": "Jesse Owens gana cuatro medallas de oro en los Juegos Olímpicos de Berlín",
    "dato": "Delante de Hitler.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-062.mp3?h=a27eb454"
   },
   {
    "id": "hechos-deportes-063",
@@ -1176,7 +1303,8 @@
    "anio": 1974,
    "titular": "Muhammad Ali le gana a George Foreman en Kinshasa",
    "dato": "La llamaron «Rumble in the Jungle».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-063.mp3?h=3fbae720"
   },
   {
    "id": "hechos-deportes-064",
@@ -1185,7 +1313,8 @@
    "anio": 1970,
    "titular": "Carlos Monzón le gana a Nino Benvenuti y es campeón mundial de los medianos",
    "dato": "En Roma.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-064.mp3?h=69f2f28d"
   },
   {
    "id": "hechos-deportes-065",
@@ -1194,7 +1323,8 @@
    "anio": 2024,
    "titular": "Franco Colapinto debuta en la Fórmula 1",
    "dato": "Hacía 23 años que no corría un argentino.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-065.mp3?h=a9217911"
   },
   {
    "id": "hechos-deportes-066",
@@ -1203,7 +1333,8 @@
    "anio": 2018,
    "titular": "Buenos Aires organiza los Juegos Olímpicos de la Juventud",
    "dato": "El pebetero se prendió en el Obelisco.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-deportes-066.mp3?h=79eb957a"
   },
   {
    "id": "hechos-famosos-001",
@@ -1212,7 +1343,8 @@
    "anio": 2009,
    "titular": "Muere Michael Jackson, el rey del pop",
    "dato": "Estaba ensayando para su gira de despedida.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-001.mp3?h=10ec0c93"
   },
   {
    "id": "hechos-famosos-002",
@@ -1221,7 +1353,8 @@
    "anio": 1991,
    "titular": "Muere Freddie Mercury, el cantante de Queen",
    "dato": "Un día antes había contado públicamente que tenía sida.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-002.mp3?h=0df78f3d"
   },
   {
    "id": "hechos-famosos-003",
@@ -1230,7 +1363,8 @@
    "anio": 1980,
    "titular": "Asesinan a John Lennon en la puerta de su edificio en Nueva York",
    "dato": "Frente al edificio Dakota.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-003.mp3?h=059ff377"
   },
   {
    "id": "hechos-famosos-004",
@@ -1239,7 +1373,8 @@
    "anio": 1977,
    "titular": "Muere Elvis Presley en Graceland",
    "dato": "Tenía 42 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-004.mp3?h=cf584492"
   },
   {
    "id": "hechos-famosos-005",
@@ -1248,7 +1383,8 @@
    "anio": 2012,
    "titular": "Muere Whitney Houston en un hotel de Los Ángeles",
    "dato": "Fue la noche antes de los Grammy.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-005.mp3?h=86121f2d"
   },
   {
    "id": "hechos-famosos-006",
@@ -1257,7 +1393,8 @@
    "anio": 2011,
    "titular": "Muere Amy Winehouse",
    "dato": "Tenía 27 años, como Janis Joplin, Hendrix y Cobain.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-006.mp3?h=3493f935"
   },
   {
    "id": "hechos-famosos-007",
@@ -1266,7 +1403,8 @@
    "anio": 2014,
    "titular": "Muere Gustavo Cerati después de cuatro años en coma",
    "dato": "Había tenido un ACV después de un show en Caracas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-007.mp3?h=7face82d"
   },
   {
    "id": "hechos-famosos-008",
@@ -1275,7 +1413,8 @@
    "anio": 2010,
    "titular": "Muere Sandro y miles de personas lo despiden en el Congreso",
    "dato": "Meses antes había recibido un trasplante de corazón y pulmones.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-008.mp3?h=16a052c9"
   },
   {
    "id": "hechos-famosos-009",
@@ -1284,7 +1423,8 @@
    "anio": 2000,
    "titular": "Muere el Potro Rodrigo en un accidente en la autopista",
    "dato": "Tenía 27 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-009.mp3?h=d426e0c2"
   },
   {
    "id": "hechos-famosos-010",
@@ -1293,7 +1433,8 @@
    "anio": 1996,
    "titular": "Muere Gilda en un accidente en la ruta",
    "dato": "Sus fans le atribuyen milagros.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-010.mp3?h=f3ed06c0"
   },
   {
    "id": "hechos-famosos-011",
@@ -1302,7 +1443,8 @@
    "anio": 2009,
    "titular": "Muere Mercedes Sosa, «la Negra»",
    "dato": "La velaron en el Congreso.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-011.mp3?h=ffb9d563"
   },
   {
    "id": "hechos-famosos-012",
@@ -1311,7 +1453,8 @@
    "anio": 1997,
    "titular": "Soda Stereo hace su último concierto en River: «¡Gracias totales!»",
    "dato": "Se llamó «El último concierto».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-012.mp3?h=066c8f94"
   },
   {
    "id": "hechos-famosos-013",
@@ -1320,7 +1463,8 @@
    "anio": 2007,
    "titular": "Soda Stereo vuelve a tocar con la gira «Me verás volver»",
    "dato": "Hicieron seis River seguidos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-013.mp3?h=a71e43a4"
   },
   {
    "id": "hechos-famosos-014",
@@ -1329,7 +1473,8 @@
    "anio": 1998,
    "titular": "Susana Giménez y Huberto Roviralta se pelean y vuela un cenicero",
    "dato": "Ella dijo «me defendí y le tiré un cenicero».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-014.mp3?h=ee6d845f"
   },
   {
    "id": "hechos-famosos-015",
@@ -1338,7 +1483,8 @@
    "anio": 2014,
    "titular": "Wanda Nara se casa con Mauro Icardi",
    "dato": "Había estado casada con Maxi López, amigo de Icardi.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-015.mp3?h=072af68e"
   },
   {
    "id": "hechos-famosos-016",
@@ -1347,7 +1493,8 @@
    "anio": 2017,
    "titular": "Messi se casa con Antonela Roccuzzo en Rosario",
    "dato": "La llamaron «la boda del siglo».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-016.mp3?h=7eade0e1"
   },
   {
    "id": "hechos-famosos-017",
@@ -1356,7 +1503,8 @@
    "anio": 2022,
    "titular": "Shakira y Piqué anuncian que se separan",
    "dato": "Después vino «Clara-mente».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-017.mp3?h=14465ba5"
   },
   {
    "id": "hechos-famosos-018",
@@ -1365,7 +1513,8 @@
    "anio": 2023,
    "titular": "Shakira saca su sesión con Bizarrap contra Piqué",
    "dato": "«Las mujeres ya no lloran, las mujeres facturan».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-018.mp3?h=bf99084e"
   },
   {
    "id": "hechos-famosos-019",
@@ -1374,7 +1523,8 @@
    "anio": 2022,
    "titular": "Bizarrap y Quevedo sacan «Quédate» y es número uno en el mundo",
    "dato": "Fue la sesión número 52.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-019.mp3?h=5b4f438d"
   },
   {
    "id": "hechos-famosos-020",
@@ -1383,7 +1533,8 @@
    "anio": 2013,
    "titular": "Muere Ricardo Fort",
    "dato": "Tenía 45 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-020.mp3?h=04deebe8"
   },
   {
    "id": "hechos-famosos-021",
@@ -1392,7 +1543,8 @@
    "anio": 2001,
    "titular": "Empieza el primer Gran Hermano en Argentina",
    "dato": "Lo ganó Marcelo Corazza.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-021.mp3?h=e33693c6"
   },
   {
    "id": "hechos-famosos-022",
@@ -1401,7 +1553,8 @@
    "anio": 1990,
    "titular": "Marcelo Tinelli estrena Videomatch",
    "dato": "Lo hacía en un estudio chiquito, de noche.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-022.mp3?h=9545558b"
   },
   {
    "id": "hechos-famosos-023",
@@ -1410,7 +1563,8 @@
    "anio": 2006,
    "titular": "Empieza el primer «Bailando por un sueño»",
    "dato": "Era parte de «ShowMatch».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-023.mp3?h=77fafc5f"
   },
   {
    "id": "hechos-famosos-024",
@@ -1419,7 +1573,8 @@
    "anio": 2022,
    "titular": "Will Smith le pega una cachetada a Chris Rock en los Oscar",
    "dato": "Esa misma noche ganó el Oscar a mejor actor.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-024.mp3?h=047e2aec"
   },
   {
    "id": "hechos-famosos-025",
@@ -1428,7 +1583,8 @@
    "anio": 2007,
    "titular": "Britney Spears se rapa la cabeza en una peluquería",
    "dato": "Los paparazzi la siguieron adentro.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-025.mp3?h=d9e80b3e"
   },
   {
    "id": "hechos-famosos-026",
@@ -1437,7 +1593,8 @@
    "anio": 2005,
    "titular": "Brad Pitt y Jennifer Aniston anuncian que se separan",
    "dato": "Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-026.mp3?h=9633eb4d"
   },
   {
    "id": "hechos-famosos-027",
@@ -1446,7 +1603,8 @@
    "anio": 2016,
    "titular": "Angelina Jolie le pide el divorcio a Brad Pitt",
    "dato": "Fin de «Brangelina».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-027.mp3?h=1d74f1ae"
   },
   {
    "id": "hechos-famosos-028",
@@ -1455,7 +1613,8 @@
    "anio": 1997,
    "titular": "Sale el primer libro de Harry Potter",
    "dato": "J. K. Rowling lo escribió en cafés de Edimburgo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-028.mp3?h=7e5d4e80"
   },
   {
    "id": "hechos-famosos-029",
@@ -1464,7 +1623,8 @@
    "anio": 1994,
    "titular": "Se estrena «Friends»",
    "dato": "Duró diez temporadas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-029.mp3?h=cbc75211"
   },
   {
    "id": "hechos-famosos-030",
@@ -1473,7 +1633,8 @@
    "anio": 1997,
    "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
    "dato": "Ganó 11 premios Oscar.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-030.mp3?h=c9251a26"
   },
   {
    "id": "hechos-famosos-031",
@@ -1482,7 +1643,8 @@
    "anio": 2016,
    "titular": "Leonardo DiCaprio por fin gana el Oscar",
    "dato": "Por «El renacido».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-031.mp3?h=d3edd0d4"
   },
   {
    "id": "hechos-famosos-032",
@@ -1491,7 +1653,8 @@
    "anio": 1998,
    "titular": "Natalia Oreiro estrena «Muñeca Brava»",
    "dato": "Fue un éxito en todo el mundo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-032.mp3?h=9eef243d"
   },
   {
    "id": "hechos-famosos-033",
@@ -1500,7 +1663,8 @@
    "anio": 2005,
    "titular": "Se estrena «Casados con hijos» con Guillermo Francella",
    "dato": "La versión argentina de «Married with Children».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-033.mp3?h=ed95053c"
   },
   {
    "id": "hechos-famosos-034",
@@ -1509,7 +1673,8 @@
    "anio": 2002,
    "titular": "Se estrena «Rebelde Way»",
    "dato": "De ahí salió la banda Erreway.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-034.mp3?h=08e851a8"
   },
   {
    "id": "hechos-famosos-035",
@@ -1518,7 +1683,8 @@
    "anio": 2004,
    "titular": "Se estrena «Floricienta» con Florencia Bertotti",
    "dato": "Una Cenicienta moderna con canciones.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-035.mp3?h=23d4970c"
   },
   {
    "id": "hechos-famosos-036",
@@ -1527,7 +1693,8 @@
    "anio": 1995,
    "titular": "Se estrena «Chiquititas», de Cris Morena",
    "dato": "Arrancó con Romina Yan como Belén.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-036.mp3?h=2bae7392"
   },
   {
    "id": "hechos-famosos-037",
@@ -1536,7 +1703,8 @@
    "anio": 2002,
    "titular": "Se estrena «Los Simuladores»",
    "dato": "Hicieron versiones en México, España, Chile y Rusia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-037.mp3?h=b563a887"
   },
   {
    "id": "hechos-famosos-038",
@@ -1545,7 +1713,8 @@
    "anio": 2010,
    "titular": "«El secreto de sus ojos» gana el Oscar a mejor película extranjera",
    "dato": "Con Ricardo Darín y Soledad Villamil.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-038.mp3?h=06d405c1"
   },
   {
    "id": "hechos-famosos-039",
@@ -1554,7 +1723,8 @@
    "anio": 1986,
    "titular": "«La historia oficial» es la primera película argentina en ganar el Oscar",
    "dato": "Con Norma Aleandro y Héctor Alterio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-039.mp3?h=af8aab23"
   },
   {
    "id": "hechos-famosos-040",
@@ -1563,7 +1733,8 @@
    "anio": 2014,
    "titular": "Se estrena «Relatos salvajes»",
    "dato": "Estuvo nominada al Oscar.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-040.mp3?h=34e19c0d"
   },
   {
    "id": "hechos-famosos-041",
@@ -1572,7 +1743,8 @@
    "anio": 2023,
    "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
    "dato": "Travis Kelce la vino a ver.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-041.mp3?h=4c3cf2e0"
   },
   {
    "id": "hechos-famosos-042",
@@ -1581,7 +1753,8 @@
    "anio": 2022,
    "titular": "Coldplay toca diez veces en River",
    "dato": "Un récord para una banda extranjera.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-042.mp3?h=3804626b"
   },
   {
    "id": "hechos-famosos-043",
@@ -1590,7 +1763,8 @@
    "anio": 1993,
    "titular": "Michael Jackson toca en River",
    "dato": "Con la gira «Dangerous».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-043.mp3?h=5bbcb448"
   },
   {
    "id": "hechos-famosos-044",
@@ -1599,7 +1773,8 @@
    "anio": 1995,
    "titular": "Los Rolling Stones tocan por primera vez en Argentina",
    "dato": "Cinco shows en River.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-044.mp3?h=040844c2"
   },
   {
    "id": "hechos-famosos-045",
@@ -1608,7 +1783,8 @@
    "anio": 1981,
    "titular": "Queen toca en Vélez",
    "dato": "Fue el primer gran recital de rock internacional en estadios argentinos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-045.mp3?h=f37a2c0f"
   },
   {
    "id": "hechos-famosos-046",
@@ -1617,7 +1793,8 @@
    "anio": 2000,
    "titular": "Charly García se tira del noveno piso de un hotel a la pileta",
    "dato": "En Mendoza; salió ileso.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-046.mp3?h=3af4963c"
   },
   {
    "id": "hechos-famosos-047",
@@ -1626,7 +1803,8 @@
    "anio": 1992,
    "titular": "Fito Páez saca «El amor después del amor»",
    "dato": "Es el disco más vendido del rock argentino.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-047.mp3?h=16b6696a"
   },
   {
    "id": "hechos-famosos-048",
@@ -1635,7 +1813,8 @@
    "anio": 1994,
    "titular": "Muere Kurt Cobain, el cantante de Nirvana",
    "dato": "Tenía 27 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-048.mp3?h=0429741e"
   },
   {
    "id": "hechos-famosos-049",
@@ -1644,7 +1823,8 @@
    "anio": 1981,
    "titular": "Muere Bob Marley",
    "dato": "Tenía 36 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-049.mp3?h=fa2006f5"
   },
   {
    "id": "hechos-famosos-050",
@@ -1653,7 +1833,8 @@
    "anio": 2016,
    "titular": "Muere David Bowie, dos días después de sacar un disco",
    "dato": "El disco se llamaba «Blackstar».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-050.mp3?h=9625d0e0"
   },
   {
    "id": "hechos-famosos-051",
@@ -1662,7 +1843,8 @@
    "anio": 2016,
    "titular": "Muere Prince en su casa de Minnesota",
    "dato": "Tenía 57 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-051.mp3?h=906f1d77"
   },
   {
    "id": "hechos-famosos-052",
@@ -1671,7 +1853,8 @@
    "anio": 1987,
    "titular": "Muere Luca Prodan, el cantante de Sumo",
    "dato": "Era italiano y vivía en San Telmo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-052.mp3?h=921fd463"
   },
   {
    "id": "hechos-famosos-053",
@@ -1680,7 +1863,8 @@
    "anio": 2012,
    "titular": "Muere Luis Alberto Spinetta, «el Flaco»",
    "dato": "El día de su cumpleaños se celebra el Día del Músico.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-053.mp3?h=90205490"
   },
   {
    "id": "hechos-famosos-054",
@@ -1689,7 +1873,8 @@
    "anio": 1988,
    "titular": "Muere Alberto Olmedo al caerse de un balcón en Mar del Plata",
    "dato": "Estaba en plena temporada de teatro.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-054.mp3?h=f658a644"
   },
   {
    "id": "hechos-famosos-055",
@@ -1698,7 +1883,8 @@
    "anio": 2002,
    "titular": "Muere Tita Merello",
    "dato": "Su frase: «Se dice de mí».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-055.mp3?h=00a3b273"
   },
   {
    "id": "hechos-famosos-056",
@@ -1707,7 +1893,8 @@
    "anio": 2014,
    "titular": "Muere Roberto Gómez Bolaños, Chespirito",
    "dato": "El creador del Chavo del 8.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-056.mp3?h=88f503ea"
   },
   {
    "id": "hechos-famosos-057",
@@ -1716,7 +1903,8 @@
    "anio": 2023,
    "titular": "Muere Matthew Perry, el Chandler de «Friends»",
    "dato": "Tenía 54 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-057.mp3?h=38208480"
   },
   {
    "id": "hechos-famosos-058",
@@ -1725,7 +1913,8 @@
    "anio": 1970,
    "titular": "Paul McCartney anuncia que se va de los Beatles y la banda se termina",
    "dato": "Ese año salió «Let It Be».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-058.mp3?h=fc03fe63"
   },
   {
    "id": "hechos-famosos-059",
@@ -1734,7 +1923,8 @@
    "anio": 1969,
    "titular": "Medio millón de personas van a un festival en una granja de Nueva York: Woodstock",
    "dato": "Tres días de «paz y música».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-059.mp3?h=5240516a"
   },
   {
    "id": "hechos-famosos-060",
@@ -1743,7 +1933,8 @@
    "anio": 1985,
    "titular": "Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez",
    "dato": "El show de Queen es uno de los más recordados.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-060.mp3?h=64daebf5"
   },
   {
    "id": "hechos-famosos-061",
@@ -1752,7 +1943,8 @@
    "anio": 1982,
    "titular": "Michael Jackson saca «Thriller»",
    "dato": "Es el disco más vendido de la historia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-061.mp3?h=d6e5241e"
   },
   {
    "id": "hechos-famosos-062",
@@ -1761,7 +1953,8 @@
    "anio": 1996,
    "titular": "Las Spice Girls sacan «Wannabe»",
    "dato": "Fue número uno en más de 30 países.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-062.mp3?h=f652e6d8"
   },
   {
    "id": "hechos-famosos-063",
@@ -1770,7 +1963,8 @@
    "anio": 2019,
    "titular": "Termina «Game of Thrones» y medio mundo se queja del final",
    "dato": "Duró ocho temporadas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-063.mp3?h=d185438f"
   },
   {
    "id": "hechos-famosos-064",
@@ -1779,7 +1973,8 @@
    "anio": 1989,
    "titular": "Se estrena «Los Simpson» como serie propia",
    "dato": "Es la serie animada más larga de la historia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-064.mp3?h=6687484a"
   },
   {
    "id": "hechos-famosos-065",
@@ -1788,7 +1983,8 @@
    "anio": 2012,
    "titular": "Se estrena «Violetta» con Tini Stoessel",
    "dato": "La vieron chicos de todo el mundo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-065.mp3?h=70de8685"
   },
   {
    "id": "hechos-famosos-066",
@@ -1797,7 +1993,8 @@
    "anio": 2007,
    "titular": "Se estrena «Casi Ángeles»",
    "dato": "De ahí salió el grupo Teen Angels.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-066.mp3?h=de93741e"
   },
   {
    "id": "hechos-famosos-067",
@@ -1806,7 +2003,8 @@
    "anio": 2020,
    "titular": "Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl",
    "dato": "Shakira hizo un «ululeo» que se volvió meme.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-067.mp3?h=02677afa"
   },
   {
    "id": "hechos-famosos-068",
@@ -1815,7 +2013,8 @@
    "anio": 2009,
    "titular": "Se estrena «Avatar», de James Cameron, en 3D",
    "dato": "Es la película más taquillera de la historia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-068.mp3?h=8f6b37a2"
   },
   {
    "id": "hechos-famosos-069",
@@ -1824,7 +2023,8 @@
    "anio": 1977,
    "titular": "Se estrena la primera «Star Wars»",
    "dato": "Hoy se la conoce como «Episodio IV».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-069.mp3?h=7dcf71fa"
   },
   {
    "id": "hechos-famosos-070",
@@ -1833,7 +2033,8 @@
    "anio": 1982,
    "titular": "Se estrena «E.T., el extraterrestre»",
    "dato": "«Mi casa… teléfono».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-famosos-070.mp3?h=2c764fe4"
   },
   {
    "id": "hechos-memes-001",
@@ -1842,7 +2043,8 @@
    "anio": 2015,
    "titular": "Medio mundo discute si un vestido es azul y negro o blanco y dorado",
    "dato": "Era azul y negro.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-001.mp3?h=90f7e6a9"
   },
   {
    "id": "hechos-memes-002",
@@ -1851,7 +2053,8 @@
    "anio": 2014,
    "titular": "Todo el mundo se tira un balde de agua helada en la cabeza",
    "dato": "Era para juntar plata para investigar la ELA.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-002.mp3?h=8d3964be"
   },
   {
    "id": "hechos-memes-003",
@@ -1860,7 +2063,8 @@
    "anio": 2012,
    "titular": "Todo el mundo baila como si anduviera a caballo con «Gangnam Style»",
    "dato": "Fue el primer video en pasar los mil millones de vistas en YouTube.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-003.mp3?h=60fe1646"
   },
   {
    "id": "hechos-memes-004",
@@ -1869,7 +2073,8 @@
    "anio": 2013,
    "titular": "Videos de 30 segundos: uno baila solo y de golpe todos enloquecen disfrazados",
    "dato": "La canción es de Baauer.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-004.mp3?h=dbd2d248"
   },
   {
    "id": "hechos-memes-005",
@@ -1878,7 +2083,8 @@
    "anio": 2017,
    "titular": "«Despacito» se vuelve el video más visto de la historia de YouTube",
    "dato": "De Luis Fonsi y Daddy Yankee.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-005.mp3?h=fac4333e"
   },
   {
    "id": "hechos-memes-006",
@@ -1887,7 +2093,8 @@
    "anio": 2007,
    "titular": "Un bebé muerde el dedo de su hermano: «Charlie bit my finger»",
    "dato": "Fue de los primeros videos virales de YouTube.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-006.mp3?h=c2c46156"
   },
   {
    "id": "hechos-memes-007",
@@ -1896,7 +2103,8 @@
    "anio": 2007,
    "titular": "Te mandan un link y aparece Rick Astley cantando «Never Gonna Give You Up»",
    "dato": "La canción era de 1987.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-007.mp3?h=e9f5ef0c"
   },
   {
    "id": "hechos-memes-008",
@@ -1905,7 +2113,8 @@
    "anio": 2011,
    "titular": "Un gato con cuerpo de galletita vuela dejando un arcoíris",
    "dato": "Con una canción que no se va más de la cabeza.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-008.mp3?h=46c3fc3a"
   },
   {
    "id": "hechos-memes-009",
@@ -1914,7 +2123,8 @@
    "anio": 2012,
    "titular": "Una gata con cara de enojada se vuelve famosa en todo el mundo",
    "dato": "Se llamaba Tardar Sauce.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-009.mp3?h=53aa8377"
   },
   {
    "id": "hechos-memes-010",
@@ -1923,7 +2133,8 @@
    "anio": 2017,
    "titular": "Un novio se da vuelta a mirar a otra chica mientras la novia lo mira indignada",
    "dato": "Era una foto de banco de imágenes.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-010.mp3?h=dc3867ed"
   },
   {
    "id": "hechos-memes-011",
@@ -1932,7 +2143,8 @@
    "anio": 2013,
    "titular": "Un perro shiba inu con frases en Comic Sans: «much wow»",
    "dato": "Después inspiró una criptomoneda.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-011.mp3?h=e0752373"
   },
   {
    "id": "hechos-memes-012",
@@ -1941,7 +2153,8 @@
    "anio": 2016,
    "titular": "Grupos de personas se quedan congeladas como maniquíes mientras alguien filma",
    "dato": "Lo hicieron hasta en la Casa Blanca.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-012.mp3?h=8f0be35d"
   },
   {
    "id": "hechos-memes-013",
@@ -1950,7 +2163,8 @@
    "anio": 2018,
    "titular": "Un audio divide al mundo: ¿dice «Yanny» o «Laurel»?",
    "dato": "Depende de qué frecuencias escucha cada uno.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-013.mp3?h=8a07dcb8"
   },
   {
    "id": "hechos-memes-014",
@@ -1959,7 +2173,8 @@
    "anio": 2019,
    "titular": "Una foto de un huevo se vuelve la publicación con más likes de Instagram",
    "dato": "Le ganó a Kylie Jenner.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-014.mp3?h=a315b059"
   },
   {
    "id": "hechos-memes-015",
@@ -1968,7 +2183,8 @@
    "anio": 2019,
    "titular": "Una mujer le grita a un gato blanco sentado a la mesa",
    "dato": "Mezclaron una foto de un reality con la de un gato con lechuga.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-015.mp3?h=a869f6db"
   },
   {
    "id": "hechos-memes-016",
@@ -1977,7 +2193,8 @@
    "anio": 2020,
    "titular": "Unos portadores de ataúdes de Ghana bailando se vuelven el meme de la pandemia",
    "dato": "Con la canción «Astronomia».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-016.mp3?h=b694116b"
   },
   {
    "id": "hechos-memes-017",
@@ -1986,7 +2203,8 @@
    "anio": 2021,
    "titular": "Un abogado aparece con filtro de gatito en una audiencia por Zoom: «no soy un gato»",
    "dato": "En Texas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-017.mp3?h=d76204ae"
   },
   {
    "id": "hechos-memes-018",
@@ -1995,7 +2213,8 @@
    "anio": 2021,
    "titular": "Bernie Sanders sentado con guantes de lana aparece en todos lados",
    "dato": "En la asunción de Joe Biden.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-018.mp3?h=96557910"
   },
   {
    "id": "hechos-memes-019",
@@ -2004,7 +2223,8 @@
    "anio": 2020,
    "titular": "Todo el mundo juega a descubrir quién es el impostor",
    "dato": "El juego era de 2018, pero explotó en la pandemia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-019.mp3?h=5afd8e34"
   },
   {
    "id": "hechos-memes-020",
@@ -2013,7 +2233,8 @@
    "anio": 2021,
    "titular": "Todo el mundo habla de una serie coreana de juegos mortales",
    "dato": "Es la serie más vista de la historia de Netflix.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-020.mp3?h=b1cb5094"
   },
   {
    "id": "hechos-memes-021",
@@ -2022,7 +2243,8 @@
    "anio": 2022,
    "titular": "Todo el mundo comparte cuadraditos verdes y amarillos de una palabra por día",
    "dato": "Lo compró The New York Times.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-021.mp3?h=b9970b61"
   },
   {
    "id": "hechos-memes-022",
@@ -2031,7 +2253,8 @@
    "anio": 2023,
    "titular": "«Barbie» y «Oppenheimer» se estrenan el mismo día y la gente va a ver las dos",
    "dato": "Se juntó rosa con bombas atómicas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-022.mp3?h=1c59f436"
   },
   {
    "id": "hechos-memes-023",
@@ -2040,7 +2263,8 @@
    "anio": 1996,
    "titular": "Todo el mundo baila «La Macarena» en las fiestas",
    "dato": "De Los del Río, un dúo español.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-023.mp3?h=46e53438"
   },
   {
    "id": "hechos-memes-024",
@@ -2049,7 +2273,8 @@
    "anio": 2022,
    "titular": "Messi, en una entrevista después de los penales con Países Bajos: «¿Qué mirás, bobo?»",
    "dato": "«Andá pa' allá, bobo».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-024.mp3?h=3c00627f"
   },
   {
    "id": "hechos-memes-025",
@@ -2058,7 +2283,8 @@
    "anio": 2021,
    "titular": "El Dibu Martínez ataja tres penales y le dice a un colombiano «mirá que te como, hermano»",
    "dato": "En la semifinal de la Copa América.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-025.mp3?h=bbb854f6"
   },
   {
    "id": "hechos-memes-026",
@@ -2067,7 +2293,8 @@
    "anio": 2020,
    "titular": "Todas las noches a las nueve la gente sale al balcón a aplaudir a los médicos",
    "dato": "Fue en la cuarentena.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-026.mp3?h=9807cf3c"
   },
   {
    "id": "hechos-memes-027",
@@ -2076,7 +2303,8 @@
    "anio": 2011,
    "titular": "La gente se saca fotos acostada boca abajo y dura como una tabla en lugares raros",
    "dato": "Se llamó «planking».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-027.mp3?h=5e2022cd"
   },
   {
    "id": "hechos-memes-028",
@@ -2085,7 +2313,8 @@
    "anio": 2018,
    "titular": "Gente baja de un auto en movimiento para bailar «In My Feelings»",
    "dato": "De Drake.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-028.mp3?h=cb8edd12"
   },
   {
    "id": "hechos-memes-029",
@@ -2094,7 +2323,8 @@
    "anio": 2016,
    "titular": "Todo el mundo tira una botella de agua para que caiga parada",
    "dato": "Empezó con un video en un show escolar.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-029.mp3?h=1f3da578"
   },
   {
    "id": "hechos-memes-030",
@@ -2103,7 +2333,8 @@
    "anio": 2017,
    "titular": "Todos los chicos tienen un fidget spinner girando en la mano",
    "dato": "Hubo escuelas que los prohibieron.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-030.mp3?h=7343939f"
   },
   {
    "id": "hechos-memes-031",
@@ -2112,7 +2343,8 @@
    "anio": 2007,
    "titular": "Un chico llora a gritos frente a la cámara: «¡Dejen en paz a Britney!»",
    "dato": "Se llamaba Chris Crocker.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-031.mp3?h=e3397f97"
   },
   {
    "id": "hechos-memes-032",
@@ -2121,7 +2353,8 @@
    "anio": 2004,
    "titular": "Un chico canta «Dragostea din tei» frente a la webcam moviendo los brazos",
    "dato": "El video se conoce como «Numa Numa».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-032.mp3?h=2eca2625"
   },
   {
    "id": "hechos-memes-033",
@@ -2130,7 +2363,8 @@
    "anio": 2011,
    "titular": "«Friday», de Rebecca Black, es elegida la peor canción de la historia y la escucha todo el mundo",
    "dato": "«It's Friday, Friday».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-033.mp3?h=e2622281"
   },
   {
    "id": "hechos-memes-034",
@@ -2139,7 +2373,8 @@
    "anio": 2012,
    "titular": "Todo el mundo hace videos haciendo playback de «Call Me Maybe»",
    "dato": "De Carly Rae Jepsen.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-034.mp3?h=cf37d919"
   },
   {
    "id": "hechos-memes-035",
@@ -2148,7 +2383,8 @@
    "anio": 2013,
    "titular": "Dos noruegos se preguntan cantando qué ruido hace el zorro",
    "dato": "La canción es «The Fox (What Does the Fox Say?)».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-035.mp3?h=d44ce6cf"
   },
   {
    "id": "hechos-memes-036",
@@ -2157,7 +2393,8 @@
    "anio": 2016,
    "titular": "Un japonés con ropa de leopardo canta sobre una lapicera, una manzana y un ananá",
    "dato": "Lo canta Pikotaro.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-036.mp3?h=1d4df336"
   },
   {
    "id": "hechos-memes-037",
@@ -2166,7 +2403,8 @@
    "anio": 2019,
    "titular": "«OK boomer» se vuelve la respuesta de los jóvenes a los mayores",
    "dato": "Una diputada de Nueva Zelanda lo dijo en el Parlamento.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-037.mp3?h=678b346d"
   },
   {
    "id": "hechos-memes-038",
@@ -2175,7 +2413,8 @@
    "anio": 2020,
    "titular": "En plena cuarentena, todo el mundo mira la serie de Joe Exotic y sus tigres",
    "dato": "Fue un éxito de Netflix.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-038.mp3?h=6bcccc9e"
   },
   {
    "id": "hechos-memes-039",
@@ -2184,7 +2423,8 @@
    "anio": 2016,
    "titular": "Gente baila corriendo en el lugar al ritmo de «My Boo»",
    "dato": "Lo popularizaron dos basquetbolistas universitarios.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-039.mp3?h=0afa3317"
   },
   {
    "id": "hechos-memes-040",
@@ -2193,7 +2433,8 @@
    "anio": 2020,
    "titular": "En la cuarentena todos baten café instantáneo con azúcar hasta hacer espuma",
    "dato": "La receta venía de Corea del Sur.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-040.mp3?h=ce24ca8b"
   },
   {
    "id": "hechos-memes-041",
@@ -2202,7 +2443,8 @@
    "anio": 2022,
    "titular": "Todo el país canta «Muchachos, ahora nos volvimos a ilusionar»",
    "dato": "Con la música de «Muchachos, esta noche me emborracho», de La Mosca.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-041.mp3?h=308084a9"
   },
   {
    "id": "hechos-memes-042",
@@ -2211,7 +2453,8 @@
    "anio": 2017,
    "titular": "Trump tuitea «covfefe» de madrugada y nadie entiende qué quiso decir",
    "dato": "Era un error de tipeo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-042.mp3?h=053ec900"
   },
   {
    "id": "hechos-memes-043",
@@ -2220,7 +2463,8 @@
    "anio": 2014,
    "titular": "La selfie de Ellen DeGeneres con estrellas de Hollywood en los Oscar es el tuit más compartido",
    "dato": "Aparecen Bradley Cooper, Meryl Streep y Brad Pitt.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-043.mp3?h=e0c6a4c7"
   },
   {
    "id": "hechos-memes-044",
@@ -2229,7 +2473,8 @@
    "anio": 2020,
    "titular": "En plena cuarentena, todo el país mira «Masterchef Celebrity»",
    "dato": "Lo ganó Claudia Villafañe.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-044.mp3?h=896acd5f"
   },
   {
    "id": "hechos-memes-045",
@@ -2238,7 +2483,8 @@
    "anio": 2010,
    "titular": "Un cantante ruso canta sin palabras, «tro lo lo», en un video de los años 70",
    "dato": "Se llamaba Eduard Khil.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-memes-045.mp3?h=8b980a76"
   },
   {
    "id": "hechos-mundo-001",
@@ -2247,7 +2493,8 @@
    "anio": 1989,
    "titular": "Cae el Muro de Berlín y se abre la frontera entre las dos Alemanias",
    "dato": "Fue el 9 de noviembre, de noche.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-001.mp3?h=68957969"
   },
   {
    "id": "hechos-mundo-002",
@@ -2256,7 +2503,8 @@
    "anio": 2001,
    "titular": "Dos aviones chocan contra las Torres Gemelas en Nueva York",
    "dato": "Fue el 11 de septiembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-002.mp3?h=421f26c7"
   },
   {
    "id": "hechos-mundo-003",
@@ -2265,7 +2513,8 @@
    "anio": 1969,
    "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
    "dato": "Con el Apolo 11.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-003.mp3?h=b6aa6bef"
   },
   {
    "id": "hechos-mundo-004",
@@ -2274,7 +2523,8 @@
    "anio": 2020,
    "titular": "La Organización Mundial de la Salud declara que el coronavirus es una pandemia",
    "dato": "Fue el 11 de marzo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-004.mp3?h=3d01d76f"
   },
   {
    "id": "hechos-mundo-005",
@@ -2283,7 +2533,8 @@
    "anio": 1986,
    "titular": "Explota un reactor de la central nuclear de Chernóbil",
    "dato": "Hoy queda en Ucrania; entonces era la Unión Soviética.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-005.mp3?h=467e56e1"
   },
   {
    "id": "hechos-mundo-006",
@@ -2292,7 +2543,8 @@
    "anio": 1912,
    "titular": "Se hunde el Titanic en su primer viaje",
    "dato": "Chocó contra un iceberg en el Atlántico Norte.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-006.mp3?h=532f738e"
   },
   {
    "id": "hechos-mundo-007",
@@ -2301,7 +2553,8 @@
    "anio": 1945,
    "titular": "Termina la Segunda Guerra Mundial",
    "dato": "Alemania se rindió en mayo y Japón en septiembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-007.mp3?h=1e0a4b27"
   },
   {
    "id": "hechos-mundo-008",
@@ -2310,7 +2563,8 @@
    "anio": 1945,
    "titular": "Estados Unidos tira una bomba atómica sobre Hiroshima",
    "dato": "Tres días después tiró otra sobre Nagasaki.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-008.mp3?h=00b0d21a"
   },
   {
    "id": "hechos-mundo-009",
@@ -2319,7 +2573,8 @@
    "anio": 1990,
    "titular": "Nelson Mandela sale de la cárcel después de 27 años",
    "dato": "Cuatro años después fue presidente de Sudáfrica.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-009.mp3?h=07f7a3d9"
   },
   {
    "id": "hechos-mundo-010",
@@ -2328,7 +2583,8 @@
    "anio": 1994,
    "titular": "Nelson Mandela es el primer presidente negro de Sudáfrica",
    "dato": "Fueron las primeras elecciones en que votaron todos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-010.mp3?h=b751fe08"
   },
   {
    "id": "hechos-mundo-011",
@@ -2337,7 +2593,8 @@
    "anio": 2008,
    "titular": "Barack Obama gana la elección y es el primer presidente negro de Estados Unidos",
    "dato": "Asumió en enero del año siguiente.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-011.mp3?h=9fe542f7"
   },
   {
    "id": "hechos-mundo-012",
@@ -2346,7 +2603,8 @@
    "anio": 2016,
    "titular": "Donald Trump gana la presidencia de Estados Unidos por primera vez",
    "dato": "Le ganó a Hillary Clinton.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-012.mp3?h=f1e38cee"
   },
   {
    "id": "hechos-mundo-013",
@@ -2355,7 +2613,8 @@
    "anio": 2022,
    "titular": "Muere la reina Isabel II después de 70 años de reinado",
    "dato": "Su hijo pasó a ser el rey Carlos III.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-013.mp3?h=49adf8d5"
   },
   {
    "id": "hechos-mundo-014",
@@ -2364,7 +2623,8 @@
    "anio": 2018,
    "titular": "El príncipe Harry se casa con la actriz Meghan Markle",
    "dato": "En el castillo de Windsor.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-014.mp3?h=0b960944"
   },
   {
    "id": "hechos-mundo-015",
@@ -2373,7 +2633,8 @@
    "anio": 1997,
    "titular": "Muere la princesa Diana en un accidente de auto en París",
    "dato": "Escapaban de los paparazzi.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-015.mp3?h=b6346f2a"
   },
   {
    "id": "hechos-mundo-016",
@@ -2382,7 +2643,8 @@
    "anio": 1981,
    "titular": "El príncipe Carlos se casa con Diana en la catedral de San Pablo",
    "dato": "La vieron más de 700 millones de personas por televisión.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-016.mp3?h=032374e5"
   },
   {
    "id": "hechos-mundo-017",
@@ -2391,7 +2653,8 @@
    "anio": 2016,
    "titular": "El Reino Unido vota en un referéndum salir de la Unión Europea",
    "dato": "Ganó el «sí» por poco: 52 a 48.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-017.mp3?h=3a718efb"
   },
   {
    "id": "hechos-mundo-018",
@@ -2400,7 +2663,8 @@
    "anio": 2004,
    "titular": "Un tsunami gigante arrasa las costas del océano Índico",
    "dato": "Fue el 26 de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-018.mp3?h=b07ad6b4"
   },
   {
    "id": "hechos-mundo-019",
@@ -2409,7 +2673,8 @@
    "anio": 2011,
    "titular": "Un terremoto y un tsunami en Japón dañan la central nuclear de Fukushima",
    "dato": "Fue el terremoto más fuerte registrado en Japón.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-019.mp3?h=bd7bd24a"
   },
   {
    "id": "hechos-mundo-020",
@@ -2418,7 +2683,8 @@
    "anio": 2005,
    "titular": "El huracán Katrina inunda Nueva Orleans",
    "dato": "La ciudad quedó bajo el agua en un 80 %.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-020.mp3?h=cd207647"
   },
   {
    "id": "hechos-mundo-021",
@@ -2427,7 +2693,8 @@
    "anio": 2002,
    "titular": "Empiezan a circular los billetes y monedas de euro",
    "dato": "Reemplazaron al marco, la peseta, la lira y otras monedas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-021.mp3?h=91a6471a"
   },
   {
    "id": "hechos-mundo-022",
@@ -2436,7 +2703,8 @@
    "anio": 1991,
    "titular": "Se disuelve la Unión Soviética",
    "dato": "Gorbachov renunció el 25 de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-022.mp3?h=8e05388a"
   },
   {
    "id": "hechos-mundo-023",
@@ -2445,7 +2713,8 @@
    "anio": 1963,
    "titular": "Asesinan al presidente John F. Kennedy en Dallas",
    "dato": "Iba en un auto descapotable.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-023.mp3?h=57cac2e7"
   },
   {
    "id": "hechos-mundo-024",
@@ -2454,7 +2723,8 @@
    "anio": 2016,
    "titular": "Muere Fidel Castro en La Habana",
    "dato": "Tenía 90 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-024.mp3?h=988e047b"
   },
   {
    "id": "hechos-mundo-025",
@@ -2463,7 +2733,8 @@
    "anio": 2022,
    "titular": "Rusia invade Ucrania",
    "dato": "Empezó el 24 de febrero.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-025.mp3?h=22bb9aa3"
   },
   {
    "id": "hechos-mundo-026",
@@ -2472,7 +2743,8 @@
    "anio": 2003,
    "titular": "Estados Unidos invade Irak",
    "dato": "Buscaban armas de destrucción masiva que nunca aparecieron.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-026.mp3?h=0073e0dd"
   },
   {
    "id": "hechos-mundo-027",
@@ -2481,7 +2753,8 @@
    "anio": 2011,
    "titular": "Fuerzas de Estados Unidos matan a Osama bin Laden en Pakistán",
    "dato": "Casi diez años después del 11S.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-027.mp3?h=d23217ce"
   },
   {
    "id": "hechos-mundo-028",
@@ -2490,7 +2763,8 @@
    "anio": 2015,
    "titular": "Atacan la redacción de la revista Charlie Hebdo en París",
    "dato": "Nació el lema «Je suis Charlie».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-028.mp3?h=ea9bb98f"
   },
   {
    "id": "hechos-mundo-029",
@@ -2499,7 +2773,8 @@
    "anio": 2019,
    "titular": "Se incendia la catedral de Notre Dame y se cae su aguja",
    "dato": "Volvió a abrir cinco años después.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-029.mp3?h=9035ebc5"
   },
   {
    "id": "hechos-mundo-030",
@@ -2508,7 +2783,8 @@
    "anio": 2010,
    "titular": "Rescatan a los 33 mineros atrapados en una mina de Chile",
    "dato": "Estuvieron 69 días bajo tierra.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-030.mp3?h=9f8c8613"
   },
   {
    "id": "hechos-mundo-031",
@@ -2517,7 +2793,8 @@
    "anio": 2010,
    "titular": "Un terremoto de 8,8 sacude Chile",
    "dato": "Fue de madrugada, el 27 de febrero.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-031.mp3?h=f08bd501"
   },
   {
    "id": "hechos-mundo-032",
@@ -2526,7 +2803,8 @@
    "anio": 2005,
    "titular": "Muere el Papa Juan Pablo II",
    "dato": "Fue Papa durante casi 27 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-032.mp3?h=be292112"
   },
   {
    "id": "hechos-mundo-033",
@@ -2535,7 +2813,8 @@
    "anio": 2013,
    "titular": "El Papa Benedicto XVI renuncia",
    "dato": "Ningún Papa renunciaba desde hacía casi 600 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-033.mp3?h=2688bede"
   },
   {
    "id": "hechos-mundo-034",
@@ -2544,7 +2823,8 @@
    "anio": 1903,
    "titular": "Los hermanos Wright hacen el primer vuelo en avión",
    "dato": "Duró 12 segundos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-034.mp3?h=6024bc3a"
   },
   {
    "id": "hechos-mundo-035",
@@ -2553,7 +2833,8 @@
    "anio": 1968,
    "titular": "Asesinan a Martin Luther King en Memphis",
    "dato": "Cinco años antes había dicho «Yo tengo un sueño».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-035.mp3?h=9e2088d0"
   },
   {
    "id": "hechos-mundo-036",
@@ -2562,7 +2843,8 @@
    "anio": 1959,
    "titular": "Fidel Castro y los revolucionarios entran en La Habana",
    "dato": "Batista se había escapado el 1.º de enero.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-036.mp3?h=7223e36f"
   },
   {
    "id": "hechos-mundo-037",
@@ -2571,7 +2853,8 @@
    "anio": 2004,
    "titular": "Explotan bombas en trenes de Madrid",
    "dato": "Fue el 11 de marzo; murieron 193 personas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-037.mp3?h=28816de2"
   },
   {
    "id": "hechos-mundo-038",
@@ -2580,7 +2863,8 @@
    "anio": 1989,
    "titular": "Un hombre solo frena una fila de tanques en la plaza Tiananmén",
    "dato": "Nunca se supo quién era.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-038.mp3?h=13df6011"
   },
   {
    "id": "hechos-mundo-039",
@@ -2589,7 +2873,8 @@
    "anio": 1941,
    "titular": "Japón ataca la base de Pearl Harbor y Estados Unidos entra en la Segunda Guerra",
    "dato": "Fue el 7 de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-039.mp3?h=1d48e44e"
   },
   {
    "id": "hechos-mundo-040",
@@ -2598,7 +2883,8 @@
    "anio": 1939,
    "titular": "Alemania invade Polonia y empieza la Segunda Guerra Mundial",
    "dato": "Fue el 1.º de septiembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-040.mp3?h=a3843829"
   },
   {
    "id": "hechos-mundo-041",
@@ -2607,7 +2893,8 @@
    "anio": 1914,
    "titular": "Empieza la Primera Guerra Mundial",
    "dato": "Después del asesinato del archiduque Francisco Fernando.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-041.mp3?h=aa9bde38"
   },
   {
    "id": "hechos-mundo-042",
@@ -2616,7 +2903,8 @@
    "anio": 1986,
    "titular": "Explota el transbordador espacial Challenger poco después de despegar",
    "dato": "Viajaba una maestra que iba a dar clases desde el espacio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-042.mp3?h=9e50ee4e"
   },
   {
    "id": "hechos-mundo-043",
@@ -2625,7 +2913,8 @@
    "anio": 1948,
    "titular": "Asesinan a Mahatma Gandhi",
    "dato": "Pocos meses después de la independencia de la India.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-043.mp3?h=a33c4132"
   },
   {
    "id": "hechos-mundo-044",
@@ -2634,7 +2923,8 @@
    "anio": 2012,
    "titular": "El crucero Costa Concordia choca contra una roca y queda volcado en Italia",
    "dato": "El capitán abandonó el barco antes que los pasajeros.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-044.mp3?h=fe798493"
   },
   {
    "id": "hechos-mundo-045",
@@ -2643,7 +2933,8 @@
    "anio": 2021,
    "titular": "Seguidores de Trump toman el Capitolio de Estados Unidos",
    "dato": "Fue el 6 de enero.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-045.mp3?h=7438fda3"
   },
   {
    "id": "hechos-mundo-046",
@@ -2652,7 +2943,8 @@
    "anio": 2020,
    "titular": "Muere George Floyd bajo la rodilla de un policía y estallan protestas en todo el mundo",
    "dato": "Nació la consigna «Black Lives Matter» en las calles.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-046.mp3?h=3c421b2f"
   },
   {
    "id": "hechos-mundo-047",
@@ -2661,7 +2953,8 @@
    "anio": 1492,
    "titular": "Cristóbal Colón llega a América",
    "dato": "Creía que había llegado a la India.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-047.mp3?h=5dddb115"
   },
   {
    "id": "hechos-mundo-048",
@@ -2670,7 +2963,8 @@
    "anio": 1789,
    "titular": "El pueblo de París toma la Bastilla y empieza la Revolución Francesa",
    "dato": "Fue el 14 de julio.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-048.mp3?h=1d832d55"
   },
   {
    "id": "hechos-mundo-049",
@@ -2679,7 +2973,8 @@
    "anio": 1776,
    "titular": "Trece colonias declaran su independencia de Inglaterra",
    "dato": "El 4 de julio, hoy fiesta nacional en Estados Unidos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-049.mp3?h=245d6ef3"
   },
   {
    "id": "hechos-mundo-050",
@@ -2688,7 +2983,8 @@
    "anio": 1929,
    "titular": "Se derrumba la bolsa de Nueva York y empieza la Gran Depresión",
    "dato": "El «jueves negro».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-050.mp3?h=2969ae7f"
   },
   {
    "id": "hechos-mundo-051",
@@ -2697,7 +2993,8 @@
    "anio": 1917,
    "titular": "Los bolcheviques toman el poder en Rusia",
    "dato": "Los encabezaba Lenin.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-051.mp3?h=77935650"
   },
   {
    "id": "hechos-mundo-052",
@@ -2706,7 +3003,8 @@
    "anio": 2008,
    "titular": "Quiebra el banco Lehman Brothers y estalla la crisis financiera mundial",
    "dato": "Fue la quiebra más grande de la historia de Estados Unidos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-052.mp3?h=51f5fa31"
   },
   {
    "id": "hechos-mundo-053",
@@ -2715,7 +3013,8 @@
    "anio": 2020,
    "titular": "Una mujer de 90 años en Inglaterra es la primera en recibir la vacuna contra el COVID",
    "dato": "Se llamaba Margaret Keenan.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-053.mp3?h=580025d4"
   },
   {
    "id": "hechos-mundo-054",
@@ -2724,7 +3023,8 @@
    "anio": 1945,
    "titular": "Se funda la Organización de las Naciones Unidas",
    "dato": "Argentina fue uno de los países fundadores.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-054.mp3?h=3cf92999"
   },
   {
    "id": "hechos-mundo-055",
@@ -2733,7 +3033,8 @@
    "anio": 1997,
    "titular": "El Reino Unido le devuelve Hong Kong a China",
    "dato": "Había sido colonia británica durante más de 150 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-055.mp3?h=edc8f85f"
   },
   {
    "id": "hechos-mundo-056",
@@ -2742,7 +3043,8 @@
    "anio": 1962,
    "titular": "Estados Unidos y la Unión Soviética quedan al borde de una guerra nuclear por misiles en Cuba",
    "dato": "Duró trece días.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-056.mp3?h=4e15463c"
   },
   {
    "id": "hechos-mundo-057",
@@ -2751,7 +3053,8 @@
    "anio": 1961,
    "titular": "Yuri Gagarin es el primer ser humano en viajar al espacio",
    "dato": "Dio una vuelta a la Tierra.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-057.mp3?h=58568fc7"
   },
   {
    "id": "hechos-mundo-058",
@@ -2760,7 +3063,8 @@
    "anio": 1953,
    "titular": "Muere Iósif Stalin",
    "dato": "Gobernó la Unión Soviética casi treinta años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-058.mp3?h=883e7fa3"
   },
   {
    "id": "hechos-mundo-059",
@@ -2769,7 +3073,8 @@
    "anio": 2013,
    "titular": "Explotan dos bombas en la llegada de la maratón de Boston",
    "dato": "Las habían escondido en ollas a presión.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-059.mp3?h=43dd507a"
   },
   {
    "id": "hechos-mundo-060",
@@ -2778,7 +3083,8 @@
    "anio": 2015,
    "titular": "Atacan la sala de conciertos Bataclan y otros lugares de París",
    "dato": "Murieron 130 personas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-060.mp3?h=932af960"
   },
   {
    "id": "hechos-mundo-061",
@@ -2787,7 +3093,8 @@
    "anio": 2011,
    "titular": "Cae Hosni Mubarak en Egipto después de semanas de protestas en la plaza Tahrir",
    "dato": "Fue parte de la «Primavera Árabe».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-061.mp3?h=1ba16a24"
   },
   {
    "id": "hechos-mundo-062",
@@ -2796,7 +3103,8 @@
    "anio": 2020,
    "titular": "Una explosión gigante destruye el puerto de Beirut",
    "dato": "Fue por nitrato de amonio guardado hacía años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-062.mp3?h=3ffcdd82"
   },
   {
    "id": "hechos-mundo-063",
@@ -2805,7 +3113,8 @@
    "anio": 2010,
    "titular": "Un terremoto destruye Puerto Príncipe, la capital de Haití",
    "dato": "Fue uno de los más mortales de la historia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-063.mp3?h=674679a2"
   },
   {
    "id": "hechos-mundo-064",
@@ -2814,7 +3123,8 @@
    "anio": 2002,
    "titular": "Lula da Silva gana por primera vez la presidencia de Brasil",
    "dato": "Había sido obrero metalúrgico.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-064.mp3?h=25caa3a4"
   },
   {
    "id": "hechos-mundo-065",
@@ -2823,7 +3133,8 @@
    "anio": 2013,
    "titular": "Muere Hugo Chávez",
    "dato": "Lo reemplazó Nicolás Maduro.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-065.mp3?h=8de8736c"
   },
   {
    "id": "hechos-mundo-066",
@@ -2832,7 +3143,8 @@
    "anio": 1973,
    "titular": "Un golpe militar derroca a Salvador Allende y bombardean La Moneda",
    "dato": "Fue un 11 de septiembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-066.mp3?h=b692d334"
   },
   {
    "id": "hechos-mundo-067",
@@ -2841,7 +3153,8 @@
    "anio": 1985,
    "titular": "Un terremoto destruye parte de la Ciudad de México",
    "dato": "Fue el 19 de septiembre; en esa misma fecha hubo otro en 2017.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-067.mp3?h=b6441461"
   },
   {
    "id": "hechos-mundo-068",
@@ -2850,7 +3163,8 @@
    "anio": 1970,
    "titular": "Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna",
    "dato": "Volvieron sanos y salvos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-mundo-068.mp3?h=5b484502"
   },
   {
    "id": "hechos-tecnologia-001",
@@ -2859,7 +3173,8 @@
    "anio": 2007,
    "titular": "Steve Jobs presenta el primer iPhone",
    "dato": "«Un iPod, un teléfono y un comunicador de internet».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-001.mp3?h=951bf165"
   },
   {
    "id": "hechos-tecnologia-002",
@@ -2868,7 +3183,8 @@
    "anio": 2009,
    "titular": "Se lanza WhatsApp",
    "dato": "Al principio solo servía para poner tu estado.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-002.mp3?h=d3389210"
   },
   {
    "id": "hechos-tecnologia-003",
@@ -2877,7 +3193,8 @@
    "anio": 2004,
    "titular": "Mark Zuckerberg crea Facebook en su cuarto de la universidad",
    "dato": "Al principio era solo para estudiantes de Harvard.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-003.mp3?h=5b778729"
   },
   {
    "id": "hechos-tecnologia-004",
@@ -2886,7 +3203,8 @@
    "anio": 2005,
    "titular": "Se sube el primer video a YouTube: un chico en el zoológico",
    "dato": "El video se llama «Me at the zoo».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-004.mp3?h=57d590b0"
   },
   {
    "id": "hechos-tecnologia-005",
@@ -2895,7 +3213,8 @@
    "anio": 1998,
    "titular": "Dos estudiantes fundan Google en un garaje",
    "dato": "Larry Page y Sergey Brin.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-005.mp3?h=2102dcd5"
   },
   {
    "id": "hechos-tecnologia-006",
@@ -2904,7 +3223,8 @@
    "anio": 2006,
    "titular": "Se manda el primer tuit",
    "dato": "Lo escribió Jack Dorsey, uno de los fundadores.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-006.mp3?h=7f283d1e"
   },
   {
    "id": "hechos-tecnologia-007",
@@ -2913,7 +3233,8 @@
    "anio": 2010,
    "titular": "Se lanza Instagram, solo para iPhone",
    "dato": "Dos años después lo compró Facebook.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-007.mp3?h=1a05aa88"
   },
   {
    "id": "hechos-tecnologia-008",
@@ -2922,7 +3243,8 @@
    "anio": 2022,
    "titular": "Sale ChatGPT y en cinco días lo usa un millón de personas",
    "dato": "Lo hizo la empresa OpenAI.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-008.mp3?h=ac012042"
   },
   {
    "id": "hechos-tecnologia-009",
@@ -2931,7 +3253,8 @@
    "anio": 1995,
    "titular": "Sale Windows 95, con el botón de Inicio",
    "dato": "Usaron «Start Me Up» de los Rolling Stones en la publicidad.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-009.mp3?h=02091baf"
   },
   {
    "id": "hechos-tecnologia-010",
@@ -2940,7 +3263,8 @@
    "anio": 1992,
    "titular": "Se manda el primer SMS de la historia: «Merry Christmas»",
    "dato": "Se mandó desde una computadora a un celular.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-010.mp3?h=d572a427"
   },
   {
    "id": "hechos-tecnologia-011",
@@ -2949,7 +3273,8 @@
    "anio": 2007,
    "titular": "Netflix empieza a ofrecer películas por internet",
    "dato": "Hasta ahí alquilaba DVDs por correo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-011.mp3?h=7091956a"
   },
   {
    "id": "hechos-tecnologia-012",
@@ -2958,7 +3283,8 @@
    "anio": 2008,
    "titular": "Se lanza Spotify en algunos países de Europa",
    "dato": "Es una empresa sueca.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-012.mp3?h=d8fb9ed7"
   },
   {
    "id": "hechos-tecnologia-013",
@@ -2967,7 +3293,8 @@
    "anio": 2001,
    "titular": "Se lanza Wikipedia, la enciclopedia que escribe cualquiera",
    "dato": "Hoy tiene más de 60 millones de artículos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-013.mp3?h=2a546d9a"
   },
   {
    "id": "hechos-tecnologia-014",
@@ -2976,7 +3303,8 @@
    "anio": 2009,
    "titular": "Se crea el primer bloque de Bitcoin",
    "dato": "Su creador firma como Satoshi Nakamoto y nadie sabe quién es.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-014.mp3?h=d9846dec"
   },
   {
    "id": "hechos-tecnologia-015",
@@ -2985,7 +3313,8 @@
    "anio": 1994,
    "titular": "Sony lanza la primera PlayStation en Japón",
    "dato": "Fue la primera consola en vender 100 millones.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-015.mp3?h=f34479f7"
   },
   {
    "id": "hechos-tecnologia-016",
@@ -2994,7 +3323,8 @@
    "anio": 1989,
    "titular": "Nintendo lanza el Game Boy",
    "dato": "Venía con el Tetris.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-016.mp3?h=a9f8b4f1"
   },
   {
    "id": "hechos-tecnologia-017",
@@ -3003,7 +3333,8 @@
    "anio": 2006,
    "titular": "Nintendo lanza la Wii, que se juega moviendo el control",
    "dato": "El Wii Sports venía de regalo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-017.mp3?h=03fd038f"
   },
   {
    "id": "hechos-tecnologia-018",
@@ -3012,7 +3343,8 @@
    "anio": 2016,
    "titular": "Todo el mundo sale a la calle a cazar Pokémon con el celular",
    "dato": "Lo bajaron 500 millones de personas en dos meses.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-018.mp3?h=fd2425fa"
   },
   {
    "id": "hechos-tecnologia-019",
@@ -3021,7 +3353,8 @@
    "anio": 1984,
    "titular": "Apple lanza la primera Macintosh",
    "dato": "Su publicidad se pasó en el Super Bowl.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-019.mp3?h=5fc2daa1"
   },
   {
    "id": "hechos-tecnologia-020",
@@ -3030,7 +3363,8 @@
    "anio": 1991,
    "titular": "La World Wide Web se abre al público",
    "dato": "La inventó Tim Berners-Lee en el CERN, en Suiza.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-020.mp3?h=515399a0"
   },
   {
    "id": "hechos-tecnologia-021",
@@ -3039,7 +3373,8 @@
    "anio": 1994,
    "titular": "Jeff Bezos funda Amazon, que vende libros por internet",
    "dato": "Arrancó en su garaje.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-021.mp3?h=8df86ec8"
   },
   {
    "id": "hechos-tecnologia-022",
@@ -3048,7 +3383,8 @@
    "anio": 1999,
    "titular": "Se funda Mercado Libre en Argentina",
    "dato": "Marcos Galperin lo armó mientras estudiaba en Estados Unidos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-022.mp3?h=616d71d8"
   },
   {
    "id": "hechos-tecnologia-023",
@@ -3057,7 +3393,8 @@
    "anio": 1983,
    "titular": "Sale a la venta el primer celular, que pesaba casi un kilo",
    "dato": "El Motorola DynaTAC, «el ladrillo».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-023.mp3?h=f8f35f2b"
   },
   {
    "id": "hechos-tecnologia-024",
@@ -3066,7 +3403,8 @@
    "anio": 2001,
    "titular": "Apple presenta el iPod: «mil canciones en tu bolsillo»",
    "dato": "Tenía una ruedita para pasar los temas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-024.mp3?h=31f333c4"
   },
   {
    "id": "hechos-tecnologia-025",
@@ -3075,7 +3413,8 @@
    "anio": 2010,
    "titular": "Apple presenta el iPad",
    "dato": "Lo presentó Steve Jobs sentado en un sillón.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-025.mp3?h=ec7d422b"
   },
   {
    "id": "hechos-tecnologia-026",
@@ -3084,7 +3423,8 @@
    "anio": 1982,
    "titular": "Sale a la venta el primer disco compacto",
    "dato": "El primer CD fabricado fue un disco de ABBA.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-026.mp3?h=927a2e20"
   },
   {
    "id": "hechos-tecnologia-027",
@@ -3093,7 +3433,8 @@
    "anio": 1979,
    "titular": "Sony lanza el walkman",
    "dato": "Fue el primer reproductor de casetes de bolsillo.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-027.mp3?h=e37d358b"
   },
   {
    "id": "hechos-tecnologia-028",
@@ -3102,7 +3443,8 @@
    "anio": 2008,
    "titular": "Sale el primer celular con Android",
    "dato": "Tenía teclado deslizable.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-028.mp3?h=80f259e9"
   },
   {
    "id": "hechos-tecnologia-029",
@@ -3111,7 +3453,8 @@
    "anio": 2005,
    "titular": "Se lanza Google Maps",
    "dato": "Ese mismo año salió Google Earth.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-029.mp3?h=f33cb2d7"
   },
   {
    "id": "hechos-tecnologia-030",
@@ -3120,7 +3463,8 @@
    "anio": 2003,
    "titular": "El Concorde, el avión más rápido de pasajeros, hace su último vuelo",
    "dato": "Cruzaba el Atlántico en tres horas y media.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-030.mp3?h=3764eedd"
   },
   {
    "id": "hechos-tecnologia-031",
@@ -3129,7 +3473,8 @@
    "anio": 1996,
    "titular": "Nace la oveja Dolly, el primer mamífero clonado",
    "dato": "Se llamó así por la cantante Dolly Parton.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-031.mp3?h=26026267"
   },
   {
    "id": "hechos-tecnologia-032",
@@ -3138,7 +3483,8 @@
    "anio": 2021,
    "titular": "Lanzan el telescopio espacial James Webb",
    "dato": "Despegó el 25 de diciembre.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-032.mp3?h=ef2fb21c"
   },
   {
    "id": "hechos-tecnologia-033",
@@ -3147,7 +3493,8 @@
    "anio": 1978,
    "titular": "Nace Louise Brown, la primera bebé de probeta",
    "dato": "En Inglaterra.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-033.mp3?h=d83220fd"
   },
   {
    "id": "hechos-tecnologia-034",
@@ -3156,7 +3503,8 @@
    "anio": 2017,
    "titular": "Sale Fortnite",
    "dato": "Su modo «battle royale» explotó en pocos meses.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-034.mp3?h=d7bc86bd"
   },
   {
    "id": "hechos-tecnologia-035",
@@ -3165,7 +3513,8 @@
    "anio": 1984,
    "titular": "Un programador ruso inventa el Tetris",
    "dato": "Se llamaba Alekséi Pázhitnov.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-035.mp3?h=66de5cc7"
   },
   {
    "id": "hechos-tecnologia-036",
@@ -3174,7 +3523,8 @@
    "anio": 1972,
    "titular": "Atari lanza el Pong, uno de los primeros videojuegos",
    "dato": "Era un ping-pong con dos rayitas.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-036.mp3?h=0ecf3453"
   },
   {
    "id": "hechos-tecnologia-037",
@@ -3183,7 +3533,8 @@
    "anio": 1999,
    "titular": "Microsoft lanza el MSN Messenger",
    "dato": "Tenía zumbidos y emoticones.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-037.mp3?h=148f1919"
   },
   {
    "id": "hechos-tecnologia-038",
@@ -3192,7 +3543,8 @@
    "anio": 1996,
    "titular": "Sale el Tamagotchi, la mascota virtual",
    "dato": "Si no le dabas de comer, se moría.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-038.mp3?h=a85ac19a"
   },
   {
    "id": "hechos-tecnologia-039",
@@ -3201,7 +3553,8 @@
    "anio": 2015,
    "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
    "dato": "Fue la primera vez que un cohete así volvía entero.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-039.mp3?h=47901eb1"
   },
   {
    "id": "hechos-tecnologia-040",
@@ -3210,7 +3563,8 @@
    "anio": 2023,
    "titular": "Elon Musk le cambia el nombre a Twitter: ahora se llama X",
    "dato": "El pajarito se reemplazó por una X.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-040.mp3?h=f325d90f"
   },
   {
    "id": "hechos-tecnologia-041",
@@ -3219,7 +3573,8 @@
    "anio": 1957,
    "titular": "La Unión Soviética lanza el Sputnik, el primer satélite artificial",
    "dato": "Empezó la carrera espacial.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-041.mp3?h=4d0212df"
   },
   {
    "id": "hechos-tecnologia-042",
@@ -3228,7 +3583,8 @@
    "anio": 2003,
    "titular": "Se termina de descifrar el genoma humano",
    "dato": "Llevó 13 años.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-042.mp3?h=eb509958"
   },
   {
    "id": "hechos-tecnologia-043",
@@ -3237,7 +3593,8 @@
    "anio": 2004,
    "titular": "Google lanza Gmail con un giga de espacio",
    "dato": "Lo anunció el 1.º de abril y muchos creyeron que era una broma.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-043.mp3?h=85b71fef"
   },
   {
    "id": "hechos-tecnologia-044",
@@ -3246,7 +3603,8 @@
    "anio": 1985,
    "titular": "Sale el Super Mario Bros. para la Nintendo",
    "dato": "Es uno de los juegos más vendidos de la historia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-044.mp3?h=35586165"
   },
   {
    "id": "hechos-tecnologia-045",
@@ -3255,7 +3613,8 @@
    "anio": 1876,
    "titular": "Graham Bell patenta el teléfono",
    "dato": "La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-045.mp3?h=5189fdc4"
   },
   {
    "id": "hechos-tecnologia-046",
@@ -3264,7 +3623,8 @@
    "anio": 1879,
    "titular": "Edison presenta una lamparita eléctrica que dura muchas horas",
    "dato": "Su filamento era de carbón.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-046.mp3?h=9e4397b6"
   },
   {
    "id": "hechos-tecnologia-047",
@@ -3273,7 +3633,8 @@
    "anio": 1920,
    "titular": "Desde la terraza del Teatro Coliseo se hace la primera transmisión de radio en Argentina",
    "dato": "Transmitieron la ópera «Parsifal».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-047.mp3?h=3b5b6a94"
   },
   {
    "id": "hechos-tecnologia-048",
@@ -3282,7 +3643,8 @@
    "anio": 1928,
    "titular": "Alexander Fleming descubre la penicilina por accidente",
    "dato": "Por un hongo que creció en una placa olvidada.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-048.mp3?h=d4ac16b9"
   },
   {
    "id": "hechos-tecnologia-049",
@@ -3291,7 +3653,8 @@
    "anio": 1967,
    "titular": "René Favaloro hace el primer bypass coronario",
    "dato": "Fue en Cleveland, Estados Unidos.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-049.mp3?h=13dc847e"
   },
   {
    "id": "hechos-tecnologia-050",
@@ -3300,7 +3663,8 @@
    "anio": 1946,
    "titular": "Presentan la ENIAC, una de las primeras computadoras",
    "dato": "Ocupaba una habitación entera.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-050.mp3?h=42d4c162"
   },
   {
    "id": "hechos-tecnologia-051",
@@ -3309,7 +3673,8 @@
    "anio": 1971,
    "titular": "Se manda el primer correo electrónico",
    "dato": "Ahí se empezó a usar la arroba en las direcciones.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-051.mp3?h=d1db1fe5"
   },
   {
    "id": "hechos-tecnologia-052",
@@ -3318,7 +3683,8 @@
    "anio": 2000,
    "titular": "Sony lanza la PlayStation 2",
    "dato": "Es la consola más vendida de la historia.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-052.mp3?h=6d7e119e"
   },
   {
    "id": "hechos-tecnologia-053",
@@ -3327,7 +3693,8 @@
    "anio": 2001,
    "titular": "Microsoft lanza su primera consola, la Xbox",
    "dato": "Su juego estrella fue el «Halo».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-053.mp3?h=cde58b8f"
   },
   {
    "id": "hechos-tecnologia-054",
@@ -3336,7 +3703,8 @@
    "anio": 2017,
    "titular": "Nintendo lanza la Switch, que se usa en la tele o en la mano",
    "dato": "Se separan los controles a los costados.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-054.mp3?h=20a7ba3f"
   },
   {
    "id": "hechos-tecnologia-055",
@@ -3345,7 +3713,8 @@
    "anio": 2007,
    "titular": "Amazon lanza el Kindle, el lector de libros electrónicos",
    "dato": "Se agotó en cinco horas y media.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-055.mp3?h=30d19b6a"
   },
   {
    "id": "hechos-tecnologia-056",
@@ -3354,7 +3723,8 @@
    "anio": 2015,
    "titular": "Sale a la venta el Apple Watch",
    "dato": "El primer reloj de Apple.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-056.mp3?h=761d2b8e"
   },
   {
    "id": "hechos-tecnologia-057",
@@ -3363,7 +3733,8 @@
    "anio": 2012,
    "titular": "Se lanza Tinder: deslizar a la derecha o a la izquierda",
    "dato": "Al principio funcionaba solo en universidades.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-057.mp3?h=a1486593"
   },
   {
    "id": "hechos-tecnologia-058",
@@ -3372,7 +3743,8 @@
    "anio": 2011,
    "titular": "Se lanza Snapchat, con fotos que se borran solas",
    "dato": "Su logo es un fantasmita.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-058.mp3?h=df3f4c45"
   },
   {
    "id": "hechos-tecnologia-059",
@@ -3381,7 +3753,8 @@
    "anio": 1999,
    "titular": "Napster permite bajar música gratis de otras computadoras",
    "dato": "Lo cerraron por juicios de las discográficas y de Metallica.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-059.mp3?h=7511a565"
   },
   {
    "id": "hechos-tecnologia-060",
@@ -3390,7 +3763,8 @@
    "anio": 2002,
    "titular": "Se lanza Fotolog: una foto por día y comentarios",
    "dato": "En Argentina fue furor entre los adolescentes.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-060.mp3?h=0c42c77c"
   },
   {
    "id": "hechos-tecnologia-061",
@@ -3399,7 +3773,8 @@
    "anio": 2004,
    "titular": "Nace Taringa!, la comunidad argentina de «posts»",
    "dato": "«Inteligencia colectiva».",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-061.mp3?h=e46880be"
   },
   {
    "id": "hechos-tecnologia-062",
@@ -3408,7 +3783,8 @@
    "anio": 2019,
    "titular": "Se publica la primera foto de un agujero negro",
    "dato": "Parecía una dona naranja.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-062.mp3?h=01e6e246"
   },
   {
    "id": "hechos-tecnologia-063",
@@ -3417,7 +3793,9 @@
    "anio": 2012,
    "titular": "El robot Curiosity aterriza en Marte",
    "dato": "Lo bajaron colgando de una «grúa» con cohetes.",
-   "fuera": false
+   "fuera": false,
+   "voz": "voz/hechos-tecnologia-063.mp3?h=06924733"
   }
- ]
+ ],
+ "vozPrueba": "voz/prueba.mp3?h=42645014"
 }
