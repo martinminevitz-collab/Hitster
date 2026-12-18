@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261218e">
+<link rel="stylesheet" href="menu.css?v=20261218f">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -41,7 +41,31 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
     repeating-linear-gradient(181.3deg,transparent 0 44px,rgba(255,230,180,.10) 44px 52px,transparent 52px 97px),
     linear-gradient(97deg,var(--wood),var(--wood-2) 38%,var(--wood-3) 66%,var(--wood-2));
   background-attachment:fixed}
-#app{height:100%;overflow-y:auto;position:relative}
+#app{height:100%;overflow-y:auto;position:relative;z-index:1}
+/* fondos de la mesa: uno al azar por partida (state.fondo). Sin fondo = el principal (el de body). */
+#mesa-fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:none}
+#mesa-fx[data-f]{display:block}
+#mesa-fx[data-f="baldosa"]{background:linear-gradient(rgba(10,8,6,.5),rgba(10,8,6,.5)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='%23E9E2D3'/%3E%3Cpath d='M40 6 L52 28 L74 40 L52 52 L40 74 L28 52 L6 40 L28 28Z' fill='%23B9472F' opacity='.8'/%3E%3Ccircle cx='40' cy='40' r='9' fill='%231F4E56'/%3E%3Cpath d='M0 0h14L0 14zM80 0H66l14 14zM0 80h14L0 66zM80 80H66l14-14z' fill='%231F4E56' opacity='.75'/%3E%3Crect x='.5' y='.5' width='79' height='79' fill='none' stroke='%23CFC4AE'/%3E%3C/svg%3E") #E9E2D3}
+#mesa-fx[data-f="jazz"]{background:url(fondos/jazz.svg) center/cover #1A0F0C}
+#mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
+#mesa-fx[data-f="recital"]{background:radial-gradient(ellipse 90% 40% at 50% 100%,rgba(122,92,255,.18),transparent 70%),#0A0912}
+#mesa-fx .haz{position:absolute;top:-6%;width:26%;height:125%;transform-origin:50% 0;mix-blend-mode:screen;filter:blur(14px);will-change:transform;
+  background:linear-gradient(180deg,var(--c) 0%,transparent 92%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);opacity:.32;animation:fx-barre var(--t) ease-in-out var(--d) infinite alternate}
+#mesa-fx .haz::after{content:"";position:absolute;left:50%;top:0;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:var(--c);filter:blur(10px)}
+@keyframes fx-barre{0%{transform:rotate(var(--a1))}100%{transform:rotate(var(--a2))}}
+#mesa-fx .flash{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 30%,rgba(255,255,255,.12),transparent 70%);animation:fx-flash 2.6s steps(1) infinite;opacity:0}
+@keyframes fx-flash{0%,100%{opacity:0}46%{opacity:1}50%{opacity:0}54%{opacity:.7}58%{opacity:0}}
+#mesa-fx .publico{position:absolute;left:-3%;right:-3%;bottom:-2%;height:22%}
+#mesa-fx .publico>div{position:absolute;inset:0;will-change:transform}#mesa-fx .publico svg{width:100%;height:100%;display:block}
+#mesa-fx .p1{top:18%!important;animation:fx-salto 1.05s ease-in-out infinite alternate}#mesa-fx .p2{opacity:.8;animation:fx-salto .9s ease-in-out .3s infinite alternate}
+@keyframes fx-salto{from{transform:translateY(0)}to{transform:translateY(5%)}}
+#mesa-fx[data-f="boliche"]{background:#0B0816}
+#mesa-fx .piso{position:absolute;inset:-2px;display:grid;grid-template-columns:repeat(16,1fr);grid-auto-rows:calc(100% / 10);gap:4px;padding:4px}
+#mesa-fx .piso i{border-radius:7px;background:var(--c);opacity:var(--b)}#mesa-fx .piso i.v{animation:fx-prende var(--t) ease-in-out var(--d) infinite}
+@keyframes fx-prende{0%,100%{opacity:var(--b)}50%{opacity:var(--o)}}
+#mesa-fx .glow{position:absolute;width:55%;aspect-ratio:1;border-radius:50%;filter:blur(70px);opacity:.28;mix-blend-mode:screen;animation:fx-vaga 9s ease-in-out infinite alternate}
+@keyframes fx-vaga{from{transform:translate(0,0)}to{transform:translate(var(--x),var(--y))}}
+@media (prefers-reduced-motion:reduce){#mesa-fx *{animation:none!important}}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
 button:disabled{cursor:not-allowed;opacity:.42}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
@@ -94,7 +118,6 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 [data-th="fiesta-y-casamiento"]{--back:#3A1550;--back-line:#FFD86B;--accent:#E83E8C;--motif:radial-gradient(circle at 18% 20%,#FFD86B 0 1.6px,transparent 2.4px),radial-gradient(circle at 80% 26%,#5CE1E6 0 1.6px,transparent 2.4px),radial-gradient(circle at 30% 78%,#FF6FA8 0 1.6px,transparent 2.4px),radial-gradient(circle at 72% 82%,#FFD86B 0 1.2px,transparent 2px),radial-gradient(circle at 50% 50%,rgba(255,255,255,.22) 0 22%,transparent 23%),repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,216,107,.16) 0 10deg,transparent 10deg 20deg),linear-gradient(170deg,#5B1E73,#2A0E3C)}
 [data-th="one-hit-wonders"]{--back:#0F4C5C;--back-line:#FFE066;--accent:#F2A541;--motif:radial-gradient(circle at 50% 50%,transparent 0 30%,rgba(255,224,102,.22) 30% 33%,transparent 33% 42%,rgba(255,224,102,.14) 42% 45%,transparent 45%),linear-gradient(160deg,#137083,#0B3440)}
 [data-th="hip-hop-rap-y-trap"]{--back:#121212;--back-line:#F5C518;--accent:#F5C518;--motif:radial-gradient(circle at 22% 24%,rgba(255,61,127,.55) 0 3px,transparent 6px),radial-gradient(circle at 76% 70%,rgba(0,200,255,.45) 0 2.5px,transparent 6px),radial-gradient(circle at 64% 22%,rgba(245,197,24,.5) 0 2px,transparent 5px),repeating-linear-gradient(-30deg,rgba(245,197,24,.13) 0 3px,transparent 3px 14px),linear-gradient(180deg,#1C1C1C,#0A0A0A)}
-[data-th="futbol-y-mundiales"]{--back:#1F7A3A;--back-line:#FFFFFF;--accent:#2FA34F;--motif:radial-gradient(circle at 50% 50%,transparent 0 17%,rgba(255,255,255,.75) 17% 19%,transparent 19%),linear-gradient(180deg,transparent 0 calc(50% - 1px),rgba(255,255,255,.75) calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px)),repeating-linear-gradient(180deg,#22843F 0 14%,#1C6F35 14% 28%)}
 [data-th="series-y-tv"]{--back:#141C3A;--back-line:#7FD3FF;--accent:#3A8DDE;--motif:repeating-linear-gradient(180deg,rgba(127,211,255,.10) 0 1px,transparent 1px 4px),linear-gradient(90deg,#E9E9E9 0 14.28%,#F2D13C 14.28% 28.56%,#3CC6D6 28.56% 42.84%,#3BB54A 42.84% 57.12%,#C94FC2 57.12% 71.4%,#D9373A 71.4% 85.68%,#2F49B5 85.68%) top/100% 16% no-repeat,radial-gradient(ellipse at 50% 55%,#24346B,#0E1430)}
 [data-th="dibujitos-e-infantiles"]{--back:#FFB627;--back-line:#FFFFFF;--accent:#F26B3A;--motif:radial-gradient(circle at 20% 22%,#FF5D8F 0 7%,transparent 7.5%),radial-gradient(circle at 78% 30%,#4CC9F0 0 6%,transparent 6.5%),radial-gradient(circle at 30% 78%,#7BD389 0 6%,transparent 6.5%),radial-gradient(circle at 74% 76%,#B388EB 0 7%,transparent 7.5%),radial-gradient(circle at 52% 52%,rgba(255,255,255,.35) 0 18%,transparent 18.5%),linear-gradient(160deg,#FFC94A,#FF9F1C)}
 /* Videojuegos: pantalla de arcade con grilla de píxeles y un control */
@@ -324,13 +347,14 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 }
 </style>
 
+<div id="mesa-fx" aria-hidden="true"></div>
 <div id="app"></div>
 <div id="toast" class="toast" hidden></div>
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261218e"></script>
-<script src="menu.js?v=20261218e"></script>
+<script src="ranking.js?v=20261218f"></script>
+<script src="menu.js?v=20261218f"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -490,6 +514,7 @@ function newGame(){
   state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:FR()||HE()?null:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
+  state.fondo=elegirFondo();
   state.equipos=EQ();
   if(state.equipos){syncM();const idx=setup.names.map((n,i)=>n.trim()?i:-1).filter(i=>i>=0);state.players.forEach((p,j)=>p.miembros=(setup.miembros[idx[j]]||[]).slice())}
   if(!state.equipos)Ranking.registrar(names);
@@ -729,7 +754,7 @@ function layoutPantalla(tw,th,n){
 
 /* ---------- piezas ---------- */
 function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s.y)}"><span class="band"><span class="yr">${s.y}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
-const TH_LABEL={"hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-memes":"Memes","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","futbol-y-mundiales":"Fútbol","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
+const TH_LABEL={"hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-memes":"Memes","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
 const deckTh=()=>esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":"todos"):MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
@@ -1090,6 +1115,32 @@ function viewWin(){
 }
 
 /* ---------- render + animaciones ---------- */
+/* ---------- fondo de la mesa ---------- */
+// el principal ("") sale más seguido; el del diario solo en ¿Cuándo pasó?
+function elegirFondo(){
+  if(Math.random()<.4)return "";
+  const otros=["baldosa","recital","boliche","jazz"].concat(HE()?["diario"]:[]);
+  return otros[Math.floor(Math.random()*otros.length)];
+}
+let fondoPuesto=null;
+function ponerFondo(f){
+  if(f===fondoPuesto)return;fondoPuesto=f;
+  const fx=document.getElementById("mesa-fx");if(!fx)return;
+  if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
+  fx.dataset.f=f;fx.innerHTML=f==="recital"?fxRecital():f==="boliche"?fxBoliche():"";
+}
+function fxRecital(){
+  let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+  const H=[["#B04DFF",12,-18,24],["#2FD3E0",37,22,-16],["#FFB547",62,-20,18],["#FF5DA2",87,16,-22]];
+  const gente=(fill,off)=>{let g="";for(let x=off;x<1040;x+=34+R()*18){const y=60+R()*30;g+=`<circle cx="${x}" cy="${y}" r="${17+R()*5}"/><rect x="${x-29}" y="${y+13}" width="58" height="160" rx="26"/>`;if(R()<.3)g+=`<path d="M${x+12} ${y+6} L${x+30+R()*10} ${y-70}" stroke="${fill}" stroke-width="12" stroke-linecap="round"/>`}return `<svg viewBox="0 0 1000 200" preserveAspectRatio="none"><g fill="${fill}">${g}</g></svg>`};
+  return H.map(([c,x,a1,a2],i)=>`<div class="haz" style="left:${x-13}%;--c:${c};--a1:${a1}deg;--a2:${a2}deg;--t:${3.2+i*.7}s;--d:-${i*1.3}s"></div>`).join("")
+    +`<div class="flash"></div><div class="publico"><div class="p2">${gente("#120f1c",-10)}</div><div class="p1">${gente("#050409",5)}</div></div>`;
+}
+function fxBoliche(){
+  const C=["#FF3EA5","#2FD3E0","#FFD23F","#8B5CFF","#1ED760"],R=Math.random;let p="";
+  for(let i=0;i<160;i++){const v=R()<.22;p+=`<i ${v?"class=v ":""}style="--c:${C[Math.floor(R()*5)]};--b:${(.07+R()*.08).toFixed(2)};--o:${(.32+R()*.14).toFixed(2)};--t:${(6+R()*6).toFixed(1)}s;--d:-${(R()*12).toFixed(1)}s"></i>`}
+  return `<div class="piso">${p}</div><div class="glow" style="background:#FF3EA5;left:-10%;top:-15%;--x:30%;--y:20%"></div><div class="glow" style="background:#2FD3E0;right:-10%;bottom:-20%;--x:-30%;--y:-15%;animation-duration:11s"></div>`;
+}
 function render(){
   const inGame=state&&state.phase!=="win";
   $app.style.overflowY=inGame?"hidden":"auto";$app.style.overflowX=inGame?"hidden":""; // durante el giro de la mesa las líneas pasan por las esquinas
@@ -1102,6 +1153,7 @@ function render(){
   const menu=ui.screen==="menu"||ui.screen==="ranking";
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
   const pant=menu?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
+  ponerFondo(state&&(pant==="game"||pant==="win")&&state.fondo||"");
   $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
