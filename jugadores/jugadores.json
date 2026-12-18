@@ -1,4 +1,14 @@
 {
+ "ana": {
+  "nombre": "Ana",
+  "foto": "ana.webp",
+  "canje": "ana-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "ana-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "ana-robo.mp4",
+  "roboTam": "360x450"
+ },
  "fede": {
   "nombre": "Fede",
   "foto": "fede.webp",
@@ -9,6 +19,16 @@
   "festejoTam": "360x360",
   "canjeTam": "360x360"
  },
+ "fer": {
+  "nombre": "Fer",
+  "foto": "fer.webp",
+  "canje": "fer-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "fer-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "fer-robo.mp4",
+  "roboTam": "360x450"
+ },
  "fran": {
   "nombre": "Fran",
   "foto": "fran.webp",
@@ -18,6 +38,16 @@
   "roboTam": "360x454",
   "festejoTam": "360x454",
   "canjeTam": "360x454"
+ },
+ "gabi": {
+  "nombre": "Gabi",
+  "foto": "gabi.webp",
+  "canje": "gabi-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "gabi-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "gabi-robo.mp4",
+  "roboTam": "360x450"
  },
  "giuly": {
   "nombre": "Giuly",
@@ -69,6 +99,16 @@
   "festejoTam": "360x454",
   "canjeTam": "360x454"
  },
+ "majo": {
+  "nombre": "Majo",
+  "foto": "majo.webp",
+  "canje": "majo-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "majo-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "majo-robo.mp4",
+  "roboTam": "360x450"
+ },
  "marcos": {
   "nombre": "Marcos",
   "foto": "marcos.webp",
@@ -88,6 +128,26 @@
   "roboTam": "360x454",
   "festejoTam": "360x454",
   "canjeTam": "360x454"
+ },
+ "mati": {
+  "nombre": "Mati",
+  "foto": "mati.webp",
+  "canje": "mati-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "mati-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "mati-robo.mp4",
+  "roboTam": "360x450"
+ },
+ "milo": {
+  "nombre": "Milo",
+  "foto": "milo.webp",
+  "canje": "milo-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "milo-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "milo-robo.mp4",
+  "roboTam": "360x450"
  },
  "nahue": {
   "nombre": "Nahue",
@@ -111,6 +171,16 @@
    "Marto",
    "Sofi"
   ]
+ },
+ "raquel": {
+  "nombre": "Raquel",
+  "foto": "raquel.webp",
+  "canje": "raquel-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "raquel-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "raquel-robo.mp4",
+  "roboTam": "360x450"
  },
  "roxana": {
   "nombre": "Roxana",
@@ -141,5 +211,15 @@
   "roboTam": "360x454",
   "festejoTam": "360x454",
   "canjeTam": "360x454"
+ },
+ "tomi": {
+  "nombre": "Tomi",
+  "foto": "tomi.webp",
+  "canje": "tomi-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "tomi-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "tomi-robo.mp4",
+  "roboTam": "360x450"
  }
 }
