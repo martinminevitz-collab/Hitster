@@ -45,7 +45,6 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 /* fondos de la mesa: uno al azar por partida (state.fondo). Sin fondo = el principal (el de body). */
 #mesa-fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:none}
 #mesa-fx[data-f]{display:block}
-#mesa-fx[data-f="baldosa"]{background:linear-gradient(rgba(10,8,6,.5),rgba(10,8,6,.5)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='%23E9E2D3'/%3E%3Cpath d='M40 6 L52 28 L74 40 L52 52 L40 74 L28 52 L6 40 L28 28Z' fill='%23B9472F' opacity='.8'/%3E%3Ccircle cx='40' cy='40' r='9' fill='%231F4E56'/%3E%3Cpath d='M0 0h14L0 14zM80 0H66l14 14zM0 80h14L0 66zM80 80H66l14-14z' fill='%231F4E56' opacity='.75'/%3E%3Crect x='.5' y='.5' width='79' height='79' fill='none' stroke='%23CFC4AE'/%3E%3C/svg%3E") #E9E2D3}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz.svg) center/cover #1A0F0C}
 #mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
 #mesa-fx[data-f="recital"]{background:radial-gradient(ellipse 90% 40% at 50% 100%,rgba(122,92,255,.18),transparent 70%),#0A0912}
@@ -223,7 +222,6 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw.sel{border-color:#1ED760}
 .fsw i{display:block;width:64px;height:42px;border-radius:8px;background-size:cover;background-position:center}
 .fsw i[data-f="principal"]{background:radial-gradient(circle at 30% 20%,#1d5e3a,transparent 60%),radial-gradient(circle at 80% 90%,#1b2f5e,transparent 60%),#121212}
-.fsw i[data-f="baldosa"]{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Crect width='80' height='80' fill='%23E9E2D3'/%3E%3Cpath d='M40 6 L52 28 L74 40 L52 52 L40 74 L28 52 L6 40 L28 28Z' fill='%23B9472F' opacity='.8'/%3E%3Ccircle cx='40' cy='40' r='9' fill='%231F4E56'/%3E%3C/svg%3E") 0 0/32px,#E9E2D3;filter:brightness(.6)}
 .fsw i[data-f="recital"]{background:conic-gradient(from 160deg at 50% 0,transparent 0 10deg,rgba(176,77,255,.6) 14deg,transparent 22deg 30deg,rgba(47,211,224,.55) 34deg,transparent 42deg),linear-gradient(transparent 70%,#000 70%),#0A0912}
 .fsw i[data-f="boliche"]{background:repeating-conic-gradient(#FF3EA5 0 25%,#0B0816 0 50%) 0 0/16px 16px;opacity:.85}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz.svg);background-color:#1A0F0C}
@@ -1131,7 +1129,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["baldosa","Baldosa"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 function guardarFondo(f){try{localStorage.setItem(FONDO_KEY,f)}catch(e){}}
