@@ -1,7 +1,7 @@
 # nombre: Hip hop, rap y trap
 # playlist: 4WUz1GvAHtd9O9f0juavaQ
 # formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
-The Sugarhill Gang | Rapper's Delight | 1979 | ok-año, ok-versión, spotify:0hYnLnEWVlMH7BRQ951BGY
+The Sugarhill Gang | Rapper's Delight | 1979 | ok-año, ok-versión, spotify:47IhWX6mbjA3SINku3LObQ
 Grandmaster Flash & The Furious Five | The Message | 1982 | fuera, spotify:5g52MCuuPbV4vsKKMTZl0q
 Run-DMC | It's Tricky | 1986 | fuera
 Beastie Boys | (You Gotta) Fight for Your Right (To Party!) | 1986 | ok-versión, spotify:5ODVxUulyknEVXwjDaZpkp

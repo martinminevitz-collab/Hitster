@@ -2261,10 +2261,10 @@
    "mazo": "hechos-deportes",
    "titulo": "Lanús en América",
    "anio": 2013,
-   "titular": "Lanús gana la Copa Sudamericana",
+   "titular": "Lanús gana su primera Copa Sudamericana",
    "dato": "Le ganó la final a Ponte Preta.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-056.mp3?h=7a5bc7c9"
+   "voz": "voz/hechos-deportes-056.mp3?h=90dc02c0"
   },
   {
    "id": "hechos-deportes-057",
@@ -2365,6 +2365,16 @@
    "dato": "El pebetero se prendió en el Obelisco.",
    "fuera": false,
    "voz": "voz/hechos-deportes-066.mp3?h=79eb957a"
+  },
+  {
+   "id": "hechos-deportes-067",
+   "mazo": "hechos-deportes",
+   "titulo": "Lanús bicampeón",
+   "anio": 2025,
+   "titular": "Lanús gana su segunda Copa Sudamericana",
+   "dato": "Le ganó la final a Atlético Mineiro por penales, en Asunción.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-067.mp3?h=5fc1db72"
   },
   {
    "id": "hechos-famosos-001",

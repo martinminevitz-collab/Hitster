@@ -33006,25 +33006,25 @@
         "reserva": false,
         "okAnio": true,
         "okVersion": true,
-        "spotify": "0hYnLnEWVlMH7BRQ951BGY",
+        "spotify": "47IhWX6mbjA3SINku3LObQ",
         "youtube": null
       },
-      "spotify": "0hYnLnEWVlMH7BRQ951BGY",
-      "duracion_ms": 170960,
+      "spotify": "47IhWX6mbjA3SINku3LObQ",
+      "duracion_ms": 877040,
       "verificacion": {
-        "fecha": "2026-11-20",
+        "fecha": "2026-12-19",
         "estado": "ok",
         "motivos": [
-          "version_dudosa: compilado"
+          "disco_posterior"
         ],
         "spotify": {
-          "id": "0hYnLnEWVlMH7BRQ951BGY",
-          "nombre": "Rapper's Delight",
+          "id": "47IhWX6mbjA3SINku3LObQ",
+          "nombre": "Rapper's Delight - Long Version",
           "artistas": "The Sugarhill Gang",
-          "disco": "Rapmania: The Roots Of Rap",
+          "disco": "Rapper's Delight: The Best Of The Sugarhill Gang",
           "tipo": "compilation",
-          "fecha": "2003-08-12",
-          "isrc": "USA560682752"
+          "fecha": "1996-07-16",
+          "isrc": "USRH10300072"
         },
         "musicbrainz": {
           "fecha": "1979",
