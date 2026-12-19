@@ -1171,6 +1171,7 @@ function fxBoliche(){
   return `<div class="piso">${p}</div><div class="glow" style="background:#FF3EA5;left:-10%;top:-15%;--x:30%;--y:20%"></div><div class="glow" style="background:#2FD3E0;right:-10%;bottom:-20%;--x:-30%;--y:-15%;animation-duration:11s"></div>`;
 }
 function render(){
+  if(hayVersionNueva&&!state)actualizarSiSePuede();
   const inGame=state&&state.phase!=="win";
   $app.style.overflowY=inGame?"hidden":"auto";$app.style.overflowX=inGame?"hidden":""; // durante el giro de la mesa las líneas pasan por las esquinas
   // para animar el cambio de turno: dónde estaba cada línea antes de redibujar
@@ -1362,6 +1363,27 @@ Ranking.alCambiar(()=>{if(ui.screen==="menu"||ui.screen==="ranking")Menu.alCambi
 Menu.alJugar=id=>{if(!id)return;useMazo(id);ui.mezclar=esMix(MAZO);setup.tokens=Math.min(setup.tokens,maxTok());ui.screen=null;render();$app.scrollTop=0};
 async function start(data){await loadSongs();Ranking.sincronizar();if(data&&data.state){state=data.state;useMazo(state.mazo||"rock-nacional");ui.flipDone=true}else{Menu.abrir(MAZO);ui.screen="menu"}render();Spotify.init(()=>{if(!state)render()})}
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+// actualización automática: si en GitHub hay una versión más nueva que la que se cargó, se recarga sola
+// (solo fuera de una partida: si hay una en curso o recién terminada, espera a que se vuelva al menú)
+var hayVersionNueva=false; // var (no let): render() la lee antes de llegar a esta línea
+async function revisarVersion(){
+  try{
+    const r=await fetch(location.pathname,{method:"HEAD",cache:"no-store"});
+    const lm=r.headers.get("last-modified");if(!lm)return;
+    const nueva=new Date(lm).getTime(),cargada=new Date(document.lastModified).getTime();
+    if(!(nueva>cargada+1000))return;
+    if(sessionStorage.getItem("hitster-recargado")===lm)return; // ya se intentó con esta versión: no recargar en bucle
+    hayVersionNueva=lm;actualizarSiSePuede();
+  }catch(e){}
+}
+async function actualizarSiSePuede(){
+  if(!hayVersionNueva||state)return;
+  try{sessionStorage.setItem("hitster-recargado",hayVersionNueva);await fetch(location.pathname,{cache:"reload"})}catch(e){}
+  location.reload();
+}
+revisarVersion();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")revisarVersion()});
+setInterval(revisarVersion,10*60*1000);
 window.claude?.hot?.snapshot?.(()=>({state}));
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 </script>
