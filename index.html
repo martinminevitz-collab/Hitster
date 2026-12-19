@@ -46,6 +46,12 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:none}
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz.svg) center/cover #1A0F0C}
+#mesa-fx[data-f="radio"]{background:url(fondos/radio.svg) center/cover #18161b}
+#mesa-fx[data-f="laser"]{background:url(fondos/laser.svg) center/cover #04060a}
+#mesa-fx[data-f="guirnaldas"]{background:url(fondos/guirnaldas.svg) center/cover #0a0f24}
+#mesa-fx[data-f="consola"]{background:url(fondos/consola.svg) center/cover #0d0e10}
+#mesa-fx[data-f="cassettes"]{background:url(fondos/cassettes.svg) center/cover #101013}
+#mesa-fx[data-f="fogon"]{background:url(fondos/fogon.svg) center/cover #050816}
 #mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
 #mesa-fx[data-f="recital"]{background:radial-gradient(ellipse 90% 40% at 50% 100%,rgba(122,92,255,.18),transparent 70%),#0A0912}
 #mesa-fx .haz{position:absolute;top:-6%;width:26%;height:125%;transform-origin:50% 0;mix-blend-mode:screen;filter:blur(14px);will-change:transform;
@@ -218,12 +224,14 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .quit.orient{right:auto;left:2px}
 .quitizq{position:absolute;top:2px;left:2px;display:flex;gap:6px;z-index:3}.quitizq .quit{position:static}
 .fondos{display:flex;flex-wrap:wrap;gap:8px}
-.fsw{display:grid;justify-items:center;gap:4px;font-size:12px;padding:5px;border-radius:12px;border:2px solid transparent;background:rgba(255,255,255,.06);color:inherit;cursor:pointer}
-.fsw.sel{border-color:#1ED760}
+.fondos .fsw{display:grid;justify-items:center;gap:4px;font-size:12px;padding:5px;border-radius:12px;border:2px solid transparent;background:rgba(255,255,255,.06);color:inherit;cursor:pointer}
+.fondos .fsw.sel{border-color:#1ED760}
 .fsw i{display:block;width:64px;height:42px;border-radius:8px;background-size:cover;background-position:center}
 .fsw i[data-f="principal"]{background:radial-gradient(circle at 30% 20%,#1d5e3a,transparent 60%),radial-gradient(circle at 80% 90%,#1b2f5e,transparent 60%),#121212}
 .fsw i[data-f="recital"]{background:conic-gradient(from 160deg at 50% 0,transparent 0 10deg,rgba(176,77,255,.6) 14deg,transparent 22deg 30deg,rgba(47,211,224,.55) 34deg,transparent 42deg),linear-gradient(transparent 70%,#000 70%),#0A0912}
 .fsw i[data-f="boliche"]{background:repeating-conic-gradient(#FF3EA5 0 25%,#0B0816 0 50%) 0 0/16px 16px;opacity:.85}
+.fsw i[data-f="radio"],.fsw i[data-f="laser"],.fsw i[data-f="guirnaldas"],.fsw i[data-f="consola"],.fsw i[data-f="cassettes"],.fsw i[data-f="fogon"]{background-color:#111}
+.fsw i[data-f="radio"]{background-image:url(fondos/radio.svg)}.fsw i[data-f="laser"]{background-image:url(fondos/laser.svg)}.fsw i[data-f="guirnaldas"]{background-image:url(fondos/guirnaldas.svg)}.fsw i[data-f="consola"]{background-image:url(fondos/consola.svg)}.fsw i[data-f="cassettes"]{background-image:url(fondos/cassettes.svg)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon.svg)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz.svg);background-color:#1A0F0C}
 .fsw i[data-f="diario"]{background-image:url(fondos/diario.svg);background-color:#1E1A14}
 .rail{position:absolute;transform:rotate(var(--rot));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;padding:4px 6px}
@@ -1129,7 +1137,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["radio","Radio"],["laser","Láseres"],["guirnaldas","Guirnaldas"],["consola","Consola"],["cassettes","Cassettes"],["fogon","Fogón"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 function guardarFondo(f){try{localStorage.setItem(FONDO_KEY,f)}catch(e){}}
