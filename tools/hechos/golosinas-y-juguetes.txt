@@ -1,0 +1,61 @@
+# nombre: Golosinas, juguetes y marcas
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El Tamagotchi | 1996 | Sale el Tamagotchi, la mascota virtual | Si no le dabas de comer, se moría.
+Nace la Coca-Cola | 1886 | Un farmacéutico de Atlanta inventa la Coca-Cola | Al principio se vendía como remedio.
+Llega la Coca-Cola | 1942 | Empieza a venderse la Coca-Cola en Argentina | Primero llegó a Buenos Aires.
+El Mantecol | 1940 | Una familia griega crea el Mantecol | Es una receta parecida a la halva griega.
+El Bon o Bon | 1984 | Arcor lanza el Bon o Bon | Hoy se vende en decenas de países.
+El alfajor Havanna | 1947 | Nace Havanna en Mar del Plata | Empezó como confitería frente al mar.
+La Nutella | 1964 | Ferrero lanza la Nutella | Es italiana.
+El huevo Kinder | 1974 | Sale el huevo Kinder Sorpresa | Con un juguete adentro.
+El Chupa Chups | 1958 | Nace el Chupa Chups en España | El logo lo dibujó Salvador Dalí.
+Los M&M's | 1941 | Salen los M&M's | Se hicieron para que los soldados llevaran chocolate que no se derritiera.
+La Oreo | 1912 | Sale la galletita Oreo | Es la más vendida del mundo.
+El Kit Kat | 1935 | Sale el Kit Kat | Al principio se llamaba de otra forma.
+El Toblerone | 1908 | Sale el chocolate Toblerone | Su forma imita la de los Alpes suizos.
+El Ferrero Rocher | 1982 | Sale el Ferrero Rocher | Viene en papelito dorado.
+Las Pringles | 1968 | Salen las papas Pringles | El que las inventó pidió que lo enterraran en un tubo.
+Los Doritos | 1966 | Salen los Doritos | Nacieron en Disneylandia.
+La Red Bull | 1987 | Sale a la venta la Red Bull | Es austríaca, aunque la receta viene de Tailandia.
+La Coca Zero | 2005 | Lanzan la Coca-Cola Zero | Sin azúcar.
+La Coca light | 1982 | Lanzan la Coca-Cola light | En Estados Unidos se llama Diet Coke.
+La Sprite | 1961 | Sale la Sprite | Es de la misma empresa que la Coca-Cola.
+La Fanta | 1940 | Nace la Fanta en Alemania | Se inventó porque no podían conseguir los ingredientes de la Coca-Cola.
+La primera Quilmes | 1890 | Sale la primera cerveza Quilmes | La cervecería la fundó un inmigrante alemán.
+El Fernet Branca | 1845 | Nace el Fernet Branca en Milán | En Argentina se toma con Coca, sobre todo en Córdoba.
+Gatorade | 1965 | Inventan el Gatorade | Para el equipo de fútbol americano de la Universidad de Florida, los «Gators».
+Nesquik | 1948 | Nestlé lanza el Nesquik | En Estados Unidos primero se llamó «Quik».
+McDonald's en Argentina | 1986 | Abre el primer McDonald's de Argentina | En Belgrano.
+Nace el Big Mac | 1968 | McDonald's lanza el Big Mac en todo Estados Unidos | «Dos carnes, salsa especial, lechuga, queso…».
+La Cajita Feliz | 1979 | McDonald's lanza la Cajita Feliz | Con un juguete de regalo.
+Starbucks en Argentina | 2008 | Abre el primer Starbucks de Argentina | En el shopping Alto Palermo.
+Nace Barbie | 1959 | Sale la muñeca Barbie | Su nombre completo es Barbara Millicent Roberts.
+Los ladrillitos LEGO | 1958 | LEGO patenta su ladrillito con encastre | La empresa es danesa.
+El cubo Rubik | 1974 | Ernő Rubik inventa su cubo | Era profesor de arquitectura en Hungría.
+El Monopoly | 1935 | Sale el Monopoly | Había que comprar calles y cobrar alquiler.
+La masa Play-Doh | 1956 | Sale la masa Play-Doh | Primero se inventó para limpiar empapelados.
+El hula hula | 1958 | El hula hula se vuelve furor en Estados Unidos | Se vendieron millones en pocos meses.
+El Slinky | 1945 | Sale el Slinky, el resorte que baja escaleras | Lo inventó un ingeniero naval.
+Los Hot Wheels | 1968 | Salen los autitos Hot Wheels | Los primeros fueron 16 modelos.
+Los Transformers | 1984 | Salen los juguetes Transformers | Autos que se convierten en robots.
+El Furby | 1998 | Sale el Furby | Aprendía a «hablar» de a poco.
+Las cartas Pokémon | 1996 | Salen las cartas de Pokémon en Japón | Algunas cartas hoy valen fortunas.
+El Uno | 1971 | Sale el juego de cartas Uno | Lo inventó un peluquero de Ohio.
+El Jenga | 1983 | Sale el Jenga | La palabra quiere decir «construir» en suajili.
+El Twister | 1966 | Sale el Twister | Mano derecha, círculo rojo.
+El Trivial | 1981 | Sale el Trivial Pursuit | Lo inventaron en Canadá.
+La Polly Pocket | 1989 | Sale la Polly Pocket | Una casita que entraba en el bolsillo.
+El Beyblade | 1999 | Salen los trompos Beyblade en Japón | «¡Let it rip!».
+El Señor Cara de Papa | 1952 | Sale el Señor Cara de Papa | Fue el primer juguete con propaganda en la tele.
+La pizarra mágica | 1960 | Sale la pizarra mágica de dos perillas | En inglés se llama Etch A Sketch.
+Las Nerf | 1969 | Sale la primera pelota Nerf | Era de goma espuma para jugar adentro de la casa.
+El Simon | 1978 | Sale el Simon, el juego de luces y sonidos | Había que repetir la secuencia de colores.
+Las Bratz | 2001 | Salen las muñecas Bratz | Le hicieron competencia a Barbie.
+Las Crocs | 2002 | Salen las Crocs | Se pensaron para navegar.
+Las Havaianas | 1962 | Salen las ojotas Havaianas en Brasil | Se inspiraron en las sandalias japonesas.
+Las Converse All Star | 1917 | Salen las zapatillas Converse All Star | Se hicieron para jugar al básquet.
+Nace Nike | 1971 | La marca pasa a llamarse Nike y estrena su pipa | El logo costó 35 dólares.
+Nace Adidas | 1949 | Adolf Dassler funda Adidas | Su hermano fundó Puma, al otro lado del río.
+Nace Zara | 1975 | Abre la primera tienda Zara en España | En La Coruña.
+Nace IKEA | 1943 | Se funda IKEA en Suecia | El fundador tenía 17 años.

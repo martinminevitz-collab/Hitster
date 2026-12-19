@@ -1,0 +1,36 @@
+# nombre: Inventos y objetos
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+La birome | 1943 | László Bíró patenta en Argentina la birome | Le puso el nombre junto con su socio Meyne: Bi-ro-me.
+El colectivo | 1928 | Unos taxistas de Buenos Aires inventan el colectivo | Llevaban varios pasajeros por un precio fijo.
+Las huellas digitales | 1891 | Juan Vucetich crea su sistema para identificar personas por las huellas digitales | Trabajaba en la policía de La Plata.
+El microondas | 1947 | Sale a la venta el primer horno microondas | Medía casi dos metros.
+El control remoto | 1955 | Sale el primer control remoto inalámbrico para la tele | Funcionaba con luz, como una linterna.
+La tele en colores | 1980 | Empieza la televisión en colores en Argentina | El Mundial 78 se transmitió en colores al exterior, pero acá se vio en blanco y negro.
+El cajero automático | 1967 | Se instala el primer cajero automático del mundo | En un banco de Londres.
+El código de barras | 1974 | Se escanea por primera vez un código de barras en un supermercado | Fue un paquete de chicles.
+El Post-it | 1980 | Salen a la venta los Post-it | Nacieron de un pegamento que «no pegaba bien».
+El velcro | 1955 | Se patenta el velcro | Al inventor se le ocurrió al ver los abrojos pegados a su perro.
+El cierre | 1913 | Se inventa el cierre relámpago como lo conocemos hoy | Se hizo famoso en las botas de goma.
+La cinta Scotch | 1930 | Sale la cinta adhesiva transparente Scotch | La hizo la empresa 3M.
+Los jeans | 1873 | Levi Strauss patenta los pantalones de jean con remaches | Eran para los mineros.
+El semáforo | 1914 | Se instala el primer semáforo eléctrico | En Cleveland, Estados Unidos.
+El aire acondicionado | 1902 | Willis Carrier inventa el aire acondicionado | Era para una imprenta, no para la gente.
+La tarjeta de crédito | 1950 | Sale la primera tarjeta de crédito, la Diners Club | Al fundador se le ocurrió cuando se olvidó la billetera en un restaurante.
+El VHS | 1976 | Sale el VHS | Le ganó la «guerra» al Betamax.
+El DVD | 1996 | Sale a la venta el DVD | Primero en Japón.
+El pendrive | 2000 | Salen los primeros pendrives | Tenían 8 megas.
+La Polaroid | 1948 | Sale la cámara Polaroid, que imprime la foto al instante | A su inventor se le ocurrió por una pregunta de su hija.
+La fotocopiadora | 1959 | Sale la primera fotocopiadora automática | La Xerox 914.
+El cine | 1895 | Los hermanos Lumière hacen la primera función de cine | En París.
+El primer auto | 1886 | Karl Benz patenta el primer automóvil | Tenía tres ruedas.
+El Ford T | 1908 | Sale el Ford T, el auto para todos | «De cualquier color, siempre que sea negro».
+La máquina de escribir | 1868 | Se patenta la máquina de escribir | Ahí nació el teclado QWERTY.
+Los pañales descartables | 1961 | Salen los pañales Pampers | Antes se usaban de tela.
+El ascensor | 1857 | Se instala el primer ascensor de pasajeros seguro | Era de Otis, en Nueva York.
+El lavavajillas | 1886 | Josephine Cochrane patenta el lavavajillas | Quería que no se le rompieran los platos.
+La dinamita | 1867 | Alfred Nobel patenta la dinamita | Con su fortuna creó los premios Nobel.
+El teléfono | 1876 | Graham Bell patenta el teléfono | La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».
+La lamparita | 1879 | Edison presenta una lamparita eléctrica que dura muchas horas | Su filamento era de carbón.
+El walkman | 1979 | Sony lanza el walkman | Fue el primer reproductor de casetes de bolsillo.
+El CD | 1982 | Sale a la venta el primer disco compacto | El primer CD fabricado fue un disco de ABBA.

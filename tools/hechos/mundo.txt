@@ -3,7 +3,7 @@
 # Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
 Cae el Muro de Berlín | 1989 | Cae el Muro de Berlín y se abre la frontera entre las dos Alemanias | Fue el 9 de noviembre, de noche.
 Atentado a las Torres Gemelas | 2001 | Dos aviones chocan contra las Torres Gemelas en Nueva York | Fue el 11 de septiembre.
-El hombre en la Luna | 1969 | Neil Armstrong pisa la Luna: «un pequeño paso para el hombre» | Con el Apolo 11.
+fuera | El hombre en la Luna | 1969 | Neil Armstrong pisa la Luna: «un pequeño paso para el hombre» | Con el Apolo 11.
 La OMS declara la pandemia | 2020 | La Organización Mundial de la Salud declara que el coronavirus es una pandemia | Fue el 11 de marzo.
 Chernóbil | 1986 | Explota un reactor de la central nuclear de Chernóbil | Hoy queda en Ucrania; entonces era la Unión Soviética.
 Se hunde el Titanic | 1912 | Se hunde el Titanic en su primer viaje | Chocó contra un iceberg en el Atlántico Norte.
@@ -42,7 +42,7 @@ Plaza Tiananmén | 1989 | Un hombre solo frena una fila de tanques en la plaza T
 Pearl Harbor | 1941 | Japón ataca la base de Pearl Harbor y Estados Unidos entra en la Segunda Guerra | Fue el 7 de diciembre.
 Empieza la Segunda Guerra | 1939 | Alemania invade Polonia y empieza la Segunda Guerra Mundial | Fue el 1.º de septiembre.
 Empieza la Primera Guerra | 1914 | Empieza la Primera Guerra Mundial | Después del asesinato del archiduque Francisco Fernando.
-Explota el Challenger | 1986 | Explota el transbordador espacial Challenger poco después de despegar | Viajaba una maestra que iba a dar clases desde el espacio.
+fuera | Explota el Challenger | 1986 | Explota el transbordador espacial Challenger poco después de despegar | Viajaba una maestra que iba a dar clases desde el espacio.
 Asesinan a Gandhi | 1948 | Asesinan a Mahatma Gandhi | Pocos meses después de la independencia de la India.
 Costa Concordia | 2012 | El crucero Costa Concordia choca contra una roca y queda volcado en Italia | El capitán abandonó el barco antes que los pasajeros.
 Toma del Capitolio | 2021 | Seguidores de Trump toman el Capitolio de Estados Unidos | Fue el 6 de enero.
@@ -57,7 +57,7 @@ La primera vacuna del COVID | 2020 | Una mujer de 90 años en Inglaterra es la p
 Nace la ONU | 1945 | Se funda la Organización de las Naciones Unidas | Argentina fue uno de los países fundadores.
 Hong Kong vuelve a China | 1997 | El Reino Unido le devuelve Hong Kong a China | Había sido colonia británica durante más de 150 años.
 Crisis de los misiles | 1962 | Estados Unidos y la Unión Soviética quedan al borde de una guerra nuclear por misiles en Cuba | Duró trece días.
-Gagarin en el espacio | 1961 | Yuri Gagarin es el primer ser humano en viajar al espacio | Dio una vuelta a la Tierra.
+fuera | Gagarin en el espacio | 1961 | Yuri Gagarin es el primer ser humano en viajar al espacio | Dio una vuelta a la Tierra.
 Muere Stalin | 1953 | Muere Iósif Stalin | Gobernó la Unión Soviética casi treinta años.
 Atentado en la maratón de Boston | 2013 | Explotan dos bombas en la llegada de la maratón de Boston | Las habían escondido en ollas a presión.
 Atentado en el Bataclan | 2015 | Atacan la sala de conciertos Bataclan y otros lugares de París | Murieron 130 personas.
@@ -68,4 +68,4 @@ Lula presidente | 2002 | Lula da Silva gana por primera vez la presidencia de Br
 Muere Chávez | 2013 | Muere Hugo Chávez | Lo reemplazó Nicolás Maduro.
 Golpe en Chile | 1973 | Un golpe militar derroca a Salvador Allende y bombardean La Moneda | Fue un 11 de septiembre.
 Terremoto en México | 1985 | Un terremoto destruye parte de la Ciudad de México | Fue el 19 de septiembre; en esa misma fecha hubo otro en 2017.
-«Houston, tenemos un problema» | 1970 | Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna | Volvieron sanos y salvos.
+fuera | «Houston, tenemos un problema» | 1970 | Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna | Volvieron sanos y salvos.

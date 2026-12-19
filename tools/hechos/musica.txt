@@ -1,0 +1,44 @@
+# nombre: Música
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Recitales históricos y separaciones de bandas. Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+La despedida de Soda | 1997 | Soda Stereo hace su último concierto en River: «¡Gracias totales!» | Se llamó «El último concierto».
+Vuelve Soda Stereo | 2007 | Soda Stereo vuelve a tocar con la gira «Me verás volver» | Hicieron seis River seguidos.
+Taylor Swift en River | 2023 | Taylor Swift toca en River y se suspende un show por la lluvia | Travis Kelce la vino a ver.
+Coldplay hace diez River | 2022 | Coldplay toca diez veces en River | Un récord para una banda extranjera.
+Michael Jackson en River | 1993 | Michael Jackson toca en River | Con la gira «Dangerous».
+Los Stones en Argentina | 1995 | Los Rolling Stones tocan por primera vez en Argentina | Cinco shows en River.
+Queen en Vélez | 1981 | Queen toca en Vélez | Fue el primer gran recital de rock internacional en estadios argentinos.
+Se separan los Beatles | 1970 | Paul McCartney anuncia que se va de los Beatles y la banda se termina | Ese año salió «Let It Be».
+Woodstock | 1969 | Medio millón de personas van a un festival en una granja de Nueva York: Woodstock | Tres días de «paz y música».
+Live Aid | 1985 | Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez | El show de Queen es uno de los más recordados.
+Shakira y JLo en el Super Bowl | 2020 | Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl | Shakira hizo un «ululeo» que se volvió meme.
+Adiós Sui Generis | 1975 | Sui Generis se despide en un Luna Park repleto | Charly García y Nito Mestre; quedó grabado en una película.
+Vuelve Serú Girán | 1992 | Serú Girán se vuelve a juntar y llena River | La gira se llamó «Serú '92».
+El último show de los Redondos | 2001 | Patricio Rey y sus Redonditos de Ricota dan su último recital | Nunca más volvieron a tocar juntos.
+Mercedes Sosa vuelve del exilio | 1982 | Mercedes Sosa vuelve del exilio y canta en el Teatro Ópera | Hizo varias funciones a sala llena.
+El último concierto de los Beatles | 1969 | Los Beatles tocan por última vez en vivo, en una terraza de Londres | La policía subió a pedirles que bajaran el volumen.
+Los Beatles en la tele | 1964 | Los Beatles tocan en el show de Ed Sullivan y los ve medio Estados Unidos | Lo vieron unos 73 millones de personas.
+Elvis en la tele | 1956 | Elvis Presley canta en el show de Ed Sullivan | Más adelante lo filmaron solo de la cintura para arriba.
+Se disuelve Led Zeppelin | 1980 | Led Zeppelin se separa tras la muerte de su baterista | John Bonham.
+Tributo a Freddie | 1992 | Se hace un gran recital homenaje a Freddie Mercury en Wembley | Tocaron Elton John, Metallica, David Bowie y muchos más.
+Se separa Oasis | 2009 | Noel Gallagher se va de Oasis después de una pelea con su hermano Liam | Fue antes de un show en París.
+Vuelve Oasis | 2025 | Los hermanos Gallagher se amigan y Oasis vuelve a tocar en vivo | La gira pasó por Argentina.
+Geri deja las Spice Girls | 1998 | Geri Halliwell, la Spice pelirroja, se va de las Spice Girls | Era «Ginger Spice».
+Robbie deja Take That | 1995 | Robbie Williams se va de Take That | Después tuvo una carrera solista enorme.
+Ricky deja Menudo | 1989 | Ricky Martin se va de Menudo | En Menudo los cambiaban cuando crecían.
+Se separa Destiny's Child | 2005 | Destiny's Child anuncia que se separa | Beyoncé siguió como solista.
+Zayn deja One Direction | 2015 | Zayn Malik se va de One Direction | Al año siguiente la banda se tomó una pausa.
+Se separa RBD | 2008 | RBD, la banda de «Rebelde», anuncia que se separa | Volvieron a juntarse en 2023.
+Se separa Daft Punk | 2021 | Daft Punk anuncia que se separa con un video | En el video uno de los robots explotaba.
+El primer Rock in Rio | 1985 | Se hace el primer Rock in Rio, en Brasil | Tocaron Queen, AC/DC y Ozzy Osbourne.
+El primer Cosquín Rock | 2001 | Se hace el primer Cosquín Rock | Fue en la plaza Próspero Molina, la misma del festival de folklore.
+El primer Lollapalooza argentino | 2014 | Se hace el primer Lollapalooza en Argentina | Fue en el Hipódromo de San Isidro.
+El primer Cosquín | 1961 | Se hace el primer Festival de Folklore de Cosquín | Se hace todos los eneros en Córdoba.
+El primer B.A. Rock | 1970 | Se hace el primer Buenos Aires Rock, el festival que juntó al rock nacional | Lo organizaba la revista Pelo.
+Guns N' Roses en River | 1992 | Guns N' Roses toca en River | Hubo disturbios afuera del estadio.
+Madonna en River | 1993 | Madonna toca en River con la gira «The Girlie Show» | Fue su primer recital en Argentina.
+Paul McCartney en River | 1993 | Paul McCartney toca por primera vez en Argentina | En River.
+U2 en River | 1998 | U2 toca en River con la gira «PopMart» | Tenían un limón gigante en el escenario.
+AC/DC en River | 2009 | AC/DC toca tres noches en River | Se grabó el DVD «Live at River Plate».
+Live 8 | 2005 | Se hace Live 8, recitales en varias ciudades del mundo a la vez | Pink Floyd volvió a tocar junto después de 24 años.
+Los Stones en Cuba | 2016 | Los Rolling Stones dan un recital gratis en La Habana | Fue el primer show de una gran banda de rock en Cuba.

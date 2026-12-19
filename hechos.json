@@ -5,6 +5,14 @@
    "nombre": "Argentina"
   },
   {
+   "id": "hechos-ciencia-y-espacio",
+   "nombre": "Ciencia y espacio"
+  },
+  {
+   "id": "hechos-cine-y-series",
+   "nombre": "Cine y series"
+  },
+  {
    "id": "hechos-deportes",
    "nombre": "Deportes"
   },
@@ -13,12 +21,24 @@
    "nombre": "Famosos"
   },
   {
+   "id": "hechos-golosinas-y-juguetes",
+   "nombre": "Golosinas, juguetes y marcas"
+  },
+  {
+   "id": "hechos-inventos",
+   "nombre": "Inventos y objetos"
+  },
+  {
    "id": "hechos-memes",
    "nombre": "Memes y virales"
   },
   {
    "id": "hechos-mundo",
    "nombre": "Mundo"
+  },
+  {
+   "id": "hechos-musica",
+   "nombre": "Música"
   },
   {
    "id": "hechos-tecnologia",
@@ -675,6 +695,1016 @@
    "dato": "Renunció el ministro de Salud, Ginés González García.",
    "fuera": false,
    "voz": "voz/hechos-argentina-065.mp3?h=861354d7"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-001",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El hombre en la Luna",
+   "anio": 1969,
+   "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
+   "dato": "Con el Apolo 11.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-001.mp3?h=b6aa6bef"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-002",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Gagarin en el espacio",
+   "anio": 1961,
+   "titular": "Yuri Gagarin es el primer ser humano en viajar al espacio",
+   "dato": "Dio una vuelta a la Tierra.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-002.mp3?h=58568fc7"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-003",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Explota el Challenger",
+   "anio": 1986,
+   "titular": "Explota el transbordador espacial Challenger poco después de despegar",
+   "dato": "Viajaba una maestra que iba a dar clases desde el espacio.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-003.mp3?h=9e50ee4e"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-004",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "«Houston, tenemos un problema»",
+   "anio": 1970,
+   "titular": "Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna",
+   "dato": "Volvieron sanos y salvos.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-004.mp3?h=5b484502"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-005",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La oveja Dolly",
+   "anio": 1996,
+   "titular": "Nace la oveja Dolly, el primer mamífero clonado",
+   "dato": "Se llamó así por la cantante Dolly Parton.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-005.mp3?h=26026267"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-006",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Telescopio James Webb",
+   "anio": 2021,
+   "titular": "Lanzan el telescopio espacial James Webb",
+   "dato": "Despegó el 25 de diciembre.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-006.mp3?h=ef2fb21c"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-007",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El primer bebé de probeta",
+   "anio": 1978,
+   "titular": "Nace Louise Brown, la primera bebé de probeta",
+   "dato": "En Inglaterra.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-007.mp3?h=d83220fd"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-008",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El cohete que aterriza",
+   "anio": 2015,
+   "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
+   "dato": "Fue la primera vez que un cohete así volvía entero.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-008.mp3?h=47901eb1"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-009",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El Sputnik",
+   "anio": 1957,
+   "titular": "La Unión Soviética lanza el Sputnik, el primer satélite artificial",
+   "dato": "Empezó la carrera espacial.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-009.mp3?h=4d0212df"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-010",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El genoma humano",
+   "anio": 2003,
+   "titular": "Se termina de descifrar el genoma humano",
+   "dato": "Llevó 13 años.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-010.mp3?h=eb509958"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-011",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La penicilina",
+   "anio": 1928,
+   "titular": "Alexander Fleming descubre la penicilina por accidente",
+   "dato": "Por un hongo que creció en una placa olvidada.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-011.mp3?h=d4ac16b9"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-012",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El bypass de Favaloro",
+   "anio": 1967,
+   "titular": "René Favaloro hace el primer bypass coronario",
+   "dato": "Fue en Cleveland, Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-012.mp3?h=13dc847e"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-013",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La foto del agujero negro",
+   "anio": 2019,
+   "titular": "Se publica la primera foto de un agujero negro",
+   "dato": "Parecía una dona naranja.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-013.mp3?h=01e6e246"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-014",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Curiosity en Marte",
+   "anio": 2012,
+   "titular": "El robot Curiosity aterriza en Marte",
+   "dato": "Lo bajaron colgando de una «grúa» con cohetes.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-014.mp3?h=06924733"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-015",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La perra Laika",
+   "anio": 1957,
+   "titular": "La perra Laika es el primer animal en dar vueltas a la Tierra",
+   "dato": "Viajó en el Sputnik 2.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-015.mp3?h=b68c913f"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-016",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La primera mujer en el espacio",
+   "anio": 1963,
+   "titular": "Valentina Tereshkova es la primera mujer en viajar al espacio",
+   "dato": "Era soviética.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-016.mp3?h=524138f2"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-017",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El primer paseo espacial",
+   "anio": 1965,
+   "titular": "Alexéi Leonov sale de su nave y flota en el espacio",
+   "dato": "Estuvo afuera unos 12 minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-017.mp3?h=2585467e"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-018",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El telescopio Hubble",
+   "anio": 1990,
+   "titular": "Lanzan el telescopio espacial Hubble",
+   "dato": "Al principio veía borroso y lo tuvieron que arreglar en el espacio.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-018.mp3?h=b3d9698b"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-019",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Plutón deja de ser planeta",
+   "anio": 2006,
+   "titular": "Los astrónomos deciden que Plutón ya no es un planeta",
+   "dato": "Pasó a ser un «planeta enano».",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-019.mp3?h=70a40963"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-020",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La foto de Plutón",
+   "anio": 2015,
+   "titular": "La sonda New Horizons pasa al lado de Plutón y le saca fotos",
+   "dato": "Tiene un corazón dibujado en la superficie.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-020.mp3?h=41b0b335"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-021",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Perseverance en Marte",
+   "anio": 2021,
+   "titular": "El robot Perseverance llega a Marte con un helicóptero chiquito",
+   "dato": "El helicóptero se llamaba Ingenuity.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-021.mp3?h=314f0677"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-022",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Despegan las Voyager",
+   "anio": 1977,
+   "titular": "Lanzan las sondas Voyager, que siguen viajando hasta hoy",
+   "dato": "Llevan un disco de oro con sonidos de la Tierra.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-022.mp3?h=2b506e3c"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-023",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La Voyager sale del sistema solar",
+   "anio": 2012,
+   "titular": "La Voyager 1 es la primera nave en salir del sistema solar",
+   "dato": "Tardó 35 años.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-023.mp3?h=7204f082"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-024",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Llega el cometa Halley",
+   "anio": 1986,
+   "titular": "Pasa el cometa Halley cerca de la Tierra",
+   "dato": "Vuelve cada 76 años.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-024.mp3?h=86e7bb06"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-025",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Un cometa choca contra Júpiter",
+   "anio": 1994,
+   "titular": "Los pedazos de un cometa chocan contra Júpiter",
+   "dato": "Se llamaba Shoemaker-Levy 9.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-025.mp3?h=c19b3b99"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-026",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La Estación Espacial",
+   "anio": 2000,
+   "titular": "Llegan los primeros astronautas a vivir en la Estación Espacial Internacional",
+   "dato": "Desde entonces nunca estuvo vacía.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-026.mp3?h=1e77662b"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-027",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El primer turista espacial",
+   "anio": 2001,
+   "titular": "Un millonario paga para viajar a la Estación Espacial",
+   "dato": "Dennis Tito pagó unos 20 millones de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-027.mp3?h=0490e0cb"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-028",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El primer trasplante de corazón",
+   "anio": 1967,
+   "titular": "Se hace el primer trasplante de corazón",
+   "dato": "Fue en Sudáfrica.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-028.mp3?h=13620eb6"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-029",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La vacuna contra la polio",
+   "anio": 1955,
+   "titular": "Se aprueba la vacuna de Salk contra la polio",
+   "dato": "Salk no la patentó.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-029.mp3?h=9626c527"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-030",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Se erradica la viruela",
+   "anio": 1980,
+   "titular": "La OMS declara que la viruela desapareció del mundo",
+   "dato": "Es la única enfermedad humana erradicada.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-030.mp3?h=dbe12b0a"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-031",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El bosón de Higgs",
+   "anio": 2012,
+   "titular": "Encuentran el bosón de Higgs, la «partícula de Dios»",
+   "dato": "En el acelerador de partículas de Suiza.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-031.mp3?h=348d47d5"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-032",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Ondas gravitacionales",
+   "anio": 2016,
+   "titular": "Anuncian que detectaron ondas gravitacionales, como había dicho Einstein",
+   "dato": "Venían de dos agujeros negros que chocaron.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-032.mp3?h=48ecf19d"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-033",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La doble hélice del ADN",
+   "anio": 1953,
+   "titular": "Watson y Crick presentan la forma de doble hélice del ADN",
+   "dato": "Usaron una foto de Rosalind Franklin.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-033.mp3?h=d369d7fe"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-034",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La teoría de la relatividad",
+   "anio": 1905,
+   "titular": "Einstein publica la teoría de la relatividad especial",
+   "dato": "E = mc².",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-034.mp3?h=0d9375b5"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-035",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El origen de las especies",
+   "anio": 1859,
+   "titular": "Darwin publica «El origen de las especies»",
+   "dato": "La teoría de la evolución.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-035.mp3?h=4ff47a2a"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-036",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Los rayos X",
+   "anio": 1895,
+   "titular": "Röntgen descubre los rayos X",
+   "dato": "La primera radiografía fue la mano de su esposa.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-036.mp3?h=1a004581"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-037",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Nobel para Marie Curie",
+   "anio": 1903,
+   "titular": "Marie Curie es la primera mujer en ganar un premio Nobel",
+   "dato": "Después ganó un segundo, en otra ciencia.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-037.mp3?h=1b95bd15"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-038",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "La vacuna contra la rabia",
+   "anio": 1885,
+   "titular": "Louis Pasteur prueba con éxito la vacuna contra la rabia",
+   "dato": "Se la dio a un chico mordido por un perro.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-038.mp3?h=f8e5b3e9"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-039",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Nobel para Houssay",
+   "anio": 1947,
+   "titular": "Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia",
+   "dato": "Por sus estudios sobre la hipófisis.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-039.mp3?h=e979b5ac"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-040",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Nobel para Leloir",
+   "anio": 1970,
+   "titular": "Luis Federico Leloir gana el Nobel de Química",
+   "dato": "Se le atribuye haber inventado la salsa golf.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-040.mp3?h=05fbc827"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-041",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Nobel para Milstein",
+   "anio": 1984,
+   "titular": "César Milstein gana el Nobel de Medicina",
+   "dato": "Por los anticuerpos monoclonales.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-041.mp3?h=dc89222b"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-042",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El ARSAT-1",
+   "anio": 2014,
+   "titular": "Lanzan el ARSAT-1, el primer satélite de comunicaciones hecho en Argentina",
+   "dato": "Despegó desde la Guayana Francesa.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-042.mp3?h=f165424c"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-043",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "El telescopio de Galileo",
+   "anio": 1609,
+   "titular": "Galileo apunta un telescopio al cielo",
+   "dato": "Vio las montañas de la Luna y las lunas de Júpiter.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-043.mp3?h=2c5c321e"
+  },
+  {
+   "id": "hechos-ciencia-y-espacio-044",
+   "mazo": "hechos-ciencia-y-espacio",
+   "titulo": "Las leyes de Newton",
+   "anio": 1687,
+   "titular": "Newton publica sus leyes del movimiento y la gravedad",
+   "dato": "Dicen que se inspiró viendo caer una manzana.",
+   "fuera": false,
+   "voz": "voz/hechos-ciencia-y-espacio-044.mp3?h=76c343b1"
+  },
+  {
+   "id": "hechos-cine-y-series-001",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empieza Friends",
+   "anio": 1994,
+   "titular": "Se estrena «Friends»",
+   "dato": "Duró diez temporadas.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-001.mp3?h=cbc75211"
+  },
+  {
+   "id": "hechos-cine-y-series-002",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Estreno de Titanic",
+   "anio": 1997,
+   "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
+   "dato": "Ganó 11 premios Oscar.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-002.mp3?h=c9251a26"
+  },
+  {
+   "id": "hechos-cine-y-series-003",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "DiCaprio gana el Oscar",
+   "anio": 2016,
+   "titular": "Leonardo DiCaprio por fin gana el Oscar",
+   "dato": "Por «El renacido».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-003.mp3?h=d3edd0d4"
+  },
+  {
+   "id": "hechos-cine-y-series-004",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Muñeca Brava",
+   "anio": 1998,
+   "titular": "Natalia Oreiro estrena «Muñeca Brava»",
+   "dato": "Fue un éxito en todo el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-004.mp3?h=9eef243d"
+  },
+  {
+   "id": "hechos-cine-y-series-005",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Casados con hijos",
+   "anio": 2005,
+   "titular": "Se estrena «Casados con hijos» con Guillermo Francella",
+   "dato": "La versión argentina de «Married with Children».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-005.mp3?h=ed95053c"
+  },
+  {
+   "id": "hechos-cine-y-series-006",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Rebelde Way",
+   "anio": 2002,
+   "titular": "Se estrena «Rebelde Way»",
+   "dato": "De ahí salió la banda Erreway.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-006.mp3?h=08e851a8"
+  },
+  {
+   "id": "hechos-cine-y-series-007",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Floricienta",
+   "anio": 2004,
+   "titular": "Se estrena «Floricienta» con Florencia Bertotti",
+   "dato": "Una Cenicienta moderna con canciones.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-007.mp3?h=23d4970c"
+  },
+  {
+   "id": "hechos-cine-y-series-008",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Chiquititas",
+   "anio": 1995,
+   "titular": "Se estrena «Chiquititas», de Cris Morena",
+   "dato": "Arrancó con Romina Yan como Belén.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-008.mp3?h=2bae7392"
+  },
+  {
+   "id": "hechos-cine-y-series-009",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Los Simuladores",
+   "anio": 2002,
+   "titular": "Se estrena «Los Simuladores»",
+   "dato": "Hicieron versiones en México, España, Chile y Rusia.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-009.mp3?h=b563a887"
+  },
+  {
+   "id": "hechos-cine-y-series-010",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Oscar para El secreto",
+   "anio": 2010,
+   "titular": "«El secreto de sus ojos» gana el Oscar a mejor película extranjera",
+   "dato": "Con Ricardo Darín y Soledad Villamil.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-010.mp3?h=06d405c1"
+  },
+  {
+   "id": "hechos-cine-y-series-011",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Oscar para La historia oficial",
+   "anio": 1986,
+   "titular": "«La historia oficial» es la primera película argentina en ganar el Oscar",
+   "dato": "Con Norma Aleandro y Héctor Alterio.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-011.mp3?h=af8aab23"
+  },
+  {
+   "id": "hechos-cine-y-series-012",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Relatos salvajes",
+   "anio": 2014,
+   "titular": "Se estrena «Relatos salvajes»",
+   "dato": "Estuvo nominada al Oscar.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-012.mp3?h=34e19c0d"
+  },
+  {
+   "id": "hechos-cine-y-series-013",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Final de Game of Thrones",
+   "anio": 2019,
+   "titular": "Termina «Game of Thrones» y medio mundo se queja del final",
+   "dato": "Duró ocho temporadas.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-013.mp3?h=d185438f"
+  },
+  {
+   "id": "hechos-cine-y-series-014",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empiezan Los Simpson",
+   "anio": 1989,
+   "titular": "Se estrena «Los Simpson» como serie propia",
+   "dato": "Es la serie animada más larga de la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-014.mp3?h=6687484a"
+  },
+  {
+   "id": "hechos-cine-y-series-015",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Violetta",
+   "anio": 2012,
+   "titular": "Se estrena «Violetta» con Tini Stoessel",
+   "dato": "La vieron chicos de todo el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-015.mp3?h=70de8685"
+  },
+  {
+   "id": "hechos-cine-y-series-016",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Casi Ángeles",
+   "anio": 2007,
+   "titular": "Se estrena «Casi Ángeles»",
+   "dato": "De ahí salió el grupo Teen Angels.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-016.mp3?h=de93741e"
+  },
+  {
+   "id": "hechos-cine-y-series-017",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Estreno de Avatar",
+   "anio": 2009,
+   "titular": "Se estrena «Avatar», de James Cameron, en 3D",
+   "dato": "Es la película más taquillera de la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-017.mp3?h=8f6b37a2"
+  },
+  {
+   "id": "hechos-cine-y-series-018",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "La primera Star Wars",
+   "anio": 1977,
+   "titular": "Se estrena la primera «Star Wars»",
+   "dato": "Hoy se la conoce como «Episodio IV».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-018.mp3?h=7dcf71fa"
+  },
+  {
+   "id": "hechos-cine-y-series-019",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Estreno de E.T.",
+   "anio": 1982,
+   "titular": "Se estrena «E.T., el extraterrestre»",
+   "dato": "«Mi casa… teléfono».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-019.mp3?h=2c764fe4"
+  },
+  {
+   "id": "hechos-cine-y-series-020",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "El Padrino",
+   "anio": 1972,
+   "titular": "Se estrena «El Padrino», con Marlon Brando",
+   "dato": "«Le haré una oferta que no podrá rechazar».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-020.mp3?h=a96abc47"
+  },
+  {
+   "id": "hechos-cine-y-series-021",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Tiburón",
+   "anio": 1975,
+   "titular": "Se estrena «Tiburón», de Steven Spielberg",
+   "dato": "Mucha gente dejó de meterse al mar ese verano.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-021.mp3?h=a5aea369"
+  },
+  {
+   "id": "hechos-cine-y-series-022",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Volver al futuro",
+   "anio": 1985,
+   "titular": "Se estrena «Volver al futuro»",
+   "dato": "Marty viaja en un DeLorean.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-022.mp3?h=5550f7cb"
+  },
+  {
+   "id": "hechos-cine-y-series-023",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Jurassic Park",
+   "anio": 1993,
+   "titular": "Se estrena «Jurassic Park»",
+   "dato": "Los dinosaurios se hicieron con computadora y con muñecos gigantes.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-023.mp3?h=c4b168d3"
+  },
+  {
+   "id": "hechos-cine-y-series-024",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Toy Story",
+   "anio": 1995,
+   "titular": "Se estrena «Toy Story», la primera película hecha toda por computadora",
+   "dato": "Es de Pixar.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-024.mp3?h=85e1c5eb"
+  },
+  {
+   "id": "hechos-cine-y-series-025",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "El Rey León",
+   "anio": 1994,
+   "titular": "Disney estrena «El Rey León»",
+   "dato": "«Hakuna matata».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-025.mp3?h=84ed7938"
+  },
+  {
+   "id": "hechos-cine-y-series-026",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Matrix",
+   "anio": 1999,
+   "titular": "Se estrena «Matrix»",
+   "dato": "¿Pastilla roja o pastilla azul?",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-026.mp3?h=d5fb68e2"
+  },
+  {
+   "id": "hechos-cine-y-series-027",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Shrek",
+   "anio": 2001,
+   "titular": "Se estrena «Shrek»",
+   "dato": "Ganó el primer Oscar a mejor película animada.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-027.mp3?h=2d93616c"
+  },
+  {
+   "id": "hechos-cine-y-series-028",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "El señor de los anillos",
+   "anio": 2001,
+   "titular": "Se estrena la primera película de «El señor de los anillos»",
+   "dato": "«La comunidad del anillo».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-028.mp3?h=6ef17087"
+  },
+  {
+   "id": "hechos-cine-y-series-029",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Buscando a Nemo",
+   "anio": 2003,
+   "titular": "Se estrena «Buscando a Nemo»",
+   "dato": "Dory tiene memoria de pez.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-029.mp3?h=cad57f30"
+  },
+  {
+   "id": "hechos-cine-y-series-030",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Frozen",
+   "anio": 2013,
+   "titular": "Disney estrena «Frozen»",
+   "dato": "«Libre soy» sonaba en todas las casas con chicos.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-030.mp3?h=335535ab"
+  },
+  {
+   "id": "hechos-cine-y-series-031",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Avengers: Endgame",
+   "anio": 2019,
+   "titular": "Se estrena «Avengers: Endgame»",
+   "dato": "Por un tiempo fue la más taquillera de la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-031.mp3?h=07b63da0"
+  },
+  {
+   "id": "hechos-cine-y-series-032",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "El mago de Oz",
+   "anio": 1939,
+   "titular": "Se estrena «El mago de Oz» con Judy Garland",
+   "dato": "Una de las primeras películas famosas en colores.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-032.mp3?h=832b6de6"
+  },
+  {
+   "id": "hechos-cine-y-series-033",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Blancanieves",
+   "anio": 1937,
+   "titular": "Disney estrena «Blancanieves y los siete enanitos»",
+   "dato": "Fue su primer largometraje.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-033.mp3?h=1c0c9082"
+  },
+  {
+   "id": "hechos-cine-y-series-034",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Psicosis",
+   "anio": 1960,
+   "titular": "Se estrena «Psicosis», de Hitchcock",
+   "dato": "La escena de la ducha.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-034.mp3?h=9ab5b682"
+  },
+  {
+   "id": "hechos-cine-y-series-035",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Rocky",
+   "anio": 1976,
+   "titular": "Se estrena «Rocky» con Sylvester Stallone",
+   "dato": "La escena de las escaleras de Filadelfia.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-035.mp3?h=e2b27d28"
+  },
+  {
+   "id": "hechos-cine-y-series-036",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Grease",
+   "anio": 1978,
+   "titular": "Se estrena «Grease» con John Travolta y Olivia Newton-John",
+   "dato": "«You're the One That I Want».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-036.mp3?h=12ede288"
+  },
+  {
+   "id": "hechos-cine-y-series-037",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Mi pobre angelito",
+   "anio": 1990,
+   "titular": "Se estrena «Mi pobre angelito»",
+   "dato": "Kevin se queda solo en Navidad.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-037.mp3?h=39f2f519"
+  },
+  {
+   "id": "hechos-cine-y-series-038",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Forrest Gump",
+   "anio": 1994,
+   "titular": "Se estrena «Forrest Gump» con Tom Hanks",
+   "dato": "«La vida es como una caja de bombones».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-038.mp3?h=593d9249"
+  },
+  {
+   "id": "hechos-cine-y-series-039",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Pulp Fiction",
+   "anio": 1994,
+   "titular": "Se estrena «Pulp Fiction», de Tarantino",
+   "dato": "El baile de Travolta y Uma Thurman.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-039.mp3?h=6a6d4c68"
+  },
+  {
+   "id": "hechos-cine-y-series-040",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Parasite hace historia",
+   "anio": 2020,
+   "titular": "«Parasite» es la primera película no hablada en inglés en ganar el Oscar a mejor película",
+   "dato": "Es de Corea del Sur.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-040.mp3?h=69847395"
+  },
+  {
+   "id": "hechos-cine-y-series-041",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Nueve reinas",
+   "anio": 2000,
+   "titular": "Se estrena «Nueve reinas» con Ricardo Darín",
+   "dato": "Dos estafadores y unas estampillas.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-041.mp3?h=09b0abc5"
+  },
+  {
+   "id": "hechos-cine-y-series-042",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "El hijo de la novia",
+   "anio": 2001,
+   "titular": "Se estrena «El hijo de la novia»",
+   "dato": "Estuvo nominada al Oscar.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-042.mp3?h=f59d1dc9"
+  },
+  {
+   "id": "hechos-cine-y-series-043",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Esperando la carroza",
+   "anio": 1985,
+   "titular": "Se estrena «Esperando la carroza»",
+   "dato": "«Yo hago puchero, ella hace puchero».",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-043.mp3?h=9ed3e895"
+  },
+  {
+   "id": "hechos-cine-y-series-044",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Argentina, 1985",
+   "anio": 2022,
+   "titular": "Se estrena «Argentina, 1985», sobre el Juicio a las Juntas",
+   "dato": "Ganó el Globo de Oro.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-044.mp3?h=95e58f0f"
+  },
+  {
+   "id": "hechos-cine-y-series-045",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empieza Breaking Bad",
+   "anio": 2008,
+   "titular": "Se estrena «Breaking Bad»",
+   "dato": "Un profesor de química que se vuelve narco.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-045.mp3?h=a31483e6"
+  },
+  {
+   "id": "hechos-cine-y-series-046",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empieza Lost",
+   "anio": 2004,
+   "titular": "Se estrena «Lost»",
+   "dato": "Un avión cae en una isla muy rara.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-046.mp3?h=8198e6b0"
+  },
+  {
+   "id": "hechos-cine-y-series-047",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empieza Stranger Things",
+   "anio": 2016,
+   "titular": "Se estrena «Stranger Things»",
+   "dato": "Chicos en bicicleta en los años 80.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-047.mp3?h=d1feee63"
+  },
+  {
+   "id": "hechos-cine-y-series-048",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "La casa de papel",
+   "anio": 2017,
+   "titular": "Se estrena «La casa de papel»",
+   "dato": "Las máscaras de Dalí se vieron en todo el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-048.mp3?h=c748b934"
+  },
+  {
+   "id": "hechos-cine-y-series-049",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empieza Dr. House",
+   "anio": 2004,
+   "titular": "Se estrena «Dr. House»",
+   "dato": "Siempre decía que todos mienten.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-049.mp3?h=5c41c433"
+  },
+  {
+   "id": "hechos-cine-y-series-050",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Empieza The Crown",
+   "anio": 2016,
+   "titular": "Se estrena «The Crown», sobre la reina Isabel II",
+   "dato": "Es de Netflix.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-050.mp3?h=984e081a"
+  },
+  {
+   "id": "hechos-cine-y-series-051",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Okupas",
+   "anio": 2000,
+   "titular": "Se estrena «Okupas»",
+   "dato": "Con Rodrigo de la Serna.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-051.mp3?h=d1ef7d99"
+  },
+  {
+   "id": "hechos-cine-y-series-052",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Los Roldán",
+   "anio": 2004,
+   "titular": "Se estrena «Los Roldán»",
+   "dato": "Una familia humilde que se muda a una torre de lujo.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-052.mp3?h=65891aac"
+  },
+  {
+   "id": "hechos-cine-y-series-053",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Graduados",
+   "anio": 2012,
+   "titular": "Se estrena «Graduados»",
+   "dato": "La cortina era «Ya no sos igual», de 2 Minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-053.mp3?h=f6c51221"
+  },
+  {
+   "id": "hechos-cine-y-series-054",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "El marginal",
+   "anio": 2016,
+   "titular": "Se estrena «El marginal»",
+   "dato": "Pasa en una cárcel.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-054.mp3?h=641807ee"
+  },
+  {
+   "id": "hechos-cine-y-series-055",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Gasoleros",
+   "anio": 1998,
+   "titular": "Se estrena «Gasoleros» con Mercedes Morán y Juan Leyrado",
+   "dato": "Pasaba en un barrio de colectiveros.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-055.mp3?h=5bc86784"
+  },
+  {
+   "id": "hechos-cine-y-series-056",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Poliladron",
+   "anio": 1995,
+   "titular": "Se estrena «Poliladron»",
+   "dato": "Un ladrón que se infiltra en la policía.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-056.mp3?h=26aee028"
+  },
+  {
+   "id": "hechos-cine-y-series-057",
+   "mazo": "hechos-cine-y-series",
+   "titulo": "Grande, Pa!",
+   "anio": 1991,
+   "titular": "Se estrena «¡Grande, Pa!» con Arturo Puig",
+   "dato": "Un viudo con tres hijas.",
+   "fuera": false,
+   "voz": "voz/hechos-cine-y-series-057.mp3?h=e184bba4"
   },
   {
    "id": "hechos-deportes-001",
@@ -1453,7 +2483,7 @@
    "anio": 1997,
    "titular": "Soda Stereo hace su último concierto en River: «¡Gracias totales!»",
    "dato": "Se llamó «El último concierto».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-012.mp3?h=066c8f94"
   },
   {
@@ -1463,7 +2493,7 @@
    "anio": 2007,
    "titular": "Soda Stereo vuelve a tocar con la gira «Me verás volver»",
    "dato": "Hicieron seis River seguidos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-013.mp3?h=a71e43a4"
   },
   {
@@ -1623,7 +2653,7 @@
    "anio": 1994,
    "titular": "Se estrena «Friends»",
    "dato": "Duró diez temporadas.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-029.mp3?h=cbc75211"
   },
   {
@@ -1633,7 +2663,7 @@
    "anio": 1997,
    "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
    "dato": "Ganó 11 premios Oscar.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-030.mp3?h=c9251a26"
   },
   {
@@ -1643,7 +2673,7 @@
    "anio": 2016,
    "titular": "Leonardo DiCaprio por fin gana el Oscar",
    "dato": "Por «El renacido».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-031.mp3?h=d3edd0d4"
   },
   {
@@ -1653,7 +2683,7 @@
    "anio": 1998,
    "titular": "Natalia Oreiro estrena «Muñeca Brava»",
    "dato": "Fue un éxito en todo el mundo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-032.mp3?h=9eef243d"
   },
   {
@@ -1663,7 +2693,7 @@
    "anio": 2005,
    "titular": "Se estrena «Casados con hijos» con Guillermo Francella",
    "dato": "La versión argentina de «Married with Children».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-033.mp3?h=ed95053c"
   },
   {
@@ -1673,7 +2703,7 @@
    "anio": 2002,
    "titular": "Se estrena «Rebelde Way»",
    "dato": "De ahí salió la banda Erreway.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-034.mp3?h=08e851a8"
   },
   {
@@ -1683,7 +2713,7 @@
    "anio": 2004,
    "titular": "Se estrena «Floricienta» con Florencia Bertotti",
    "dato": "Una Cenicienta moderna con canciones.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-035.mp3?h=23d4970c"
   },
   {
@@ -1693,7 +2723,7 @@
    "anio": 1995,
    "titular": "Se estrena «Chiquititas», de Cris Morena",
    "dato": "Arrancó con Romina Yan como Belén.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-036.mp3?h=2bae7392"
   },
   {
@@ -1703,7 +2733,7 @@
    "anio": 2002,
    "titular": "Se estrena «Los Simuladores»",
    "dato": "Hicieron versiones en México, España, Chile y Rusia.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-037.mp3?h=b563a887"
   },
   {
@@ -1713,7 +2743,7 @@
    "anio": 2010,
    "titular": "«El secreto de sus ojos» gana el Oscar a mejor película extranjera",
    "dato": "Con Ricardo Darín y Soledad Villamil.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-038.mp3?h=06d405c1"
   },
   {
@@ -1723,7 +2753,7 @@
    "anio": 1986,
    "titular": "«La historia oficial» es la primera película argentina en ganar el Oscar",
    "dato": "Con Norma Aleandro y Héctor Alterio.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-039.mp3?h=af8aab23"
   },
   {
@@ -1733,7 +2763,7 @@
    "anio": 2014,
    "titular": "Se estrena «Relatos salvajes»",
    "dato": "Estuvo nominada al Oscar.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-040.mp3?h=34e19c0d"
   },
   {
@@ -1743,7 +2773,7 @@
    "anio": 2023,
    "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
    "dato": "Travis Kelce la vino a ver.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-041.mp3?h=4c3cf2e0"
   },
   {
@@ -1753,7 +2783,7 @@
    "anio": 2022,
    "titular": "Coldplay toca diez veces en River",
    "dato": "Un récord para una banda extranjera.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-042.mp3?h=3804626b"
   },
   {
@@ -1763,7 +2793,7 @@
    "anio": 1993,
    "titular": "Michael Jackson toca en River",
    "dato": "Con la gira «Dangerous».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-043.mp3?h=5bbcb448"
   },
   {
@@ -1773,7 +2803,7 @@
    "anio": 1995,
    "titular": "Los Rolling Stones tocan por primera vez en Argentina",
    "dato": "Cinco shows en River.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-044.mp3?h=040844c2"
   },
   {
@@ -1783,7 +2813,7 @@
    "anio": 1981,
    "titular": "Queen toca en Vélez",
    "dato": "Fue el primer gran recital de rock internacional en estadios argentinos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-045.mp3?h=f37a2c0f"
   },
   {
@@ -1913,7 +2943,7 @@
    "anio": 1970,
    "titular": "Paul McCartney anuncia que se va de los Beatles y la banda se termina",
    "dato": "Ese año salió «Let It Be».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-058.mp3?h=fc03fe63"
   },
   {
@@ -1923,7 +2953,7 @@
    "anio": 1969,
    "titular": "Medio millón de personas van a un festival en una granja de Nueva York: Woodstock",
    "dato": "Tres días de «paz y música».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-059.mp3?h=5240516a"
   },
   {
@@ -1933,7 +2963,7 @@
    "anio": 1985,
    "titular": "Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez",
    "dato": "El show de Queen es uno de los más recordados.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-060.mp3?h=64daebf5"
   },
   {
@@ -1963,7 +2993,7 @@
    "anio": 2019,
    "titular": "Termina «Game of Thrones» y medio mundo se queja del final",
    "dato": "Duró ocho temporadas.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-063.mp3?h=d185438f"
   },
   {
@@ -1973,7 +3003,7 @@
    "anio": 1989,
    "titular": "Se estrena «Los Simpson» como serie propia",
    "dato": "Es la serie animada más larga de la historia.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-064.mp3?h=6687484a"
   },
   {
@@ -1983,7 +3013,7 @@
    "anio": 2012,
    "titular": "Se estrena «Violetta» con Tini Stoessel",
    "dato": "La vieron chicos de todo el mundo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-065.mp3?h=70de8685"
   },
   {
@@ -1993,7 +3023,7 @@
    "anio": 2007,
    "titular": "Se estrena «Casi Ángeles»",
    "dato": "De ahí salió el grupo Teen Angels.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-066.mp3?h=de93741e"
   },
   {
@@ -2003,7 +3033,7 @@
    "anio": 2020,
    "titular": "Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl",
    "dato": "Shakira hizo un «ululeo» que se volvió meme.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-067.mp3?h=02677afa"
   },
   {
@@ -2013,7 +3043,7 @@
    "anio": 2009,
    "titular": "Se estrena «Avatar», de James Cameron, en 3D",
    "dato": "Es la película más taquillera de la historia.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-068.mp3?h=8f6b37a2"
   },
   {
@@ -2023,7 +3053,7 @@
    "anio": 1977,
    "titular": "Se estrena la primera «Star Wars»",
    "dato": "Hoy se la conoce como «Episodio IV».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-069.mp3?h=7dcf71fa"
   },
   {
@@ -2033,8 +3063,918 @@
    "anio": 1982,
    "titular": "Se estrena «E.T., el extraterrestre»",
    "dato": "«Mi casa… teléfono».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-070.mp3?h=2c764fe4"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-001",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Tamagotchi",
+   "anio": 1996,
+   "titular": "Sale el Tamagotchi, la mascota virtual",
+   "dato": "Si no le dabas de comer, se moría.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-001.mp3?h=a85ac19a"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-002",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace la Coca-Cola",
+   "anio": 1886,
+   "titular": "Un farmacéutico de Atlanta inventa la Coca-Cola",
+   "dato": "Al principio se vendía como remedio.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-002.mp3?h=36c61c0b"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-003",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Llega la Coca-Cola",
+   "anio": 1942,
+   "titular": "Empieza a venderse la Coca-Cola en Argentina",
+   "dato": "Primero llegó a Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-003.mp3?h=35356c82"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-004",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Mantecol",
+   "anio": 1940,
+   "titular": "Una familia griega crea el Mantecol",
+   "dato": "Es una receta parecida a la halva griega.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-004.mp3?h=f35a9a3c"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-005",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Bon o Bon",
+   "anio": 1984,
+   "titular": "Arcor lanza el Bon o Bon",
+   "dato": "Hoy se vende en decenas de países.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-005.mp3?h=6416643e"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-006",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El alfajor Havanna",
+   "anio": 1947,
+   "titular": "Nace Havanna en Mar del Plata",
+   "dato": "Empezó como confitería frente al mar.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-006.mp3?h=e84f58e9"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-007",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Nutella",
+   "anio": 1964,
+   "titular": "Ferrero lanza la Nutella",
+   "dato": "Es italiana.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-007.mp3?h=bfc5b372"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-008",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El huevo Kinder",
+   "anio": 1974,
+   "titular": "Sale el huevo Kinder Sorpresa",
+   "dato": "Con un juguete adentro.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-008.mp3?h=83175ce0"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-009",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Chupa Chups",
+   "anio": 1958,
+   "titular": "Nace el Chupa Chups en España",
+   "dato": "El logo lo dibujó Salvador Dalí.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-009.mp3?h=665a5544"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-010",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los M&M's",
+   "anio": 1941,
+   "titular": "Salen los M&M's",
+   "dato": "Se hicieron para que los soldados llevaran chocolate que no se derritiera.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-010.mp3?h=54bae9ca"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-011",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Oreo",
+   "anio": 1912,
+   "titular": "Sale la galletita Oreo",
+   "dato": "Es la más vendida del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-011.mp3?h=e7be2f9a"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-012",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Kit Kat",
+   "anio": 1935,
+   "titular": "Sale el Kit Kat",
+   "dato": "Al principio se llamaba de otra forma.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-012.mp3?h=aa92750d"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-013",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Toblerone",
+   "anio": 1908,
+   "titular": "Sale el chocolate Toblerone",
+   "dato": "Su forma imita la de los Alpes suizos.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-013.mp3?h=56b69296"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-014",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Ferrero Rocher",
+   "anio": 1982,
+   "titular": "Sale el Ferrero Rocher",
+   "dato": "Viene en papelito dorado.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-014.mp3?h=20a71692"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-015",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Pringles",
+   "anio": 1968,
+   "titular": "Salen las papas Pringles",
+   "dato": "El que las inventó pidió que lo enterraran en un tubo.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-015.mp3?h=cab2355d"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-016",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los Doritos",
+   "anio": 1966,
+   "titular": "Salen los Doritos",
+   "dato": "Nacieron en Disneylandia.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-016.mp3?h=232610bb"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-017",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Red Bull",
+   "anio": 1987,
+   "titular": "Sale a la venta la Red Bull",
+   "dato": "Es austríaca, aunque la receta viene de Tailandia.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-017.mp3?h=bd766cc5"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-018",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Coca Zero",
+   "anio": 2005,
+   "titular": "Lanzan la Coca-Cola Zero",
+   "dato": "Sin azúcar.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-018.mp3?h=65c5e0c3"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-019",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Coca light",
+   "anio": 1982,
+   "titular": "Lanzan la Coca-Cola light",
+   "dato": "En Estados Unidos se llama Diet Coke.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-019.mp3?h=f4d8b4e1"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-020",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Sprite",
+   "anio": 1961,
+   "titular": "Sale la Sprite",
+   "dato": "Es de la misma empresa que la Coca-Cola.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-020.mp3?h=f003c06e"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-021",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Fanta",
+   "anio": 1940,
+   "titular": "Nace la Fanta en Alemania",
+   "dato": "Se inventó porque no podían conseguir los ingredientes de la Coca-Cola.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-021.mp3?h=44889788"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-022",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La primera Quilmes",
+   "anio": 1890,
+   "titular": "Sale la primera cerveza Quilmes",
+   "dato": "La cervecería la fundó un inmigrante alemán.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-022.mp3?h=29b44133"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-023",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Fernet Branca",
+   "anio": 1845,
+   "titular": "Nace el Fernet Branca en Milán",
+   "dato": "En Argentina se toma con Coca, sobre todo en Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-023.mp3?h=03e37e16"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-024",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Gatorade",
+   "anio": 1965,
+   "titular": "Inventan el Gatorade",
+   "dato": "Para el equipo de fútbol americano de la Universidad de Florida, los «Gators».",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-024.mp3?h=87734e09"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-025",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nesquik",
+   "anio": 1948,
+   "titular": "Nestlé lanza el Nesquik",
+   "dato": "En Estados Unidos primero se llamó «Quik».",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-025.mp3?h=751923e1"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-026",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "McDonald's en Argentina",
+   "anio": 1986,
+   "titular": "Abre el primer McDonald's de Argentina",
+   "dato": "En Belgrano.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-026.mp3?h=a6961718"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-027",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace el Big Mac",
+   "anio": 1968,
+   "titular": "McDonald's lanza el Big Mac en todo Estados Unidos",
+   "dato": "«Dos carnes, salsa especial, lechuga, queso…».",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-027.mp3?h=804451be"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-028",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Cajita Feliz",
+   "anio": 1979,
+   "titular": "McDonald's lanza la Cajita Feliz",
+   "dato": "Con un juguete de regalo.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-028.mp3?h=2d9c0c1d"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-029",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Starbucks en Argentina",
+   "anio": 2008,
+   "titular": "Abre el primer Starbucks de Argentina",
+   "dato": "En el shopping Alto Palermo.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-029.mp3?h=ee5cc9a9"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-030",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace Barbie",
+   "anio": 1959,
+   "titular": "Sale la muñeca Barbie",
+   "dato": "Su nombre completo es Barbara Millicent Roberts.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-030.mp3?h=5f75c8f7"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-031",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los ladrillitos LEGO",
+   "anio": 1958,
+   "titular": "LEGO patenta su ladrillito con encastre",
+   "dato": "La empresa es danesa.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-031.mp3?h=2293fd4e"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-032",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El cubo Rubik",
+   "anio": 1974,
+   "titular": "Ernő Rubik inventa su cubo",
+   "dato": "Era profesor de arquitectura en Hungría.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-032.mp3?h=3d226539"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-033",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Monopoly",
+   "anio": 1935,
+   "titular": "Sale el Monopoly",
+   "dato": "Había que comprar calles y cobrar alquiler.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-033.mp3?h=3e2bc82e"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-034",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La masa Play-Doh",
+   "anio": 1956,
+   "titular": "Sale la masa Play-Doh",
+   "dato": "Primero se inventó para limpiar empapelados.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-034.mp3?h=7ccebcb2"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-035",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El hula hula",
+   "anio": 1958,
+   "titular": "El hula hula se vuelve furor en Estados Unidos",
+   "dato": "Se vendieron millones en pocos meses.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-035.mp3?h=7168538c"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-036",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Slinky",
+   "anio": 1945,
+   "titular": "Sale el Slinky, el resorte que baja escaleras",
+   "dato": "Lo inventó un ingeniero naval.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-036.mp3?h=fdb77a35"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-037",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los Hot Wheels",
+   "anio": 1968,
+   "titular": "Salen los autitos Hot Wheels",
+   "dato": "Los primeros fueron 16 modelos.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-037.mp3?h=e0c37255"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-038",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los Transformers",
+   "anio": 1984,
+   "titular": "Salen los juguetes Transformers",
+   "dato": "Autos que se convierten en robots.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-038.mp3?h=83fe03b9"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-039",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Furby",
+   "anio": 1998,
+   "titular": "Sale el Furby",
+   "dato": "Aprendía a «hablar» de a poco.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-039.mp3?h=5903adb0"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-040",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las cartas Pokémon",
+   "anio": 1996,
+   "titular": "Salen las cartas de Pokémon en Japón",
+   "dato": "Algunas cartas hoy valen fortunas.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-040.mp3?h=8120a4ad"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-041",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Uno",
+   "anio": 1971,
+   "titular": "Sale el juego de cartas Uno",
+   "dato": "Lo inventó un peluquero de Ohio.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-041.mp3?h=61f3704e"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-042",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Jenga",
+   "anio": 1983,
+   "titular": "Sale el Jenga",
+   "dato": "La palabra quiere decir «construir» en suajili.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-042.mp3?h=67a7d6d3"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-043",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Twister",
+   "anio": 1966,
+   "titular": "Sale el Twister",
+   "dato": "Mano derecha, círculo rojo.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-043.mp3?h=96f3995a"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-044",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Trivial",
+   "anio": 1981,
+   "titular": "Sale el Trivial Pursuit",
+   "dato": "Lo inventaron en Canadá.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-044.mp3?h=fcad0c2b"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-045",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La Polly Pocket",
+   "anio": 1989,
+   "titular": "Sale la Polly Pocket",
+   "dato": "Una casita que entraba en el bolsillo.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-045.mp3?h=19df764a"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-046",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Beyblade",
+   "anio": 1999,
+   "titular": "Salen los trompos Beyblade en Japón",
+   "dato": "«¡Let it rip!».",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-046.mp3?h=638afbbd"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-047",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Señor Cara de Papa",
+   "anio": 1952,
+   "titular": "Sale el Señor Cara de Papa",
+   "dato": "Fue el primer juguete con propaganda en la tele.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-047.mp3?h=67f33ce0"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-048",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "La pizarra mágica",
+   "anio": 1960,
+   "titular": "Sale la pizarra mágica de dos perillas",
+   "dato": "En inglés se llama Etch A Sketch.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-048.mp3?h=8f2a225f"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-049",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Nerf",
+   "anio": 1969,
+   "titular": "Sale la primera pelota Nerf",
+   "dato": "Era de goma espuma para jugar adentro de la casa.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-049.mp3?h=f826bf64"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-050",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "El Simon",
+   "anio": 1978,
+   "titular": "Sale el Simon, el juego de luces y sonidos",
+   "dato": "Había que repetir la secuencia de colores.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-050.mp3?h=a6a0e14d"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-051",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Bratz",
+   "anio": 2001,
+   "titular": "Salen las muñecas Bratz",
+   "dato": "Le hicieron competencia a Barbie.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-051.mp3?h=ab155296"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-052",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Crocs",
+   "anio": 2002,
+   "titular": "Salen las Crocs",
+   "dato": "Se pensaron para navegar.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-052.mp3?h=fa6f8f13"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-053",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Havaianas",
+   "anio": 1962,
+   "titular": "Salen las ojotas Havaianas en Brasil",
+   "dato": "Se inspiraron en las sandalias japonesas.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-053.mp3?h=519ddf73"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-054",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Converse All Star",
+   "anio": 1917,
+   "titular": "Salen las zapatillas Converse All Star",
+   "dato": "Se hicieron para jugar al básquet.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-054.mp3?h=bf753468"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-055",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace Nike",
+   "anio": 1971,
+   "titular": "La marca pasa a llamarse Nike y estrena su pipa",
+   "dato": "El logo costó 35 dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-055.mp3?h=71551280"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-056",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace Adidas",
+   "anio": 1949,
+   "titular": "Adolf Dassler funda Adidas",
+   "dato": "Su hermano fundó Puma, al otro lado del río.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-056.mp3?h=18045f87"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-057",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace Zara",
+   "anio": 1975,
+   "titular": "Abre la primera tienda Zara en España",
+   "dato": "En La Coruña.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-057.mp3?h=3696d49b"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-058",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Nace IKEA",
+   "anio": 1943,
+   "titular": "Se funda IKEA en Suecia",
+   "dato": "El fundador tenía 17 años.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-058.mp3?h=47694a8c"
+  },
+  {
+   "id": "hechos-inventos-001",
+   "mazo": "hechos-inventos",
+   "titulo": "La birome",
+   "anio": 1943,
+   "titular": "László Bíró patenta en Argentina la birome",
+   "dato": "Le puso el nombre junto con su socio Meyne: Bi-ro-me.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-001.mp3?h=1b0aeb50"
+  },
+  {
+   "id": "hechos-inventos-002",
+   "mazo": "hechos-inventos",
+   "titulo": "El colectivo",
+   "anio": 1928,
+   "titular": "Unos taxistas de Buenos Aires inventan el colectivo",
+   "dato": "Llevaban varios pasajeros por un precio fijo.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-002.mp3?h=f8d7e7c5"
+  },
+  {
+   "id": "hechos-inventos-003",
+   "mazo": "hechos-inventos",
+   "titulo": "Las huellas digitales",
+   "anio": 1891,
+   "titular": "Juan Vucetich crea su sistema para identificar personas por las huellas digitales",
+   "dato": "Trabajaba en la policía de La Plata.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-003.mp3?h=66106afc"
+  },
+  {
+   "id": "hechos-inventos-004",
+   "mazo": "hechos-inventos",
+   "titulo": "El microondas",
+   "anio": 1947,
+   "titular": "Sale a la venta el primer horno microondas",
+   "dato": "Medía casi dos metros.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-004.mp3?h=0a93fdb6"
+  },
+  {
+   "id": "hechos-inventos-005",
+   "mazo": "hechos-inventos",
+   "titulo": "El control remoto",
+   "anio": 1955,
+   "titular": "Sale el primer control remoto inalámbrico para la tele",
+   "dato": "Funcionaba con luz, como una linterna.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-005.mp3?h=b9582c7f"
+  },
+  {
+   "id": "hechos-inventos-006",
+   "mazo": "hechos-inventos",
+   "titulo": "La tele en colores",
+   "anio": 1980,
+   "titular": "Empieza la televisión en colores en Argentina",
+   "dato": "El Mundial 78 se transmitió en colores al exterior, pero acá se vio en blanco y negro.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-006.mp3?h=b758c1c4"
+  },
+  {
+   "id": "hechos-inventos-007",
+   "mazo": "hechos-inventos",
+   "titulo": "El cajero automático",
+   "anio": 1967,
+   "titular": "Se instala el primer cajero automático del mundo",
+   "dato": "En un banco de Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-007.mp3?h=154b573c"
+  },
+  {
+   "id": "hechos-inventos-008",
+   "mazo": "hechos-inventos",
+   "titulo": "El código de barras",
+   "anio": 1974,
+   "titular": "Se escanea por primera vez un código de barras en un supermercado",
+   "dato": "Fue un paquete de chicles.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-008.mp3?h=ea0ba787"
+  },
+  {
+   "id": "hechos-inventos-009",
+   "mazo": "hechos-inventos",
+   "titulo": "El Post-it",
+   "anio": 1980,
+   "titular": "Salen a la venta los Post-it",
+   "dato": "Nacieron de un pegamento que «no pegaba bien».",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-009.mp3?h=74c60a6b"
+  },
+  {
+   "id": "hechos-inventos-010",
+   "mazo": "hechos-inventos",
+   "titulo": "El velcro",
+   "anio": 1955,
+   "titular": "Se patenta el velcro",
+   "dato": "Al inventor se le ocurrió al ver los abrojos pegados a su perro.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-010.mp3?h=9de47da0"
+  },
+  {
+   "id": "hechos-inventos-011",
+   "mazo": "hechos-inventos",
+   "titulo": "El cierre",
+   "anio": 1913,
+   "titular": "Se inventa el cierre relámpago como lo conocemos hoy",
+   "dato": "Se hizo famoso en las botas de goma.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-011.mp3?h=e0b6d77e"
+  },
+  {
+   "id": "hechos-inventos-012",
+   "mazo": "hechos-inventos",
+   "titulo": "La cinta Scotch",
+   "anio": 1930,
+   "titular": "Sale la cinta adhesiva transparente Scotch",
+   "dato": "La hizo la empresa 3M.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-012.mp3?h=66e7ce31"
+  },
+  {
+   "id": "hechos-inventos-013",
+   "mazo": "hechos-inventos",
+   "titulo": "Los jeans",
+   "anio": 1873,
+   "titular": "Levi Strauss patenta los pantalones de jean con remaches",
+   "dato": "Eran para los mineros.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-013.mp3?h=ca4ff56d"
+  },
+  {
+   "id": "hechos-inventos-014",
+   "mazo": "hechos-inventos",
+   "titulo": "El semáforo",
+   "anio": 1914,
+   "titular": "Se instala el primer semáforo eléctrico",
+   "dato": "En Cleveland, Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-014.mp3?h=af1b4750"
+  },
+  {
+   "id": "hechos-inventos-015",
+   "mazo": "hechos-inventos",
+   "titulo": "El aire acondicionado",
+   "anio": 1902,
+   "titular": "Willis Carrier inventa el aire acondicionado",
+   "dato": "Era para una imprenta, no para la gente.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-015.mp3?h=1ae4d0c9"
+  },
+  {
+   "id": "hechos-inventos-016",
+   "mazo": "hechos-inventos",
+   "titulo": "La tarjeta de crédito",
+   "anio": 1950,
+   "titular": "Sale la primera tarjeta de crédito, la Diners Club",
+   "dato": "Al fundador se le ocurrió cuando se olvidó la billetera en un restaurante.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-016.mp3?h=1c653199"
+  },
+  {
+   "id": "hechos-inventos-017",
+   "mazo": "hechos-inventos",
+   "titulo": "El VHS",
+   "anio": 1976,
+   "titular": "Sale el VHS",
+   "dato": "Le ganó la «guerra» al Betamax.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-017.mp3?h=2b54fee8"
+  },
+  {
+   "id": "hechos-inventos-018",
+   "mazo": "hechos-inventos",
+   "titulo": "El DVD",
+   "anio": 1996,
+   "titular": "Sale a la venta el DVD",
+   "dato": "Primero en Japón.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-018.mp3?h=fc8053bf"
+  },
+  {
+   "id": "hechos-inventos-019",
+   "mazo": "hechos-inventos",
+   "titulo": "El pendrive",
+   "anio": 2000,
+   "titular": "Salen los primeros pendrives",
+   "dato": "Tenían 8 megas.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-019.mp3?h=98e3fa73"
+  },
+  {
+   "id": "hechos-inventos-020",
+   "mazo": "hechos-inventos",
+   "titulo": "La Polaroid",
+   "anio": 1948,
+   "titular": "Sale la cámara Polaroid, que imprime la foto al instante",
+   "dato": "A su inventor se le ocurrió por una pregunta de su hija.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-020.mp3?h=7c0200bd"
+  },
+  {
+   "id": "hechos-inventos-021",
+   "mazo": "hechos-inventos",
+   "titulo": "La fotocopiadora",
+   "anio": 1959,
+   "titular": "Sale la primera fotocopiadora automática",
+   "dato": "La Xerox 914.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-021.mp3?h=baaf0183"
+  },
+  {
+   "id": "hechos-inventos-022",
+   "mazo": "hechos-inventos",
+   "titulo": "El cine",
+   "anio": 1895,
+   "titular": "Los hermanos Lumière hacen la primera función de cine",
+   "dato": "En París.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-022.mp3?h=b687233a"
+  },
+  {
+   "id": "hechos-inventos-023",
+   "mazo": "hechos-inventos",
+   "titulo": "El primer auto",
+   "anio": 1886,
+   "titular": "Karl Benz patenta el primer automóvil",
+   "dato": "Tenía tres ruedas.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-023.mp3?h=4a08762c"
+  },
+  {
+   "id": "hechos-inventos-024",
+   "mazo": "hechos-inventos",
+   "titulo": "El Ford T",
+   "anio": 1908,
+   "titular": "Sale el Ford T, el auto para todos",
+   "dato": "«De cualquier color, siempre que sea negro».",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-024.mp3?h=46929ba8"
+  },
+  {
+   "id": "hechos-inventos-025",
+   "mazo": "hechos-inventos",
+   "titulo": "La máquina de escribir",
+   "anio": 1868,
+   "titular": "Se patenta la máquina de escribir",
+   "dato": "Ahí nació el teclado QWERTY.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-025.mp3?h=03d83a52"
+  },
+  {
+   "id": "hechos-inventos-026",
+   "mazo": "hechos-inventos",
+   "titulo": "Los pañales descartables",
+   "anio": 1961,
+   "titular": "Salen los pañales Pampers",
+   "dato": "Antes se usaban de tela.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-026.mp3?h=20f32f45"
+  },
+  {
+   "id": "hechos-inventos-027",
+   "mazo": "hechos-inventos",
+   "titulo": "El ascensor",
+   "anio": 1857,
+   "titular": "Se instala el primer ascensor de pasajeros seguro",
+   "dato": "Era de Otis, en Nueva York.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-027.mp3?h=6e0eb89b"
+  },
+  {
+   "id": "hechos-inventos-028",
+   "mazo": "hechos-inventos",
+   "titulo": "El lavavajillas",
+   "anio": 1886,
+   "titular": "Josephine Cochrane patenta el lavavajillas",
+   "dato": "Quería que no se le rompieran los platos.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-028.mp3?h=b6d624f0"
+  },
+  {
+   "id": "hechos-inventos-029",
+   "mazo": "hechos-inventos",
+   "titulo": "La dinamita",
+   "anio": 1867,
+   "titular": "Alfred Nobel patenta la dinamita",
+   "dato": "Con su fortuna creó los premios Nobel.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-029.mp3?h=d2898d90"
+  },
+  {
+   "id": "hechos-inventos-030",
+   "mazo": "hechos-inventos",
+   "titulo": "El teléfono",
+   "anio": 1876,
+   "titular": "Graham Bell patenta el teléfono",
+   "dato": "La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-030.mp3?h=5189fdc4"
+  },
+  {
+   "id": "hechos-inventos-031",
+   "mazo": "hechos-inventos",
+   "titulo": "La lamparita",
+   "anio": 1879,
+   "titular": "Edison presenta una lamparita eléctrica que dura muchas horas",
+   "dato": "Su filamento era de carbón.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-031.mp3?h=9e4397b6"
+  },
+  {
+   "id": "hechos-inventos-032",
+   "mazo": "hechos-inventos",
+   "titulo": "El walkman",
+   "anio": 1979,
+   "titular": "Sony lanza el walkman",
+   "dato": "Fue el primer reproductor de casetes de bolsillo.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-032.mp3?h=e37d358b"
+  },
+  {
+   "id": "hechos-inventos-033",
+   "mazo": "hechos-inventos",
+   "titulo": "El CD",
+   "anio": 1982,
+   "titular": "Sale a la venta el primer disco compacto",
+   "dato": "El primer CD fabricado fue un disco de ABBA.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-033.mp3?h=927a2e20"
   },
   {
    "id": "hechos-memes-001",
@@ -2513,7 +4453,7 @@
    "anio": 1969,
    "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
    "dato": "Con el Apolo 11.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-003.mp3?h=b6aa6bef"
   },
   {
@@ -2903,7 +4843,7 @@
    "anio": 1986,
    "titular": "Explota el transbordador espacial Challenger poco después de despegar",
    "dato": "Viajaba una maestra que iba a dar clases desde el espacio.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-042.mp3?h=9e50ee4e"
   },
   {
@@ -3053,7 +4993,7 @@
    "anio": 1961,
    "titular": "Yuri Gagarin es el primer ser humano en viajar al espacio",
    "dato": "Dio una vuelta a la Tierra.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-057.mp3?h=58568fc7"
   },
   {
@@ -3163,8 +5103,418 @@
    "anio": 1970,
    "titular": "Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna",
    "dato": "Volvieron sanos y salvos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-068.mp3?h=5b484502"
+  },
+  {
+   "id": "hechos-musica-001",
+   "mazo": "hechos-musica",
+   "titulo": "La despedida de Soda",
+   "anio": 1997,
+   "titular": "Soda Stereo hace su último concierto en River: «¡Gracias totales!»",
+   "dato": "Se llamó «El último concierto».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-001.mp3?h=066c8f94"
+  },
+  {
+   "id": "hechos-musica-002",
+   "mazo": "hechos-musica",
+   "titulo": "Vuelve Soda Stereo",
+   "anio": 2007,
+   "titular": "Soda Stereo vuelve a tocar con la gira «Me verás volver»",
+   "dato": "Hicieron seis River seguidos.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-002.mp3?h=a71e43a4"
+  },
+  {
+   "id": "hechos-musica-003",
+   "mazo": "hechos-musica",
+   "titulo": "Taylor Swift en River",
+   "anio": 2023,
+   "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
+   "dato": "Travis Kelce la vino a ver.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-003.mp3?h=4c3cf2e0"
+  },
+  {
+   "id": "hechos-musica-004",
+   "mazo": "hechos-musica",
+   "titulo": "Coldplay hace diez River",
+   "anio": 2022,
+   "titular": "Coldplay toca diez veces en River",
+   "dato": "Un récord para una banda extranjera.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-004.mp3?h=3804626b"
+  },
+  {
+   "id": "hechos-musica-005",
+   "mazo": "hechos-musica",
+   "titulo": "Michael Jackson en River",
+   "anio": 1993,
+   "titular": "Michael Jackson toca en River",
+   "dato": "Con la gira «Dangerous».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-005.mp3?h=5bbcb448"
+  },
+  {
+   "id": "hechos-musica-006",
+   "mazo": "hechos-musica",
+   "titulo": "Los Stones en Argentina",
+   "anio": 1995,
+   "titular": "Los Rolling Stones tocan por primera vez en Argentina",
+   "dato": "Cinco shows en River.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-006.mp3?h=040844c2"
+  },
+  {
+   "id": "hechos-musica-007",
+   "mazo": "hechos-musica",
+   "titulo": "Queen en Vélez",
+   "anio": 1981,
+   "titular": "Queen toca en Vélez",
+   "dato": "Fue el primer gran recital de rock internacional en estadios argentinos.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-007.mp3?h=f37a2c0f"
+  },
+  {
+   "id": "hechos-musica-008",
+   "mazo": "hechos-musica",
+   "titulo": "Se separan los Beatles",
+   "anio": 1970,
+   "titular": "Paul McCartney anuncia que se va de los Beatles y la banda se termina",
+   "dato": "Ese año salió «Let It Be».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-008.mp3?h=fc03fe63"
+  },
+  {
+   "id": "hechos-musica-009",
+   "mazo": "hechos-musica",
+   "titulo": "Woodstock",
+   "anio": 1969,
+   "titular": "Medio millón de personas van a un festival en una granja de Nueva York: Woodstock",
+   "dato": "Tres días de «paz y música».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-009.mp3?h=5240516a"
+  },
+  {
+   "id": "hechos-musica-010",
+   "mazo": "hechos-musica",
+   "titulo": "Live Aid",
+   "anio": 1985,
+   "titular": "Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez",
+   "dato": "El show de Queen es uno de los más recordados.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-010.mp3?h=64daebf5"
+  },
+  {
+   "id": "hechos-musica-011",
+   "mazo": "hechos-musica",
+   "titulo": "Shakira y JLo en el Super Bowl",
+   "anio": 2020,
+   "titular": "Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl",
+   "dato": "Shakira hizo un «ululeo» que se volvió meme.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-011.mp3?h=02677afa"
+  },
+  {
+   "id": "hechos-musica-012",
+   "mazo": "hechos-musica",
+   "titulo": "Adiós Sui Generis",
+   "anio": 1975,
+   "titular": "Sui Generis se despide en un Luna Park repleto",
+   "dato": "Charly García y Nito Mestre; quedó grabado en una película.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-012.mp3?h=90709b06"
+  },
+  {
+   "id": "hechos-musica-013",
+   "mazo": "hechos-musica",
+   "titulo": "Vuelve Serú Girán",
+   "anio": 1992,
+   "titular": "Serú Girán se vuelve a juntar y llena River",
+   "dato": "La gira se llamó «Serú '92».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-013.mp3?h=8a7960d3"
+  },
+  {
+   "id": "hechos-musica-014",
+   "mazo": "hechos-musica",
+   "titulo": "El último show de los Redondos",
+   "anio": 2001,
+   "titular": "Patricio Rey y sus Redonditos de Ricota dan su último recital",
+   "dato": "Nunca más volvieron a tocar juntos.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-014.mp3?h=75f2e311"
+  },
+  {
+   "id": "hechos-musica-015",
+   "mazo": "hechos-musica",
+   "titulo": "Mercedes Sosa vuelve del exilio",
+   "anio": 1982,
+   "titular": "Mercedes Sosa vuelve del exilio y canta en el Teatro Ópera",
+   "dato": "Hizo varias funciones a sala llena.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-015.mp3?h=b1ba2c51"
+  },
+  {
+   "id": "hechos-musica-016",
+   "mazo": "hechos-musica",
+   "titulo": "El último concierto de los Beatles",
+   "anio": 1969,
+   "titular": "Los Beatles tocan por última vez en vivo, en una terraza de Londres",
+   "dato": "La policía subió a pedirles que bajaran el volumen.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-016.mp3?h=237789ff"
+  },
+  {
+   "id": "hechos-musica-017",
+   "mazo": "hechos-musica",
+   "titulo": "Los Beatles en la tele",
+   "anio": 1964,
+   "titular": "Los Beatles tocan en el show de Ed Sullivan y los ve medio Estados Unidos",
+   "dato": "Lo vieron unos 73 millones de personas.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-017.mp3?h=451f1672"
+  },
+  {
+   "id": "hechos-musica-018",
+   "mazo": "hechos-musica",
+   "titulo": "Elvis en la tele",
+   "anio": 1956,
+   "titular": "Elvis Presley canta en el show de Ed Sullivan",
+   "dato": "Más adelante lo filmaron solo de la cintura para arriba.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-018.mp3?h=aa69e26b"
+  },
+  {
+   "id": "hechos-musica-019",
+   "mazo": "hechos-musica",
+   "titulo": "Se disuelve Led Zeppelin",
+   "anio": 1980,
+   "titular": "Led Zeppelin se separa tras la muerte de su baterista",
+   "dato": "John Bonham.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-019.mp3?h=4c245ff3"
+  },
+  {
+   "id": "hechos-musica-020",
+   "mazo": "hechos-musica",
+   "titulo": "Tributo a Freddie",
+   "anio": 1992,
+   "titular": "Se hace un gran recital homenaje a Freddie Mercury en Wembley",
+   "dato": "Tocaron Elton John, Metallica, David Bowie y muchos más.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-020.mp3?h=e9908de6"
+  },
+  {
+   "id": "hechos-musica-021",
+   "mazo": "hechos-musica",
+   "titulo": "Se separa Oasis",
+   "anio": 2009,
+   "titular": "Noel Gallagher se va de Oasis después de una pelea con su hermano Liam",
+   "dato": "Fue antes de un show en París.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-021.mp3?h=bcdfb2a2"
+  },
+  {
+   "id": "hechos-musica-022",
+   "mazo": "hechos-musica",
+   "titulo": "Vuelve Oasis",
+   "anio": 2025,
+   "titular": "Los hermanos Gallagher se amigan y Oasis vuelve a tocar en vivo",
+   "dato": "La gira pasó por Argentina.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-022.mp3?h=48ef7edf"
+  },
+  {
+   "id": "hechos-musica-023",
+   "mazo": "hechos-musica",
+   "titulo": "Geri deja las Spice Girls",
+   "anio": 1998,
+   "titular": "Geri Halliwell, la Spice pelirroja, se va de las Spice Girls",
+   "dato": "Era «Ginger Spice».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-023.mp3?h=7b189db2"
+  },
+  {
+   "id": "hechos-musica-024",
+   "mazo": "hechos-musica",
+   "titulo": "Robbie deja Take That",
+   "anio": 1995,
+   "titular": "Robbie Williams se va de Take That",
+   "dato": "Después tuvo una carrera solista enorme.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-024.mp3?h=5cc06999"
+  },
+  {
+   "id": "hechos-musica-025",
+   "mazo": "hechos-musica",
+   "titulo": "Ricky deja Menudo",
+   "anio": 1989,
+   "titular": "Ricky Martin se va de Menudo",
+   "dato": "En Menudo los cambiaban cuando crecían.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-025.mp3?h=1131cf45"
+  },
+  {
+   "id": "hechos-musica-026",
+   "mazo": "hechos-musica",
+   "titulo": "Se separa Destiny's Child",
+   "anio": 2005,
+   "titular": "Destiny's Child anuncia que se separa",
+   "dato": "Beyoncé siguió como solista.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-026.mp3?h=324b202a"
+  },
+  {
+   "id": "hechos-musica-027",
+   "mazo": "hechos-musica",
+   "titulo": "Zayn deja One Direction",
+   "anio": 2015,
+   "titular": "Zayn Malik se va de One Direction",
+   "dato": "Al año siguiente la banda se tomó una pausa.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-027.mp3?h=db5754cf"
+  },
+  {
+   "id": "hechos-musica-028",
+   "mazo": "hechos-musica",
+   "titulo": "Se separa RBD",
+   "anio": 2008,
+   "titular": "RBD, la banda de «Rebelde», anuncia que se separa",
+   "dato": "Volvieron a juntarse en 2023.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-028.mp3?h=2467caf8"
+  },
+  {
+   "id": "hechos-musica-029",
+   "mazo": "hechos-musica",
+   "titulo": "Se separa Daft Punk",
+   "anio": 2021,
+   "titular": "Daft Punk anuncia que se separa con un video",
+   "dato": "En el video uno de los robots explotaba.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-029.mp3?h=94a59bb4"
+  },
+  {
+   "id": "hechos-musica-030",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Rock in Rio",
+   "anio": 1985,
+   "titular": "Se hace el primer Rock in Rio, en Brasil",
+   "dato": "Tocaron Queen, AC/DC y Ozzy Osbourne.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-030.mp3?h=c42bb9d6"
+  },
+  {
+   "id": "hechos-musica-031",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Cosquín Rock",
+   "anio": 2001,
+   "titular": "Se hace el primer Cosquín Rock",
+   "dato": "Fue en la plaza Próspero Molina, la misma del festival de folklore.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-031.mp3?h=13f7e2fa"
+  },
+  {
+   "id": "hechos-musica-032",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Lollapalooza argentino",
+   "anio": 2014,
+   "titular": "Se hace el primer Lollapalooza en Argentina",
+   "dato": "Fue en el Hipódromo de San Isidro.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-032.mp3?h=21a3499d"
+  },
+  {
+   "id": "hechos-musica-033",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Cosquín",
+   "anio": 1961,
+   "titular": "Se hace el primer Festival de Folklore de Cosquín",
+   "dato": "Se hace todos los eneros en Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-033.mp3?h=edf63150"
+  },
+  {
+   "id": "hechos-musica-034",
+   "mazo": "hechos-musica",
+   "titulo": "El primer B.A. Rock",
+   "anio": 1970,
+   "titular": "Se hace el primer Buenos Aires Rock, el festival que juntó al rock nacional",
+   "dato": "Lo organizaba la revista Pelo.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-034.mp3?h=fa621425"
+  },
+  {
+   "id": "hechos-musica-035",
+   "mazo": "hechos-musica",
+   "titulo": "Guns N' Roses en River",
+   "anio": 1992,
+   "titular": "Guns N' Roses toca en River",
+   "dato": "Hubo disturbios afuera del estadio.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-035.mp3?h=0acab3e9"
+  },
+  {
+   "id": "hechos-musica-036",
+   "mazo": "hechos-musica",
+   "titulo": "Madonna en River",
+   "anio": 1993,
+   "titular": "Madonna toca en River con la gira «The Girlie Show»",
+   "dato": "Fue su primer recital en Argentina.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-036.mp3?h=9cd5bcdb"
+  },
+  {
+   "id": "hechos-musica-037",
+   "mazo": "hechos-musica",
+   "titulo": "Paul McCartney en River",
+   "anio": 1993,
+   "titular": "Paul McCartney toca por primera vez en Argentina",
+   "dato": "En River.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-037.mp3?h=fa4b5b2e"
+  },
+  {
+   "id": "hechos-musica-038",
+   "mazo": "hechos-musica",
+   "titulo": "U2 en River",
+   "anio": 1998,
+   "titular": "U2 toca en River con la gira «PopMart»",
+   "dato": "Tenían un limón gigante en el escenario.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-038.mp3?h=08a4ff77"
+  },
+  {
+   "id": "hechos-musica-039",
+   "mazo": "hechos-musica",
+   "titulo": "AC/DC en River",
+   "anio": 2009,
+   "titular": "AC/DC toca tres noches en River",
+   "dato": "Se grabó el DVD «Live at River Plate».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-039.mp3?h=c252edbd"
+  },
+  {
+   "id": "hechos-musica-040",
+   "mazo": "hechos-musica",
+   "titulo": "Live 8",
+   "anio": 2005,
+   "titular": "Se hace Live 8, recitales en varias ciudades del mundo a la vez",
+   "dato": "Pink Floyd volvió a tocar junto después de 24 años.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-040.mp3?h=9f40c12f"
+  },
+  {
+   "id": "hechos-musica-041",
+   "mazo": "hechos-musica",
+   "titulo": "Los Stones en Cuba",
+   "anio": 2016,
+   "titular": "Los Rolling Stones dan un recital gratis en La Habana",
+   "dato": "Fue el primer show de una gran banda de rock en Cuba.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-041.mp3?h=6e233980"
   },
   {
    "id": "hechos-tecnologia-001",
@@ -3423,7 +5773,7 @@
    "anio": 1982,
    "titular": "Sale a la venta el primer disco compacto",
    "dato": "El primer CD fabricado fue un disco de ABBA.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-026.mp3?h=927a2e20"
   },
   {
@@ -3433,7 +5783,7 @@
    "anio": 1979,
    "titular": "Sony lanza el walkman",
    "dato": "Fue el primer reproductor de casetes de bolsillo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-027.mp3?h=e37d358b"
   },
   {
@@ -3473,7 +5823,7 @@
    "anio": 1996,
    "titular": "Nace la oveja Dolly, el primer mamífero clonado",
    "dato": "Se llamó así por la cantante Dolly Parton.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-031.mp3?h=26026267"
   },
   {
@@ -3483,7 +5833,7 @@
    "anio": 2021,
    "titular": "Lanzan el telescopio espacial James Webb",
    "dato": "Despegó el 25 de diciembre.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-032.mp3?h=ef2fb21c"
   },
   {
@@ -3493,7 +5843,7 @@
    "anio": 1978,
    "titular": "Nace Louise Brown, la primera bebé de probeta",
    "dato": "En Inglaterra.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-033.mp3?h=d83220fd"
   },
   {
@@ -3543,7 +5893,7 @@
    "anio": 1996,
    "titular": "Sale el Tamagotchi, la mascota virtual",
    "dato": "Si no le dabas de comer, se moría.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-038.mp3?h=a85ac19a"
   },
   {
@@ -3553,7 +5903,7 @@
    "anio": 2015,
    "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
    "dato": "Fue la primera vez que un cohete así volvía entero.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-039.mp3?h=47901eb1"
   },
   {
@@ -3573,7 +5923,7 @@
    "anio": 1957,
    "titular": "La Unión Soviética lanza el Sputnik, el primer satélite artificial",
    "dato": "Empezó la carrera espacial.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-041.mp3?h=4d0212df"
   },
   {
@@ -3583,7 +5933,7 @@
    "anio": 2003,
    "titular": "Se termina de descifrar el genoma humano",
    "dato": "Llevó 13 años.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-042.mp3?h=eb509958"
   },
   {
@@ -3613,7 +5963,7 @@
    "anio": 1876,
    "titular": "Graham Bell patenta el teléfono",
    "dato": "La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-045.mp3?h=5189fdc4"
   },
   {
@@ -3623,7 +5973,7 @@
    "anio": 1879,
    "titular": "Edison presenta una lamparita eléctrica que dura muchas horas",
    "dato": "Su filamento era de carbón.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-046.mp3?h=9e4397b6"
   },
   {
@@ -3643,7 +5993,7 @@
    "anio": 1928,
    "titular": "Alexander Fleming descubre la penicilina por accidente",
    "dato": "Por un hongo que creció en una placa olvidada.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-048.mp3?h=d4ac16b9"
   },
   {
@@ -3653,7 +6003,7 @@
    "anio": 1967,
    "titular": "René Favaloro hace el primer bypass coronario",
    "dato": "Fue en Cleveland, Estados Unidos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-049.mp3?h=13dc847e"
   },
   {
@@ -3783,7 +6133,7 @@
    "anio": 2019,
    "titular": "Se publica la primera foto de un agujero negro",
    "dato": "Parecía una dona naranja.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-062.mp3?h=01e6e246"
   },
   {
@@ -3793,7 +6143,7 @@
    "anio": 2012,
    "titular": "El robot Curiosity aterriza en Marte",
    "dato": "Lo bajaron colgando de una «grúa» con cohetes.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tecnologia-063.mp3?h=06924733"
   }
  ],

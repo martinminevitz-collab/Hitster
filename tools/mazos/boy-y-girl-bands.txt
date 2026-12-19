@@ -1,0 +1,80 @@
+# nombre: Boy bands y girl bands
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+The Jackson 5 | I Want You Back | 1969 | spotify:5LxvwujISqiB8vpRYv887S
+The Supremes | Baby Love | 1964
+The Ronettes | Be My Baby | 1963
+New Kids on the Block | Step by Step | 1990
+New Kids on the Block | Hangin' Tough | 1988
+Boyz II Men | End of the Road | 1992 | spotify:794U3ttupMPMfgZo0CT6NF
+Boyz II Men | I'll Make Love to You | 1994
+Take That | Back for Good | 1995 | ok-versión, ok-año
+Take That | Pray | 1993
+Take That | Relight My Fire | 1993 | ok-versión
+Boyzone | No Matter What | 1998
+Boyzone | Love Me for a Reason | 1994
+Backstreet Boys | I Want It That Way | 1999 | spotify:47BBI51FKFwOMlIiX6m8ya
+Backstreet Boys | Everybody (Backstreet's Back) | 1997 | ok-versión
+Backstreet Boys | As Long as You Love Me | 1997
+Backstreet Boys | Quit Playing Games (With My Heart) | 1996
+Backstreet Boys | Larger than Life | 1999
+Backstreet Boys | Show Me the Meaning of Being Lonely | 1999
+Backstreet Boys | Shape of My Heart | 2000 | ok-año
+*NSYNC | Bye Bye Bye | 2000
+*NSYNC | It's Gonna Be Me | 2000
+*NSYNC | Tearin' Up My Heart | 1997 | ok-versión
+*NSYNC | This I Promise You | 2000
+Westlife | Flying Without Wings | 1999
+Westlife | Swear It Again | 1999 | ok-versión
+Westlife | My Love | 2000 | spotify:5p0ietGkLNEqx1Z7ijkw5g
+Westlife | Uptown Girl | 2001 | fuera
+Westlife | You Raise Me Up | 2005
+Hanson | MMMBop | 1997 | fuera
+Five | Everybody Get Up | 1998 | ok-versión
+S Club 7 | Never Had a Dream Come True | 2000
+O-Town | All or Nothing | 2001 | ok-año
+Spice Girls | Wannabe | 1996 | spotify:1Je1IMUlBXcx1Fz0WE7oPT
+Spice Girls | Say You'll Be There | 1996 | ok-versión
+Spice Girls | 2 Become 1 | 1996
+Spice Girls | Spice Up Your Life | 1997
+Spice Girls | Stop | 1997
+Spice Girls | Viva Forever | 1997
+TLC | No Scrubs | 1999 | spotify:5qWbj4FZBCzFvSeVKXFb2l
+TLC | Waterfalls | 1994
+En Vogue | Don't Let Go (Love) | 1996
+All Saints | Never Ever | 1997 | ok-año, ok-versión
+All Saints | Pure Shores | 2000
+Destiny's Child | Say My Name | 1999 | spotify:6bqmItvswBZXz94uadglov, ok-año
+Destiny's Child | Survivor | 2001
+Destiny's Child | Independent Women, Pt. 1 | 2000 | ok-año
+Destiny's Child | Bootylicious | 2001
+Atomic Kitten | Whole Again | 2001 | ok-año
+Atomic Kitten | The Tide Is High (Get the Feeling) | 2002 | ok-año, ok-versión
+Sugababes | Push the Button | 2005
+Las Ketchup | Aserejé | 2002 | ok-versión, spotify:1LWcT4pjjNjOVNw50VlkbK
+The Pussycat Dolls | Don't Cha | 2005
+The Pussycat Dolls | Buttons | 2005
+Girls Aloud | Something Kinda Ooooh | 2006 | fuera
+Jonas Brothers | Burnin' Up | 2008
+Jonas Brothers | Sucker | 2019
+One Direction | What Makes You Beautiful | 2011
+One Direction | Story of My Life | 2013
+One Direction | Drag Me Down | 2015
+One Direction | Best Song Ever | 2013
+Little Mix | Wings | 2012
+Little Mix | Shout Out to My Ex | 2016
+Fifth Harmony | Worth It | 2015
+Fifth Harmony | Work from Home | 2016 | ok-versión
+Big Time Rush | Boyfriend | 2010
+BTS | Dynamite | 2020
+BTS | Butter | 2021
+Blackpink | How You Like That | 2020
+Blackpink | DDU-DU DDU-DU | 2018 | ok-año
+Menudo | Súbete a mi moto | 1981 | ok-versión
+Magneto | Vuela, vuela | 1991 | ok-versión
+RBD | Rebelde | 2004 | ok-versión, spotify:56tOMi4N980gmsdUoyaLb3
+RBD | Sálvame | 2004 | ok-versión
+Erreway | Bonita de más | 2002 | spotify:5flsxti4z1h20X9hW6Ee7c
+Erreway | Sweet Baby | 2002
+Bandana | Guapas | 2001
+CNCO | Reggaetón lento (Bailemos) | 2016 | spotify:3AEZUABDXNtecAOSC1qTfo
+Il Divo | Regresa a mí (Unbreak My Heart) | 2004 | ok-año

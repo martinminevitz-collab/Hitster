@@ -12,8 +12,8 @@ Muere Sandro | 2010 | Muere Sandro y miles de personas lo despiden en el Congres
 Muere Rodrigo | 2000 | Muere el Potro Rodrigo en un accidente en la autopista | Tenía 27 años.
 Muere Gilda | 1996 | Muere Gilda en un accidente en la ruta | Sus fans le atribuyen milagros.
 Muere Mercedes Sosa | 2009 | Muere Mercedes Sosa, «la Negra» | La velaron en el Congreso.
-La despedida de Soda | 1997 | Soda Stereo hace su último concierto en River: «¡Gracias totales!» | Se llamó «El último concierto».
-Vuelve Soda Stereo | 2007 | Soda Stereo vuelve a tocar con la gira «Me verás volver» | Hicieron seis River seguidos.
+fuera | La despedida de Soda | 1997 | Soda Stereo hace su último concierto en River: «¡Gracias totales!» | Se llamó «El último concierto».
+fuera | Vuelve Soda Stereo | 2007 | Soda Stereo vuelve a tocar con la gira «Me verás volver» | Hicieron seis River seguidos.
 El cenicero de Susana | 1998 | Susana Giménez y Huberto Roviralta se pelean y vuela un cenicero | Ella dijo «me defendí y le tiré un cenicero».
 Boda de Wanda e Icardi | 2014 | Wanda Nara se casa con Mauro Icardi | Había estado casada con Maxi López, amigo de Icardi.
 Messi y Antonela se casan | 2017 | Messi se casa con Antonela Roccuzzo en Rosario | La llamaron «la boda del siglo».
@@ -29,23 +29,23 @@ Britney se rapa | 2007 | Britney Spears se rapa la cabeza en una peluquería | L
 Se separan Brad y Jennifer | 2005 | Brad Pitt y Jennifer Aniston anuncian que se separan | Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.
 Se separan Brad y Angelina | 2016 | Angelina Jolie le pide el divorcio a Brad Pitt | Fin de «Brangelina».
 El primer Harry Potter | 1997 | Sale el primer libro de Harry Potter | J. K. Rowling lo escribió en cafés de Edimburgo.
-Empieza Friends | 1994 | Se estrena «Friends» | Duró diez temporadas.
-Estreno de Titanic | 1997 | Se estrena «Titanic», con DiCaprio y Kate Winslet | Ganó 11 premios Oscar.
-DiCaprio gana el Oscar | 2016 | Leonardo DiCaprio por fin gana el Oscar | Por «El renacido».
-Muñeca Brava | 1998 | Natalia Oreiro estrena «Muñeca Brava» | Fue un éxito en todo el mundo.
-Casados con hijos | 2005 | Se estrena «Casados con hijos» con Guillermo Francella | La versión argentina de «Married with Children».
-Rebelde Way | 2002 | Se estrena «Rebelde Way» | De ahí salió la banda Erreway.
-Floricienta | 2004 | Se estrena «Floricienta» con Florencia Bertotti | Una Cenicienta moderna con canciones.
-Chiquititas | 1995 | Se estrena «Chiquititas», de Cris Morena | Arrancó con Romina Yan como Belén.
-Los Simuladores | 2002 | Se estrena «Los Simuladores» | Hicieron versiones en México, España, Chile y Rusia.
-Oscar para El secreto | 2010 | «El secreto de sus ojos» gana el Oscar a mejor película extranjera | Con Ricardo Darín y Soledad Villamil.
-Oscar para La historia oficial | 1986 | «La historia oficial» es la primera película argentina en ganar el Oscar | Con Norma Aleandro y Héctor Alterio.
-Relatos salvajes | 2014 | Se estrena «Relatos salvajes» | Estuvo nominada al Oscar.
-Taylor Swift en River | 2023 | Taylor Swift toca en River y se suspende un show por la lluvia | Travis Kelce la vino a ver.
-Coldplay hace diez River | 2022 | Coldplay toca diez veces en River | Un récord para una banda extranjera.
-Michael Jackson en River | 1993 | Michael Jackson toca en River | Con la gira «Dangerous».
-Los Stones en Argentina | 1995 | Los Rolling Stones tocan por primera vez en Argentina | Cinco shows en River.
-Queen en Vélez | 1981 | Queen toca en Vélez | Fue el primer gran recital de rock internacional en estadios argentinos.
+fuera | Empieza Friends | 1994 | Se estrena «Friends» | Duró diez temporadas.
+fuera | Estreno de Titanic | 1997 | Se estrena «Titanic», con DiCaprio y Kate Winslet | Ganó 11 premios Oscar.
+fuera | DiCaprio gana el Oscar | 2016 | Leonardo DiCaprio por fin gana el Oscar | Por «El renacido».
+fuera | Muñeca Brava | 1998 | Natalia Oreiro estrena «Muñeca Brava» | Fue un éxito en todo el mundo.
+fuera | Casados con hijos | 2005 | Se estrena «Casados con hijos» con Guillermo Francella | La versión argentina de «Married with Children».
+fuera | Rebelde Way | 2002 | Se estrena «Rebelde Way» | De ahí salió la banda Erreway.
+fuera | Floricienta | 2004 | Se estrena «Floricienta» con Florencia Bertotti | Una Cenicienta moderna con canciones.
+fuera | Chiquititas | 1995 | Se estrena «Chiquititas», de Cris Morena | Arrancó con Romina Yan como Belén.
+fuera | Los Simuladores | 2002 | Se estrena «Los Simuladores» | Hicieron versiones en México, España, Chile y Rusia.
+fuera | Oscar para El secreto | 2010 | «El secreto de sus ojos» gana el Oscar a mejor película extranjera | Con Ricardo Darín y Soledad Villamil.
+fuera | Oscar para La historia oficial | 1986 | «La historia oficial» es la primera película argentina en ganar el Oscar | Con Norma Aleandro y Héctor Alterio.
+fuera | Relatos salvajes | 2014 | Se estrena «Relatos salvajes» | Estuvo nominada al Oscar.
+fuera | Taylor Swift en River | 2023 | Taylor Swift toca en River y se suspende un show por la lluvia | Travis Kelce la vino a ver.
+fuera | Coldplay hace diez River | 2022 | Coldplay toca diez veces en River | Un récord para una banda extranjera.
+fuera | Michael Jackson en River | 1993 | Michael Jackson toca en River | Con la gira «Dangerous».
+fuera | Los Stones en Argentina | 1995 | Los Rolling Stones tocan por primera vez en Argentina | Cinco shows en River.
+fuera | Queen en Vélez | 1981 | Queen toca en Vélez | Fue el primer gran recital de rock internacional en estadios argentinos.
 El piletazo de Charly | 2000 | Charly García se tira del noveno piso de un hotel a la pileta | En Mendoza; salió ileso.
 El amor después del amor | 1992 | Fito Páez saca «El amor después del amor» | Es el disco más vendido del rock argentino.
 Muere Kurt Cobain | 1994 | Muere Kurt Cobain, el cantante de Nirvana | Tenía 27 años.
@@ -58,16 +58,16 @@ Muere Olmedo | 1988 | Muere Alberto Olmedo al caerse de un balcón en Mar del Pl
 Muere Tita Merello | 2002 | Muere Tita Merello | Su frase: «Se dice de mí».
 Muere Chespirito | 2014 | Muere Roberto Gómez Bolaños, Chespirito | El creador del Chavo del 8.
 Muere Matthew Perry | 2023 | Muere Matthew Perry, el Chandler de «Friends» | Tenía 54 años.
-Se separan los Beatles | 1970 | Paul McCartney anuncia que se va de los Beatles y la banda se termina | Ese año salió «Let It Be».
-Woodstock | 1969 | Medio millón de personas van a un festival en una granja de Nueva York: Woodstock | Tres días de «paz y música».
-Live Aid | 1985 | Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez | El show de Queen es uno de los más recordados.
+fuera | Se separan los Beatles | 1970 | Paul McCartney anuncia que se va de los Beatles y la banda se termina | Ese año salió «Let It Be».
+fuera | Woodstock | 1969 | Medio millón de personas van a un festival en una granja de Nueva York: Woodstock | Tres días de «paz y música».
+fuera | Live Aid | 1985 | Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez | El show de Queen es uno de los más recordados.
 Sale «Thriller» | 1982 | Michael Jackson saca «Thriller» | Es el disco más vendido de la historia.
 «Wannabe» | 1996 | Las Spice Girls sacan «Wannabe» | Fue número uno en más de 30 países.
-Final de Game of Thrones | 2019 | Termina «Game of Thrones» y medio mundo se queja del final | Duró ocho temporadas.
-Empiezan Los Simpson | 1989 | Se estrena «Los Simpson» como serie propia | Es la serie animada más larga de la historia.
-Violetta | 2012 | Se estrena «Violetta» con Tini Stoessel | La vieron chicos de todo el mundo.
-Casi Ángeles | 2007 | Se estrena «Casi Ángeles» | De ahí salió el grupo Teen Angels.
-Shakira y JLo en el Super Bowl | 2020 | Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl | Shakira hizo un «ululeo» que se volvió meme.
-Estreno de Avatar | 2009 | Se estrena «Avatar», de James Cameron, en 3D | Es la película más taquillera de la historia.
-La primera Star Wars | 1977 | Se estrena la primera «Star Wars» | Hoy se la conoce como «Episodio IV».
-Estreno de E.T. | 1982 | Se estrena «E.T., el extraterrestre» | «Mi casa… teléfono».
+fuera | Final de Game of Thrones | 2019 | Termina «Game of Thrones» y medio mundo se queja del final | Duró ocho temporadas.
+fuera | Empiezan Los Simpson | 1989 | Se estrena «Los Simpson» como serie propia | Es la serie animada más larga de la historia.
+fuera | Violetta | 2012 | Se estrena «Violetta» con Tini Stoessel | La vieron chicos de todo el mundo.
+fuera | Casi Ángeles | 2007 | Se estrena «Casi Ángeles» | De ahí salió el grupo Teen Angels.
+fuera | Shakira y JLo en el Super Bowl | 2020 | Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl | Shakira hizo un «ululeo» que se volvió meme.
+fuera | Estreno de Avatar | 2009 | Se estrena «Avatar», de James Cameron, en 3D | Es la película más taquillera de la historia.
+fuera | La primera Star Wars | 1977 | Se estrena la primera «Star Wars» | Hoy se la conoce como «Episodio IV».
+fuera | Estreno de E.T. | 1982 | Se estrena «E.T., el extraterrestre» | «Mi casa… teléfono».

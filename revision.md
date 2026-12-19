@@ -1,12 +1,12 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-15 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-19 por `node tools/biblioteca.mjs`.
 
-**2345 temas** en 21 mazo(s) · **2060 listos para jugar** · 139 para revisar · 0 sin procesar · 111 fuera del mazo · 35 en reserva.
+**2344 temas** en 21 mazo(s) · **2048 listos para jugar** · 148 para revisar · 0 sin procesar · 113 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
-## No los encontré en Spotify (30)
+## No los encontré en Spotify (28)
 
 Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que no estén en Spotify.
 
@@ -32,8 +32,6 @@ Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que
 | Luciano Pereyra | Hasta mañana | 2007 |
 | Luciano Pereyra | Enséñame | 2005 |
 | Raly Barrionuevo | Mariposas de madera | 2009 |
-| Daryl Hall | Gloryland | 1994 |
-| Kernkraft 400 | Zombie Nation | 1999 |
 | Pink | Get the Party Started | 2001 |
 | Marius Constant | The Twilight Zone | 1959 |
 | Delia Derbyshire | Doctor Who Theme | 1963 |
@@ -43,7 +41,7 @@ Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que
 | Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 |
 
-## El año no coincide (66)
+## El año no coincide (65)
 
 El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí cuál queda.
 
@@ -85,7 +83,6 @@ El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí
 | Jorge Cafrune | Virgen india | 1965 | 1971 | Labrador del Canto (1971-11-12) |
 | Teresa Parodi | Pedro canoero | 1984 | 1987 | El Purajhei De Teresa Parodi (1985-01-01) |
 | Abel Pintos | Motivos | 2014 | 2013 | Abel (2013-10-08) |
-| Kernkraft 400 | Zombie Nation | 1999 | 2000 | — |
 | Village People | Y.M.C.A. | 1978 | 1979 | 83 Seoul International Song Festival (1983-10-07) |
 | Eiffel 65 | Blue (Da Ba Dee) | 1998 | 1999 | Blue (2025-02-07) |
 | Procol Harum | A Whiter Shade of Pale | 1967 | 1975 | Retro Rock (2007-10-30) |
@@ -227,7 +224,7 @@ No hay dato para verificar: queda el año del juego.
 | Koji Kondo | Super Mario Bros. Theme | 1985 | Super Mario Bros. Theme (2026-03-13) |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | — |
 
-## Solo hay remaster (aviso) (76)
+## Solo hay remaster (aviso) (75)
 
 No hay versión sin remasterizar: se usa el remaster del disco original. No hace falta hacer nada.
 
@@ -240,7 +237,6 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | Modjo | Lady (Hear Me Tonight) | Lady (Hear Me Tonight) | Modjo (Remastered) (2001) |
 | Sister Sledge | We Are Family | We Are Family - 1995 Remaster | We Are Family (1995 Remaster) (1979) |
 | Kaoma | Lambada | Lambada - Remastered 2022 | Lambada (Remastered 2022) (2022-09-01) |
-| Pet Shop Boys | Go West | Go West - 2018 Remaster; Hidden Track | Very (2018 Remaster) (1993-09-27) |
 | Sister Sledge | We Are Family | We Are Family - 1995 Remaster | We Are Family (1995 Remaster) (1979) |
 | Pet Shop Boys | It's a Sin | It's a Sin - 2018 Remaster | Actually: Further Listening 1987 - 1988 (2018 Remaster) (1987-09-07) |
 | Pet Shop Boys | Go West | Go West - 2018 Remaster; Hidden Track | Very (2018 Remaster) (1993-09-27) |
@@ -352,12 +348,15 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (111)
+## Fuera del mazo (113)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
 | Artista | Tema | Año del juego | Qué pasaba |
 |---|---|---|---|
+| Westlife | Uptown Girl | 2001 | version dudosa: vivo/versión |
+| Hanson | MMMBop | 1997 | disco posterior, anio distinto |
+| Girls Aloud | Something Kinda Ooooh | 2006 | error en MusicBrainz: MusicBrainz 500 |
 | Roy Orbison | Oh, Pretty Woman | 1964 | disco posterior, anio distinto |
 | Queen | Flash | 1980 | disco posterior |
 | Ray Parker Jr. | Ghostbusters | 1984 | disco posterior |
@@ -409,7 +408,6 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Los Nocheros | Amor salvaje | 1999 | version dudosa: otro artista primero, artistas de más, vivo/versión, compilado, no musicbrainz |
 | Chaqueño Palavecino | Amor de mis amores | 2000 | no spotify, no musicbrainz |
 | Mercedes Sosa | Volver a los 17 | 1984 | version dudosa: otro artista primero, anio distinto |
-| Herbert Grönemeyer | Zeit, dass sich was dreht | 2006 | version dudosa: artistas de más, título con agregado |
 | Gloria Gaynor | I Am What I Am | 1983 | disco posterior, anio distinto |
 | Grandmaster Flash & The Furious Five | The Message | 1982 | anio distinto |
 | Run-DMC | It's Tricky | 1986 | no spotify, anio distinto |
@@ -470,8 +468,20 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | The Scrantones | The Office Theme | 2005 | no spotify, no musicbrainz |
 | Nobuo Uematsu | To Zanarkand | 2001 | disco posterior, anio distinto |
 
+- Error con Backstreet Boys – Larger than Life: error en MusicBrainz: MusicBrainz 500
+- Error con *NSYNC – It's Gonna Be Me: error en MusicBrainz: MusicBrainz 500
+- Error con *NSYNC – Tearin' Up My Heart: error en MusicBrainz: MusicBrainz 500
+- Error con *NSYNC – This I Promise You: error en MusicBrainz: MusicBrainz 500
+- Error con Westlife – Flying Without Wings: error en MusicBrainz: MusicBrainz 500
+- Error con Westlife – Swear It Again: error en MusicBrainz: MusicBrainz 500
+- Error con Westlife – My Love: error en MusicBrainz: MusicBrainz 500
+- Error con Girls Aloud – Something Kinda Ooooh: error en MusicBrainz: MusicBrainz 500
+- Error con Jonas Brothers – Burnin' Up: error en MusicBrainz: MusicBrainz 500
+- Error con One Direction – Best Song Ever: error en MusicBrainz: MusicBrainz 500
+- Error con Little Mix – Wings: error en MusicBrainz: MusicBrainz 500
+- Error con RBD – Rebelde: error en MusicBrainz: MusicBrainz 500
+- Error con RBD – Sálvame: error en MusicBrainz: MusicBrainz 500
 - Error con Patrick Swayze – She's Like the Wind: error en MusicBrainz: MusicBrainz 400
 - Error con Chuck Lorre – Teenage Mutant Ninja Turtles: error en MusicBrainz: MusicBrainz 400
 - Error con Los Carabajal – Entre a mi pago sin golpear: error en MusicBrainz: MusicBrainz 400
-- Error con Zombie Nation – Kernkraft 400: error en MusicBrainz: MusicBrainz 400
 - Error con Yoko Shimomura – Dearly Beloved: error en MusicBrainz: fetch failed

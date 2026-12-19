@@ -1,6 +1,10 @@
 {
   "mazos": [
     {
+      "id": "boy-y-girl-bands",
+      "nombre": "Boy bands y girl bands"
+    },
+    {
       "id": "canciones-de-peliculas",
       "nombre": "Canciones de películas"
     },
@@ -82,6 +86,3109 @@
     }
   ],
   "temas": [
+    {
+      "id": "boy-y-girl-bands-001",
+      "mazo": "boy-y-girl-bands",
+      "artista": "The Jackson 5",
+      "titulo": "I Want You Back",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5LxvwujISqiB8vpRYv887S",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5LxvwujISqiB8vpRYv887S",
+      "duracion_ms": 176333,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5LxvwujISqiB8vpRYv887S",
+          "nombre": "I Want You Back",
+          "artistas": "The Jackson 5",
+          "disco": "Diana Ross Presents The Jackson 5",
+          "tipo": "album",
+          "fecha": "1969-12-18",
+          "isrc": "USMO19400306"
+        },
+        "musicbrainz": {
+          "fecha": "1969",
+          "grabacion": "50619a00-6fb5-4a9e-b0df-a77ca3705afc",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-002",
+      "mazo": "boy-y-girl-bands",
+      "artista": "The Supremes",
+      "titulo": "Baby Love",
+      "anio": 1964,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5uES1C2NgkdrNHiCwf9jRr",
+      "duracion_ms": 158040,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5uES1C2NgkdrNHiCwf9jRr",
+          "nombre": "Baby Love",
+          "artistas": "The Supremes",
+          "disco": "Where Did Our Love Go",
+          "tipo": "album",
+          "fecha": "1964-08-31",
+          "isrc": "USMO16400287"
+        },
+        "musicbrainz": {
+          "fecha": "1964-08-31",
+          "grabacion": "5219188b-c66c-4437-b263-a7b3d7b01f7f",
+          "via": "isrc"
+        },
+        "anio_mb": 1964
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-003",
+      "mazo": "boy-y-girl-bands",
+      "artista": "The Ronettes",
+      "titulo": "Be My Baby",
+      "anio": 1963,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1WN4uNclrDuczTO3bCr8s1",
+      "duracion_ms": 160906,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1WN4uNclrDuczTO3bCr8s1",
+          "nombre": "Be My Baby",
+          "artistas": "The Ronettes",
+          "disco": "Presenting the Fabulous Ronettes Featuring Veronica",
+          "tipo": "album",
+          "fecha": "1964-11-01",
+          "isrc": "USQX91100088"
+        },
+        "musicbrainz": {
+          "fecha": "1963",
+          "grabacion": "10e84089-c1ff-47f0-8d50-26ed43f53f87",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1963
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-004",
+      "mazo": "boy-y-girl-bands",
+      "artista": "New Kids on the Block",
+      "titulo": "Step by Step",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6J6RWKCPN5RFKHUKEUFjxS",
+      "duracion_ms": 267293,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6J6RWKCPN5RFKHUKEUFjxS",
+          "nombre": "Step by Step",
+          "artistas": "New Kids On The Block",
+          "disco": "Step By Step",
+          "tipo": "album",
+          "fecha": "1990-06-04",
+          "isrc": "USSM19917887"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "0d2cc024-7ad0-4d27-a27a-15e66a283a09",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-005",
+      "mazo": "boy-y-girl-bands",
+      "artista": "New Kids on the Block",
+      "titulo": "Hangin' Tough",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "16flEBCtUF67V5yO0GxYWn",
+      "duracion_ms": 256560,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "16flEBCtUF67V5yO0GxYWn",
+          "nombre": "Hangin' Tough",
+          "artistas": "New Kids On The Block",
+          "disco": "Hangin' Tough",
+          "tipo": "album",
+          "fecha": "1988-09-02",
+          "isrc": "USSM18700354"
+        },
+        "musicbrainz": {
+          "fecha": "1988",
+          "grabacion": "6728e3bd-04f0-4804-a6c9-b606021f0866",
+          "via": "isrc"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-006",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Boyz II Men",
+      "titulo": "End of the Road",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "794U3ttupMPMfgZo0CT6NF",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "794U3ttupMPMfgZo0CT6NF",
+      "duracion_ms": 349640,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "794U3ttupMPMfgZo0CT6NF",
+          "nombre": "End Of The Road",
+          "artistas": "Boyz II Men",
+          "disco": "Cooleyhighharmony (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1991-04-30",
+          "isrc": "USMO19200465"
+        },
+        "musicbrainz": {
+          "fecha": "1992",
+          "grabacion": "489537c7-fede-404c-adcd-ff2ab3fcf470",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-007",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Boyz II Men",
+      "titulo": "I'll Make Love to You",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7dfl9X38RhIvB3oSmmneq3",
+      "duracion_ms": 236760,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7dfl9X38RhIvB3oSmmneq3",
+          "nombre": "I'll Make Love To You",
+          "artistas": "Boyz II Men",
+          "disco": "II",
+          "tipo": "album",
+          "fecha": "1994-08-30",
+          "isrc": "USMO19400340"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "94e0ac19-ca44-4ad1-84c8-cfb9363724ea",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-008",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Take That",
+      "titulo": "Back for Good",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6vcdzohhBSbNdsZBh5IRpQ",
+      "duracion_ms": 242266,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: vivo/versión",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6vcdzohhBSbNdsZBh5IRpQ",
+          "nombre": "Back for Good - Radio Mix",
+          "artistas": "Take That",
+          "disco": "Nobody Else (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1995-05-08",
+          "isrc": "GBARL9500020"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "37882982-5412-4013-808f-da8fdfc721be",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-009",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Take That",
+      "titulo": "Pray",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1luVSQzb1LtLWxFd9xNDYL",
+      "duracion_ms": 223026,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1luVSQzb1LtLWxFd9xNDYL",
+          "nombre": "Pray",
+          "artistas": "Take That",
+          "disco": "Everything Changes (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1993-10-25",
+          "isrc": "GBARL9300062"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "ee2b0367-0b28-4f2d-b643-40d2004054fb",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-010",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Take That",
+      "titulo": "Relight My Fire",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4UGzL9fNdZPnrb9oseuDSi",
+      "duracion_ms": 251760,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: con invitado, título con agregado"
+        ],
+        "spotify": {
+          "id": "4UGzL9fNdZPnrb9oseuDSi",
+          "nombre": "Relight My Fire (feat. Lulu)",
+          "artistas": "Take That, Lulu",
+          "disco": "Everything Changes (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1993-10-25",
+          "isrc": "GBARL9300050"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "2dcaa5b6-caa8-4a98-b53d-68c4c4c4b984",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-011",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Boyzone",
+      "titulo": "No Matter What",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7wLpsCta2ccRKtQAmN0udG",
+      "duracion_ms": 277026,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7wLpsCta2ccRKtQAmN0udG",
+          "nombre": "No Matter What",
+          "artistas": "Boyzone",
+          "disco": "No Matter What",
+          "tipo": "single",
+          "fecha": "1998",
+          "isrc": "GBAKW9800269"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "cb6dd1f9-0e2c-4ae9-8e22-1beee388d186",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-012",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Boyzone",
+      "titulo": "Love Me for a Reason",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2GBoo6ufWtMy1s6lqgbjJ8",
+      "duracion_ms": 218133,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2GBoo6ufWtMy1s6lqgbjJ8",
+          "nombre": "Love Me For A Reason",
+          "artistas": "Boyzone",
+          "disco": "Said And Done",
+          "tipo": "album",
+          "fecha": "1995-08-21",
+          "isrc": "IEAAA9400001"
+        },
+        "musicbrainz": {
+          "fecha": "1994-11-28",
+          "grabacion": "c77d48be-ace0-48ad-afd0-3f17add00335",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-013",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "I Want It That Way",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "47BBI51FKFwOMlIiX6m8ya",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "47BBI51FKFwOMlIiX6m8ya",
+      "duracion_ms": 213306,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "47BBI51FKFwOMlIiX6m8ya",
+          "nombre": "I Want It That Way",
+          "artistas": "Backstreet Boys",
+          "disco": "Millennium",
+          "tipo": "album",
+          "fecha": "1999-05-18",
+          "isrc": "USJI19910614"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "1059c4aa-eab3-478e-8096-26c98203ca6c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-014",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "Everybody (Backstreet's Back)",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5WTxbyWTpoqhdxEN2szOnl",
+      "duracion_ms": 287293,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: vivo/versión"
+        ],
+        "spotify": {
+          "id": "5WTxbyWTpoqhdxEN2szOnl",
+          "nombre": "Everybody (Backstreet's Back) - Extended Version",
+          "artistas": "Backstreet Boys",
+          "disco": "Backstreet Boys",
+          "tipo": "album",
+          "fecha": "1996",
+          "isrc": "USJI19710084"
+        },
+        "musicbrainz": {
+          "fecha": "1997",
+          "grabacion": "44e7de53-b208-449f-a841-e2deaa1260f0",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-015",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "As Long as You Love Me",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "00WvmRXTkPBZNhhRK3xfdy",
+      "duracion_ms": 214333,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "00WvmRXTkPBZNhhRK3xfdy",
+          "nombre": "As Long as You Love Me",
+          "artistas": "Backstreet Boys",
+          "disco": "Backstreet Boys",
+          "tipo": "album",
+          "fecha": "1996",
+          "isrc": "USJI19710149"
+        },
+        "musicbrainz": {
+          "fecha": "1997",
+          "grabacion": "1cc16cec-00f5-42b0-9ff3-2971eaef8fb8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-016",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "Quit Playing Games (With My Heart)",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1nRwyxNsqCLeA17qR8Nfxx",
+      "duracion_ms": 233533,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1nRwyxNsqCLeA17qR8Nfxx",
+          "nombre": "Quit Playing Games (With My Heart)",
+          "artistas": "Backstreet Boys",
+          "disco": "Backstreet Boys",
+          "tipo": "album",
+          "fecha": "1996",
+          "isrc": "USJI19710152"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "a66d8bcc-fd31-4b3f-b45c-a4ececff0df6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-017",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "Larger than Life",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6sbXGUn9V9ZaLwLdOfpKRE",
+      "duracion_ms": 232826,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "6sbXGUn9V9ZaLwLdOfpKRE",
+          "nombre": "Larger Than Life",
+          "artistas": "Backstreet Boys",
+          "disco": "Millennium",
+          "tipo": "album",
+          "fecha": "1999-05-18",
+          "isrc": "USJI19910620"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-018",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "Show Me the Meaning of Being Lonely",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3BsaRV5QIulYz2lV9WWa8T",
+      "duracion_ms": 234960,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3BsaRV5QIulYz2lV9WWa8T",
+          "nombre": "Show Me the Meaning of Being Lonely",
+          "artistas": "Backstreet Boys",
+          "disco": "Millennium",
+          "tipo": "album",
+          "fecha": "1999-05-18",
+          "isrc": "USJI19910621"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "3429ef6e-eb50-4655-aa5e-a3634ac1aed1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-019",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Backstreet Boys",
+      "titulo": "Shape of My Heart",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "35o9a4iAfLl5jRmqMX9c1D",
+      "duracion_ms": 230093,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "35o9a4iAfLl5jRmqMX9c1D",
+          "nombre": "Shape of My Heart",
+          "artistas": "Backstreet Boys",
+          "disco": "Black & Blue",
+          "tipo": "album",
+          "fecha": "2000-11-21",
+          "isrc": "USJI10000536"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "e41b52b4-392f-4b40-b31b-c58e880dc9b9",
+          "via": "isrc"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-020",
+      "mazo": "boy-y-girl-bands",
+      "artista": "*NSYNC",
+      "titulo": "Bye Bye Bye",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3mDQSMWA4ULQca3iVoG6U4",
+      "duracion_ms": 200400,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3mDQSMWA4ULQca3iVoG6U4",
+          "nombre": "Bye Bye Bye",
+          "artistas": "*NSYNC",
+          "disco": "Bye Bye Bye",
+          "tipo": "single",
+          "fecha": "2000-01-17",
+          "isrc": "USJI10000001"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "874a0cff-65ab-42d2-98c7-347750470a2d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-021",
+      "mazo": "boy-y-girl-bands",
+      "artista": "*NSYNC",
+      "titulo": "It's Gonna Be Me",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2AW37v0bDyuOzGP3XnmFuA",
+      "duracion_ms": 192426,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "2AW37v0bDyuOzGP3XnmFuA",
+          "nombre": "It's Gonna Be Me",
+          "artistas": "*NSYNC",
+          "disco": "No Strings Attached",
+          "tipo": "album",
+          "fecha": "2000-03-21",
+          "isrc": "USJI10000043"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-022",
+      "mazo": "boy-y-girl-bands",
+      "artista": "*NSYNC",
+      "titulo": "Tearin' Up My Heart",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "73q3FpQVXWk5eSUnyo83E4",
+      "duracion_ms": 209400,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "version_dudosa: vivo/versión",
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "73q3FpQVXWk5eSUnyo83E4",
+          "nombre": "Tearin' up My Heart - Radio Edit",
+          "artistas": "*NSYNC",
+          "disco": "'N Sync UK Version",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "DEA819700002"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-023",
+      "mazo": "boy-y-girl-bands",
+      "artista": "*NSYNC",
+      "titulo": "This I Promise You",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "46n2EGFnPC3tzWCN1Aqe26",
+      "duracion_ms": 284760,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "46n2EGFnPC3tzWCN1Aqe26",
+          "nombre": "This I Promise You",
+          "artistas": "*NSYNC",
+          "disco": "No Strings Attached",
+          "tipo": "album",
+          "fecha": "2000-03-21",
+          "isrc": "USJI10000047"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-024",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Westlife",
+      "titulo": "Flying Without Wings",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1pDylAt4nUPy2r72KRQDYX",
+      "duracion_ms": 216266,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "1pDylAt4nUPy2r72KRQDYX",
+          "nombre": "Flying Without Wings",
+          "artistas": "Westlife",
+          "disco": "Westlife",
+          "tipo": "album",
+          "fecha": "1999-11-01",
+          "isrc": "GBARL9900104"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-025",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Westlife",
+      "titulo": "Swear It Again",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4ekWUsmWMaT5EI3VL0epBk",
+      "duracion_ms": 248240,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "version_dudosa: vivo/versión",
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "4ekWUsmWMaT5EI3VL0epBk",
+          "nombre": "Swear It Again - Radio Edit",
+          "artistas": "Westlife",
+          "disco": "Westlife",
+          "tipo": "album",
+          "fecha": "1999-11-01",
+          "isrc": "GBARL9900001"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-026",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Westlife",
+      "titulo": "My Love",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5p0ietGkLNEqx1Z7ijkw5g",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5p0ietGkLNEqx1Z7ijkw5g",
+      "duracion_ms": 231760,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "5p0ietGkLNEqx1Z7ijkw5g",
+          "nombre": "My Love",
+          "artistas": "Westlife",
+          "disco": "Coast To Coast (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "2000",
+          "isrc": "GBARL0000212"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-027",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Westlife",
+      "titulo": "Uptown Girl",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2sFp6E7lNBbblJGmUtCfFH",
+      "duracion_ms": 186440,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "version_dudosa: vivo/versión"
+        ],
+        "spotify": {
+          "id": "2sFp6E7lNBbblJGmUtCfFH",
+          "nombre": "Uptown Girl - Radio Edit",
+          "artistas": "Westlife",
+          "disco": "Coast To Coast (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "2000",
+          "isrc": "GBARL0100013"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "08b9e9be-b748-46cb-bb74-e0ded565f29a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-028",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Westlife",
+      "titulo": "You Raise Me Up",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5XQavlXrNHBBvlN4IJqhqW",
+      "duracion_ms": 241066,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5XQavlXrNHBBvlN4IJqhqW",
+          "nombre": "You Raise Me Up",
+          "artistas": "Westlife",
+          "disco": "Face To Face",
+          "tipo": "album",
+          "fecha": "2005-10-31",
+          "isrc": "GBARL0500641"
+        },
+        "musicbrainz": {
+          "fecha": "2005-10-24",
+          "grabacion": "56dfbdf3-3e8e-4934-9363-573a81dbd68c",
+          "via": "isrc"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-029",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Hanson",
+      "titulo": "MMMBop",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1mX96thG2hGyuyAz94Q5tk",
+      "duracion_ms": 181666,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1mX96thG2hGyuyAz94Q5tk",
+          "nombre": "Mmmbop",
+          "artistas": "Hanson",
+          "disco": "String Theory",
+          "tipo": "album",
+          "fecha": "2018-11-09",
+          "isrc": "US25Q1800464"
+        },
+        "musicbrainz": {
+          "fecha": "1996-03-17",
+          "grabacion": "5c9ce949-c74c-4c7d-b8d9-361f48562079",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-030",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Five",
+      "titulo": "Everybody Get Up",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2lhkUpzW04NeYEicwePekH",
+      "duracion_ms": 203533,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: vivo/versión"
+        ],
+        "spotify": {
+          "id": "2lhkUpzW04NeYEicwePekH",
+          "nombre": "Everybody Get Up - Radio Mix",
+          "artistas": "Five",
+          "disco": "Five",
+          "tipo": "album",
+          "fecha": "1998-06-22",
+          "isrc": "GBARL9800087"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "4b9c1fa8-73aa-4a2e-888b-b3da422d2265",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-031",
+      "mazo": "boy-y-girl-bands",
+      "artista": "S Club 7",
+      "titulo": "Never Had a Dream Come True",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0fIG0HBRIjLRNDHAogtwSB",
+      "duracion_ms": 240492,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0fIG0HBRIjLRNDHAogtwSB",
+          "nombre": "Never Had A Dream Come True",
+          "artistas": "S Club",
+          "disco": "\"7\"",
+          "tipo": "album",
+          "fecha": "2000-06-12",
+          "isrc": "GBCVL0000021"
+        },
+        "musicbrainz": {
+          "fecha": "2000-12-04",
+          "grabacion": "861dddbd-acf3-428f-bd98-d24cef59f444",
+          "via": "isrc"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-032",
+      "mazo": "boy-y-girl-bands",
+      "artista": "O-Town",
+      "titulo": "All or Nothing",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1TBIHWmr1r34J2s0eSfA7U",
+      "duracion_ms": 281426,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1TBIHWmr1r34J2s0eSfA7U",
+          "nombre": "All or Nothing",
+          "artistas": "O-Town",
+          "disco": "O-Town",
+          "tipo": "album",
+          "fecha": "2001",
+          "isrc": "USJAY0000014"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "95168a5b-186b-426c-bd4e-b3348f4ae7ac",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-033",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Spice Girls",
+      "titulo": "Wannabe",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "1Je1IMUlBXcx1Fz0WE7oPT",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Je1IMUlBXcx1Fz0WE7oPT",
+      "duracion_ms": 173026,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1Je1IMUlBXcx1Fz0WE7oPT",
+          "nombre": "Wannabe",
+          "artistas": "Spice Girls",
+          "disco": "Spice",
+          "tipo": "album",
+          "fecha": "1996-01-01",
+          "isrc": "GBAAA9600008"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "1c190731-360d-4773-b1d7-31aefbbe1ee4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-034",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Spice Girls",
+      "titulo": "Say You'll Be There",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2daljWYp1ls5CAkYftvTeo",
+      "duracion_ms": 515333,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "2daljWYp1ls5CAkYftvTeo",
+          "nombre": "Say You'll Be There - Junior's Main Pass",
+          "artistas": "Spice Girls, Junior Vasquez",
+          "disco": "Say You'll Be There",
+          "tipo": "single",
+          "fecha": "1996-10-14",
+          "isrc": "GBAAA9600343"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "3636e86c-26b7-494e-b0e1-5f208b0783d3",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-035",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Spice Girls",
+      "titulo": "2 Become 1",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "36AWdhZIGLUTkWpJDhe7va",
+      "duracion_ms": 241026,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "36AWdhZIGLUTkWpJDhe7va",
+          "nombre": "2 Become 1",
+          "artistas": "Spice Girls",
+          "disco": "Spice",
+          "tipo": "album",
+          "fecha": "1996-01-01",
+          "isrc": "GBAAA9600212"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "65a79a63-2cc6-4579-9f92-536a152b4687",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-036",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Spice Girls",
+      "titulo": "Spice Up Your Life",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5qGwqO0lkbBXw4xNfzT7SF",
+      "duracion_ms": 173666,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5qGwqO0lkbBXw4xNfzT7SF",
+          "nombre": "Spice Up Your Life",
+          "artistas": "Spice Girls",
+          "disco": "Spiceworld",
+          "tipo": "album",
+          "fecha": "1997-01-01",
+          "isrc": "GBAAA9710052"
+        },
+        "musicbrainz": {
+          "fecha": "1997",
+          "grabacion": "434dd212-de66-4061-b6a1-67ac1a1083cb",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-037",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Spice Girls",
+      "titulo": "Stop",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3FteycP8CaXS1MhjcXekVT",
+      "duracion_ms": 204753,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3FteycP8CaXS1MhjcXekVT",
+          "nombre": "Stop",
+          "artistas": "Spice Girls",
+          "disco": "Spiceworld",
+          "tipo": "album",
+          "fecha": "1997-01-01",
+          "isrc": "GBAAA9710053"
+        },
+        "musicbrainz": {
+          "fecha": "1997-10-31",
+          "grabacion": "efeb152f-6eb4-485e-a547-3dfc8dad5346",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-038",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Spice Girls",
+      "titulo": "Viva Forever",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6BPDPcnbDMDf58srVzbfX9",
+      "duracion_ms": 310666,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6BPDPcnbDMDf58srVzbfX9",
+          "nombre": "Viva Forever",
+          "artistas": "Spice Girls",
+          "disco": "Spiceworld",
+          "tipo": "album",
+          "fecha": "1997-01-01",
+          "isrc": "GBAAA9710060"
+        },
+        "musicbrainz": {
+          "fecha": "1997-10-31",
+          "grabacion": "ad89f0be-745c-4498-b2d0-b263e6487bd9",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-039",
+      "mazo": "boy-y-girl-bands",
+      "artista": "TLC",
+      "titulo": "No Scrubs",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5qWbj4FZBCzFvSeVKXFb2l",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5qWbj4FZBCzFvSeVKXFb2l",
+      "duracion_ms": 216400,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5qWbj4FZBCzFvSeVKXFb2l",
+          "nombre": "No Scrubs",
+          "artistas": "TLC",
+          "disco": "No Scrubs",
+          "tipo": "single",
+          "fecha": "1999-02-02",
+          "isrc": "USLF29900479"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "41e18e2a-7c0f-4b34-abaf-44d4d59ee3e2",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-040",
+      "mazo": "boy-y-girl-bands",
+      "artista": "TLC",
+      "titulo": "Waterfalls",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6qspW4YKycviDFjHBOaqUY",
+      "duracion_ms": 279506,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6qspW4YKycviDFjHBOaqUY",
+          "nombre": "Waterfalls",
+          "artistas": "TLC",
+          "disco": "Crazysexycool",
+          "tipo": "album",
+          "fecha": "1994-11-15",
+          "isrc": "USLF29400133"
+        },
+        "musicbrainz": {
+          "fecha": "1994-11-15",
+          "grabacion": "84643916-a2a6-4bbb-9ceb-80851c84143b",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-041",
+      "mazo": "boy-y-girl-bands",
+      "artista": "En Vogue",
+      "titulo": "Don't Let Go (Love)",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "06TuMCjDEYjTOJScCRzmjf",
+      "duracion_ms": 291880,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "06TuMCjDEYjTOJScCRzmjf",
+          "nombre": "Don't Let Go (Love)",
+          "artistas": "En Vogue",
+          "disco": "EV3",
+          "tipo": "album",
+          "fecha": "1997-06-17",
+          "isrc": "USEW19605702"
+        },
+        "musicbrainz": {
+          "fecha": "1996-09",
+          "grabacion": "ddac7f33-8c4b-46b3-a972-887d55698925",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-042",
+      "mazo": "boy-y-girl-bands",
+      "artista": "All Saints",
+      "titulo": "Never Ever",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7ziHnshbknkpFLDW5yGBjO",
+      "duracion_ms": 387573,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "7ziHnshbknkpFLDW5yGBjO",
+          "nombre": "Never Ever",
+          "artistas": "All Saints",
+          "disco": "All Saints",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "GBAAP9700206"
+        },
+        "musicbrainz": {
+          "fecha": "1994-12-31",
+          "grabacion": "75b8ce58-51ee-4fee-a4f3-dd6e10612d90",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-043",
+      "mazo": "boy-y-girl-bands",
+      "artista": "All Saints",
+      "titulo": "Pure Shores",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4mjLAbsWBCuqSOqMvaPkXd",
+      "duracion_ms": 268746,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4mjLAbsWBCuqSOqMvaPkXd",
+          "nombre": "Pure Shores",
+          "artistas": "All Saints",
+          "disco": "Pure Shores",
+          "tipo": "single",
+          "fecha": "2000",
+          "isrc": "GBAAP0000001"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "a0133097-e93b-4d06-8336-0109df0d232a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-044",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Destiny's Child",
+      "titulo": "Say My Name",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": "6bqmItvswBZXz94uadglov",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6bqmItvswBZXz94uadglov",
+      "duracion_ms": 268933,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6bqmItvswBZXz94uadglov",
+          "nombre": "Say My Name",
+          "artistas": "Destiny's Child",
+          "disco": "Check On It feat. Slim Thug",
+          "tipo": "single",
+          "fecha": "1999",
+          "isrc": "USSM19901056"
+        },
+        "musicbrainz": {
+          "fecha": "1998-01-01",
+          "grabacion": "d7a5ecc4-6a59-4a60-a71e-45383f57e642",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-045",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Destiny's Child",
+      "titulo": "Survivor",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0uLjvVqRGatYCdce5bS01p",
+      "duracion_ms": 240893,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0uLjvVqRGatYCdce5bS01p",
+          "nombre": "Survivor",
+          "artistas": "Destiny's Child",
+          "disco": "Survivor",
+          "tipo": "single",
+          "fecha": "2001-02-21",
+          "isrc": "USSM10019326"
+        },
+        "musicbrainz": {
+          "fecha": "2001-03",
+          "grabacion": "4a59128b-98a6-48bb-837b-939f720a5d8a",
+          "via": "isrc"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-046",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Destiny's Child",
+      "titulo": "Independent Women, Pt. 1",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7JuMBlUywiUQdgjYtpJvsf",
+      "duracion_ms": 221160,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "7JuMBlUywiUQdgjYtpJvsf",
+          "nombre": "Independent Women, Pt. 1",
+          "artistas": "Destiny's Child",
+          "disco": "Independent Women Part I",
+          "tipo": "single",
+          "fecha": "2000-12-05",
+          "isrc": "USSM10013276"
+        },
+        "musicbrainz": {
+          "fecha": "2017-11-03",
+          "grabacion": "8ebe794e-bac6-496f-b8bd-dbaef37e3937",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-047",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Destiny's Child",
+      "titulo": "Bootylicious",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "41nT1Sp6ChR65FbsdLlFHW",
+      "duracion_ms": 207906,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "41nT1Sp6ChR65FbsdLlFHW",
+          "nombre": "Bootylicious",
+          "artistas": "Destiny's Child",
+          "disco": "Survivor",
+          "tipo": "album",
+          "fecha": "2001-05-01",
+          "isrc": "USSM10102677"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "66c3af76-91ed-4975-8a1f-447276eb7c95",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-048",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Atomic Kitten",
+      "titulo": "Whole Again",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "16MJqq0vEuW6GRX6faetTm",
+      "duracion_ms": 185013,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "16MJqq0vEuW6GRX6faetTm",
+          "nombre": "Whole Again",
+          "artistas": "Atomic Kitten",
+          "disco": "Right Now",
+          "tipo": "album",
+          "fecha": "2001-10-23",
+          "isrc": "GBAAA0100364"
+        },
+        "musicbrainz": {
+          "fecha": "2000-03-16",
+          "grabacion": "12a7cd2d-e85b-4829-aa92-3d390885e6f5",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-049",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Atomic Kitten",
+      "titulo": "The Tide Is High (Get the Feeling)",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Lo77zpHvoAMma8Dw6zsKA",
+      "duracion_ms": 208666,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: vivo/versión",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1Lo77zpHvoAMma8Dw6zsKA",
+          "nombre": "The Tide Is High - Radio Mix",
+          "artistas": "Atomic Kitten",
+          "disco": "The Tide Is High (Get The Feeling)",
+          "tipo": "single",
+          "fecha": "2002-01-01",
+          "isrc": "GBAAA0200509"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "ba1375a3-54f2-4782-af3d-b774f3dc4927",
+          "via": "isrc"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-050",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Sugababes",
+      "titulo": "Push the Button",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3EDS89HeAhHiZKlljciK0a",
+      "duracion_ms": 218093,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3EDS89HeAhHiZKlljciK0a",
+          "nombre": "Push The Button",
+          "artistas": "Sugababes",
+          "disco": "Taller In More Ways",
+          "tipo": "album",
+          "fecha": "2005",
+          "isrc": "GBAAN0500329"
+        },
+        "musicbrainz": {
+          "fecha": "2005-08",
+          "grabacion": "b5819bee-3b69-4bc7-99bc-ccc09baab444",
+          "via": "isrc"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-051",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Las Ketchup",
+      "titulo": "Aserejé",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "1LWcT4pjjNjOVNw50VlkbK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1LWcT4pjjNjOVNw50VlkbK",
+      "duracion_ms": 214355,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "1LWcT4pjjNjOVNw50VlkbK",
+          "nombre": "Asereje",
+          "artistas": "Las Ketchup, Manuel Ruez Quoco",
+          "disco": "Bomba latina - Balli di gruppo merenghe e salsa, Vol.1",
+          "tipo": "compilation",
+          "fecha": "2025-04-10",
+          "isrc": "USA2P2517477"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "a57a2a26-cd29-4ed9-bd98-58f143deb914",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-052",
+      "mazo": "boy-y-girl-bands",
+      "artista": "The Pussycat Dolls",
+      "titulo": "Don't Cha",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0BxfFnk0YzONqvmrkO0QrB",
+      "duracion_ms": 272080,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0BxfFnk0YzONqvmrkO0QrB",
+          "nombre": "Don't Cha",
+          "artistas": "The Pussycat Dolls, Busta Rhymes",
+          "disco": "PCD",
+          "tipo": "album",
+          "fecha": "2005-01-01",
+          "isrc": "USUM70503191"
+        },
+        "musicbrainz": {
+          "fecha": "2005",
+          "grabacion": "0e510636-6638-4110-ace9-8e7a63597626",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-053",
+      "mazo": "boy-y-girl-bands",
+      "artista": "The Pussycat Dolls",
+      "titulo": "Buttons",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "314QzMOrpNUqWBUozYshf6",
+      "duracion_ms": 225560,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "314QzMOrpNUqWBUozYshf6",
+          "nombre": "Buttons",
+          "artistas": "The Pussycat Dolls",
+          "disco": "PCD",
+          "tipo": "album",
+          "fecha": "2005-01-01",
+          "isrc": "USUM70500444"
+        },
+        "musicbrainz": {
+          "fecha": "2005-09-12",
+          "grabacion": "aaacd2a0-3a7b-4b16-9dbe-bd77c79ef120",
+          "via": "isrc"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-054",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Girls Aloud",
+      "titulo": "Something Kinda Ooooh",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7CEGbyyfzWwND8IgwQRcUP",
+      "duracion_ms": 200640,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "7CEGbyyfzWwND8IgwQRcUP",
+          "nombre": "Something Kinda Ooooh",
+          "artistas": "Girls Aloud",
+          "disco": "Chemistry (20th Anniversary Edition)",
+          "tipo": "album",
+          "fecha": "2005-12-05",
+          "isrc": "GBUM70604094"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-055",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Jonas Brothers",
+      "titulo": "Burnin' Up",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6QQG95C5Evjbichtoxl4RH",
+      "duracion_ms": 175106,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "6QQG95C5Evjbichtoxl4RH",
+          "nombre": "Burnin' Up",
+          "artistas": "Jonas Brothers",
+          "disco": "A Little Bit Longer",
+          "tipo": "album",
+          "fecha": "2008-08-12",
+          "isrc": "USHR10823884"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-056",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Jonas Brothers",
+      "titulo": "Sucker",
+      "anio": 2019,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "22vgEDb5hykfaTwLuskFGD",
+      "duracion_ms": 181026,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "22vgEDb5hykfaTwLuskFGD",
+          "nombre": "Sucker",
+          "artistas": "Jonas Brothers",
+          "disco": "Happiness Begins",
+          "tipo": "album",
+          "fecha": "2019-06-07",
+          "isrc": "USUG11900515"
+        },
+        "musicbrainz": {
+          "fecha": "2019-03-01",
+          "grabacion": "31148286-91df-454f-a309-8e16767fac61",
+          "via": "isrc"
+        },
+        "anio_mb": 2019
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-057",
+      "mazo": "boy-y-girl-bands",
+      "artista": "One Direction",
+      "titulo": "What Makes You Beautiful",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4cluDES4hQEUhmXj6TXkSo",
+      "duracion_ms": 199986,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4cluDES4hQEUhmXj6TXkSo",
+          "nombre": "What Makes You Beautiful",
+          "artistas": "One Direction",
+          "disco": "Up All Night",
+          "tipo": "album",
+          "fecha": "2012-05-25",
+          "isrc": "GBHMU1100018"
+        },
+        "musicbrainz": {
+          "fecha": "2011-09-11",
+          "grabacion": "d9a5d65e-04b1-4bef-bb81-1c24f96cd396",
+          "via": "isrc"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-058",
+      "mazo": "boy-y-girl-bands",
+      "artista": "One Direction",
+      "titulo": "Story of My Life",
+      "anio": 2013,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4nVBt6MZDDP6tRVdQTgxJg",
+      "duracion_ms": 245490,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4nVBt6MZDDP6tRVdQTgxJg",
+          "nombre": "Story of My Life",
+          "artistas": "One Direction",
+          "disco": "Midnight Memories (Deluxe)",
+          "tipo": "album",
+          "fecha": "2013-11-25",
+          "isrc": "GBHMU1300210"
+        },
+        "musicbrainz": {
+          "fecha": "2013-10-05",
+          "grabacion": "41887098-5154-418f-aff0-497bc4fe0308",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2013
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-059",
+      "mazo": "boy-y-girl-bands",
+      "artista": "One Direction",
+      "titulo": "Drag Me Down",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2K87XMYnUMqLcX3zvtAF4G",
+      "duracion_ms": 192112,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2K87XMYnUMqLcX3zvtAF4G",
+          "nombre": "Drag Me Down",
+          "artistas": "One Direction",
+          "disco": "Made In The A.M. (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "2015-11-13",
+          "isrc": "GBHMU1500070"
+        },
+        "musicbrainz": {
+          "fecha": "2015-07-31",
+          "grabacion": "73870a9b-6ef5-4b29-ba65-fab85e6f3482",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-060",
+      "mazo": "boy-y-girl-bands",
+      "artista": "One Direction",
+      "titulo": "Best Song Ever",
+      "anio": 2013,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5T7ZFtCcOgkpjxcuaeZbw0",
+      "duracion_ms": 200111,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "5T7ZFtCcOgkpjxcuaeZbw0",
+          "nombre": "Best Song Ever",
+          "artistas": "One Direction",
+          "disco": "Midnight Memories (Deluxe)",
+          "tipo": "album",
+          "fecha": "2013-11-25",
+          "isrc": "GBHMU1300102"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-061",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Little Mix",
+      "titulo": "Wings",
+      "anio": 2012,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3180WDzph4WrS4sLSNcGfa",
+      "duracion_ms": 221720,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "3180WDzph4WrS4sLSNcGfa",
+          "nombre": "Wings",
+          "artistas": "Little Mix",
+          "disco": "DNA (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "2012-11-19",
+          "isrc": "GBHMU1200137"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-062",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Little Mix",
+      "titulo": "Shout Out to My Ex",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0ErK6K0kYr0Ow2RkPMhmMs",
+      "duracion_ms": 246240,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0ErK6K0kYr0Ow2RkPMhmMs",
+          "nombre": "Shout Out to My Ex",
+          "artistas": "Little Mix",
+          "disco": "Glory Days (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "2016-11-18",
+          "isrc": "GBHMU1600060"
+        },
+        "musicbrainz": {
+          "fecha": "2016-10-18",
+          "grabacion": "67f5daf2-e49b-4e94-a81d-20df5a3dede0",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-063",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Fifth Harmony",
+      "titulo": "Worth It",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0ABEVL7pgQLokhBcNJmozw",
+      "duracion_ms": 185256,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0ABEVL7pgQLokhBcNJmozw",
+          "nombre": "Worth It",
+          "artistas": "Fifth Harmony",
+          "disco": "Worth It",
+          "tipo": "single",
+          "fecha": "2015",
+          "isrc": "USSM11500757"
+        },
+        "musicbrainz": {
+          "fecha": "2015",
+          "grabacion": "e38550e4-4f01-4e68-8d85-d68814609b04",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-064",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Fifth Harmony",
+      "titulo": "Work from Home",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4tCtwWceOPWzenK2HAIJSb",
+      "duracion_ms": 214477,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: con invitado, título con agregado"
+        ],
+        "spotify": {
+          "id": "4tCtwWceOPWzenK2HAIJSb",
+          "nombre": "Work from Home (feat. Ty Dolla $ign)",
+          "artistas": "Fifth Harmony, Ty Dolla $ign",
+          "disco": "7/27 (Deluxe)",
+          "tipo": "album",
+          "fecha": "2016-05-27",
+          "isrc": "USSM11600251"
+        },
+        "musicbrainz": {
+          "fecha": "2016",
+          "grabacion": "b62d1681-cbaf-4ce4-a423-044235e412b5",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-065",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Big Time Rush",
+      "titulo": "Boyfriend",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5kKD7cAyb8ag6SIaGkibJf",
+      "duracion_ms": 201040,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5kKD7cAyb8ag6SIaGkibJf",
+          "nombre": "Boyfriend",
+          "artistas": "Big Time Rush",
+          "disco": "BTR",
+          "tipo": "album",
+          "fecha": "2011-04-18",
+          "isrc": "USSM11003623"
+        },
+        "musicbrainz": {
+          "fecha": "2010-10-11",
+          "grabacion": "7f6e7370-a873-4cc7-8e7c-7cfeaca4dfba",
+          "via": "isrc"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-066",
+      "mazo": "boy-y-girl-bands",
+      "artista": "BTS",
+      "titulo": "Dynamite",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5QDLhrAOJJdNAmCTJ8xMyW",
+      "duracion_ms": 199053,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5QDLhrAOJJdNAmCTJ8xMyW",
+          "nombre": "Dynamite",
+          "artistas": "BTS",
+          "disco": "BE",
+          "tipo": "album",
+          "fecha": "2020-11-20",
+          "isrc": "QM7282022872"
+        },
+        "musicbrainz": {
+          "fecha": "2020-08-21",
+          "grabacion": "db965fe4-9e56-4fc7-837b-b2a0dcdb3206",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-067",
+      "mazo": "boy-y-girl-bands",
+      "artista": "BTS",
+      "titulo": "Butter",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1mWdTewIgB3gtBM3TOSFhB",
+      "duracion_ms": 164441,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1mWdTewIgB3gtBM3TOSFhB",
+          "nombre": "Butter",
+          "artistas": "BTS",
+          "disco": "Butter (Hotter, Sweeter, Cooler)",
+          "tipo": "single",
+          "fecha": "2021-06-04",
+          "isrc": "QM6MZ2156864"
+        },
+        "musicbrainz": {
+          "fecha": "2021-05-21",
+          "grabacion": "e139bd8d-410c-41c1-967c-a30ee3b444e8",
+          "via": "isrc"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-068",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Blackpink",
+      "titulo": "How You Like That",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4SFknyjLcyTLJFPKD2m96o",
+      "duracion_ms": 182956,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4SFknyjLcyTLJFPKD2m96o",
+          "nombre": "How You Like That",
+          "artistas": "BLACKPINK",
+          "disco": "THE ALBUM",
+          "tipo": "album",
+          "fecha": "2020-10-02",
+          "isrc": "KRA402000111"
+        },
+        "musicbrainz": {
+          "fecha": "2020-06-26",
+          "grabacion": "612b2d4b-10d7-4014-bf8c-2ead10260559",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-069",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Blackpink",
+      "titulo": "DDU-DU DDU-DU",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4lQsB3ERTWSNaAN1IkuNRl",
+      "duracion_ms": 211350,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4lQsB3ERTWSNaAN1IkuNRl",
+          "nombre": "DDU-DU DDU-DU",
+          "artistas": "BLACKPINK",
+          "disco": "SQUARE UP",
+          "tipo": "single",
+          "fecha": "2018-06-15",
+          "isrc": "KRA401800096"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-070",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Menudo",
+      "titulo": "Súbete a mi moto",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1zHmnDfyTpYvu7KkCeqntZ",
+      "duracion_ms": 210893,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "1zHmnDfyTpYvu7KkCeqntZ",
+          "nombre": "Súbete a Mi Moto",
+          "artistas": "Menudo",
+          "disco": "15 Años De Historia",
+          "tipo": "album",
+          "fecha": "1998-07-28",
+          "isrc": "USBL10001239"
+        },
+        "musicbrainz": {
+          "fecha": "1981",
+          "grabacion": "4cbd23cb-7e8b-4284-9beb-ba41d7bc4440",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-071",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Magneto",
+      "titulo": "Vuela, vuela",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4AmXkfJc2qjKnXSoEdaDk8",
+      "duracion_ms": 262533,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "4AmXkfJc2qjKnXSoEdaDk8",
+          "nombre": "Vuela, Vuela (Voyage, Voyage)",
+          "artistas": "Magneto",
+          "disco": "Magneto",
+          "tipo": "album",
+          "fecha": "1989",
+          "isrc": "MXF148900153"
+        },
+        "musicbrainz": {
+          "fecha": "1991",
+          "grabacion": "6b77f7f9-a70b-4fb1-badb-453d7ce31e6d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-072",
+      "mazo": "boy-y-girl-bands",
+      "artista": "RBD",
+      "titulo": "Rebelde",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": "56tOMi4N980gmsdUoyaLb3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "56tOMi4N980gmsdUoyaLb3",
+      "duracion_ms": 214306,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "56tOMi4N980gmsdUoyaLb3",
+          "nombre": "Rebelde",
+          "artistas": "RBD, Anahí, Dulce María, Maite Perroni, Christian Chávez, Christopher von Uckermann, Alfonso Herrera",
+          "disco": "Rebelde",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "MXF060400816"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-073",
+      "mazo": "boy-y-girl-bands",
+      "artista": "RBD",
+      "titulo": "Sálvame",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3hbTkJ0yFzHbawnKyhvTQj",
+      "duracion_ms": 224973,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "revisar",
+        "motivos": [
+          "version_dudosa: artistas de más",
+          "error en MusicBrainz: MusicBrainz 500"
+        ],
+        "spotify": {
+          "id": "3hbTkJ0yFzHbawnKyhvTQj",
+          "nombre": "Sálvame",
+          "artistas": "RBD, Anahí, Dulce María, Maite Perroni, Christian Chávez, Christopher von Uckermann, Alfonso Herrera",
+          "disco": "Rebelde",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "MXF060400907"
+        }
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-074",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Erreway",
+      "titulo": "Bonita de más",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "5flsxti4z1h20X9hW6Ee7c",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5flsxti4z1h20X9hW6Ee7c",
+      "duracion_ms": 195240,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5flsxti4z1h20X9hW6Ee7c",
+          "nombre": "Bonita de Más",
+          "artistas": "Erreway",
+          "disco": "Señales",
+          "tipo": "album",
+          "fecha": "2002-02-24",
+          "isrc": "ARF540200002"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "6ce1d1bc-7b81-4e9e-a18c-f2d299e33ef9",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-075",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Erreway",
+      "titulo": "Sweet Baby",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7utQuWxPVLmbODIr3L6PTJ",
+      "duracion_ms": 204013,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7utQuWxPVLmbODIr3L6PTJ",
+          "nombre": "Sweet Baby",
+          "artistas": "Erreway",
+          "disco": "Señales",
+          "tipo": "album",
+          "fecha": "2002-02-24",
+          "isrc": "ARF540200001"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "0c23175a-f505-4233-843c-84cbb5767f51",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-076",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Bandana",
+      "titulo": "Guapas",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3wInEyrbY4kkPUcJ4Sj2Cd",
+      "duracion_ms": 192360,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3wInEyrbY4kkPUcJ4Sj2Cd",
+          "nombre": "Guapas",
+          "artistas": "Bandana",
+          "disco": "Bandana",
+          "tipo": "album",
+          "fecha": "2001-07-23",
+          "isrc": "ARF030102006"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "818b9f59-12c1-47bc-b840-15b13d3e0bd8",
+          "via": "isrc"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-077",
+      "mazo": "boy-y-girl-bands",
+      "artista": "CNCO",
+      "titulo": "Reggaetón lento (Bailemos)",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": "3AEZUABDXNtecAOSC1qTfo",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3AEZUABDXNtecAOSC1qTfo",
+      "duracion_ms": 222306,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3AEZUABDXNtecAOSC1qTfo",
+          "nombre": "Reggaetón Lento (Bailemos)",
+          "artistas": "CNCO",
+          "disco": "Primera Cita",
+          "tipo": "album",
+          "fecha": "2016-08-26",
+          "isrc": "USSD11600135"
+        },
+        "musicbrainz": {
+          "fecha": "2016-08-26",
+          "grabacion": "47b5a941-72bb-40c9-924a-9b34c8f51914",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "boy-y-girl-bands-078",
+      "mazo": "boy-y-girl-bands",
+      "artista": "Il Divo",
+      "titulo": "Regresa a mí (Unbreak My Heart)",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3p8szomcjl5ghqOKSH5vZf",
+      "duracion_ms": 280680,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "3p8szomcjl5ghqOKSH5vZf",
+          "nombre": "Regresa a Mí",
+          "artistas": "Il Divo",
+          "disco": "Il Divo",
+          "tipo": "album",
+          "fecha": "2004-10-25",
+          "isrc": "GBHMU0400015"
+        }
+      }
+    },
     {
       "id": "canciones-de-peliculas-001",
       "mazo": "canciones-de-peliculas",
