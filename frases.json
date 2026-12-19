@@ -6089,7 +6089,7 @@
       "contexto": null,
       "traduccion": null,
       "pregunta": null,
-      "fuera": false,
+      "fuera": true,
       "pendiente": false,
       "verificacion": {
         "ok": true,
