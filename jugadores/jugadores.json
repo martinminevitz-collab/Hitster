@@ -59,6 +59,16 @@
   "robo": "gabi-robo.mp4",
   "roboTam": "360x450"
  },
+ "gerto": {
+  "nombre": "Gerto",
+  "foto": "gerto.webp",
+  "canje": "gerto-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "gerto-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "gerto-robo.mp4",
+  "roboTam": "360x450"
+ },
  "giuly": {
   "nombre": "Giuly",
   "foto": "giuly.webp",
