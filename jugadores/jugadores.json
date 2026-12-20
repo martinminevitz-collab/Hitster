@@ -242,14 +242,14 @@
   "robo": "tomi-robo.mp4",
   "roboTam": "360x450"
  },
- "vale": {
-  "nombre": "Vale",
-  "canje": "vale-canje.mp4",
+ "vane": {
+  "nombre": "Vane",
+  "foto": "vane.webp",
+  "canje": "vane-canje.mp4",
   "canjeTam": "360x450",
-  "festejo": "vale-festejo.mp4",
+  "festejo": "vane-festejo.mp4",
   "festejoTam": "360x450",
-  "robo": "vale-robo.mp4",
-  "roboTam": "360x450",
-  "foto": "vale.webp"
+  "robo": "vane-robo.mp4",
+  "roboTam": "360x450"
  }
 }
