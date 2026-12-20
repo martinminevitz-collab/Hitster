@@ -259,6 +259,9 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .chip{width:24px;height:24px;border-radius:50%;background:var(--pc);border:3px solid var(--paper);box-shadow:0 2px 4px var(--shadow);display:grid;place-items:center;color:var(--paper);font-weight:800;font-size:11px}
 .chip.win{box-shadow:0 0 0 3px var(--good)} .chip.lose{opacity:.45}
 .drop{animation:drop .35s cubic-bezier(.3,1.6,.6,1)}
+.canje-espera{visibility:hidden}
+.canje-brilla{position:relative;animation:canjebrilla 1.1s ease-in-out 3}
+@keyframes canjebrilla{0%,100%{box-shadow:0 0 0 3px var(--gold,#f5c542),0 0 14px 4px rgba(245,197,66,.55)}50%{box-shadow:0 0 0 5px var(--gold,#f5c542),0 0 28px 10px rgba(245,197,66,.85)}}
 @keyframes drop{from{transform:translateY(-30px) scale(1.4);opacity:0}to{transform:none;opacity:1}}
 
 /* ---------- centro (gira hacia el que juega) ---------- */
@@ -408,7 +411,7 @@ function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están
 function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron (para rescatar partidas guardadas)
   const en=esMix(id)?new Set(mixIds(id)):null;
   if(esHechos(id))return LIBS.hechos.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera))
-    .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,dato:t.dato,voz:t.voz||null,sk:"h:"+t.id,mz:t.mazo}));
+    .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,decir:t.decir||null,dato:t.dato,voz:t.voz||null,sk:"h:"+t.id,mz:t.mazo}));
   if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera)&&!t.pendiente&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
     .map((t,i)=>({id:i,key:t.id,fr:true,t:t.frase,a:t.quien,y:t.anio,yt:t.youtube,desde:t.desde||0,corta:t.corta,hasta:t.hasta,sk:"f:"+t.id,mz:t.mazo,ctx:t.contexto,tr:t.traduccion,q2:t.pregunta||"quién lo dijo"}));
   const deck=LIBS.musica.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera)&&(t.spotify||t.youtube));
@@ -631,7 +634,7 @@ function sonarVoz(url,txt,forzar){
   if(!url){leer(txt,forzar);return}
   callar();const a=new Audio(url);vozAudio=a;a.play().catch(()=>{if(vozAudio===a)leer(txt,forzar)});
 }
-const leerHecho=(s,forzar)=>sonarVoz(s.voz,s.tit,forzar);
+const leerHecho=(s,forzar)=>sonarVoz(s.voz,s.decir||s.tit,forzar);
 const vozGrabada=()=>!!LIBS.hechos.vozPrueba;
 const callar=()=>{try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}if(vozAudio){try{vozAudio.pause()}catch(e){}vozAudio=null}};
 function stopMusic(){callar();playSeq++;ui.audio={st:"stopped"};YouTube.pause();if(state&&state.device)Spotify.pause(state.device.id)}
@@ -749,9 +752,32 @@ function buy(){
   const a=cur(),k=costoCanje();if(a.tokens<k||state.placement!==null)return;
   const c=draw();if(c===null){toast("No quedan cartas en el mazo");return}
   a.tokens-=k;insertSorted(a.timeline,c);
-  toast(`${a.name} canjeó ${k} fichas: suma “${song(c).t}” (${song(c).y})`);
+  toast(`${a.name} canjeó ${k} fichas: suma “${song(c).he?song(c).tit:song(c).t}” (${song(c).y})`);
+  clearTimeout(ui.canjeT);ui.canje={id:c,vuela:!reduce,desde:anchorRect()};
   render();
-  const q=conAcomp(state.equipos?deEquipo(a,"canje"):a.name,"canje"),v=q&&Ranking.video(q,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje",q!==a.name?q:null);
+  const q=conAcomp(state.equipos?deEquipo(a,"canje"):a.name,"canje"),v=q&&Ranking.video(q,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje",q!==a.name?q:null,entraCanje);
+  ui.canjeT=setTimeout(entraCanje,16000); // por las dudas, que nunca quede escondida
+}
+/* la carta canjeada sale del mazo del centro y entra volando a su lugar en la línea, y brilla un rato */
+function entraCanje(){
+  clearTimeout(ui.canjeT);const k=ui.canje;if(!k||k.listo)return;k.listo=true;
+  const el=document.querySelector("[data-canje]");
+  if(!el){ui.canje=null;return}
+  const row=el.closest(".row");
+  if(row&&row.scrollWidth>row.clientWidth)row.scrollLeft=el.offsetLeft-row.clientWidth/2+el.offsetWidth/2;
+  if(row&&row.scrollHeight>row.clientHeight)row.scrollTop=el.offsetTop-row.clientHeight/2+el.offsetHeight/2;
+  el.classList.remove("canje-espera");k.vuela=false;
+  const f=anchorRect()||k.desde;
+  if(f&&!reduce){
+    const to=el.getBoundingClientRect();
+    const dx=f.left+f.width/2-(to.left+to.width/2),dy=f.top+f.height/2-(to.top+to.height/2);
+    const t=geo.seats[state.current].rot*Math.PI/180,c=Math.cos(t),s=Math.sin(t);
+    const lx=dx*c+dy*s,ly=-dx*s+dy*c,sc=Math.max(1,Math.max(f.width,f.height)/Math.max(to.width,to.height));
+    el.style.zIndex=30;
+    el.animate([{transform:`translate(${lx}px,${ly}px) scale(${sc}) rotate(-12deg)`,offset:0},{transform:`translate(${lx*.35}px,${ly*.35-40}px) scale(${(sc+1)/2}) rotate(6deg)`,offset:.55},{transform:"none"}],{duration:900,easing:"cubic-bezier(.3,.7,.3,1)"}).onfinish=()=>{el.style.zIndex=""};
+  }
+  el.classList.add("canje-brilla");
+  setTimeout(()=>{ui.canje=null;document.querySelectorAll(".canje-brilla").forEach(x=>x.classList.remove("canje-brilla"))},3400);
 }
 
 /* ---------- geometría de la mesa ---------- */
@@ -808,6 +834,7 @@ const cardDown=(cls="",attrs="")=>`<div class="card ${cls}" ${attrs}>${backOf(de
 const cardFlip=(id,cls="",attrs="")=>`<div class="card flipwrap ${cls}" ${attrs}><div class="flipper">${backOf(deckTh())}${front(id)}</div></div>`;
 /* carta de la línea: normal, o angosta con el año en vertical si no hay lugar (fit = {slim,w,h,fs}) */
 function lineCard(id,fit,attrs="",cls="",style=""){
+  if(ui.canje&&ui.canje.id===id){attrs+=" data-canje";cls+=ui.canje.vuela?" canje-espera":""}
   if(fit&&fit.bar){const s=song(id);return `<div class="card bar ${cls.replace("tilt","")}" ${attrs} title="${esc(s.a)} — ${esc(s.t)} (${s.y})" style="--w:${fit.w}px;--h:${fit.h}px;--fs:${fit.fs}px;${style.replace(/--r:[^;]*;?/,"")}"><div class="barf" data-th="${esc(s.mz||"")}" style="--c:${dec(s.y)}"><span class="yr">${s.y}</span>${fit.h>=22?`<span class="ar">${esc(s.a)}</span>`:""}</div></div>`}
   if(!fit||!fit.slim)return `<div class="card ${cls}" ${attrs} style="${style}">${front(id)}</div>`;
   const s=song(id);
@@ -879,7 +906,7 @@ function deEquipo(p,tipo){
 /* a veces la animación la hace alguien que no juega y acompaña a este jugador (Pipe con Marto o Sofi): una de cada tres */
 function conAcomp(q,tipo){if(!q)return q;const a=Ranking.acompanantes(q).filter(n=>Ranking.video(n,tipo));return a.length&&Math.random()<1/3?a[Math.floor(Math.random()*a.length)]:q}
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
-function cartel(p,arriba,cls,dur,tipo,quien){
+function cartel(p,arriba,cls,dur,tipo,quien,alIrse){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel "+(cls||"");c.style.setProperty("--pc",p.color);
   const rail=document.querySelector(`.rail[data-pid="${p.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg"); // que mire hacia ese jugador
@@ -887,7 +914,7 @@ function cartel(p,arriba,cls,dur,tipo,quien){
   document.body.appendChild(c);
   const b=c.querySelector(".cbox"),v=c.querySelector("video");
   let seguir=()=>{};
-  let ido=false;const irse=()=>{if(ido)return;ido=true;seguir();seguir=()=>{};if(reduce){c.remove();return}
+  let ido=false;const irse=()=>{if(ido)return;ido=true;seguir();seguir=()=>{};if(alIrse)setTimeout(alIrse,reduce?0:200);if(reduce){c.remove();return}
     c.animate([{opacity:1},{opacity:0}],{duration:300,easing:"ease-in"}).onfinish=()=>c.remove();
     b.animate([{transform:"scale(1)"},{transform:"scale(.9) translateY(-20px)"}],{duration:300,easing:"ease-in",fill:"forwards"})};
   c.addEventListener("click",irse); // tocándolo se va antes

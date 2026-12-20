@@ -704,7 +704,8 @@
    "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
    "dato": "Con el Apolo 11.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-001.mp3?h=b6aa6bef"
+   "voz": "voz/hechos-ciencia-y-espacio-001.mp3?h=516a387d",
+   "decir": "Níl Ármstrong pisa la Luna: «un pequeño paso para el hombre»"
   },
   {
    "id": "hechos-ciencia-y-espacio-002",
@@ -724,7 +725,8 @@
    "titular": "Explota el transbordador espacial Challenger poco después de despegar",
    "dato": "Viajaba una maestra que iba a dar clases desde el espacio.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-003.mp3?h=9e50ee4e"
+   "voz": "voz/hechos-ciencia-y-espacio-003.mp3?h=3c0bb7e6",
+   "decir": "Explota el transbordador espacial Chálenyer poco después de despegar"
   },
   {
    "id": "hechos-ciencia-y-espacio-004",
@@ -744,7 +746,8 @@
    "titular": "Nace la oveja Dolly, el primer mamífero clonado",
    "dato": "Se llamó así por la cantante Dolly Parton.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-005.mp3?h=26026267"
+   "voz": "voz/hechos-ciencia-y-espacio-005.mp3?h=cc71ac45",
+   "decir": "Nace la oveja Dóli, el primer mamífero clonado"
   },
   {
    "id": "hechos-ciencia-y-espacio-006",
@@ -754,7 +757,8 @@
    "titular": "Lanzan el telescopio espacial James Webb",
    "dato": "Despegó el 25 de diciembre.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-006.mp3?h=ef2fb21c"
+   "voz": "voz/hechos-ciencia-y-espacio-006.mp3?h=65f5d9e5",
+   "decir": "Lanzan el telescopio espacial Yéims Ueb"
   },
   {
    "id": "hechos-ciencia-y-espacio-007",
@@ -764,7 +768,8 @@
    "titular": "Nace Louise Brown, la primera bebé de probeta",
    "dato": "En Inglaterra.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-007.mp3?h=d83220fd"
+   "voz": "voz/hechos-ciencia-y-espacio-007.mp3?h=483c6204",
+   "decir": "Nace Luís Bráun, la primera bebé de probeta"
   },
   {
    "id": "hechos-ciencia-y-espacio-008",
@@ -774,7 +779,8 @@
    "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
    "dato": "Fue la primera vez que un cohete así volvía entero.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-008.mp3?h=47901eb1"
+   "voz": "voz/hechos-ciencia-y-espacio-008.mp3?h=95ee5520",
+   "decir": "Un cohete de Spéis Ex despega y vuelve a aterrizar parado"
   },
   {
    "id": "hechos-ciencia-y-espacio-009",
@@ -814,7 +820,8 @@
    "titular": "René Favaloro hace el primer bypass coronario",
    "dato": "Fue en Cleveland, Estados Unidos.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-012.mp3?h=13dc847e"
+   "voz": "voz/hechos-ciencia-y-espacio-012.mp3?h=ea529253",
+   "decir": "René Favaloro hace el primer báipas coronario"
   },
   {
    "id": "hechos-ciencia-y-espacio-013",
@@ -834,7 +841,8 @@
    "titular": "El robot Curiosity aterriza en Marte",
    "dato": "Lo bajaron colgando de una «grúa» con cohetes.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-014.mp3?h=06924733"
+   "voz": "voz/hechos-ciencia-y-espacio-014.mp3?h=216d7305",
+   "decir": "El robot Quiuriósiti aterriza en Marte"
   },
   {
    "id": "hechos-ciencia-y-espacio-015",
@@ -874,7 +882,8 @@
    "titular": "Lanzan el telescopio espacial Hubble",
    "dato": "Al principio veía borroso y lo tuvieron que arreglar en el espacio.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-018.mp3?h=b3d9698b"
+   "voz": "voz/hechos-ciencia-y-espacio-018.mp3?h=9997af3e",
+   "decir": "Lanzan el telescopio espacial Jábol"
   },
   {
    "id": "hechos-ciencia-y-espacio-019",
@@ -894,7 +903,8 @@
    "titular": "La sonda New Horizons pasa al lado de Plutón y le saca fotos",
    "dato": "Tiene un corazón dibujado en la superficie.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-020.mp3?h=41b0b335"
+   "voz": "voz/hechos-ciencia-y-espacio-020.mp3?h=5875eab3",
+   "decir": "La sonda Niú Joráisons pasa al lado de Plutón y le saca fotos"
   },
   {
    "id": "hechos-ciencia-y-espacio-021",
@@ -904,7 +914,8 @@
    "titular": "El robot Perseverance llega a Marte con un helicóptero chiquito",
    "dato": "El helicóptero se llamaba Ingenuity.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-021.mp3?h=314f0677"
+   "voz": "voz/hechos-ciencia-y-espacio-021.mp3?h=229ab5fd",
+   "decir": "El robot Persevírans llega a Marte con un helicóptero chiquito"
   },
   {
    "id": "hechos-ciencia-y-espacio-022",
@@ -914,7 +925,8 @@
    "titular": "Lanzan las sondas Voyager, que siguen viajando hasta hoy",
    "dato": "Llevan un disco de oro con sonidos de la Tierra.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-022.mp3?h=2b506e3c"
+   "voz": "voz/hechos-ciencia-y-espacio-022.mp3?h=79e184b8",
+   "decir": "Lanzan las sondas Vóyayer, que siguen viajando hasta hoy"
   },
   {
    "id": "hechos-ciencia-y-espacio-023",
@@ -924,7 +936,8 @@
    "titular": "La Voyager 1 es la primera nave en salir del sistema solar",
    "dato": "Tardó 35 años.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-023.mp3?h=7204f082"
+   "voz": "voz/hechos-ciencia-y-espacio-023.mp3?h=d0f64fbb",
+   "decir": "La Vóyayer 1 es la primera nave en salir del sistema solar"
   },
   {
    "id": "hechos-ciencia-y-espacio-024",
@@ -934,7 +947,8 @@
    "titular": "Pasa el cometa Halley cerca de la Tierra",
    "dato": "Vuelve cada 76 años.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-024.mp3?h=86e7bb06"
+   "voz": "voz/hechos-ciencia-y-espacio-024.mp3?h=a6810ab3",
+   "decir": "Pasa el cometa Jálei cerca de la Tierra"
   },
   {
    "id": "hechos-ciencia-y-espacio-025",
@@ -1004,7 +1018,8 @@
    "titular": "Encuentran el bosón de Higgs, la «partícula de Dios»",
    "dato": "En el acelerador de partículas de Suiza.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-031.mp3?h=348d47d5"
+   "voz": "voz/hechos-ciencia-y-espacio-031.mp3?h=097aa0c4",
+   "decir": "Encuentran el bosón de Jigs, la «partícula de Dios»"
   },
   {
    "id": "hechos-ciencia-y-espacio-032",
@@ -1014,7 +1029,8 @@
    "titular": "Anuncian que detectaron ondas gravitacionales, como había dicho Einstein",
    "dato": "Venían de dos agujeros negros que chocaron.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-032.mp3?h=48ecf19d"
+   "voz": "voz/hechos-ciencia-y-espacio-032.mp3?h=306e3ec2",
+   "decir": "Anuncian que detectaron ondas gravitacionales, como había dicho Áinstain"
   },
   {
    "id": "hechos-ciencia-y-espacio-033",
@@ -1024,7 +1040,8 @@
    "titular": "Watson y Crick presentan la forma de doble hélice del ADN",
    "dato": "Usaron una foto de Rosalind Franklin.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-033.mp3?h=d369d7fe"
+   "voz": "voz/hechos-ciencia-y-espacio-033.mp3?h=db875cdd",
+   "decir": "Uátson y Crik presentan la forma de doble hélice del ADN"
   },
   {
    "id": "hechos-ciencia-y-espacio-034",
@@ -1034,7 +1051,8 @@
    "titular": "Einstein publica la teoría de la relatividad especial",
    "dato": "E = mc².",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-034.mp3?h=0d9375b5"
+   "voz": "voz/hechos-ciencia-y-espacio-034.mp3?h=580f8cf7",
+   "decir": "Áinstain publica la teoría de la relatividad especial"
   },
   {
    "id": "hechos-ciencia-y-espacio-035",
@@ -1064,7 +1082,8 @@
    "titular": "Marie Curie es la primera mujer en ganar un premio Nobel",
    "dato": "Después ganó un segundo, en otra ciencia.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-037.mp3?h=1b95bd15"
+   "voz": "voz/hechos-ciencia-y-espacio-037.mp3?h=2b090ef3",
+   "decir": "Marí Quiurí es la primera mujer en ganar un premio Nobel"
   },
   {
    "id": "hechos-ciencia-y-espacio-038",
@@ -1074,7 +1093,8 @@
    "titular": "Louis Pasteur prueba con éxito la vacuna contra la rabia",
    "dato": "Se la dio a un chico mordido por un perro.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-038.mp3?h=f8e5b3e9"
+   "voz": "voz/hechos-ciencia-y-espacio-038.mp3?h=eb99cf2e",
+   "decir": "Luí Pastér prueba con éxito la vacuna contra la rabia"
   },
   {
    "id": "hechos-ciencia-y-espacio-039",
@@ -1134,7 +1154,8 @@
    "titular": "Newton publica sus leyes del movimiento y la gravedad",
    "dato": "Dicen que se inspiró viendo caer una manzana.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-044.mp3?h=76c343b1"
+   "voz": "voz/hechos-ciencia-y-espacio-044.mp3?h=2a2f141f",
+   "decir": "Niúton publica sus leyes del movimiento y la gravedad"
   },
   {
    "id": "hechos-cine-y-series-001",
@@ -1144,7 +1165,8 @@
    "titular": "Se estrena «Friends»",
    "dato": "Duró diez temporadas.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-001.mp3?h=cbc75211"
+   "voz": "voz/hechos-cine-y-series-001.mp3?h=2f9ea43e",
+   "decir": "Se estrena «Frends»"
   },
   {
    "id": "hechos-cine-y-series-002",
@@ -1154,7 +1176,8 @@
    "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
    "dato": "Ganó 11 premios Oscar.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-002.mp3?h=c9251a26"
+   "voz": "voz/hechos-cine-y-series-002.mp3?h=2188ef26",
+   "decir": "Se estrena «Titanic», con Dicáprio y Kéit Uínslet"
   },
   {
    "id": "hechos-cine-y-series-003",
@@ -1164,7 +1187,8 @@
    "titular": "Leonardo DiCaprio por fin gana el Oscar",
    "dato": "Por «El renacido».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-003.mp3?h=d3edd0d4"
+   "voz": "voz/hechos-cine-y-series-003.mp3?h=c5168e04",
+   "decir": "Leonardo Dicáprio por fin gana el Oscar"
   },
   {
    "id": "hechos-cine-y-series-004",
@@ -1194,7 +1218,8 @@
    "titular": "Se estrena «Rebelde Way»",
    "dato": "De ahí salió la banda Erreway.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-006.mp3?h=08e851a8"
+   "voz": "voz/hechos-cine-y-series-006.mp3?h=efc52165",
+   "decir": "Se estrena «Rebelde Uéi»"
   },
   {
    "id": "hechos-cine-y-series-007",
@@ -1264,7 +1289,8 @@
    "titular": "Termina «Game of Thrones» y medio mundo se queja del final",
    "dato": "Duró ocho temporadas.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-013.mp3?h=d185438f"
+   "voz": "voz/hechos-cine-y-series-013.mp3?h=b18770cf",
+   "decir": "Termina «Guéim of Zróuns» y medio mundo se queja del final"
   },
   {
    "id": "hechos-cine-y-series-014",
@@ -1304,7 +1330,8 @@
    "titular": "Se estrena «Avatar», de James Cameron, en 3D",
    "dato": "Es la película más taquillera de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-017.mp3?h=8f6b37a2"
+   "voz": "voz/hechos-cine-y-series-017.mp3?h=ff104370",
+   "decir": "Se estrena «Avatar», de Yéims Cámeron, en 3D"
   },
   {
    "id": "hechos-cine-y-series-018",
@@ -1314,7 +1341,8 @@
    "titular": "Se estrena la primera «Star Wars»",
    "dato": "Hoy se la conoce como «Episodio IV».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-018.mp3?h=7dcf71fa"
+   "voz": "voz/hechos-cine-y-series-018.mp3?h=30a2fb3e",
+   "decir": "Se estrena la primera «Estár Uórs»"
   },
   {
    "id": "hechos-cine-y-series-019",
@@ -1344,7 +1372,8 @@
    "titular": "Se estrena «Tiburón», de Steven Spielberg",
    "dato": "Mucha gente dejó de meterse al mar ese verano.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-021.mp3?h=a5aea369"
+   "voz": "voz/hechos-cine-y-series-021.mp3?h=69dfb209",
+   "decir": "Se estrena «Tiburón», de Estíven Spílberg"
   },
   {
    "id": "hechos-cine-y-series-022",
@@ -1364,7 +1393,8 @@
    "titular": "Se estrena «Jurassic Park»",
    "dato": "Los dinosaurios se hicieron con computadora y con muñecos gigantes.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-023.mp3?h=c4b168d3"
+   "voz": "voz/hechos-cine-y-series-023.mp3?h=840c299c",
+   "decir": "Se estrena «Yurásic Park»"
   },
   {
    "id": "hechos-cine-y-series-024",
@@ -1374,7 +1404,8 @@
    "titular": "Se estrena «Toy Story», la primera película hecha toda por computadora",
    "dato": "Es de Pixar.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-024.mp3?h=85e1c5eb"
+   "voz": "voz/hechos-cine-y-series-024.mp3?h=88377f49",
+   "decir": "Se estrena «Tói Estóri», la primera película hecha toda por computadora"
   },
   {
    "id": "hechos-cine-y-series-025",
@@ -1384,7 +1415,8 @@
    "titular": "Disney estrena «El Rey León»",
    "dato": "«Hakuna matata».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-025.mp3?h=84ed7938"
+   "voz": "voz/hechos-cine-y-series-025.mp3?h=e1d08fa3",
+   "decir": "Dísni estrena «El Rey León»"
   },
   {
    "id": "hechos-cine-y-series-026",
@@ -1434,7 +1466,8 @@
    "titular": "Disney estrena «Frozen»",
    "dato": "«Libre soy» sonaba en todas las casas con chicos.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-030.mp3?h=335535ab"
+   "voz": "voz/hechos-cine-y-series-030.mp3?h=d0bd583a",
+   "decir": "Dísni estrena «Fróusen»"
   },
   {
    "id": "hechos-cine-y-series-031",
@@ -1444,7 +1477,8 @@
    "titular": "Se estrena «Avengers: Endgame»",
    "dato": "Por un tiempo fue la más taquillera de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-031.mp3?h=07b63da0"
+   "voz": "voz/hechos-cine-y-series-031.mp3?h=38ce005f",
+   "decir": "Se estrena «Avényers: Éndgueim»"
   },
   {
    "id": "hechos-cine-y-series-032",
@@ -1454,7 +1488,8 @@
    "titular": "Se estrena «El mago de Oz» con Judy Garland",
    "dato": "Una de las primeras películas famosas en colores.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-032.mp3?h=832b6de6"
+   "voz": "voz/hechos-cine-y-series-032.mp3?h=abbcffcf",
+   "decir": "Se estrena «El mago de Oz» con Yúdi Gárland"
   },
   {
    "id": "hechos-cine-y-series-033",
@@ -1464,7 +1499,8 @@
    "titular": "Disney estrena «Blancanieves y los siete enanitos»",
    "dato": "Fue su primer largometraje.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-033.mp3?h=1c0c9082"
+   "voz": "voz/hechos-cine-y-series-033.mp3?h=96848dbe",
+   "decir": "Dísni estrena «Blancanieves y los siete enanitos»"
   },
   {
    "id": "hechos-cine-y-series-034",
@@ -1474,7 +1510,8 @@
    "titular": "Se estrena «Psicosis», de Hitchcock",
    "dato": "La escena de la ducha.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-034.mp3?h=9ab5b682"
+   "voz": "voz/hechos-cine-y-series-034.mp3?h=db39c2ef",
+   "decir": "Se estrena «Psicosis», de Jíchcok"
   },
   {
    "id": "hechos-cine-y-series-035",
@@ -1484,7 +1521,8 @@
    "titular": "Se estrena «Rocky» con Sylvester Stallone",
    "dato": "La escena de las escaleras de Filadelfia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-035.mp3?h=e2b27d28"
+   "voz": "voz/hechos-cine-y-series-035.mp3?h=7e3cc697",
+   "decir": "Se estrena «Róki» con Silvéster Estalóne"
   },
   {
    "id": "hechos-cine-y-series-036",
@@ -1494,7 +1532,8 @@
    "titular": "Se estrena «Grease» con John Travolta y Olivia Newton-John",
    "dato": "«You're the One That I Want».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-036.mp3?h=12ede288"
+   "voz": "voz/hechos-cine-y-series-036.mp3?h=0f5b36d2",
+   "decir": "Se estrena «Gris» con Yon Travolta y Olivia Niúton Yon"
   },
   {
    "id": "hechos-cine-y-series-037",
@@ -1514,7 +1553,8 @@
    "titular": "Se estrena «Forrest Gump» con Tom Hanks",
    "dato": "«La vida es como una caja de bombones».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-038.mp3?h=593d9249"
+   "voz": "voz/hechos-cine-y-series-038.mp3?h=c74ec3b4",
+   "decir": "Se estrena «Fórest Gamp» con Tom Janks"
   },
   {
    "id": "hechos-cine-y-series-039",
@@ -1524,7 +1564,8 @@
    "titular": "Se estrena «Pulp Fiction», de Tarantino",
    "dato": "El baile de Travolta y Uma Thurman.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-039.mp3?h=6a6d4c68"
+   "voz": "voz/hechos-cine-y-series-039.mp3?h=1c787352",
+   "decir": "Se estrena «Palp Fíkshon», de Tarantino"
   },
   {
    "id": "hechos-cine-y-series-040",
@@ -1534,7 +1575,8 @@
    "titular": "«Parasite» es la primera película no hablada en inglés en ganar el Oscar a mejor película",
    "dato": "Es de Corea del Sur.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-040.mp3?h=69847395"
+   "voz": "voz/hechos-cine-y-series-040.mp3?h=f5fa8cc0",
+   "decir": "«Párasait» es la primera película no hablada en inglés en ganar el Oscar a mejor película"
   },
   {
    "id": "hechos-cine-y-series-041",
@@ -1584,7 +1626,8 @@
    "titular": "Se estrena «Breaking Bad»",
    "dato": "Un profesor de química que se vuelve narco.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-045.mp3?h=a31483e6"
+   "voz": "voz/hechos-cine-y-series-045.mp3?h=1b568551",
+   "decir": "Se estrena «Bréiking Bad»"
   },
   {
    "id": "hechos-cine-y-series-046",
@@ -1604,7 +1647,8 @@
    "titular": "Se estrena «Stranger Things»",
    "dato": "Chicos en bicicleta en los años 80.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-047.mp3?h=d1feee63"
+   "voz": "voz/hechos-cine-y-series-047.mp3?h=85da7596",
+   "decir": "Se estrena «Estréinyer Zings»"
   },
   {
    "id": "hechos-cine-y-series-048",
@@ -1624,7 +1668,8 @@
    "titular": "Se estrena «Dr. House»",
    "dato": "Siempre decía que todos mienten.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-049.mp3?h=5c41c433"
+   "voz": "voz/hechos-cine-y-series-049.mp3?h=11b01184",
+   "decir": "Se estrena «Dóctor Jáus»"
   },
   {
    "id": "hechos-cine-y-series-050",
@@ -1634,7 +1679,8 @@
    "titular": "Se estrena «The Crown», sobre la reina Isabel II",
    "dato": "Es de Netflix.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-050.mp3?h=984e081a"
+   "voz": "voz/hechos-cine-y-series-050.mp3?h=7afebbf5",
+   "decir": "Se estrena «De Cráun», sobre la reina Isabel II"
   },
   {
    "id": "hechos-cine-y-series-051",
@@ -1794,7 +1840,8 @@
    "titular": "Messi se va a jugar al Inter Miami",
    "dato": "Ganó la Leagues Cup en su primer mes.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-009.mp3?h=16b8937e"
+   "voz": "voz/hechos-deportes-009.mp3?h=41c50c47",
+   "decir": "Messi se va a jugar al Ínter Maiámi"
   },
   {
    "id": "hechos-deportes-010",
@@ -1844,7 +1891,8 @@
    "titular": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs",
    "dato": "Después ganó tres más.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-014.mp3?h=510d80c7"
+   "voz": "voz/hechos-deportes-014.mp3?h=38bcf721",
+   "decir": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spers"
   },
   {
    "id": "hechos-deportes-015",
@@ -1854,7 +1902,8 @@
    "titular": "Juan Martín del Potro le gana la final del US Open a Federer",
    "dato": "Tenía 20 años.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-015.mp3?h=2c711515"
+   "voz": "voz/hechos-deportes-015.mp3?h=a8d10f05",
+   "decir": "Juan Martín del Potro le gana la final del Iu És Óupen a Féderer"
   },
   {
    "id": "hechos-deportes-016",
@@ -1864,7 +1913,8 @@
    "titular": "Gabriela Sabatini gana el US Open",
    "dato": "Le ganó la final a Steffi Graf.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-016.mp3?h=1c288598"
+   "voz": "voz/hechos-deportes-016.mp3?h=b7bcd8cc",
+   "decir": "Gabriela Sabatini gana el Iu És Óupen"
   },
   {
    "id": "hechos-deportes-017",
@@ -1904,7 +1954,8 @@
    "titular": "Usain Bolt corre los 100 metros en 9,58 segundos",
    "dato": "Sigue siendo el récord mundial.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-020.mp3?h=59cca085"
+   "voz": "voz/hechos-deportes-020.mp3?h=e1faa0a1",
+   "decir": "Iuséin Bolt corre los 100 metros en 9,58 segundos"
   },
   {
    "id": "hechos-deportes-021",
@@ -1914,7 +1965,8 @@
    "titular": "Michael Phelps gana ocho medallas de oro en unos mismos Juegos Olímpicos",
    "dato": "En Beijing.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-021.mp3?h=4ebad4f4"
+   "voz": "voz/hechos-deportes-021.mp3?h=aaff1cdc",
+   "decir": "Máikel Felps gana ocho medallas de oro en unos mismos Juegos Olímpicos"
   },
   {
    "id": "hechos-deportes-022",
@@ -1934,7 +1986,8 @@
    "titular": "Ayrton Senna muere en una carrera de Fórmula 1 en Imola",
    "dato": "Fue en el Gran Premio de San Marino.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-023.mp3?h=8ccc4ed3"
+   "voz": "voz/hechos-deportes-023.mp3?h=0ff68f21",
+   "decir": "Áirton Sena muere en una carrera de Fórmula 1 en Imola"
   },
   {
    "id": "hechos-deportes-024",
@@ -1954,7 +2007,8 @@
    "titular": "Mike Tyson le muerde la oreja a Evander Holyfield en plena pelea",
    "dato": "Lo descalificaron.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-025.mp3?h=43e412dc"
+   "voz": "voz/hechos-deportes-025.mp3?h=4c4e1342",
+   "decir": "Máik Táison le muerde la oreja a Ivánder Jólifild en plena pelea"
   },
   {
    "id": "hechos-deportes-026",
@@ -1964,7 +2018,8 @@
    "titular": "Michael Jordan gana su sexto anillo con los Chicago Bulls",
    "dato": "Con un tiro sobre la hora, en Utah.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-026.mp3?h=b389924e"
+   "voz": "voz/hechos-deportes-026.mp3?h=561a306b",
+   "decir": "Máikel Yórdan gana su sexto anillo con los Chicágo Buls"
   },
   {
    "id": "hechos-deportes-027",
@@ -1974,7 +2029,8 @@
    "titular": "Kobe Bryant muere en un accidente de helicóptero",
    "dato": "Viajaba con su hija Gianna.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-027.mp3?h=26c58b8a"
+   "voz": "voz/hechos-deportes-027.mp3?h=c022f705",
+   "decir": "Cóubi Bráian muere en un accidente de helicóptero"
   },
   {
    "id": "hechos-deportes-028",
@@ -2064,7 +2120,8 @@
    "titular": "El Leicester, candidato a descender, sale campeón de la Premier League",
    "dato": "Las apuestas lo pagaban 5000 a 1.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-036.mp3?h=6a219cb8"
+   "voz": "voz/hechos-deportes-036.mp3?h=a09c3d13",
+   "decir": "El Léster, candidato a descender, sale campeón de la Prémier Lig"
   },
   {
    "id": "hechos-deportes-037",
@@ -2074,7 +2131,8 @@
    "titular": "Roger Federer juega su último partido, llorando al lado de Nadal",
    "dato": "Fue en la Laver Cup, en Londres.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-037.mp3?h=7fe09026"
+   "voz": "voz/hechos-deportes-037.mp3?h=70784a5c",
+   "decir": "Róyer Féderer juega su último partido, llorando al lado de Nadal"
   },
   {
    "id": "hechos-deportes-038",
@@ -2284,7 +2342,8 @@
    "titular": "Roger Federer gana su primer Wimbledon",
    "dato": "Terminó ganando ocho.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-058.mp3?h=d3b070e7"
+   "voz": "voz/hechos-deportes-058.mp3?h=5a5a968f",
+   "decir": "Róyer Féderer gana su primer Uímbledon"
   },
   {
    "id": "hechos-deportes-059",
@@ -2294,7 +2353,8 @@
    "titular": "Djokovic gana su Grand Slam número 24, un récord entre los hombres",
    "dato": "Fue en el US Open.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-059.mp3?h=4808539f"
+   "voz": "voz/hechos-deportes-059.mp3?h=41f68303",
+   "decir": "Yócovich gana su Grand Eslám número 24, un récord entre los hombres"
   },
   {
    "id": "hechos-deportes-060",
@@ -2304,7 +2364,8 @@
    "titular": "Tiger Woods gana su primer Masters de Augusta con 21 años",
    "dato": "Por doce golpes de diferencia.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-060.mp3?h=553d9f85"
+   "voz": "voz/hechos-deportes-060.mp3?h=c6122922",
+   "decir": "Táiguer Uuds gana su primer Másters de Augusta con 21 años"
   },
   {
    "id": "hechos-deportes-061",
@@ -2324,7 +2385,8 @@
    "titular": "Jesse Owens gana cuatro medallas de oro en los Juegos Olímpicos de Berlín",
    "dato": "Delante de Hitler.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-062.mp3?h=a27eb454"
+   "voz": "voz/hechos-deportes-062.mp3?h=f714334f",
+   "decir": "Yési Óuens gana cuatro medallas de oro en los Juegos Olímpicos de Berlín"
   },
   {
    "id": "hechos-deportes-063",
@@ -2334,7 +2396,8 @@
    "titular": "Muhammad Ali le gana a George Foreman en Kinshasa",
    "dato": "La llamaron «Rumble in the Jungle».",
    "fuera": false,
-   "voz": "voz/hechos-deportes-063.mp3?h=3fbae720"
+   "voz": "voz/hechos-deportes-063.mp3?h=4df272f8",
+   "decir": "Muhammad Ali le gana a Yorch Fórman en Kinshasa"
   },
   {
    "id": "hechos-deportes-064",
@@ -2384,7 +2447,8 @@
    "titular": "Muere Michael Jackson, el rey del pop",
    "dato": "Estaba ensayando para su gira de despedida.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-001.mp3?h=10ec0c93"
+   "voz": "voz/hechos-famosos-001.mp3?h=7ded4118",
+   "decir": "Muere Máikel Yákson, el rey del pop"
   },
   {
    "id": "hechos-famosos-002",
@@ -2394,7 +2458,8 @@
    "titular": "Muere Freddie Mercury, el cantante de Queen",
    "dato": "Un día antes había contado públicamente que tenía sida.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-002.mp3?h=0df78f3d"
+   "voz": "voz/hechos-famosos-002.mp3?h=39de2f84",
+   "decir": "Muere Frédi Mérquiuri, el cantante de Cuín"
   },
   {
    "id": "hechos-famosos-003",
@@ -2404,7 +2469,8 @@
    "titular": "Asesinan a John Lennon en la puerta de su edificio en Nueva York",
    "dato": "Frente al edificio Dakota.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-003.mp3?h=059ff377"
+   "voz": "voz/hechos-famosos-003.mp3?h=3a3744cc",
+   "decir": "Asesinan a Yon Lénon en la puerta de su edificio en Nueva York"
   },
   {
    "id": "hechos-famosos-004",
@@ -2414,7 +2480,8 @@
    "titular": "Muere Elvis Presley en Graceland",
    "dato": "Tenía 42 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-004.mp3?h=cf584492"
+   "voz": "voz/hechos-famosos-004.mp3?h=5bb47a26",
+   "decir": "Muere Élvis Présli en Gréisland"
   },
   {
    "id": "hechos-famosos-005",
@@ -2424,7 +2491,8 @@
    "titular": "Muere Whitney Houston en un hotel de Los Ángeles",
    "dato": "Fue la noche antes de los Grammy.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-005.mp3?h=86121f2d"
+   "voz": "voz/hechos-famosos-005.mp3?h=6bccb032",
+   "decir": "Muere Uítni Jiúston en un hotel de Los Ángeles"
   },
   {
    "id": "hechos-famosos-006",
@@ -2434,7 +2502,8 @@
    "titular": "Muere Amy Winehouse",
    "dato": "Tenía 27 años, como Janis Joplin, Hendrix y Cobain.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-006.mp3?h=3493f935"
+   "voz": "voz/hechos-famosos-006.mp3?h=36f90299",
+   "decir": "Muere Éimi Uáinjaus"
   },
   {
    "id": "hechos-famosos-007",
@@ -2494,7 +2563,8 @@
    "titular": "Soda Stereo hace su último concierto en River: «¡Gracias totales!»",
    "dato": "Se llamó «El último concierto».",
    "fuera": true,
-   "voz": "voz/hechos-famosos-012.mp3?h=066c8f94"
+   "voz": "voz/hechos-famosos-012.mp3?h=066c8f94",
+   "decir": "Soda Estéreo hace su último concierto en River: «¡Gracias totales!»"
   },
   {
    "id": "hechos-famosos-013",
@@ -2504,7 +2574,8 @@
    "titular": "Soda Stereo vuelve a tocar con la gira «Me verás volver»",
    "dato": "Hicieron seis River seguidos.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-013.mp3?h=a71e43a4"
+   "voz": "voz/hechos-famosos-013.mp3?h=a71e43a4",
+   "decir": "Soda Estéreo vuelve a tocar con la gira «Me verás volver»"
   },
   {
    "id": "hechos-famosos-014",
@@ -2544,7 +2615,8 @@
    "titular": "Shakira y Piqué anuncian que se separan",
    "dato": "Después vino «Clara-mente».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-017.mp3?h=14465ba5"
+   "voz": "voz/hechos-famosos-017.mp3?h=e2c833d4",
+   "decir": "Chakíra y Piqué anuncian que se separan"
   },
   {
    "id": "hechos-famosos-018",
@@ -2554,7 +2626,8 @@
    "titular": "Shakira saca su sesión con Bizarrap contra Piqué",
    "dato": "«Las mujeres ya no lloran, las mujeres facturan».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-018.mp3?h=bf99084e"
+   "voz": "voz/hechos-famosos-018.mp3?h=656c28d6",
+   "decir": "Chakíra saca su sesión con Bisarráp contra Piqué"
   },
   {
    "id": "hechos-famosos-019",
@@ -2564,7 +2637,8 @@
    "titular": "Bizarrap y Quevedo sacan «Quédate» y es número uno en el mundo",
    "dato": "Fue la sesión número 52.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-019.mp3?h=5b4f438d"
+   "voz": "voz/hechos-famosos-019.mp3?h=94b5b270",
+   "decir": "Bisarráp y Quevedo sacan «Quédate» y es número uno en el mundo"
   },
   {
    "id": "hechos-famosos-020",
@@ -2614,7 +2688,8 @@
    "titular": "Will Smith le pega una cachetada a Chris Rock en los Oscar",
    "dato": "Esa misma noche ganó el Oscar a mejor actor.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-024.mp3?h=047e2aec"
+   "voz": "voz/hechos-famosos-024.mp3?h=17850e14",
+   "decir": "Uil Esmit le pega una cachetada a Cris Rock en los Oscar"
   },
   {
    "id": "hechos-famosos-025",
@@ -2624,7 +2699,8 @@
    "titular": "Britney Spears se rapa la cabeza en una peluquería",
    "dato": "Los paparazzi la siguieron adentro.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-025.mp3?h=d9e80b3e"
+   "voz": "voz/hechos-famosos-025.mp3?h=1c7b539c",
+   "decir": "Brítni Spirs se rapa la cabeza en una peluquería"
   },
   {
    "id": "hechos-famosos-026",
@@ -2634,7 +2710,8 @@
    "titular": "Brad Pitt y Jennifer Aniston anuncian que se separan",
    "dato": "Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-026.mp3?h=9633eb4d"
+   "voz": "voz/hechos-famosos-026.mp3?h=5b0532e4",
+   "decir": "Brad Pit y Yénifer Ániston anuncian que se separan"
   },
   {
    "id": "hechos-famosos-027",
@@ -2644,7 +2721,8 @@
    "titular": "Angelina Jolie le pide el divorcio a Brad Pitt",
    "dato": "Fin de «Brangelina».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-027.mp3?h=1d74f1ae"
+   "voz": "voz/hechos-famosos-027.mp3?h=27388059",
+   "decir": "Anyelína Yolí le pide el divorcio a Brad Pit"
   },
   {
    "id": "hechos-famosos-028",
@@ -2654,7 +2732,8 @@
    "titular": "Sale el primer libro de Harry Potter",
    "dato": "J. K. Rowling lo escribió en cafés de Edimburgo.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-028.mp3?h=7e5d4e80"
+   "voz": "voz/hechos-famosos-028.mp3?h=6dd7c8c8",
+   "decir": "Sale el primer libro de Jári Póter"
   },
   {
    "id": "hechos-famosos-029",
@@ -2664,7 +2743,8 @@
    "titular": "Se estrena «Friends»",
    "dato": "Duró diez temporadas.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-029.mp3?h=cbc75211"
+   "voz": "voz/hechos-famosos-029.mp3?h=cbc75211",
+   "decir": "Se estrena «Frends»"
   },
   {
    "id": "hechos-famosos-030",
@@ -2674,7 +2754,8 @@
    "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
    "dato": "Ganó 11 premios Oscar.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-030.mp3?h=c9251a26"
+   "voz": "voz/hechos-famosos-030.mp3?h=c9251a26",
+   "decir": "Se estrena «Titanic», con Dicáprio y Kéit Uínslet"
   },
   {
    "id": "hechos-famosos-031",
@@ -2684,7 +2765,8 @@
    "titular": "Leonardo DiCaprio por fin gana el Oscar",
    "dato": "Por «El renacido».",
    "fuera": true,
-   "voz": "voz/hechos-famosos-031.mp3?h=d3edd0d4"
+   "voz": "voz/hechos-famosos-031.mp3?h=d3edd0d4",
+   "decir": "Leonardo Dicáprio por fin gana el Oscar"
   },
   {
    "id": "hechos-famosos-032",
@@ -2714,7 +2796,8 @@
    "titular": "Se estrena «Rebelde Way»",
    "dato": "De ahí salió la banda Erreway.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-034.mp3?h=08e851a8"
+   "voz": "voz/hechos-famosos-034.mp3?h=08e851a8",
+   "decir": "Se estrena «Rebelde Uéi»"
   },
   {
    "id": "hechos-famosos-035",
@@ -2784,7 +2867,8 @@
    "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
    "dato": "Travis Kelce la vino a ver.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-041.mp3?h=4c3cf2e0"
+   "voz": "voz/hechos-famosos-041.mp3?h=4c3cf2e0",
+   "decir": "Téilor Suift toca en River y se suspende un show por la lluvia"
   },
   {
    "id": "hechos-famosos-042",
@@ -2794,7 +2878,8 @@
    "titular": "Coldplay toca diez veces en River",
    "dato": "Un récord para una banda extranjera.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-042.mp3?h=3804626b"
+   "voz": "voz/hechos-famosos-042.mp3?h=3804626b",
+   "decir": "Cóldplei toca diez veces en River"
   },
   {
    "id": "hechos-famosos-043",
@@ -2804,7 +2889,8 @@
    "titular": "Michael Jackson toca en River",
    "dato": "Con la gira «Dangerous».",
    "fuera": true,
-   "voz": "voz/hechos-famosos-043.mp3?h=5bbcb448"
+   "voz": "voz/hechos-famosos-043.mp3?h=5bbcb448",
+   "decir": "Máikel Yákson toca en River"
   },
   {
    "id": "hechos-famosos-044",
@@ -2814,7 +2900,8 @@
    "titular": "Los Rolling Stones tocan por primera vez en Argentina",
    "dato": "Cinco shows en River.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-044.mp3?h=040844c2"
+   "voz": "voz/hechos-famosos-044.mp3?h=040844c2",
+   "decir": "Los Rólin Estóuns tocan por primera vez en Argentina"
   },
   {
    "id": "hechos-famosos-045",
@@ -2824,7 +2911,8 @@
    "titular": "Queen toca en Vélez",
    "dato": "Fue el primer gran recital de rock internacional en estadios argentinos.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-045.mp3?h=f37a2c0f"
+   "voz": "voz/hechos-famosos-045.mp3?h=f37a2c0f",
+   "decir": "Cuín toca en Vélez"
   },
   {
    "id": "hechos-famosos-046",
@@ -2854,7 +2942,8 @@
    "titular": "Muere Kurt Cobain, el cantante de Nirvana",
    "dato": "Tenía 27 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-048.mp3?h=0429741e"
+   "voz": "voz/hechos-famosos-048.mp3?h=7af823ab",
+   "decir": "Muere Kurt Coubéin, el cantante de Nirvana"
   },
   {
    "id": "hechos-famosos-049",
@@ -2864,7 +2953,8 @@
    "titular": "Muere Bob Marley",
    "dato": "Tenía 36 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-049.mp3?h=fa2006f5"
+   "voz": "voz/hechos-famosos-049.mp3?h=5ad3678f",
+   "decir": "Muere Bob Márli"
   },
   {
    "id": "hechos-famosos-050",
@@ -2874,7 +2964,8 @@
    "titular": "Muere David Bowie, dos días después de sacar un disco",
    "dato": "El disco se llamaba «Blackstar».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-050.mp3?h=9625d0e0"
+   "voz": "voz/hechos-famosos-050.mp3?h=373ab495",
+   "decir": "Muere Déivid Bóui, dos días después de sacar un disco"
   },
   {
    "id": "hechos-famosos-051",
@@ -2884,7 +2975,8 @@
    "titular": "Muere Prince en su casa de Minnesota",
    "dato": "Tenía 57 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-051.mp3?h=906f1d77"
+   "voz": "voz/hechos-famosos-051.mp3?h=069cffcf",
+   "decir": "Muere Prins en su casa de Minnesota"
   },
   {
    "id": "hechos-famosos-052",
@@ -2944,7 +3036,8 @@
    "titular": "Muere Matthew Perry, el Chandler de «Friends»",
    "dato": "Tenía 54 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-057.mp3?h=38208480"
+   "voz": "voz/hechos-famosos-057.mp3?h=29f9fea4",
+   "decir": "Muere Mátiu Péri, el Chándler de «Frends»"
   },
   {
    "id": "hechos-famosos-058",
@@ -2954,7 +3047,8 @@
    "titular": "Paul McCartney anuncia que se va de los Beatles y la banda se termina",
    "dato": "Ese año salió «Let It Be».",
    "fuera": true,
-   "voz": "voz/hechos-famosos-058.mp3?h=fc03fe63"
+   "voz": "voz/hechos-famosos-058.mp3?h=fc03fe63",
+   "decir": "Pol Macártni anuncia que se va de los Bítels y la banda se termina"
   },
   {
    "id": "hechos-famosos-059",
@@ -2964,7 +3058,8 @@
    "titular": "Medio millón de personas van a un festival en una granja de Nueva York: Woodstock",
    "dato": "Tres días de «paz y música».",
    "fuera": true,
-   "voz": "voz/hechos-famosos-059.mp3?h=5240516a"
+   "voz": "voz/hechos-famosos-059.mp3?h=5240516a",
+   "decir": "Medio millón de personas van a un festival en una granja de Nueva York: Uúdstok"
   },
   {
    "id": "hechos-famosos-060",
@@ -2974,7 +3069,8 @@
    "titular": "Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez",
    "dato": "El show de Queen es uno de los más recordados.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-060.mp3?h=64daebf5"
+   "voz": "voz/hechos-famosos-060.mp3?h=64daebf5",
+   "decir": "Se hace Láiv Éid, un recital a beneficio en Londres y Filadelfia a la vez"
   },
   {
    "id": "hechos-famosos-061",
@@ -2984,7 +3080,8 @@
    "titular": "Michael Jackson saca «Thriller»",
    "dato": "Es el disco más vendido de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-061.mp3?h=d6e5241e"
+   "voz": "voz/hechos-famosos-061.mp3?h=51a1e604",
+   "decir": "Máikel Yákson saca «Zríler»"
   },
   {
    "id": "hechos-famosos-062",
@@ -2994,7 +3091,8 @@
    "titular": "Las Spice Girls sacan «Wannabe»",
    "dato": "Fue número uno en más de 30 países.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-062.mp3?h=f652e6d8"
+   "voz": "voz/hechos-famosos-062.mp3?h=01356508",
+   "decir": "Las Spáis Guérls sacan «Uánabi»"
   },
   {
    "id": "hechos-famosos-063",
@@ -3004,7 +3102,8 @@
    "titular": "Termina «Game of Thrones» y medio mundo se queja del final",
    "dato": "Duró ocho temporadas.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-063.mp3?h=d185438f"
+   "voz": "voz/hechos-famosos-063.mp3?h=d185438f",
+   "decir": "Termina «Guéim of Zróuns» y medio mundo se queja del final"
   },
   {
    "id": "hechos-famosos-064",
@@ -3044,7 +3143,8 @@
    "titular": "Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl",
    "dato": "Shakira hizo un «ululeo» que se volvió meme.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-067.mp3?h=02677afa"
+   "voz": "voz/hechos-famosos-067.mp3?h=02677afa",
+   "decir": "Chakíra y Yénifer Lópes hacen el show del entretiempo del Súper Boul"
   },
   {
    "id": "hechos-famosos-068",
@@ -3054,7 +3154,8 @@
    "titular": "Se estrena «Avatar», de James Cameron, en 3D",
    "dato": "Es la película más taquillera de la historia.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-068.mp3?h=8f6b37a2"
+   "voz": "voz/hechos-famosos-068.mp3?h=8f6b37a2",
+   "decir": "Se estrena «Avatar», de Yéims Cámeron, en 3D"
   },
   {
    "id": "hechos-famosos-069",
@@ -3064,7 +3165,8 @@
    "titular": "Se estrena la primera «Star Wars»",
    "dato": "Hoy se la conoce como «Episodio IV».",
    "fuera": true,
-   "voz": "voz/hechos-famosos-069.mp3?h=7dcf71fa"
+   "voz": "voz/hechos-famosos-069.mp3?h=7dcf71fa",
+   "decir": "Se estrena la primera «Estár Uórs»"
   },
   {
    "id": "hechos-famosos-070",
@@ -3224,7 +3326,8 @@
    "titular": "Salen las papas Pringles",
    "dato": "El que las inventó pidió que lo enterraran en un tubo.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-015.mp3?h=cab2355d"
+   "voz": "voz/hechos-golosinas-y-juguetes-015.mp3?h=4db16dcf",
+   "decir": "Salen las papas Prínguels"
   },
   {
    "id": "hechos-golosinas-y-juguetes-016",
@@ -3244,7 +3347,8 @@
    "titular": "Sale a la venta la Red Bull",
    "dato": "Es austríaca, aunque la receta viene de Tailandia.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-017.mp3?h=bd766cc5"
+   "voz": "voz/hechos-golosinas-y-juguetes-017.mp3?h=976a6372",
+   "decir": "Sale a la venta la Red Bul"
   },
   {
    "id": "hechos-golosinas-y-juguetes-018",
@@ -3254,7 +3358,8 @@
    "titular": "Lanzan la Coca-Cola Zero",
    "dato": "Sin azúcar.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-018.mp3?h=65c5e0c3"
+   "voz": "voz/hechos-golosinas-y-juguetes-018.mp3?h=4132c16e",
+   "decir": "Lanzan la Coca-Cola Síro"
   },
   {
    "id": "hechos-golosinas-y-juguetes-019",
@@ -3264,7 +3369,8 @@
    "titular": "Lanzan la Coca-Cola light",
    "dato": "En Estados Unidos se llama Diet Coke.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-019.mp3?h=f4d8b4e1"
+   "voz": "voz/hechos-golosinas-y-juguetes-019.mp3?h=a86ccd22",
+   "decir": "Lanzan la Coca-Cola láit"
   },
   {
    "id": "hechos-golosinas-y-juguetes-020",
@@ -3274,7 +3380,8 @@
    "titular": "Sale la Sprite",
    "dato": "Es de la misma empresa que la Coca-Cola.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-020.mp3?h=f003c06e"
+   "voz": "voz/hechos-golosinas-y-juguetes-020.mp3?h=8a152c1e",
+   "decir": "Sale la Spráit"
   },
   {
    "id": "hechos-golosinas-y-juguetes-021",
@@ -3314,7 +3421,8 @@
    "titular": "Inventan el Gatorade",
    "dato": "Para el equipo de fútbol americano de la Universidad de Florida, los «Gators».",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-024.mp3?h=87734e09"
+   "voz": "voz/hechos-golosinas-y-juguetes-024.mp3?h=2473203b",
+   "decir": "Inventan el Gatoréid"
   },
   {
    "id": "hechos-golosinas-y-juguetes-025",
@@ -3324,7 +3432,8 @@
    "titular": "Nestlé lanza el Nesquik",
    "dato": "En Estados Unidos primero se llamó «Quik».",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-025.mp3?h=751923e1"
+   "voz": "voz/hechos-golosinas-y-juguetes-025.mp3?h=34cdcdd6",
+   "decir": "Nestlé lanza el Nescuík"
   },
   {
    "id": "hechos-golosinas-y-juguetes-026",
@@ -3334,7 +3443,8 @@
    "titular": "Abre el primer McDonald's de Argentina",
    "dato": "En Belgrano.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-026.mp3?h=a6961718"
+   "voz": "voz/hechos-golosinas-y-juguetes-026.mp3?h=b81ee99d",
+   "decir": "Abre el primer Macdónals de Argentina"
   },
   {
    "id": "hechos-golosinas-y-juguetes-027",
@@ -3344,7 +3454,8 @@
    "titular": "McDonald's lanza el Big Mac en todo Estados Unidos",
    "dato": "«Dos carnes, salsa especial, lechuga, queso…».",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-027.mp3?h=804451be"
+   "voz": "voz/hechos-golosinas-y-juguetes-027.mp3?h=5426f9df",
+   "decir": "Macdónals lanza el Big Mak en todo Estados Unidos"
   },
   {
    "id": "hechos-golosinas-y-juguetes-028",
@@ -3354,7 +3465,8 @@
    "titular": "McDonald's lanza la Cajita Feliz",
    "dato": "Con un juguete de regalo.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-028.mp3?h=2d9c0c1d"
+   "voz": "voz/hechos-golosinas-y-juguetes-028.mp3?h=cb9e8458",
+   "decir": "Macdónals lanza la Cajita Feliz"
   },
   {
    "id": "hechos-golosinas-y-juguetes-029",
@@ -3364,7 +3476,8 @@
    "titular": "Abre el primer Starbucks de Argentina",
    "dato": "En el shopping Alto Palermo.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-029.mp3?h=ee5cc9a9"
+   "voz": "voz/hechos-golosinas-y-juguetes-029.mp3?h=11b0fcbd",
+   "decir": "Abre el primer Stárbacs de Argentina"
   },
   {
    "id": "hechos-golosinas-y-juguetes-030",
@@ -3374,7 +3487,8 @@
    "titular": "Sale la muñeca Barbie",
    "dato": "Su nombre completo es Barbara Millicent Roberts.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-030.mp3?h=5f75c8f7"
+   "voz": "voz/hechos-golosinas-y-juguetes-030.mp3?h=5c168c4c",
+   "decir": "Sale la muñeca Bárbi"
   },
   {
    "id": "hechos-golosinas-y-juguetes-031",
@@ -3404,7 +3518,8 @@
    "titular": "Sale el Monopoly",
    "dato": "Había que comprar calles y cobrar alquiler.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-033.mp3?h=3e2bc82e"
+   "voz": "voz/hechos-golosinas-y-juguetes-033.mp3?h=413ac449",
+   "decir": "Sale el Monópoli"
   },
   {
    "id": "hechos-golosinas-y-juguetes-034",
@@ -3414,7 +3529,8 @@
    "titular": "Sale la masa Play-Doh",
    "dato": "Primero se inventó para limpiar empapelados.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-034.mp3?h=7ccebcb2"
+   "voz": "voz/hechos-golosinas-y-juguetes-034.mp3?h=24992081",
+   "decir": "Sale la masa Pléi Dóu"
   },
   {
    "id": "hechos-golosinas-y-juguetes-035",
@@ -3434,7 +3550,8 @@
    "titular": "Sale el Slinky, el resorte que baja escaleras",
    "dato": "Lo inventó un ingeniero naval.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-036.mp3?h=fdb77a35"
+   "voz": "voz/hechos-golosinas-y-juguetes-036.mp3?h=a57f65b8",
+   "decir": "Sale el Slínqui, el resorte que baja escaleras"
   },
   {
    "id": "hechos-golosinas-y-juguetes-037",
@@ -3444,7 +3561,8 @@
    "titular": "Salen los autitos Hot Wheels",
    "dato": "Los primeros fueron 16 modelos.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-037.mp3?h=e0c37255"
+   "voz": "voz/hechos-golosinas-y-juguetes-037.mp3?h=736b1dcd",
+   "decir": "Salen los autitos Jot Uíls"
   },
   {
    "id": "hechos-golosinas-y-juguetes-038",
@@ -3454,7 +3572,8 @@
    "titular": "Salen los juguetes Transformers",
    "dato": "Autos que se convierten en robots.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-038.mp3?h=83fe03b9"
+   "voz": "voz/hechos-golosinas-y-juguetes-038.mp3?h=cd655c79",
+   "decir": "Salen los juguetes Transfórmers"
   },
   {
    "id": "hechos-golosinas-y-juguetes-039",
@@ -3464,7 +3583,8 @@
    "titular": "Sale el Furby",
    "dato": "Aprendía a «hablar» de a poco.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-039.mp3?h=5903adb0"
+   "voz": "voz/hechos-golosinas-y-juguetes-039.mp3?h=8e414167",
+   "decir": "Sale el Fúrbi"
   },
   {
    "id": "hechos-golosinas-y-juguetes-040",
@@ -3494,7 +3614,8 @@
    "titular": "Sale el Jenga",
    "dato": "La palabra quiere decir «construir» en suajili.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-042.mp3?h=67a7d6d3"
+   "voz": "voz/hechos-golosinas-y-juguetes-042.mp3?h=53cbaa55",
+   "decir": "Sale el Yénga"
   },
   {
    "id": "hechos-golosinas-y-juguetes-043",
@@ -3504,7 +3625,8 @@
    "titular": "Sale el Twister",
    "dato": "Mano derecha, círculo rojo.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-043.mp3?h=96f3995a"
+   "voz": "voz/hechos-golosinas-y-juguetes-043.mp3?h=e2d112c3",
+   "decir": "Sale el Tuíster"
   },
   {
    "id": "hechos-golosinas-y-juguetes-044",
@@ -3514,7 +3636,8 @@
    "titular": "Sale el Trivial Pursuit",
    "dato": "Lo inventaron en Canadá.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-044.mp3?h=fcad0c2b"
+   "voz": "voz/hechos-golosinas-y-juguetes-044.mp3?h=c0a62481",
+   "decir": "Sale el Trívial Persút"
   },
   {
    "id": "hechos-golosinas-y-juguetes-045",
@@ -3524,7 +3647,8 @@
    "titular": "Sale la Polly Pocket",
    "dato": "Una casita que entraba en el bolsillo.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-045.mp3?h=19df764a"
+   "voz": "voz/hechos-golosinas-y-juguetes-045.mp3?h=60e1c0be",
+   "decir": "Sale la Póli Póket"
   },
   {
    "id": "hechos-golosinas-y-juguetes-046",
@@ -3534,7 +3658,8 @@
    "titular": "Salen los trompos Beyblade en Japón",
    "dato": "«¡Let it rip!».",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-046.mp3?h=638afbbd"
+   "voz": "voz/hechos-golosinas-y-juguetes-046.mp3?h=9c00c218",
+   "decir": "Salen los trompos Béibleid en Japón"
   },
   {
    "id": "hechos-golosinas-y-juguetes-047",
@@ -3584,7 +3709,8 @@
    "titular": "Salen las muñecas Bratz",
    "dato": "Le hicieron competencia a Barbie.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-051.mp3?h=ab155296"
+   "voz": "voz/hechos-golosinas-y-juguetes-051.mp3?h=6e763659",
+   "decir": "Salen las muñecas Brats"
   },
   {
    "id": "hechos-golosinas-y-juguetes-052",
@@ -3614,7 +3740,8 @@
    "titular": "Salen las zapatillas Converse All Star",
    "dato": "Se hicieron para jugar al básquet.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-054.mp3?h=bf753468"
+   "voz": "voz/hechos-golosinas-y-juguetes-054.mp3?h=f40b2925",
+   "decir": "Salen las zapatillas Cónvers Ol Estár"
   },
   {
    "id": "hechos-golosinas-y-juguetes-055",
@@ -3624,7 +3751,8 @@
    "titular": "La marca pasa a llamarse Nike y estrena su pipa",
    "dato": "El logo costó 35 dólares.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-055.mp3?h=71551280"
+   "voz": "voz/hechos-golosinas-y-juguetes-055.mp3?h=efc83dad",
+   "decir": "La marca pasa a llamarse Náik y estrena su pipa"
   },
   {
    "id": "hechos-golosinas-y-juguetes-056",
@@ -3654,7 +3782,8 @@
    "titular": "Se funda IKEA en Suecia",
    "dato": "El fundador tenía 17 años.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-058.mp3?h=47694a8c"
+   "voz": "voz/hechos-golosinas-y-juguetes-058.mp3?h=bb7e078f",
+   "decir": "Se funda Iquéa en Suecia"
   },
   {
    "id": "hechos-inventos-001",
@@ -3744,7 +3873,8 @@
    "titular": "Salen a la venta los Post-it",
    "dato": "Nacieron de un pegamento que «no pegaba bien».",
    "fuera": false,
-   "voz": "voz/hechos-inventos-009.mp3?h=74c60a6b"
+   "voz": "voz/hechos-inventos-009.mp3?h=50f3151e",
+   "decir": "Salen a la venta los Póust it"
   },
   {
    "id": "hechos-inventos-010",
@@ -3774,7 +3904,8 @@
    "titular": "Sale la cinta adhesiva transparente Scotch",
    "dato": "La hizo la empresa 3M.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-012.mp3?h=66e7ce31"
+   "voz": "voz/hechos-inventos-012.mp3?h=4e1b0ea2",
+   "decir": "Sale la cinta adhesiva transparente Scoch"
   },
   {
    "id": "hechos-inventos-013",
@@ -3784,7 +3915,8 @@
    "titular": "Levi Strauss patenta los pantalones de jean con remaches",
    "dato": "Eran para los mineros.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-013.mp3?h=ca4ff56d"
+   "voz": "voz/hechos-inventos-013.mp3?h=379b5cc6",
+   "decir": "Lívai Stráus patenta los pantalones de yin con remaches"
   },
   {
    "id": "hechos-inventos-014",
@@ -3804,7 +3936,8 @@
    "titular": "Willis Carrier inventa el aire acondicionado",
    "dato": "Era para una imprenta, no para la gente.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-015.mp3?h=1ae4d0c9"
+   "voz": "voz/hechos-inventos-015.mp3?h=a06e0a9c",
+   "decir": "Uílis Cárrier inventa el aire acondicionado"
   },
   {
    "id": "hechos-inventos-016",
@@ -3814,7 +3947,8 @@
    "titular": "Sale la primera tarjeta de crédito, la Diners Club",
    "dato": "Al fundador se le ocurrió cuando se olvidó la billetera en un restaurante.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-016.mp3?h=1c653199"
+   "voz": "voz/hechos-inventos-016.mp3?h=126149eb",
+   "decir": "Sale la primera tarjeta de crédito, la Dáiners Clab"
   },
   {
    "id": "hechos-inventos-017",
@@ -3844,7 +3978,8 @@
    "titular": "Salen los primeros pendrives",
    "dato": "Tenían 8 megas.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-019.mp3?h=98e3fa73"
+   "voz": "voz/hechos-inventos-019.mp3?h=16b896ed",
+   "decir": "Salen los primeros péndraivs"
   },
   {
    "id": "hechos-inventos-020",
@@ -3854,7 +3989,8 @@
    "titular": "Sale la cámara Polaroid, que imprime la foto al instante",
    "dato": "A su inventor se le ocurrió por una pregunta de su hija.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-020.mp3?h=7c0200bd"
+   "voz": "voz/hechos-inventos-020.mp3?h=ed6b5584",
+   "decir": "Sale la cámara Pólaroid, que imprime la foto al instante"
   },
   {
    "id": "hechos-inventos-021",
@@ -3914,7 +4050,8 @@
    "titular": "Salen los pañales Pampers",
    "dato": "Antes se usaban de tela.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-026.mp3?h=20f32f45"
+   "voz": "voz/hechos-inventos-026.mp3?h=0ac1fdcf",
+   "decir": "Salen los pañales Pámpers"
   },
   {
    "id": "hechos-inventos-027",
@@ -3934,7 +4071,8 @@
    "titular": "Josephine Cochrane patenta el lavavajillas",
    "dato": "Quería que no se le rompieran los platos.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-028.mp3?h=b6d624f0"
+   "voz": "voz/hechos-inventos-028.mp3?h=246ae19c",
+   "decir": "Yósefin Cócran patenta el lavavajillas"
   },
   {
    "id": "hechos-inventos-029",
@@ -3954,7 +4092,8 @@
    "titular": "Graham Bell patenta el teléfono",
    "dato": "La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».",
    "fuera": false,
-   "voz": "voz/hechos-inventos-030.mp3?h=5189fdc4"
+   "voz": "voz/hechos-inventos-030.mp3?h=08a1df02",
+   "decir": "Gréjam Bel patenta el teléfono"
   },
   {
    "id": "hechos-inventos-031",
@@ -3964,7 +4103,8 @@
    "titular": "Edison presenta una lamparita eléctrica que dura muchas horas",
    "dato": "Su filamento era de carbón.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-031.mp3?h=9e4397b6"
+   "voz": "voz/hechos-inventos-031.mp3?h=5788d201",
+   "decir": "Édison presenta una lamparita eléctrica que dura muchas horas"
   },
   {
    "id": "hechos-inventos-032",
@@ -3974,7 +4114,8 @@
    "titular": "Sony lanza el walkman",
    "dato": "Fue el primer reproductor de casetes de bolsillo.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-032.mp3?h=e37d358b"
+   "voz": "voz/hechos-inventos-032.mp3?h=cab6c9c7",
+   "decir": "Sóni lanza el uókman"
   },
   {
    "id": "hechos-inventos-033",
@@ -4014,7 +4155,8 @@
    "titular": "Todo el mundo baila como si anduviera a caballo con «Gangnam Style»",
    "dato": "Fue el primer video en pasar los mil millones de vistas en YouTube.",
    "fuera": false,
-   "voz": "voz/hechos-memes-003.mp3?h=60fe1646"
+   "voz": "voz/hechos-memes-003.mp3?h=8951ede7",
+   "decir": "Todo el mundo baila como si anduviera a caballo con «Gángnam Estáil»"
   },
   {
    "id": "hechos-memes-004",
@@ -4034,7 +4176,8 @@
    "titular": "«Despacito» se vuelve el video más visto de la historia de YouTube",
    "dato": "De Luis Fonsi y Daddy Yankee.",
    "fuera": false,
-   "voz": "voz/hechos-memes-005.mp3?h=fac4333e"
+   "voz": "voz/hechos-memes-005.mp3?h=29f138ac",
+   "decir": "«Despacito» se vuelve el video más visto de la historia de Iutiúb"
   },
   {
    "id": "hechos-memes-006",
@@ -4044,7 +4187,8 @@
    "titular": "Un bebé muerde el dedo de su hermano: «Charlie bit my finger»",
    "dato": "Fue de los primeros videos virales de YouTube.",
    "fuera": false,
-   "voz": "voz/hechos-memes-006.mp3?h=c2c46156"
+   "voz": "voz/hechos-memes-006.mp3?h=45e2984c",
+   "decir": "Un bebé muerde el dedo de su hermano: «Chárli bit mai fínguer»"
   },
   {
    "id": "hechos-memes-007",
@@ -4054,7 +4198,8 @@
    "titular": "Te mandan un link y aparece Rick Astley cantando «Never Gonna Give You Up»",
    "dato": "La canción era de 1987.",
    "fuera": false,
-   "voz": "voz/hechos-memes-007.mp3?h=e9f5ef0c"
+   "voz": "voz/hechos-memes-007.mp3?h=31d130dc",
+   "decir": "Te mandan un link y aparece Rik Ástli cantando «Néver Gána Guív Iú Ap»"
   },
   {
    "id": "hechos-memes-008",
@@ -4094,7 +4239,8 @@
    "titular": "Un perro shiba inu con frases en Comic Sans: «much wow»",
    "dato": "Después inspiró una criptomoneda.",
    "fuera": false,
-   "voz": "voz/hechos-memes-011.mp3?h=e0752373"
+   "voz": "voz/hechos-memes-011.mp3?h=1dcf12e5",
+   "decir": "Un perro shiba inu con frases en Cómic Sans: «mach uáu»"
   },
   {
    "id": "hechos-memes-012",
@@ -4114,7 +4260,8 @@
    "titular": "Un audio divide al mundo: ¿dice «Yanny» o «Laurel»?",
    "dato": "Depende de qué frecuencias escucha cada uno.",
    "fuera": false,
-   "voz": "voz/hechos-memes-013.mp3?h=8a07dcb8"
+   "voz": "voz/hechos-memes-013.mp3?h=19200882",
+   "decir": "Un audio divide al mundo: ¿dice «Iáni» o «Lórel»?"
   },
   {
    "id": "hechos-memes-014",
@@ -4124,7 +4271,8 @@
    "titular": "Una foto de un huevo se vuelve la publicación con más likes de Instagram",
    "dato": "Le ganó a Kylie Jenner.",
    "fuera": false,
-   "voz": "voz/hechos-memes-014.mp3?h=a315b059"
+   "voz": "voz/hechos-memes-014.mp3?h=8faf2aaa",
+   "decir": "Una foto de un huevo se vuelve la publicación con más láiks de Ínstagram"
   },
   {
    "id": "hechos-memes-015",
@@ -4154,7 +4302,8 @@
    "titular": "Un abogado aparece con filtro de gatito en una audiencia por Zoom: «no soy un gato»",
    "dato": "En Texas.",
    "fuera": false,
-   "voz": "voz/hechos-memes-017.mp3?h=d76204ae"
+   "voz": "voz/hechos-memes-017.mp3?h=835625a7",
+   "decir": "Un abogado aparece con filtro de gatito en una audiencia por Sum: «no soy un gato»"
   },
   {
    "id": "hechos-memes-018",
@@ -4164,7 +4313,8 @@
    "titular": "Bernie Sanders sentado con guantes de lana aparece en todos lados",
    "dato": "En la asunción de Joe Biden.",
    "fuera": false,
-   "voz": "voz/hechos-memes-018.mp3?h=96557910"
+   "voz": "voz/hechos-memes-018.mp3?h=7868d6e6",
+   "decir": "Bérni Sánders sentado con guantes de lana aparece en todos lados"
   },
   {
    "id": "hechos-memes-019",
@@ -4204,7 +4354,8 @@
    "titular": "«Barbie» y «Oppenheimer» se estrenan el mismo día y la gente va a ver las dos",
    "dato": "Se juntó rosa con bombas atómicas.",
    "fuera": false,
-   "voz": "voz/hechos-memes-022.mp3?h=1c59f436"
+   "voz": "voz/hechos-memes-022.mp3?h=a3607308",
+   "decir": "«Bárbi» y «Ópenjaimer» se estrenan el mismo día y la gente va a ver las dos"
   },
   {
    "id": "hechos-memes-023",
@@ -4264,7 +4415,8 @@
    "titular": "Gente baja de un auto en movimiento para bailar «In My Feelings»",
    "dato": "De Drake.",
    "fuera": false,
-   "voz": "voz/hechos-memes-028.mp3?h=cb8edd12"
+   "voz": "voz/hechos-memes-028.mp3?h=8f4721d7",
+   "decir": "Gente baja de un auto en movimiento para bailar «In Mai Fílings»"
   },
   {
    "id": "hechos-memes-029",
@@ -4284,7 +4436,8 @@
    "titular": "Todos los chicos tienen un fidget spinner girando en la mano",
    "dato": "Hubo escuelas que los prohibieron.",
    "fuera": false,
-   "voz": "voz/hechos-memes-030.mp3?h=7343939f"
+   "voz": "voz/hechos-memes-030.mp3?h=3f54e1de",
+   "decir": "Todos los chicos tienen un fíyet spíner girando en la mano"
   },
   {
    "id": "hechos-memes-031",
@@ -4294,7 +4447,8 @@
    "titular": "Un chico llora a gritos frente a la cámara: «¡Dejen en paz a Britney!»",
    "dato": "Se llamaba Chris Crocker.",
    "fuera": false,
-   "voz": "voz/hechos-memes-031.mp3?h=e3397f97"
+   "voz": "voz/hechos-memes-031.mp3?h=bd7a0a4a",
+   "decir": "Un chico llora a gritos frente a la cámara: «¡Dejen en paz a Brítni!»"
   },
   {
    "id": "hechos-memes-032",
@@ -4304,7 +4458,8 @@
    "titular": "Un chico canta «Dragostea din tei» frente a la webcam moviendo los brazos",
    "dato": "El video se conoce como «Numa Numa».",
    "fuera": false,
-   "voz": "voz/hechos-memes-032.mp3?h=2eca2625"
+   "voz": "voz/hechos-memes-032.mp3?h=d23a87b7",
+   "decir": "Un chico canta «Dragostea din tei» frente a la uébcam moviendo los brazos"
   },
   {
    "id": "hechos-memes-033",
@@ -4314,7 +4469,8 @@
    "titular": "«Friday», de Rebecca Black, es elegida la peor canción de la historia y la escucha todo el mundo",
    "dato": "«It's Friday, Friday».",
    "fuera": false,
-   "voz": "voz/hechos-memes-033.mp3?h=e2622281"
+   "voz": "voz/hechos-memes-033.mp3?h=bff71ff3",
+   "decir": "«Fráidei», de Rebéca Blak, es elegida la peor canción de la historia y la escucha todo el mundo"
   },
   {
    "id": "hechos-memes-034",
@@ -4324,7 +4480,8 @@
    "titular": "Todo el mundo hace videos haciendo playback de «Call Me Maybe»",
    "dato": "De Carly Rae Jepsen.",
    "fuera": false,
-   "voz": "voz/hechos-memes-034.mp3?h=cf37d919"
+   "voz": "voz/hechos-memes-034.mp3?h=270740f6",
+   "decir": "Todo el mundo hace videos haciendo pléibak de «Col Mi Méibi»"
   },
   {
    "id": "hechos-memes-035",
@@ -4354,7 +4511,8 @@
    "titular": "«OK boomer» se vuelve la respuesta de los jóvenes a los mayores",
    "dato": "Una diputada de Nueva Zelanda lo dijo en el Parlamento.",
    "fuera": false,
-   "voz": "voz/hechos-memes-037.mp3?h=678b346d"
+   "voz": "voz/hechos-memes-037.mp3?h=55cd480f",
+   "decir": "«oquéi búmer» se vuelve la respuesta de los jóvenes a los mayores"
   },
   {
    "id": "hechos-memes-038",
@@ -4364,7 +4522,8 @@
    "titular": "En plena cuarentena, todo el mundo mira la serie de Joe Exotic y sus tigres",
    "dato": "Fue un éxito de Netflix.",
    "fuera": false,
-   "voz": "voz/hechos-memes-038.mp3?h=6bcccc9e"
+   "voz": "voz/hechos-memes-038.mp3?h=910ea213",
+   "decir": "En plena cuarentena, todo el mundo mira la serie de Yóu Exótic y sus tigres"
   },
   {
    "id": "hechos-memes-039",
@@ -4374,7 +4533,8 @@
    "titular": "Gente baila corriendo en el lugar al ritmo de «My Boo»",
    "dato": "Lo popularizaron dos basquetbolistas universitarios.",
    "fuera": false,
-   "voz": "voz/hechos-memes-039.mp3?h=0afa3317"
+   "voz": "voz/hechos-memes-039.mp3?h=b9f4e61e",
+   "decir": "Gente baila corriendo en el lugar al ritmo de «Mai Bú»"
   },
   {
    "id": "hechos-memes-040",
@@ -4404,7 +4564,8 @@
    "titular": "Trump tuitea «covfefe» de madrugada y nadie entiende qué quiso decir",
    "dato": "Era un error de tipeo.",
    "fuera": false,
-   "voz": "voz/hechos-memes-042.mp3?h=053ec900"
+   "voz": "voz/hechos-memes-042.mp3?h=13abb195",
+   "decir": "Tramp tuitea «cofféfe» de madrugada y nadie entiende qué quiso decir"
   },
   {
    "id": "hechos-memes-043",
@@ -4414,7 +4575,8 @@
    "titular": "La selfie de Ellen DeGeneres con estrellas de Hollywood en los Oscar es el tuit más compartido",
    "dato": "Aparecen Bradley Cooper, Meryl Streep y Brad Pitt.",
    "fuera": false,
-   "voz": "voz/hechos-memes-043.mp3?h=e0c6a4c7"
+   "voz": "voz/hechos-memes-043.mp3?h=eeff51d2",
+   "decir": "La sélfi de Élen Diyéneres con estrellas de Jóliud en los Oscar es el tuit más compartido"
   },
   {
    "id": "hechos-memes-044",
@@ -4424,7 +4586,8 @@
    "titular": "En plena cuarentena, todo el país mira «Masterchef Celebrity»",
    "dato": "Lo ganó Claudia Villafañe.",
    "fuera": false,
-   "voz": "voz/hechos-memes-044.mp3?h=896acd5f"
+   "voz": "voz/hechos-memes-044.mp3?h=380f6cbc",
+   "decir": "En plena cuarentena, todo el país mira «Mástershef Selébriti»"
   },
   {
    "id": "hechos-memes-045",
@@ -4464,7 +4627,8 @@
    "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
    "dato": "Con el Apolo 11.",
    "fuera": true,
-   "voz": "voz/hechos-mundo-003.mp3?h=b6aa6bef"
+   "voz": "voz/hechos-mundo-003.mp3?h=b6aa6bef",
+   "decir": "Níl Ármstrong pisa la Luna: «un pequeño paso para el hombre»"
   },
   {
    "id": "hechos-mundo-004",
@@ -4554,7 +4718,8 @@
    "titular": "Donald Trump gana la presidencia de Estados Unidos por primera vez",
    "dato": "Le ganó a Hillary Clinton.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-012.mp3?h=f1e38cee"
+   "voz": "voz/hechos-mundo-012.mp3?h=c436f48f",
+   "decir": "Dónald Tramp gana la presidencia de Estados Unidos por primera vez"
   },
   {
    "id": "hechos-mundo-013",
@@ -4574,7 +4739,8 @@
    "titular": "El príncipe Harry se casa con la actriz Meghan Markle",
    "dato": "En el castillo de Windsor.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-014.mp3?h=0b960944"
+   "voz": "voz/hechos-mundo-014.mp3?h=da5fa24d",
+   "decir": "El príncipe Jári se casa con la actriz Mégan Márkel"
   },
   {
    "id": "hechos-mundo-015",
@@ -4664,7 +4830,8 @@
    "titular": "Asesinan al presidente John F. Kennedy en Dallas",
    "dato": "Iba en un auto descapotable.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-023.mp3?h=57cac2e7"
+   "voz": "voz/hechos-mundo-023.mp3?h=5b7d7e71",
+   "decir": "Asesinan al presidente Yon F. Quénedi en Dallas"
   },
   {
    "id": "hechos-mundo-024",
@@ -4714,7 +4881,8 @@
    "titular": "Atacan la redacción de la revista Charlie Hebdo en París",
    "dato": "Nació el lema «Je suis Charlie».",
    "fuera": false,
-   "voz": "voz/hechos-mundo-028.mp3?h=ea9bb98f"
+   "voz": "voz/hechos-mundo-028.mp3?h=fbda7c73",
+   "decir": "Atacan la redacción de la revista Chárli Ebdó en París"
   },
   {
    "id": "hechos-mundo-029",
@@ -4724,7 +4892,8 @@
    "titular": "Se incendia la catedral de Notre Dame y se cae su aguja",
    "dato": "Volvió a abrir cinco años después.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-029.mp3?h=9035ebc5"
+   "voz": "voz/hechos-mundo-029.mp3?h=e0d619fe",
+   "decir": "Se incendia la catedral de Nótre Dam y se cae su aguja"
   },
   {
    "id": "hechos-mundo-030",
@@ -4774,7 +4943,8 @@
    "titular": "Los hermanos Wright hacen el primer vuelo en avión",
    "dato": "Duró 12 segundos.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-034.mp3?h=6024bc3a"
+   "voz": "voz/hechos-mundo-034.mp3?h=ac3df5d3",
+   "decir": "Los hermanos Ráit hacen el primer vuelo en avión"
   },
   {
    "id": "hechos-mundo-035",
@@ -4784,7 +4954,8 @@
    "titular": "Asesinan a Martin Luther King en Memphis",
    "dato": "Cinco años antes había dicho «Yo tengo un sueño».",
    "fuera": false,
-   "voz": "voz/hechos-mundo-035.mp3?h=9e2088d0"
+   "voz": "voz/hechos-mundo-035.mp3?h=68ed603f",
+   "decir": "Asesinan a Martin Lúter King en Ménfis"
   },
   {
    "id": "hechos-mundo-036",
@@ -4824,7 +4995,8 @@
    "titular": "Japón ataca la base de Pearl Harbor y Estados Unidos entra en la Segunda Guerra",
    "dato": "Fue el 7 de diciembre.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-039.mp3?h=1d48e44e"
+   "voz": "voz/hechos-mundo-039.mp3?h=2cdcf353",
+   "decir": "Japón ataca la base de Perl Járbor y Estados Unidos entra en la Segunda Guerra"
   },
   {
    "id": "hechos-mundo-040",
@@ -4854,7 +5026,8 @@
    "titular": "Explota el transbordador espacial Challenger poco después de despegar",
    "dato": "Viajaba una maestra que iba a dar clases desde el espacio.",
    "fuera": true,
-   "voz": "voz/hechos-mundo-042.mp3?h=9e50ee4e"
+   "voz": "voz/hechos-mundo-042.mp3?h=9e50ee4e",
+   "decir": "Explota el transbordador espacial Chálenyer poco después de despegar"
   },
   {
    "id": "hechos-mundo-043",
@@ -4884,7 +5057,8 @@
    "titular": "Seguidores de Trump toman el Capitolio de Estados Unidos",
    "dato": "Fue el 6 de enero.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-045.mp3?h=7438fda3"
+   "voz": "voz/hechos-mundo-045.mp3?h=487b14c8",
+   "decir": "Seguidores de Tramp toman el Capitolio de Estados Unidos"
   },
   {
    "id": "hechos-mundo-046",
@@ -4894,7 +5068,8 @@
    "titular": "Muere George Floyd bajo la rodilla de un policía y estallan protestas en todo el mundo",
    "dato": "Nació la consigna «Black Lives Matter» en las calles.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-046.mp3?h=3c421b2f"
+   "voz": "voz/hechos-mundo-046.mp3?h=2960a9ff",
+   "decir": "Muere Yorch Flóid bajo la rodilla de un policía y estallan protestas en todo el mundo"
   },
   {
    "id": "hechos-mundo-047",
@@ -4954,7 +5129,8 @@
    "titular": "Quiebra el banco Lehman Brothers y estalla la crisis financiera mundial",
    "dato": "Fue la quiebra más grande de la historia de Estados Unidos.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-052.mp3?h=51f5fa31"
+   "voz": "voz/hechos-mundo-052.mp3?h=2dc386ba",
+   "decir": "Quiebra el banco Líman Bróders y estalla la crisis financiera mundial"
   },
   {
    "id": "hechos-mundo-053",
@@ -4984,7 +5160,8 @@
    "titular": "El Reino Unido le devuelve Hong Kong a China",
    "dato": "Había sido colonia británica durante más de 150 años.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-055.mp3?h=edc8f85f"
+   "voz": "voz/hechos-mundo-055.mp3?h=a7d54ff8",
+   "decir": "El Reino Unido le devuelve Jong Kong a China"
   },
   {
    "id": "hechos-mundo-056",
@@ -5124,7 +5301,8 @@
    "titular": "Soda Stereo hace su último concierto en River: «¡Gracias totales!»",
    "dato": "Se llamó «El último concierto».",
    "fuera": false,
-   "voz": "voz/hechos-musica-001.mp3?h=066c8f94"
+   "voz": "voz/hechos-musica-001.mp3?h=dd7f088e",
+   "decir": "Soda Estéreo hace su último concierto en River: «¡Gracias totales!»"
   },
   {
    "id": "hechos-musica-002",
@@ -5134,7 +5312,8 @@
    "titular": "Soda Stereo vuelve a tocar con la gira «Me verás volver»",
    "dato": "Hicieron seis River seguidos.",
    "fuera": false,
-   "voz": "voz/hechos-musica-002.mp3?h=a71e43a4"
+   "voz": "voz/hechos-musica-002.mp3?h=42f070ac",
+   "decir": "Soda Estéreo vuelve a tocar con la gira «Me verás volver»"
   },
   {
    "id": "hechos-musica-003",
@@ -5144,7 +5323,8 @@
    "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
    "dato": "Travis Kelce la vino a ver.",
    "fuera": false,
-   "voz": "voz/hechos-musica-003.mp3?h=4c3cf2e0"
+   "voz": "voz/hechos-musica-003.mp3?h=03774c88",
+   "decir": "Téilor Suift toca en River y se suspende un show por la lluvia"
   },
   {
    "id": "hechos-musica-004",
@@ -5154,7 +5334,8 @@
    "titular": "Coldplay toca diez veces en River",
    "dato": "Un récord para una banda extranjera.",
    "fuera": false,
-   "voz": "voz/hechos-musica-004.mp3?h=3804626b"
+   "voz": "voz/hechos-musica-004.mp3?h=83f95e9b",
+   "decir": "Cóldplei toca diez veces en River"
   },
   {
    "id": "hechos-musica-005",
@@ -5164,7 +5345,8 @@
    "titular": "Michael Jackson toca en River",
    "dato": "Con la gira «Dangerous».",
    "fuera": false,
-   "voz": "voz/hechos-musica-005.mp3?h=5bbcb448"
+   "voz": "voz/hechos-musica-005.mp3?h=7f824cbe",
+   "decir": "Máikel Yákson toca en River"
   },
   {
    "id": "hechos-musica-006",
@@ -5174,7 +5356,8 @@
    "titular": "Los Rolling Stones tocan por primera vez en Argentina",
    "dato": "Cinco shows en River.",
    "fuera": false,
-   "voz": "voz/hechos-musica-006.mp3?h=040844c2"
+   "voz": "voz/hechos-musica-006.mp3?h=c86bffee",
+   "decir": "Los Rólin Estóuns tocan por primera vez en Argentina"
   },
   {
    "id": "hechos-musica-007",
@@ -5184,7 +5367,8 @@
    "titular": "Queen toca en Vélez",
    "dato": "Fue el primer gran recital de rock internacional en estadios argentinos.",
    "fuera": false,
-   "voz": "voz/hechos-musica-007.mp3?h=f37a2c0f"
+   "voz": "voz/hechos-musica-007.mp3?h=b5d300ba",
+   "decir": "Cuín toca en Vélez"
   },
   {
    "id": "hechos-musica-008",
@@ -5194,7 +5378,8 @@
    "titular": "Paul McCartney anuncia que se va de los Beatles y la banda se termina",
    "dato": "Ese año salió «Let It Be».",
    "fuera": false,
-   "voz": "voz/hechos-musica-008.mp3?h=fc03fe63"
+   "voz": "voz/hechos-musica-008.mp3?h=f99b228e",
+   "decir": "Pol Macártni anuncia que se va de los Bítels y la banda se termina"
   },
   {
    "id": "hechos-musica-009",
@@ -5204,7 +5389,8 @@
    "titular": "Medio millón de personas van a un festival en una granja de Nueva York: Woodstock",
    "dato": "Tres días de «paz y música».",
    "fuera": false,
-   "voz": "voz/hechos-musica-009.mp3?h=5240516a"
+   "voz": "voz/hechos-musica-009.mp3?h=79bf3c9a",
+   "decir": "Medio millón de personas van a un festival en una granja de Nueva York: Uúdstok"
   },
   {
    "id": "hechos-musica-010",
@@ -5214,7 +5400,8 @@
    "titular": "Se hace Live Aid, un recital a beneficio en Londres y Filadelfia a la vez",
    "dato": "El show de Queen es uno de los más recordados.",
    "fuera": false,
-   "voz": "voz/hechos-musica-010.mp3?h=64daebf5"
+   "voz": "voz/hechos-musica-010.mp3?h=8826b3c3",
+   "decir": "Se hace Láiv Éid, un recital a beneficio en Londres y Filadelfia a la vez"
   },
   {
    "id": "hechos-musica-011",
@@ -5224,7 +5411,8 @@
    "titular": "Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl",
    "dato": "Shakira hizo un «ululeo» que se volvió meme.",
    "fuera": false,
-   "voz": "voz/hechos-musica-011.mp3?h=02677afa"
+   "voz": "voz/hechos-musica-011.mp3?h=11e793f0",
+   "decir": "Chakíra y Yénifer Lópes hacen el show del entretiempo del Súper Boul"
   },
   {
    "id": "hechos-musica-012",
@@ -5274,7 +5462,8 @@
    "titular": "Los Beatles tocan por última vez en vivo, en una terraza de Londres",
    "dato": "La policía subió a pedirles que bajaran el volumen.",
    "fuera": false,
-   "voz": "voz/hechos-musica-016.mp3?h=237789ff"
+   "voz": "voz/hechos-musica-016.mp3?h=7dbe95fb",
+   "decir": "Los Bítels tocan por última vez en vivo, en una terraza de Londres"
   },
   {
    "id": "hechos-musica-017",
@@ -5284,7 +5473,8 @@
    "titular": "Los Beatles tocan en el show de Ed Sullivan y los ve medio Estados Unidos",
    "dato": "Lo vieron unos 73 millones de personas.",
    "fuera": false,
-   "voz": "voz/hechos-musica-017.mp3?h=451f1672"
+   "voz": "voz/hechos-musica-017.mp3?h=b3cab2f2",
+   "decir": "Los Bítels tocan en el show de Ed Sálivan y los ve medio Estados Unidos"
   },
   {
    "id": "hechos-musica-018",
@@ -5294,7 +5484,8 @@
    "titular": "Elvis Presley canta en el show de Ed Sullivan",
    "dato": "Más adelante lo filmaron solo de la cintura para arriba.",
    "fuera": false,
-   "voz": "voz/hechos-musica-018.mp3?h=aa69e26b"
+   "voz": "voz/hechos-musica-018.mp3?h=4c8297bc",
+   "decir": "Élvis Présli canta en el show de Ed Sálivan"
   },
   {
    "id": "hechos-musica-019",
@@ -5304,7 +5495,8 @@
    "titular": "Led Zeppelin se separa tras la muerte de su baterista",
    "dato": "John Bonham.",
    "fuera": false,
-   "voz": "voz/hechos-musica-019.mp3?h=4c245ff3"
+   "voz": "voz/hechos-musica-019.mp3?h=f1d66019",
+   "decir": "Led Zépelin se separa tras la muerte de su baterista"
   },
   {
    "id": "hechos-musica-020",
@@ -5314,7 +5506,8 @@
    "titular": "Se hace un gran recital homenaje a Freddie Mercury en Wembley",
    "dato": "Tocaron Elton John, Metallica, David Bowie y muchos más.",
    "fuera": false,
-   "voz": "voz/hechos-musica-020.mp3?h=e9908de6"
+   "voz": "voz/hechos-musica-020.mp3?h=36d10110",
+   "decir": "Se hace un gran recital homenaje a Frédi Mérquiuri en Uémbli"
   },
   {
    "id": "hechos-musica-021",
@@ -5324,7 +5517,8 @@
    "titular": "Noel Gallagher se va de Oasis después de una pelea con su hermano Liam",
    "dato": "Fue antes de un show en París.",
    "fuera": false,
-   "voz": "voz/hechos-musica-021.mp3?h=bcdfb2a2"
+   "voz": "voz/hechos-musica-021.mp3?h=26bfd50d",
+   "decir": "Noel Gálager se va de Oasis después de una pelea con su hermano Líam"
   },
   {
    "id": "hechos-musica-022",
@@ -5334,7 +5528,8 @@
    "titular": "Los hermanos Gallagher se amigan y Oasis vuelve a tocar en vivo",
    "dato": "La gira pasó por Argentina.",
    "fuera": false,
-   "voz": "voz/hechos-musica-022.mp3?h=48ef7edf"
+   "voz": "voz/hechos-musica-022.mp3?h=447e3293",
+   "decir": "Los hermanos Gálager se amigan y Oasis vuelve a tocar en vivo"
   },
   {
    "id": "hechos-musica-023",
@@ -5344,7 +5539,8 @@
    "titular": "Geri Halliwell, la Spice pelirroja, se va de las Spice Girls",
    "dato": "Era «Ginger Spice».",
    "fuera": false,
-   "voz": "voz/hechos-musica-023.mp3?h=7b189db2"
+   "voz": "voz/hechos-musica-023.mp3?h=605f0ae9",
+   "decir": "Yéri Jáliuel, la Spice pelirroja, se va de las Spáis Guérls"
   },
   {
    "id": "hechos-musica-024",
@@ -5354,7 +5550,8 @@
    "titular": "Robbie Williams se va de Take That",
    "dato": "Después tuvo una carrera solista enorme.",
    "fuera": false,
-   "voz": "voz/hechos-musica-024.mp3?h=5cc06999"
+   "voz": "voz/hechos-musica-024.mp3?h=26ae5a4c",
+   "decir": "Róbi Uílians se va de Téik Dat"
   },
   {
    "id": "hechos-musica-025",
@@ -5364,7 +5561,8 @@
    "titular": "Ricky Martin se va de Menudo",
    "dato": "En Menudo los cambiaban cuando crecían.",
    "fuera": false,
-   "voz": "voz/hechos-musica-025.mp3?h=1131cf45"
+   "voz": "voz/hechos-musica-025.mp3?h=d5cd30af",
+   "decir": "Ríqui Martin se va de Menudo"
   },
   {
    "id": "hechos-musica-026",
@@ -5374,7 +5572,8 @@
    "titular": "Destiny's Child anuncia que se separa",
    "dato": "Beyoncé siguió como solista.",
    "fuera": false,
-   "voz": "voz/hechos-musica-026.mp3?h=324b202a"
+   "voz": "voz/hechos-musica-026.mp3?h=92bd9ba5",
+   "decir": "Déstinis Cháild anuncia que se separa"
   },
   {
    "id": "hechos-musica-027",
@@ -5384,7 +5583,8 @@
    "titular": "Zayn Malik se va de One Direction",
    "dato": "Al año siguiente la banda se tomó una pausa.",
    "fuera": false,
-   "voz": "voz/hechos-musica-027.mp3?h=db5754cf"
+   "voz": "voz/hechos-musica-027.mp3?h=357ad805",
+   "decir": "Séin Málik se va de Uán Dairécshon"
   },
   {
    "id": "hechos-musica-028",
@@ -5404,7 +5604,8 @@
    "titular": "Daft Punk anuncia que se separa con un video",
    "dato": "En el video uno de los robots explotaba.",
    "fuera": false,
-   "voz": "voz/hechos-musica-029.mp3?h=94a59bb4"
+   "voz": "voz/hechos-musica-029.mp3?h=6a795835",
+   "decir": "Daft Pank anuncia que se separa con un video"
   },
   {
    "id": "hechos-musica-030",
@@ -5414,7 +5615,8 @@
    "titular": "Se hace el primer Rock in Rio, en Brasil",
    "dato": "Tocaron Queen, AC/DC y Ozzy Osbourne.",
    "fuera": false,
-   "voz": "voz/hechos-musica-030.mp3?h=c42bb9d6"
+   "voz": "voz/hechos-musica-030.mp3?h=60d389b5",
+   "decir": "Se hace el primer Rok in Río, en Brasil"
   },
   {
    "id": "hechos-musica-031",
@@ -5434,7 +5636,8 @@
    "titular": "Se hace el primer Lollapalooza en Argentina",
    "dato": "Fue en el Hipódromo de San Isidro.",
    "fuera": false,
-   "voz": "voz/hechos-musica-032.mp3?h=21a3499d"
+   "voz": "voz/hechos-musica-032.mp3?h=7d4d30ac",
+   "decir": "Se hace el primer Lolapalúsa en Argentina"
   },
   {
    "id": "hechos-musica-033",
@@ -5464,7 +5667,8 @@
    "titular": "Guns N' Roses toca en River",
    "dato": "Hubo disturbios afuera del estadio.",
    "fuera": false,
-   "voz": "voz/hechos-musica-035.mp3?h=0acab3e9"
+   "voz": "voz/hechos-musica-035.mp3?h=5e7d0e5d",
+   "decir": "Gans en Róuses toca en River"
   },
   {
    "id": "hechos-musica-036",
@@ -5474,7 +5678,8 @@
    "titular": "Madonna toca en River con la gira «The Girlie Show»",
    "dato": "Fue su primer recital en Argentina.",
    "fuera": false,
-   "voz": "voz/hechos-musica-036.mp3?h=9cd5bcdb"
+   "voz": "voz/hechos-musica-036.mp3?h=693b2fa4",
+   "decir": "Madonna toca en River con la gira «De Guérli Chóu»"
   },
   {
    "id": "hechos-musica-037",
@@ -5484,7 +5689,8 @@
    "titular": "Paul McCartney toca por primera vez en Argentina",
    "dato": "En River.",
    "fuera": false,
-   "voz": "voz/hechos-musica-037.mp3?h=fa4b5b2e"
+   "voz": "voz/hechos-musica-037.mp3?h=5ddc6c2d",
+   "decir": "Pol Macártni toca por primera vez en Argentina"
   },
   {
    "id": "hechos-musica-038",
@@ -5504,7 +5710,8 @@
    "titular": "AC/DC toca tres noches en River",
    "dato": "Se grabó el DVD «Live at River Plate».",
    "fuera": false,
-   "voz": "voz/hechos-musica-039.mp3?h=c252edbd"
+   "voz": "voz/hechos-musica-039.mp3?h=8b3e921b",
+   "decir": "Éi Si Di Si toca tres noches en River"
   },
   {
    "id": "hechos-musica-040",
@@ -5514,7 +5721,8 @@
    "titular": "Se hace Live 8, recitales en varias ciudades del mundo a la vez",
    "dato": "Pink Floyd volvió a tocar junto después de 24 años.",
    "fuera": false,
-   "voz": "voz/hechos-musica-040.mp3?h=9f40c12f"
+   "voz": "voz/hechos-musica-040.mp3?h=2bb368cc",
+   "decir": "Se hace Láiv Éit, recitales en varias ciudades del mundo a la vez"
   },
   {
    "id": "hechos-musica-041",
@@ -5524,7 +5732,8 @@
    "titular": "Los Rolling Stones dan un recital gratis en La Habana",
    "dato": "Fue el primer show de una gran banda de rock en Cuba.",
    "fuera": false,
-   "voz": "voz/hechos-musica-041.mp3?h=6e233980"
+   "voz": "voz/hechos-musica-041.mp3?h=ae343bde",
+   "decir": "Los Rólin Estóuns dan un recital gratis en La Habana"
   },
   {
    "id": "hechos-tecnologia-001",
@@ -5534,7 +5743,8 @@
    "titular": "Steve Jobs presenta el primer iPhone",
    "dato": "«Un iPod, un teléfono y un comunicador de internet».",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-001.mp3?h=951bf165"
+   "voz": "voz/hechos-tecnologia-001.mp3?h=674c55f3",
+   "decir": "Estív Yobs presenta el primer Áifon"
   },
   {
    "id": "hechos-tecnologia-002",
@@ -5544,7 +5754,8 @@
    "titular": "Se lanza WhatsApp",
    "dato": "Al principio solo servía para poner tu estado.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-002.mp3?h=d3389210"
+   "voz": "voz/hechos-tecnologia-002.mp3?h=4c3ea0fb",
+   "decir": "Se lanza Uasáp"
   },
   {
    "id": "hechos-tecnologia-003",
@@ -5554,7 +5765,8 @@
    "titular": "Mark Zuckerberg crea Facebook en su cuarto de la universidad",
    "dato": "Al principio era solo para estudiantes de Harvard.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-003.mp3?h=5b778729"
+   "voz": "voz/hechos-tecnologia-003.mp3?h=6100af75",
+   "decir": "Mark Súkerberg crea Féisbuk en su cuarto de la universidad"
   },
   {
    "id": "hechos-tecnologia-004",
@@ -5564,7 +5776,8 @@
    "titular": "Se sube el primer video a YouTube: un chico en el zoológico",
    "dato": "El video se llama «Me at the zoo».",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-004.mp3?h=57d590b0"
+   "voz": "voz/hechos-tecnologia-004.mp3?h=c0feec18",
+   "decir": "Se sube el primer video a Iutiúb: un chico en el zoológico"
   },
   {
    "id": "hechos-tecnologia-005",
@@ -5574,7 +5787,8 @@
    "titular": "Dos estudiantes fundan Google en un garaje",
    "dato": "Larry Page y Sergey Brin.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-005.mp3?h=2102dcd5"
+   "voz": "voz/hechos-tecnologia-005.mp3?h=c51597ee",
+   "decir": "Dos estudiantes fundan Gúgol en un garaje"
   },
   {
    "id": "hechos-tecnologia-006",
@@ -5594,7 +5808,8 @@
    "titular": "Se lanza Instagram, solo para iPhone",
    "dato": "Dos años después lo compró Facebook.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-007.mp3?h=1a05aa88"
+   "voz": "voz/hechos-tecnologia-007.mp3?h=581d067d",
+   "decir": "Se lanza Ínstagram, solo para Áifon"
   },
   {
    "id": "hechos-tecnologia-008",
@@ -5604,7 +5819,8 @@
    "titular": "Sale ChatGPT y en cinco días lo usa un millón de personas",
    "dato": "Lo hizo la empresa OpenAI.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-008.mp3?h=ac012042"
+   "voz": "voz/hechos-tecnologia-008.mp3?h=2c6efc82",
+   "decir": "Sale Chat Yi Pi Tí y en cinco días lo usa un millón de personas"
   },
   {
    "id": "hechos-tecnologia-009",
@@ -5614,7 +5830,8 @@
    "titular": "Sale Windows 95, con el botón de Inicio",
    "dato": "Usaron «Start Me Up» de los Rolling Stones en la publicidad.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-009.mp3?h=02091baf"
+   "voz": "voz/hechos-tecnologia-009.mp3?h=e6573d12",
+   "decir": "Sale Uíndous 95, con el botón de Inicio"
   },
   {
    "id": "hechos-tecnologia-010",
@@ -5624,7 +5841,8 @@
    "titular": "Se manda el primer SMS de la historia: «Merry Christmas»",
    "dato": "Se mandó desde una computadora a un celular.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-010.mp3?h=d572a427"
+   "voz": "voz/hechos-tecnologia-010.mp3?h=8ce27ea8",
+   "decir": "Se manda el primer SMS de la historia: «Mérri Crísmas»"
   },
   {
    "id": "hechos-tecnologia-011",
@@ -5634,7 +5852,8 @@
    "titular": "Netflix empieza a ofrecer películas por internet",
    "dato": "Hasta ahí alquilaba DVDs por correo.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-011.mp3?h=7091956a"
+   "voz": "voz/hechos-tecnologia-011.mp3?h=9401272f",
+   "decir": "Nétflix empieza a ofrecer películas por internet"
   },
   {
    "id": "hechos-tecnologia-012",
@@ -5644,7 +5863,8 @@
    "titular": "Se lanza Spotify en algunos países de Europa",
    "dato": "Es una empresa sueca.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-012.mp3?h=d8fb9ed7"
+   "voz": "voz/hechos-tecnologia-012.mp3?h=571b465c",
+   "decir": "Se lanza Spótifai en algunos países de Europa"
   },
   {
    "id": "hechos-tecnologia-013",
@@ -5664,7 +5884,8 @@
    "titular": "Se crea el primer bloque de Bitcoin",
    "dato": "Su creador firma como Satoshi Nakamoto y nadie sabe quién es.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-014.mp3?h=d9846dec"
+   "voz": "voz/hechos-tecnologia-014.mp3?h=ddf8d71a",
+   "decir": "Se crea el primer bloque de Bítcoin"
   },
   {
    "id": "hechos-tecnologia-015",
@@ -5674,7 +5895,8 @@
    "titular": "Sony lanza la primera PlayStation en Japón",
    "dato": "Fue la primera consola en vender 100 millones.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-015.mp3?h=f34479f7"
+   "voz": "voz/hechos-tecnologia-015.mp3?h=9fefbbd7",
+   "decir": "Sóni lanza la primera Pléisteishon en Japón"
   },
   {
    "id": "hechos-tecnologia-016",
@@ -5684,7 +5906,8 @@
    "titular": "Nintendo lanza el Game Boy",
    "dato": "Venía con el Tetris.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-016.mp3?h=a9f8b4f1"
+   "voz": "voz/hechos-tecnologia-016.mp3?h=7960f492",
+   "decir": "Nintendo lanza el Guéim Boi"
   },
   {
    "id": "hechos-tecnologia-017",
@@ -5694,7 +5917,8 @@
    "titular": "Nintendo lanza la Wii, que se juega moviendo el control",
    "dato": "El Wii Sports venía de regalo.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-017.mp3?h=03fd038f"
+   "voz": "voz/hechos-tecnologia-017.mp3?h=be9881cf",
+   "decir": "Nintendo lanza la Uí, que se juega moviendo el control"
   },
   {
    "id": "hechos-tecnologia-018",
@@ -5714,7 +5938,8 @@
    "titular": "Apple lanza la primera Macintosh",
    "dato": "Su publicidad se pasó en el Super Bowl.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-019.mp3?h=5fc2daa1"
+   "voz": "voz/hechos-tecnologia-019.mp3?h=a25933f9",
+   "decir": "Ápol lanza la primera Mácintosh"
   },
   {
    "id": "hechos-tecnologia-020",
@@ -5724,7 +5949,8 @@
    "titular": "La World Wide Web se abre al público",
    "dato": "La inventó Tim Berners-Lee en el CERN, en Suiza.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-020.mp3?h=515399a0"
+   "voz": "voz/hechos-tecnologia-020.mp3?h=cd6a0def",
+   "decir": "La Uórld Uáid Ueb se abre al público"
   },
   {
    "id": "hechos-tecnologia-021",
@@ -5734,7 +5960,8 @@
    "titular": "Jeff Bezos funda Amazon, que vende libros por internet",
    "dato": "Arrancó en su garaje.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-021.mp3?h=8df86ec8"
+   "voz": "voz/hechos-tecnologia-021.mp3?h=3a1248e0",
+   "decir": "Yef Bésos funda Ámazon, que vende libros por internet"
   },
   {
    "id": "hechos-tecnologia-022",
@@ -5764,7 +5991,8 @@
    "titular": "Apple presenta el iPod: «mil canciones en tu bolsillo»",
    "dato": "Tenía una ruedita para pasar los temas.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-024.mp3?h=31f333c4"
+   "voz": "voz/hechos-tecnologia-024.mp3?h=109690b6",
+   "decir": "Ápol presenta el Áipod: «mil canciones en tu bolsillo»"
   },
   {
    "id": "hechos-tecnologia-025",
@@ -5774,7 +6002,8 @@
    "titular": "Apple presenta el iPad",
    "dato": "Lo presentó Steve Jobs sentado en un sillón.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-025.mp3?h=ec7d422b"
+   "voz": "voz/hechos-tecnologia-025.mp3?h=3c2e0eb7",
+   "decir": "Ápol presenta el Áipad"
   },
   {
    "id": "hechos-tecnologia-026",
@@ -5794,7 +6023,8 @@
    "titular": "Sony lanza el walkman",
    "dato": "Fue el primer reproductor de casetes de bolsillo.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-027.mp3?h=e37d358b"
+   "voz": "voz/hechos-tecnologia-027.mp3?h=e37d358b",
+   "decir": "Sóni lanza el uókman"
   },
   {
    "id": "hechos-tecnologia-028",
@@ -5804,7 +6034,8 @@
    "titular": "Sale el primer celular con Android",
    "dato": "Tenía teclado deslizable.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-028.mp3?h=80f259e9"
+   "voz": "voz/hechos-tecnologia-028.mp3?h=7613cd27",
+   "decir": "Sale el primer celular con Ándroid"
   },
   {
    "id": "hechos-tecnologia-029",
@@ -5814,7 +6045,8 @@
    "titular": "Se lanza Google Maps",
    "dato": "Ese mismo año salió Google Earth.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-029.mp3?h=f33cb2d7"
+   "voz": "voz/hechos-tecnologia-029.mp3?h=862b2fb7",
+   "decir": "Se lanza Gúgol Maps"
   },
   {
    "id": "hechos-tecnologia-030",
@@ -5834,7 +6066,8 @@
    "titular": "Nace la oveja Dolly, el primer mamífero clonado",
    "dato": "Se llamó así por la cantante Dolly Parton.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-031.mp3?h=26026267"
+   "voz": "voz/hechos-tecnologia-031.mp3?h=26026267",
+   "decir": "Nace la oveja Dóli, el primer mamífero clonado"
   },
   {
    "id": "hechos-tecnologia-032",
@@ -5844,7 +6077,8 @@
    "titular": "Lanzan el telescopio espacial James Webb",
    "dato": "Despegó el 25 de diciembre.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-032.mp3?h=ef2fb21c"
+   "voz": "voz/hechos-tecnologia-032.mp3?h=ef2fb21c",
+   "decir": "Lanzan el telescopio espacial Yéims Ueb"
   },
   {
    "id": "hechos-tecnologia-033",
@@ -5854,7 +6088,8 @@
    "titular": "Nace Louise Brown, la primera bebé de probeta",
    "dato": "En Inglaterra.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-033.mp3?h=d83220fd"
+   "voz": "voz/hechos-tecnologia-033.mp3?h=d83220fd",
+   "decir": "Nace Luís Bráun, la primera bebé de probeta"
   },
   {
    "id": "hechos-tecnologia-034",
@@ -5864,7 +6099,8 @@
    "titular": "Sale Fortnite",
    "dato": "Su modo «battle royale» explotó en pocos meses.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-034.mp3?h=d7bc86bd"
+   "voz": "voz/hechos-tecnologia-034.mp3?h=20531d17",
+   "decir": "Sale Fórtnait"
   },
   {
    "id": "hechos-tecnologia-035",
@@ -5894,7 +6130,8 @@
    "titular": "Microsoft lanza el MSN Messenger",
    "dato": "Tenía zumbidos y emoticones.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-037.mp3?h=148f1919"
+   "voz": "voz/hechos-tecnologia-037.mp3?h=c787f5ae",
+   "decir": "Máicrosoft lanza el MSN Mésenyer"
   },
   {
    "id": "hechos-tecnologia-038",
@@ -5914,7 +6151,8 @@
    "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
    "dato": "Fue la primera vez que un cohete así volvía entero.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-039.mp3?h=47901eb1"
+   "voz": "voz/hechos-tecnologia-039.mp3?h=47901eb1",
+   "decir": "Un cohete de Spéis Ex despega y vuelve a aterrizar parado"
   },
   {
    "id": "hechos-tecnologia-040",
@@ -5924,7 +6162,8 @@
    "titular": "Elon Musk le cambia el nombre a Twitter: ahora se llama X",
    "dato": "El pajarito se reemplazó por una X.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-040.mp3?h=f325d90f"
+   "voz": "voz/hechos-tecnologia-040.mp3?h=77ffdb87",
+   "decir": "Ílon Mask le cambia el nombre a Tuíter: ahora se llama X"
   },
   {
    "id": "hechos-tecnologia-041",
@@ -5954,7 +6193,8 @@
    "titular": "Google lanza Gmail con un giga de espacio",
    "dato": "Lo anunció el 1.º de abril y muchos creyeron que era una broma.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-043.mp3?h=85b71fef"
+   "voz": "voz/hechos-tecnologia-043.mp3?h=8275c697",
+   "decir": "Gúgol lanza Yiméil con un giga de espacio"
   },
   {
    "id": "hechos-tecnologia-044",
@@ -5964,7 +6204,8 @@
    "titular": "Sale el Super Mario Bros. para la Nintendo",
    "dato": "Es uno de los juegos más vendidos de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-044.mp3?h=35586165"
+   "voz": "voz/hechos-tecnologia-044.mp3?h=f9a124c7",
+   "decir": "Sale el Súper Mário Bros para la Nintendo"
   },
   {
    "id": "hechos-tecnologia-045",
@@ -5974,7 +6215,8 @@
    "titular": "Graham Bell patenta el teléfono",
    "dato": "La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-045.mp3?h=5189fdc4"
+   "voz": "voz/hechos-tecnologia-045.mp3?h=5189fdc4",
+   "decir": "Gréjam Bel patenta el teléfono"
   },
   {
    "id": "hechos-tecnologia-046",
@@ -5984,7 +6226,8 @@
    "titular": "Edison presenta una lamparita eléctrica que dura muchas horas",
    "dato": "Su filamento era de carbón.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-046.mp3?h=9e4397b6"
+   "voz": "voz/hechos-tecnologia-046.mp3?h=9e4397b6",
+   "decir": "Édison presenta una lamparita eléctrica que dura muchas horas"
   },
   {
    "id": "hechos-tecnologia-047",
@@ -6014,7 +6257,8 @@
    "titular": "René Favaloro hace el primer bypass coronario",
    "dato": "Fue en Cleveland, Estados Unidos.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-049.mp3?h=13dc847e"
+   "voz": "voz/hechos-tecnologia-049.mp3?h=13dc847e",
+   "decir": "René Favaloro hace el primer báipas coronario"
   },
   {
    "id": "hechos-tecnologia-050",
@@ -6044,7 +6288,8 @@
    "titular": "Sony lanza la PlayStation 2",
    "dato": "Es la consola más vendida de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-052.mp3?h=6d7e119e"
+   "voz": "voz/hechos-tecnologia-052.mp3?h=96aa3316",
+   "decir": "Sóni lanza la Pléisteishon 2"
   },
   {
    "id": "hechos-tecnologia-053",
@@ -6054,7 +6299,8 @@
    "titular": "Microsoft lanza su primera consola, la Xbox",
    "dato": "Su juego estrella fue el «Halo».",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-053.mp3?h=cde58b8f"
+   "voz": "voz/hechos-tecnologia-053.mp3?h=d9d9b3ca",
+   "decir": "Máicrosoft lanza su primera consola, la Éxbox"
   },
   {
    "id": "hechos-tecnologia-054",
@@ -6064,7 +6310,8 @@
    "titular": "Nintendo lanza la Switch, que se usa en la tele o en la mano",
    "dato": "Se separan los controles a los costados.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-054.mp3?h=20a7ba3f"
+   "voz": "voz/hechos-tecnologia-054.mp3?h=bd3b2343",
+   "decir": "Nintendo lanza la Suích, que se usa en la tele o en la mano"
   },
   {
    "id": "hechos-tecnologia-055",
@@ -6074,7 +6321,8 @@
    "titular": "Amazon lanza el Kindle, el lector de libros electrónicos",
    "dato": "Se agotó en cinco horas y media.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-055.mp3?h=30d19b6a"
+   "voz": "voz/hechos-tecnologia-055.mp3?h=e68a67b1",
+   "decir": "Ámazon lanza el Kíndel, el lector de libros electrónicos"
   },
   {
    "id": "hechos-tecnologia-056",
@@ -6084,7 +6332,8 @@
    "titular": "Sale a la venta el Apple Watch",
    "dato": "El primer reloj de Apple.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-056.mp3?h=761d2b8e"
+   "voz": "voz/hechos-tecnologia-056.mp3?h=1b38ec71",
+   "decir": "Sale a la venta el Ápol Uóch"
   },
   {
    "id": "hechos-tecnologia-057",
@@ -6094,7 +6343,8 @@
    "titular": "Se lanza Tinder: deslizar a la derecha o a la izquierda",
    "dato": "Al principio funcionaba solo en universidades.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-057.mp3?h=a1486593"
+   "voz": "voz/hechos-tecnologia-057.mp3?h=2f907651",
+   "decir": "Se lanza Tínder: deslizar a la derecha o a la izquierda"
   },
   {
    "id": "hechos-tecnologia-058",
@@ -6104,7 +6354,8 @@
    "titular": "Se lanza Snapchat, con fotos que se borran solas",
    "dato": "Su logo es un fantasmita.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-058.mp3?h=df3f4c45"
+   "voz": "voz/hechos-tecnologia-058.mp3?h=12875af0",
+   "decir": "Se lanza Snápchat, con fotos que se borran solas"
   },
   {
    "id": "hechos-tecnologia-059",
@@ -6114,7 +6365,8 @@
    "titular": "Napster permite bajar música gratis de otras computadoras",
    "dato": "Lo cerraron por juicios de las discográficas y de Metallica.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-059.mp3?h=7511a565"
+   "voz": "voz/hechos-tecnologia-059.mp3?h=8e422cd7",
+   "decir": "Nápster permite bajar música gratis de otras computadoras"
   },
   {
    "id": "hechos-tecnologia-060",
@@ -6154,7 +6406,8 @@
    "titular": "El robot Curiosity aterriza en Marte",
    "dato": "Lo bajaron colgando de una «grúa» con cohetes.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-063.mp3?h=06924733"
+   "voz": "voz/hechos-tecnologia-063.mp3?h=06924733",
+   "decir": "El robot Quiuriósiti aterriza en Marte"
   }
  ],
  "vozPrueba": "voz/prueba.mp3?h=42645014"
