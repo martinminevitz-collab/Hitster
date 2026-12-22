@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261222e">
+<link rel="stylesheet" href="menu.css?v=20261222f">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -998,8 +998,18 @@ function fitLine(n,on,seat){
 /* carita del jugador: su foto si tiene (guardada en este dispositivo), si no la inicial sobre su color */
 const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f}),var(--esc,none)`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
 /* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
+/* Modo Navidad: nieve cayendo y lucecitas alrededor de los videos (van por encima; el video no se toca) */
+function navVideo(){
+  if((state?state.fondo:fondoGuardado())!=="navidad")return "";
+  const C=["#FFD84D","#FF4D4D","#4DC3FF","#5FE07A","#FF7AC8"],R=Math.random;let l="",n="",k=0;
+  const foco=(x,y)=>{l+=`<i class="lz" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;--c:${C[k%5]};--d:-${(k%3*.5).toFixed(1)}s"></i>`;k++};
+  // recorre el borde en orden para que los colores no se repitan pegados; las esquinas son redondeadas
+  for(let i=0;i<7;i++)foco(11+i*13,0);for(let i=0;i<8;i++)foco(100,9+i*11.7);for(let i=6;i>=0;i--)foco(11+i*13,100);for(let i=7;i>=0;i--)foco(0,9+i*11.7);
+  if(!reduce)for(let i=0;i<24;i++){const g=R(),t=3.5+(1-g)*4;n+=`<i class="nv" style="left:${(R()*98).toFixed(1)}%;width:${(2+g*4).toFixed(1)}px;height:${(2+g*4).toFixed(1)}px;opacity:${(.45+g*.5).toFixed(2)};--x:${(R()*24-12).toFixed(0)}px;--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
+  return `<span class="navv" aria-hidden="true"><span class="nvs">${n}</span>${l}</span>`;
+}
 const fotoXL=(p,cls="",tipo,quien)=>{quien=quien||(!state||!state.equipos?p.name:null);const f=quien?Ranking.foto(quien):null,st=f&&Ranking.sticker(quien),v=quien&&tipo?Ranking.video(quien,tipo):null,vt=v&&Ranking.videoTam(quien,tipo);
-  return `<span class="xl ${st&&!v?"st":""} ${v?"xlv":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc(((quien||p.name).trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}"${vt?` style="aspect-ratio:${vt[0]}/${vt[1]}"`:""} autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
+  return `<span class="xl ${st&&!v?"st":""} ${v?"xlv":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc(((quien||p.name).trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}"${vt?` style="aspect-ratio:${vt[0]}/${vt[1]}"`:""} autoplay muted loop playsinline preload="auto"></video>${navVideo()}`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
 /* en equipos, quién del equipo hace la animación: va rotando entre los integrantes (primero los que tienen esa animación) */
 function deEquipo(p,tipo){
   const m=p.miembros||[];if(!m.length)return null;

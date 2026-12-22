@@ -476,3 +476,12 @@ body .card.oro{box-shadow:0 0 26px 6px rgba(245,197,66,.6);border-radius:calc(va
 .esplista svg{width:34px;height:34px;padding:6px;border-radius:9px;background:var(--e)}.esplista span{font-size:12.5px;line-height:1.3;color:#bbb}.esplista b{display:block;color:#fff;font-size:14px}
 .note .hecho{justify-self:center;margin-inline:auto}
 body .card.oro.flipwrap{box-shadow:none}
+
+/* Modo Navidad: nieve y lucecitas sobre los videos */
+.navv{position:absolute;inset:0;transform:rotate(-2deg);pointer-events:none}
+.navv .nvs{position:absolute;inset:0;overflow:hidden;border-radius:calc(var(--s)*.1)}
+.navv .nv{position:absolute;top:-4%;border-radius:50%;background:#fff;animation:nv-cae var(--t) linear var(--d) infinite}
+.navv .lz{position:absolute;width:calc(var(--s)*.05);height:calc(var(--s)*.05);margin:calc(var(--s)*-.025);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--c) 55%);box-shadow:0 0 calc(var(--s)*.05) calc(var(--s)*.012) var(--c);animation:nv-luz 1.5s ease-in-out var(--d) infinite}
+@keyframes nv-cae{to{top:104%;transform:translateX(var(--x))}}
+@keyframes nv-luz{0%,100%{opacity:1}50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.navv .lz{animation:none}}
