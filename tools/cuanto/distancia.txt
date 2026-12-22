@@ -1,0 +1,68 @@
+# nombre: ¿A qué distancia?
+# unidad: km
+# en línea recta desde el Obelisco (calculado con las coordenadas), redondeado
+# formato: título corto | número (sin puntos de miles, coma para decimales) | pregunta (lo que se lee en el turno) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Colonia | 50 | ¿A cuántos kilómetros de Buenos Aires está Colonia, en Uruguay, en línea recta? | En barco se tarda poco más de una hora.
+La Plata | 55 | ¿A cuántos kilómetros de Buenos Aires está La Plata, en línea recta? | Es la capital de la provincia de Buenos Aires.
+Montevideo | 205 | ¿A cuántos kilómetros de Buenos Aires está Montevideo, en línea recta? | Por tierra hay que dar toda la vuelta al río.
+Rosario | 280 | ¿A cuántos kilómetros de Buenos Aires está Rosario, en línea recta? | Ahí nacieron Messi, Di María y el Che.
+Mar del Plata | 385 | ¿A cuántos kilómetros de Buenos Aires está Mar del Plata, en línea recta? | Por la ruta 2 son unos 400.
+Punta del Este | 315 | ¿A cuántos kilómetros de Buenos Aires está Punta del Este, en línea recta? | Está casi derecho hacia el este.
+Santa Fe | 395 | ¿A cuántos kilómetros de Buenos Aires está la ciudad de Santa Fe, en línea recta? | Un túnel por abajo del río la une con Paraná.
+Bahía Blanca | 575 | ¿A cuántos kilómetros de Buenos Aires está Bahía Blanca, en línea recta? | Es la ciudad de Manu Ginóbili.
+Córdoba | 645 | ¿A cuántos kilómetros de Buenos Aires está la ciudad de Córdoba, en línea recta? | Por ruta son unos 700.
+Mendoza | 985 | ¿A cuántos kilómetros de Buenos Aires está la ciudad de Mendoza, en línea recta? | Por ruta son más de 1000.
+Asunción | 1040 | ¿A cuántos kilómetros de Buenos Aires está Asunción, en Paraguay, en línea recta? | Está casi derecho hacia el norte.
+Puerto Iguazú | 1070 | ¿A cuántos kilómetros de Buenos Aires está Puerto Iguazú, en línea recta? | Ahí se juntan tres países.
+Santiago de Chile | 1140 | ¿A cuántos kilómetros de Buenos Aires está Santiago de Chile, en línea recta? | En avión son unas dos horas.
+Tucumán | 1080 | ¿A cuántos kilómetros de Buenos Aires está San Miguel de Tucumán, en línea recta? | Ahí se declaró la independencia, en 1816.
+Salta | 1280 | ¿A cuántos kilómetros de Buenos Aires está la ciudad de Salta, en línea recta? | Le dicen «la linda».
+Bariloche | 1340 | ¿A cuántos kilómetros de Buenos Aires está Bariloche, en línea recta? | Es el clásico viaje de egresados.
+Florianópolis | 1220 | ¿A cuántos kilómetros de Buenos Aires está Florianópolis, en línea recta? | Por ruta son unos 1700.
+Porto Alegre | 840 | ¿A cuántos kilómetros de Buenos Aires está Porto Alegre, en línea recta? | Es la gran ciudad brasileña más cercana.
+San Pablo | 1680 | ¿A cuántos kilómetros de Buenos Aires está San Pablo, en Brasil, en línea recta? | Es la ciudad más grande de Sudamérica.
+Río de Janeiro | 1970 | ¿A cuántos kilómetros de Buenos Aires está Río de Janeiro, en línea recta? | En avión son unas tres horas.
+Las Malvinas | 1900 | ¿A cuántos kilómetros de Buenos Aires está Puerto Argentino, en las Malvinas, en línea recta? | Están a unos 500 de la costa patagónica.
+El Calafate | 2080 | ¿A cuántos kilómetros de Buenos Aires está El Calafate, en línea recta? | Es la puerta al glaciar Perito Moreno.
+Ushuaia | 2370 | ¿A cuántos kilómetros de Buenos Aires está Ushuaia, en línea recta? | Por ruta son más de 3000.
+La Paz | 2240 | ¿A cuántos kilómetros de Buenos Aires está La Paz, en Bolivia, en línea recta? | Tiene teleféricos como transporte público.
+Brasilia | 2340 | ¿A cuántos kilómetros de Buenos Aires está Brasilia, en línea recta? | Vista desde arriba, parece un avión.
+Lima | 3150 | ¿A cuántos kilómetros de Buenos Aires está Lima, en línea recta? | Casi nunca llueve.
+Quito | 4350 | ¿A cuántos kilómetros de Buenos Aires está Quito, en línea recta? | Está casi sobre la línea del ecuador.
+Bogotá | 4650 | ¿A cuántos kilómetros de Buenos Aires está Bogotá, en línea recta? | En avión son más de seis horas.
+Caracas | 5100 | ¿A cuántos kilómetros de Buenos Aires está Caracas, en línea recta? | Es la ciudad donde nació Bolívar.
+El Polo Sur | 6150 | ¿A cuántos kilómetros de Buenos Aires está el Polo Sur, en línea recta? | La Argentina llegó por tierra en 1965.
+La Antártida | 3300 | ¿A cuántos kilómetros de Buenos Aires está la Base Marambio, en la Antártida, en línea recta? | Tiene la pista donde aterrizan los Hércules.
+Miami | 7100 | ¿A cuántos kilómetros de Buenos Aires está Miami, en línea recta? | En avión son unas nueve horas.
+La Habana | 6900 | ¿A cuántos kilómetros de Buenos Aires está La Habana, en línea recta? | Es la capital de Cuba.
+Ciudad de México | 7400 | ¿A cuántos kilómetros de Buenos Aires está la Ciudad de México, en línea recta? | Está más lejos que Miami.
+Punta Cana | 6000 | ¿A cuántos kilómetros de Buenos Aires está Punta Cana, en línea recta? | Está en República Dominicana.
+Nueva York | 8550 | ¿A cuántos kilómetros de Buenos Aires está Nueva York, en línea recta? | Hay una o dos horas de diferencia, según la época.
+Los Ángeles | 9850 | ¿A cuántos kilómetros de Buenos Aires está Los Ángeles, en línea recta? | No hay vuelos directos: se hace al menos una escala.
+Toronto | 8950 | ¿A cuántos kilómetros de Buenos Aires está Toronto, en línea recta? | Es la ciudad más grande de Canadá.
+Ciudad del Cabo | 6850 | ¿A cuántos kilómetros de Buenos Aires está Ciudad del Cabo, en Sudáfrica, en línea recta? | Está casi a la misma altura del mapa, del otro lado del mar.
+Dakar | 7000 | ¿A cuántos kilómetros de Buenos Aires está Dakar, en Senegal, en línea recta? | Es la punta de África más cercana a América.
+Lisboa | 9600 | ¿A cuántos kilómetros de Buenos Aires está Lisboa, en línea recta? | Es la capital europea más cercana.
+Madrid | 10050 | ¿A cuántos kilómetros de Buenos Aires está Madrid, en línea recta? | En avión son unas 12 horas.
+Barcelona | 10450 | ¿A cuántos kilómetros de Buenos Aires está Barcelona, en línea recta? | Messi hizo ese viaje a los 13 años.
+Roma | 11150 | ¿A cuántos kilómetros de Buenos Aires está Roma, en línea recta? | En avión son unas 13 horas.
+Londres | 11150 | ¿A cuántos kilómetros de Buenos Aires está Londres, en línea recta? | Hay tres o cuatro horas de diferencia, según la época.
+París | 11050 | ¿A cuántos kilómetros de Buenos Aires está París, en línea recta? | En avión son unas 13 horas.
+Berlín | 11900 | ¿A cuántos kilómetros de Buenos Aires está Berlín, en línea recta? | Es la capital de Alemania.
+Moscú | 13500 | ¿A cuántos kilómetros de Buenos Aires está Moscú, en línea recta? | Es la ciudad con más gente de Europa, después de Estambul.
+El Cairo | 11800 | ¿A cuántos kilómetros de Buenos Aires está El Cairo, en línea recta? | Las pirámides están al borde de la ciudad.
+Estambul | 12250 | ¿A cuántos kilómetros de Buenos Aires está Estambul, en línea recta? | Está mitad en Europa y mitad en Asia.
+Jerusalén | 12250 | ¿A cuántos kilómetros de Buenos Aires está Jerusalén, en línea recta? | Es sagrada para tres religiones.
+Dubái | 13650 | ¿A cuántos kilómetros de Buenos Aires está Dubái, en línea recta? | Ahí está el edificio más alto del mundo.
+Qatar | 13300 | ¿A cuántos kilómetros de Buenos Aires está Doha, en Qatar, en línea recta? | Ahí fuimos campeones en 2022.
+Nueva Delhi | 15800 | ¿A cuántos kilómetros de Buenos Aires está Nueva Delhi, en la India, en línea recta? | Es la capital de la India.
+Sídney | 11800 | ¿A cuántos kilómetros de Buenos Aires está Sídney, en Australia, en línea recta? | El camino más corto pasa cerca de la Antártida.
+Auckland | 10350 | ¿A cuántos kilómetros de Buenos Aires está Auckland, en Nueva Zelanda, en línea recta? | Está más cerca que Moscú.
+Tokio | 18350 | ¿A cuántos kilómetros de Buenos Aires está Tokio, en línea recta? | Ahí Boca le ganó al Real Madrid en el 2000.
+Pekín | 19250 | ¿A cuántos kilómetros de Buenos Aires está Pekín, en línea recta? | Son 11 horas de diferencia.
+Shanghái | 19650 | ¿A cuántos kilómetros de Buenos Aires está Shanghái, en línea recta? | Está casi justo del otro lado del planeta.
+Seúl | 19450 | ¿A cuántos kilómetros de Buenos Aires está Seúl, en línea recta? | En los Juegos de 1988 ahí ganó plata Gabriela Sabatini.
+Bangkok | 16850 | ¿A cuántos kilómetros de Buenos Aires está Bangkok, en línea recta? | Es la capital de Tailandia.
+Honolulu | 12150 | ¿A cuántos kilómetros de Buenos Aires está Honolulu, en Hawái, en línea recta? | Hay siete horas de diferencia.
+Isla de Pascua | 4900 | ¿A cuántos kilómetros de Buenos Aires está la Isla de Pascua, en línea recta? | Es de Chile, pero está a más de 3500 de la costa.

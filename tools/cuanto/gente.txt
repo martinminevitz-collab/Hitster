@@ -1,0 +1,70 @@
+# nombre: ¿Cuánta gente?
+# unidad: millones
+# población 2024, Banco Mundial (indicador SP.POP.TOTL)
+# formato: título corto | número (sin puntos de miles, coma para decimales) | pregunta (lo que se lee en el turno) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+India | 1451 | ¿Cuántos millones de personas viven en la India? | Es el país con más gente del mundo desde 2023.
+China | 1409 | ¿Cuántos millones de personas viven en China? | Fue el país con más gente del mundo hasta 2023.
+Estados Unidos | 340 | ¿Cuántos millones de personas viven en Estados Unidos? | Es el tercer país con más gente.
+Indonesia | 283 | ¿Cuántos millones de personas viven en Indonesia? | Está repartido en más de 17 mil islas.
+Pakistán | 251 | ¿Cuántos millones de personas viven en Pakistán? | Fue parte de la India británica hasta 1947.
+Nigeria | 233 | ¿Cuántos millones de personas viven en Nigeria? | Es el país con más gente de África.
+Brasil | 212 | ¿Cuántos millones de personas viven en Brasil? | Casi la mitad de los que viven en Sudamérica son brasileños.
+Bangladesh | 174 | ¿Cuántos millones de personas viven en Bangladesh? | Está lleno de hinchas de la Selección argentina.
+Rusia | 144 | ¿Cuántos millones de personas viven en Rusia? | Es el país más grande del mundo, pero la mayoría vive del lado europeo.
+Etiopía | 132 | ¿Cuántos millones de personas viven en Etiopía? | Tiene su propio calendario, de 13 meses.
+México | 131 | ¿Cuántos millones de personas viven en México? | Es el país con más hispanohablantes.
+Japón | 124 | ¿Cuántos millones de personas viven en Japón? | Cada año tiene menos habitantes.
+Egipto | 117 | ¿Cuántos millones de personas viven en Egipto? | Casi todos viven pegados al río Nilo.
+Filipinas | 116 | ¿Cuántos millones de personas viven en Filipinas? | Fue colonia española más de 300 años.
+Vietnam | 101 | ¿Cuántos millones de personas viven en Vietnam? | Hay decenas de millones de motos.
+Irán | 92 | ¿Cuántos millones de personas viven en Irán? | Antes se llamaba Persia.
+Turquía | 86 | ¿Cuántos millones de personas viven en Turquía? | Estambul está en dos continentes.
+Alemania | 84 | ¿Cuántos millones de personas viven en Alemania? | Es el país con más gente de la Unión Europea.
+Tailandia | 72 | ¿Cuántos millones de personas viven en Tailandia? | La capital, Bangkok, tiene uno de los nombres completos más largos del mundo.
+Reino Unido | 69 | ¿Cuántos millones de personas viven en el Reino Unido? | Son Inglaterra, Escocia, Gales e Irlanda del Norte.
+Francia | 69 | ¿Cuántos millones de personas viven en Francia? | Recibe más turistas por año que habitantes tiene.
+Sudáfrica | 64 | ¿Cuántos millones de personas viven en Sudáfrica? | Tiene tres capitales.
+Italia | 59 | ¿Cuántos millones de personas viven en Italia? | Millones de argentinos tienen antepasados italianos.
+Kenia | 56 | ¿Cuántos millones de personas viven en Kenia? | Es la tierra de los grandes maratonistas.
+Colombia | 53 | ¿Cuántos millones de personas viven en Colombia? | Es el segundo país con más gente de Sudamérica.
+Corea del Sur | 52 | ¿Cuántos millones de personas viven en Corea del Sur? | La mitad vive en Seúl y alrededores.
+España | 49 | ¿Cuántos millones de personas viven en España? | Recibe más de 80 millones de turistas por año.
+Argentina | 46 | ¿Cuántos millones de personas viven en la Argentina? | Uno de cada tres vive en el área de Buenos Aires.
+Canadá | 41 | ¿Cuántos millones de personas viven en Canadá? | Es el segundo país más grande del mundo.
+Marruecos | 38 | ¿Cuántos millones de personas viven en Marruecos? | Fue el primer país africano en una semifinal del Mundial.
+Ucrania | 38 | ¿Cuántos millones de personas viven en Ucrania? | Tenía más de 50 millones cuando se independizó, en 1991.
+Polonia | 37 | ¿Cuántos millones de personas viven en Polonia? | Es el país de Chopin y de Marie Curie.
+Arabia Saudita | 35 | ¿Cuántos millones de personas viven en Arabia Saudita? | No tiene ningún río permanente.
+Perú | 34 | ¿Cuántos millones de personas viven en Perú? | Casi un tercio vive en Lima.
+Venezuela | 28 | ¿Cuántos millones de personas viven en Venezuela? | En los últimos años emigraron más de 7 millones de personas.
+Australia | 27 | ¿Cuántos millones de personas viven en Australia? | Hay más canguros que personas.
+Corea del Norte | 26 | ¿Cuántos millones de personas viven en Corea del Norte? | Es uno de los países más cerrados del mundo.
+Chile | 20 | ¿Cuántos millones de personas viven en Chile? | Mide más de 4000 kilómetros de largo.
+Rumania | 19 | ¿Cuántos millones de personas viven en Rumania? | Ahí queda Transilvania, la tierra de Drácula.
+Ecuador | 18 | ¿Cuántos millones de personas viven en Ecuador? | Las islas Galápagos son parte del país.
+Países Bajos | 18 | ¿Cuántos millones de personas viven en los Países Bajos? | Hay más bicicletas que personas.
+Bolivia | 12 | ¿Cuántos millones de personas viven en Bolivia? | Es uno de los dos países de Sudamérica sin mar.
+Bélgica | 12 | ¿Cuántos millones de personas viven en Bélgica? | Tiene tres idiomas oficiales.
+Haití | 12 | ¿Cuántos millones de personas viven en Haití? | Comparte isla con República Dominicana.
+Portugal | 11 | ¿Cuántos millones de personas viven en Portugal? | Brasil tiene casi 20 veces más gente.
+Cuba | 11 | ¿Cuántos millones de personas viven en Cuba? | Es la isla más grande del Caribe.
+Suecia | 11 | ¿Cuántos millones de personas viven en Suecia? | Es el país de ABBA y de IKEA.
+Grecia | 10 | ¿Cuántos millones de personas viven en Grecia? | Tiene unas 200 islas habitadas.
+Israel | 10 | ¿Cuántos millones de personas viven en Israel? | Es casi igual de grande que Tucumán.
+Suiza | 9 | ¿Cuántos millones de personas viven en Suiza? | Tiene cuatro idiomas nacionales.
+Paraguay | 6,9 | ¿Cuántos millones de personas viven en Paraguay? | Casi todos hablan guaraní.
+Dinamarca | 6 | ¿Cuántos millones de personas viven en Dinamarca? | Es el país de LEGO.
+Finlandia | 5,6 | ¿Cuántos millones de personas viven en Finlandia? | Hay unos 3 millones de saunas.
+Noruega | 5,6 | ¿Cuántos millones de personas viven en Noruega? | Es el país con más medallas en Juegos de Invierno.
+Irlanda | 5,4 | ¿Cuántos millones de personas viven en Irlanda? | Tenía más gente en 1840 que hoy.
+Nueva Zelanda | 5,3 | ¿Cuántos millones de personas viven en Nueva Zelanda? | Hay varias ovejas por persona.
+Costa Rica | 5,1 | ¿Cuántos millones de personas viven en Costa Rica? | No tiene ejército desde 1948.
+Panamá | 4,5 | ¿Cuántos millones de personas viven en Panamá? | Por su canal pasan miles de barcos por año.
+Croacia | 3,9 | ¿Cuántos millones de personas viven en Croacia? | Con tan poca gente jugó la final del Mundial 2018.
+Uruguay | 3,4 | ¿Cuántos millones de personas viven en Uruguay? | Tiene tres o cuatro vacas por persona.
+Qatar | 3,1 | ¿Cuántos millones de personas viven en Qatar? | La gran mayoría son extranjeros.
+Jamaica | 2,8 | ¿Cuántos millones de personas viven en Jamaica? | Es la isla de Bob Marley y de Usain Bolt.
+Luxemburgo | 0,7 | ¿Cuántos millones de personas viven en Luxemburgo? | El transporte público es gratis en todo el país.
+Malta | 0,6 | ¿Cuántos millones de personas viven en Malta? | Es una isla del Mediterráneo, al sur de Italia.
+Islandia | 0,4 | ¿Cuántos millones de personas viven en Islandia? | No hay mosquitos en estado natural, o casi: recién en 2025 encontraron los primeros.

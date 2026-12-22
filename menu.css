@@ -81,7 +81,7 @@
 
 /* tapa: el dorso del mazo hecho cuadrado (los colores y dibujos vienen de las reglas [data-th] del juego) */
 .m-cv{position:relative;overflow:hidden;background:var(--motif),var(--back);display:block;container-type:inline-size}
-.m-cv[data-th^="frases-"],.m-cv[data-th^="hechos-"]{background-size:78% auto,cover;background-repeat:no-repeat,repeat;background-position:50% 28%,center}
+.m-cv[data-th^="frases-"],.m-cv[data-th^="hechos-"],.m-cv[data-th^="cuanto-"]{background-size:78% auto,cover;background-repeat:no-repeat,repeat;background-position:50% 28%,center}
 .m-cv .m-t{position:absolute;left:9%;right:9%;bottom:8%;font-family:"Bitter",Georgia,serif;font-weight:800;font-size:min(17px,11cqi);line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
 .m-cv[data-th="frases-maradona"] .m-t{color:#102A5C;text-shadow:0 0 6px #fff,0 0 3px #fff}
 .m-bar .m-cv .m-t{display:none}

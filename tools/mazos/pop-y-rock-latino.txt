@@ -26,7 +26,7 @@ Maná | Oye mi amor | 1992 | spotify:3YBP5nAfjmB7gGSwK2nSv0, ok-versión
 Selena | Como la flor | 1992 | spotify:0gatssZ0J7pMAlvFCGZZGH
 Carlos Vives | La gota fría | 1993 | spotify:4tXR895KKljrC2VptgyEhJ
 Gloria Estefan | Mi tierra | 1993 | spotify:41LiGcvaTkXHyPjfsxKvWv
-Ricardo Arjona | Historia de taxi | 1992 | spotify:4qmXbnmZxZy9pavpf3YfP5
+Ricardo Arjona | Historia de taxi | 1994 | ok-año, spotify:4qmXbnmZxZy9pavpf3YfP5
 Los del Río | Macarena | 1993 | spotify:4Y6cDd4EPHcEbiUKdyvNwM
 Café Tacvba | La ingrata | 1994 | spotify:19ScoKGqnfUggyqOVQjsoH
 Caifanes | Afuera | 1994 | spotify:3pJfnBjO3kjudEchcPEDxS
@@ -125,14 +125,14 @@ Franco De Vita | Te amo | 1988 | spotify:3vxsXUUU9jUJrGNP4APtj3
 Maldita Vecindad y los Hijos del Quinto Patio | Pachuco | 1991 | fuera
 Miguel Bosé | Si tú no vuelves | 1993 | spotify:1YFBO31kSEYo1DVkjSj8LG
 Café Tacvba | Las flores | 1994 | spotify:0oakHTPj4SF7Si0NAsLwi8
-Ricardo Arjona | Señora de las cuatro décadas | 1992 | spotify:2neWsabATpEgR8XBv4Hqwo
+Ricardo Arjona | Señora de las cuatro décadas | 1994 | ok-año, spotify:2neWsabATpEgR8XBv4Hqwo
 Alejandro Sanz | Y si fuera ella | 1997 | spotify:1DmlUpnkg4N1VWquSoffF1
 Jarabe de Palo | Depende | 1998 | spotify:6aaPUBUFw9KEW1p1inVQv9
 Estopa | Como Camarón | 1999 | spotify:1VB4sadHjFcFklHcZuoROi
 Café Quijano | La Lola | 1999 | spotify:5hyq5k3Do9gW3HGvDg5ZEJ
 Panteón Rococó | La dosis perfecta | 1999 | spotify:5bymCzswBkt0deeD1hlTIq
 Control Machete | Sí señor | 1999 | spotify:3MameTW9RiNTUpFEoadsA3
-La Ley | Mentira | 2000 | spotify:0EwJqL6TCMcTd8SKJ5T2AL, ok-año, ok-versión
+La Ley | Mentira | 2001 | spotify:0EwJqL6TCMcTd8SKJ5T2AL, ok-año, ok-versión
 Manu Chao | Me gustas tú | 2001 | spotify:6b37xrsNCWYIUphFBazqD6
 Amaral | Sin ti no soy nada | 2002 | spotify:7cQ7axcCXsa963OluHTWlS
 Melendi | Caminando por la vida | 2005 | spotify:3v1dCP3hk2djfWryqfp7sx

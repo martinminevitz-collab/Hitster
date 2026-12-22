@@ -1176,8 +1176,8 @@
    "titular": "Se estrena «Titanic», con DiCaprio y Kate Winslet",
    "dato": "Ganó 11 premios Oscar.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-002.mp3?h=2188ef26",
-   "decir": "Se estrena «Titanic», con Dicáprio y Kéit Uínslet"
+   "voz": "voz/hechos-cine-y-series-002.mp3?h=d8def43a",
+   "decir": "Se estrena «Titánic», con Dicáprio y Kéit Uínslet"
   },
   {
    "id": "hechos-cine-y-series-003",
@@ -2332,7 +2332,8 @@
    "titular": "Rafael Nadal gana su primer Roland Garros",
    "dato": "Terminó ganando catorce.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-057.mp3?h=4745824f"
+   "voz": "voz/hechos-deportes-057.mp3?h=381fbfcf",
+   "decir": "Rafael Nadal gana su primer Rolán Garrós"
   },
   {
    "id": "hechos-deportes-058",
@@ -2447,8 +2448,8 @@
    "titular": "Guillermo Vilas gana Roland Garros y el US Open en la misma temporada",
    "dato": "Ese año ganó 16 torneos.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-068.mp3?h=9bead8dc",
-   "decir": "Guillermo Vilas gana Roland Garros y el Iu És Óupen en la misma temporada"
+   "voz": "voz/hechos-deportes-068.mp3?h=44957df4",
+   "decir": "Guillermo Vilas gana Rolán Garrós y el Iu És Óupen en la misma temporada"
   },
   {
    "id": "hechos-deportes-069",
@@ -2458,7 +2459,8 @@
    "titular": "Gastón Gaudio le gana a Guillermo Coria la final de Roland Garros",
    "dato": "Perdía dos sets a cero y salvó dos puntos de partido.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-069.mp3?h=3e8775b1"
+   "voz": "voz/hechos-deportes-069.mp3?h=74d09548",
+   "decir": "Gastón Gaudio le gana a Guillermo Coria la final de Rolán Garrós"
   },
   {
    "id": "hechos-deportes-070",
@@ -3335,8 +3337,8 @@
    "titular": "Sale el primer libro de Harry Potter",
    "dato": "J. K. Rowling lo escribió en cafés de Edimburgo.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-028.mp3?h=6dd7c8c8",
-   "decir": "Sale el primer libro de Jári Póter"
+   "voz": "voz/hechos-famosos-028.mp3?h=12eac189",
+   "decir": "Sale el primer libro de Járri Póter"
   },
   {
    "id": "hechos-famosos-029",
@@ -3358,7 +3360,7 @@
    "dato": "Ganó 11 premios Oscar.",
    "fuera": true,
    "voz": "voz/hechos-famosos-030.mp3?h=c9251a26",
-   "decir": "Se estrena «Titanic», con Dicáprio y Kéit Uínslet"
+   "decir": "Se estrena «Titánic», con Dicáprio y Kéit Uínslet"
   },
   {
    "id": "hechos-famosos-031",
@@ -3789,7 +3791,8 @@
    "titular": "Muere Marilyn Monroe",
    "dato": "Tenía 36 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-071.mp3?h=d0f88ee3"
+   "voz": "voz/hechos-famosos-071.mp3?h=bdbe2bd6",
+   "decir": "Muere Márilin Monróu"
   },
   {
    "id": "hechos-famosos-072",
@@ -4368,7 +4371,8 @@
    "titular": "Ernő Rubik inventa su cubo",
    "dato": "Era profesor de arquitectura en Hungría.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-032.mp3?h=3d226539"
+   "voz": "voz/hechos-golosinas-y-juguetes-032.mp3?h=8b13f31c",
+   "decir": "Ernő Rúbik inventa su cubo"
   },
   {
    "id": "hechos-golosinas-y-juguetes-033",
@@ -5833,7 +5837,8 @@
    "titular": "Se hunde el Titanic en su primer viaje",
    "dato": "Chocó contra un iceberg en el Atlántico Norte.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-006.mp3?h=532f738e"
+   "voz": "voz/hechos-mundo-006.mp3?h=e578fe8c",
+   "decir": "Se hunde el Titánic en su primer viaje"
   },
   {
    "id": "hechos-mundo-007",
@@ -7434,7 +7439,8 @@
    "titular": "El Concorde, el avión más rápido de pasajeros, hace su último vuelo",
    "dato": "Cruzaba el Atlántico en tres horas y media.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-030.mp3?h=3764eedd"
+   "voz": "voz/hechos-tecnologia-030.mp3?h=6ab54ef5",
+   "decir": "El Concórd, el avión más rápido de pasajeros, hace su último vuelo"
   },
   {
    "id": "hechos-tecnologia-031",
@@ -7646,7 +7652,8 @@
    "titular": "Presentan la ENIAC, una de las primeras computadoras",
    "dato": "Ocupaba una habitación entera.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-050.mp3?h=42d4c162"
+   "voz": "voz/hechos-tecnologia-050.mp3?h=1c48437a",
+   "decir": "Presentan la Éniac, una de las primeras computadoras"
   },
   {
    "id": "hechos-tecnologia-051",

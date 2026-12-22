@@ -1,0 +1,60 @@
+# nombre: ¿A qué velocidad?
+# unidad: km/h
+# formato: título corto | número (sin puntos de miles, coma para decimales) | pregunta (lo que se lee en el turno) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Usain Bolt | 44,7 | ¿A cuántos kilómetros por hora llegó Usain Bolt en su récord de 100 metros? | Fue en Berlín, en 2009.
+Un guepardo | 110 | ¿A cuántos kilómetros por hora puede correr un guepardo? | Aguanta esa velocidad menos de un minuto.
+Un halcón peregrino | 390 | ¿A cuántos kilómetros por hora llega un halcón peregrino en picada? | Es el animal más rápido del mundo.
+Un caballo de carrera | 70 | ¿A cuántos kilómetros por hora puede correr un caballo de carrera? | Es la marca de una carrera corta.
+Un león | 80 | ¿A cuántos kilómetros por hora puede correr un león? | Solo en distancias cortas.
+Un elefante | 40 | ¿A cuántos kilómetros por hora puede ir un elefante apurado? | No puede saltar.
+Un hipopótamo | 30 | ¿A cuántos kilómetros por hora puede correr un hipopótamo? | Más rápido que casi cualquier persona.
+Un gato | 48 | ¿A cuántos kilómetros por hora puede correr un gato? | Le ganaría a Usain Bolt.
+Un perezoso | 0,2 | ¿A cuántos kilómetros por hora se mueve un perezoso? | Baja del árbol una vez por semana, para hacer caca.
+Un caracol | 0,05 | ¿A cuántos kilómetros por hora va un caracol? | Tarda unas 20 horas en hacer un kilómetro.
+Una abeja | 25 | ¿A cuántos kilómetros por hora vuela una abeja? | Mueve las alas unas 230 veces por segundo.
+Una gallina | 14 | ¿A cuántos kilómetros por hora puede correr una gallina? | También vuela, pero pocos metros.
+Un chancho | 17 | ¿A cuántos kilómetros por hora puede correr un chancho? | Más rápido que una persona trotando.
+Un pingüino papúa | 36 | ¿A cuántos kilómetros por hora nada un pingüino papúa? | Es el pingüino más rápido.
+César Cielo | 8,6 | ¿A cuántos kilómetros por hora de promedio nadó César Cielo los 50 metros libre en 20 segundos 91? | Fue en 2009, con malla de poliuretano.
+Kelvin Kiptum | 21 | ¿A cuántos kilómetros por hora de promedio corrió Kelvin Kiptum el maratón de Chicago de 2023? | Hizo 2 horas y 35 segundos.
+Caminar | 5 | ¿A cuántos kilómetros por hora camina una persona normalmente? | Un kilómetro lleva unos 12 minutos.
+Filippo Ganna | 56,8 | ¿Cuántos kilómetros hizo en una hora el ciclista Filippo Ganna en su récord? | Fue en 2022, en Suiza.
+Bici atrás de un auto | 296 | ¿A cuántos kilómetros por hora llegó Denise Mueller-Korenek en bici, atrás de un auto que le cortaba el viento? | Fue en un salar de Estados Unidos, en 2018.
+El Concorde | 2180 | ¿A cuántos kilómetros por hora volaba el avión Concorde? | Cruzaba el Atlántico en tres horas y media.
+El sonido | 1235 | ¿A cuántos kilómetros por hora viaja el sonido en el aire? | Por eso el trueno llega después que el rayo.
+Un avión de línea | 900 | ¿A cuántos kilómetros por hora vuela un avión de pasajeros? | De Ezeiza a Madrid son unas 12 horas.
+El avión SR-71 | 3530 | ¿A cuántos kilómetros por hora voló el avión espía Blackbird en su récord? | Fue en 1976.
+El auto más rápido | 1228 | ¿A cuántos kilómetros por hora llegó el Thrust SSC, el auto con el récord de velocidad? | Rompió la barrera del sonido en 1997.
+Un Bugatti | 490 | ¿A cuántos kilómetros por hora llegó el Bugatti Chiron en su récord de 2019? | Fue en una pista de pruebas de Alemania.
+Bottas en México | 372,5 | ¿A cuántos kilómetros por hora llegó Valtteri Bottas con su Fórmula 1 en México, en 2016? | Es la más alta registrada en una carrera.
+El tren de Shanghái | 431 | ¿Hasta cuántos kilómetros por hora llegaba el tren magnético de Shanghái con pasajeros? | Va al aeropuerto en ocho minutos.
+El récord de un tren | 603 | ¿A cuántos kilómetros por hora llegó el tren magnético japonés en su récord? | Fue en 2015. Flota sobre imanes.
+El tren francés TGV | 574,8 | ¿A cuántos kilómetros por hora llegó el tren francés TGV en su récord de 2007? | Es el récord de un tren con ruedas.
+El tren bala | 320 | ¿Hasta cuántos kilómetros por hora va el tren bala japonés con pasajeros? | Funciona desde 1964.
+Ascensor en Shanghái | 74 | ¿A cuántos kilómetros por hora sube el ascensor de la Torre de Shanghái? | Es de los más rápidos del mundo.
+La Estación Espacial | 27600 | ¿A cuántos kilómetros por hora va la Estación Espacial Internacional? | Da una vuelta a la Tierra cada hora y media.
+La Luna | 3680 | ¿A cuántos kilómetros por hora gira la Luna alrededor de la Tierra? | Tarda unos 27 días en dar la vuelta.
+La Tierra girando | 1670 | ¿A cuántos kilómetros por hora gira la Tierra sobre sí misma, en el ecuador? | En Buenos Aires son unos 1370.
+La Tierra y el Sol | 107000 | ¿A cuántos kilómetros por hora viaja la Tierra alrededor del Sol? | Y no nos damos cuenta.
+La sonda Parker | 692000 | ¿A cuántos kilómetros por hora llegó la sonda Parker al pasar cerca del Sol? | Es el objeto humano más rápido.
+La Voyager 1 | 61000 | ¿A cuántos kilómetros por hora se aleja la sonda Voyager 1? | Salió en 1977 y ya viaja por el espacio entre las estrellas.
+El Apolo 10 | 39900 | ¿A cuántos kilómetros por hora volvieron a la Tierra los astronautas del Apolo 10? | Fue en 1969.
+Un saque de tenis | 263 | ¿A cuántos kilómetros por hora fue el saque de Sam Groth, en 2012? | Era un torneo chico, en Corea.
+Un golpe de bádminton | 565 | ¿A cuántos kilómetros por hora fue el golpe de bádminton que marcó el récord de 2023? | La pluma frena enseguida.
+Un tiro de béisbol | 170 | ¿A cuántos kilómetros por hora lanzó la pelota Aroldis Chapman en su récord de béisbol? | Fue en 2010.
+Un tiro libre | 211 | ¿A cuántos kilómetros por hora dicen que fue el tiro libre de Ronny Heberson, en 2006? | Jugaba en el Sporting de Lisboa.
+Esquí de velocidad | 255 | ¿A cuántos kilómetros por hora se llegó en esquí de velocidad? | Bajan derecho, sin doblar.
+Caída de Baumgartner | 1357 | ¿A cuántos kilómetros por hora cayó Felix Baumgartner cuando saltó desde la estratósfera? | Rompió la barrera del sonido sin avión.
+Un paracaidista | 200 | ¿A cuántos kilómetros por hora cae un paracaidista antes de abrir el paracaídas? | Panza abajo, con los brazos abiertos.
+Un impulso nervioso | 430 | ¿Hasta cuántos kilómetros por hora viajan los mensajes por los nervios? | Los del dolor van mucho más lento.
+Un huracán | 252 | ¿Desde cuántos kilómetros por hora de viento un huracán es de categoría 5? | Es la categoría más alta.
+La ráfaga más fuerte | 408 | ¿De cuántos kilómetros por hora fue la ráfaga récord de un ciclón, en Australia? | Fue en la isla Barrow, en 1996.
+Un tsunami | 800 | ¿A cuántos kilómetros por hora puede viajar un tsunami en el océano profundo? | Al llegar a la costa frena y crece.
+Una autopista | 130 | ¿Cuál es la velocidad máxima para autos en las autopistas argentinas, en kilómetros por hora? | En las semiautopistas es 120.
+Una ruta | 110 | ¿Cuál es la velocidad máxima para autos en las rutas argentinas, en kilómetros por hora? | Hablamos de las de un carril por mano.
+Una calle | 40 | ¿Cuál es la velocidad máxima en una calle común de ciudad, en kilómetros por hora? | En las avenidas es 60.
+El Titanic | 42 | ¿A cuántos kilómetros por hora iba el Titanic cuando chocó con el iceberg? | Iba casi a su velocidad máxima.
+El Hindenburg | 135 | ¿A cuántos kilómetros por hora iba el dirigible Hindenburg? | Se incendió en 1937, al aterrizar.
+La montaña rusa de Ferrari | 240 | ¿A cuántos kilómetros por hora va la montaña rusa del parque de Ferrari, en Abu Dabi? | Los pasajeros viajan con antiparras.
+Un Segway | 20 | ¿A cuántos kilómetros por hora va un Segway? | Salió a la venta en 2002.

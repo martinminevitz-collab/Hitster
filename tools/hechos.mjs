@@ -1,5 +1,9 @@
 #!/usr/bin/env node
-/* Biblioteca del modo «¿Cuándo pasó?» (hechos).
+/* Biblioteca de los modos «¿Cuándo pasó?» (hechos) y «¿Cuánto?» (cantidades).
+ *
+ * ¿Cuánto?: lee tools/cuanto/*.txt y arma cuanto.json. Mismo formato, con un número en vez del año:
+ *   título corto | número (sin puntos de miles, coma para decimales) | pregunta | dato
+ * y arriba "# unidad: metros". El resto (ids por línea, "fuera |", voz) es igual.
  *
  * Lee tools/hechos/*.txt (un mazo por archivo) y arma hechos.json.
  * Formato de cada línea:
@@ -26,6 +30,22 @@ import os from "node:os";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = path.join(ROOT, "tools", "hechos");
 const mazos = [], hechos = [], problemas = [];
+const DIRC = path.join(ROOT, "tools", "cuanto"), mazosC = [], cantidades = [];
+for (const f of fs.readdirSync(DIRC).filter(f => f.endsWith(".txt")).sort()) {
+  const id = "cuanto-" + f.replace(/\.txt$/, "");
+  let nombre = id, unidad = "", n = 0;
+  for (const linea of fs.readFileSync(path.join(DIRC, f), "utf8").split(/\r?\n/)) {
+    const l = linea.trim(); if (!l) continue;
+    if (l.startsWith("#")) { const m = l.match(/^#\s*(nombre|unidad):\s*(.*)$/i); if (m) m[1].toLowerCase() === "nombre" ? nombre = m[2].trim() : unidad = m[2].trim(); continue; }
+    n++;
+    const p = l.split("|").map(x => x.trim()), fuera = p[0].toLowerCase() === "fuera"; if (fuera) p.shift();
+    const [titulo, v, titular, dato = ""] = p, valor = /^\d+(,\d+)?$/.test(v || "") ? Number(v.replace(",", ".")) : NaN;
+    if (!titulo || !titular || !(valor > 0)) { problemas.push(`${f} línea ${n}: falta el título, el número o la pregunta`); continue; }
+    if (titular.replace(/(\d)\.(?=\d{3})/g, "$1").split(/[^\d,]+/).includes(v)) problemas.push(`${f} línea ${n}: la pregunta dice el número (${v})`);
+    cantidades.push({ id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, titulo, valor, unidad, titular, dato: dato || null, fuera });
+  }
+  mazosC.push({ id, nombre });
+}
 for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
   const id = "hechos-" + f.replace(/\.txt$/, "");
   let nombre = id, n = 0;
@@ -59,7 +79,7 @@ const indice = (() => { try { return JSON.parse(fs.readFileSync(IDX, "utf8")); }
 const PRUEBA = { id: "prueba", titular: "Hola. Así suena la voz que lee las cartas." };
 if (!process.argv.includes("--sin-voz") && fs.existsSync(PIPER) && fs.existsSync(MODELO)) {
   fs.mkdirSync(VOZ, { recursive: true });
-  const falta = [PRUEBA, ...hechos.filter(h => !h.fuera)].filter(h => indice[h.id] !== hash(paraDecir(h.titular)) || !fs.existsSync(path.join(VOZ, h.id + ".mp3")));
+  const falta = [PRUEBA, ...hechos, ...cantidades].filter(h => !h.fuera).filter(h => indice[h.id] !== hash(paraDecir(h.titular)) || !fs.existsSync(path.join(VOZ, h.id + ".mp3")));
   if (falta.length) {
     console.log(`Grabando ${falta.length} voces…`);
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "hechos-voz-"));
@@ -76,9 +96,11 @@ if (!process.argv.includes("--sin-voz") && fs.existsSync(PIPER) && fs.existsSync
   }
 }
 // cada carta lleva su audio (con el hash, así si cambia el texto no queda el viejo guardado)
-for (const h of hechos) if (indice[h.id] && fs.existsSync(path.join(VOZ, h.id + ".mp3"))) h.voz = `voz/${h.id}.mp3?h=${indice[h.id]}`;
+for (const h of [...hechos, ...cantidades]) if (indice[h.id] && fs.existsSync(path.join(VOZ, h.id + ".mp3"))) h.voz = `voz/${h.id}.mp3?h=${indice[h.id]}`;
 // si no hay audio grabado lee el navegador: que también diga bien lo que está en inglés
-for (const h of hechos) { const d = pronunciar(h.titular); if (d !== h.titular) h.decir = d; }
+for (const h of [...hechos, ...cantidades]) { const d = pronunciar(h.titular); if (d !== h.titular) h.decir = d; }
 fs.writeFileSync(path.join(ROOT, "hechos.json"), JSON.stringify({ mazos, hechos, vozPrueba: indice.prueba ? `voz/prueba.mp3?h=${indice.prueba}` : null }, null, 1) + "\n");
+fs.writeFileSync(path.join(ROOT, "cuanto.json"), JSON.stringify({ mazos: mazosC, cartas: cantidades }, null, 1) + "\n");
+for (const m of mazosC) console.log(`${m.nombre}: ${cantidades.filter(h => h.mazo === m.id && !h.fuera).length} preguntas`);
 for (const m of mazos) console.log(`${m.nombre}: ${hechos.filter(h => h.mazo === m.id && !h.fuera).length} hechos`);
 if (problemas.length) { console.log("\nRevisar:"); for (const p of problemas) console.log(" - " + p); }

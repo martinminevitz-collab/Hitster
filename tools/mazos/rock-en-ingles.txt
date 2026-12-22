@@ -41,7 +41,7 @@ Queen | Under Pressure | 1981 | spotify:6FhIEgnIemiOu5J640B1zV, ok-año, ok-vers
 Boston | More Than a Feeling | 1976 | spotify:1QEEqeFIZktqIpPI4jSVSF
 Eagles | Hotel California | 1976 | spotify:40riOy7x9W7GXjyGp4pjAv
 Fleetwood Mac | Dreams | 1977 | spotify:0ofHAoxe9vBkTCp2UQIavz
-Fleetwood Mac | Go Your Own Way | 1977 | spotify:07GvNcU1WdyZJq3XxP0kZa, ok-año
+Fleetwood Mac | Go Your Own Way | 1976 | spotify:07GvNcU1WdyZJq3XxP0kZa, ok-año
 Talking Heads | Psycho Killer | 1977 | spotify:7dSCxR4LqkmxoBrq9MzVSD, ok-año
 The Police | Roxanne | 1978 | spotify:3EYOJ48Et32uATr9ZmLnAo
 The Police | Every Breath You Take | 1983 | spotify:1JSTJqkT5qHq8MDJnJbRE1

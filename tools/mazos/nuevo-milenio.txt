@@ -85,7 +85,7 @@ J Balvin | Mi gente | 2017 | spotify:4ipnJyDU3Lq15qBAYNqlqK
 Dua Lipa | New Rules | 2017 | spotify:5fVcK4ibJpRsjvG5aIYTb7
 Lady Gaga | Shallow | 2018 | spotify:2VxeLyX666F8uXCJ0dZF8B
 Paulo Londra | Adán y Eva | 2018 | spotify:6FyRXC8tJUh863JCkyWqtk
-Duki | She Don't Give a FO | 2018 | spotify:03a359wbiUsjN9h6yzXvmS
+Duki | She Don't Give a FO | 2017 | ok-año, spotify:03a359wbiUsjN9h6yzXvmS
 Lewis Capaldi | Someone You Loved | 2018 | spotify:3nOeRG2FMaqBLvmGKaMgbU
 Billie Eilish | bad guy | 2019 | spotify:2Fxmhks0bxGSBdJ92vM42m
 Lil Nas X | Old Town Road | 2019 | spotify:0F7FA14euOIX8KcbEturGH, ok-año

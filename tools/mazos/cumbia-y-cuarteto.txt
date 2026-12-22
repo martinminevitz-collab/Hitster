@@ -21,7 +21,7 @@ Rodrigo | Cómo le digo | 1999 | spotify:4nH1lpWkgzQPpTYPPjWKaI
 Rodrigo | Amor clasificado | 1999 | spotify:5MK642wCaNr9hRDZ3kWyDX
 Ráfaga | Mentirosa | 1999 | spotify:3Iw4UVS7fo2TdD6Spmgqaj, ok-año
 Rodrigo | La mano de Dios | 2000 | spotify:6bQkinbnTaWeLtMObzIxf0, ok-versión
-Rodrigo | Soy cordobés | 2000 | spotify:5wG4J1UECH0c42YhMhSkcS
+Rodrigo | Soy cordobés | 1999 | ok-año, spotify:5wG4J1UECH0c42YhMhSkcS
 Amar Azul | Yo me enamoré | 1997 | spotify:6pHggeQk3ZnOm10uAnsqAG, ok-versión
 Damas Gratis | Se te ve la tanga | 2000 | spotify:3GUMMzUB7Kk0BSqxEDyieS, ok-versión
 Yerba Brava | La cumbia de los trapos | 2000 | spotify:79yOF3p0RbIAnrxxF8wiPS
@@ -39,7 +39,7 @@ Chico Trujillo | Loca | 2008 | spotify:01VMPSphGhG2hQiDQ3m5QJ
 Bomba Estéreo | Fuego | 2008 | spotify:4MvZ76WfNDmkVeQKmqzkah
 Grupo 5 | Motor y motivo | 2005 | spotify:2yjHvbMtfyoXXJYpsR3rYP
 Marama | Loquita | 2015 | spotify:2xjcDF21U2ccgE2LEeiMbf
-Rombai | Locuras contigo | 2016 | spotify:1l2PePdQTozcTqYom0hf70
+Rombai | Locuras contigo | 2014 | ok-año, spotify:1l2PePdQTozcTqYom0hf70
 Los Ángeles Azules | Nunca es suficiente | 2018 | spotify:0NLCproVurQVarImbC5coP
 Ke Personajes | Pensando en ti | 2019 | fuera
 La K'onga | Universo paralelo | 2021 | spotify:2oA9whiinAF0PBKmz2X3Lx
@@ -94,7 +94,7 @@ Damas Gratis | Me vas a extrañar | 2000 | fuera, spotify:3CACzG9I3AoKUKA3ODE5zW
 Leo Mattioli | Tu ingratitud | 2004 | fuera
 Los Wachiturros | Tirate un paso | 2011 | spotify:7ETzBU5Ey1hHHXiKkb9x99
 Marama | Todo comenzó bailando | 2015 | spotify:2rrWhFrcSZcZQ2SDKPGKQ6
-Rombai | Yo también | 2016 | spotify:4xJ2HdYh9tQkGkHtWkoxu5
+Rombai | Yo también | 2015 | ok-año, spotify:4xJ2HdYh9tQkGkHtWkoxu5
 La K'onga | Te quiero | 2019 | fuera
 L-Gante | Bebote | 2021 | fuera
 Ulises Bueno | Fuera | 2018 | fuera

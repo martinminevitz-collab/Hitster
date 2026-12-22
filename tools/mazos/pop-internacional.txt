@@ -67,7 +67,7 @@ Justin Timberlake | SexyBack | 2006 | spotify:0O45fw2L5vsWpdsOdXwNAR, ok-versió
 Nelly Furtado | Promiscuous | 2006 | spotify:2gam98EZKrF9XuOkU13ApN
 Amy Winehouse | Rehab | 2006 | spotify:1L5tZi0izXsi5Kk5OJf4W0
 Rihanna | Umbrella | 2007 | spotify:49FYlytm3dAAraYgpoJZux
-Mika | Grace Kelly | 2006 | spotify:2SDx0PooHZI1SQKR0y44bs
+Mika | Grace Kelly | 2007 | ok-año, spotify:2SDx0PooHZI1SQKR0y44bs
 Lady Gaga | Poker Face | 2008 | spotify:1QV6tiMFM6fSOKOGLMHYYg
 Katy Perry | I Kissed a Girl | 2008 | spotify:4EvigHSRUMwU3ZBn3YnLPH
 Taylor Swift | Love Story | 2008 | spotify:1D4PL9B8gOg78jiHg3FvBb

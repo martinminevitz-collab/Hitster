@@ -1,8 +1,8 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-19 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-22 por `node tools/biblioteca.mjs`.
 
-**2344 temas** en 21 mazo(s) · **2048 listos para jugar** · 148 para revisar · 0 sin procesar · 113 fuera del mazo · 35 en reserva.
+**2344 temas** en 21 mazo(s) · **2049 listos para jugar** · 146 para revisar · 0 sin procesar · 113 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -41,7 +41,7 @@ Estos temas no tienen ID y no van a sonar. Puede ser un error en el nombre o que
 | Hirokazu Tanaka | Tetris Theme A (Korobeiniki) | 1989 |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 |
 
-## El año no coincide (65)
+## El año no coincide (64)
 
 El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí cuál queda.
 
@@ -82,7 +82,6 @@ El año del juego es distinto del primer lanzamiento según MusicBrainz. Decidí
 | Horacio Guarany | Caballo que no galopa | 1966 | 1994 | Cuando Estabamos Lejos (1984-01-01) |
 | Jorge Cafrune | Virgen india | 1965 | 1971 | Labrador del Canto (1971-11-12) |
 | Teresa Parodi | Pedro canoero | 1984 | 1987 | El Purajhei De Teresa Parodi (1985-01-01) |
-| Abel Pintos | Motivos | 2014 | 2013 | Abel (2013-10-08) |
 | Village People | Y.M.C.A. | 1978 | 1979 | 83 Seoul International Song Festival (1983-10-07) |
 | Eiffel 65 | Blue (Da Ba Dee) | 1998 | 1999 | Blue (2025-02-07) |
 | Procol Harum | A Whiter Shade of Pale | 1967 | 1975 | Retro Rock (2007-10-30) |
@@ -189,7 +188,7 @@ El track elegido es de un disco más nuevo que el primer lanzamiento. Puede ser 
 | The Platters | The Great Pretender | 1955-11-03 | The Great Pretender | Platters 10th Anniversary Album (1964-10-15) |
 | Paul Anka | Diana | 1957-06 | Diana | Sings His Favorites (1966) |
 
-## No encontré el año en MusicBrainz (28)
+## No encontré el año en MusicBrainz (27)
 
 No hay dato para verificar: queda el año del juego.
 
@@ -216,7 +215,6 @@ No hay dato para verificar: queda el año del juego.
 | Luciano Pereyra | Hasta mañana | 2007 | — |
 | Luciano Pereyra | Enséñame | 2005 | — |
 | Raly Barrionuevo | Mariposas de madera | 2009 | — |
-| Divididos | Spaghetti del rock | 1991 | Narigón del Siglo, Yo Te Dejo Perfumado en la Esquina para Siempre (2000-02-14) |
 | Delia Derbyshire | Doctor Who Theme | 1963 | — |
 | Gaby Moreno | Parks and Recreation Theme | 2009 | — |
 | Dan Marocco | Brooklyn Nine-Nine Theme | 2013 | — |

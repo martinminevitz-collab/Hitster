@@ -69,7 +69,7 @@ Reik | Yo quisiera | 2005 | spotify:2GSr8anleCXKLNjjjijoMZ
 Camila | Todo cambió | 2006 | spotify:4OyzSXRSadNQt5EMwASdap
 Gustavo Cerati | Crimen | 2006 | spotify:3oqWr0jDWNXxWufNogGREp
 Luis Fonsi | No me doy por vencido | 2008 | spotify:4lerOTNr2tFWJCAmmhymhi
-Pablo Alborán | Solamente tú | 2011 | ok-año, spotify:7sRXhReWmJF5pqyg3uUTES
+Pablo Alborán | Solamente tú | 2010 | ok-año, spotify:7sRXhReWmJF5pqyg3uUTES
 Adele | Someone Like You | 2011 | spotify:1zwMYTA5nlNjZxYrvBB2pV, ok-año
 Bruno Mars | When I Was Your Man | 2012 | spotify:0nJW01T7XtvILxQgC5J7Wh
 John Legend | All of Me | 2013 | spotify:3U4isOIWM3VvDubwSI3y7a
@@ -79,7 +79,7 @@ Abel Pintos | Sin principio ni final | 2012 | spotify:6ihwy1c6tsMC6AWANIrhH2
 Ed Sheeran | Perfect | 2017 | spotify:0tgVpDi06FyKpA1z0VMD4v
 Lewis Capaldi | Someone You Loved | 2018 | spotify:3nOeRG2FMaqBLvmGKaMgbU
 Sandro | Rosa, Rosa | 1969 | spotify:52OXCFEd6u9SU1drzsLYOX, ok-versión
-Ricardo Arjona | Historia de taxi | 1992 | spotify:4qmXbnmZxZy9pavpf3YfP5
+Ricardo Arjona | Historia de taxi | 1994 | ok-año, spotify:4qmXbnmZxZy9pavpf3YfP5
 La Oreja de Van Gogh | Rosas | 2003 | spotify:4waqcUQWdj0yH26STWl2Rq, ok-año, ok-versión
 Andrés Calamaro | Flaca | 1997 | spotify:1p7m9H4H8s0Y7SgRm7j3ED
 Sinéad O'Connor | Nothing Compares 2 U | 1990 | spotify:1F8cCNOchnil7feYXXD2In

@@ -17,9 +17,9 @@ const Ranking = (() => {
   /* En el ranking, todas las mezclas de mazos (y "todos mezclados") van juntas en una sola categoría: Mix. */
   const grupo = id => {
     id = String(id || "");
-    if (id === "mezcla-todos" || (id.startsWith("mix:") && new Set(id.slice(4).split("+").map(x => (x.match(/^(frases|hechos)-/) || ["", "m"])[1])).size > 1)) return "mezcla-todos";
-    const g = (id.replace(/^mix:/, "").match(/^(frases|hechos)-/) || [])[1];
-    if (id === "todos" || id === "frases-todos" || id === "hechos-todos" || id.startsWith("mix:")) return g ? g + "-mix" : "mix";
+    if (id === "mezcla-todos" || (id.startsWith("mix:") && new Set(id.slice(4).split("+").map(x => (x.match(/^(frases|hechos|cuanto)-/) || ["", "m"])[1])).size > 1)) return "mezcla-todos";
+    const g = (id.replace(/^mix:/, "").match(/^(frases|hechos|cuanto)-/) || [])[1];
+    if (id === "todos" || id === "frases-todos" || id === "hechos-todos" || id === "cuanto-todos" || id.startsWith("mix:")) return g ? g + "-mix" : "mix";
     return id;
   };
 
@@ -168,7 +168,7 @@ const Ranking = (() => {
     const R = [
       ["racha", "Racha ganadora", v => s(v, "partida ganada seguida", "partidas ganadas seguidas")],
       ["cartas", "Mejor partida", v => s(v, "carta acertada", "cartas acertadas")],
-      ["temas", frases === "hechos" ? "Memoria de elefante" : frases ? "Completa frases" : "Sabelotodo", v => (frases === "hechos" ? s(v, "año exacto", "años exactos") : frases ? s(v, "frase completada", "frases completadas") : s(v, "tema y artista", "temas y artistas")) + " en una partida"],
+      ["temas", frases === "cuanto" ? "Ojo de buen cubero" : frases === "hechos" ? "Memoria de elefante" : frases ? "Completa frases" : "Sabelotodo", v => (frases === "cuanto" ? s(v, "número cercano", "números cercanos") : frases === "hechos" ? s(v, "año exacto", "años exactos") : frases ? s(v, "frase completada", "frases completadas") : s(v, "tema y artista", "temas y artistas")) + " en una partida"],
       ["robos", "Ladrón de cartas", v => s(v, "carta robada", "cartas robadas") + " con Hitster en una partida"],
       ["hitsters", "Gritón", v => s(v, "Hitster cantado", "Hitsters cantados") + " en una partida"],
       ["jugadas", "No se pierde una", v => s(v, "partida jugada", "partidas jugadas")],

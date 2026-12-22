@@ -18,7 +18,7 @@ House of Pain | Jump Around | 1992 | spotify:6JymsaWDHk2Yj4e0yNBIFH
 Dr. Dre | Nuthin' but a "G" Thang | 1992 | spotify:5Tbpp3OLLClPJF8t1DmrFD
 Cypress Hill | Insane in the Brain | 1993 | spotify:1oTHteQbmJw15rPxPVXUTv
 Wu-Tang Clan | C.R.E.A.M. | 1993 | ok-versión, spotify:119c93MHjrDLJTApCVGpvx
-Snoop Dogg | Gin and Juice | 1994 | spotify:39QBkWKnap8wRSW4WB9OK0
+Snoop Dogg | Gin and Juice | 1993 | ok-año, spotify:39QBkWKnap8wRSW4WB9OK0
 The Notorious B.I.G. | Juicy | 1994 | spotify:5ByAIlEEnxYdvpnezg7HTX, ok-versión
 Warren G | Regulate | 1994 | spotify:4uIKHABS2ixy0AW0Y31rj4
 Beastie Boys | Sabotage | 1994 | spotify:0Puj4YlTm6xNzDDADXHMI9
@@ -65,7 +65,7 @@ Kendrick Lamar | HUMBLE. | 2017 | spotify:131OLY5J8XyfGuSjXRiTRM
 Cardi B | Bodak Yellow | 2017 | spotify:6KBYefIoo7KydImq1uUQlL
 Post Malone | rockstar | 2017 | spotify:19bX4zmC2zDben2ldhoRB3
 Khea | Loca | 2017 | ok-versión, spotify:0vnrhysrKKRdNYFKLAGzRc
-Duki | She Don't Give a FO | 2018 | spotify:03a359wbiUsjN9h6yzXvmS
+Duki | She Don't Give a FO | 2017 | ok-año, spotify:03a359wbiUsjN9h6yzXvmS
 Drake | God's Plan | 2018 | spotify:6DCZcSspjsKoFjzjrWoCdn
 Travis Scott | SICKO MODE | 2018 | spotify:2xLMifQCjDGFmkHkpNLD9h
 Childish Gambino | This Is America | 2018 | spotify:0b9oOr2ZgvyQu88wzixux9
@@ -84,7 +84,7 @@ Residente | René | 2020 | spotify:6gm12xlADJwiBbHIKBXzGW
 Wos | Arrancármelo | 2022 | spotify:2x8oBuYaObjqHqgGuIUZ0b
 Bizarrap | Quevedo: Bzrp Music Sessions, Vol. 52 | 2022 | spotify:2tTmW7RDtMQtBk7m2rYeSw
 Kendrick Lamar | Not Like Us | 2024 | spotify:6ZWalyzfVcNCc1XwKnnyyn
-Bone Thugs-N-Harmony | Tha Crossroads | 1995 | spotify:5KSJ9k1FYjFLnIRlJT2wF8
+Bone Thugs-N-Harmony | Tha Crossroads | 1996 | ok-año, spotify:5KSJ9k1FYjFLnIRlJT2wF8
 Fugees | Ready or Not | 1996 | ok-versión, spotify:3vZO25GdYuqFrR1kzZADnp
 Busta Rhymes | Gimme Some More | 1998 | spotify:47wZfF4OdME3xkIPhhpSSF
 Orishas | A lo cubano | 1999 | spotify:0BVYZVB6ITPs5jojmJaNQT
@@ -114,7 +114,7 @@ Jack Harlow | First Class | 2022 | spotify:3os9JEuXCDI2u8uoKi0xPY
 Residente | This Is Not America | 2022 | ok-versión, spotify:7d8LusdMBU3yWUSWBpETjG
 Duki | Givenchy | 2022 | spotify:6bTVP50bbtMtD6RGe2cUoQ
 Bizarrap | Duki: Bzrp Music Sessions, Vol. 50 | 2022 | spotify:7MkylDYvKTSuWgrsBhHlsG
-Trueno | Dance Crip | 2022 | spotify:1kjs5eR4DMzyB0gm1Z8waV
+Trueno | Dance Crip | 2021 | ok-año, spotify:1kjs5eR4DMzyB0gm1Z8waV
 Wos | Melancolía | 2024 | spotify:41N9Co3jknF8m5BH0cNdqb
 Tiago PZK | Entre nosotros | 2021 | ok-año, spotify:6w8yBI2vthyN9UnwO4UBWb
 Milo J | Rara vez | 2023 | spotify:7MVIfkyzuUmQ716j8U7yGR

@@ -9096,12 +9096,12 @@
       "mazo": "cumbia-y-cuarteto",
       "artista": "Rodrigo",
       "titulo": "Soy cordobés",
-      "anio": 2000,
+      "anio": 1999,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "5wG4J1UECH0c42YhMhSkcS",
         "youtube": null
@@ -9111,7 +9111,9 @@
       "verificacion": {
         "fecha": "2026-11-13",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "5wG4J1UECH0c42YhMhSkcS",
           "nombre": "Soy Cordobes",
@@ -9802,12 +9804,12 @@
       "mazo": "cumbia-y-cuarteto",
       "artista": "Rombai",
       "titulo": "Locuras contigo",
-      "anio": 2016,
+      "anio": 2014,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "1l2PePdQTozcTqYom0hf70",
         "youtube": null
@@ -9817,7 +9819,9 @@
       "verificacion": {
         "fecha": "2026-11-13",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "1l2PePdQTozcTqYom0hf70",
           "nombre": "Locuras contigo",
@@ -11982,13 +11986,13 @@
       "mazo": "cumbia-y-cuarteto",
       "artista": "Rombai",
       "titulo": "Yo también",
-      "anio": 2016,
+      "anio": 2015,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "4xJ2HdYh9tQkGkHtWkoxu5",
         "youtube": null
@@ -11998,7 +12002,9 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "4xJ2HdYh9tQkGkHtWkoxu5",
           "nombre": "Yo tambien",
@@ -14527,7 +14533,7 @@
       "mazo": "dibujitos-e-infantiles",
       "artista": "Chiquititas",
       "titulo": "Corazón con agujeritos",
-      "anio": 1998,
+      "anio": 1996,
       "pelicula": "Chiquititas",
       "fuera": false,
       "opciones": {
@@ -21048,7 +21054,7 @@
       "mazo": "fiesta-y-casamiento",
       "artista": "Raffaella Carrà",
       "titulo": "Hay que venir al sur",
-      "anio": 1979,
+      "anio": 1978,
       "pelicula": null,
       "fuera": false,
       "opciones": {
@@ -21065,8 +21071,7 @@
         "fecha": "2026-11-15",
         "estado": "ok",
         "motivos": [
-          "version_dudosa: compilado, título con agregado",
-          "anio_distinto"
+          "version_dudosa: compilado, título con agregado"
         ],
         "spotify": {
           "id": "1bOYplyvxonBBXcwOdEc4z",
@@ -28422,13 +28427,13 @@
       "mazo": "folklore-y-tango",
       "artista": "Abel Pintos",
       "titulo": "Motivos",
-      "anio": 2014,
+      "anio": 2013,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": null,
         "youtube": null
@@ -28438,10 +28443,8 @@
       "duracion_ms": 181933,
       "verificacion": {
         "fecha": "2026-12-15",
-        "estado": "revisar",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "estado": "ok",
+        "motivos": [],
         "spotify": {
           "id": "2n8VYWU3mMrziR2ua8leHu",
           "nombre": "Motivos",
@@ -33683,13 +33686,13 @@
       "mazo": "hip-hop-rap-y-trap",
       "artista": "Snoop Dogg",
       "titulo": "Gin and Juice",
-      "anio": 1994,
+      "anio": 1993,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "39QBkWKnap8wRSW4WB9OK0",
         "youtube": null
@@ -33699,7 +33702,9 @@
       "verificacion": {
         "fecha": "2026-11-20",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "39QBkWKnap8wRSW4WB9OK0",
           "nombre": "Gin and Juice",
@@ -35572,13 +35577,13 @@
       "mazo": "hip-hop-rap-y-trap",
       "artista": "Duki",
       "titulo": "She Don't Give a FO",
-      "anio": 2018,
+      "anio": 2017,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "03a359wbiUsjN9h6yzXvmS",
         "youtube": null
@@ -35588,7 +35593,9 @@
       "verificacion": {
         "fecha": "2026-11-20",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "03a359wbiUsjN9h6yzXvmS",
           "nombre": "She Don't Give a Fo",
@@ -36337,13 +36344,13 @@
       "mazo": "hip-hop-rap-y-trap",
       "artista": "Bone Thugs-N-Harmony",
       "titulo": "Tha Crossroads",
-      "anio": 1995,
+      "anio": 1996,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "5KSJ9k1FYjFLnIRlJT2wF8",
         "youtube": null
@@ -36353,7 +36360,9 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "5KSJ9k1FYjFLnIRlJT2wF8",
           "nombre": "Tha Crossroads",
@@ -37557,13 +37566,13 @@
       "mazo": "hip-hop-rap-y-trap",
       "artista": "Trueno",
       "titulo": "Dance Crip",
-      "anio": 2022,
+      "anio": 2021,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "1kjs5eR4DMzyB0gm1Z8waV",
         "youtube": null
@@ -37573,7 +37582,9 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "1kjs5eR4DMzyB0gm1Z8waV",
           "nombre": "DANCE CRIP",
@@ -40147,13 +40158,13 @@
       "mazo": "hits-del-verano",
       "artista": "Rodrigo",
       "titulo": "Soy cordobés",
-      "anio": 2000,
+      "anio": 1999,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "5wG4J1UECH0c42YhMhSkcS",
         "youtube": null
@@ -40164,7 +40175,9 @@
       "verificacion": {
         "fecha": "2026-12-07",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "5wG4J1UECH0c42YhMhSkcS",
           "nombre": "Soy Cordobes",
@@ -40390,13 +40403,13 @@
       "mazo": "hits-del-verano",
       "artista": "Rombai",
       "titulo": "Locuras contigo",
-      "anio": 2016,
+      "anio": 2014,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "1l2PePdQTozcTqYom0hf70",
         "youtube": null
@@ -40407,7 +40420,9 @@
       "verificacion": {
         "fecha": "2026-12-07",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "1l2PePdQTozcTqYom0hf70",
           "nombre": "Locuras contigo",
@@ -43627,7 +43642,7 @@
       "mazo": "lentos-y-baladas",
       "artista": "Pablo Alborán",
       "titulo": "Solamente tú",
-      "anio": 2011,
+      "anio": 2010,
       "pelicula": null,
       "fuera": false,
       "opciones": {
@@ -43643,9 +43658,7 @@
       "verificacion": {
         "fecha": "2026-11-28",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "7sRXhReWmJF5pqyg3uUTES",
           "nombre": "Solamente tú",
@@ -44033,13 +44046,13 @@
       "mazo": "lentos-y-baladas",
       "artista": "Ricardo Arjona",
       "titulo": "Historia de taxi",
-      "anio": 1992,
+      "anio": 1994,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "4qmXbnmZxZy9pavpf3YfP5",
         "youtube": null
@@ -44049,7 +44062,9 @@
       "verificacion": {
         "fecha": "2026-11-28",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "4qmXbnmZxZy9pavpf3YfP5",
           "nombre": "Historia de Taxi",
@@ -47640,13 +47655,13 @@
       "mazo": "nuevo-milenio",
       "artista": "Duki",
       "titulo": "She Don't Give a FO",
-      "anio": 2018,
+      "anio": 2017,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "03a359wbiUsjN9h6yzXvmS",
         "youtube": null
@@ -47657,7 +47672,9 @@
       "verificacion": {
         "fecha": "2026-12-06",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "03a359wbiUsjN9h6yzXvmS",
           "nombre": "She Don't Give a Fo",
@@ -52530,13 +52547,13 @@
       "mazo": "one-hit-wonders",
       "artista": "Plain White T's",
       "titulo": "Hey There Delilah",
-      "anio": 2006,
+      "anio": 2005,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "52mdL9k7mOCbKfL54Bw8Tq",
         "youtube": null
@@ -52546,7 +52563,9 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "52mdL9k7mOCbKfL54Bw8Tq",
           "nombre": "Hey There Delilah",
@@ -53132,7 +53151,7 @@
       "mazo": "one-hit-wonders",
       "artista": "Spin Doctors",
       "titulo": "Two Princes",
-      "anio": 1993,
+      "anio": 1991,
       "pelicula": null,
       "fuera": false,
       "opciones": {
@@ -53148,9 +53167,7 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "0cuq829zRNq4AEdmDJA4aw",
           "nombre": "Two Princes",
@@ -55981,12 +55998,12 @@
       "mazo": "pop-internacional",
       "artista": "Mika",
       "titulo": "Grace Kelly",
-      "anio": 2006,
+      "anio": 2007,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "2SDx0PooHZI1SQKR0y44bs",
         "youtube": null
@@ -55996,7 +56013,9 @@
       "verificacion": {
         "fecha": "2026-11-13",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "2SDx0PooHZI1SQKR0y44bs",
           "nombre": "Grace Kelly",
@@ -60862,12 +60881,12 @@
       "mazo": "pop-y-rock-latino",
       "artista": "Ricardo Arjona",
       "titulo": "Historia de taxi",
-      "anio": 1992,
+      "anio": 1994,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "4qmXbnmZxZy9pavpf3YfP5",
         "youtube": null
@@ -60877,7 +60896,9 @@
       "verificacion": {
         "fecha": "2026-11-13",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "4qmXbnmZxZy9pavpf3YfP5",
           "nombre": "Historia de Taxi",
@@ -64791,13 +64812,13 @@
       "mazo": "pop-y-rock-latino",
       "artista": "Ricardo Arjona",
       "titulo": "Señora de las cuatro décadas",
-      "anio": 1992,
+      "anio": 1994,
       "pelicula": null,
       "fuera": false,
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": "2neWsabATpEgR8XBv4Hqwo",
         "youtube": null
@@ -64807,7 +64828,9 @@
       "verificacion": {
         "fecha": "2026-11-13",
         "estado": "ok",
-        "motivos": [],
+        "motivos": [
+          "anio_distinto"
+        ],
         "spotify": {
           "id": "2neWsabATpEgR8XBv4Hqwo",
           "nombre": "Señora de las Cuatro Décadas",
@@ -65071,7 +65094,7 @@
       "mazo": "pop-y-rock-latino",
       "artista": "La Ley",
       "titulo": "Mentira",
-      "anio": 2000,
+      "anio": 2001,
       "pelicula": null,
       "fuera": false,
       "opciones": {
@@ -65088,8 +65111,7 @@
         "fecha": "2026-11-13",
         "estado": "ok",
         "motivos": [
-          "version_dudosa: compilado",
-          "anio_distinto"
+          "version_dudosa: compilado"
         ],
         "spotify": {
           "id": "0EwJqL6TCMcTd8SKJ5T2AL",
@@ -67344,7 +67366,7 @@
       "mazo": "rock-en-ingles",
       "artista": "Fleetwood Mac",
       "titulo": "Go Your Own Way",
-      "anio": 1977,
+      "anio": 1976,
       "fuera": false,
       "opciones": {
         "fuera": false,
@@ -67360,8 +67382,7 @@
         "fecha": "2026-11-14",
         "estado": "ok",
         "motivos": [
-          "solo_remaster",
-          "anio_distinto"
+          "solo_remaster"
         ],
         "spotify": {
           "id": "07GvNcU1WdyZJq3XxP0kZa",
@@ -77379,12 +77400,12 @@
       "mazo": "rock-nacional",
       "artista": "Divididos",
       "titulo": "Spaghetti del rock",
-      "anio": 1991,
+      "anio": 2000,
       "spotify": null,
       "duracion_ms": 212880,
       "verificacion": {
         "fecha": "2026-11-12",
-        "estado": "revisar",
+        "estado": "ok",
         "motivos": [
           "no_musicbrainz"
         ],
@@ -77402,7 +77423,7 @@
       "opciones": {
         "fuera": false,
         "reserva": false,
-        "okAnio": false,
+        "okAnio": true,
         "okVersion": false,
         "spotify": null,
         "youtube": "JrGLUIkA4dk"
@@ -80799,7 +80820,7 @@
       "mazo": "rock-nacional",
       "artista": "Tan Biónica",
       "titulo": "Arruinarse",
-      "anio": 2009,
+      "anio": 2007,
       "pelicula": null,
       "fuera": false,
       "opciones": {
@@ -80816,8 +80837,7 @@
         "fecha": "2026-11-13",
         "estado": "ok",
         "motivos": [
-          "disco_posterior",
-          "anio_distinto"
+          "disco_posterior"
         ],
         "spotify": {
           "id": "6HxlzF7mGw1N713BL3xGZm",
@@ -84656,7 +84676,7 @@
       "mazo": "series-y-tv",
       "artista": "Badfinger",
       "titulo": "Baby Blue",
-      "anio": 1972,
+      "anio": 1971,
       "pelicula": "Breaking Bad",
       "fuera": false,
       "opciones": {
@@ -84672,9 +84692,7 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "6S3JlDAGk3uu3NtZbPnuhS",
           "nombre": "Baby Blue - Remastered 2010",
@@ -85453,7 +85471,7 @@
       "mazo": "series-y-tv",
       "artista": "Paula Cole",
       "titulo": "I Don't Want to Wait",
-      "anio": 1997,
+      "anio": 1996,
       "pelicula": "Dawson's Creek",
       "fuera": false,
       "opciones": {
@@ -85469,9 +85487,7 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "5MDQNJ7SZTytJwCbWKqJDL",
           "nombre": "I Don't Want to Wait",
@@ -86062,7 +86078,7 @@
       "mazo": "series-y-tv",
       "artista": "Fever Ray",
       "titulo": "If I Had a Heart",
-      "anio": 2009,
+      "anio": 2008,
       "pelicula": "Vikingos / Vikings",
       "fuera": false,
       "opciones": {
@@ -86078,9 +86094,7 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "5uuJFjN0COMQawlCpRnh89",
           "nombre": "If I Had a Heart",
@@ -87575,7 +87589,7 @@
       "mazo": "series-y-tv",
       "artista": "The Blind Boys of Alabama",
       "titulo": "Way Down in the Hole",
-      "anio": 2002,
+      "anio": 2001,
       "pelicula": "The Wire",
       "fuera": false,
       "opciones": {
@@ -87591,9 +87605,7 @@
       "verificacion": {
         "fecha": "2026-11-27",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "4sQw4mKiMSBvzcuUf7YAiT",
           "nombre": "Way Down In The Hole",
@@ -94475,7 +94487,7 @@
       "mazo": "videojuegos",
       "artista": "Casey Edwards",
       "titulo": "Bury the Light",
-      "anio": 2019,
+      "anio": 2020,
       "pelicula": "Devil May Cry 5",
       "fuera": false,
       "opciones": {
@@ -94492,9 +94504,7 @@
       "verificacion": {
         "fecha": "2026-12-06",
         "estado": "ok",
-        "motivos": [
-          "anio_distinto"
-        ],
+        "motivos": [],
         "spotify": {
           "id": "0FcS0Cpz3tK1DLXIzr6iL2",
           "nombre": "Bury the Light",
