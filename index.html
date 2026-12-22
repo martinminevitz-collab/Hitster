@@ -590,7 +590,7 @@ function newGame(){
   state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;
   ui.angle=null;keepAwake();startTurn();
 }
-/* ---------- cartas especiales: cada tanto (más o menos 1 de cada 6 turnos) la carta del turno sale dorada y cambia una regla ---------- */
+/* ---------- cartas especiales: cada tanto (al azar, en promedio cada 5 o 6 turnos) la carta del turno sale dorada y cambia una regla ---------- */
 const ESP_KEY="hitster-especiales";
 const espOn=()=>{try{return localStorage.getItem(ESP_KEY)!=="no"}catch(e){return true}};
 const ESP={
@@ -605,12 +605,14 @@ const espActual=()=>state&&state.phase!=="win"&&state.esp&&ESP[state.esp]?state.
 /* salen de una bolsa mezclada, así no se repite siempre la misma; en la última vuelta no salen */
 function sortearEsp(){
   if(!state.especiales||state.ultima)return null;
-  state.espEn=(state.espEn==null?3+Math.floor(Math.random()*4):state.espEn)-1;
-  if(state.espEn>0)return null;
-  state.espEn=4+Math.floor(Math.random()*5);
+  // la espera entre una y otra es al azar, y a nadie le toca otra hasta que a todos les haya tocado la misma cantidad
+  const azar=()=>1+Math.floor(Math.random()*8);
+  state.espEn=(state.espEn==null?1+azar():state.espEn)-1;
+  if(state.espEn>0||(cur().esps||0)>Math.min(...state.players.map(p=>p.esps||0)))return null;
   if(!(state.espBolsa||[]).length)state.espBolsa=shuffle(Object.keys(ESP));
   const sirve=k=>k!=="ladron"||state.players.some(p=>p.id!==cur().id&&p.tokens>0); // si nadie tiene fichas no hay a quién robarle
-  const i=state.espBolsa.findIndex(sirve);return i<0?null:state.espBolsa.splice(i,1)[0];
+  const i=state.espBolsa.findIndex(sirve);if(i<0)return null;
+  state.espEn=azar();cur().esps=(cur().esps||0)+1;return state.espBolsa.splice(i,1)[0];
 }
 /* anuncio grande, después del cartel de turno */
 function anunciarEsp(){
