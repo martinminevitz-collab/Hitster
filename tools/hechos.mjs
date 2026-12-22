@@ -3,7 +3,7 @@
  *
  * ¿Cuánto?: lee tools/cuanto/*.txt y arma cuanto.json. Mismo formato, con un número en vez del año:
  *   título corto | número (sin puntos de miles, coma para decimales) | pregunta | dato
- * y arriba "# unidad: metros". El resto (ids por línea, "fuera |", voz) es igual.
+ * y arriba "# unidad: metros". Con "# unidad: tiempo" el número va con su unidad (3 h 14 min, 22 meses…). El resto (ids por línea, "fuera |", voz) es igual.
  *
  * Lee tools/hechos/*.txt (un mazo por archivo) y arma hechos.json.
  * Formato de cada línea:
@@ -30,6 +30,9 @@ import os from "node:os";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = path.join(ROOT, "tools", "hechos");
 const mazos = [], hechos = [], problemas = [];
+// ¿Cuánto dura?: "3 h 14 min", "9,58 s", "22 meses"… pasado a minutos, para poder ordenarlo
+const MINUTOS = { s: 1 / 60, min: 1, h: 60, "día": 1440, "días": 1440, semanas: 10080, meses: 43830, "año": 525960, "años": 525960 };
+const enMinutos = t => { let m = 0; const resto = t.replace(/(\d+(?:,\d+)?) (\S+)/g, (x, n, u) => { m += Number(n.replace(",", ".")) * (MINUTOS[u] || NaN); return ""; }); return resto.trim() ? NaN : m; };
 const DIRC = path.join(ROOT, "tools", "cuanto"), mazosC = [], cantidades = [];
 for (const f of fs.readdirSync(DIRC).filter(f => f.endsWith(".txt")).sort()) {
   const id = "cuanto-" + f.replace(/\.txt$/, "");
@@ -39,10 +42,10 @@ for (const f of fs.readdirSync(DIRC).filter(f => f.endsWith(".txt")).sort()) {
     if (l.startsWith("#")) { const m = l.match(/^#\s*(nombre|unidad):\s*(.*)$/i); if (m) m[1].toLowerCase() === "nombre" ? nombre = m[2].trim() : unidad = m[2].trim(); continue; }
     n++;
     const p = l.split("|").map(x => x.trim()), fuera = p[0].toLowerCase() === "fuera"; if (fuera) p.shift();
-    const [titulo, v, titular, dato = ""] = p, valor = /^\d+(,\d+)?$/.test(v || "") ? Number(v.replace(",", ".")) : NaN;
+    const [titulo, v, titular, dato = ""] = p, tiempo = unidad === "tiempo", valor = tiempo ? +enMinutos(v || "").toFixed(4) : /^\d+(,\d+)?$/.test(v || "") ? Number(v.replace(",", ".")) : NaN;
     if (!titulo || !titular || !(valor > 0)) { problemas.push(`${f} línea ${n}: falta el título, el número o la pregunta`); continue; }
-    if (titular.replace(/(\d)\.(?=\d{3})/g, "$1").split(/[^\d,]+/).includes(v)) problemas.push(`${f} línea ${n}: la pregunta dice el número (${v})`);
-    cantidades.push({ id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, titulo, valor, unidad, titular, dato: dato || null, fuera });
+    if (tiempo ? titular.includes(v) : titular.replace(/(\d)\.(?=\d{3})/g, "$1").split(/[^\d,]+/).includes(v)) problemas.push(`${f} línea ${n}: la pregunta dice el número (${v})`);
+    cantidades.push({ id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, titulo, valor, ...(tiempo ? { texto: v } : {}), unidad, titular, dato: dato || null, fuera });
   }
   mazosC.push({ id, nombre });
 }

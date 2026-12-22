@@ -1,0 +1,82 @@
+# nombre: ¿Cuánto mide de alto?
+# unidad: cm
+# formato: título corto | centímetros | pregunta | dato
+# Son las alturas que figuran publicadas (en los famosos siempre hay uno o dos centímetros de discusión).
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Lionel Messi | 170 | ¿Cuánto mide de alto Lionel Messi? | De chico hizo un tratamiento para crecer.
+Diego Maradona | 165 | ¿Cuánto medía de alto Diego Maradona? | Con esa altura le ganó de arriba a Shilton… con la mano.
+Shakira | 157 | ¿Cuánto mide de alto Shakira? | Es de Barranquilla, Colombia.
+Emanuel Ginóbili | 198 | ¿Cuánto mide de alto Manu Ginóbili? | Ganó cuatro anillos de la NBA.
+Cristiano Ronaldo | 187 | ¿Cuánto mide de alto Cristiano Ronaldo? | Saltando llegó a cabecear a más de dos metros y medio.
+Neymar | 175 | ¿Cuánto mide de alto Neymar? | Es el máximo goleador de la selección de Brasil.
+Kylian Mbappé | 178 | ¿Cuánto mide de alto Kylian Mbappé? | Salió campeón del mundo a los 19.
+Erling Haaland | 195 | ¿Cuánto mide de alto Erling Haaland? | El papá también era futbolista.
+Dibu Martínez | 195 | ¿Cuánto mide de alto el Dibu Martínez? | Es de Mar del Plata.
+Luis Scola | 206 | ¿Cuánto mide de alto Luis Scola? | Jugó cinco Juegos Olímpicos.
+Michael Jordan | 198 | ¿Cuánto mide de alto Michael Jordan? | De adolescente lo dejaron afuera del equipo principal de la escuela.
+LeBron James | 206 | ¿Cuánto mide de alto LeBron James? | Es el máximo goleador de la NBA.
+Shaquille O'Neal | 216 | ¿Cuánto mide de alto Shaquille O'Neal? | Llegó a romper tableros enteros.
+Yao Ming | 229 | ¿Cuánto mide de alto Yao Ming? | El papá y la mamá también jugaban al básquet.
+Muggsy Bogues | 160 | ¿Cuánto mide de alto Muggsy Bogues, el jugador más bajo de la historia de la NBA? | Jugó 14 temporadas.
+Victor Wembanyama | 224 | ¿Cuánto mide de alto Victor Wembanyama? | Fue el número uno del draft de 2023.
+Stephen Curry | 188 | ¿Cuánto mide de alto Stephen Curry? | Es el que más triples metió en la NBA.
+Juan Martín del Potro | 198 | ¿Cuánto mide de alto Juan Martín del Potro? | Ganó el US Open de 2009.
+Rafael Nadal | 185 | ¿Cuánto mide de alto Rafael Nadal? | Mide lo mismo que Federer.
+Novak Djokovic | 188 | ¿Cuánto mide de alto Novak Djokovic? | Ganó 24 Grand Slams.
+Diego Schwartzman | 170 | ¿Cuánto mide de alto el Peque Schwartzman? | Llegó a ser número 8 del mundo.
+Gabriela Sabatini | 175 | ¿Cuánto mide de alto Gabriela Sabatini? | Ganó el US Open de 1990.
+Usain Bolt | 195 | ¿Cuánto mide de alto Usain Bolt? | Corría los 100 metros en 41 pasos.
+Michael Phelps | 193 | ¿Cuánto mide de alto Michael Phelps? | Tiene los brazos más largos que su altura.
+Simone Biles | 142 | ¿Cuánto mide de alto Simone Biles? | Hay saltos que llevan su nombre.
+Muhammad Ali | 191 | ¿Cuánto medía de alto Muhammad Ali? | Antes se llamaba Cassius Clay.
+Mike Tyson | 178 | ¿Cuánto mide de alto Mike Tyson? | Era bajo para ser peso pesado.
+Pelé | 173 | ¿Cuánto medía de alto Pelé? | En la final de México 70 hizo un gol de cabeza.
+Roberto Carlos | 168 | ¿Cuánto mide de alto Roberto Carlos, el futbolista? | Es el del tiro libre con comba imposible a Francia.
+Peter Crouch | 201 | ¿Cuánto mide de alto Peter Crouch, el delantero inglés? | Festejaba bailando como un robot.
+Zlatan Ibrahimović | 195 | ¿Cuánto mide de alto Zlatan Ibrahimović? | Es cinturón negro de taekwondo.
+Lady Gaga | 155 | ¿Cuánto mide de alto Lady Gaga? | Usó tacos de más de 20 centímetros.
+Bad Bunny | 180 | ¿Cuánto mide de alto Bad Bunny? | Trabajaba embolsando en un supermercado.
+Taylor Swift | 180 | ¿Cuánto mide de alto Taylor Swift? | El nombre es por el cantante James Taylor.
+Bruno Mars | 165 | ¿Cuánto mide de alto Bruno Mars? | De chico imitaba a Elvis en Hawái.
+Rihanna | 173 | ¿Cuánto mide de alto Rihanna? | Es de Barbados.
+Madonna | 164 | ¿Cuánto mide de alto Madonna? | Llegó a Nueva York con 35 dólares.
+Freddie Mercury | 177 | ¿Cuánto medía de alto Freddie Mercury? | Había nacido en Zanzíbar.
+Michael Jackson | 175 | ¿Cuánto medía de alto Michael Jackson? | Patentó unos zapatos para inclinarse 45 grados.
+Prince | 158 | ¿Cuánto medía de alto Prince? | Casi siempre usaba tacos.
+Kylie Minogue | 152 | ¿Cuánto mide de alto Kylie Minogue? | Mide lo mismo que Dolly Parton.
+Snoop Dogg | 193 | ¿Cuánto mide de alto Snoop Dogg? | El apodo es por Snoopy.
+Charly García | 194 | ¿Cuánto mide de alto Charly García? | Una vez se tiró a una pileta desde un noveno piso.
+Lali Espósito | 153 | ¿Cuánto mide de alto Lali Espósito? | De chica trabajó en las novelas de Cris Morena.
+Tini Stoessel | 165 | ¿Cuánto mide de alto Tini Stoessel? | Se hizo famosa con «Violetta».
+Ricky Martin | 188 | ¿Cuánto mide de alto Ricky Martin? | Para entrar a Menudo lo rechazaron dos veces por bajito.
+Tom Cruise | 170 | ¿Cuánto mide de alto Tom Cruise? | Hace él mismo sus escenas de riesgo.
+Danny DeVito | 147 | ¿Cuánto mide de alto Danny DeVito? | En «Gemelos» hacía de mellizo de Schwarzenegger.
+Peter Dinklage | 135 | ¿Cuánto mide de alto Peter Dinklage, el Tyrion de «Game of Thrones»? | Ganó cuatro Emmys por ese papel.
+La Roca | 196 | ¿Cuánto mide de alto Dwayne Johnson, la Roca? | Antes de la lucha jugó al fútbol americano.
+Arnold Schwarzenegger | 188 | ¿Cuánto mide de alto Arnold Schwarzenegger? | Fue siete veces Mister Olympia.
+Sylvester Stallone | 177 | ¿Cuánto mide de alto Sylvester Stallone? | Escribió el guion de «Rocky».
+Daniel Radcliffe | 165 | ¿Cuánto mide de alto Daniel Radcliffe, el de «Harry Potter»? | Lo eligieron a los 11 años.
+Elijah Wood | 168 | ¿Cuánto mide de alto Elijah Wood, el que hacía de Frodo? | En la película, Frodo mide poco más de un metro.
+Ricardo Darín | 172 | ¿Cuánto mide de alto Ricardo Darín? | Empezó a actuar de chico.
+Susana Giménez | 154 | ¿Cuánto mide de alto Susana Giménez? | Antes de la tele fue modelo.
+Nicole Kidman | 180 | ¿Cuánto mide de alto Nicole Kidman? | Le lleva diez centímetros a su ex, Tom Cruise.
+Zendaya | 178 | ¿Cuánto mide de alto Zendaya? | Le lleva unos centímetros a Tom Holland.
+Salma Hayek | 157 | ¿Cuánto mide de alto Salma Hayek? | Fue nominada al Oscar por hacer de Frida Kahlo.
+Brad Pitt | 180 | ¿Cuánto mide de alto Brad Pitt? | Trabajó disfrazado de pollo.
+Verne Troyer | 81 | ¿Cuánto medía de alto Verne Troyer, el Mini Yo de «Austin Powers»? | También actuó en la primera «Harry Potter».
+Peter Mayhew | 221 | ¿Cuánto medía de alto Peter Mayhew, el que hacía de Chewbacca? | Antes de «Star Wars» trabajaba en un hospital.
+Robert Wadlow | 272 | ¿Cuánto medía de alto Robert Wadlow, el hombre más alto de la historia? | Murió a los 22 años.
+Sultan Kösen | 251 | ¿Cuánto mide de alto Sultan Kösen, el hombre vivo más alto del mundo? | Es turco.
+Chandra Bahadur Dangi | 54,6 | ¿Cuánto medía de alto Chandra Bahadur Dangi, el hombre más bajo de la historia? | Era de Nepal y vivió 75 años.
+Napoleón | 169 | ¿Cuánto medía de alto Napoleón? | No era bajito: es un mito.
+Abraham Lincoln | 193 | ¿Cuánto medía de alto Abraham Lincoln? | Es el presidente más alto que tuvo Estados Unidos.
+Barack Obama | 187 | ¿Cuánto mide de alto Barack Obama? | Hizo poner líneas de básquet en la cancha de tenis de la Casa Blanca.
+Donald Trump | 190 | ¿Cuánto mide de alto Donald Trump? | Es la altura que figura en sus chequeos médicos.
+Vladimir Putin | 170 | ¿Cuánto mide de alto Vladimir Putin? | Es yudoca.
+Lady Di | 178 | ¿Cuánto medía de alto Lady Di? | Medía casi lo mismo que Carlos.
+Isabel II | 163 | ¿Cuánto medía de alto la reina Isabel Segunda de Inglaterra? | Usaba colores fuertes para que la vieran entre la gente.
+Marilyn Monroe | 166 | ¿Cuánto medía de alto Marilyn Monroe? | Su nombre era Norma Jeane.
+Gandhi | 164 | ¿Cuánto medía de alto Mahatma Gandhi? | Era abogado.
+Charles de Gaulle | 196 | ¿Cuánto medía de alto Charles de Gaulle? | En la escuela militar le decían «el gran espárrago».
+Pablo Picasso | 163 | ¿Cuánto medía de alto Pablo Picasso? | Su nombre completo tiene más de quince palabras.
+Bruce Lee | 172 | ¿Cuánto medía de alto Bruce Lee? | También fue campeón de chachachá.

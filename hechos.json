@@ -715,7 +715,8 @@
    "titular": "Yuri Gagarin es el primer ser humano en viajar al espacio",
    "dato": "Dio una vuelta a la Tierra.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-002.mp3?h=58568fc7"
+   "voz": "voz/hechos-ciencia-y-espacio-002.mp3?h=5faef4a7",
+   "decir": "Yuri Gagárin es el primer ser humano en viajar al espacio"
   },
   {
    "id": "hechos-ciencia-y-espacio-003",
@@ -1310,7 +1311,8 @@
    "titular": "Se estrena «Violetta» con Tini Stoessel",
    "dato": "La vieron chicos de todo el mundo.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-015.mp3?h=70de8685"
+   "voz": "voz/hechos-cine-y-series-015.mp3?h=ddc710a4",
+   "decir": "Se estrena «Violetta» con Tini Stésel"
   },
   {
    "id": "hechos-cine-y-series-016",
@@ -1477,8 +1479,8 @@
    "titular": "Se estrena «Avengers: Endgame»",
    "dato": "Por un tiempo fue la más taquillera de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-031.mp3?h=38ce005f",
-   "decir": "Se estrena «Avényers: Éndgueim»"
+   "voz": "voz/hechos-cine-y-series-031.mp3?h=3cb16a32",
+   "decir": "Se estrena «Avényers, Éndgueim»"
   },
   {
    "id": "hechos-cine-y-series-032",
@@ -1738,7 +1740,7 @@
    "titulo": "Poliladron",
    "anio": 1995,
    "titular": "Se estrena «Poliladron»",
-   "dato": "Un ladrón que se infiltra en la policía.",
+   "dato": "Con Adrián Suar de ladrón y Laura Novoa de policía.",
    "fuera": false,
    "voz": "voz/hechos-cine-y-series-056.mp3?h=26aee028"
   },
@@ -2018,8 +2020,8 @@
    "titular": "Michael Jordan gana su sexto anillo con los Chicago Bulls",
    "dato": "Con un tiro sobre la hora, en Utah.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-026.mp3?h=561a306b",
-   "decir": "Máikel Yórdan gana su sexto anillo con los Chicágo Buls"
+   "voz": "voz/hechos-deportes-026.mp3?h=eefcd957",
+   "decir": "Máicol Yórdan gana su sexto anillo con los Chicágo Buls"
   },
   {
    "id": "hechos-deportes-027",
@@ -2150,7 +2152,7 @@
    "titulo": "El Topo Gigio de Riquelme",
    "anio": 2001,
    "titular": "Riquelme le hace un gol a River y lo festeja como el Topo Gigio, mirando al palco",
-   "dato": "En la Libertadores, en la Bombonera.",
+   "dato": "En un 3 a 0 por el Clausura, en la Bombonera.",
    "fuera": false,
    "voz": "voz/hechos-deportes-039.mp3?h=c1660c50"
   },
@@ -2522,8 +2524,8 @@
    "titular": "Michael Jordan, Magic Johnson y Larry Bird juegan juntos en los Juegos Olímpicos: el primer «Dream Team»",
    "dato": "En Barcelona; ganaron todos los partidos por más de 30 puntos.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-075.mp3?h=30f6db96",
-   "decir": "Máikel Yórdan, Mállic Yónson y Lárri Berd juegan juntos en los Juegos Olímpicos: el primer «Drim Tim»"
+   "voz": "voz/hechos-deportes-075.mp3?h=86f8b987",
+   "decir": "Máicol Yórdan, Mállic Yónson y Lárri Berd juegan juntos en los Juegos Olímpicos: el primer «Drim Tim»"
   },
   {
    "id": "hechos-deportes-076",
@@ -3009,8 +3011,8 @@
    "titular": "Michael Jordan vuelve a los Chicago Bulls después de probar con el béisbol",
    "dato": "Lo anunció con dos palabras: «I'm back».",
    "fuera": false,
-   "voz": "voz/hechos-deportes-121.mp3?h=24bb3125",
-   "decir": "Máikel Yórdan vuelve a los Chicágo Buls después de probar con el béisbol"
+   "voz": "voz/hechos-deportes-121.mp3?h=44d817c5",
+   "decir": "Máicol Yórdan vuelve a los Chicágo Buls después de probar con el béisbol"
   },
   {
    "id": "hechos-deportes-122",
@@ -3052,8 +3054,8 @@
    "titular": "Muere Michael Jackson, el rey del pop",
    "dato": "Estaba ensayando para su gira de despedida.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-001.mp3?h=7ded4118",
-   "decir": "Muere Máikel Yákson, el rey del pop"
+   "voz": "voz/hechos-famosos-001.mp3?h=3a0a90e2",
+   "decir": "Muere Máicol Yácson, el rey del pop"
   },
   {
    "id": "hechos-famosos-002",
@@ -3126,7 +3128,7 @@
    "titulo": "Muere Sandro",
    "anio": 2010,
    "titular": "Muere Sandro y miles de personas lo despiden en el Congreso",
-   "dato": "Meses antes había recibido un trasplante de corazón y pulmones.",
+   "dato": "Un mes y medio antes había recibido un trasplante de corazón y pulmones.",
    "fuera": false,
    "voz": "voz/hechos-famosos-008.mp3?h=16a052c9"
   },
@@ -3495,7 +3497,7 @@
    "dato": "Con la gira «Dangerous».",
    "fuera": true,
    "voz": "voz/hechos-famosos-043.mp3?h=5bbcb448",
-   "decir": "Máikel Yákson toca en River"
+   "decir": "Máicol Yácson toca en River"
   },
   {
    "id": "hechos-famosos-044",
@@ -3685,8 +3687,8 @@
    "titular": "Michael Jackson saca «Thriller»",
    "dato": "Es el disco más vendido de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-061.mp3?h=51a1e604",
-   "decir": "Máikel Yákson saca «Zríler»"
+   "voz": "voz/hechos-famosos-061.mp3?h=7f461ba5",
+   "decir": "Máicol Yácson saca «Zríler»"
   },
   {
    "id": "hechos-famosos-062",
@@ -3728,7 +3730,8 @@
    "titular": "Se estrena «Violetta» con Tini Stoessel",
    "dato": "La vieron chicos de todo el mundo.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-065.mp3?h=70de8685"
+   "voz": "voz/hechos-famosos-065.mp3?h=70de8685",
+   "decir": "Se estrena «Violetta» con Tini Stésel"
   },
   {
    "id": "hechos-famosos-066",
@@ -3954,7 +3957,8 @@
    "titular": "Lady Gaga va a una premiación con un vestido hecho de carne",
    "dato": "Fue en los premios de MTV.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-087.mp3?h=5eb628b0"
+   "voz": "voz/hechos-famosos-087.mp3?h=c4702023",
+   "decir": "Léidi Gaga va a una premiación con un vestido hecho de carne"
   },
   {
    "id": "hechos-famosos-088",
@@ -3986,8 +3990,8 @@
    "titular": "Michael Jackson muestra a su bebé por el balcón de un hotel",
    "dato": "Fue en Berlín.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-090.mp3?h=ac0be706",
-   "decir": "Máikel Yákson muestra a su bebé por el balcón de un hotel"
+   "voz": "voz/hechos-famosos-090.mp3?h=bb867e83",
+   "decir": "Máicol Yácson muestra a su bebé por el balcón de un hotel"
   },
   {
    "id": "hechos-famosos-091",
@@ -4902,7 +4906,7 @@
    "titulo": "La máquina de escribir",
    "anio": 1868,
    "titular": "Se patenta la máquina de escribir",
-   "dato": "Ahí nació el teclado QWERTY.",
+   "dato": "El teclado QWERTY llegó unos años después.",
    "fuera": false,
    "voz": "voz/hechos-inventos-025.mp3?h=03d83a52"
   },
@@ -5888,7 +5892,8 @@
    "titular": "Barack Obama gana la elección y es el primer presidente negro de Estados Unidos",
    "dato": "Asumió en enero del año siguiente.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-011.mp3?h=9fe542f7"
+   "voz": "voz/hechos-mundo-011.mp3?h=f39beb44",
+   "decir": "Barák Obama gana la elección y es el primer presidente negro de Estados Unidos"
   },
   {
    "id": "hechos-mundo-012",
@@ -6361,7 +6366,8 @@
    "titular": "Yuri Gagarin es el primer ser humano en viajar al espacio",
    "dato": "Dio una vuelta a la Tierra.",
    "fuera": true,
-   "voz": "voz/hechos-mundo-057.mp3?h=58568fc7"
+   "voz": "voz/hechos-mundo-057.mp3?h=58568fc7",
+   "decir": "Yuri Gagárin es el primer ser humano en viajar al espacio"
   },
   {
    "id": "hechos-mundo-058",
@@ -6525,8 +6531,8 @@
    "titular": "Michael Jackson toca en River",
    "dato": "Con la gira «Dangerous».",
    "fuera": false,
-   "voz": "voz/hechos-musica-005.mp3?h=7f824cbe",
-   "decir": "Máikel Yákson toca en River"
+   "voz": "voz/hechos-musica-005.mp3?h=1229acd1",
+   "decir": "Máicol Yácson toca en River"
   },
   {
    "id": "hechos-musica-006",
@@ -6910,7 +6916,7 @@
    "titulo": "Los Stones en Cuba",
    "anio": 2016,
    "titular": "Los Rolling Stones dan un recital gratis en La Habana",
-   "dato": "Fue el primer show de una gran banda de rock en Cuba.",
+   "dato": "Fueron cientos de miles de personas.",
    "fuera": false,
    "voz": "voz/hechos-musica-041.mp3?h=ae343bde",
    "decir": "Los Rólin Estóuns dan un recital gratis en La Habana"
@@ -7074,8 +7080,8 @@
    "titular": "Rihanna canta en el Super Bowl y muestra que está embarazada",
    "dato": "Volvía a los escenarios después de varios años.",
    "fuera": false,
-   "voz": "voz/hechos-musica-057.mp3?h=28c02bc3",
-   "decir": "Rihanna canta en el Súper Boul y muestra que está embarazada"
+   "voz": "voz/hechos-musica-057.mp3?h=9f1a2b79",
+   "decir": "Riána canta en el Súper Boul y muestra que está embarazada"
   },
   {
    "id": "hechos-musica-058",
@@ -7095,7 +7101,8 @@
    "titular": "Lady Gaga da un recital gratis en la playa de Copacabana",
    "dato": "Fueron unas dos millones de personas.",
    "fuera": false,
-   "voz": "voz/hechos-musica-059.mp3?h=564749a5"
+   "voz": "voz/hechos-musica-059.mp3?h=039763ba",
+   "decir": "Léidi Gaga da un recital gratis en la playa de Copacabana"
   },
   {
    "id": "hechos-musica-060",
