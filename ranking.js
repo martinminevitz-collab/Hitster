@@ -135,8 +135,7 @@ const Ranking = (() => {
     .then(j => { if (j && JSON.stringify(j) !== JSON.stringify(comp)) { comp = j; escribir(COMP, j); avisar(); } }).catch(() => {});
   const local = n => leer(FOTOS, {})[clave(n)] || null;
   // en las fiestas (1 de diciembre al 6 de enero) las fotos del juego llevan gorrito (las arma tools/gorritos.mjs)
-  const navidad = () => { const h = new Date(); return h.getMonth() === 11 || (h.getMonth() === 0 && h.getDate() <= 6); };
-  const deJuego = n => { const c = comp[clave(n)]; return c && c.foto ? BASE + (c.gorro && navidad() ? "navidad/" : "") + c.foto : null; };
+  const deJuego = n => { const c = comp[clave(n)]; return c && c.foto ? BASE + c.foto : null; };
   const foto = n => local(n) || deJuego(n);
   // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
   const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!deJuego(n); };

@@ -438,3 +438,20 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .m-mz3{position:relative;width:58px;height:50px;flex:none}
 .m-mz3 i{position:absolute;left:14px;top:4px;width:30px;height:42px;border-radius:6px;border:2px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.35)}
 .m-mz3 i:nth-child(1){background:#1ED760;transform:rotate(-18deg) translateX(-12px)}.m-mz3 i:nth-child(2){background:#FFB547}.m-mz3 i:nth-child(3){background:#FF5DA2;transform:rotate(18deg) translateX(12px)}
+
+/* Modo Navidad: una escena por color de jugador (tools/escenas-navidad.mjs) detrás de la foto, en vez del color liso */
+.navidad [style*="--pc:#B8362E"],.navidad [style*="--pc: #B8362E"]{--esc:url(fondos/nav-1.svg)}
+.navidad [style*="--pc:#2A5DA8"],.navidad [style*="--pc: #2A5DA8"]{--esc:url(fondos/nav-2.svg)}
+.navidad [style*="--pc:#2E7D4F"],.navidad [style*="--pc: #2E7D4F"]{--esc:url(fondos/nav-3.svg)}
+.navidad [style*="--pc:#D9A21E"],.navidad [style*="--pc: #D9A21E"]{--esc:url(fondos/nav-4.svg)}
+.navidad [style*="--pc:#7A4FA6"],.navidad [style*="--pc: #7A4FA6"]{--esc:url(fondos/nav-5.svg)}
+.navidad [style*="--pc:#D46F2A"],.navidad [style*="--pc: #D46F2A"]{--esc:url(fondos/nav-6.svg)}
+.navidad [style*="--pc:#1F8A8A"],.navidad [style*="--pc: #1F8A8A"]{--esc:url(fondos/nav-7.svg)}
+.navidad [style*="--pc:#C2507E"],.navidad [style*="--pc: #C2507E"]{--esc:url(fondos/nav-8.svg)}
+.navidad .xl:not(.xlv) .xlc{background:var(--esc,none) center/cover var(--pc)}
+.navidad .rtile.on .rfoto,.navidad .prow .dot.conf{background:var(--esc,none) center/cover var(--pc)}
+/* la persona un poco más chica, así se ve la escena */
+.navidad .xl.st:not(.xlv) .xlw img{transform:scale(.94)}
+.navidad .tag .dot,.navidad .fcara{background-size:86%,cover!important;background-position:50% 100%,center!important;background-repeat:no-repeat!important}
+.navidad .rtile.on .rfoto.st img{transform:scale(.9)}
+.navidad .prow .dot.conf img{transform:scale(.88);transform-origin:50% 100%}

@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261222b">
+<link rel="stylesheet" href="menu.css?v=20261222c">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -386,7 +386,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261222b"></script>
+<script src="ranking.js?v=20261222c"></script>
 <script src="menu.js?v=20261222b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
@@ -919,7 +919,7 @@ function fitLine(n,on,seat){
   return{slim:true,cw:big,big,w:Math.round(w),h,fs:Math.round(Math.min(w*.72,(h-10)/2.5,20))};
 }
 /* carita del jugador: su foto si tiene (guardada en este dispositivo), si no la inicial sobre su color */
-const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f})`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
+const caraHTML=(p,cls="dot")=>{const f=!state||!state.equipos?Ranking.foto(p.name):null;return `<span class="${cls}" style="--pc:${p.color}${f?`;background-image:url(${f}),var(--esc,none)`:""}">${f?"":esc((p.name.trim()[0]||"?").toUpperCase())}</span>`};
 /* foto en grande: si no tiene fondo (PNG), la cabeza sale por arriba del círculo de su color, como un sticker */
 const fotoXL=(p,cls="",tipo,quien)=>{quien=quien||(!state||!state.equipos?p.name:null);const f=quien?Ranking.foto(quien):null,st=f&&Ranking.sticker(quien),v=quien&&tipo?Ranking.video(quien,tipo):null,vt=v&&Ranking.videoTam(quien,tipo);
   return `<span class="xl ${st&&!v?"st":""} ${v?"xlv":""} ${cls}" style="--pc:${p.color}"><i class="xlc">${f||v?"":esc(((quien||p.name).trim()[0]||"?").toUpperCase())}</i>${v?`<video class="xli" src="${v}"${vt?` style="aspect-ratio:${vt[0]}/${vt[1]}"`:""} autoplay muted loop playsinline preload="auto"></video>`:f?(st?`<span class="xlw"><img src="${f}" alt=""></span>`:`<img class="xli" src="${f}" alt="">`):""}</span>`};
@@ -1225,7 +1225,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Navidad"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Modo Navidad"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1287,6 +1287,8 @@ function render(){
   const menu=ui.screen==="menu"||ui.screen==="ranking";
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
   const pant=menu?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
+  // Modo Navidad: detrás de las fotos van escenas navideñas en vez del color liso (menu.css)
+  document.body.classList.toggle("navidad",!menu&&(state?state.fondo:fondoGuardado())==="navidad");
   ponerFondo(state&&(pant==="game"||pant==="win")&&state.fondo||"");
   $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}

@@ -7,8 +7,7 @@
   "festejo": "ana-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "ana-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "dora": {
   "nombre": "Dora",
@@ -18,8 +17,7 @@
   "festejoTam": "360x450",
   "robo": "dora-robo.mp4",
   "roboTam": "360x450",
-  "foto": "dora.webp",
-  "gorro": true
+  "foto": "dora.webp"
  },
  "fede": {
   "nombre": "Fede",
@@ -29,8 +27,7 @@
   "canje": "fede-canje.mp4",
   "roboTam": "360x450",
   "festejoTam": "360x450",
-  "canjeTam": "360x450",
-  "gorro": true
+  "canjeTam": "360x450"
  },
  "fer": {
   "nombre": "Fer",
@@ -40,8 +37,7 @@
   "festejo": "fer-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "fer-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "fran": {
   "nombre": "Fran",
@@ -51,8 +47,7 @@
   "canje": "fran-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "gabi": {
   "nombre": "Gabi",
@@ -62,8 +57,7 @@
   "festejo": "gabi-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "gabi-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "gerto": {
   "nombre": "Gerto",
@@ -73,8 +67,7 @@
   "festejo": "gerto-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "gerto-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "giuly": {
   "nombre": "Giuly",
@@ -84,8 +77,7 @@
   "canje": "giuly-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "gla": {
   "nombre": "Gla",
@@ -95,8 +87,7 @@
   "robo": "gla-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "huevo": {
   "nombre": "Huevo",
@@ -106,8 +97,7 @@
   "robo": "huevo-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x452",
-  "canjeTam": "360x452",
-  "gorro": true
+  "canjeTam": "360x452"
  },
  "judith": {
   "nombre": "Judith",
@@ -117,8 +107,7 @@
   "robo": "judith-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "juli": {
   "nombre": "Juli",
@@ -128,8 +117,7 @@
   "festejoTam": "360x450",
   "robo": "juli-robo.mp4",
   "roboTam": "360x450",
-  "foto": "juli.webp",
-  "gorro": true
+  "foto": "juli.webp"
  },
  "maggie": {
   "nombre": "Maggie",
@@ -139,8 +127,7 @@
   "canje": "maggie-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "majo": {
   "nombre": "Majo",
@@ -150,8 +137,7 @@
   "festejo": "majo-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "majo-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "marcos": {
   "nombre": "Marcos",
@@ -161,8 +147,7 @@
   "robo": "marcos-robo.mp4",
   "roboTam": "360x476",
   "festejoTam": "360x476",
-  "canjeTam": "360x476",
-  "gorro": true
+  "canjeTam": "360x476"
  },
  "marto": {
   "nombre": "Marto",
@@ -172,8 +157,7 @@
   "canje": "marto-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "mati": {
   "nombre": "Mati",
@@ -183,8 +167,7 @@
   "festejo": "mati-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "mati-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "milo": {
   "nombre": "Milo",
@@ -194,8 +177,7 @@
   "festejo": "milo-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "milo-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "nahue": {
   "nombre": "Nahue",
@@ -205,8 +187,7 @@
   "canje": "nahue-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "pipe": {
   "nombre": "Pipe",
@@ -229,8 +210,7 @@
   "festejo": "raquel-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "raquel-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "roxana": {
   "nombre": "Roxana",
@@ -240,8 +220,7 @@
   "robo": "roxana-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "sofi": {
   "nombre": "Sofi",
@@ -251,8 +230,7 @@
   "canje": "sofi-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "tano": {
   "nombre": "Tano",
@@ -262,8 +240,7 @@
   "canje": "tano-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454",
-  "gorro": true
+  "canjeTam": "360x454"
  },
  "tomi": {
   "nombre": "Tomi",
@@ -273,8 +250,7 @@
   "festejo": "tomi-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "tomi-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  },
  "vane": {
   "nombre": "Vane",
@@ -284,7 +260,6 @@
   "festejo": "vane-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "vane-robo.mp4",
-  "roboTam": "360x450",
-  "gorro": true
+  "roboTam": "360x450"
  }
 }
