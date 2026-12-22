@@ -1,0 +1,140 @@
+# nombre: Nacimientos
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Lionel Messi | 1987 | Nace Lionel Messi en Rosario | Cumple años el 24 de junio, el mismo día que Riquelme.
+Diego Maradona | 1960 | Nace Diego Maradona en Lanús | Creció en Villa Fiorito.
+Mirtha Legrand | 1927 | Nace Mirtha Legrand en Villa Cañás | Nació con una melliza, Silvia.
+Susana Giménez | 1944 | Nace Susana Giménez en Buenos Aires | Se hizo famosa con la publicidad del «shock» de un jabón.
+Moria Casán | 1946 | Nace Moria Casán | Su nombre es Ana María Casanova.
+Marcelo Tinelli | 1960 | Nace Marcelo Tinelli en Bolívar | Es del mismo año que Maradona.
+Charly García | 1951 | Nace Charly García en Caballito | A los 12 años ya era profesor de piano.
+Gustavo Cerati | 1959 | Nace Gustavo Cerati | Conoció a Zeta Bosio en la facultad.
+Luis Alberto Spinetta | 1950 | Nace Luis Alberto Spinetta | El Día Nacional del Músico es por su cumpleaños.
+Fito Páez | 1963 | Nace Fito Páez en Rosario | Su mamá era pianista.
+Andrés Calamaro | 1961 | Nace Andrés Calamaro | A los 17 grabó por primera vez en un disco.
+Sandro | 1945 | Nace Sandro | Su nombre era Roberto Sánchez.
+Gilda | 1961 | Nace Gilda, la cantante de «No me arrepiento de este amor» | Su nombre era Miriam Alejandra Bianchi.
+Rodrigo | 1973 | Nace el Potro Rodrigo en Córdoba | Su apellido era Bueno.
+Mercedes Sosa | 1935 | Nace Mercedes Sosa en Tucumán | Fue un 9 de julio.
+Carlos Gardel | 1890 | Nace Carlos Gardel, según su partida de nacimiento francesa | Es la fecha del registro de Toulouse; en Uruguay sostienen otra.
+Evita | 1919 | Nace Eva Duarte, la futura Evita | Llegó a Buenos Aires a los 15 para ser actriz.
+José de San Martín | 1778 | Nace José de San Martín en Yapeyú | De chico se fue a vivir a España.
+Manuel Belgrano | 1770 | Nace Manuel Belgrano en Buenos Aires | Es del mismo año que Beethoven.
+Domingo F. Sarmiento | 1811 | Nace Domingo Faustino Sarmiento en San Juan | Fue nueve meses después de la Revolución de Mayo.
+Jorge Luis Borges | 1899 | Nace Jorge Luis Borges en Buenos Aires | Aprendió a leer en inglés antes que en castellano.
+Julio Cortázar | 1914 | Nace Julio Cortázar en Bruselas | El papá trabajaba en la embajada argentina.
+Quino | 1932 | Nace Quino, el creador de Mafalda, en Mendoza | Su nombre era Joaquín Lavado.
+El Che Guevara | 1928 | Nace Ernesto «Che» Guevara en Rosario | De chico tenía asma.
+El papa Francisco | 1936 | Nace Jorge Bergoglio, el futuro papa Francisco, en Flores | Era hincha de San Lorenzo.
+René Favaloro | 1923 | Nace René Favaloro en La Plata | Fue médico rural en La Pampa.
+Juan Manuel Fangio | 1911 | Nace Juan Manuel Fangio en Balcarce | Ganó su primer título de Fórmula 1 a los 40.
+Ricardo Darín | 1957 | Nace Ricardo Darín | El papá y la mamá también eran actores.
+Guillermo Francella | 1955 | Nace Guillermo Francella | Es fanático de Racing.
+Emanuel Ginóbili | 1977 | Nace Manu Ginóbili en Bahía Blanca | Sus dos hermanos también jugaron al básquet.
+Gabriela Sabatini | 1970 | Nace Gabriela Sabatini | A los 14 ya era profesional.
+Juan Martín del Potro | 1988 | Nace Juan Martín del Potro en Tandil | Ganó el US Open nueve días antes de cumplir 21.
+Juan Román Riquelme | 1978 | Nace Juan Román Riquelme | Fue la víspera de la final del Mundial 78.
+Dibu Martínez | 1992 | Nace el Dibu Martínez en Mar del Plata | El apodo es por un dibujito de la tele.
+Julián Álvarez | 2000 | Nace Julián Álvarez en Calchín, Córdoba | De chico le decían «la Araña».
+Lali Espósito | 1991 | Nace Lali Espósito | Es de Parque Patricios.
+Tini Stoessel | 1997 | Nace Tini Stoessel | El papá era productor de tele.
+María Becerra | 2000 | Nace María Becerra en Quilmes | Empezó como youtuber.
+Duki | 1996 | Nace Duki, el cantante de trap | Se hizo conocido en las batallas de «El Quinto Escalón».
+Bizarrap | 1998 | Nace Bizarrap | Su nombre es Gonzalo Julián Conde.
+Wanda Nara | 1986 | Nace Wanda Nara | Es la hermana mayor de Zaira.
+Pampita | 1978 | Nace Pampita en General Acha, La Pampa | De ahí el apodo.
+Ricardo Fort | 1968 | Nace Ricardo Fort | El abuelo fundó la fábrica de chocolates Felfort.
+Javier Milei | 1970 | Nace Javier Milei | De joven fue arquero en Chacarita.
+Cristina Kirchner | 1953 | Nace Cristina Fernández, la futura presidenta, en La Plata | Se casó con Néstor a los 22.
+Mauricio Macri | 1959 | Nace Mauricio Macri en Tandil | Fue presidente de Boca antes que del país.
+Franco Colapinto | 2003 | Nace Franco Colapinto en Pilar | A los 14 se fue a vivir solo a Italia para correr.
+Abel Pintos | 1984 | Nace Abel Pintos en Bahía Blanca | León Gieco produjo su primer disco.
+Lionel Scaloni | 1978 | Nace Lionel Scaloni en Pujato | Faltaban dos semanas para el Mundial 78.
+Carlos Bilardo | 1938 | Nace Carlos Bilardo | También es médico.
+Alberto Olmedo | 1933 | Nace Alberto Olmedo en Rosario | Empezó en la tele como técnico.
+María Elena Walsh | 1930 | Nace María Elena Walsh | Escribió «Manuelita la tortuga».
+Astor Piazzolla | 1921 | Nace Astor Piazzolla en Mar del Plata | De chico vivió en Nueva York.
+Luca Prodan | 1953 | Nace Luca Prodan en Roma | Fue al mismo colegio escocés que el príncipe Carlos.
+Palito Ortega | 1941 | Nace Palito Ortega en Tucumán | También fue gobernador de su provincia.
+Natalia Oreiro | 1977 | Nace Natalia Oreiro en Montevideo | En Rusia es una estrella.
+Guillermo Vilas | 1952 | Nace Guillermo Vilas | Se crió en Mar del Plata.
+Milo J | 2006 | Nace Milo J en Morón | Su nombre es Camilo Joaquín Villarruel.
+Shakira | 1977 | Nace Shakira en Barranquilla | Cumple años el 2 de febrero, el mismo día que Piqué.
+Madonna | 1958 | Nace Madonna | Es del mismo año que Michael Jackson y que Prince.
+Michael Jackson | 1958 | Nace Michael Jackson | Fue el octavo de diez hermanos.
+Elvis Presley | 1935 | Nace Elvis Presley en Misisipi | Tenía un hermano gemelo que murió al nacer.
+John Lennon | 1940 | Nace John Lennon en Liverpool | Fue en plena Segunda Guerra Mundial.
+Paul McCartney | 1942 | Nace Paul McCartney en Liverpool | Compuso la melodía de «When I'm Sixty-Four» de adolescente.
+Mick Jagger | 1943 | Nace Mick Jagger | Fue compañero de primaria de Keith Richards.
+Freddie Mercury | 1946 | Nace Freddie Mercury en Zanzíbar | Su nombre era Farrokh Bulsara.
+David Bowie | 1947 | Nace David Bowie en Londres | Cumplía años el mismo día que Elvis.
+Taylor Swift | 1989 | Nace Taylor Swift | Le puso «1989» a un disco.
+Beyoncé | 1981 | Nace Beyoncé en Houston | Es del mismo año que Britney Spears.
+Rihanna | 1988 | Nace Rihanna en Barbados | Es del mismo año que Adele.
+Justin Bieber | 1994 | Nace Justin Bieber en Canadá | Es del mismo año que Bad Bunny.
+Billie Eilish | 2001 | Nace Billie Eilish | Ganó dos Oscar antes de cumplir 23.
+Bad Bunny | 1994 | Nace Bad Bunny en Puerto Rico | El apodo es por una foto suya disfrazado de conejo.
+Luis Miguel | 1970 | Nace Luis Miguel en Puerto Rico | Aunque lo llaman «el Sol de México».
+Ricky Martin | 1971 | Nace Ricky Martin en Puerto Rico | Entró a Menudo a los 12.
+Julio Iglesias | 1943 | Nace Julio Iglesias en Madrid | Fue arquero en las inferiores del Real Madrid.
+Kurt Cobain | 1967 | Nace Kurt Cobain | Murió a los 27.
+Eminem | 1972 | Nace Eminem | Su nombre es Marshall Mathers.
+Lady Gaga | 1986 | Nace Lady Gaga en Nueva York | El nombre viene de «Radio Ga Ga», de Queen.
+Cristiano Ronaldo | 1985 | Nace Cristiano Ronaldo en la isla de Madeira | Le pusieron Ronaldo por Ronald Reagan.
+Kylian Mbappé | 1998 | Nace Kylian Mbappé en París | Fue meses después de que Francia ganara su primer Mundial.
+Lamine Yamal | 2007 | Nace Lamine Yamal | De bebé se sacó una foto con Messi para un calendario.
+Pelé | 1940 | Nace Pelé en Brasil | Le pusieron Edson por Thomas Edison.
+Michael Jordan | 1963 | Nace Michael Jordan | Es del mismo año que Brad Pitt.
+Roger Federer | 1981 | Nace Roger Federer en Basilea | De chico fue alcanzapelotas en el torneo de su ciudad.
+Rafael Nadal | 1986 | Nace Rafael Nadal en Mallorca | Es del mismo año que Usain Bolt.
+Usain Bolt | 1986 | Nace Usain Bolt en Jamaica | De chico prefería el cricket.
+Simone Biles | 1997 | Nace Simone Biles | La criaron sus abuelos.
+Muhammad Ali | 1942 | Nace Cassius Clay, el futuro Muhammad Ali | Empezó a boxear porque le robaron la bici.
+Tom Cruise | 1962 | Nace Tom Cruise | De adolescente pensó en ser cura.
+Leonardo DiCaprio | 1974 | Nace Leonardo DiCaprio en Los Ángeles | Le pusieron el nombre por Leonardo da Vinci.
+Brad Pitt | 1963 | Nace Brad Pitt | Dejó la facultad dos semanas antes de recibirse.
+Angelina Jolie | 1975 | Nace Angelina Jolie | Su papá es el actor Jon Voight.
+Marilyn Monroe | 1926 | Nace Marilyn Monroe | Es del mismo año que la reina Isabel II.
+Charles Chaplin | 1889 | Nace Charles Chaplin en Londres | Nació cuatro días antes que Hitler.
+Walt Disney | 1901 | Nace Walt Disney en Chicago | De chico repartía diarios antes de ir al colegio.
+Steven Spielberg | 1946 | Nace Steven Spielberg | Estrenó «Tiburón» a los 28.
+Al Pacino | 1940 | Nace Al Pacino en Nueva York | Fue papá a los 83.
+Clint Eastwood | 1930 | Nace Clint Eastwood | Siguió dirigiendo películas después de los 90.
+Keanu Reeves | 1964 | Nace Keanu Reeves en Beirut | Se crió en Canadá.
+Johnny Depp | 1963 | Nace Johnny Depp | Quería ser músico.
+Jennifer Aniston | 1969 | Nace Jennifer Aniston | El papá también era actor de telenovelas.
+Julia Roberts | 1967 | Nace Julia Roberts | Es del mismo año que Kurt Cobain.
+Emma Watson | 1990 | Nace Emma Watson en París | Tenía 11 años cuando salió la primera «Harry Potter».
+Zendaya | 1996 | Nace Zendaya en California | Empezó en Disney Channel.
+Millie Bobby Brown | 2004 | Nace Millie Bobby Brown, la de «Stranger Things», en España | Es inglesa, pero nació en Marbella.
+Macaulay Culkin | 1980 | Nace Macaulay Culkin | Tenía 10 años cuando salió «Mi pobre angelito».
+Isabel II | 1926 | Nace la futura reina Isabel II de Inglaterra | Cuando nació, nadie pensaba que iba a ser reina.
+Lady Di | 1961 | Nace Diana Spencer, la futura Lady Di | Se casó a los 20.
+El príncipe Guillermo | 1982 | Nace el príncipe Guillermo de Inglaterra | Fue una semana después de que terminara la guerra de Malvinas.
+Máxima Zorreguieta | 1971 | Nace Máxima Zorreguieta, la futura reina de Holanda, en Buenos Aires | Conoció a Guillermo en Sevilla.
+Albert Einstein | 1879 | Nace Albert Einstein en Alemania | Fue un 14 de marzo, el Día de Pi.
+Napoleón | 1769 | Nace Napoleón Bonaparte en Córcega | La isla era francesa desde hacía solo un año.
+Mozart | 1756 | Nace Wolfgang Amadeus Mozart en Salzburgo | A los 5 ya componía.
+Beethoven | 1770 | Nace Ludwig van Beethoven en Bonn | De grande se quedó sordo.
+Charles Darwin | 1809 | Nace Charles Darwin | Nació el mismo día que Abraham Lincoln.
+Vincent van Gogh | 1853 | Nace Vincent van Gogh en Holanda | Empezó a pintar en serio a los 27.
+Pablo Picasso | 1881 | Nace Pablo Picasso en Málaga | El papá era profesor de dibujo.
+Frida Kahlo | 1907 | Nace Frida Kahlo en Coyoacán | Ella decía que había nacido con la Revolución, tres años después.
+Mahatma Gandhi | 1869 | Nace Mahatma Gandhi en la India | Se casó a los 13.
+Nelson Mandela | 1918 | Nace Nelson Mandela en Sudáfrica | El nombre Nelson se lo puso una maestra.
+Martin Luther King | 1929 | Nace Martin Luther King en Atlanta | Es del mismo año que Ana Frank.
+Ana Frank | 1929 | Nace Ana Frank en Alemania | Le regalaron el diario cuando cumplió 13.
+Barack Obama | 1961 | Nace Barack Obama en Hawái | De chico vivió en Indonesia.
+Donald Trump | 1946 | Nace Donald Trump en Nueva York | Es del mismo año que Moria Casán.
+Vladimir Putin | 1952 | Nace Vladimir Putin en Leningrado | Hoy la ciudad se llama San Petersburgo.
+Bill Gates | 1955 | Nace Bill Gates | Es del mismo año que Steve Jobs.
+Steve Jobs | 1955 | Nace Steve Jobs en San Francisco | Lo adoptaron de bebé.
+Elon Musk | 1971 | Nace Elon Musk en Sudáfrica | A los 12 vendió un videojuego que había programado.
+Mark Zuckerberg | 1984 | Nace Mark Zuckerberg | Creó Facebook a los 19.
+J. K. Rowling | 1965 | Nace J. K. Rowling, la autora de «Harry Potter» | Harry cumple años el mismo día que ella.
+Gabriel García Márquez | 1927 | Nace Gabriel García Márquez en Aracataca | Es del mismo año que Mirtha Legrand.
+Agatha Christie | 1890 | Nace Agatha Christie en Inglaterra | En la Primera Guerra trabajó en una farmacia y aprendió de venenos.
+Stephen Hawking | 1942 | Nace Stephen Hawking en Oxford | Fue justo 300 años después de la muerte de Galileo.
+Greta Thunberg | 2003 | Nace Greta Thunberg en Suecia | A los 15 empezó a faltar al colegio los viernes para protestar.
+Leonardo da Vinci | 1452 | Nace Leonardo da Vinci cerca de Florencia | Fue 40 años antes de que Colón llegara a América.
+William Shakespeare | 1564 | Nace William Shakespeare en Stratford | No se sabe el día exacto, solo el de su bautismo.

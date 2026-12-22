@@ -41,6 +41,10 @@
    "nombre": "Música"
   },
   {
+   "id": "hechos-nacimientos",
+   "nombre": "Nacimientos"
+  },
+  {
    "id": "hechos-tecnologia",
    "nombre": "Tecnología"
   }
@@ -4012,7 +4016,8 @@
    "titular": "Johnny Depp le gana el juicio por difamación a Amber Heard",
    "dato": "Se transmitió en vivo durante semanas.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-092.mp3?h=1aad17d9"
+   "voz": "voz/hechos-famosos-092.mp3?h=03657506",
+   "decir": "Yóni Dep le gana el juicio por difamación a Amber Heard"
   },
   {
    "id": "hechos-famosos-093",
@@ -6139,8 +6144,8 @@
    "titular": "Asesinan a Martin Luther King en Memphis",
    "dato": "Cinco años antes había dicho «Yo tengo un sueño».",
    "fuera": false,
-   "voz": "voz/hechos-mundo-035.mp3?h=68ed603f",
-   "decir": "Asesinan a Martin Lúter King en Ménfis"
+   "voz": "voz/hechos-mundo-035.mp3?h=9d40a672",
+   "decir": "Asesinan a Mártin Lúter King en Ménfis"
   },
   {
    "id": "hechos-mundo-036",
@@ -7070,7 +7075,8 @@
    "titular": "Beyoncé es la primera mujer negra en encabezar Coachella",
    "dato": "El show quedó en el documental «Homecoming».",
    "fuera": false,
-   "voz": "voz/hechos-musica-056.mp3?h=4318e461"
+   "voz": "voz/hechos-musica-056.mp3?h=5d2e93dc",
+   "decir": "Biyonsé es la primera mujer negra en encabezar Coachella"
   },
   {
    "id": "hechos-musica-057",
@@ -7124,6 +7130,1440 @@
    "fuera": false,
    "voz": "voz/hechos-musica-061.mp3?h=95f934df",
    "decir": "Los Rólin Estóuns tocan gratis en Altamont y matan a un espectador"
+  },
+  {
+   "id": "hechos-nacimientos-001",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Lionel Messi",
+   "anio": 1987,
+   "titular": "Nace Lionel Messi en Rosario",
+   "dato": "Cumple años el 24 de junio, el mismo día que Riquelme.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-001.mp3?h=3da92679"
+  },
+  {
+   "id": "hechos-nacimientos-002",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Diego Maradona",
+   "anio": 1960,
+   "titular": "Nace Diego Maradona en Lanús",
+   "dato": "Creció en Villa Fiorito.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-002.mp3?h=fa43e689"
+  },
+  {
+   "id": "hechos-nacimientos-003",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mirtha Legrand",
+   "anio": 1927,
+   "titular": "Nace Mirtha Legrand en Villa Cañás",
+   "dato": "Nació con una melliza, Silvia.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-003.mp3?h=98544b1f"
+  },
+  {
+   "id": "hechos-nacimientos-004",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Susana Giménez",
+   "anio": 1944,
+   "titular": "Nace Susana Giménez en Buenos Aires",
+   "dato": "Se hizo famosa con la publicidad del «shock» de un jabón.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-004.mp3?h=6224d25f"
+  },
+  {
+   "id": "hechos-nacimientos-005",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Moria Casán",
+   "anio": 1946,
+   "titular": "Nace Moria Casán",
+   "dato": "Su nombre es Ana María Casanova.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-005.mp3?h=2620b821"
+  },
+  {
+   "id": "hechos-nacimientos-006",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Marcelo Tinelli",
+   "anio": 1960,
+   "titular": "Nace Marcelo Tinelli en Bolívar",
+   "dato": "Es del mismo año que Maradona.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-006.mp3?h=14fb7ef1"
+  },
+  {
+   "id": "hechos-nacimientos-007",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Charly García",
+   "anio": 1951,
+   "titular": "Nace Charly García en Caballito",
+   "dato": "A los 12 años ya era profesor de piano.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-007.mp3?h=565448d2"
+  },
+  {
+   "id": "hechos-nacimientos-008",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Gustavo Cerati",
+   "anio": 1959,
+   "titular": "Nace Gustavo Cerati",
+   "dato": "Conoció a Zeta Bosio en la facultad.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-008.mp3?h=c619a428"
+  },
+  {
+   "id": "hechos-nacimientos-009",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Luis Alberto Spinetta",
+   "anio": 1950,
+   "titular": "Nace Luis Alberto Spinetta",
+   "dato": "El Día Nacional del Músico es por su cumpleaños.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-009.mp3?h=1c3216c8"
+  },
+  {
+   "id": "hechos-nacimientos-010",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Fito Páez",
+   "anio": 1963,
+   "titular": "Nace Fito Páez en Rosario",
+   "dato": "Su mamá era pianista.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-010.mp3?h=f94f43f5"
+  },
+  {
+   "id": "hechos-nacimientos-011",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Andrés Calamaro",
+   "anio": 1961,
+   "titular": "Nace Andrés Calamaro",
+   "dato": "A los 17 grabó por primera vez en un disco.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-011.mp3?h=b26e4a29"
+  },
+  {
+   "id": "hechos-nacimientos-012",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Sandro",
+   "anio": 1945,
+   "titular": "Nace Sandro",
+   "dato": "Su nombre era Roberto Sánchez.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-012.mp3?h=b33b50f4"
+  },
+  {
+   "id": "hechos-nacimientos-013",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Gilda",
+   "anio": 1961,
+   "titular": "Nace Gilda, la cantante de «No me arrepiento de este amor»",
+   "dato": "Su nombre era Miriam Alejandra Bianchi.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-013.mp3?h=60823f5d"
+  },
+  {
+   "id": "hechos-nacimientos-014",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Rodrigo",
+   "anio": 1973,
+   "titular": "Nace el Potro Rodrigo en Córdoba",
+   "dato": "Su apellido era Bueno.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-014.mp3?h=b8728ea5"
+  },
+  {
+   "id": "hechos-nacimientos-015",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mercedes Sosa",
+   "anio": 1935,
+   "titular": "Nace Mercedes Sosa en Tucumán",
+   "dato": "Fue un 9 de julio.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-015.mp3?h=054fd297"
+  },
+  {
+   "id": "hechos-nacimientos-016",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Carlos Gardel",
+   "anio": 1890,
+   "titular": "Nace Carlos Gardel, según su partida de nacimiento francesa",
+   "dato": "Es la fecha del registro de Toulouse; en Uruguay sostienen otra.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-016.mp3?h=715665ba"
+  },
+  {
+   "id": "hechos-nacimientos-017",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Evita",
+   "anio": 1919,
+   "titular": "Nace Eva Duarte, la futura Evita",
+   "dato": "Llegó a Buenos Aires a los 15 para ser actriz.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-017.mp3?h=11908b8c"
+  },
+  {
+   "id": "hechos-nacimientos-018",
+   "mazo": "hechos-nacimientos",
+   "titulo": "José de San Martín",
+   "anio": 1778,
+   "titular": "Nace José de San Martín en Yapeyú",
+   "dato": "De chico se fue a vivir a España.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-018.mp3?h=7c823ede"
+  },
+  {
+   "id": "hechos-nacimientos-019",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Manuel Belgrano",
+   "anio": 1770,
+   "titular": "Nace Manuel Belgrano en Buenos Aires",
+   "dato": "Es del mismo año que Beethoven.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-019.mp3?h=3ab63d9b"
+  },
+  {
+   "id": "hechos-nacimientos-020",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Domingo F. Sarmiento",
+   "anio": 1811,
+   "titular": "Nace Domingo Faustino Sarmiento en San Juan",
+   "dato": "Fue nueve meses después de la Revolución de Mayo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-020.mp3?h=314e9ff3"
+  },
+  {
+   "id": "hechos-nacimientos-021",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Jorge Luis Borges",
+   "anio": 1899,
+   "titular": "Nace Jorge Luis Borges en Buenos Aires",
+   "dato": "Aprendió a leer en inglés antes que en castellano.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-021.mp3?h=013dfaf0"
+  },
+  {
+   "id": "hechos-nacimientos-022",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Julio Cortázar",
+   "anio": 1914,
+   "titular": "Nace Julio Cortázar en Bruselas",
+   "dato": "El papá trabajaba en la embajada argentina.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-022.mp3?h=1d680d20"
+  },
+  {
+   "id": "hechos-nacimientos-023",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Quino",
+   "anio": 1932,
+   "titular": "Nace Quino, el creador de Mafalda, en Mendoza",
+   "dato": "Su nombre era Joaquín Lavado.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-023.mp3?h=7d0667d2"
+  },
+  {
+   "id": "hechos-nacimientos-024",
+   "mazo": "hechos-nacimientos",
+   "titulo": "El Che Guevara",
+   "anio": 1928,
+   "titular": "Nace Ernesto «Che» Guevara en Rosario",
+   "dato": "De chico tenía asma.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-024.mp3?h=6a0321d8"
+  },
+  {
+   "id": "hechos-nacimientos-025",
+   "mazo": "hechos-nacimientos",
+   "titulo": "El papa Francisco",
+   "anio": 1936,
+   "titular": "Nace Jorge Bergoglio, el futuro papa Francisco, en Flores",
+   "dato": "Era hincha de San Lorenzo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-025.mp3?h=fd9736ba"
+  },
+  {
+   "id": "hechos-nacimientos-026",
+   "mazo": "hechos-nacimientos",
+   "titulo": "René Favaloro",
+   "anio": 1923,
+   "titular": "Nace René Favaloro en La Plata",
+   "dato": "Fue médico rural en La Pampa.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-026.mp3?h=08b9b084"
+  },
+  {
+   "id": "hechos-nacimientos-027",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Juan Manuel Fangio",
+   "anio": 1911,
+   "titular": "Nace Juan Manuel Fangio en Balcarce",
+   "dato": "Ganó su primer título de Fórmula 1 a los 40.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-027.mp3?h=b1c3b123"
+  },
+  {
+   "id": "hechos-nacimientos-028",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Ricardo Darín",
+   "anio": 1957,
+   "titular": "Nace Ricardo Darín",
+   "dato": "El papá y la mamá también eran actores.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-028.mp3?h=f36689e6"
+  },
+  {
+   "id": "hechos-nacimientos-029",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Guillermo Francella",
+   "anio": 1955,
+   "titular": "Nace Guillermo Francella",
+   "dato": "Es fanático de Racing.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-029.mp3?h=fa4f059b"
+  },
+  {
+   "id": "hechos-nacimientos-030",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Emanuel Ginóbili",
+   "anio": 1977,
+   "titular": "Nace Manu Ginóbili en Bahía Blanca",
+   "dato": "Sus dos hermanos también jugaron al básquet.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-030.mp3?h=ac06a294"
+  },
+  {
+   "id": "hechos-nacimientos-031",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Gabriela Sabatini",
+   "anio": 1970,
+   "titular": "Nace Gabriela Sabatini",
+   "dato": "A los 14 ya era profesional.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-031.mp3?h=b2b891bd"
+  },
+  {
+   "id": "hechos-nacimientos-032",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Juan Martín del Potro",
+   "anio": 1988,
+   "titular": "Nace Juan Martín del Potro en Tandil",
+   "dato": "Ganó el US Open nueve días antes de cumplir 21.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-032.mp3?h=77df1bb2"
+  },
+  {
+   "id": "hechos-nacimientos-033",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Juan Román Riquelme",
+   "anio": 1978,
+   "titular": "Nace Juan Román Riquelme",
+   "dato": "Fue la víspera de la final del Mundial 78.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-033.mp3?h=839064cb"
+  },
+  {
+   "id": "hechos-nacimientos-034",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Dibu Martínez",
+   "anio": 1992,
+   "titular": "Nace el Dibu Martínez en Mar del Plata",
+   "dato": "El apodo es por un dibujito de la tele.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-034.mp3?h=5ef8cb2b"
+  },
+  {
+   "id": "hechos-nacimientos-035",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Julián Álvarez",
+   "anio": 2000,
+   "titular": "Nace Julián Álvarez en Calchín, Córdoba",
+   "dato": "De chico le decían «la Araña».",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-035.mp3?h=f8c45115"
+  },
+  {
+   "id": "hechos-nacimientos-036",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Lali Espósito",
+   "anio": 1991,
+   "titular": "Nace Lali Espósito",
+   "dato": "Es de Parque Patricios.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-036.mp3?h=ca62c69a"
+  },
+  {
+   "id": "hechos-nacimientos-037",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Tini Stoessel",
+   "anio": 1997,
+   "titular": "Nace Tini Stoessel",
+   "dato": "El papá era productor de tele.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-037.mp3?h=dfaa8673",
+   "decir": "Nace Tini Stésel"
+  },
+  {
+   "id": "hechos-nacimientos-038",
+   "mazo": "hechos-nacimientos",
+   "titulo": "María Becerra",
+   "anio": 2000,
+   "titular": "Nace María Becerra en Quilmes",
+   "dato": "Empezó como youtuber.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-038.mp3?h=692a9a91"
+  },
+  {
+   "id": "hechos-nacimientos-039",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Duki",
+   "anio": 1996,
+   "titular": "Nace Duki, el cantante de trap",
+   "dato": "Se hizo conocido en las batallas de «El Quinto Escalón».",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-039.mp3?h=8ac8c73a",
+   "decir": "Nace Dúki, el cantante de trap"
+  },
+  {
+   "id": "hechos-nacimientos-040",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Bizarrap",
+   "anio": 1998,
+   "titular": "Nace Bizarrap",
+   "dato": "Su nombre es Gonzalo Julián Conde.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-040.mp3?h=188ff835",
+   "decir": "Nace Bisarráp"
+  },
+  {
+   "id": "hechos-nacimientos-041",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Wanda Nara",
+   "anio": 1986,
+   "titular": "Nace Wanda Nara",
+   "dato": "Es la hermana mayor de Zaira.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-041.mp3?h=7849864b"
+  },
+  {
+   "id": "hechos-nacimientos-042",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Pampita",
+   "anio": 1978,
+   "titular": "Nace Pampita en General Acha, La Pampa",
+   "dato": "De ahí el apodo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-042.mp3?h=f5b46bbc"
+  },
+  {
+   "id": "hechos-nacimientos-043",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Ricardo Fort",
+   "anio": 1968,
+   "titular": "Nace Ricardo Fort",
+   "dato": "El abuelo fundó la fábrica de chocolates Felfort.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-043.mp3?h=e691bc52"
+  },
+  {
+   "id": "hechos-nacimientos-044",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Javier Milei",
+   "anio": 1970,
+   "titular": "Nace Javier Milei",
+   "dato": "De joven fue arquero en Chacarita.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-044.mp3?h=a3908c84"
+  },
+  {
+   "id": "hechos-nacimientos-045",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Cristina Kirchner",
+   "anio": 1953,
+   "titular": "Nace Cristina Fernández, la futura presidenta, en La Plata",
+   "dato": "Se casó con Néstor a los 22.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-045.mp3?h=c100d0ec"
+  },
+  {
+   "id": "hechos-nacimientos-046",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mauricio Macri",
+   "anio": 1959,
+   "titular": "Nace Mauricio Macri en Tandil",
+   "dato": "Fue presidente de Boca antes que del país.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-046.mp3?h=b9da8753"
+  },
+  {
+   "id": "hechos-nacimientos-047",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Franco Colapinto",
+   "anio": 2003,
+   "titular": "Nace Franco Colapinto en Pilar",
+   "dato": "A los 14 se fue a vivir solo a Italia para correr.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-047.mp3?h=9fe5c5c0"
+  },
+  {
+   "id": "hechos-nacimientos-048",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Abel Pintos",
+   "anio": 1984,
+   "titular": "Nace Abel Pintos en Bahía Blanca",
+   "dato": "León Gieco produjo su primer disco.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-048.mp3?h=30cf22b9"
+  },
+  {
+   "id": "hechos-nacimientos-049",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Lionel Scaloni",
+   "anio": 1978,
+   "titular": "Nace Lionel Scaloni en Pujato",
+   "dato": "Faltaban dos semanas para el Mundial 78.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-049.mp3?h=0f694cc5",
+   "decir": "Nace Lionel Escaloni en Pujato"
+  },
+  {
+   "id": "hechos-nacimientos-050",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Carlos Bilardo",
+   "anio": 1938,
+   "titular": "Nace Carlos Bilardo",
+   "dato": "También es médico.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-050.mp3?h=5cb57612"
+  },
+  {
+   "id": "hechos-nacimientos-051",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Alberto Olmedo",
+   "anio": 1933,
+   "titular": "Nace Alberto Olmedo en Rosario",
+   "dato": "Empezó en la tele como técnico.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-051.mp3?h=34c9bd96"
+  },
+  {
+   "id": "hechos-nacimientos-052",
+   "mazo": "hechos-nacimientos",
+   "titulo": "María Elena Walsh",
+   "anio": 1930,
+   "titular": "Nace María Elena Walsh",
+   "dato": "Escribió «Manuelita la tortuga».",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-052.mp3?h=823d6b11"
+  },
+  {
+   "id": "hechos-nacimientos-053",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Astor Piazzolla",
+   "anio": 1921,
+   "titular": "Nace Astor Piazzolla en Mar del Plata",
+   "dato": "De chico vivió en Nueva York.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-053.mp3?h=3a29e3fa"
+  },
+  {
+   "id": "hechos-nacimientos-054",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Luca Prodan",
+   "anio": 1953,
+   "titular": "Nace Luca Prodan en Roma",
+   "dato": "Fue al mismo colegio escocés que el príncipe Carlos.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-054.mp3?h=8b721e5f"
+  },
+  {
+   "id": "hechos-nacimientos-055",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Palito Ortega",
+   "anio": 1941,
+   "titular": "Nace Palito Ortega en Tucumán",
+   "dato": "También fue gobernador de su provincia.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-055.mp3?h=cb7744fa"
+  },
+  {
+   "id": "hechos-nacimientos-056",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Natalia Oreiro",
+   "anio": 1977,
+   "titular": "Nace Natalia Oreiro en Montevideo",
+   "dato": "En Rusia es una estrella.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-056.mp3?h=49d33ab6"
+  },
+  {
+   "id": "hechos-nacimientos-057",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Guillermo Vilas",
+   "anio": 1952,
+   "titular": "Nace Guillermo Vilas",
+   "dato": "Se crió en Mar del Plata.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-057.mp3?h=6caed506"
+  },
+  {
+   "id": "hechos-nacimientos-058",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Milo J",
+   "anio": 2006,
+   "titular": "Nace Milo J en Morón",
+   "dato": "Su nombre es Camilo Joaquín Villarruel.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-058.mp3?h=061700ee",
+   "decir": "Nace Mílo Yei en Morón"
+  },
+  {
+   "id": "hechos-nacimientos-059",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Shakira",
+   "anio": 1977,
+   "titular": "Nace Shakira en Barranquilla",
+   "dato": "Cumple años el 2 de febrero, el mismo día que Piqué.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-059.mp3?h=e6f71c03",
+   "decir": "Nace Chakíra en Barranquilla"
+  },
+  {
+   "id": "hechos-nacimientos-060",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Madonna",
+   "anio": 1958,
+   "titular": "Nace Madonna",
+   "dato": "Es del mismo año que Michael Jackson y que Prince.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-060.mp3?h=11cc6583"
+  },
+  {
+   "id": "hechos-nacimientos-061",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Michael Jackson",
+   "anio": 1958,
+   "titular": "Nace Michael Jackson",
+   "dato": "Fue el octavo de diez hermanos.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-061.mp3?h=7b9b5b3f",
+   "decir": "Nace Máicol Yácson"
+  },
+  {
+   "id": "hechos-nacimientos-062",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Elvis Presley",
+   "anio": 1935,
+   "titular": "Nace Elvis Presley en Misisipi",
+   "dato": "Tenía un hermano gemelo que murió al nacer.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-062.mp3?h=69fbcbd5",
+   "decir": "Nace Élvis Présli en Misisipi"
+  },
+  {
+   "id": "hechos-nacimientos-063",
+   "mazo": "hechos-nacimientos",
+   "titulo": "John Lennon",
+   "anio": 1940,
+   "titular": "Nace John Lennon en Liverpool",
+   "dato": "Fue en plena Segunda Guerra Mundial.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-063.mp3?h=6d665ccb",
+   "decir": "Nace Yon Lénon en Liverpool"
+  },
+  {
+   "id": "hechos-nacimientos-064",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Paul McCartney",
+   "anio": 1942,
+   "titular": "Nace Paul McCartney en Liverpool",
+   "dato": "Compuso la melodía de «When I'm Sixty-Four» de adolescente.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-064.mp3?h=3b1ac986",
+   "decir": "Nace Pol Macártni en Liverpool"
+  },
+  {
+   "id": "hechos-nacimientos-065",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mick Jagger",
+   "anio": 1943,
+   "titular": "Nace Mick Jagger",
+   "dato": "Fue compañero de primaria de Keith Richards.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-065.mp3?h=460fb869",
+   "decir": "Nace Mic Yáguer"
+  },
+  {
+   "id": "hechos-nacimientos-066",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Freddie Mercury",
+   "anio": 1946,
+   "titular": "Nace Freddie Mercury en Zanzíbar",
+   "dato": "Su nombre era Farrokh Bulsara.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-066.mp3?h=49f230b3",
+   "decir": "Nace Frédi Mérquiuri en Zanzíbar"
+  },
+  {
+   "id": "hechos-nacimientos-067",
+   "mazo": "hechos-nacimientos",
+   "titulo": "David Bowie",
+   "anio": 1947,
+   "titular": "Nace David Bowie en Londres",
+   "dato": "Cumplía años el mismo día que Elvis.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-067.mp3?h=2a0c757d",
+   "decir": "Nace Déivid Bóui en Londres"
+  },
+  {
+   "id": "hechos-nacimientos-068",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Taylor Swift",
+   "anio": 1989,
+   "titular": "Nace Taylor Swift",
+   "dato": "Le puso «1989» a un disco.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-068.mp3?h=41b2f0d1",
+   "decir": "Nace Téilor Suift"
+  },
+  {
+   "id": "hechos-nacimientos-069",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Beyoncé",
+   "anio": 1981,
+   "titular": "Nace Beyoncé en Houston",
+   "dato": "Es del mismo año que Britney Spears.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-069.mp3?h=d4cdb5f4",
+   "decir": "Nace Biyonsé en Jiúston"
+  },
+  {
+   "id": "hechos-nacimientos-070",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Rihanna",
+   "anio": 1988,
+   "titular": "Nace Rihanna en Barbados",
+   "dato": "Es del mismo año que Adele.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-070.mp3?h=abe9555a",
+   "decir": "Nace Riána en Barbados"
+  },
+  {
+   "id": "hechos-nacimientos-071",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Justin Bieber",
+   "anio": 1994,
+   "titular": "Nace Justin Bieber en Canadá",
+   "dato": "Es del mismo año que Bad Bunny.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-071.mp3?h=b86e72e4",
+   "decir": "Nace Yástin Bíber en Canadá"
+  },
+  {
+   "id": "hechos-nacimientos-072",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Billie Eilish",
+   "anio": 2001,
+   "titular": "Nace Billie Eilish",
+   "dato": "Ganó dos Oscar antes de cumplir 23.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-072.mp3?h=f411c571",
+   "decir": "Nace Bíli Áilish"
+  },
+  {
+   "id": "hechos-nacimientos-073",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Bad Bunny",
+   "anio": 1994,
+   "titular": "Nace Bad Bunny en Puerto Rico",
+   "dato": "El apodo es por una foto suya disfrazado de conejo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-073.mp3?h=b4458280",
+   "decir": "Nace Bad Báni en Puerto Rico"
+  },
+  {
+   "id": "hechos-nacimientos-074",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Luis Miguel",
+   "anio": 1970,
+   "titular": "Nace Luis Miguel en Puerto Rico",
+   "dato": "Aunque lo llaman «el Sol de México».",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-074.mp3?h=fa8071a6"
+  },
+  {
+   "id": "hechos-nacimientos-075",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Ricky Martin",
+   "anio": 1971,
+   "titular": "Nace Ricky Martin en Puerto Rico",
+   "dato": "Entró a Menudo a los 12.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-075.mp3?h=d66f19c5",
+   "decir": "Nace Ríqui Martin en Puerto Rico"
+  },
+  {
+   "id": "hechos-nacimientos-076",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Julio Iglesias",
+   "anio": 1943,
+   "titular": "Nace Julio Iglesias en Madrid",
+   "dato": "Fue arquero en las inferiores del Real Madrid.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-076.mp3?h=e8427891"
+  },
+  {
+   "id": "hechos-nacimientos-077",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Kurt Cobain",
+   "anio": 1967,
+   "titular": "Nace Kurt Cobain",
+   "dato": "Murió a los 27.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-077.mp3?h=a0c467ff",
+   "decir": "Nace Kurt Coubéin"
+  },
+  {
+   "id": "hechos-nacimientos-078",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Eminem",
+   "anio": 1972,
+   "titular": "Nace Eminem",
+   "dato": "Su nombre es Marshall Mathers.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-078.mp3?h=43ad7c6e",
+   "decir": "Nace Éminem"
+  },
+  {
+   "id": "hechos-nacimientos-079",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Lady Gaga",
+   "anio": 1986,
+   "titular": "Nace Lady Gaga en Nueva York",
+   "dato": "El nombre viene de «Radio Ga Ga», de Queen.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-079.mp3?h=66b58bcb",
+   "decir": "Nace Léidi Gaga en Nueva York"
+  },
+  {
+   "id": "hechos-nacimientos-080",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Cristiano Ronaldo",
+   "anio": 1985,
+   "titular": "Nace Cristiano Ronaldo en la isla de Madeira",
+   "dato": "Le pusieron Ronaldo por Ronald Reagan.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-080.mp3?h=abb9b4c9"
+  },
+  {
+   "id": "hechos-nacimientos-081",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Kylian Mbappé",
+   "anio": 1998,
+   "titular": "Nace Kylian Mbappé en París",
+   "dato": "Fue meses después de que Francia ganara su primer Mundial.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-081.mp3?h=b77a52e3",
+   "decir": "Nace Kilián Embapé en París"
+  },
+  {
+   "id": "hechos-nacimientos-082",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Lamine Yamal",
+   "anio": 2007,
+   "titular": "Nace Lamine Yamal",
+   "dato": "De bebé se sacó una foto con Messi para un calendario.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-082.mp3?h=dd1d41a1"
+  },
+  {
+   "id": "hechos-nacimientos-083",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Pelé",
+   "anio": 1940,
+   "titular": "Nace Pelé en Brasil",
+   "dato": "Le pusieron Edson por Thomas Edison.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-083.mp3?h=3ed16979"
+  },
+  {
+   "id": "hechos-nacimientos-084",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Michael Jordan",
+   "anio": 1963,
+   "titular": "Nace Michael Jordan",
+   "dato": "Es del mismo año que Brad Pitt.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-084.mp3?h=fc89fac7",
+   "decir": "Nace Máicol Yórdan"
+  },
+  {
+   "id": "hechos-nacimientos-085",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Roger Federer",
+   "anio": 1981,
+   "titular": "Nace Roger Federer en Basilea",
+   "dato": "De chico fue alcanzapelotas en el torneo de su ciudad.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-085.mp3?h=8365ccee",
+   "decir": "Nace Róyer Féderer en Basilea"
+  },
+  {
+   "id": "hechos-nacimientos-086",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Rafael Nadal",
+   "anio": 1986,
+   "titular": "Nace Rafael Nadal en Mallorca",
+   "dato": "Es del mismo año que Usain Bolt.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-086.mp3?h=040dc93e"
+  },
+  {
+   "id": "hechos-nacimientos-087",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Usain Bolt",
+   "anio": 1986,
+   "titular": "Nace Usain Bolt en Jamaica",
+   "dato": "De chico prefería el cricket.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-087.mp3?h=8f989b62",
+   "decir": "Nace Iuséin Bolt en Jamaica"
+  },
+  {
+   "id": "hechos-nacimientos-088",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Simone Biles",
+   "anio": 1997,
+   "titular": "Nace Simone Biles",
+   "dato": "La criaron sus abuelos.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-088.mp3?h=0cb8e5bf",
+   "decir": "Nace Simón Báils"
+  },
+  {
+   "id": "hechos-nacimientos-089",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Muhammad Ali",
+   "anio": 1942,
+   "titular": "Nace Cassius Clay, el futuro Muhammad Ali",
+   "dato": "Empezó a boxear porque le robaron la bici.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-089.mp3?h=dc8207d8",
+   "decir": "Nace Cásius Cléi, el futuro Mujámad Alí"
+  },
+  {
+   "id": "hechos-nacimientos-090",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Tom Cruise",
+   "anio": 1962,
+   "titular": "Nace Tom Cruise",
+   "dato": "De adolescente pensó en ser cura.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-090.mp3?h=06cd8f60",
+   "decir": "Nace Tom Crus"
+  },
+  {
+   "id": "hechos-nacimientos-091",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Leonardo DiCaprio",
+   "anio": 1974,
+   "titular": "Nace Leonardo DiCaprio en Los Ángeles",
+   "dato": "Le pusieron el nombre por Leonardo da Vinci.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-091.mp3?h=61205af7",
+   "decir": "Nace Leonardo Dicáprio en Los Ángeles"
+  },
+  {
+   "id": "hechos-nacimientos-092",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Brad Pitt",
+   "anio": 1963,
+   "titular": "Nace Brad Pitt",
+   "dato": "Dejó la facultad dos semanas antes de recibirse.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-092.mp3?h=af5e529f",
+   "decir": "Nace Brad Pit"
+  },
+  {
+   "id": "hechos-nacimientos-093",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Angelina Jolie",
+   "anio": 1975,
+   "titular": "Nace Angelina Jolie",
+   "dato": "Su papá es el actor Jon Voight.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-093.mp3?h=ef37dfaf",
+   "decir": "Nace Anyelína Yolí"
+  },
+  {
+   "id": "hechos-nacimientos-094",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Marilyn Monroe",
+   "anio": 1926,
+   "titular": "Nace Marilyn Monroe",
+   "dato": "Es del mismo año que la reina Isabel II.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-094.mp3?h=02ee8007",
+   "decir": "Nace Márilin Monróu"
+  },
+  {
+   "id": "hechos-nacimientos-095",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Charles Chaplin",
+   "anio": 1889,
+   "titular": "Nace Charles Chaplin en Londres",
+   "dato": "Nació cuatro días antes que Hitler.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-095.mp3?h=130fab3c",
+   "decir": "Nace Charls Cháplin en Londres"
+  },
+  {
+   "id": "hechos-nacimientos-096",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Walt Disney",
+   "anio": 1901,
+   "titular": "Nace Walt Disney en Chicago",
+   "dato": "De chico repartía diarios antes de ir al colegio.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-096.mp3?h=06cf4a47",
+   "decir": "Nace Uólt Dísni en Chicágo"
+  },
+  {
+   "id": "hechos-nacimientos-097",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Steven Spielberg",
+   "anio": 1946,
+   "titular": "Nace Steven Spielberg",
+   "dato": "Estrenó «Tiburón» a los 28.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-097.mp3?h=5239b213",
+   "decir": "Nace Estíven Spílberg"
+  },
+  {
+   "id": "hechos-nacimientos-098",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Al Pacino",
+   "anio": 1940,
+   "titular": "Nace Al Pacino en Nueva York",
+   "dato": "Fue papá a los 83.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-098.mp3?h=d01add87",
+   "decir": "Nace Al Pachíno en Nueva York"
+  },
+  {
+   "id": "hechos-nacimientos-099",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Clint Eastwood",
+   "anio": 1930,
+   "titular": "Nace Clint Eastwood",
+   "dato": "Siguió dirigiendo películas después de los 90.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-099.mp3?h=4de835b8",
+   "decir": "Nace Clint Ístwud"
+  },
+  {
+   "id": "hechos-nacimientos-100",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Keanu Reeves",
+   "anio": 1964,
+   "titular": "Nace Keanu Reeves en Beirut",
+   "dato": "Se crió en Canadá.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-100.mp3?h=82f9c445",
+   "decir": "Nace Kiánu Rívs en Beirut"
+  },
+  {
+   "id": "hechos-nacimientos-101",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Johnny Depp",
+   "anio": 1963,
+   "titular": "Nace Johnny Depp",
+   "dato": "Quería ser músico.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-101.mp3?h=5b190602",
+   "decir": "Nace Yóni Dep"
+  },
+  {
+   "id": "hechos-nacimientos-102",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Jennifer Aniston",
+   "anio": 1969,
+   "titular": "Nace Jennifer Aniston",
+   "dato": "El papá también era actor de telenovelas.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-102.mp3?h=28a7614e",
+   "decir": "Nace Yénifer Ániston"
+  },
+  {
+   "id": "hechos-nacimientos-103",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Julia Roberts",
+   "anio": 1967,
+   "titular": "Nace Julia Roberts",
+   "dato": "Es del mismo año que Kurt Cobain.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-103.mp3?h=75123732",
+   "decir": "Nace Yúlia Róberts"
+  },
+  {
+   "id": "hechos-nacimientos-104",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Emma Watson",
+   "anio": 1990,
+   "titular": "Nace Emma Watson en París",
+   "dato": "Tenía 11 años cuando salió la primera «Harry Potter».",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-104.mp3?h=ba459ff4",
+   "decir": "Nace Ema Uótson en París"
+  },
+  {
+   "id": "hechos-nacimientos-105",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Zendaya",
+   "anio": 1996,
+   "titular": "Nace Zendaya en California",
+   "dato": "Empezó en Disney Channel.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-105.mp3?h=7c2eed82"
+  },
+  {
+   "id": "hechos-nacimientos-106",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Millie Bobby Brown",
+   "anio": 2004,
+   "titular": "Nace Millie Bobby Brown, la de «Stranger Things», en España",
+   "dato": "Es inglesa, pero nació en Marbella.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-106.mp3?h=c1994ec4",
+   "decir": "Nace Míli Bóbi Bráun, la de «Estréinyer Zings», en España"
+  },
+  {
+   "id": "hechos-nacimientos-107",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Macaulay Culkin",
+   "anio": 1980,
+   "titular": "Nace Macaulay Culkin",
+   "dato": "Tenía 10 años cuando salió «Mi pobre angelito».",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-107.mp3?h=34832cd5",
+   "decir": "Nace Macóli Cálkin"
+  },
+  {
+   "id": "hechos-nacimientos-108",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Isabel II",
+   "anio": 1926,
+   "titular": "Nace la futura reina Isabel II de Inglaterra",
+   "dato": "Cuando nació, nadie pensaba que iba a ser reina.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-108.mp3?h=a1edee61"
+  },
+  {
+   "id": "hechos-nacimientos-109",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Lady Di",
+   "anio": 1961,
+   "titular": "Nace Diana Spencer, la futura Lady Di",
+   "dato": "Se casó a los 20.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-109.mp3?h=72bd1397",
+   "decir": "Nace Diana Spénser, la futura Léidi Dai"
+  },
+  {
+   "id": "hechos-nacimientos-110",
+   "mazo": "hechos-nacimientos",
+   "titulo": "El príncipe Guillermo",
+   "anio": 1982,
+   "titular": "Nace el príncipe Guillermo de Inglaterra",
+   "dato": "Fue una semana después de que terminara la guerra de Malvinas.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-110.mp3?h=8246f3ed"
+  },
+  {
+   "id": "hechos-nacimientos-111",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Máxima Zorreguieta",
+   "anio": 1971,
+   "titular": "Nace Máxima Zorreguieta, la futura reina de Holanda, en Buenos Aires",
+   "dato": "Conoció a Guillermo en Sevilla.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-111.mp3?h=5e2d4c9b"
+  },
+  {
+   "id": "hechos-nacimientos-112",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Albert Einstein",
+   "anio": 1879,
+   "titular": "Nace Albert Einstein en Alemania",
+   "dato": "Fue un 14 de marzo, el Día de Pi.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-112.mp3?h=a9c3a57f",
+   "decir": "Nace Álbert Áinstain en Alemania"
+  },
+  {
+   "id": "hechos-nacimientos-113",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Napoleón",
+   "anio": 1769,
+   "titular": "Nace Napoleón Bonaparte en Córcega",
+   "dato": "La isla era francesa desde hacía solo un año.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-113.mp3?h=79b4bc76"
+  },
+  {
+   "id": "hechos-nacimientos-114",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mozart",
+   "anio": 1756,
+   "titular": "Nace Wolfgang Amadeus Mozart en Salzburgo",
+   "dato": "A los 5 ya componía.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-114.mp3?h=52fa2514",
+   "decir": "Nace Vólfgang Amadéus Mótsart en Salzburgo"
+  },
+  {
+   "id": "hechos-nacimientos-115",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Beethoven",
+   "anio": 1770,
+   "titular": "Nace Ludwig van Beethoven en Bonn",
+   "dato": "De grande se quedó sordo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-115.mp3?h=2210d98b",
+   "decir": "Nace Ludwig van Betóven en Bonn"
+  },
+  {
+   "id": "hechos-nacimientos-116",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Charles Darwin",
+   "anio": 1809,
+   "titular": "Nace Charles Darwin",
+   "dato": "Nació el mismo día que Abraham Lincoln.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-116.mp3?h=c3c66ce3",
+   "decir": "Nace Charls Dárwin"
+  },
+  {
+   "id": "hechos-nacimientos-117",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Vincent van Gogh",
+   "anio": 1853,
+   "titular": "Nace Vincent van Gogh en Holanda",
+   "dato": "Empezó a pintar en serio a los 27.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-117.mp3?h=d139a710",
+   "decir": "Nace Vínsent van Gog en Holanda"
+  },
+  {
+   "id": "hechos-nacimientos-118",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Pablo Picasso",
+   "anio": 1881,
+   "titular": "Nace Pablo Picasso en Málaga",
+   "dato": "El papá era profesor de dibujo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-118.mp3?h=b8aa0b71"
+  },
+  {
+   "id": "hechos-nacimientos-119",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Frida Kahlo",
+   "anio": 1907,
+   "titular": "Nace Frida Kahlo en Coyoacán",
+   "dato": "Ella decía que había nacido con la Revolución, tres años después.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-119.mp3?h=e8c7208a"
+  },
+  {
+   "id": "hechos-nacimientos-120",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mahatma Gandhi",
+   "anio": 1869,
+   "titular": "Nace Mahatma Gandhi en la India",
+   "dato": "Se casó a los 13.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-120.mp3?h=9a3a5acb"
+  },
+  {
+   "id": "hechos-nacimientos-121",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Nelson Mandela",
+   "anio": 1918,
+   "titular": "Nace Nelson Mandela en Sudáfrica",
+   "dato": "El nombre Nelson se lo puso una maestra.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-121.mp3?h=4f5329a4"
+  },
+  {
+   "id": "hechos-nacimientos-122",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Martin Luther King",
+   "anio": 1929,
+   "titular": "Nace Martin Luther King en Atlanta",
+   "dato": "Es del mismo año que Ana Frank.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-122.mp3?h=12d874aa",
+   "decir": "Nace Mártin Lúter King en Atlanta"
+  },
+  {
+   "id": "hechos-nacimientos-123",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Ana Frank",
+   "anio": 1929,
+   "titular": "Nace Ana Frank en Alemania",
+   "dato": "Le regalaron el diario cuando cumplió 13.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-123.mp3?h=1427b99b"
+  },
+  {
+   "id": "hechos-nacimientos-124",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Barack Obama",
+   "anio": 1961,
+   "titular": "Nace Barack Obama en Hawái",
+   "dato": "De chico vivió en Indonesia.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-124.mp3?h=8248b64e",
+   "decir": "Nace Barák Obama en Hawái"
+  },
+  {
+   "id": "hechos-nacimientos-125",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Donald Trump",
+   "anio": 1946,
+   "titular": "Nace Donald Trump en Nueva York",
+   "dato": "Es del mismo año que Moria Casán.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-125.mp3?h=5e44cde5",
+   "decir": "Nace Dónald Tramp en Nueva York"
+  },
+  {
+   "id": "hechos-nacimientos-126",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Vladimir Putin",
+   "anio": 1952,
+   "titular": "Nace Vladimir Putin en Leningrado",
+   "dato": "Hoy la ciudad se llama San Petersburgo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-126.mp3?h=e43a2b5e"
+  },
+  {
+   "id": "hechos-nacimientos-127",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Bill Gates",
+   "anio": 1955,
+   "titular": "Nace Bill Gates",
+   "dato": "Es del mismo año que Steve Jobs.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-127.mp3?h=71474a6b",
+   "decir": "Nace Bil Guéits"
+  },
+  {
+   "id": "hechos-nacimientos-128",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Steve Jobs",
+   "anio": 1955,
+   "titular": "Nace Steve Jobs en San Francisco",
+   "dato": "Lo adoptaron de bebé.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-128.mp3?h=efc0b21a",
+   "decir": "Nace Estív Yobs en San Francisco"
+  },
+  {
+   "id": "hechos-nacimientos-129",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Elon Musk",
+   "anio": 1971,
+   "titular": "Nace Elon Musk en Sudáfrica",
+   "dato": "A los 12 vendió un videojuego que había programado.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-129.mp3?h=c94034c7",
+   "decir": "Nace Ílon Mask en Sudáfrica"
+  },
+  {
+   "id": "hechos-nacimientos-130",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Mark Zuckerberg",
+   "anio": 1984,
+   "titular": "Nace Mark Zuckerberg",
+   "dato": "Creó Facebook a los 19.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-130.mp3?h=5e79338b",
+   "decir": "Nace Mark Súkerberg"
+  },
+  {
+   "id": "hechos-nacimientos-131",
+   "mazo": "hechos-nacimientos",
+   "titulo": "J. K. Rowling",
+   "anio": 1965,
+   "titular": "Nace J. K. Rowling, la autora de «Harry Potter»",
+   "dato": "Harry cumple años el mismo día que ella.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-131.mp3?h=f916af58",
+   "decir": "Nace Yei Kei Róuling, la autora de «Járri Póter»"
+  },
+  {
+   "id": "hechos-nacimientos-132",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Gabriel García Márquez",
+   "anio": 1927,
+   "titular": "Nace Gabriel García Márquez en Aracataca",
+   "dato": "Es del mismo año que Mirtha Legrand.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-132.mp3?h=4b58885f"
+  },
+  {
+   "id": "hechos-nacimientos-133",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Agatha Christie",
+   "anio": 1890,
+   "titular": "Nace Agatha Christie en Inglaterra",
+   "dato": "En la Primera Guerra trabajó en una farmacia y aprendió de venenos.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-133.mp3?h=977b79fa",
+   "decir": "Nace Ágata Crísti en Inglaterra"
+  },
+  {
+   "id": "hechos-nacimientos-134",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Stephen Hawking",
+   "anio": 1942,
+   "titular": "Nace Stephen Hawking en Oxford",
+   "dato": "Fue justo 300 años después de la muerte de Galileo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-134.mp3?h=bd84e3d7",
+   "decir": "Nace Stíven Jókin en Oxford"
+  },
+  {
+   "id": "hechos-nacimientos-135",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Greta Thunberg",
+   "anio": 2003,
+   "titular": "Nace Greta Thunberg en Suecia",
+   "dato": "A los 15 empezó a faltar al colegio los viernes para protestar.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-135.mp3?h=b90b07ab",
+   "decir": "Nace Greta Túnberg en Suecia"
+  },
+  {
+   "id": "hechos-nacimientos-136",
+   "mazo": "hechos-nacimientos",
+   "titulo": "Leonardo da Vinci",
+   "anio": 1452,
+   "titular": "Nace Leonardo da Vinci cerca de Florencia",
+   "dato": "Fue 40 años antes de que Colón llegara a América.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-136.mp3?h=fb68c812"
+  },
+  {
+   "id": "hechos-nacimientos-137",
+   "mazo": "hechos-nacimientos",
+   "titulo": "William Shakespeare",
+   "anio": 1564,
+   "titular": "Nace William Shakespeare en Stratford",
+   "dato": "No se sabe el día exacto, solo el de su bautismo.",
+   "fuera": false,
+   "voz": "voz/hechos-nacimientos-137.mp3?h=7ce395b7",
+   "decir": "Nace Uíliam Shéikspir en Strátford"
   },
   {
    "id": "hechos-tecnologia-001",
