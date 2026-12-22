@@ -693,7 +693,7 @@
    "anio": 2021,
    "titular": "Se descubre un «vacunatorio VIP» para funcionarios y amigos del gobierno",
    "dato": "Renunció el ministro de Salud, Ginés González García.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-065.mp3?h=861354d7"
   },
   {
@@ -1891,8 +1891,8 @@
    "titular": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs",
    "dato": "Después ganó tres más.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-014.mp3?h=38bcf721",
-   "decir": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spers"
+   "voz": "voz/hechos-deportes-014.mp3?h=20620086",
+   "decir": "Manu Ginóbili gana su primer anillo de la ene be a con los San Antonio Spers"
   },
   {
    "id": "hechos-deportes-015",
@@ -2396,8 +2396,8 @@
    "titular": "Muhammad Ali le gana a George Foreman en Kinshasa",
    "dato": "La llamaron «Rumble in the Jungle».",
    "fuera": false,
-   "voz": "voz/hechos-deportes-063.mp3?h=4df272f8",
-   "decir": "Muhammad Ali le gana a Yorch Fórman en Kinshasa"
+   "voz": "voz/hechos-deportes-063.mp3?h=94889e4d",
+   "decir": "Mujámad Alí le gana a Yorch Fórman en Kinshasa"
   },
   {
    "id": "hechos-deportes-064",
@@ -2438,6 +2438,609 @@
    "dato": "Le ganó la final a Atlético Mineiro por penales, en Asunción.",
    "fuera": false,
    "voz": "voz/hechos-deportes-067.mp3?h=5fc1db72"
+  },
+  {
+   "id": "hechos-deportes-068",
+   "mazo": "hechos-deportes",
+   "titulo": "Vilas gana dos grandes",
+   "anio": 1977,
+   "titular": "Guillermo Vilas gana Roland Garros y el US Open en la misma temporada",
+   "dato": "Ese año ganó 16 torneos.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-068.mp3?h=9bead8dc",
+   "decir": "Guillermo Vilas gana Roland Garros y el Iu És Óupen en la misma temporada"
+  },
+  {
+   "id": "hechos-deportes-069",
+   "mazo": "hechos-deportes",
+   "titulo": "Gaudio y Coria",
+   "anio": 2004,
+   "titular": "Gastón Gaudio le gana a Guillermo Coria la final de Roland Garros",
+   "dato": "Perdía dos sets a cero y salvó dos puntos de partido.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-069.mp3?h=3e8775b1"
+  },
+  {
+   "id": "hechos-deportes-070",
+   "mazo": "hechos-deportes",
+   "titulo": "Nalbandian y el Masters",
+   "anio": 2005,
+   "titular": "David Nalbandian le gana a Federer la final del Masters, en cinco sets",
+   "dato": "En Shanghái; había entrado al torneo como suplente.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-070.mp3?h=7fbb6dfc",
+   "decir": "David Nalbandian le gana a Féderer la final del Másters, en cinco sets"
+  },
+  {
+   "id": "hechos-deportes-071",
+   "mazo": "hechos-deportes",
+   "titulo": "El primer Mundial de básquet",
+   "anio": 1950,
+   "titular": "Argentina gana el primer Mundial de básquet de la historia",
+   "dato": "En el Luna Park, contra Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-071.mp3?h=21879ac7"
+  },
+  {
+   "id": "hechos-deportes-072",
+   "mazo": "hechos-deportes",
+   "titulo": "Le ganan a la NBA",
+   "anio": 2002,
+   "titular": "La Selección argentina de básquet es la primera en ganarle a un equipo de Estados Unidos con jugadores de la NBA",
+   "dato": "En el Mundial de Indianápolis, donde salió subcampeona.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-072.mp3?h=039b8aec",
+   "decir": "La Selección argentina de básquet es la primera en ganarle a un equipo de Estados Unidos con jugadores de la ene be a"
+  },
+  {
+   "id": "hechos-deportes-073",
+   "mazo": "hechos-deportes",
+   "titulo": "La final de Scola",
+   "anio": 2019,
+   "titular": "Argentina, con Luis Scola de figura, pierde con España la final del Mundial de básquet",
+   "dato": "En China; Scola tenía 39 años.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-073.mp3?h=aa773c1f"
+  },
+  {
+   "id": "hechos-deportes-074",
+   "mazo": "hechos-deportes",
+   "titulo": "Se retira Ginóbili",
+   "anio": 2018,
+   "titular": "Manu Ginóbili anuncia que se retira del básquet",
+   "dato": "Tenía 41 años y había jugado 16 temporadas en los Spurs.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-074.mp3?h=9dfeb1b6"
+  },
+  {
+   "id": "hechos-deportes-075",
+   "mazo": "hechos-deportes",
+   "titulo": "El Dream Team",
+   "anio": 1992,
+   "titular": "Michael Jordan, Magic Johnson y Larry Bird juegan juntos en los Juegos Olímpicos: el primer «Dream Team»",
+   "dato": "En Barcelona; ganaron todos los partidos por más de 30 puntos.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-075.mp3?h=30f6db96",
+   "decir": "Máikel Yórdan, Mállic Yónson y Lárri Berd juegan juntos en los Juegos Olímpicos: el primer «Drim Tim»"
+  },
+  {
+   "id": "hechos-deportes-076",
+   "mazo": "hechos-deportes",
+   "titulo": "Zabala en el maratón",
+   "anio": 1932,
+   "titular": "Juan Carlos Zabala gana el oro olímpico en el maratón",
+   "dato": "En Los Ángeles; tenía 20 años.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-076.mp3?h=bd427ddb"
+  },
+  {
+   "id": "hechos-deportes-077",
+   "mazo": "hechos-deportes",
+   "titulo": "Cabrera en el maratón",
+   "anio": 1948,
+   "titular": "Delfo Cabrera gana el oro olímpico en el maratón",
+   "dato": "En Londres; era bombero.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-077.mp3?h=e526cae3"
+  },
+  {
+   "id": "hechos-deportes-078",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro de Lange y Carranza",
+   "anio": 2016,
+   "titular": "Santiago Lange y Cecilia Carranza ganan el oro olímpico en vela",
+   "dato": "En Río; Lange tenía 54 años y había superado un cáncer de pulmón.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-078.mp3?h=63b6eff7"
+  },
+  {
+   "id": "hechos-deportes-079",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro en ciclismo",
+   "anio": 2008,
+   "titular": "Juan Curuchet y Walter Pérez ganan el oro olímpico en ciclismo",
+   "dato": "En Beijing.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-079.mp3?h=2af965f7"
+  },
+  {
+   "id": "hechos-deportes-080",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro de Crismanich",
+   "anio": 2012,
+   "titular": "Sebastián Crismanich gana el oro olímpico en taekwondo",
+   "dato": "En Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-080.mp3?h=5d1d6e01"
+  },
+  {
+   "id": "hechos-deportes-081",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro del Maligno Torres",
+   "anio": 2024,
+   "titular": "José «Maligno» Torres gana el oro olímpico en BMX",
+   "dato": "En París; nació en Bolivia y se crió en Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-081.mp3?h=1d0b0576",
+   "decir": "José «Maligno» Torres gana el oro olímpico en be eme equis"
+  },
+  {
+   "id": "hechos-deportes-082",
+   "mazo": "hechos-deportes",
+   "titulo": "Nacen Las Leonas",
+   "anio": 2000,
+   "titular": "La Selección femenina de hockey juega por primera vez como «Las Leonas» y gana la medalla de plata olímpica",
+   "dato": "En Sídney.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-082.mp3?h=fa6c3eac"
+  },
+  {
+   "id": "hechos-deportes-083",
+   "mazo": "hechos-deportes",
+   "titulo": "Oro de Los Leones",
+   "anio": 2016,
+   "titular": "Los Leones ganan el oro olímpico en hockey masculino",
+   "dato": "En Río; le ganaron la final a Bélgica.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-083.mp3?h=fea14abf"
+  },
+  {
+   "id": "hechos-deportes-084",
+   "mazo": "hechos-deportes",
+   "titulo": "Los Pumas y los All Blacks",
+   "anio": 2020,
+   "titular": "Los Pumas le ganan por primera vez a los All Blacks",
+   "dato": "Nicolás Sánchez hizo los 25 puntos.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-084.mp3?h=9ad184b2",
+   "decir": "Los Pumas le ganan por primera vez a los Ol Blaks"
+  },
+  {
+   "id": "hechos-deportes-085",
+   "mazo": "hechos-deportes",
+   "titulo": "El bronce del vóley",
+   "anio": 1988,
+   "titular": "La Selección argentina de vóley gana su primera medalla olímpica: un bronce",
+   "dato": "En Seúl; le ganó a Brasil.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-085.mp3?h=320af413"
+  },
+  {
+   "id": "hechos-deportes-086",
+   "mazo": "hechos-deportes",
+   "titulo": "Firpo y Dempsey",
+   "anio": 1923,
+   "titular": "Luis Ángel Firpo saca del ring de una piña a Jack Dempsey, pero pierde la pelea",
+   "dato": "Por esa pelea, el 14 de septiembre es el Día del Boxeador.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-086.mp3?h=a6c1a574",
+   "decir": "Luis Ángel Firpo saca del ring de una piña a Yak Démpsi, pero pierde la pelea"
+  },
+  {
+   "id": "hechos-deportes-087",
+   "mazo": "hechos-deportes",
+   "titulo": "Pascualito Pérez",
+   "anio": 1954,
+   "titular": "Pascual Pérez es el primer argentino campeón del mundo de boxeo",
+   "dato": "En Tokio; medía un metro y medio.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-087.mp3?h=5b856560"
+  },
+  {
+   "id": "hechos-deportes-088",
+   "mazo": "hechos-deportes",
+   "titulo": "Locche, el Intocable",
+   "anio": 1968,
+   "titular": "Nicolino Locche, «el Intocable», sale campeón del mundo de boxeo",
+   "dato": "En Tokio, contra Paul Fuji.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-088.mp3?h=498abc62"
+  },
+  {
+   "id": "hechos-deportes-089",
+   "mazo": "hechos-deportes",
+   "titulo": "Bonavena y Ali",
+   "anio": 1970,
+   "titular": "Ringo Bonavena pelea con Muhammad Ali en el Madison Square Garden",
+   "dato": "Perdió en el último round.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-089.mp3?h=4f358a3e",
+   "decir": "Ringo Bonavena pelea con Mujámad Alí en el Mádison Skuér Gárden"
+  },
+  {
+   "id": "hechos-deportes-090",
+   "mazo": "hechos-deportes",
+   "titulo": "Maravilla Martínez",
+   "anio": 2012,
+   "titular": "Maravilla Martínez le gana a Julio César Chávez Jr. y recupera el título de los medianos",
+   "dato": "En Las Vegas; casi se lo sacan en el último round.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-090.mp3?h=0bdb0fed",
+   "decir": "Maravilla Martínez le gana a Julio César Chávez júnior y recupera el título de los medianos"
+  },
+  {
+   "id": "hechos-deportes-091",
+   "mazo": "hechos-deportes",
+   "titulo": "El primer título de Fangio",
+   "anio": 1951,
+   "titular": "Fangio gana su primer campeonato de Fórmula 1",
+   "dato": "Con un Alfa Romeo.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-091.mp3?h=f0940b5b"
+  },
+  {
+   "id": "hechos-deportes-092",
+   "mazo": "hechos-deportes",
+   "titulo": "Reutemann, por un punto",
+   "anio": 1981,
+   "titular": "Carlos Reutemann pierde el campeonato de Fórmula 1 por un punto en la última carrera",
+   "dato": "Se lo ganó Nelson Piquet, en Las Vegas.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-092.mp3?h=0073b889",
+   "decir": "Carlos Róiteman pierde el campeonato de Fórmula 1 por un punto en la última carrera"
+  },
+  {
+   "id": "hechos-deportes-093",
+   "mazo": "hechos-deportes",
+   "titulo": "El accidente de Lauda",
+   "anio": 1976,
+   "titular": "Niki Lauda se salva de un incendio en plena carrera y vuelve a correr seis semanas después",
+   "dato": "Fue en Nürburgring, Alemania; la película «Rush» cuenta esa temporada.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-093.mp3?h=0ad7d7db",
+   "decir": "Níki Láuda se salva de un incendio en plena carrera y vuelve a correr seis semanas después"
+  },
+  {
+   "id": "hechos-deportes-094",
+   "mazo": "hechos-deportes",
+   "titulo": "Siete de Schumacher",
+   "anio": 2004,
+   "titular": "Michael Schumacher gana su séptimo título de Fórmula 1",
+   "dato": "Hamilton lo igualó 16 años después.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-094.mp3?h=2abe7389",
+   "decir": "Mijael Shúmajer gana su séptimo título de Fórmula 1"
+  },
+  {
+   "id": "hechos-deportes-095",
+   "mazo": "hechos-deportes",
+   "titulo": "Verstappen y Hamilton",
+   "anio": 2021,
+   "titular": "Verstappen le gana el título a Hamilton en la última vuelta de la última carrera",
+   "dato": "En Abu Dabi; fue su primer campeonato.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-095.mp3?h=dc82eea5",
+   "decir": "Ferstápen le gana el título a Jámilton en la última vuelta de la última carrera"
+  },
+  {
+   "id": "hechos-deportes-096",
+   "mazo": "hechos-deportes",
+   "titulo": "El Dakar en Sudamérica",
+   "anio": 2009,
+   "titular": "El Rally Dakar se corre por primera vez en Sudamérica, con largada en Buenos Aires",
+   "dato": "Se mudó de África por amenazas terroristas.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-096.mp3?h=a6390731"
+  },
+  {
+   "id": "hechos-deportes-097",
+   "mazo": "hechos-deportes",
+   "titulo": "De Vicenzo en el Abierto",
+   "anio": 1967,
+   "titular": "Roberto De Vicenzo es el primer argentino en ganar el Abierto Británico de golf",
+   "dato": "Le ganó a Jack Nicklaus por dos golpes.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-097.mp3?h=dd9a1d90"
+  },
+  {
+   "id": "hechos-deportes-098",
+   "mazo": "hechos-deportes",
+   "titulo": "El Pato Cabrera",
+   "anio": 2009,
+   "titular": "El Pato Cabrera gana el Masters de Augusta de golf",
+   "dato": "Fue el primer latinoamericano en ponerse el saco verde.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-098.mp3?h=067db06c",
+   "decir": "El Pato Cabrera gana el Másters de Augusta de golf"
+  },
+  {
+   "id": "hechos-deportes-099",
+   "mazo": "hechos-deportes",
+   "titulo": "Los primeros Panamericanos",
+   "anio": 1951,
+   "titular": "Se hacen los primeros Juegos Panamericanos, en Buenos Aires",
+   "dato": "Argentina terminó primera en el medallero.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-099.mp3?h=0c8484bf"
+  },
+  {
+   "id": "hechos-deportes-100",
+   "mazo": "hechos-deportes",
+   "titulo": "Los primeros Juegos Olímpicos",
+   "anio": 1896,
+   "titular": "Se hacen los primeros Juegos Olímpicos modernos, en Atenas",
+   "dato": "Compitieron solo hombres.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-100.mp3?h=c6c55191"
+  },
+  {
+   "id": "hechos-deportes-101",
+   "mazo": "hechos-deportes",
+   "titulo": "El primer Tour de Francia",
+   "anio": 1903,
+   "titular": "Se corre el primer Tour de Francia",
+   "dato": "Lo organizó un diario para vender más ejemplares.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-101.mp3?h=1ff1fd51"
+  },
+  {
+   "id": "hechos-deportes-102",
+   "mazo": "hechos-deportes",
+   "titulo": "Armstrong sin títulos",
+   "anio": 2012,
+   "titular": "Le sacan a Lance Armstrong sus siete Tours de Francia por doping",
+   "dato": "Después lo confesó en una entrevista con Oprah.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-102.mp3?h=ab8f426a",
+   "decir": "Le sacan a Lans Ármstrong sus siete Tours de Francia por doping"
+  },
+  {
+   "id": "hechos-deportes-103",
+   "mazo": "hechos-deportes",
+   "titulo": "Ben Johnson",
+   "anio": 1988,
+   "titular": "Le sacan a Ben Johnson el oro olímpico de los 100 metros por doping",
+   "dato": "En Seúl; se lo dieron a Carl Lewis.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-103.mp3?h=683cecef",
+   "decir": "Le sacan a Ben Yónson el oro olímpico de los 100 metros por doping"
+  },
+  {
+   "id": "hechos-deportes-104",
+   "mazo": "hechos-deportes",
+   "titulo": "El salto de Fosbury",
+   "anio": 1968,
+   "titular": "Dick Fosbury gana el oro olímpico saltando en alto de espaldas",
+   "dato": "En México; hoy todos saltan así.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-104.mp3?h=f365ad00",
+   "decir": "Dik Fósberi gana el oro olímpico saltando en alto de espaldas"
+  },
+  {
+   "id": "hechos-deportes-105",
+   "mazo": "hechos-deportes",
+   "titulo": "Los puños en el podio",
+   "anio": 1968,
+   "titular": "Dos atletas de Estados Unidos levantan el puño con un guante negro en el podio olímpico",
+   "dato": "Tommie Smith y John Carlos, en México.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-105.mp3?h=e7de02c5"
+  },
+  {
+   "id": "hechos-deportes-106",
+   "mazo": "hechos-deportes",
+   "titulo": "Atentado en Múnich",
+   "anio": 1972,
+   "titular": "Un grupo terrorista ataca a la delegación de Israel en los Juegos Olímpicos de Múnich",
+   "dato": "Murieron once israelíes.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-106.mp3?h=2daca959"
+  },
+  {
+   "id": "hechos-deportes-107",
+   "mazo": "hechos-deportes",
+   "titulo": "Simone Biles se baja",
+   "anio": 2021,
+   "titular": "Simone Biles se baja de una final olímpica para cuidar su salud mental",
+   "dato": "En Tokio.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-107.mp3?h=8a194dd5",
+   "decir": "Simón Báils se baja de una final olímpica para cuidar su salud mental"
+  },
+  {
+   "id": "hechos-deportes-108",
+   "mazo": "hechos-deportes",
+   "titulo": "Maratón en menos de dos horas",
+   "anio": 2019,
+   "titular": "Eliud Kipchoge es el primero en correr un maratón en menos de dos horas",
+   "dato": "En Viena; no cuenta como récord oficial.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-108.mp3?h=10cfb118",
+   "decir": "Éliud Kipchógue es el primero en correr un maratón en menos de dos horas"
+  },
+  {
+   "id": "hechos-deportes-109",
+   "mazo": "hechos-deportes",
+   "titulo": "La cima del Everest",
+   "anio": 1953,
+   "titular": "Edmund Hillary y Tenzing Norgay son los primeros en llegar a la cima del Everest",
+   "dato": "El 29 de mayo.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-109.mp3?h=02418891",
+   "decir": "Édmund Jílari y Tenzing Norgay son los primeros en llegar a la cima del Everest"
+  },
+  {
+   "id": "hechos-deportes-110",
+   "mazo": "hechos-deportes",
+   "titulo": "Salto desde la estratósfera",
+   "anio": 2012,
+   "titular": "Felix Baumgartner salta en paracaídas desde la estratósfera",
+   "dato": "Desde unos 39 kilómetros; rompió la barrera del sonido.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-110.mp3?h=087d5174",
+   "decir": "Félix Báumgartner salta en paracaídas desde la estratósfera"
+  },
+  {
+   "id": "hechos-deportes-111",
+   "mazo": "hechos-deportes",
+   "titulo": "Tyson, el más joven",
+   "anio": 1986,
+   "titular": "Mike Tyson es el campeón de peso pesado más joven de la historia",
+   "dato": "Tenía 20 años.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-111.mp3?h=0b544cd5",
+   "decir": "Máik Táison es el campeón de peso pesado más joven de la historia"
+  },
+  {
+   "id": "hechos-deportes-112",
+   "mazo": "hechos-deportes",
+   "titulo": "Mayweather y McGregor",
+   "anio": 2017,
+   "titular": "Floyd Mayweather le gana en un ring de boxeo a Conor McGregor, la estrella de la UFC",
+   "dato": "Con esa llegó a 50 peleas invicto.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-112.mp3?h=489a33aa",
+   "decir": "Floid Méiueder le gana en un ring de boxeo a Cónor Macgrégor, la estrella de la u efe ce"
+  },
+  {
+   "id": "hechos-deportes-113",
+   "mazo": "hechos-deportes",
+   "titulo": "La final de Wimbledon",
+   "anio": 2008,
+   "titular": "Nadal gana su primer Wimbledon en una final larguísima contra Federer, que termina casi de noche",
+   "dato": "Duró casi cinco horas.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-113.mp3?h=293168b4",
+   "decir": "Nadal gana su primer Uímbledon en una final larguísima contra Féderer, que termina casi de noche"
+  },
+  {
+   "id": "hechos-deportes-114",
+   "mazo": "hechos-deportes",
+   "titulo": "Se retira Nadal",
+   "anio": 2024,
+   "titular": "Rafael Nadal se retira del tenis jugando la Copa Davis en España",
+   "dato": "Ganó 22 Grand Slams.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-114.mp3?h=a83be5e1"
+  },
+  {
+   "id": "hechos-deportes-115",
+   "mazo": "hechos-deportes",
+   "titulo": "Serena llega a 23",
+   "anio": 2017,
+   "titular": "Serena Williams gana su Grand Slam número 23, embarazada",
+   "dato": "Fue en Australia; le ganó la final a su hermana Venus.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-115.mp3?h=49d92282",
+   "decir": "Serína Uíliams gana su Grand Eslám número 23, embarazada"
+  },
+  {
+   "id": "hechos-deportes-116",
+   "mazo": "hechos-deportes",
+   "titulo": "El ataque a Mónica Seles",
+   "anio": 1993,
+   "titular": "Un fanático de Steffi Graf apuñala a Mónica Seles en medio de un partido",
+   "dato": "En Hamburgo; tardó más de dos años en volver.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-116.mp3?h=7281b299",
+   "decir": "Un fanático de Shtéfi Graf apuñala a Mónica Seles en medio de un partido"
+  },
+  {
+   "id": "hechos-deportes-117",
+   "mazo": "hechos-deportes",
+   "titulo": "Harding y Kerrigan",
+   "anio": 1994,
+   "titular": "Le pegan en la rodilla a la patinadora Nancy Kerrigan y sospechan de su rival, Tonya Harding",
+   "dato": "La película «Yo, Tonya» cuenta la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-117.mp3?h=608d545d",
+   "decir": "Le pegan en la rodilla a la patinadora Nánsi Kérrigan y sospechan de su rival, Tónia Járding"
+  },
+  {
+   "id": "hechos-deportes-118",
+   "mazo": "hechos-deportes",
+   "titulo": "El récord de LeBron",
+   "anio": 2023,
+   "titular": "LeBron James pasa a Kareem Abdul-Jabbar y es el máximo goleador de la historia de la NBA",
+   "dato": "El récord anterior había durado casi 39 años.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-118.mp3?h=072862b4",
+   "decir": "Lebrón Yéims pasa a Karím Abdúl Yabár y es el máximo goleador de la historia de la ene be a"
+  },
+  {
+   "id": "hechos-deportes-119",
+   "mazo": "hechos-deportes",
+   "titulo": "Magic Johnson y el VIH",
+   "anio": 1991,
+   "titular": "Magic Johnson anuncia que tiene VIH y deja el básquet",
+   "dato": "Al año siguiente jugó los Juegos Olímpicos.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-119.mp3?h=14d71cf0",
+   "decir": "Mállic Yónson anuncia que tiene ve i hache y deja el básquet"
+  },
+  {
+   "id": "hechos-deportes-120",
+   "mazo": "hechos-deportes",
+   "titulo": "Cien puntos en un partido",
+   "anio": 1962,
+   "titular": "Wilt Chamberlain hace 100 puntos en un partido de la NBA",
+   "dato": "Nadie lo pudo igualar.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-120.mp3?h=f593c0d1",
+   "decir": "Uilt Chéimberlin hace 100 puntos en un partido de la ene be a"
+  },
+  {
+   "id": "hechos-deportes-121",
+   "mazo": "hechos-deportes",
+   "titulo": "Jordan vuelve al básquet",
+   "anio": 1995,
+   "titular": "Michael Jordan vuelve a los Chicago Bulls después de probar con el béisbol",
+   "dato": "Lo anunció con dos palabras: «I'm back».",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-121.mp3?h=24bb3125",
+   "decir": "Máikel Yórdan vuelve a los Chicágo Buls después de probar con el béisbol"
+  },
+  {
+   "id": "hechos-deportes-122",
+   "mazo": "hechos-deportes",
+   "titulo": "Kasparov y la computadora",
+   "anio": 1997,
+   "titular": "Una computadora le gana por primera vez un match de ajedrez al campeón del mundo, Garry Kasparov",
+   "dato": "Era Deep Blue, de IBM.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-122.mp3?h=c8b60d4d",
+   "decir": "Una computadora le gana por primera vez un match de ajedrez al campeón del mundo, Gári Kaspárof"
+  },
+  {
+   "id": "hechos-deportes-123",
+   "mazo": "hechos-deportes",
+   "titulo": "Fischer y Spassky",
+   "anio": 1972,
+   "titular": "Bobby Fischer le gana a Boris Spassky y es campeón mundial de ajedrez",
+   "dato": "En Islandia, en plena Guerra Fría.",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-123.mp3?h=10003225",
+   "decir": "Bóbi Físher le gana a Boris Spassky y es campeón mundial de ajedrez"
+  },
+  {
+   "id": "hechos-deportes-124",
+   "mazo": "hechos-deportes",
+   "titulo": "Mandela y el rugby",
+   "anio": 1995,
+   "titular": "Sudáfrica gana su primer Mundial de rugby y Mandela le entrega la copa al capitán",
+   "dato": "Lo cuenta la película «Invictus».",
+   "fuera": false,
+   "voz": "voz/hechos-deportes-124.mp3?h=def4d6c4"
   },
   {
    "id": "hechos-famosos-001",
@@ -4289,10 +4892,10 @@
    "mazo": "hechos-memes",
    "titulo": "El baile del cajón",
    "anio": 2020,
-   "titular": "Unos portadores de ataúdes de Ghana bailando se vuelven el meme de la pandemia",
+   "titular": "Unos portadores de ataúdes de Ghana bailando se vuelven un meme en todo el mundo",
    "dato": "Con la canción «Astronomia».",
    "fuera": false,
-   "voz": "voz/hechos-memes-016.mp3?h=b694116b"
+   "voz": "voz/hechos-memes-016.mp3?h=b9101b77"
   },
   {
    "id": "hechos-memes-017",
@@ -4394,7 +4997,7 @@
    "anio": 2020,
    "titular": "Todas las noches a las nueve la gente sale al balcón a aplaudir a los médicos",
    "dato": "Fue en la cuarentena.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-memes-026.mp3?h=9807cf3c"
   },
   {
@@ -4519,11 +5122,11 @@
    "mazo": "hechos-memes",
    "titulo": "Tiger King",
    "anio": 2020,
-   "titular": "En plena cuarentena, todo el mundo mira la serie de Joe Exotic y sus tigres",
+   "titular": "Todo el mundo mira la serie de Joe Exotic y sus tigres",
    "dato": "Fue un éxito de Netflix.",
    "fuera": false,
-   "voz": "voz/hechos-memes-038.mp3?h=910ea213",
-   "decir": "En plena cuarentena, todo el mundo mira la serie de Yóu Exótic y sus tigres"
+   "voz": "voz/hechos-memes-038.mp3?h=2db0fbe1",
+   "decir": "Todo el mundo mira la serie de Yóu Exótic y sus tigres"
   },
   {
    "id": "hechos-memes-039",
@@ -4541,10 +5144,10 @@
    "mazo": "hechos-memes",
    "titulo": "Café dalgona",
    "anio": 2020,
-   "titular": "En la cuarentena todos baten café instantáneo con azúcar hasta hacer espuma",
+   "titular": "Todos baten café instantáneo con azúcar hasta hacer espuma",
    "dato": "La receta venía de Corea del Sur.",
    "fuera": false,
-   "voz": "voz/hechos-memes-040.mp3?h=ce24ca8b"
+   "voz": "voz/hechos-memes-040.mp3?h=c05a0afc"
   },
   {
    "id": "hechos-memes-041",
@@ -4553,7 +5156,7 @@
    "anio": 2022,
    "titular": "Todo el país canta «Muchachos, ahora nos volvimos a ilusionar»",
    "dato": "Con la música de «Muchachos, esta noche me emborracho», de La Mosca.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-memes-041.mp3?h=308084a9"
   },
   {
@@ -4583,11 +5186,11 @@
    "mazo": "hechos-memes",
    "titulo": "Masterchef Celebrity",
    "anio": 2020,
-   "titular": "En plena cuarentena, todo el país mira el primer «Masterchef Celebrity»",
+   "titular": "Todo el país mira el primer «Masterchef Celebrity»",
    "dato": "Lo ganó Claudia Villafañe.",
    "fuera": false,
-   "voz": "voz/hechos-memes-044.mp3?h=74e15f80",
-   "decir": "En plena cuarentena, todo el país mira el primer «Mástershef Selébriti»"
+   "voz": "voz/hechos-memes-044.mp3?h=5bfc8383",
+   "decir": "Todo el país mira el primer «Mástershef Selébriti»"
   },
   {
    "id": "hechos-memes-045",
@@ -4637,7 +5240,7 @@
    "anio": 2020,
    "titular": "La Organización Mundial de la Salud declara que el coronavirus es una pandemia",
    "dato": "Fue el 11 de marzo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-004.mp3?h=3d01d76f"
   },
   {
