@@ -49,6 +49,10 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/guirnaldas.svg?v=20261219b) center/cover #0a0f24}
 #mesa-fx[data-f="guirnaldas"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx[data-f="fogon"]{background:url(fondos/fogon.svg?v=20261219b) center/cover #050816}
+#mesa-fx[data-f="navidad"]{background:url(fondos/navidad.svg?v=20261222) center/cover #0E1C3D}
+#mesa-fx[data-f="navidad"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx .copo{position:absolute;top:-3%;border-radius:50%;background:#fff;animation:fx-nieva var(--t) linear var(--d) infinite;will-change:transform}
+@keyframes fx-nieva{0%{transform:translate(0,0)}25%{transform:translate(calc(var(--x)*1px),27vh)}50%{transform:translate(0,54vh)}75%{transform:translate(calc(var(--x)*-1px),81vh)}100%{transform:translate(0,108vh)}}
 #mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
 #mesa-fx[data-f="recital"]{background:radial-gradient(ellipse 90% 40% at 50% 100%,rgba(122,92,255,.18),transparent 70%),#0A0912}
 #mesa-fx .haz{position:absolute;top:-6%;width:26%;height:125%;transform-origin:50% 0;mix-blend-mode:screen;filter:blur(14px);will-change:transform;
@@ -226,6 +230,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 @keyframes turnpop{0%{transform:scale(.6)}60%{transform:scale(1.15)}100%{transform:none}}
 .row.tight button.slot{min-width:14px;font-size:13px}
 .stage.wide{flex-direction:row;flex-wrap:wrap;align-content:center;gap:12px 18px}
+.stage.wide>.pair{flex:none}.stage.wide>.pair+.note{max-width:calc(100% - var(--cw)*2.3 - 40px)} /* que el mazo quede siempre al lado del cartel, no arriba (tapaba a los de enfrente) */
 .quit.vista{right:64px}
 .quit.orient{right:auto;left:2px}
 .quitizq{position:absolute;top:2px;left:2px;display:flex;gap:6px;z-index:3}.quitizq .quit{position:static}
@@ -239,6 +244,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/guirnaldas.svg?v=20261219b)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon.svg?v=20261219b)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz.svg);background-color:#1A0F0C}
+.fsw i[data-f="navidad"]{background-image:url(fondos/navidad.svg?v=20261222);background-color:#0E1C3D}
 .fsw i[data-f="diario"]{background-image:url(fondos/diario.svg);background-color:#1E1A14}
 .rail{position:absolute;transform:rotate(var(--rot));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;padding:4px 6px}
 .rail.on::before{content:"";position:absolute;inset:-4px 0 0;background:radial-gradient(ellipse 60% 75% at 50% 70%,rgba(255,244,214,.55),transparent 75%);pointer-events:none}
@@ -371,6 +377,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
   .eq i{height:9px}
   .flipper,.stage{transition:none}
 }
+.stage.wide .hecho{width:min(430px,94%)}
 </style>
 
 <div id="mesa-fx" aria-hidden="true"></div>
@@ -379,7 +386,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261219b"></script>
+<script src="ranking.js?v=20261222a"></script>
 <script src="menu.js?v=20261219b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
@@ -1191,16 +1198,23 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Navidad"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
+/* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
+function entrarCentro(){
+  const st=document.getElementById("stage");if(!st||!geo)return;
+  const hijos=[...st.children].filter(c=>c.offsetHeight);if(!hijos.length)return;
+  const alto=()=>{const r=hijos.map(c=>[c.offsetTop,c.offsetTop+c.offsetHeight]);return Math.max(...r.map(x=>x[1]))-Math.min(...r.map(x=>x[0]))};
+  let k=1;for(let i=0;i<7&&alto()*k>geo.stage.h+16&&k>.66;i++){k-=.05;hijos.forEach(c=>{c.style.zoom=k})}
+}
 function guardarFondo(f){try{localStorage.setItem(FONDO_KEY,f)}catch(e){}}
 let fondoPuesto=null;
 function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="recital"?fxRecital():f==="boliche"?fxBoliche():"";
+  fx.dataset.f=f;fx.innerHTML=f==="recital"?fxRecital():f==="boliche"?fxBoliche():f==="navidad"?fxNieve():"";
 }
 function fxRecital(){
   let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647,n=v=>v.toFixed(1);
@@ -1222,6 +1236,11 @@ function fxRecital(){
     return g.map((p,j)=>`<g class="${cls} s${j}" fill="${c}">${p}</g>`).join("")};
   return H.map(([c,x,a1,a2],i)=>`<div class="haz" style="left:${x-13}%;--c:${c};--a1:${a1}deg;--a2:${a2}deg;--t:${3.2+i*.7}s;--d:-${i*1.3}s"></div>`).join("")
     +`<div class="flash"></div><div class="publico"><svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice">${fila("#17132A",215,.82,74,"atras")}${fila("#050409",300,1.05,92,"adelante")}</svg></div>`;
+}
+function fxNieve(){
+  if(reduce)return "";const R=Math.random;let p="";
+  for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
+  return p;
 }
 function fxBoliche(){
   const C=["#FF3EA5","#2FD3E0","#FFD23F","#8B5CFF","#1ED760"],R=Math.random;let p="";
@@ -1277,6 +1296,7 @@ function render(){
   }
   if(state)save(); // sin partida no se borra lo guardado: así se puede seguir una partida a medias (discard y quit borran a propósito)
   if(!inGame){YouTube.ocultar();return}
+  entrarCentro();
   // la carta del centro gira hacia el jugador de turno
   const st=document.getElementById("stage");
   if(st&&stageAngle!==ui.angle){st.getBoundingClientRect();st.style.setProperty("--rot",stageAngle+"deg")}
