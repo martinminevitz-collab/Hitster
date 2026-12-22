@@ -34,3 +34,15 @@ El teléfono | 1876 | Graham Bell patenta el teléfono | La primera frase fue pa
 La lamparita | 1879 | Edison presenta una lamparita eléctrica que dura muchas horas | Su filamento era de carbón.
 El walkman | 1979 | Sony lanza el primer walkman | Fue el primer reproductor de casetes de bolsillo.
 El CD | 1982 | Sale a la venta el primer disco compacto | El primer CD fabricado fue un disco de ABBA.
+Las curitas | 1920 | Un empleado de Johnson & Johnson inventa las curitas | Las hizo para su esposa, que se cortaba siempre cocinando.
+La bikini | 1946 | Presentan en París la primera bikini moderna | Le pusieron el nombre por el atolón Bikini, donde probaban bombas atómicas.
+El corpiño | 1914 | Patentan en Estados Unidos el corpiño moderno | El primero lo armaron con dos pañuelos y una cinta.
+El cinturón de seguridad | 1959 | Un ingeniero de Volvo inventa el cinturón de seguridad de tres puntos | Volvo dejó que todas las marcas lo usaran gratis.
+La cámara Kodak | 1888 | Sale a la venta la primera cámara Kodak | «Usted aprieta el botón, nosotros hacemos el resto».
+El teflón | 1938 | Un químico descubre el teflón de casualidad | Estaba buscando un gas para heladeras.
+Las medias de nailon | 1940 | Salen a la venta en todo Estados Unidos las primeras medias de nailon | Se vendieron millones de pares en pocos días.
+El café en cápsulas | 1986 | Nestlé lanza Nespresso, el café en cápsulas | Al principio se vendía sobre todo a oficinas.
+La Roomba | 2002 | Sale a la venta la Roomba, la aspiradora que limpia sola | La empresa que la hizo también fabricaba robots militares.
+La gillette | 1901 | Gillette pide la patente de la maquinita de afeitar con hojas descartables | Antes se afeitaban con navaja.
+El alambre de púas | 1874 | Patentan en Estados Unidos el alambre de púas más usado | Sirvió para cerrar los campos sin gastar en madera.
+El subte | 1863 | Se inaugura en Londres el primer subte del mundo | Los trenes andaban a vapor.

@@ -3782,6 +3782,263 @@
    "voz": "voz/hechos-famosos-070.mp3?h=2c764fe4"
   },
   {
+   "id": "hechos-famosos-071",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Marilyn Monroe",
+   "anio": 1962,
+   "titular": "Muere Marilyn Monroe",
+   "dato": "Tenía 36 años.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-071.mp3?h=d0f88ee3"
+  },
+  {
+   "id": "hechos-famosos-072",
+   "mazo": "hechos-famosos",
+   "titulo": "Boda de Guillermo y Kate",
+   "anio": 2011,
+   "titular": "Se casan el príncipe Guillermo y Kate Middleton",
+   "dato": "Fue en la Abadía de Westminster.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-072.mp3?h=ff724ab5"
+  },
+  {
+   "id": "hechos-famosos-073",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Robin Williams",
+   "anio": 2014,
+   "titular": "Muere Robin Williams",
+   "dato": "Actuó en «Papá por siempre» y «Jumanji».",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-073.mp3?h=f643ed60"
+  },
+  {
+   "id": "hechos-famosos-074",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Heath Ledger",
+   "anio": 2008,
+   "titular": "Muere Heath Ledger",
+   "dato": "Ganó el Oscar por el Guasón después de morir.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-074.mp3?h=0059442f"
+  },
+  {
+   "id": "hechos-famosos-075",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Paul Walker",
+   "anio": 2013,
+   "titular": "Muere Paul Walker en un choque",
+   "dato": "Era una de las estrellas de «Rápido y furioso».",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-075.mp3?h=47cc51cb"
+  },
+  {
+   "id": "hechos-famosos-076",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Liam Payne",
+   "anio": 2024,
+   "titular": "Muere Liam Payne al caer de un balcón en un hotel de Palermo",
+   "dato": "Había sido parte de One Direction.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-076.mp3?h=0c32a5b9",
+   "decir": "Muere Líam Payne al caer de un balcón en un hotel de Palermo"
+  },
+  {
+   "id": "hechos-famosos-077",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Avicii",
+   "anio": 2018,
+   "titular": "Muere el DJ Avicii",
+   "dato": "Tenía 28 años. Su mayor éxito fue «Wake Me Up».",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-077.mp3?h=a86c65bc"
+  },
+  {
+   "id": "hechos-famosos-078",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Tina Turner",
+   "anio": 2023,
+   "titular": "Muere Tina Turner",
+   "dato": "Vivía en Suiza y tenía 83 años.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-078.mp3?h=190060e6"
+  },
+  {
+   "id": "hechos-famosos-079",
+   "mazo": "hechos-famosos",
+   "titulo": "Matan a Selena",
+   "anio": 1995,
+   "titular": "Matan a la cantante Selena Quintanilla",
+   "dato": "La mató la presidenta de su club de fans.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-079.mp3?h=24a63c94"
+  },
+  {
+   "id": "hechos-famosos-080",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Romina Yan",
+   "anio": 2010,
+   "titular": "Muere Romina Yan",
+   "dato": "Había sido la protagonista de «Chiquititas».",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-080.mp3?h=e8abe690"
+  },
+  {
+   "id": "hechos-famosos-081",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Carlitos Balá",
+   "anio": 2022,
+   "titular": "Muere Carlitos Balá",
+   "dato": "Tenía 97 años.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-081.mp3?h=47c840a0"
+  },
+  {
+   "id": "hechos-famosos-082",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere Quino",
+   "anio": 2020,
+   "titular": "Muere Quino, el creador de Mafalda",
+   "dato": "Murió un día después del cumpleaños de Mafalda.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-082.mp3?h=b3ec25bf"
+  },
+  {
+   "id": "hechos-famosos-083",
+   "mazo": "hechos-famosos",
+   "titulo": "Muere María Elena Walsh",
+   "anio": 2011,
+   "titular": "Muere María Elena Walsh",
+   "dato": "Escribió «Manuelita» y «El reino del revés».",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-083.mp3?h=9f46f265"
+  },
+  {
+   "id": "hechos-famosos-084",
+   "mazo": "hechos-famosos",
+   "titulo": "Las Kardashian",
+   "anio": 2007,
+   "titular": "Empieza «Keeping Up with the Kardashians»",
+   "dato": "Duró 20 temporadas.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-084.mp3?h=5f00a89b"
+  },
+  {
+   "id": "hechos-famosos-085",
+   "mazo": "hechos-famosos",
+   "titulo": "Boda de Kim y Kanye",
+   "anio": 2014,
+   "titular": "Se casan Kim Kardashian y Kanye West",
+   "dato": "La fiesta fue en Florencia.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-085.mp3?h=87f274ed"
+  },
+  {
+   "id": "hechos-famosos-086",
+   "mazo": "hechos-famosos",
+   "titulo": "Kanye interrumpe a Taylor",
+   "anio": 2009,
+   "titular": "Kanye West le saca el micrófono a Taylor Swift en plena premiación",
+   "dato": "Dijo que el premio lo merecía Beyoncé.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-086.mp3?h=4d9d9a1a",
+   "decir": "Kanye West le saca el micrófono a Téilor Suift en plena premiación"
+  },
+  {
+   "id": "hechos-famosos-087",
+   "mazo": "hechos-famosos",
+   "titulo": "El vestido de carne",
+   "anio": 2010,
+   "titular": "Lady Gaga va a una premiación con un vestido hecho de carne",
+   "dato": "Fue en los premios de MTV.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-087.mp3?h=5eb628b0"
+  },
+  {
+   "id": "hechos-famosos-088",
+   "mazo": "hechos-famosos",
+   "titulo": "El beso de Madonna y Britney",
+   "anio": 2003,
+   "titular": "Madonna y Britney Spears se dan un beso en el escenario de MTV",
+   "dato": "También besó a Christina Aguilera.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-088.mp3?h=f2547d9c",
+   "decir": "Madonna y Brítni Spirs se dan un beso en el escenario de MTV"
+  },
+  {
+   "id": "hechos-famosos-089",
+   "mazo": "hechos-famosos",
+   "titulo": "Britney y Justin de jean",
+   "anio": 2001,
+   "titular": "Britney Spears y Justin Timberlake van vestidos de jean de pies a cabeza a una premiación",
+   "dato": "Fue en los American Music Awards.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-089.mp3?h=bba0be6a",
+   "decir": "Brítni Spirs y Justin Timberlake van vestidos de yin de pies a cabeza a una premiación"
+  },
+  {
+   "id": "hechos-famosos-090",
+   "mazo": "hechos-famosos",
+   "titulo": "El bebé en el balcón",
+   "anio": 2002,
+   "titular": "Michael Jackson muestra a su bebé por el balcón de un hotel",
+   "dato": "Fue en Berlín.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-090.mp3?h=ac0be706",
+   "decir": "Máikel Yákson muestra a su bebé por el balcón de un hotel"
+  },
+  {
+   "id": "hechos-famosos-091",
+   "mazo": "hechos-famosos",
+   "titulo": "Janet y Justin en el Super Bowl",
+   "anio": 2004,
+   "titular": "Justin Timberlake le deja un pecho al aire a Janet Jackson en el Super Bowl",
+   "dato": "Fue una de las ideas detrás de YouTube: no se encontraba el video.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-091.mp3?h=f2cf4209",
+   "decir": "Justin Timberlake le deja un pecho al aire a Janet Yákson en el Súper Boul"
+  },
+  {
+   "id": "hechos-famosos-092",
+   "mazo": "hechos-famosos",
+   "titulo": "El juicio de Johnny Depp",
+   "anio": 2022,
+   "titular": "Johnny Depp le gana el juicio por difamación a Amber Heard",
+   "dato": "Se transmitió en vivo durante semanas.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-092.mp3?h=1aad17d9"
+  },
+  {
+   "id": "hechos-famosos-093",
+   "mazo": "hechos-famosos",
+   "titulo": "Absuelven a O. J. Simpson",
+   "anio": 1995,
+   "titular": "Declaran no culpable a O. J. Simpson",
+   "dato": "El veredicto lo miraron más de 100 millones de personas.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-093.mp3?h=99eb90c7"
+  },
+  {
+   "id": "hechos-famosos-094",
+   "mazo": "hechos-famosos",
+   "titulo": "Winona roba en una tienda",
+   "anio": 2001,
+   "titular": "Detienen a Winona Ryder por robar ropa en una tienda de lujo",
+   "dato": "Fue en Beverly Hills.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-094.mp3?h=7dd4ab52"
+  },
+  {
+   "id": "hechos-famosos-095",
+   "mazo": "hechos-famosos",
+   "titulo": "JLo y Ben Affleck se casan",
+   "anio": 2022,
+   "titular": "Jennifer Lopez y Ben Affleck por fin se casan",
+   "dato": "Habían estado comprometidos casi 20 años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-famosos-095.mp3?h=ee144ae9",
+   "decir": "Yénifer Lópes y Ben Affleck por fin se casan"
+  },
+  {
    "id": "hechos-golosinas-y-juguetes-001",
    "mazo": "hechos-golosinas-y-juguetes",
    "titulo": "El Tamagotchi",
@@ -4731,6 +4988,126 @@
    "voz": "voz/hechos-inventos-033.mp3?h=927a2e20"
   },
   {
+   "id": "hechos-inventos-034",
+   "mazo": "hechos-inventos",
+   "titulo": "Las curitas",
+   "anio": 1920,
+   "titular": "Un empleado de Johnson & Johnson inventa las curitas",
+   "dato": "Las hizo para su esposa, que se cortaba siempre cocinando.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-034.mp3?h=5800553c"
+  },
+  {
+   "id": "hechos-inventos-035",
+   "mazo": "hechos-inventos",
+   "titulo": "La bikini",
+   "anio": 1946,
+   "titular": "Presentan en París la primera bikini moderna",
+   "dato": "Le pusieron el nombre por el atolón Bikini, donde probaban bombas atómicas.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-035.mp3?h=498ec266"
+  },
+  {
+   "id": "hechos-inventos-036",
+   "mazo": "hechos-inventos",
+   "titulo": "El corpiño",
+   "anio": 1914,
+   "titular": "Patentan en Estados Unidos el corpiño moderno",
+   "dato": "El primero lo armaron con dos pañuelos y una cinta.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-036.mp3?h=8d07db73"
+  },
+  {
+   "id": "hechos-inventos-037",
+   "mazo": "hechos-inventos",
+   "titulo": "El cinturón de seguridad",
+   "anio": 1959,
+   "titular": "Un ingeniero de Volvo inventa el cinturón de seguridad de tres puntos",
+   "dato": "Volvo dejó que todas las marcas lo usaran gratis.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-037.mp3?h=d4f3ea72"
+  },
+  {
+   "id": "hechos-inventos-038",
+   "mazo": "hechos-inventos",
+   "titulo": "La cámara Kodak",
+   "anio": 1888,
+   "titular": "Sale a la venta la primera cámara Kodak",
+   "dato": "«Usted aprieta el botón, nosotros hacemos el resto».",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-038.mp3?h=af2343f1"
+  },
+  {
+   "id": "hechos-inventos-039",
+   "mazo": "hechos-inventos",
+   "titulo": "El teflón",
+   "anio": 1938,
+   "titular": "Un químico descubre el teflón de casualidad",
+   "dato": "Estaba buscando un gas para heladeras.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-039.mp3?h=a786f05c"
+  },
+  {
+   "id": "hechos-inventos-040",
+   "mazo": "hechos-inventos",
+   "titulo": "Las medias de nailon",
+   "anio": 1940,
+   "titular": "Salen a la venta en todo Estados Unidos las primeras medias de nailon",
+   "dato": "Se vendieron millones de pares en pocos días.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-040.mp3?h=1bd2f33e"
+  },
+  {
+   "id": "hechos-inventos-041",
+   "mazo": "hechos-inventos",
+   "titulo": "El café en cápsulas",
+   "anio": 1986,
+   "titular": "Nestlé lanza Nespresso, el café en cápsulas",
+   "dato": "Al principio se vendía sobre todo a oficinas.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-041.mp3?h=fe95d112"
+  },
+  {
+   "id": "hechos-inventos-042",
+   "mazo": "hechos-inventos",
+   "titulo": "La Roomba",
+   "anio": 2002,
+   "titular": "Sale a la venta la Roomba, la aspiradora que limpia sola",
+   "dato": "La empresa que la hizo también fabricaba robots militares.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-042.mp3?h=6eb78b27"
+  },
+  {
+   "id": "hechos-inventos-043",
+   "mazo": "hechos-inventos",
+   "titulo": "La gillette",
+   "anio": 1901,
+   "titular": "Gillette pide la patente de la maquinita de afeitar con hojas descartables",
+   "dato": "Antes se afeitaban con navaja.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-043.mp3?h=4b072f0b"
+  },
+  {
+   "id": "hechos-inventos-044",
+   "mazo": "hechos-inventos",
+   "titulo": "El alambre de púas",
+   "anio": 1874,
+   "titular": "Patentan en Estados Unidos el alambre de púas más usado",
+   "dato": "Sirvió para cerrar los campos sin gastar en madera.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-044.mp3?h=14608f74"
+  },
+  {
+   "id": "hechos-inventos-045",
+   "mazo": "hechos-inventos",
+   "titulo": "El subte",
+   "anio": 1863,
+   "titular": "Se inaugura en Londres el primer subte del mundo",
+   "dato": "Los trenes andaban a vapor.",
+   "fuera": false,
+   "voz": "voz/hechos-inventos-045.mp3?h=ee623e33"
+  },
+  {
    "id": "hechos-memes-001",
    "mazo": "hechos-memes",
    "titulo": "El vestido",
@@ -5201,6 +5578,201 @@
    "dato": "Se llamaba Eduard Khil.",
    "fuera": false,
    "voz": "voz/hechos-memes-045.mp3?h=8b980a76"
+  },
+  {
+   "id": "hechos-memes-046",
+   "mazo": "hechos-memes",
+   "titulo": "El Tano Pasman",
+   "anio": 2011,
+   "titular": "El Tano Pasman pierde la cabeza mirando a River en la Promoción",
+   "dato": "Lo filmó su hijo y el video dio la vuelta al mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-046.mp3?h=311ac938"
+  },
+  {
+   "id": "hechos-memes-047",
+   "mazo": "hechos-memes",
+   "titulo": "El Ecce Homo",
+   "anio": 2012,
+   "titular": "Una vecina de un pueblo español restaura un Cristo y le queda irreconocible",
+   "dato": "Se llamaba Cecilia Giménez y el pueblo es Borja.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-047.mp3?h=66617c21"
+  },
+  {
+   "id": "hechos-memes-048",
+   "mazo": "hechos-memes",
+   "titulo": "La caída de Edgar",
+   "anio": 2006,
+   "titular": "«¡Ya, wey!»: Edgar se cae al arroyo",
+   "dato": "Es uno de los primeros virales de México.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-048.mp3?h=63f48887"
+  },
+  {
+   "id": "hechos-memes-049",
+   "mazo": "hechos-memes",
+   "titulo": "Susan Boyle",
+   "anio": 2009,
+   "titular": "Susan Boyle sorprende a todos cantando en «Britain's Got Talent»",
+   "dato": "Cantó «I Dreamed a Dream».",
+   "fuera": false,
+   "voz": "voz/hechos-memes-049.mp3?h=778a98a5"
+  },
+  {
+   "id": "hechos-memes-050",
+   "mazo": "hechos-memes",
+   "titulo": "Keyboard Cat",
+   "anio": 2007,
+   "titular": "Suben a YouTube el video de un gato que toca el teclado",
+   "dato": "Estaba filmado en los años 80.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-050.mp3?h=062bf5aa",
+   "decir": "Suben a Iutiúb el video de un gato que toca el teclado"
+  },
+  {
+   "id": "hechos-memes-051",
+   "mazo": "hechos-memes",
+   "titulo": "Baby Shark",
+   "anio": 2016,
+   "titular": "Suben a YouTube el baile de «Baby Shark»",
+   "dato": "Terminó siendo el video más visto de la plataforma.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-051.mp3?h=9fab51d3",
+   "decir": "Suben a Iutiúb el baile de «Baby Shark»"
+  },
+  {
+   "id": "hechos-memes-052",
+   "mazo": "hechos-memes",
+   "titulo": "El bebé que baila",
+   "anio": 1996,
+   "titular": "Un bebé en 3D bailando se vuelve uno de los primeros virales de internet",
+   "dato": "También apareció en la serie «Ally McBeal».",
+   "fuera": false,
+   "voz": "voz/hechos-memes-052.mp3?h=0035f63d"
+  },
+  {
+   "id": "hechos-memes-053",
+   "mazo": "hechos-memes",
+   "titulo": "El tiburón de Katy Perry",
+   "anio": 2015,
+   "titular": "Un tiburón baila cualquier cosa al lado de Katy Perry en el Super Bowl",
+   "dato": "Lo bautizaron «Left Shark».",
+   "fuera": false,
+   "voz": "voz/hechos-memes-053.mp3?h=3f2ad59e",
+   "decir": "Un tiburón baila cualquier cosa al lado de Katy Perry en el Súper Boul"
+  },
+  {
+   "id": "hechos-memes-054",
+   "mazo": "hechos-memes",
+   "titulo": "Harambe",
+   "anio": 2016,
+   "titular": "Matan al gorila Harambe en un zoológico y se vuelve meme",
+   "dato": "Un nene se había caído adentro del recinto.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-054.mp3?h=c0816c6a"
+  },
+  {
+   "id": "hechos-memes-055",
+   "mazo": "hechos-memes",
+   "titulo": "Invadir el Área 51",
+   "anio": 2019,
+   "titular": "Más de un millón de personas dicen que van a invadir el Área 51",
+   "dato": "Al final fueron unas pocas miles.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-055.mp3?h=b92e5d51"
+  },
+  {
+   "id": "hechos-memes-056",
+   "mazo": "hechos-memes",
+   "titulo": "El barco atascado",
+   "anio": 2021,
+   "titular": "Un barco gigante queda atravesado en el Canal de Suez",
+   "dato": "Era el Ever Given y estuvo seis días trabado.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-056.mp3?h=d767e5c9"
+  },
+  {
+   "id": "hechos-memes-057",
+   "mazo": "hechos-memes",
+   "titulo": "Skibidi Toilet",
+   "anio": 2023,
+   "titular": "Cabezas que salen de inodoros invaden YouTube: aparece «Skibidi Toilet»",
+   "dato": "Lo hizo un animador georgiano.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-057.mp3?h=664e717f",
+   "decir": "Cabezas que salen de inodoros invaden Iutiúb: aparece «Skibidi Toilet»"
+  },
+  {
+   "id": "hechos-memes-058",
+   "mazo": "hechos-memes",
+   "titulo": "Moo Deng",
+   "anio": 2024,
+   "titular": "Una bebé hipopótamo pigmeo de Tailandia se vuelve famosa",
+   "dato": "Se llama Moo Deng.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-058.mp3?h=772383d2"
+  },
+  {
+   "id": "hechos-memes-059",
+   "mazo": "hechos-memes",
+   "titulo": "El tirador turco",
+   "anio": 2024,
+   "titular": "Un tirador turco gana una medalla olímpica con una mano en el bolsillo",
+   "dato": "Es Yusuf Dikeç y ganó la de plata.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-059.mp3?h=01795946"
+  },
+  {
+   "id": "hechos-memes-060",
+   "mazo": "hechos-memes",
+   "titulo": "Raygun",
+   "anio": 2024,
+   "titular": "Una profesora australiana baila breakdance en los Juegos Olímpicos y saca cero puntos",
+   "dato": "La conocen como Raygun.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-060.mp3?h=02866030"
+  },
+  {
+   "id": "hechos-memes-061",
+   "mazo": "hechos-memes",
+   "titulo": "La kiss cam de Coldplay",
+   "anio": 2025,
+   "titular": "La cámara de un recital de Coldplay engancha a un jefe abrazado con una empleada",
+   "dato": "Los dos dejaron la empresa.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-061.mp3?h=f1e38a11",
+   "decir": "La cámara de un recital de Cóldplei engancha a un jefe abrazado con una empleada"
+  },
+  {
+   "id": "hechos-memes-062",
+   "mazo": "hechos-memes",
+   "titulo": "Labubu",
+   "anio": 2025,
+   "titular": "Todo el mundo cuelga un Labubu de la cartera",
+   "dato": "El muñeco existía desde hacía diez años.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-062.mp3?h=cc073b38"
+  },
+  {
+   "id": "hechos-memes-063",
+   "mazo": "hechos-memes",
+   "titulo": "Six seven",
+   "anio": 2025,
+   "titular": "Los chicos no paran de decir «six seven»",
+   "dato": "Dictionary.com lo eligió palabra del año.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-063.mp3?h=98819599"
+  },
+  {
+   "id": "hechos-memes-064",
+   "mazo": "hechos-memes",
+   "titulo": "La entrada bailando a la boda",
+   "anio": 2009,
+   "titular": "Una pareja entra bailando a su casamiento y el video da la vuelta al mundo",
+   "dato": "Bailaban «Forever», de Chris Brown.",
+   "fuera": false,
+   "voz": "voz/hechos-memes-064.mp3?h=0f87abad"
   },
   {
    "id": "hechos-mundo-001",
@@ -6337,6 +6909,209 @@
    "fuera": false,
    "voz": "voz/hechos-musica-041.mp3?h=ae343bde",
    "decir": "Los Rólin Estóuns dan un recital gratis en La Habana"
+  },
+  {
+   "id": "hechos-musica-042",
+   "mazo": "hechos-musica",
+   "titulo": "El Nobel de Bob Dylan",
+   "anio": 2016,
+   "titular": "Bob Dylan gana el Premio Nobel de Literatura",
+   "dato": "No fue a la ceremonia: cantó Patti Smith.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-042.mp3?h=4be97b76"
+  },
+  {
+   "id": "hechos-musica-043",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Eurovisión",
+   "anio": 1956,
+   "titular": "Se hace el primer Festival de Eurovisión",
+   "dato": "Ganó Suiza, el país que lo organizaba.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-043.mp3?h=5104a3b7"
+  },
+  {
+   "id": "hechos-musica-044",
+   "mazo": "hechos-musica",
+   "titulo": "ABBA gana Eurovisión",
+   "anio": 1974,
+   "titular": "ABBA gana Eurovisión con «Waterloo»",
+   "dato": "Fue el primer triunfo de Suecia.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-044.mp3?h=b48acd54"
+  },
+  {
+   "id": "hechos-musica-045",
+   "mazo": "hechos-musica",
+   "titulo": "Empieza MTV",
+   "anio": 1981,
+   "titular": "Empieza a transmitir MTV",
+   "dato": "El primer video fue «Video Killed the Radio Star».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-045.mp3?h=4696c829"
+  },
+  {
+   "id": "hechos-musica-046",
+   "mazo": "hechos-musica",
+   "titulo": "Dylan enchufa la guitarra",
+   "anio": 1965,
+   "titular": "Bob Dylan toca con guitarra eléctrica y parte del público lo abuchea",
+   "dato": "Fue en el Festival de Newport.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-046.mp3?h=6e37500b"
+  },
+  {
+   "id": "hechos-musica-047",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Glastonbury",
+   "anio": 1970,
+   "titular": "Se hace el primer festival de Glastonbury",
+   "dato": "La entrada costaba una libra e incluía leche gratis.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-047.mp3?h=657b5903"
+  },
+  {
+   "id": "hechos-musica-048",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Coachella",
+   "anio": 1999,
+   "titular": "Se hace el primer festival de Coachella",
+   "dato": "Tocaron Beck, Tool y Rage Against the Machine.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-048.mp3?h=e308ca42"
+  },
+  {
+   "id": "hechos-musica-049",
+   "mazo": "hechos-musica",
+   "titulo": "El primer Tomorrowland",
+   "anio": 2005,
+   "titular": "Se hace el primer Tomorrowland",
+   "dato": "Es en Boom, un pueblo de Bélgica.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-049.mp3?h=e70ffb47"
+  },
+  {
+   "id": "hechos-musica-050",
+   "mazo": "hechos-musica",
+   "titulo": "Nirvana en Vélez",
+   "anio": 1992,
+   "titular": "Nirvana toca en Vélez",
+   "dato": "Enojados con el público, casi no tocaron «Smells Like Teen Spirit».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-050.mp3?h=0949fda3"
+  },
+  {
+   "id": "hechos-musica-051",
+   "mazo": "hechos-musica",
+   "titulo": "El Unplugged de Nirvana",
+   "anio": 1993,
+   "titular": "Nirvana graba su «MTV Unplugged» en Nueva York",
+   "dato": "El disco salió después de la muerte de Kurt Cobain.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-051.mp3?h=c4d9283d"
+  },
+  {
+   "id": "hechos-musica-052",
+   "mazo": "hechos-musica",
+   "titulo": "Los Ramones en River",
+   "anio": 1996,
+   "titular": "Los Ramones se despiden de la Argentina en River",
+   "dato": "También tocó Iggy Pop.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-052.mp3?h=10214103"
+  },
+  {
+   "id": "hechos-musica-053",
+   "mazo": "hechos-musica",
+   "titulo": "Amnesty en River",
+   "anio": 1988,
+   "titular": "Sting, Bruce Springsteen y Peter Gabriel tocan en River por los derechos humanos",
+   "dato": "Era la gira de Amnesty; también tocaron Charly García y León Gieco.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-053.mp3?h=211bc0b3"
+  },
+  {
+   "id": "hechos-musica-054",
+   "mazo": "hechos-musica",
+   "titulo": "Nueve River de Roger Waters",
+   "anio": 2012,
+   "titular": "Roger Waters llena nueve veces River con «The Wall»",
+   "dato": "Era el récord hasta que llegó Coldplay.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-054.mp3?h=5c5d72e6",
+   "decir": "Róyer Waters llena nueve veces River con «The Wall»"
+  },
+  {
+   "id": "hechos-musica-055",
+   "mazo": "hechos-musica",
+   "titulo": "Los primeros Grammy",
+   "anio": 1959,
+   "titular": "Se entregan los primeros premios Grammy",
+   "dato": "La canción del año fue «Volare».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-055.mp3?h=622bd892"
+  },
+  {
+   "id": "hechos-musica-056",
+   "mazo": "hechos-musica",
+   "titulo": "Beyoncé en Coachella",
+   "anio": 2018,
+   "titular": "Beyoncé es la primera mujer negra en encabezar Coachella",
+   "dato": "El show quedó en el documental «Homecoming».",
+   "fuera": false,
+   "voz": "voz/hechos-musica-056.mp3?h=4318e461"
+  },
+  {
+   "id": "hechos-musica-057",
+   "mazo": "hechos-musica",
+   "titulo": "Rihanna en el Super Bowl",
+   "anio": 2023,
+   "titular": "Rihanna canta en el Super Bowl y muestra que está embarazada",
+   "dato": "Volvía a los escenarios después de varios años.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-057.mp3?h=28c02bc3",
+   "decir": "Rihanna canta en el Súper Boul y muestra que está embarazada"
+  },
+  {
+   "id": "hechos-musica-058",
+   "mazo": "hechos-musica",
+   "titulo": "Madonna en Copacabana",
+   "anio": 2024,
+   "titular": "Madonna da un recital gratis en la playa de Copacabana",
+   "dato": "Fueron más de un millón y medio de personas.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-058.mp3?h=c7a4f9bf"
+  },
+  {
+   "id": "hechos-musica-059",
+   "mazo": "hechos-musica",
+   "titulo": "Lady Gaga en Copacabana",
+   "anio": 2025,
+   "titular": "Lady Gaga da un recital gratis en la playa de Copacabana",
+   "dato": "Fueron unas dos millones de personas.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-059.mp3?h=564749a5"
+  },
+  {
+   "id": "hechos-musica-060",
+   "mazo": "hechos-musica",
+   "titulo": "La despedida de Black Sabbath",
+   "anio": 2025,
+   "titular": "Ozzy Osbourne se despide con Black Sabbath en Birmingham",
+   "dato": "Murió 17 días después.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-060.mp3?h=5733a732"
+  },
+  {
+   "id": "hechos-musica-061",
+   "mazo": "hechos-musica",
+   "titulo": "Altamont",
+   "anio": 1969,
+   "titular": "Los Rolling Stones tocan gratis en Altamont y matan a un espectador",
+   "dato": "La seguridad estaba a cargo de los Hells Angels.",
+   "fuera": false,
+   "voz": "voz/hechos-musica-061.mp3?h=95f934df",
+   "decir": "Los Rólin Estóuns tocan gratis en Altamont y matan a un espectador"
   },
   {
    "id": "hechos-tecnologia-001",
