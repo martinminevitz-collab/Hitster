@@ -1,14 +1,14 @@
 # nombre: Ciencia y espacio
 # formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
 # Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
-El hombre en la Luna | 1969 | Neil Armstrong pisa la Luna: «un pequeño paso para el hombre» | Con el Apolo 11.
+El hombre en la Luna | 1969 | Neil Armstrong es el primer hombre en pisar la Luna: «un pequeño paso para el hombre» | Con el Apolo 11.
 Gagarin en el espacio | 1961 | Yuri Gagarin es el primer ser humano en viajar al espacio | Dio una vuelta a la Tierra.
 Explota el Challenger | 1986 | Explota el transbordador espacial Challenger poco después de despegar | Viajaba una maestra que iba a dar clases desde el espacio.
 «Houston, tenemos un problema» | 1970 | Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna | Volvieron sanos y salvos.
 La oveja Dolly | 1996 | Nace la oveja Dolly, el primer mamífero clonado | Se llamó así por la cantante Dolly Parton.
 Telescopio James Webb | 2021 | Lanzan el telescopio espacial James Webb | Despegó el 25 de diciembre.
 El primer bebé de probeta | 1978 | Nace Louise Brown, la primera bebé de probeta | En Inglaterra.
-El cohete que aterriza | 2015 | Un cohete de SpaceX despega y vuelve a aterrizar parado | Fue la primera vez que un cohete así volvía entero.
+El cohete que aterriza | 2015 | Por primera vez, un cohete de SpaceX despega y vuelve a aterrizar parado | Fue un Falcon 9, en Cabo Cañaveral.
 El Sputnik | 1957 | La Unión Soviética lanza el Sputnik, el primer satélite artificial | Empezó la carrera espacial.
 El genoma humano | 2003 | Se termina de descifrar el genoma humano | Llevó 13 años.
 La penicilina | 1928 | Alexander Fleming descubre la penicilina por accidente | Por un hongo que creció en una placa olvidada.
@@ -17,31 +17,31 @@ La foto del agujero negro | 2019 | Se publica la primera foto de un agujero negr
 Curiosity en Marte | 2012 | El robot Curiosity aterriza en Marte | Lo bajaron colgando de una «grúa» con cohetes.
 La perra Laika | 1957 | La perra Laika es el primer animal en dar vueltas a la Tierra | Viajó en el Sputnik 2.
 La primera mujer en el espacio | 1963 | Valentina Tereshkova es la primera mujer en viajar al espacio | Era soviética.
-El primer paseo espacial | 1965 | Alexéi Leonov sale de su nave y flota en el espacio | Estuvo afuera unos 12 minutos.
+El primer paseo espacial | 1965 | Alexéi Leonov es el primero en salir de su nave y flotar en el espacio | Estuvo afuera unos 12 minutos.
 El telescopio Hubble | 1990 | Lanzan el telescopio espacial Hubble | Al principio veía borroso y lo tuvieron que arreglar en el espacio.
 Plutón deja de ser planeta | 2006 | Los astrónomos deciden que Plutón ya no es un planeta | Pasó a ser un «planeta enano».
 La foto de Plutón | 2015 | La sonda New Horizons pasa al lado de Plutón y le saca fotos | Tiene un corazón dibujado en la superficie.
 Perseverance en Marte | 2021 | El robot Perseverance llega a Marte con un helicóptero chiquito | El helicóptero se llamaba Ingenuity.
 Despegan las Voyager | 1977 | Lanzan las sondas Voyager, que siguen viajando hasta hoy | Llevan un disco de oro con sonidos de la Tierra.
 La Voyager sale del sistema solar | 2012 | La Voyager 1 es la primera nave en salir del sistema solar | Tardó 35 años.
-Llega el cometa Halley | 1986 | Pasa el cometa Halley cerca de la Tierra | Vuelve cada 76 años.
+Llega el cometa Halley | 1986 | Pasa el cometa Halley cerca de la Tierra, por última vez hasta ahora | Vuelve cada 76 años.
 Un cometa choca contra Júpiter | 1994 | Los pedazos de un cometa chocan contra Júpiter | Se llamaba Shoemaker-Levy 9.
 La Estación Espacial | 2000 | Llegan los primeros astronautas a vivir en la Estación Espacial Internacional | Desde entonces nunca estuvo vacía.
-El primer turista espacial | 2001 | Un millonario paga para viajar a la Estación Espacial | Dennis Tito pagó unos 20 millones de dólares.
+El primer turista espacial | 2001 | Un millonario es el primer turista en pagar para viajar a la Estación Espacial | Dennis Tito pagó unos 20 millones de dólares.
 El primer trasplante de corazón | 1967 | Se hace el primer trasplante de corazón | Fue en Sudáfrica.
-La vacuna contra la polio | 1955 | Se aprueba la vacuna de Salk contra la polio | Salk no la patentó.
+La vacuna contra la polio | 1955 | Se aprueba la primera vacuna contra la polio, la de Salk | Salk no la patentó.
 Se erradica la viruela | 1980 | La OMS declara que la viruela desapareció del mundo | Es la única enfermedad humana erradicada.
 El bosón de Higgs | 2012 | Encuentran el bosón de Higgs, la «partícula de Dios» | En el acelerador de partículas de Suiza.
-Ondas gravitacionales | 2016 | Anuncian que detectaron ondas gravitacionales, como había dicho Einstein | Venían de dos agujeros negros que chocaron.
+Ondas gravitacionales | 2016 | Anuncian que detectaron por primera vez ondas gravitacionales, como había dicho Einstein | Venían de dos agujeros negros que chocaron.
 La doble hélice del ADN | 1953 | Watson y Crick presentan la forma de doble hélice del ADN | Usaron una foto de Rosalind Franklin.
 La teoría de la relatividad | 1905 | Einstein publica la teoría de la relatividad especial | E = mc².
 El origen de las especies | 1859 | Darwin publica «El origen de las especies» | La teoría de la evolución.
 Los rayos X | 1895 | Röntgen descubre los rayos X | La primera radiografía fue la mano de su esposa.
 Nobel para Marie Curie | 1903 | Marie Curie es la primera mujer en ganar un premio Nobel | Después ganó un segundo, en otra ciencia.
-La vacuna contra la rabia | 1885 | Louis Pasteur prueba con éxito la vacuna contra la rabia | Se la dio a un chico mordido por un perro.
+La vacuna contra la rabia | 1885 | Louis Pasteur prueba con éxito, por primera vez en una persona, la vacuna contra la rabia | Se la dio a un chico mordido por un perro.
 Nobel para Houssay | 1947 | Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia | Por sus estudios sobre la hipófisis.
 Nobel para Leloir | 1970 | Luis Federico Leloir gana el Nobel de Química | Se le atribuye haber inventado la salsa golf.
 Nobel para Milstein | 1984 | César Milstein gana el Nobel de Medicina | Por los anticuerpos monoclonales.
 El ARSAT-1 | 2014 | Lanzan el ARSAT-1, el primer satélite de comunicaciones hecho en Argentina | Despegó desde la Guayana Francesa.
-El telescopio de Galileo | 1609 | Galileo apunta un telescopio al cielo | Vio las montañas de la Luna y las lunas de Júpiter.
+El telescopio de Galileo | 1609 | Galileo apunta por primera vez un telescopio al cielo | Vio las montañas de la Luna y las lunas de Júpiter.
 Las leyes de Newton | 1687 | Newton publica sus leyes del movimiento y la gravedad | Dicen que se inspiró viendo caer una manzana.

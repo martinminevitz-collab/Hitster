@@ -211,10 +211,10 @@
    "mazo": "hechos-argentina",
    "titulo": "Tragedia de Once",
    "anio": 2012,
-   "titular": "Un tren del Sarmiento no frena y choca contra el andén en la estación Once",
-   "dato": "Murieron 51 personas.",
+   "titular": "Un tren del Sarmiento no frena en la estación Once y mueren 51 personas",
+   "dato": "Fue el 22 de febrero, en hora pico.",
    "fuera": false,
-   "voz": "voz/hechos-argentina-017.mp3?h=c6595ed9"
+   "voz": "voz/hechos-argentina-017.mp3?h=38d68e81"
   },
   {
    "id": "hechos-argentina-018",
@@ -651,10 +651,10 @@
    "mazo": "hechos-argentina",
    "titulo": "Llega el cepo",
    "anio": 2011,
-   "titular": "Empieza el «cepo»: hace falta permiso para comprar dólares",
+   "titular": "Empieza el primer «cepo»: hace falta permiso para comprar dólares",
    "dato": "Al poco tiempo apareció el «dólar blue».",
    "fuera": false,
-   "voz": "voz/hechos-argentina-061.mp3?h=893c7ba1"
+   "voz": "voz/hechos-argentina-061.mp3?h=17881d4c"
   },
   {
    "id": "hechos-argentina-062",
@@ -701,11 +701,11 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "El hombre en la Luna",
    "anio": 1969,
-   "titular": "Neil Armstrong pisa la Luna: «un pequeño paso para el hombre»",
+   "titular": "Neil Armstrong es el primer hombre en pisar la Luna: «un pequeño paso para el hombre»",
    "dato": "Con el Apolo 11.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-001.mp3?h=516a387d",
-   "decir": "Níl Ármstrong pisa la Luna: «un pequeño paso para el hombre»"
+   "voz": "voz/hechos-ciencia-y-espacio-001.mp3?h=4a860fde",
+   "decir": "Níl Ármstrong es el primer hombre en pisar la Luna: «un pequeño paso para el hombre»"
   },
   {
    "id": "hechos-ciencia-y-espacio-002",
@@ -776,11 +776,11 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "El cohete que aterriza",
    "anio": 2015,
-   "titular": "Un cohete de SpaceX despega y vuelve a aterrizar parado",
-   "dato": "Fue la primera vez que un cohete así volvía entero.",
+   "titular": "Por primera vez, un cohete de SpaceX despega y vuelve a aterrizar parado",
+   "dato": "Fue un Falcon 9, en Cabo Cañaveral.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-008.mp3?h=95ee5520",
-   "decir": "Un cohete de Spéis Ex despega y vuelve a aterrizar parado"
+   "voz": "voz/hechos-ciencia-y-espacio-008.mp3?h=c1c9a81e",
+   "decir": "Por primera vez, un cohete de Spéis Ex despega y vuelve a aterrizar parado"
   },
   {
    "id": "hechos-ciencia-y-espacio-009",
@@ -869,10 +869,10 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "El primer paseo espacial",
    "anio": 1965,
-   "titular": "Alexéi Leonov sale de su nave y flota en el espacio",
+   "titular": "Alexéi Leonov es el primero en salir de su nave y flotar en el espacio",
    "dato": "Estuvo afuera unos 12 minutos.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-017.mp3?h=2585467e"
+   "voz": "voz/hechos-ciencia-y-espacio-017.mp3?h=6920dce1"
   },
   {
    "id": "hechos-ciencia-y-espacio-018",
@@ -944,11 +944,11 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "Llega el cometa Halley",
    "anio": 1986,
-   "titular": "Pasa el cometa Halley cerca de la Tierra",
+   "titular": "Pasa el cometa Halley cerca de la Tierra, por última vez hasta ahora",
    "dato": "Vuelve cada 76 años.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-024.mp3?h=a6810ab3",
-   "decir": "Pasa el cometa Jálei cerca de la Tierra"
+   "voz": "voz/hechos-ciencia-y-espacio-024.mp3?h=ec4dd4e6",
+   "decir": "Pasa el cometa Jálei cerca de la Tierra, por última vez hasta ahora"
   },
   {
    "id": "hechos-ciencia-y-espacio-025",
@@ -975,10 +975,10 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "El primer turista espacial",
    "anio": 2001,
-   "titular": "Un millonario paga para viajar a la Estación Espacial",
+   "titular": "Un millonario es el primer turista en pagar para viajar a la Estación Espacial",
    "dato": "Dennis Tito pagó unos 20 millones de dólares.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-027.mp3?h=0490e0cb"
+   "voz": "voz/hechos-ciencia-y-espacio-027.mp3?h=dec080e4"
   },
   {
    "id": "hechos-ciencia-y-espacio-028",
@@ -995,10 +995,10 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "La vacuna contra la polio",
    "anio": 1955,
-   "titular": "Se aprueba la vacuna de Salk contra la polio",
+   "titular": "Se aprueba la primera vacuna contra la polio, la de Salk",
    "dato": "Salk no la patentó.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-029.mp3?h=9626c527"
+   "voz": "voz/hechos-ciencia-y-espacio-029.mp3?h=4dd4bdab"
   },
   {
    "id": "hechos-ciencia-y-espacio-030",
@@ -1026,11 +1026,11 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "Ondas gravitacionales",
    "anio": 2016,
-   "titular": "Anuncian que detectaron ondas gravitacionales, como había dicho Einstein",
+   "titular": "Anuncian que detectaron por primera vez ondas gravitacionales, como había dicho Einstein",
    "dato": "Venían de dos agujeros negros que chocaron.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-032.mp3?h=306e3ec2",
-   "decir": "Anuncian que detectaron ondas gravitacionales, como había dicho Áinstain"
+   "voz": "voz/hechos-ciencia-y-espacio-032.mp3?h=c7cebb3d",
+   "decir": "Anuncian que detectaron por primera vez ondas gravitacionales, como había dicho Áinstain"
   },
   {
    "id": "hechos-ciencia-y-espacio-033",
@@ -1090,11 +1090,11 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "La vacuna contra la rabia",
    "anio": 1885,
-   "titular": "Louis Pasteur prueba con éxito la vacuna contra la rabia",
+   "titular": "Louis Pasteur prueba con éxito, por primera vez en una persona, la vacuna contra la rabia",
    "dato": "Se la dio a un chico mordido por un perro.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-038.mp3?h=eb99cf2e",
-   "decir": "Luí Pastér prueba con éxito la vacuna contra la rabia"
+   "voz": "voz/hechos-ciencia-y-espacio-038.mp3?h=8eda317c",
+   "decir": "Luí Pastér prueba con éxito, por primera vez en una persona, la vacuna contra la rabia"
   },
   {
    "id": "hechos-ciencia-y-espacio-039",
@@ -1141,10 +1141,10 @@
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "El telescopio de Galileo",
    "anio": 1609,
-   "titular": "Galileo apunta un telescopio al cielo",
+   "titular": "Galileo apunta por primera vez un telescopio al cielo",
    "dato": "Vio las montañas de la Luna y las lunas de Júpiter.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-043.mp3?h=2c5c321e"
+   "voz": "voz/hechos-ciencia-y-espacio-043.mp3?h=623b91be"
   },
   {
    "id": "hechos-ciencia-y-espacio-044",
@@ -1236,10 +1236,10 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Chiquititas",
    "anio": 1995,
-   "titular": "Se estrena «Chiquititas», de Cris Morena",
+   "titular": "Se estrena la primera «Chiquititas», de Cris Morena",
    "dato": "Arrancó con Romina Yan como Belén.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-008.mp3?h=2bae7392"
+   "voz": "voz/hechos-cine-y-series-008.mp3?h=e7fcd890"
   },
   {
    "id": "hechos-cine-y-series-009",
@@ -1327,11 +1327,11 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Estreno de Avatar",
    "anio": 2009,
-   "titular": "Se estrena «Avatar», de James Cameron, en 3D",
+   "titular": "Se estrena la primera «Avatar», de James Cameron, en 3D",
    "dato": "Es la película más taquillera de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-017.mp3?h=ff104370",
-   "decir": "Se estrena «Avatar», de Yéims Cámeron, en 3D"
+   "voz": "voz/hechos-cine-y-series-017.mp3?h=47e8bfb4",
+   "decir": "Se estrena la primera «Avatar», de Yéims Cámeron, en 3D"
   },
   {
    "id": "hechos-cine-y-series-018",
@@ -1359,84 +1359,84 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "El Padrino",
    "anio": 1972,
-   "titular": "Se estrena «El Padrino», con Marlon Brando",
+   "titular": "Se estrena la primera parte de «El Padrino», con Marlon Brando",
    "dato": "«Le haré una oferta que no podrá rechazar».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-020.mp3?h=a96abc47"
+   "voz": "voz/hechos-cine-y-series-020.mp3?h=fa550101"
   },
   {
    "id": "hechos-cine-y-series-021",
    "mazo": "hechos-cine-y-series",
    "titulo": "Tiburón",
    "anio": 1975,
-   "titular": "Se estrena «Tiburón», de Steven Spielberg",
+   "titular": "Se estrena la primera «Tiburón», de Steven Spielberg",
    "dato": "Mucha gente dejó de meterse al mar ese verano.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-021.mp3?h=69dfb209",
-   "decir": "Se estrena «Tiburón», de Estíven Spílberg"
+   "voz": "voz/hechos-cine-y-series-021.mp3?h=71e0428a",
+   "decir": "Se estrena la primera «Tiburón», de Estíven Spílberg"
   },
   {
    "id": "hechos-cine-y-series-022",
    "mazo": "hechos-cine-y-series",
    "titulo": "Volver al futuro",
    "anio": 1985,
-   "titular": "Se estrena «Volver al futuro»",
+   "titular": "Se estrena la primera «Volver al futuro»",
    "dato": "Marty viaja en un DeLorean.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-022.mp3?h=5550f7cb"
+   "voz": "voz/hechos-cine-y-series-022.mp3?h=22e080a3"
   },
   {
    "id": "hechos-cine-y-series-023",
    "mazo": "hechos-cine-y-series",
    "titulo": "Jurassic Park",
    "anio": 1993,
-   "titular": "Se estrena «Jurassic Park»",
+   "titular": "Se estrena la primera «Jurassic Park»",
    "dato": "Los dinosaurios se hicieron con computadora y con muñecos gigantes.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-023.mp3?h=840c299c",
-   "decir": "Se estrena «Yurásic Park»"
+   "voz": "voz/hechos-cine-y-series-023.mp3?h=c7ab2a61",
+   "decir": "Se estrena la primera «Yurásic Park»"
   },
   {
    "id": "hechos-cine-y-series-024",
    "mazo": "hechos-cine-y-series",
    "titulo": "Toy Story",
    "anio": 1995,
-   "titular": "Se estrena «Toy Story», la primera película hecha toda por computadora",
+   "titular": "Se estrena la primera «Toy Story», hecha toda por computadora",
    "dato": "Es de Pixar.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-024.mp3?h=88377f49",
-   "decir": "Se estrena «Tói Estóri», la primera película hecha toda por computadora"
+   "voz": "voz/hechos-cine-y-series-024.mp3?h=cc6a063a",
+   "decir": "Se estrena la primera «Tói Estóri», hecha toda por computadora"
   },
   {
    "id": "hechos-cine-y-series-025",
    "mazo": "hechos-cine-y-series",
    "titulo": "El Rey León",
    "anio": 1994,
-   "titular": "Disney estrena «El Rey León»",
+   "titular": "Disney estrena «El Rey León» original, el de dibujos animados",
    "dato": "«Hakuna matata».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-025.mp3?h=e1d08fa3",
-   "decir": "Dísni estrena «El Rey León»"
+   "voz": "voz/hechos-cine-y-series-025.mp3?h=f6162227",
+   "decir": "Dísni estrena «El Rey León» original, el de dibujos animados"
   },
   {
    "id": "hechos-cine-y-series-026",
    "mazo": "hechos-cine-y-series",
    "titulo": "Matrix",
    "anio": 1999,
-   "titular": "Se estrena «Matrix»",
+   "titular": "Se estrena la primera «Matrix»",
    "dato": "¿Pastilla roja o pastilla azul?",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-026.mp3?h=d5fb68e2"
+   "voz": "voz/hechos-cine-y-series-026.mp3?h=4f18f401"
   },
   {
    "id": "hechos-cine-y-series-027",
    "mazo": "hechos-cine-y-series",
    "titulo": "Shrek",
    "anio": 2001,
-   "titular": "Se estrena «Shrek»",
+   "titular": "Se estrena la primera «Shrek»",
    "dato": "Ganó el primer Oscar a mejor película animada.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-027.mp3?h=2d93616c"
+   "voz": "voz/hechos-cine-y-series-027.mp3?h=7efb7b9f"
   },
   {
    "id": "hechos-cine-y-series-028",
@@ -1463,11 +1463,11 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Frozen",
    "anio": 2013,
-   "titular": "Disney estrena «Frozen»",
+   "titular": "Disney estrena la primera «Frozen»",
    "dato": "«Libre soy» sonaba en todas las casas con chicos.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-030.mp3?h=d0bd583a",
-   "decir": "Dísni estrena «Fróusen»"
+   "voz": "voz/hechos-cine-y-series-030.mp3?h=86a3198b",
+   "decir": "Dísni estrena la primera «Fróusen»"
   },
   {
    "id": "hechos-cine-y-series-031",
@@ -1496,11 +1496,11 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Blancanieves",
    "anio": 1937,
-   "titular": "Disney estrena «Blancanieves y los siete enanitos»",
+   "titular": "Disney estrena «Blancanieves y los siete enanitos», la de dibujos animados",
    "dato": "Fue su primer largometraje.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-033.mp3?h=96848dbe",
-   "decir": "Dísni estrena «Blancanieves y los siete enanitos»"
+   "voz": "voz/hechos-cine-y-series-033.mp3?h=04fe5199",
+   "decir": "Dísni estrena «Blancanieves y los siete enanitos», la de dibujos animados"
   },
   {
    "id": "hechos-cine-y-series-034",
@@ -1518,11 +1518,11 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Rocky",
    "anio": 1976,
-   "titular": "Se estrena «Rocky» con Sylvester Stallone",
+   "titular": "Se estrena la primera «Rocky» con Sylvester Stallone",
    "dato": "La escena de las escaleras de Filadelfia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-035.mp3?h=7e3cc697",
-   "decir": "Se estrena «Róki» con Silvéster Estalóne"
+   "voz": "voz/hechos-cine-y-series-035.mp3?h=b7f5fa7b",
+   "decir": "Se estrena la primera «Róki» con Silvéster Estalóne"
   },
   {
    "id": "hechos-cine-y-series-036",
@@ -1540,10 +1540,10 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Mi pobre angelito",
    "anio": 1990,
-   "titular": "Se estrena «Mi pobre angelito»",
+   "titular": "Se estrena la primera «Mi pobre angelito»",
    "dato": "Kevin se queda solo en Navidad.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-037.mp3?h=39f2f519"
+   "voz": "voz/hechos-cine-y-series-037.mp3?h=0ae3be70"
   },
   {
    "id": "hechos-cine-y-series-038",
@@ -1603,10 +1603,10 @@
    "mazo": "hechos-cine-y-series",
    "titulo": "Esperando la carroza",
    "anio": 1985,
-   "titular": "Se estrena «Esperando la carroza»",
+   "titular": "Se estrena la primera «Esperando la carroza»",
    "dato": "«Yo hago puchero, ella hace puchero».",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-043.mp3?h=9ed3e895"
+   "voz": "voz/hechos-cine-y-series-043.mp3?h=2eb47ed9"
   },
   {
    "id": "hechos-cine-y-series-044",
@@ -2289,10 +2289,10 @@
    "mazo": "hechos-deportes",
    "titulo": "Boca de Riquelme",
    "anio": 2007,
-   "titular": "Boca gana la Libertadores con un Riquelme intratable",
+   "titular": "Boca gana su sexta Libertadores, con un Riquelme intratable",
    "dato": "Le ganó la final a Gremio.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-053.mp3?h=f726c452"
+   "voz": "voz/hechos-deportes-053.mp3?h=c3bfadf6"
   },
   {
    "id": "hechos-deportes-054",
@@ -3986,11 +3986,11 @@
    "mazo": "hechos-inventos",
    "titulo": "La Polaroid",
    "anio": 1948,
-   "titular": "Sale la cámara Polaroid, que imprime la foto al instante",
+   "titular": "Sale la primera cámara Polaroid, que imprime la foto al instante",
    "dato": "A su inventor se le ocurrió por una pregunta de su hija.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-020.mp3?h=ed6b5584",
-   "decir": "Sale la cámara Pólaroid, que imprime la foto al instante"
+   "voz": "voz/hechos-inventos-020.mp3?h=80f4e64f",
+   "decir": "Sale la primera cámara Pólaroid, que imprime la foto al instante"
   },
   {
    "id": "hechos-inventos-021",
@@ -4111,11 +4111,11 @@
    "mazo": "hechos-inventos",
    "titulo": "El walkman",
    "anio": 1979,
-   "titular": "Sony lanza el walkman",
+   "titular": "Sony lanza el primer walkman",
    "dato": "Fue el primer reproductor de casetes de bolsillo.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-032.mp3?h=cab6c9c7",
-   "decir": "Sóni lanza el uókman"
+   "voz": "voz/hechos-inventos-032.mp3?h=a89fda3d",
+   "decir": "Sóni lanza el primer uókman"
   },
   {
    "id": "hechos-inventos-033",
@@ -4331,10 +4331,10 @@
    "mazo": "hechos-memes",
    "titulo": "El juego del calamar",
    "anio": 2021,
-   "titular": "Todo el mundo habla de una serie coreana de juegos mortales",
+   "titular": "Se estrena una serie coreana de juegos mortales y todo el mundo habla de eso",
    "dato": "Es la serie más vista de la historia de Netflix.",
    "fuera": false,
-   "voz": "voz/hechos-memes-020.mp3?h=b1cb5094"
+   "voz": "voz/hechos-memes-020.mp3?h=bab955be"
   },
   {
    "id": "hechos-memes-021",
@@ -4583,11 +4583,11 @@
    "mazo": "hechos-memes",
    "titulo": "Masterchef Celebrity",
    "anio": 2020,
-   "titular": "En plena cuarentena, todo el país mira «Masterchef Celebrity»",
+   "titular": "En plena cuarentena, todo el país mira el primer «Masterchef Celebrity»",
    "dato": "Lo ganó Claudia Villafañe.",
    "fuera": false,
-   "voz": "voz/hechos-memes-044.mp3?h=380f6cbc",
-   "decir": "En plena cuarentena, todo el país mira «Mástershef Selébriti»"
+   "voz": "voz/hechos-memes-044.mp3?h=74e15f80",
+   "decir": "En plena cuarentena, todo el país mira el primer «Mástershef Selébriti»"
   },
   {
    "id": "hechos-memes-045",
@@ -4675,10 +4675,10 @@
    "mazo": "hechos-mundo",
    "titulo": "Bomba de Hiroshima",
    "anio": 1945,
-   "titular": "Estados Unidos tira una bomba atómica sobre Hiroshima",
+   "titular": "Estados Unidos tira la primera bomba atómica de la guerra, sobre Hiroshima",
    "dato": "Tres días después tiró otra sobre Nagasaki.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-008.mp3?h=00b0d21a"
+   "voz": "voz/hechos-mundo-008.mp3?h=1535eeec"
   },
   {
    "id": "hechos-mundo-009",
@@ -5076,10 +5076,10 @@
    "mazo": "hechos-mundo",
    "titulo": "Colón llega a América",
    "anio": 1492,
-   "titular": "Cristóbal Colón llega a América",
+   "titular": "Cristóbal Colón llega por primera vez a América",
    "dato": "Creía que había llegado a la India.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-047.mp3?h=5dddb115"
+   "voz": "voz/hechos-mundo-047.mp3?h=8f6e5341"
   },
   {
    "id": "hechos-mundo-048",
@@ -5278,10 +5278,10 @@
    "mazo": "hechos-mundo",
    "titulo": "Terremoto en México",
    "anio": 1985,
-   "titular": "Un terremoto destruye parte de la Ciudad de México",
+   "titular": "Un terremoto destruye parte de la Ciudad de México y mueren miles de personas",
    "dato": "Fue el 19 de septiembre; en esa misma fecha hubo otro en 2017.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-067.mp3?h=b6441461"
+   "voz": "voz/hechos-mundo-067.mp3?h=96384daf"
   },
   {
    "id": "hechos-mundo-068",
@@ -5470,22 +5470,22 @@
    "mazo": "hechos-musica",
    "titulo": "Los Beatles en la tele",
    "anio": 1964,
-   "titular": "Los Beatles tocan en el show de Ed Sullivan y los ve medio Estados Unidos",
+   "titular": "Los Beatles tocan por primera vez en el show de Ed Sullivan y los ve medio Estados Unidos",
    "dato": "Lo vieron unos 73 millones de personas.",
    "fuera": false,
-   "voz": "voz/hechos-musica-017.mp3?h=b3cab2f2",
-   "decir": "Los Bítels tocan en el show de Ed Sálivan y los ve medio Estados Unidos"
+   "voz": "voz/hechos-musica-017.mp3?h=500f1994",
+   "decir": "Los Bítels tocan por primera vez en el show de Ed Sálivan y los ve medio Estados Unidos"
   },
   {
    "id": "hechos-musica-018",
    "mazo": "hechos-musica",
    "titulo": "Elvis en la tele",
    "anio": 1956,
-   "titular": "Elvis Presley canta en el show de Ed Sullivan",
+   "titular": "Elvis Presley canta por primera vez en el show de Ed Sullivan",
    "dato": "Más adelante lo filmaron solo de la cintura para arriba.",
    "fuera": false,
-   "voz": "voz/hechos-musica-018.mp3?h=4c8297bc",
-   "decir": "Élvis Présli canta en el show de Ed Sálivan"
+   "voz": "voz/hechos-musica-018.mp3?h=ee940029",
+   "decir": "Élvis Présli canta por primera vez en el show de Ed Sálivan"
   },
   {
    "id": "hechos-musica-019",
@@ -5664,22 +5664,22 @@
    "mazo": "hechos-musica",
    "titulo": "Guns N' Roses en River",
    "anio": 1992,
-   "titular": "Guns N' Roses toca en River",
+   "titular": "Guns N' Roses toca por primera vez en River",
    "dato": "Hubo disturbios afuera del estadio.",
    "fuera": false,
-   "voz": "voz/hechos-musica-035.mp3?h=5e7d0e5d",
-   "decir": "Gans en Róuses toca en River"
+   "voz": "voz/hechos-musica-035.mp3?h=4b9690dd",
+   "decir": "Gans en Róuses toca por primera vez en River"
   },
   {
    "id": "hechos-musica-036",
    "mazo": "hechos-musica",
    "titulo": "Madonna en River",
    "anio": 1993,
-   "titular": "Madonna toca en River con la gira «The Girlie Show»",
+   "titular": "Madonna toca por primera vez en River, con la gira «The Girlie Show»",
    "dato": "Fue su primer recital en Argentina.",
    "fuera": false,
-   "voz": "voz/hechos-musica-036.mp3?h=693b2fa4",
-   "decir": "Madonna toca en River con la gira «De Guérli Chóu»"
+   "voz": "voz/hechos-musica-036.mp3?h=bb93b734",
+   "decir": "Madonna toca por primera vez en River, con la gira «De Guérli Chóu»"
   },
   {
    "id": "hechos-musica-037",
@@ -5697,10 +5697,10 @@
    "mazo": "hechos-musica",
    "titulo": "U2 en River",
    "anio": 1998,
-   "titular": "U2 toca en River con la gira «PopMart»",
+   "titular": "U2 toca por primera vez en Argentina, con la gira «PopMart»",
    "dato": "Tenían un limón gigante en el escenario.",
    "fuera": false,
-   "voz": "voz/hechos-musica-038.mp3?h=08a4ff77"
+   "voz": "voz/hechos-musica-038.mp3?h=eab27b0d"
   },
   {
    "id": "hechos-musica-039",
@@ -5988,22 +5988,22 @@
    "mazo": "hechos-tecnologia",
    "titulo": "El iPod",
    "anio": 2001,
-   "titular": "Apple presenta el iPod: «mil canciones en tu bolsillo»",
+   "titular": "Apple presenta el primer iPod: «mil canciones en tu bolsillo»",
    "dato": "Tenía una ruedita para pasar los temas.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-024.mp3?h=109690b6",
-   "decir": "Ápol presenta el Áipod: «mil canciones en tu bolsillo»"
+   "voz": "voz/hechos-tecnologia-024.mp3?h=95b66f12",
+   "decir": "Ápol presenta el primer Áipod: «mil canciones en tu bolsillo»"
   },
   {
    "id": "hechos-tecnologia-025",
    "mazo": "hechos-tecnologia",
    "titulo": "El iPad",
    "anio": 2010,
-   "titular": "Apple presenta el iPad",
+   "titular": "Apple presenta el primer iPad",
    "dato": "Lo presentó Steve Jobs sentado en un sillón.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-025.mp3?h=3c2e0eb7",
-   "decir": "Ápol presenta el Áipad"
+   "voz": "voz/hechos-tecnologia-025.mp3?h=9879eabe",
+   "decir": "Ápol presenta el primer Áipad"
   },
   {
    "id": "hechos-tecnologia-026",
@@ -6307,33 +6307,33 @@
    "mazo": "hechos-tecnologia",
    "titulo": "La Nintendo Switch",
    "anio": 2017,
-   "titular": "Nintendo lanza la Switch, que se usa en la tele o en la mano",
+   "titular": "Nintendo lanza la primera Switch, que se usa en la tele o en la mano",
    "dato": "Se separan los controles a los costados.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-054.mp3?h=bd3b2343",
-   "decir": "Nintendo lanza la Suích, que se usa en la tele o en la mano"
+   "voz": "voz/hechos-tecnologia-054.mp3?h=c1ffcf5f",
+   "decir": "Nintendo lanza la primera Suích, que se usa en la tele o en la mano"
   },
   {
    "id": "hechos-tecnologia-055",
    "mazo": "hechos-tecnologia",
    "titulo": "El Kindle",
    "anio": 2007,
-   "titular": "Amazon lanza el Kindle, el lector de libros electrónicos",
+   "titular": "Amazon lanza el primer Kindle, el lector de libros electrónicos",
    "dato": "Se agotó en cinco horas y media.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-055.mp3?h=e68a67b1",
-   "decir": "Ámazon lanza el Kíndel, el lector de libros electrónicos"
+   "voz": "voz/hechos-tecnologia-055.mp3?h=db914f25",
+   "decir": "Ámazon lanza el primer Kíndel, el lector de libros electrónicos"
   },
   {
    "id": "hechos-tecnologia-056",
    "mazo": "hechos-tecnologia",
    "titulo": "El Apple Watch",
    "anio": 2015,
-   "titular": "Sale a la venta el Apple Watch",
+   "titular": "Sale a la venta el primer Apple Watch",
    "dato": "El primer reloj de Apple.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-056.mp3?h=1b38ec71",
-   "decir": "Sale a la venta el Ápol Uóch"
+   "voz": "voz/hechos-tecnologia-056.mp3?h=bcfb6603",
+   "decir": "Sale a la venta el primer Ápol Uóch"
   },
   {
    "id": "hechos-tecnologia-057",

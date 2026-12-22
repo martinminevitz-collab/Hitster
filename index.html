@@ -723,19 +723,21 @@ function nextTurn(){
   state.current=(state.current+1)%state.players.length;startTurn();
 }
 /* gana el que llega a las cartas, pero recién al cerrar la vuelta: así todos jugaron la misma cantidad de turnos */
-/* quién juega después: si alguien ya llegó, solo siguen (en esta vuelta) los que van perdiendo por 1 */
+/* quién juega después: si alguien ya llegó, solo siguen (en esta vuelta) los que todavía pueden empatar:
+   acertando la carta del turno (+1) y canjeando antes las fichas que tengan (+1 por canje) */
+const canjesParaEmpatar=(p,max)=>Math.max(0,max-p.timeline.length-1);
 function siguiente(){
   const n=state.players.length,max=Math.max(...state.players.map(p=>p.timeline.length)),sig=(state.current+1)%n;
   if(max<state.target)return {idx:sig};
   const rest=[];for(let i=sig;state.first!=null&&i!==state.first;i=(i+1)%n)rest.push(i);
-  const chance=rest.find(i=>state.players[i].timeline.length===max-1);
+  const chance=rest.find(i=>canjesParaEmpatar(state.players[i],max)*costoCanje()<=state.players[i].tokens);
   return chance===undefined?{fin:true,max}:{idx:chance,max};
 }
 function checkWin(){
   const n=state.players.length,s=siguiente();
   if(!s.max)return false;
   if(!s.fin){
-    if(!state.ultima){state.ultima=true;const l=state.players.find(p=>p.timeline.length===s.max);toast(`${l.name} llegó a ${s.max}: ${state.players[s.idx].name} tiene un turno para empatar`)}
+    if(!state.ultima){state.ultima=true;const l=state.players.find(p=>p.timeline.length===s.max);toast(`${l.name} llegó a ${s.max}: ${state.players[s.idx].name} tiene un turno para empatar${canjesParaEmpatar(state.players[s.idx],s.max)?" si canjea y acierta":""}`)}
     state.current=(s.idx-1+n)%n;return false;
   }
   const max=s.max;
@@ -1021,7 +1023,7 @@ function stageInner(cw){
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown("wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
     <div class="note" style="--pc:${a.color}">
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
-      ${state.ultima?`<span class="ultima">Última vuelta: ¡a empatar!</span>`:""}
+      ${state.ultima?`<span class="ultima">Última vuelta: ${(k=>k>0?`¡canjeá${k>1?` ${k} veces`:""} y acertá para empatar!`:"¡a empatar!")(canjesParaEmpatar(a,Math.max(...state.players.map(p=>p.timeline.length))))}</span>`:""}
       ${FR()&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
       <h2>Turno de <span>${esc(a.name)}</span></h2>
       <p>${msg}</p>

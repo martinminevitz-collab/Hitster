@@ -20,7 +20,7 @@ La tarjeta de crédito | 1950 | Sale la primera tarjeta de crédito, la Diners C
 El VHS | 1976 | Sale el VHS | Le ganó la «guerra» al Betamax.
 El DVD | 1996 | Sale a la venta el DVD | Primero en Japón.
 El pendrive | 2000 | Salen los primeros pendrives | Tenían 8 megas.
-La Polaroid | 1948 | Sale la cámara Polaroid, que imprime la foto al instante | A su inventor se le ocurrió por una pregunta de su hija.
+La Polaroid | 1948 | Sale la primera cámara Polaroid, que imprime la foto al instante | A su inventor se le ocurrió por una pregunta de su hija.
 La fotocopiadora | 1959 | Sale la primera fotocopiadora automática | La Xerox 914.
 El cine | 1895 | Los hermanos Lumière hacen la primera función de cine | En París.
 El primer auto | 1886 | Karl Benz patenta el primer automóvil | Tenía tres ruedas.
@@ -32,5 +32,5 @@ El lavavajillas | 1886 | Josephine Cochrane patenta el lavavajillas | Quería qu
 La dinamita | 1867 | Alfred Nobel patenta la dinamita | Con su fortuna creó los premios Nobel.
 El teléfono | 1876 | Graham Bell patenta el teléfono | La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».
 La lamparita | 1879 | Edison presenta una lamparita eléctrica que dura muchas horas | Su filamento era de carbón.
-El walkman | 1979 | Sony lanza el walkman | Fue el primer reproductor de casetes de bolsillo.
+El walkman | 1979 | Sony lanza el primer walkman | Fue el primer reproductor de casetes de bolsillo.
 El CD | 1982 | Sale a la venta el primer disco compacto | El primer CD fabricado fue un disco de ABBA.

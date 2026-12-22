@@ -24,8 +24,8 @@ La World Wide Web | 1991 | La World Wide Web se abre al público | La inventó T
 Nace Amazon | 1994 | Jeff Bezos funda Amazon, que vende libros por internet | Arrancó en su garaje.
 Nace Mercado Libre | 1999 | Se funda Mercado Libre en Argentina | Marcos Galperin lo armó mientras estudiaba en Estados Unidos.
 El primer celular | 1983 | Sale a la venta el primer celular, que pesaba casi un kilo | El Motorola DynaTAC, «el ladrillo».
-El iPod | 2001 | Apple presenta el iPod: «mil canciones en tu bolsillo» | Tenía una ruedita para pasar los temas.
-El iPad | 2010 | Apple presenta el iPad | Lo presentó Steve Jobs sentado en un sillón.
+El iPod | 2001 | Apple presenta el primer iPod: «mil canciones en tu bolsillo» | Tenía una ruedita para pasar los temas.
+El iPad | 2010 | Apple presenta el primer iPad | Lo presentó Steve Jobs sentado en un sillón.
 fuera | El CD | 1982 | Sale a la venta el primer disco compacto | El primer CD fabricado fue un disco de ABBA.
 fuera | El walkman | 1979 | Sony lanza el walkman | Fue el primer reproductor de casetes de bolsillo.
 El primer Android | 2008 | Sale el primer celular con Android | Tenía teclado deslizable.
@@ -54,9 +54,9 @@ La primera computadora | 1946 | Presentan la ENIAC, una de las primeras computad
 El primer mail | 1971 | Se manda el primer correo electrónico | Ahí se empezó a usar la arroba en las direcciones.
 La PlayStation 2 | 2000 | Sony lanza la PlayStation 2 | Es la consola más vendida de la historia.
 La primera Xbox | 2001 | Microsoft lanza su primera consola, la Xbox | Su juego estrella fue el «Halo».
-La Nintendo Switch | 2017 | Nintendo lanza la Switch, que se usa en la tele o en la mano | Se separan los controles a los costados.
-El Kindle | 2007 | Amazon lanza el Kindle, el lector de libros electrónicos | Se agotó en cinco horas y media.
-El Apple Watch | 2015 | Sale a la venta el Apple Watch | El primer reloj de Apple.
+La Nintendo Switch | 2017 | Nintendo lanza la primera Switch, que se usa en la tele o en la mano | Se separan los controles a los costados.
+El Kindle | 2007 | Amazon lanza el primer Kindle, el lector de libros electrónicos | Se agotó en cinco horas y media.
+El Apple Watch | 2015 | Sale a la venta el primer Apple Watch | El primer reloj de Apple.
 Nace Tinder | 2012 | Se lanza Tinder: deslizar a la derecha o a la izquierda | Al principio funcionaba solo en universidades.
 Nace Snapchat | 2011 | Se lanza Snapchat, con fotos que se borran solas | Su logo es un fantasmita.
 Napster | 1999 | Napster permite bajar música gratis de otras computadoras | Lo cerraron por juicios de las discográficas y de Metallica.

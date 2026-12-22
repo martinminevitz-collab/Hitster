@@ -8,7 +8,7 @@ La OMS declara la pandemia | 2020 | La Organización Mundial de la Salud declara
 Chernóbil | 1986 | Explota un reactor de la central nuclear de Chernóbil | Hoy queda en Ucrania; entonces era la Unión Soviética.
 Se hunde el Titanic | 1912 | Se hunde el Titanic en su primer viaje | Chocó contra un iceberg en el Atlántico Norte.
 Termina la Segunda Guerra | 1945 | Termina la Segunda Guerra Mundial | Alemania se rindió en mayo y Japón en septiembre.
-Bomba de Hiroshima | 1945 | Estados Unidos tira una bomba atómica sobre Hiroshima | Tres días después tiró otra sobre Nagasaki.
+Bomba de Hiroshima | 1945 | Estados Unidos tira la primera bomba atómica de la guerra, sobre Hiroshima | Tres días después tiró otra sobre Nagasaki.
 Liberan a Mandela | 1990 | Nelson Mandela sale de la cárcel después de 27 años | Cuatro años después fue presidente de Sudáfrica.
 Mandela presidente | 1994 | Nelson Mandela es el primer presidente negro de Sudáfrica | Fueron las primeras elecciones en que votaron todos.
 Obama presidente | 2008 | Barack Obama gana la elección y es el primer presidente negro de Estados Unidos | Asumió en enero del año siguiente.
@@ -47,7 +47,7 @@ Asesinan a Gandhi | 1948 | Asesinan a Mahatma Gandhi | Pocos meses después de l
 Costa Concordia | 2012 | El crucero Costa Concordia choca contra una roca y queda volcado en Italia | El capitán abandonó el barco antes que los pasajeros.
 Toma del Capitolio | 2021 | Seguidores de Trump toman el Capitolio de Estados Unidos | Fue el 6 de enero.
 George Floyd | 2020 | Muere George Floyd bajo la rodilla de un policía y estallan protestas en todo el mundo | Nació la consigna «Black Lives Matter» en las calles.
-Colón llega a América | 1492 | Cristóbal Colón llega a América | Creía que había llegado a la India.
+Colón llega a América | 1492 | Cristóbal Colón llega por primera vez a América | Creía que había llegado a la India.
 La toma de la Bastilla | 1789 | El pueblo de París toma la Bastilla y empieza la Revolución Francesa | Fue el 14 de julio.
 Independencia de Estados Unidos | 1776 | Trece colonias declaran su independencia de Inglaterra | El 4 de julio, hoy fiesta nacional en Estados Unidos.
 El crack de Wall Street | 1929 | Se derrumba la bolsa de Nueva York y empieza la Gran Depresión | El «jueves negro».
@@ -67,5 +67,5 @@ Terremoto en Haití | 2010 | Un terremoto destruye Puerto Príncipe, la capital 
 Lula presidente | 2002 | Lula da Silva gana por primera vez la presidencia de Brasil | Había sido obrero metalúrgico.
 Muere Chávez | 2013 | Muere Hugo Chávez | Lo reemplazó Nicolás Maduro.
 Golpe en Chile | 1973 | Un golpe militar derroca a Salvador Allende y bombardean La Moneda | Fue un 11 de septiembre.
-Terremoto en México | 1985 | Un terremoto destruye parte de la Ciudad de México | Fue el 19 de septiembre; en esa misma fecha hubo otro en 2017.
+Terremoto en México | 1985 | Un terremoto destruye parte de la Ciudad de México y mueren miles de personas | Fue el 19 de septiembre; en esa misma fecha hubo otro en 2017.
 fuera | «Houston, tenemos un problema» | 1970 | Explota un tanque del Apolo 13 y los astronautas tienen que volver sin llegar a la Luna | Volvieron sanos y salvos.
