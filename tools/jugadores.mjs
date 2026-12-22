@@ -10,7 +10,7 @@ import os from "node:os";
 import { execFileSync, spawnSync } from "node:child_process";
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, "$1")), "..");
-const ORIGEN = process.argv[2] || path.join(os.homedir(), "Documents", "fotos-hitster");
+const ORIGEN = process.argv.slice(2).find(a => !a.startsWith("--")) || path.join(os.homedir(), "Documents", "fotos-hitster");
 const DESTINO = path.join(RAIZ, "jugadores");
 const FF = [path.join(os.homedir(), "hitster-herramientas", "ffmpeg", "bin", "ffmpeg.exe"), "ffmpeg"].find(f => f === "ffmpeg" || fs.existsSync(f));
 const ff = (args, opts) => execFileSync(FF, ["-v", "error", "-y", ...args], { maxBuffer: 1 << 28, ...opts });
@@ -18,6 +18,12 @@ const ff = (args, opts) => execFileSync(FF, ["-v", "error", "-y", ...args], { ma
 // igual que Ranking.clave en el juego
 const clave = n => String(n).normalize("NFD").replace(/[̀-ͯ]/g, "").trim().toLowerCase().replace(/\s+/g, " ");
 const archivo = n => clave(n).replace(/ /g, "-");
+
+// --solo=Fede: rehace solo lo de ese jugador
+const SOLO = (process.argv.find(a => a.startsWith("--solo=")) || "").slice(7);
+const toca = n => !SOLO || clave(n) === clave(SOLO);
+// los videos más anchos que 4:5 se recortan a 4:5, como los demás. Acá, desde dónde (0 a 1 del ancho) si no va centrado
+const DESDE = { "fede-robo": .16, "fede-canje": .16 };
 
 const LADO = 384, VLADO = 360;
 fs.mkdirSync(DESTINO, { recursive: true });
@@ -29,6 +35,7 @@ const dirFotos = path.join(ORIGEN, "sin-fondo");
 for (const f of fs.existsSync(dirFotos) ? fs.readdirSync(dirFotos) : []) {
   if (!/\.png$/i.test(f)) continue;
   const n = f.replace(/\.png$/i, ""), src = path.join(dirFotos, f);
+  if (!toca(n)) continue;
   // tamaño y primera fila con algo opaco (lo de arriba de la cabeza)
   const raw = ff(["-i", src, "-vf", "alphaextract", "-f", "rawvideo", "-pix_fmt", "gray", "-"]);
   const dims = (() => { try { execFileSync(FF, ["-hide_banner", "-i", src], { stdio: "pipe" }); } catch (e) { const m = String(e.stderr).match(/, (\d+)x(\d+)/); if (m) return [+m[1], +m[2]]; } return null; })();
@@ -49,7 +56,9 @@ for (const d of dirsV) for (const f of fs.readdirSync(d)) {
   const m = f.match(/^(.+?)[ _-](robo|festejo|canje)\.(mp4|mov|webm|m4v)$/i);
   if (!m) continue;
   const n = m[1], tipo = m[2].toLowerCase(), sal = `${archivo(n)}-${tipo}.mp4`;
-  ff(["-i", path.join(d, f), "-vf", `scale=${VLADO}:-2,fps=24,format=yuv420p`,
+  if (!toca(n)) continue;
+  const x = DESDE[`${archivo(n)}-${tipo}`];
+  ff(["-i", path.join(d, f), "-vf", `crop=min(iw\\,ih*4/5):ih:${x == null ? "(iw-ow)/2" : `min(iw*${x}\\,iw-ow)`}:0,scale=${VLADO}:-2,fps=24,format=yuv420p`,
     "-c:v", "libopenh264", "-b:v", "800k", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", path.join(DESTINO, sal)]);
   de(n)[tipo] = sal;
   // medida del video, para que el juego arme la carta con su forma antes de que cargue

@@ -25,9 +25,9 @@
   "festejo": "fede-festejo.mp4",
   "robo": "fede-robo.mp4",
   "canje": "fede-canje.mp4",
-  "roboTam": "360x360",
-  "festejoTam": "360x360",
-  "canjeTam": "360x360"
+  "roboTam": "360x450",
+  "festejoTam": "360x450",
+  "canjeTam": "360x450"
  },
  "fer": {
   "nombre": "Fer",
