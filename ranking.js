@@ -17,6 +17,7 @@ const Ranking = (() => {
   /* En el ranking, todas las mezclas de mazos (y "todos mezclados") van juntas en una sola categoría: Mix. */
   const grupo = id => {
     id = String(id || "");
+    if (id === "mezcla-todos" || (id.startsWith("mix:") && new Set(id.slice(4).split("+").map(x => (x.match(/^(frases|hechos)-/) || ["", "m"])[1])).size > 1)) return "mezcla-todos";
     const g = (id.replace(/^mix:/, "").match(/^(frases|hechos)-/) || [])[1];
     if (id === "todos" || id === "frases-todos" || id === "hechos-todos" || id.startsWith("mix:")) return g ? g + "-mix" : "mix";
     return id;

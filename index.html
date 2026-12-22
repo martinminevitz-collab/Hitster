@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261219b">
+<link rel="stylesheet" href="menu.css?v=20261222b">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -386,27 +386,30 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261222a"></script>
-<script src="menu.js?v=20261219b"></script>
+<script src="ranking.js?v=20261222b"></script>
+<script src="menu.js?v=20261222b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
    Los mazos de frases empiezan con "frases-" y los de hechos con "hechos-". */
-const TODOS="todos",TODOS_F="frases-todos",TODOS_H="hechos-todos",MAZO_KEY="hitster-mazo",JUEGO_KEY="hitster-juego";
+const TODOS="todos",TODOS_F="frases-todos",TODOS_H="hechos-todos",TODOS_X="mezcla-todos",MAZO_KEY="hitster-mazo",JUEGO_KEY="hitster-juego";
 const LIBS={musica:{mazos:[],temas:[]},frases:{mazos:[],temas:[]},hechos:{mazos:[],temas:[]}};
 let JUEGO="musica",MAZOS=[],MAZO="rock-nacional",MAZO_NOMBRE="",SONGS=[];
 // mezcla a elección: "mix:rock-nacional+cumbia-y-cuarteto"
 const esMix=id=>String(id).startsWith("mix:");
 const mixIds=id=>esMix(id)?id.slice(4).split("+"):[id];
 const mixId=ids=>ids.length>1?"mix:"+ids.slice().sort().join("+"):ids[0];
-const esFrases=id=>String(mixIds(id)[0]).startsWith("frases-");
-const esHechos=id=>String(mixIds(id)[0]).startsWith("hechos-");
-const esTodos=id=>id===TODOS||id===TODOS_F||id===TODOS_H;
-const juegoDe=id=>esFrases(id)?"frases":esHechos(id)?"hechos":"musica";
+const tipoMazo=x=>String(x).startsWith("frases-")?"frases":String(x).startsWith("hechos-")?"hechos":"musica";
+const esFrases=id=>juegoDe(id)==="frases";
+const esHechos=id=>juegoDe(id)==="hechos";
+const esTodos=id=>id===TODOS||id===TODOS_F||id===TODOS_H||id===TODOS_X;
+// "mezcla": una partida con mazos de más de un juego (canciones, frases y hechos en la misma línea)
+const juegoDe=id=>{if(id===TODOS_X)return "mezcla";const t=new Set(mixIds(id).map(tipoMazo));return t.size>1?"mezcla":[...t][0]};
 const SUF=j=>j==="musica"?"":"-"+j; // cada juego recuerda su último mazo
-const libDe=id=>LIBS[juegoDe(id)];
+const libDe=id=>LIBS[juegoDe(id)]||{};
 const FR=()=>JUEGO==="frases";
 const HE=()=>JUEGO==="hechos";
+const MZ=()=>JUEGO==="mezcla";
 const catNombre=mz=>((LIBS.hechos.mazos||[]).find(m=>m.id===mz)||{}).nombre||"";
 const nrm=x=>String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están en el artista de la carta
@@ -416,6 +419,10 @@ function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están
   return x.length&&x.length<=3?` (feat. ${x.join(", ")})`:"";
 }
 function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron (para rescatar partidas guardadas)
+  if(juegoDe(id)==="mezcla"){
+    const partes=id===TODOS_X?[TODOS,TODOS_F,TODOS_H]:["musica","frases","hechos"].map(j=>mixIds(id).filter(x=>tipoMazo(x)===j)).filter(l=>l.length).map(mixId);
+    return partes.flatMap(p=>buildDeck(p,conFuera)).map((c,i)=>({...c,id:i,pe:null}));
+  }
   const en=esMix(id)?new Set(mixIds(id)):null;
   if(esHechos(id))return LIBS.hechos.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera))
     .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,decir:t.decir||null,dato:t.dato,voz:t.voz||null,sk:"h:"+t.id,mz:t.mazo}));
@@ -426,20 +433,20 @@ function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron
   return deck.filter(t=>{const k=t.spotify||"yt:"+t.youtube;if(vistos.has(k))return false;vistos.add(k);return true})
     .map((t,i)=>({id:i,key:t.id,t:t.titulo+feats(t),a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo,og:t.pelicula||null})); // en el mix no hay ficha extra por la película
 }
-const mazosDe=j=>(LIBS[j].mazos||[]).filter(m=>!m.oculto).map(m=>({...m,n:buildDeck(m.id).length})).filter(m=>m.n>0); // los ocultos solo entran en el mix
-const todosDe=()=>FR()?TODOS_F:HE()?TODOS_H:TODOS;
+const mazosDe=j=>j==="mezcla"?["musica","frases","hechos"].flatMap(mazosDe):(LIBS[j].mazos||[]).filter(m=>!m.oculto).map(m=>({...m,n:buildDeck(m.id).length})).filter(m=>m.n>0); // los ocultos solo entran en el mix
+const todosDe=()=>FR()?TODOS_F:HE()?TODOS_H:MZ()?TODOS_X:TODOS;
 function useMazo(id){
   JUEGO=juegoDe(id);MAZOS=mazosDe(JUEGO);
-  if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):todosDe()}
+  if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):todosDe();if(juegoDe(id)!==JUEGO)return useMazo(id)}
   if(!esTodos(id)&&!esMix(id)&&!MAZOS.some(m=>m.id===id))id=(MAZOS[0]||{}).id||id;
   MAZO=id;SONGS=buildDeck(id);
-  MAZO_NOMBRE=esTodos(id)?(FR()?"Mix de frases":HE()?"Mix de hechos":"Todos los mazos"):esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
+  MAZO_NOMBRE=esTodos(id)?(FR()?"Mix de frases":HE()?"Mix de hechos":MZ()?"Todo mezclado":"Todos los mazos"):esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
   try{localStorage.setItem(JUEGO_KEY,JUEGO);localStorage.setItem(MAZO_KEY+SUF(JUEGO),MAZO)}catch(e){}
 }
 /* cambia entre Música y Frases: cada uno recuerda su último mazo */
 function setJuego(j){
   let pref=null;try{pref=localStorage.getItem(MAZO_KEY+SUF(j))}catch(e){}
-  if(!pref||juegoDe(pref)!==j)pref=j==="musica"?"rock-nacional":((mazosDe(j)[0]||{}).id||(j==="frases"?TODOS_F:TODOS_H));
+  if(!pref||juegoDe(pref)!==j)pref=j==="musica"?"rock-nacional":((mazosDe(j)[0]||{}).id||(j==="frases"?TODOS_F:TODOS_H));if(j==="mezcla"&&juegoDe(pref)!=="mezcla")pref=TODOS_X;
   useMazo(pref);ui.mezclar=esMix(MAZO);setup.tokens=Math.min(setup.tokens,maxTok());
 }
 async function loadSongs(){
@@ -448,7 +455,7 @@ async function loadSongs(){
   LIBS.musica=m||{mazos:[],temas:[]};
   LIBS.frases=f?{mazos:f.mazos||[],temas:f.frases||[]}:{mazos:[],temas:[]};
   LIBS.hechos=h?{mazos:h.mazos||[],temas:h.hechos||[],vozPrueba:h.vozPrueba||null}:{mazos:[],temas:[]};
-  let j="musica";try{const g=localStorage.getItem(JUEGO_KEY);if(g==="frases"||g==="hechos")j=g}catch(e){}
+  let j="musica";try{const g=localStorage.getItem(JUEGO_KEY);if(g==="frases"||g==="hechos"||g==="mezcla")j=g}catch(e){}
   setJuego(j);
 }
 
@@ -553,7 +560,16 @@ function draw(){
 const RECIENTES_KEY="hitster-recientes",RECIENTES_MAX=800;
 function recientes(){try{return JSON.parse(localStorage.getItem(RECIENTES_KEY)||"[]")}catch(e){return []}}
 function recordar(k){if(!k)return;try{const l=recientes().filter(x=>x!==k);l.push(k);localStorage.setItem(RECIENTES_KEY,JSON.stringify(l.slice(-RECIENTES_MAX)))}catch(e){}}
+const tipoCarta=s=>s.fr?"frases":s.he?"hechos":"musica";
 function mezclarMazo(ids){
+  const porTipo={};ids.forEach(id=>{const t=tipoCarta(song(id));(porTipo[t]=porTipo[t]||[]).push(id)});
+  const grupos=Object.values(porTipo);if(grupos.length<2)return mezclarTipo(ids);
+  // todo mezclado: salen parejos canciones, frases y hechos (si no, serían casi todas canciones). Se reparte de atrás para adelante
+  const l=grupos.map(mezclarTipo),r=[];
+  while(l.some(g=>g.length))for(const g of shuffle(l.filter(g=>g.length)))r.push(g.pop());
+  return r.reverse();
+}
+function mezclarTipo(ids){
   const orden=new Map(recientes().map((k,i)=>[k,i]));
   const nuevos=shuffle(ids.filter(id=>!orden.has(song(id).sk)));
   // los que ya salieron: los más viejos más cerca de arriba; se sacan del final, así que primero van los nuevos
@@ -586,6 +602,7 @@ function playCurrent(){
   if(!state||state.phase!=="turn"||state.card===null)return;
   const seq=++playSeq,id=state.card;
   const s=song(id),yt=s.yt&&!s.spotify; // sin Spotify: suena por YouTube en la tablet
+  if((s.he||s.fr)&&state.device)Spotify.pause(state.device.id); // todo mezclado: que no siga el tema del turno anterior
   if(s.he){YouTube.pause();ui.audio={st:"hecho"};updateAudio();setTimeout(()=>{if(seq===playSeq)leerHecho(s)},500);return} // hechos: no suena música; la voz lee la carta
   if(s.fr){ // frase: suena hasta justo antes del final y se corta sola
     ui.audio={st:"loading"};updateAudio();
@@ -834,7 +851,7 @@ function layoutPantalla(tw,th,n){
 function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s.y)}"><span class="band"><span class="yr">${s.y}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
 const TH_LABEL={"frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
-const deckTh=()=>esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":"todos"):MAZO;
+const deckTh=()=>MZ()?({frases:"frases-todos",hechos:"hechos-todos",musica:"todos"})[state&&state.card!=null?tipoCarta(song(state.card)):"musica"]:esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":"todos"):MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
 const deckFace=(th,nombre)=>{if(/^(frases|hechos)-/.test(th)&&String(nombre).length>14&&TH_LABEL[th])nombre=TH_LABEL[th];const larga=Math.max(...String(nombre).split(/\s+/).map(w=>w.length));return `<div class="face backf" data-th="${esc(th)}"><span class="nm" style="font-size:calc(var(--w)*${larga>10?.118:larga>8?.135:.15})">${esc(nombre)}</span></div>`};
 const backOf=th=>`<div class="face backf" data-th="${esc(th)}"><span class="lb">${esc(TH_LABEL[th]||"Hitster")}</span><span class="q">?</span></div>`;
@@ -1025,13 +1042,13 @@ function stageInner(cw){
   const eligible=state.players.filter(p=>p.id!==a.id&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
   let msg;
   if(choosing){const c=P(state.pending);msg=`<b style="color:${c.color}">${esc(c.name)}</b> cantó Hitster: que toque dónde lo pondría.`}
-  else if(!placed)msg=HE()?`Lean la carta en voz alta y ubíquenla en la línea. Antes de darla vuelta, digan el año exacto.`:FR()?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
+  else if(!placed)msg=song(state.card).he?`Lean la carta en voz alta y ubíquenla en la línea. Antes de darla vuelta, digan el año exacto.`:song(state.card).fr?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
   else msg=state.challenges.length?`¿Alguien más canta Hitster? Si no, denla vuelta.`:`¿Todos de acuerdo? Si no, ¡Hitster!`;
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown("wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
     <div class="note" style="--pc:${a.color}">
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
       ${state.ultima?`<span class="ultima">Última vuelta: ${(k=>k>0?`¡canjeá${k>1?` ${k} veces`:""} y acertá para empatar!`:"¡a empatar!")(canjesParaEmpatar(a,Math.max(...state.players.map(p=>p.timeline.length))))}</span>`:""}
-      ${FR()&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
+      ${song(state.card).fr&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
       <h2>Turno de <span>${esc(a.name)}</span></h2>
       <p>${msg}</p>
       ${choosing?`<div><button class="btn small" data-act="cancelpend">Cancelar Hitster</button></div>`:""}
@@ -1067,11 +1084,11 @@ function viewSetup(){
     ${EQ()?`<div class="opt"><label>Quiénes juegan (tocá para sumar o sacar; tocá a alguien en su equipo para pasarlo al otro)</label>${grilla("eqj",u=>{const t=enEquipo(u);return t<0?null:{color:PCOLORS[t],badge:esc((setup.names[t]||"").trim().replace(/^Equipo /,"")[0]||t+1)}},"eqotro")}</div><div><button class="btn small" data-act="eqarmar">Armar equipos parejos</button> <span class="soft" style="font-size:13px">según el ranking; los que no tienen partidas, al azar</span></div>`:""}
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
     
-    <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
+    <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
-      ${HE()&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
+      ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k||"principal"}"></i>${t}</button>`).join("")}</div></div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
@@ -1098,6 +1115,16 @@ function viewSetup(){
       <li>Con fichas también podés <b>saltear una frase</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
     </ul>
     <p class="hint">Las frases suenan por YouTube en esta misma tablet (o en el parlante bluetooth conectado). Durante el turno no se ve nada del video: aparece recién al darla vuelta.</p>
+  </div>`:MZ()?`<div class="panel">
+    <h3>Reglas</h3>
+    <ul class="rules">
+      <li>En cada turno puede tocar una <b>canción</b>, una <b>frase</b> o <b>algo que pasó</b>. Salen parejas, y van todas en la misma línea del tiempo.</li>
+      <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
+      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
+      <li>Ganás fichas así. <b>Canción:</b> 1 por decir tema y artista. <b>Frase:</b> 1 por completarla y otra por la pregunta que aparece. <b>Hecho:</b> 1 por decir el año exacto. Máximo ${maxTok()}.</li>
+      <li>Con fichas también podés <b>saltear una carta</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
+    </ul>
+    <p class="hint">Las canciones suenan por Spotify en el dispositivo que elijan. Las frases y la voz que lee los hechos suenan en esta pantalla.</p>
   </div>`:`<div class="panel">
     <h3>Reglas (las originales)</h3>
     <ul class="rules">
@@ -1172,7 +1199,7 @@ function registrarFin(){
   Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
     jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
 }
-const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":esMix(id)?"Mezcla: "+mixIds(id).map(mazoNombre).join(" + "):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
+const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
   const w=state.winner!==null?P(state.winner):null;
   const ranked=state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
@@ -1256,7 +1283,7 @@ function render(){
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();
   if(inGame)precargarVideos();
-  if(state&&state.phase!=="win"&&state.card!=null&&!FR()&&!HE())pedirTapa(song(state.card)); // así al darla vuelta ya está
+  if(state&&state.phase!=="win"&&state.card!=null&&!song(state.card).fr&&!song(state.card).he)pedirTapa(song(state.card)); // así al darla vuelta ya está
   const menu=ui.screen==="menu"||ui.screen==="ranking";
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
   const pant=menu?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
