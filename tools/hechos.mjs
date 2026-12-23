@@ -1,9 +1,5 @@
 #!/usr/bin/env node
-/* Biblioteca de los modos «¿Cuándo pasó?» (hechos) y «¿Cuánto?» (cantidades).
- *
- * ¿Cuánto?: lee tools/cuanto/*.txt y arma cuanto.json. Mismo formato, con un número en vez del año:
- *   título corto | número (sin puntos de miles, coma para decimales) | pregunta | dato
- * y arriba "# unidad: metros". Con "# unidad: tiempo" el número va con su unidad (3 h 14 min, 22 meses…). El resto (ids por línea, "fuera |", voz) es igual.
+/* Biblioteca del modo «¿Cuándo pasó?» (hechos).
  *
  * Lee tools/hechos/*.txt (un mazo por archivo) y arma hechos.json.
  * Formato de cada línea:
@@ -24,31 +20,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
-import { spawnSync } from "node:child_process";
+import { spawn } from "node:child_process";
 import os from "node:os";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIR = path.join(ROOT, "tools", "hechos");
 const mazos = [], hechos = [], problemas = [];
-// ¿Cuánto dura?: "3 h 14 min", "9,58 s", "22 meses"… pasado a minutos, para poder ordenarlo
-const MINUTOS = { s: 1 / 60, min: 1, h: 60, "día": 1440, "días": 1440, semanas: 10080, meses: 43830, "año": 525960, "años": 525960 };
-const enMinutos = t => { let m = 0; const resto = t.replace(/(\d+(?:,\d+)?) (\S+)/g, (x, n, u) => { m += Number(n.replace(",", ".")) * (MINUTOS[u] || NaN); return ""; }); return resto.trim() ? NaN : m; };
-const DIRC = path.join(ROOT, "tools", "cuanto"), mazosC = [], cantidades = [];
-for (const f of fs.readdirSync(DIRC).filter(f => f.endsWith(".txt")).sort()) {
-  const id = "cuanto-" + f.replace(/\.txt$/, "");
-  let nombre = id, unidad = "", n = 0;
-  for (const linea of fs.readFileSync(path.join(DIRC, f), "utf8").split(/\r?\n/)) {
-    const l = linea.trim(); if (!l) continue;
-    if (l.startsWith("#")) { const m = l.match(/^#\s*(nombre|unidad):\s*(.*)$/i); if (m) m[1].toLowerCase() === "nombre" ? nombre = m[2].trim() : unidad = m[2].trim(); continue; }
-    n++;
-    const p = l.split("|").map(x => x.trim()), fuera = p[0].toLowerCase() === "fuera"; if (fuera) p.shift();
-    const [titulo, v, titular, dato = ""] = p, tiempo = unidad === "tiempo", valor = tiempo ? +enMinutos(v || "").toFixed(4) : /^\d+(,\d+)?$/.test(v || "") ? Number(v.replace(",", ".")) : NaN;
-    if (!titulo || !titular || !(valor > 0)) { problemas.push(`${f} línea ${n}: falta el título, el número o la pregunta`); continue; }
-    if (tiempo ? titular.includes(v) : titular.replace(/(\d)\.(?=\d{3})/g, "$1").split(/[^\d,]+/).includes(v)) problemas.push(`${f} línea ${n}: la pregunta dice el número (${v})`);
-    cantidades.push({ id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, titulo, valor, ...(tiempo ? { texto: v } : {}), unidad, titular, dato: dato || null, fuera });
-  }
-  mazosC.push({ id, nombre });
-}
 for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
   const id = "hechos-" + f.replace(/\.txt$/, "");
   let nombre = id, n = 0;
@@ -71,7 +48,9 @@ const HERR = path.join(os.homedir(), "hitster-herramientas");
 const PIPER = path.join(HERR, "piper", "piper", "piper.exe"), MODELO = path.join(HERR, "piper", "voces", "es_AR-daniela-high.onnx");
 const FF = path.join(HERR, "ffmpeg", "bin", "ffmpeg.exe");
 const VOZ = path.join(ROOT, "voz"), IDX = path.join(VOZ, "indice.json");
-const hash = t => createHash("sha1").update(t).digest("hex").slice(0, 8);
+// Ritmo de la voz: más lento y parejo que lo normal de Piper, si no se come los nombres propios. Si se cambia, se regraban todas.
+const RITMO = ["--length_scale", "1.4", "--noise_w", "0.5", "--noise_scale", "0.5", "--sentence_silence", "0.3"];
+const hash = t => createHash("sha1").update(RITMO.join(" ") + t).digest("hex").slice(0, 8);
 // lo que lee la voz: el titular, con algunas cosas escritas como se dicen
 // palabras en inglés escritas como se dicen (tools/pronunciacion.json), así la voz en castellano no las lee "a la española"
 const PRON = Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "pronunciacion.json"), "utf8")).palabras).sort((a, b) => b[0].length - a[0].length)
@@ -82,28 +61,36 @@ const indice = (() => { try { return JSON.parse(fs.readFileSync(IDX, "utf8")); }
 const PRUEBA = { id: "prueba", titular: "Hola. Así suena la voz que lee las cartas." };
 if (!process.argv.includes("--sin-voz") && fs.existsSync(PIPER) && fs.existsSync(MODELO)) {
   fs.mkdirSync(VOZ, { recursive: true });
-  const falta = [PRUEBA, ...hechos, ...cantidades].filter(h => !h.fuera).filter(h => indice[h.id] !== hash(paraDecir(h.titular)) || !fs.existsSync(path.join(VOZ, h.id + ".mp3")));
+  const falta = [PRUEBA, ...hechos].filter(h => !h.fuera).filter(h => indice[h.id] !== hash(paraDecir(h.titular)) || !fs.existsSync(path.join(VOZ, h.id + ".mp3")));
   if (falta.length) {
     console.log(`Grabando ${falta.length} voces…`);
     const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "hechos-voz-"));
-    const entrada = falta.map(h => JSON.stringify({ text: paraDecir(h.titular), output_file: path.join(tmp, h.id + ".wav") })).join("\n") + "\n";
-    const p = spawnSync(PIPER, ["-m", MODELO, "--json-input", "--length_scale", "1.05", "--sentence_silence", "0.2"], { input: entrada, encoding: "utf8", maxBuffer: 1 << 26 });
-    if (p.status !== 0) console.log("Piper falló:", (p.stderr || "").slice(-400));
-    for (const h of falta) {
-      const wav = path.join(tmp, h.id + ".wav"); if (!fs.existsSync(wav)) { problemas.push(`${h.id}: no se pudo grabar la voz`); continue; }
-      spawnSync(FF, ["-v", "error", "-y", "-i", wav, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "40k", path.join(VOZ, h.id + ".mp3")]);
-      indice[h.id] = hash(paraDecir(h.titular));
-    }
+    const correr = (exe, args, entrada) => new Promise(listo => {
+      const p = spawn(exe, args); let err = "";
+      p.stderr.on("data", d => err = (err + d).slice(-400)); p.on("error", e => listo(String(e))); p.on("close", c => listo(c === 0 ? null : err || "código " + c));
+      p.stdin.on("error", () => {}); p.stdin.end(entrada || "");
+    });
+    // de a cuatro tandas a la vez
+    const TANDAS = 4;
+    await Promise.all(Array.from({ length: Math.min(TANDAS, falta.length) }, async (_, k) => {
+      const mias = falta.filter((h, i) => i % TANDAS === k);
+      const mal = await correr(PIPER, ["-q", "-m", MODELO, "--json-input", ...RITMO], mias.map(h => JSON.stringify({ text: paraDecir(h.titular), output_file: path.join(tmp, h.id + ".wav") })).join("\n") + "\n");
+      if (mal) console.log("Piper falló:", mal);
+      for (const h of mias) {
+        const wav = path.join(tmp, h.id + ".wav"); if (!fs.existsSync(wav)) { problemas.push(`${h.id}: no se pudo grabar la voz`); continue; }
+        const e = await correr(FF, ["-v", "error", "-y", "-i", wav, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "40k", path.join(VOZ, h.id + ".mp3")]);
+        if (e) { problemas.push(`${h.id}: no se pudo convertir la voz`); continue; }
+        indice[h.id] = hash(paraDecir(h.titular));
+      }
+    }));
     fs.rmSync(tmp, { recursive: true, force: true });
-    fs.writeFileSync(IDX, JSON.stringify(indice, null, 1) + "\n");
+    fs.writeFileSync(IDX, JSON.stringify(Object.fromEntries(Object.entries(indice).filter(([id]) => fs.existsSync(path.join(VOZ, id + ".mp3"))).sort(([a], [b]) => a < b ? -1 : 1)), null, 1) + "\n");
   }
 }
 // cada carta lleva su audio (con el hash, así si cambia el texto no queda el viejo guardado)
-for (const h of [...hechos, ...cantidades]) if (indice[h.id] && fs.existsSync(path.join(VOZ, h.id + ".mp3"))) h.voz = `voz/${h.id}.mp3?h=${indice[h.id]}`;
+for (const h of hechos) if (indice[h.id] && fs.existsSync(path.join(VOZ, h.id + ".mp3"))) h.voz = `voz/${h.id}.mp3?h=${indice[h.id]}`;
 // si no hay audio grabado lee el navegador: que también diga bien lo que está en inglés
-for (const h of [...hechos, ...cantidades]) { const d = pronunciar(h.titular); if (d !== h.titular) h.decir = d; }
+for (const h of hechos) { const d = pronunciar(h.titular); if (d !== h.titular) h.decir = d; }
 fs.writeFileSync(path.join(ROOT, "hechos.json"), JSON.stringify({ mazos, hechos, vozPrueba: indice.prueba ? `voz/prueba.mp3?h=${indice.prueba}` : null }, null, 1) + "\n");
-fs.writeFileSync(path.join(ROOT, "cuanto.json"), JSON.stringify({ mazos: mazosC, cartas: cantidades }, null, 1) + "\n");
-for (const m of mazosC) console.log(`${m.nombre}: ${cantidades.filter(h => h.mazo === m.id && !h.fuera).length} preguntas`);
 for (const m of mazos) console.log(`${m.nombre}: ${hechos.filter(h => h.mazo === m.id && !h.fuera).length} hechos`);
 if (problemas.length) { console.log("\nRevisar:"); for (const p of problemas) console.log(" - " + p); }

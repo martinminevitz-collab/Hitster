@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261222e">
+<link rel="stylesheet" href="menu.css?v=20261222f">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -53,6 +53,24 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f="navidad"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .copo{position:absolute;top:-3%;border-radius:50%;background:#fff;animation:fx-nieva var(--t) linear var(--d) infinite;will-change:transform}
 @keyframes fx-nieva{0%{transform:translate(0,0)}25%{transform:translate(calc(var(--x)*1px),27vh)}50%{transform:translate(0,54vh)}75%{transform:translate(calc(var(--x)*-1px),81vh)}100%{transform:translate(0,108vh)}}
+/* Papá Noel cruza el cielo y Mamá Noel sale de la casita a dejar un regalo (mismas medidas que fondos/navidad.svg) */
+#mesa-fx .noel{position:absolute;inset:0;width:100%;height:100%}
+#mesa-fx .noel *{transform-box:view-box;transform-origin:0 0}
+#mesa-fx .trineo{animation:fx-trineo 50s linear 5s infinite both}
+@keyframes fx-trineo{0%{transform:translate(-520px,330px) rotate(-9deg)}7%{transform:translate(120px,205px) rotate(-8deg)}13%{transform:translate(700px,150px) rotate(0deg)}19%{transform:translate(1260px,190px) rotate(7deg)}24%,100%{transform:translate(1720px,270px) rotate(9deg)}}
+#mesa-fx .trineo .pata{transform-box:fill-box;transform-origin:50% 0;animation:fx-pata .42s ease-in-out infinite alternate}#mesa-fx .trineo .pata.b{animation-delay:-.42s}
+@keyframes fx-pata{from{transform:rotate(28deg)}to{transform:rotate(-28deg)}}
+#mesa-fx .trineo .reno{animation:fx-reno .84s ease-in-out infinite alternate}@keyframes fx-reno{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+#mesa-fx .saluda{transform-box:fill-box!important;transform-origin:50% 100%!important;animation:fx-saluda .45s ease-in-out infinite alternate}@keyframes fx-saluda{from{transform:rotate(-22deg)}to{transform:rotate(24deg)}}
+#mesa-fx .chispa{animation:fx-chispa 1.1s ease-in-out infinite alternate}@keyframes fx-chispa{from{opacity:.1}to{opacity:1}}
+#mesa-fx .hoja{transform-box:fill-box!important;animation:fx-hoja 44s ease-in-out 20s infinite both}@keyframes fx-hoja{0%,1%{transform:scaleX(1)}3%,32%{transform:scaleX(.16)}34%,100%{transform:scaleX(1)}}
+#mesa-fx .adentro{animation:fx-adentro 44s 20s infinite both}@keyframes fx-adentro{0%,1%{opacity:0}1.1%,33.9%{opacity:1}34%,100%{opacity:0}}
+#mesa-fx .mama{animation:fx-mama 44s linear 20s infinite both}
+@keyframes fx-mama{0%,3%{transform:translate(261px,741px) scale(.5);opacity:0}4%{transform:translate(261px,741px) scale(.5);opacity:1}14%,24%{transform:translate(400px,872px) scale(1.15);opacity:1}31.5%{transform:translate(261px,741px) scale(.5);opacity:1}32.5%,100%{transform:translate(261px,741px) scale(.5);opacity:0}}
+#mesa-fx .mama .paso{animation:fx-paso .36s ease-in-out infinite alternate}@keyframes fx-paso{from{transform:rotate(-3deg)}to{transform:rotate(3deg) translateY(-3px)}}
+#mesa-fx .mama .lleva{animation:fx-lleva 44s steps(1) 20s infinite both}@keyframes fx-lleva{0%{opacity:1}16%,100%{opacity:0}}
+#mesa-fx .mama .chau{animation:fx-chau 44s steps(1) 20s infinite both}@keyframes fx-chau{0%{opacity:0}16%,100%{opacity:1}}
+#mesa-fx .deja{animation:fx-deja 44s 20s infinite both}@keyframes fx-deja{0%,15.9%{opacity:0;transform:translate(452px,846px)}16%{opacity:1;transform:translate(452px,846px)}17.5%,92%{opacity:1;transform:translate(452px,874px)}96%,100%{opacity:0;transform:translate(452px,874px)}}
 #mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
 #mesa-fx[data-f="recital"]{background:radial-gradient(ellipse 90% 40% at 50% 100%,rgba(122,92,255,.18),transparent 70%),#0A0912}
 #mesa-fx .haz{position:absolute;top:-6%;width:26%;height:125%;transform-origin:50% 0;mix-blend-mode:screen;filter:blur(14px);will-change:transform;
@@ -164,19 +182,8 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 [data-th="hechos-inventos"]{--back:#2F4F4F;--back-line:#FFD27A;--accent:#4F7F7F;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFD27A%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFD27A%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C210%2C122%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cline%20x1%3D%2726.6%27%20y1%3D%2728.5%27%20x2%3D%2720.6%27%20y2%3D%2725.0%27%2F%3E%3Cline%20x1%3D%2736.5%27%20y1%3D%2718.6%27%20x2%3D%2733.0%27%20y2%3D%2712.6%27%2F%3E%3Cline%20x1%3D%2750.0%27%20y1%3D%2715.0%27%20x2%3D%2750.0%27%20y2%3D%278.0%27%2F%3E%3Cline%20x1%3D%2763.5%27%20y1%3D%2718.6%27%20x2%3D%2767.0%27%20y2%3D%2712.6%27%2F%3E%3Cline%20x1%3D%2773.4%27%20y1%3D%2728.5%27%20x2%3D%2779.4%27%20y2%3D%2725.0%27%2F%3E%3Cpath%20d%3D%27M50%2022%20a20%2020%200%200%201%2011%2036.5%20V68%20H39%20V58.5%20a20%2020%200%200%201%2011%20-36.5%20Z%27%20fill%3D%27rgba(255%2C210%2C122%2C0.12)%27%2F%3E%3Cpath%20d%3D%27M44%2058%20V50%20l3%20-6%20l3%206%20l3%20-6%20l3%206%20V58%27%2F%3E%3Cline%20x1%3D%2739%27%20y1%3D%2773%27%20x2%3D%2761%27%20y2%3D%2773%27%2F%3E%3Cline%20x1%3D%2740%27%20y1%3D%2778%27%20x2%3D%2760%27%20y2%3D%2778%27%2F%3E%3Cpath%20d%3D%27M45%2082%20H55%20Q50%2088%2045%2082%20Z%27%20fill%3D%27rgba(255%2C210%2C122%2C0.85)%27%20stroke%3D%27none%27%2F%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2784%27%20r%3D%277%27%20fill%3D%27rgba(255%2C210%2C122%2C0.3)%27%2F%3E%3Ccircle%20cx%3D%2778%27%20cy%3D%2784%27%20r%3D%272.5%27%2F%3E%3Cline%20x1%3D%2785.0%27%20y1%3D%2784.0%27%20x2%3D%2788.0%27%20y2%3D%2784.0%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2782.9%27%20y1%3D%2788.9%27%20x2%3D%2785.1%27%20y2%3D%2791.1%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2778.0%27%20y1%3D%2791.0%27%20x2%3D%2778.0%27%20y2%3D%2794.0%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2773.1%27%20y1%3D%2788.9%27%20x2%3D%2770.9%27%20y2%3D%2791.1%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2771.0%27%20y1%3D%2784.0%27%20x2%3D%2768.0%27%20y2%3D%2784.0%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2773.1%27%20y1%3D%2779.1%27%20x2%3D%2770.9%27%20y2%3D%2776.9%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2778.0%27%20y1%3D%2777.0%27%20x2%3D%2778.0%27%20y2%3D%2774.0%27%20stroke-width%3D%273%27%2F%3E%3Cline%20x1%3D%2782.9%27%20y1%3D%2779.1%27%20x2%3D%2785.1%27%20y2%3D%2776.9%27%20stroke-width%3D%273%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
 [data-th="hechos-nacimientos"]{--back:#2B4F86;--back-line:#FFC9D9;--accent:#6E9BE0;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFC9D9%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFC9D9%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-60)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C201%2C217%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%2092h60M26%2092V68q0-5%205-5h38q5%200%205%205v24%27%2F%3E%3Cpath%20d%3D%27M26%2074q6%207%2012%200%206%207%2012%200%206%207%2012%200%206%207%2012%200%27%2F%3E%3Cpath%20d%3D%27M38%2063V46M50%2063V42M62%2063V46%27%2F%3E%3Cpath%20d%3D%27M38%2040q-4-5%200-10%204%205%200%2010zM50%2036q-4-5%200-10%204%205%200%2010zM62%2040q-4-5%200-10%204%205%200%2010z%27%2F%3E%3Cpath%20d%3D%27M22%2026l2%204%204%201-4%202-2%204-2-4-4-2%204-1zM79%2030l2%204%204%201-4%202-2%204-2-4-4-2%204-1z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
 [data-th="hechos-todos"]{--back:#3A3226;--back-line:#F4E9D0;--accent:#B08D57;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23F4E9D0%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23F4E9D0%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(244%2C233%2C208%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2724%27%20y%3D%2726%27%20width%3D%2752%27%20height%3D%2766%27%20rx%3D%272%27%20fill%3D%27rgba(244%2C233%2C208%2C0.12)%27%2F%3E%3Cline%20x1%3D%2730%27%20y1%3D%2734%27%20x2%3D%2770%27%20y2%3D%2734%27%20stroke-width%3D%274%27%2F%3E%3Cline%20x1%3D%2730%27%20y1%3D%2741%27%20x2%3D%2770%27%20y2%3D%2741%27%20stroke-width%3D%271%27%2F%3E%3Crect%20x%3D%2730%27%20y%3D%2746%27%20width%3D%2719%27%20height%3D%2715%27%20fill%3D%27rgba(244%2C233%2C208%2C0.3)%27%2F%3E%3Cline%20x1%3D%2753%27%20y1%3D%2748%27%20x2%3D%2770%27%20y2%3D%2748%27%2F%3E%3Cline%20x1%3D%2753%27%20y1%3D%2753%27%20x2%3D%2770%27%20y2%3D%2753%27%2F%3E%3Cline%20x1%3D%2753%27%20y1%3D%2758%27%20x2%3D%2770%27%20y2%3D%2758%27%2F%3E%3Cline%20x1%3D%2730%27%20y1%3D%2768%27%20x2%3D%2770%27%20y2%3D%2768%27%2F%3E%3Cline%20x1%3D%2730%27%20y1%3D%2773%27%20x2%3D%2770%27%20y2%3D%2773%27%2F%3E%3Cline%20x1%3D%2730%27%20y1%3D%2778%27%20x2%3D%2770%27%20y2%3D%2778%27%2F%3E%3Cline%20x1%3D%2730%27%20y1%3D%2783%27%20x2%3D%2770%27%20y2%3D%2783%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-/* ¿Cuánto?: dorsos de cada mazo */
-[data-th="cuanto-mide"]{--back:#0F4C5C;--back-line:#FFD166;--accent:#2A9D8F;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFD166%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFD166%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C209%2C102%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M50%2014%2058%2030V84H42V30z%27%2F%3E%3Cpath%20d%3D%27M36%2092H64M38%2084H62%27%2F%3E%3Cpath%20d%3D%27M76%2014V92M76%2014H68M76%2027H71M76%2040H68M76%2053H71M76%2066H68M76%2079H71M76%2092H68%27%2F%3E%3Cpath%20d%3D%27M50%2040v5M50%2052v5%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-pesa"]{--back:#5C2A1E;--back-line:#FFD9A0;--accent:#D9772B;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFD9A0%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFD9A0%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C217%2C160%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M50%2020V88M34%2092H66M22%2032H78%27%2F%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2720%27%20r%3D%274%27%2F%3E%3Cpath%20d%3D%27M22%2032%2011%2062H33zM78%2032%2067%2054H89z%27%2F%3E%3Cpath%20d%3D%27M11%2062q11%2013%2022%200M67%2054q11%2013%2022%200%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-velocidad"]{--back:#1C1C28;--back-line:#FF5A3C;--accent:#E0402A;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FF5A3C%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FF5A3C%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C90%2C60%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%2080A36%2036%200%201%201%2080%2080%27%2F%3E%3Cpath%20d%3D%27M50%2060%2070%2038%27%20stroke-width%3D%274%27%2F%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2760%27%20r%3D%275%27%2F%3E%3Cpath%20d%3D%27M50%2026v7M26%2036l5%205M16%2060h7M77%2060h7M74%2036l-5%205%27%2F%3E%3Cpath%20d%3D%27M36%2084H64%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-gente"]{--back:#3D2C6B;--back-line:#FFC6E5;--accent:#8E6BD6;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFC6E5%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFC6E5%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C198%2C229%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2736%27%20r%3D%2711%27%2F%3E%3Cpath%20d%3D%27M30%2084q0-30%2020-30t20%2030z%27%2F%3E%3Ccircle%20cx%3D%2723%27%20cy%3D%2744%27%20r%3D%278%27%2F%3E%3Cpath%20d%3D%27M25%2080H9q0-24%2016-22%27%2F%3E%3Ccircle%20cx%3D%2777%27%20cy%3D%2744%27%20r%3D%278%27%2F%3E%3Cpath%20d%3D%27M75%2080H91q0-24-16-22%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-distancia"]{--back:#12503F;--back-line:#C8F560;--accent:#3F9E6E;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23C8F560%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23C8F560%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(200%2C245%2C96%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M68%2048q-16-19-16-29a16%2016%200%200%201%2032%200q0%2010-16%2029z%27%2F%3E%3Ccircle%20cx%3D%2768%27%20cy%3D%2719%27%20r%3D%275%27%2F%3E%3Ccircle%20cx%3D%2726%27%20cy%3D%2784%27%20r%3D%276%27%2F%3E%3Cpath%20d%3D%27M34%2084H60q14%200%2014-9t-14-9H48q-12%200-12-8t12-8h12%27%20stroke-dasharray%3D%275%205%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-cantidades"]{--back:#134074;--back-line:#FFE15A;--accent:#3E7CB1;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFE15A%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFE15A%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C225%2C90%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2718%27%20y%3D%2720%27%20width%3D%2764%27%20height%3D%2770%27%20rx%3D%274%27%2F%3E%3Cpath%20d%3D%27M18%2037H82M18%2055H82M18%2073H82%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%2737%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2743%27%20cy%3D%2737%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%2737%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%2755%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2757%27%20cy%3D%2755%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2770%27%20cy%3D%2755%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%2773%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2743%27%20cy%3D%2773%27%20r%3D%276%27%2F%3E%3Ccircle%20cx%3D%2756%27%20cy%3D%2773%27%20r%3D%276%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-edades"]{--back:#7D2248;--back-line:#FFE0B5;--accent:#D65A7E;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFE0B5%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFE0B5%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C224%2C181%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M20%2090V64q0-6%206-6H74q6%200%206%206V90z%27%2F%3E%3Cpath%20d%3D%27M14%2090H86M20%2070q7.5%209%2015%200t15%200%2015%200%2015%200%27%2F%3E%3Cpath%20d%3D%27M34%2058V40M50%2058V40M66%2058V40%27%2F%3E%3Cpath%20d%3D%27M34%2034q-5-5%200-11%205%206%200%2011zM50%2034q-5-5%200-11%205%206%200%2011zM66%2034q-5-5%200-11%205%206%200%2011z%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-dura"]{--back:#1F4E5F;--back-line:#BFE9FF;--accent:#4A9DB8;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23BFE9FF%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23BFE9FF%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(191%2C233%2C255%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M28%2018h44M28%2096h44M33%2018v12q0%2014%2017%2027%2017-13%2017-27V18M33%2096V84q0-14%2017-27%2017%2013%2017%2027v12%27%2F%3E%3Cpath%20d%3D%27M40%2036h20M50%2057v18M39%2090q11-14%2022%200%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-altura"]{--back:#5A3A1E;--back-line:#FFE3A8;--accent:#C98A3C;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFE3A8%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFE3A8%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C227%2C168%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%2740%27%20cy%3D%2728%27%20r%3D%278%27%2F%3E%3Cpath%20d%3D%27M40%2036v30M40%2044%2028%2058M40%2044l12%2014M40%2066%2031%2094M40%2066l9%2028%27%2F%3E%3Cpath%20d%3D%27M70%2018v78M70%2018h10M70%2031h6M70%2044h10M70%2057h6M70%2070h10M70%2083h6M70%2096h10M22%2018h42%27%20%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-[data-th="cuanto-todos"]{--back:#26324A;--back-line:#9BF0E1;--accent:#4FB3A5;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%239BF0E1%27%20stop-opacity%3D%27.16%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%239BF0E1%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-57)%27%20fill%3D%27none%27%20stroke%3D%27rgba(155%2C240%2C225%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2716%27%20y%3D%2770%27%20width%3D%2714%27%20height%3D%2720%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%2735%27%20y%3D%2754%27%20width%3D%2714%27%20height%3D%2736%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%2754%27%20y%3D%2738%27%20width%3D%2714%27%20height%3D%2752%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%2773%27%20y%3D%2720%27%20width%3D%2714%27%20height%3D%2770%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M16%2050%2052%2022M52%2022H41M52%2022V32%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")}
-:is([data-th^="hechos-"],[data-th^="cuanto-"]) .q{display:none}
-:is([data-th^="hechos-"],[data-th^="cuanto-"]) .nm{position:absolute;left:8%;right:8%;bottom:8%;padding:0;text-align:center;line-height:1.05;text-shadow:0 1px 4px rgba(0,0,0,.75)}
+[data-th^="hechos-"] .q{display:none}
+[data-th^="hechos-"] .nm{position:absolute;left:8%;right:8%;bottom:8%;padding:0;text-align:center;line-height:1.05;text-shadow:0 1px 4px rgba(0,0,0,.75)}
 /* hechos: la carta del turno es un titular de diario; el año aparece como un sello */
 .hecho{--ink:#2B1D10;--ink-soft:#6A5540;--paper:#FFFDF7;--cream:#F5ECD8;width:min(340px,92%);background:var(--paper);color:var(--ink);border-radius:16px;padding:12px 14px;display:grid;gap:10px;text-align:left;box-shadow:inset 0 -5px 0 var(--accent),0 8px 22px var(--shadow);transform:rotate(-1deg);box-sizing:border-box}
 .hecho .hk{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:2px solid var(--ink);padding-bottom:7px;font-family:var(--f-display);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
@@ -399,25 +406,23 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261222e"></script>
-<script src="menu.js?v=20261222e"></script>
+<script src="ranking.js?v=20261222f"></script>
+<script src="menu.js?v=20261222f"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
-/* Cuatro juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs), ¿Cuándo pasó? (hechos.json) y ¿Cuánto? (cuanto.json); los dos últimos los arma tools/hechos.mjs.
-   Los mazos de frases empiezan con "frases-" los de hechos con "hechos-" y los de ¿Cuánto? con "cuanto-".
-   ¿Cuánto? ordena por cantidad en vez de por año, así que no se mezcla con los otros juegos. Sus cartas también son "he" (se leen en voz alta) y además "cu". */
-const TODOS="todos",TODOS_F="frases-todos",TODOS_H="hechos-todos",TODOS_X="mezcla-todos",TODOS_C="cuanto-todos",MAZO_KEY="hitster-mazo",JUEGO_KEY="hitster-juego";
-const LIBS={cuanto:{mazos:[],temas:[]},musica:{mazos:[],temas:[]},frases:{mazos:[],temas:[]},hechos:{mazos:[],temas:[]}};
+/* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
+   Los mazos de frases empiezan con "frases-" y los de hechos con "hechos-". */
+const TODOS="todos",TODOS_F="frases-todos",TODOS_H="hechos-todos",TODOS_X="mezcla-todos",MAZO_KEY="hitster-mazo",JUEGO_KEY="hitster-juego";
+const LIBS={musica:{mazos:[],temas:[]},frases:{mazos:[],temas:[]},hechos:{mazos:[],temas:[]}};
 let JUEGO="musica",MAZOS=[],MAZO="rock-nacional",MAZO_NOMBRE="",SONGS=[];
 // mezcla a elección: "mix:rock-nacional+cumbia-y-cuarteto"
 const esMix=id=>String(id).startsWith("mix:");
 const mixIds=id=>esMix(id)?id.slice(4).split("+"):[id];
 const mixId=ids=>ids.length>1?"mix:"+ids.slice().sort().join("+"):ids[0];
-const tipoMazo=x=>String(x).startsWith("frases-")?"frases":String(x).startsWith("hechos-")?"hechos":String(x).startsWith("cuanto-")?"cuanto":"musica";
-const esCuanto=id=>juegoDe(id)==="cuanto";
+const tipoMazo=x=>String(x).startsWith("frases-")?"frases":String(x).startsWith("hechos-")?"hechos":"musica";
 const esFrases=id=>juegoDe(id)==="frases";
 const esHechos=id=>juegoDe(id)==="hechos";
-const esTodos=id=>id===TODOS||id===TODOS_F||id===TODOS_H||id===TODOS_X||id===TODOS_C;
+const esTodos=id=>id===TODOS||id===TODOS_F||id===TODOS_H||id===TODOS_X;
 // "mezcla": una partida con mazos de más de un juego (canciones, frases y hechos en la misma línea)
 const juegoDe=id=>{if(id===TODOS_X)return "mezcla";const t=new Set(mixIds(id).map(tipoMazo));return t.size>1?"mezcla":[...t][0]};
 const SUF=j=>j==="musica"?"":"-"+j; // cada juego recuerda su último mazo
@@ -425,18 +430,6 @@ const libDe=id=>LIBS[juegoDe(id)]||{};
 const FR=()=>JUEGO==="frases";
 const HE=()=>JUEGO==="hechos";
 const MZ=()=>JUEGO==="mezcla";
-const CU=()=>JUEGO==="cuanto";
-const num=s=>s.cu?s.v:s.y; // lo que va escrito en la carta: el año o la cantidad
-const nf=(v,d=2)=>Number(v).toLocaleString("es-AR",{maximumFractionDigits:d,useGrouping:Math.abs(v)>=1000}); // 1.281 / 67,5
-const cantidad=v=>v>=1e6?nf(v/1e6)+" M":nf(v,3);
-// ¿Cuánto dura?: s.y va en minutos; se escribe en la unidad que quede más natural
-const dur=v=>{const hm=(n,a,b)=>{n=Math.round(n);return n%60?`${n>=60?Math.floor(n/60)+a:""}${n%60}${b}`:n/60+a.trimEnd()};
-  return v<1?nf(v*60,1)+" s":v<10?hm(v*60," min "," s"):v<60?nf(v,0)+" min":v<2880?hm(v," h "," min"):v<129600?nf(v/1440,v<14400?1:0)+" días":v<1051920?nf(v/43830,1)+" meses":nf(v/525960,v<5259600?1:0)+" años"};
-const TIEMPO=s=>s.un==="tiempo",CM=s=>s.un==="cm",cuantoTxt=(s,v)=>TIEMPO(s)?dur(v):cantidad(v);
-// margen para ganar la ficha en ¿Cuánto?: hasta un 10 % de más o de menos (en alturas, 3 cm: si no, vale casi cualquier cosa)
-const margen=s=>{if(CM(s))return `entre ${cantidad(s.y-3)} y ${cantidad(s.y+3)} cm`;if(TIEMPO(s)){const u=(s.v.match(/ (días|semanas|meses|años)$/)||[])[1],k={"días":1440,semanas:10080,meses:43830,"años":525960}[u],e=v=>k?nf(v/k,s.y/k<20?1:0):dur(v);return `entre ${e(s.y*.9)} y ${e(s.y*1.1)}${k?" "+u:""}`}const e=s.y>=10&&Number.isInteger(s.y),lo=e?Math.ceil(s.y*.9-1e-9):Math.ceil(s.y*900-1e-6)/1000,hi=e?Math.floor(s.y*1.1+1e-9):Math.floor(s.y*1100+1e-6)/1000;return Number.isInteger(s.y)&&s.y<10?`justo ${cantidad(s.y)}`:`entre ${cantidad(lo)} y ${cantidad(hi)}`};
-// carta Pista: un rango que contiene la cantidad, corrido al azar (siempre igual para la misma carta) para que el medio no la delate
-const rango=s=>{let h=0;for(const c of s.key)h=(h*31+c.charCodeAt(0))%997;const u=.15+.7*h/997;if(CM(s)){const lo=Math.floor(s.y-24*u);return[lo,Math.max(lo+24,Math.ceil(s.y))]}const r=(v,f)=>{const p=10**(Math.floor(Math.log10(v))-1);return +(f(v/p)*p).toPrecision(6)};return [r(s.y/2.5**u,Math.floor),r(s.y*2.5**(1-u),Math.ceil)]};
 const catNombre=mz=>((LIBS.hechos.mazos||[]).find(m=>m.id===mz)||{}).nombre||"";
 const nrm=x=>String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están en el artista de la carta
@@ -451,8 +444,6 @@ function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron
     return partes.flatMap(p=>buildDeck(p,conFuera)).map((c,i)=>({...c,id:i,pe:null}));
   }
   const en=esMix(id)?new Set(mixIds(id)):null;
-  if(esCuanto(id))return LIBS.cuanto.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera))
-    .map((t,i)=>({id:i,key:t.id,he:true,cu:true,un:t.unidad,t:t.texto?"":t.unidad||"",a:t.titulo,y:t.valor,v:t.texto||cantidad(t.valor),tit:t.titular,decir:t.decir||null,dato:t.dato,voz:t.voz||null,sk:"h:"+t.id,mz:t.mazo}));
   if(esHechos(id))return LIBS.hechos.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera))
     .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,decir:t.decir||null,dato:t.dato,voz:t.voz||null,sk:"h:"+t.id,mz:t.mazo}));
   if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera)&&!t.pendiente&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
@@ -463,30 +454,28 @@ function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron
     .map((t,i)=>({id:i,key:t.id,t:t.titulo+feats(t),a:t.artista,y:t.anio,spotify:t.spotify,yt:t.youtube||null,sk:t.spotify||"yt:"+t.youtube,dur:t.duracion_ms||null,pe:id===TODOS||en?null:(t.pelicula||null),mz:t.mazo,og:t.pelicula||null})); // en el mix no hay ficha extra por la película
 }
 const mazosDe=j=>j==="mezcla"?["musica","frases","hechos"].flatMap(mazosDe):(LIBS[j].mazos||[]).filter(m=>!m.oculto).map(m=>({...m,n:buildDeck(m.id).length})).filter(m=>m.n>0); // los ocultos solo entran en el mix
-const todosDe=()=>FR()?TODOS_F:HE()?TODOS_H:CU()?TODOS_C:MZ()?TODOS_X:TODOS;
+const todosDe=()=>FR()?TODOS_F:HE()?TODOS_H:MZ()?TODOS_X:TODOS;
 function useMazo(id){
   JUEGO=juegoDe(id);MAZOS=mazosDe(JUEGO);
-  if(CU()&&MAZOS.length&&(esMix(id)||esTodos(id)))id=esMix(id)?mixIds(id)[0]:MAZOS[0].id; // ¿Cuánto? se juega de a un mazo: cada uno tiene su unidad
   if(esMix(id)){const ok=mixIds(id).filter(x=>MAZOS.some(m=>m.id===x));id=ok.length?mixId(ok):todosDe();if(juegoDe(id)!==JUEGO)return useMazo(id)}
   if(!esTodos(id)&&!esMix(id)&&!MAZOS.some(m=>m.id===id))id=(MAZOS[0]||{}).id||id;
   MAZO=id;SONGS=buildDeck(id);
-  MAZO_NOMBRE=esTodos(id)?(FR()?"Mix de frases":HE()?"Mix de hechos":CU()?"Mix de ¿Cuánto?":MZ()?"Todo mezclado":"Todos los mazos"):esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
+  MAZO_NOMBRE=esTodos(id)?(FR()?"Mix de frases":HE()?"Mix de hechos":MZ()?"Todo mezclado":"Todos los mazos"):esMix(id)?mixIds(id).map(x=>(MAZOS.find(m=>m.id===x)||{}).nombre||x).join(" + "):((MAZOS.find(m=>m.id===id)||{}).nombre||"");
   try{localStorage.setItem(JUEGO_KEY,JUEGO);localStorage.setItem(MAZO_KEY+SUF(JUEGO),MAZO)}catch(e){}
 }
 /* cambia entre Música y Frases: cada uno recuerda su último mazo */
 function setJuego(j){
   let pref=null;try{pref=localStorage.getItem(MAZO_KEY+SUF(j))}catch(e){}
-  if(!pref||juegoDe(pref)!==j)pref=j==="musica"?"rock-nacional":((mazosDe(j)[0]||{}).id||(j==="frases"?TODOS_F:j==="cuanto"?TODOS_C:TODOS_H));if(j==="mezcla"&&juegoDe(pref)!=="mezcla")pref=TODOS_X;
+  if(!pref||juegoDe(pref)!==j)pref=j==="musica"?"rock-nacional":((mazosDe(j)[0]||{}).id||(j==="frases"?TODOS_F:TODOS_H));if(j==="mezcla"&&juegoDe(pref)!=="mezcla")pref=TODOS_X;
   useMazo(pref);ui.mezclar=esMix(MAZO);setup.tokens=Math.min(setup.tokens,maxTok());
 }
 async function loadSongs(){
   const leer=async f=>{try{return await (await fetch(f,{cache:"no-cache"})).json()}catch(e){console.error(e);return null}};
-  const [m,f,h,c]=await Promise.all([leer("songs.json"),leer("frases.json"),leer("hechos.json"),leer("cuanto.json")]);
-  LIBS.cuanto=c?{mazos:c.mazos||[],temas:c.cartas||[]}:{mazos:[],temas:[]};
+  const [m,f,h]=await Promise.all([leer("songs.json"),leer("frases.json"),leer("hechos.json")]);
   LIBS.musica=m||{mazos:[],temas:[]};
   LIBS.frases=f?{mazos:f.mazos||[],temas:f.frases||[]}:{mazos:[],temas:[]};
   LIBS.hechos=h?{mazos:h.mazos||[],temas:h.hechos||[],vozPrueba:h.vozPrueba||null}:{mazos:[],temas:[]};
-  let j="musica";try{const g=localStorage.getItem(JUEGO_KEY);if(g==="frases"||g==="hechos"||g==="cuanto"||g==="mezcla")j=g}catch(e){}
+  let j="musica";try{const g=localStorage.getItem(JUEGO_KEY);if(g==="frases"||g==="hechos"||g==="mezcla")j=g}catch(e){}
   setJuego(j);
 }
 
@@ -542,8 +531,7 @@ let ui={modal:null,flyFrom:null,flipDone:false,dropPid:null,angle:null,screen:nu
 
 const $app=document.getElementById("app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const dec=s=>s.cu&&CM(s)?`var(--d${1960+10*Math.min(6,Math.max(0,Math.floor((s.y-145)/10)))})`:s.cu?`var(--d${1960+10*Math.min(6,Math.max(0,Math.floor(Math.log10(s.y)*1.5+.8)))})`:decA(s.y); // en ¿Cuánto? el color va por tamaño
-const decA=y=>`var(--d${Math.min(2020,Math.max(1960,Math.floor(y/10)*10))})`;
+const dec=({y})=>`var(--d${Math.min(2020,Math.max(1960,Math.floor(y/10)*10))})`;
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const song=id=>SONGS[id];
 const P=id=>state.players.find(p=>p.id===id);
@@ -612,7 +600,7 @@ function newGame(){
   const names=setup.names.map(n=>n.trim()).filter(Boolean);
   if(names.length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");return}
   if(!SONGS.length){toast("No se pudieron cargar los temas. Revisá la conexión y recargá.");return}
-  state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:FR()||HE()||CU()?null:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
+  state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:FR()||HE()?null:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
   state.fondo=fondoGuardado();state.especiales=espOn();
@@ -634,7 +622,6 @@ const ESP={
   duelo:{n:"Duelo",d:"Elegís un rival: los dos ubican la carta, cada uno en su línea. Se la lleva el que acierte.",c:"#B4552A",i:'<path d="M12 8l30 34M52 8 22 42M34 48l12-12M18 36l12 12M42 44l10 11M22 44 12 55"/>'},
   escudo:{n:"Escudo",d:"En este turno nadie te puede cantar Hitster.",c:"#2A5DA8",i:'<path d="M32 6 54 14v16q0 18-22 28Q10 48 10 30V14z"/><path d="m22 31 7 7 13-14"/>'}};
 const espIco=k=>`<svg viewBox="0 0 64 64" aria-hidden="true">${ESP[k].i}</svg>`;
-const espD=k=>!CU()?ESP[k].d:k==="todos"?"Todos dicen un número. El que queda más cerca se lleva la carta.":k==="pista"?"Te decimos entre qué números está antes de que elijas el lugar.":ESP[k].d;
 const espActual=()=>state&&state.phase!=="win"&&state.esp&&ESP[state.esp]?state.esp:null;
 /* salen de una bolsa mezclada, así no se repite siempre la misma; en la última vuelta no salen */
 function sortearEsp(){
@@ -667,7 +654,7 @@ function anunciarEsp(){
   const e=ESP[k],a=cur();document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel cesp";c.style.setProperty("--e",e.c);
   const rail=document.querySelector(`.rail[data-pid="${a.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg");
-  c.innerHTML=`<div class="crot"><div class="cbox"><div class="cartaesp"><small>Carta especial</small>${espIco(k)}<b>${e.n}</b><span>${espD(k)}</span></div></div></div>`;
+  c.innerHTML=`<div class="crot"><div class="cbox"><div class="cartaesp"><small>Carta especial</small>${espIco(k)}<b>${e.n}</b><span>${ESP[k].d}</span></div></div></div>`;
   document.body.appendChild(c);
   let ido=false;const irse=()=>{if(ido)return;ido=true;if(reduce){c.remove();return}c.animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=()=>c.remove()};
   c.addEventListener("click",irse);setTimeout(irse,3600);
@@ -694,7 +681,7 @@ function robarFicha(pid){
   if(r.victima!=null){P(r.victima).tokens++;a.tokens--;const igual=r.victima===pid;r.victima=null;if(igual)return}
   if(P(pid).tokens>0&&a.tokens<maxTok()){P(pid).tokens--;a.tokens++;r.victima=pid}
 }
-const nomCarta=id=>{const s=song(id);return `“${esc(s.he?s.a:s.t)}” (${s.cu?`${s.v} ${s.t}`.trim():s.y})`};
+const nomCarta=id=>{const s=song(id);return `“${esc(s.he?s.a:s.t)}” (${s.y})`};
 function espRevHTML(a){
   const k=espActual(),r=state.result;if(!k||k==="todos")return "";
   const w=t=>`<div class="esprev" style="--e:${ESP[k].c}">${espIco(k)}<div>${t}</div></div>`;
@@ -711,8 +698,8 @@ function espRevHTML(a){
 const cercaHTML=()=>`<div class="note"><span class="soft" style="font-size:14px">¿Quién quedó más cerca?</span><div class="tools cerca">${state.players.map(p=>`<button class="btn small ${state.result.pid===p.id?"sel":""}" data-act="cerca" data-pid="${p.id}">${esc(p.name)}</button>`).join("")}<button class="btn small ${state.result.pid===-1?"sel":""}" data-act="cerca" data-pid="-1">Nadie</button></div></div>`;
 function espTurnoHTML(){
   const k=espActual();if(!k||k==="duelo"&&state.placement!==null)return ""; // en el duelo, después de elegir ya no hace falta la explicación
-  const s=song(state.card),d=Math.floor(s.y/10)*10,[lo,hi]=s.cu?rango(s):[];
-  return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${k==="pista"?(s.cu?`Está entre <strong>${cuantoTxt(s,lo)}</strong> y <strong>${cuantoTxt(s,hi)}</strong>.`:`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`):espD(k)}</span></div></div>`;
+  const s=song(state.card),d=Math.floor(s.y/10)*10;
+  return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${k==="pista"?`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`:ESP[k].d}</span></div></div>`;
 }
 function startTurn(){
   Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null});
@@ -811,7 +798,7 @@ function playReveal(){
   YouTube.clip(s.yt,s.desde,s.hasta,()=>{if(seq===playSeq)ui.vid="fin"}).then(()=>{if(seq===playSeq)ui.vid="playing"}).catch(()=>{if(seq===playSeq){ui.vid="error";if(state&&state.phase==="reveal")render()}});
 }
 /* hechos: la carta como titular de diario; boca abajo el año está tapado */
-const hechoHTML=(s,rev)=>`<div class="hecho ${rev?"rev":""}" data-th="${esc(s.mz)}"><div class="hk"><i>${esc(s.cu?mazoNombre(s.mz):s.t)}</i><span>${s.cu?"¿Cuánto?":"¿Cuándo pasó?"}</span></div><div class="ht">${esc(s.tit)}</div><div class="hp"><span>${s.cu?(TIEMPO(s)?(rev?"":"¿Cuánto tiempo?"):rev?"Son":s.t?`¿Cuántos ${esc(s.t)}?`:"¿Cuántos?"):rev?(s.mz==="hechos-nacimientos"?"Nació en":"Pasó en"):"¿En qué año?"}</span><b>${rev?esc(num(s))+(s.cu&&s.t?`<small>${esc(s.t)}</small>`:""):"····"}</b></div></div>`;
+const hechoHTML=(s,rev)=>`<div class="hecho ${rev?"rev":""}" data-th="${esc(s.mz)}"><div class="hk"><i>${esc(s.t)}</i><span>¿Cuándo pasó?</span></div><div class="ht">${esc(s.tit)}</div><div class="hp"><span>${rev?(s.mz==="hechos-nacimientos"?"Nació en":"Pasó en"):"¿En qué año?"}</span><b>${rev?s.y:"····"}</b></div></div>`;
 function audioHTML(){
   const a=ui.audio;
   if(state&&state.card!==null&&song(state.card).he)return hechoHTML(song(state.card),false)+`<div><button class="btn small" data-act="leer">🔊 Leer de nuevo</button></div>`;
@@ -907,7 +894,7 @@ function buy(){
   const a=cur(),k=costoCanje();if(a.tokens<k||state.placement!==null)return;
   const c=draw();if(c===null){toast("No quedan cartas en el mazo");return}
   a.tokens-=k;insertSorted(a.timeline,c);
-  toast(`${a.name} canjeó ${k} fichas: suma “${song(c).cu?song(c).a:song(c).he?song(c).tit:song(c).t}” (${num(song(c))})`);
+  toast(`${a.name} canjeó ${k} fichas: suma “${song(c).he?song(c).tit:song(c).t}” (${song(c).y})`);
   clearTimeout(ui.canjeT);ui.canje={id:c,vuela:!reduce,desde:anchorRect()};
   render();
   const q=conAcomp(state.equipos?deEquipo(a,"canje"):a.name,"canje"),v=q&&Ranking.video(q,"canje");cartel(a,`¡Canjeó ${k} fichas!`,"canje"+(v?" toca":""),2000,"canje",q!==a.name?q:null,entraCanje);
@@ -977,14 +964,12 @@ function layoutPantalla(tw,th,n){
 }
 
 /* ---------- piezas ---------- */
-// las cantidades largas ("150.000") van en letra más chica para que entren donde iba el año
-const chica=(s,base)=>s.cu&&s.v.length>4?` style="font-size:calc(${base}*${(4/(s.v.length-.4*(s.v.match(/[.,]/g)||[]).length)).toFixed(2)});line-height:calc(${base})"`:"";
-function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s)}"><span class="band"><span class="yr"${chica(s,"var(--w)*.25")}>${num(s)}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
-const TH_LABEL={"cuanto-dura":"¿Cuánto dura?","cuanto-altura":"¿Qué altura?","cuanto-todos":"¿Cuánto?","cuanto-mide":"¿Cuánto mide?","cuanto-pesa":"¿Cuánto pesa?","cuanto-velocidad":"¿Qué velocidad?","cuanto-gente":"¿Cuánta gente?","cuanto-distancia":"¿Qué distancia?","cuanto-cantidades":"¿Cuántos hay?","cuanto-edades":"¿Cuántos años?","frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-nacimientos":"Nacimientos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
+function front(id){const s=song(id);return `<div class="face front" data-th="${esc(s.mz||"")}" style="--c:${dec(s)}"><span class="band"><span class="yr">${s.y}</span></span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
+const TH_LABEL={"frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-nacimientos":"Nacimientos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
-const deckTh=()=>MZ()?({frases:"frases-todos",hechos:"hechos-todos",musica:"todos"})[state&&state.card!=null?tipoCarta(song(state.card)):"musica"]:esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":esCuanto(MAZO)?"cuanto-todos":"todos"):MAZO;
+const deckTh=()=>MZ()?({frases:"frases-todos",hechos:"hechos-todos",musica:"todos"})[state&&state.card!=null?tipoCarta(song(state.card)):"musica"]:esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":"todos"):MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
-const deckFace=(th,nombre)=>{if(/^(frases|hechos|cuanto)-/.test(th)&&String(nombre).length>14&&TH_LABEL[th])nombre=TH_LABEL[th];const larga=Math.max(...String(nombre).split(/\s+/).map(w=>w.length));return `<div class="face backf" data-th="${esc(th)}"><span class="nm" style="font-size:calc(var(--w)*${larga>10?.118:larga>8?.135:.15})">${esc(nombre)}</span></div>`};
+const deckFace=(th,nombre)=>{if(/^(frases|hechos)-/.test(th)&&String(nombre).length>14&&TH_LABEL[th])nombre=TH_LABEL[th];const larga=Math.max(...String(nombre).split(/\s+/).map(w=>w.length));return `<div class="face backf" data-th="${esc(th)}"><span class="nm" style="font-size:calc(var(--w)*${larga>10?.118:larga>8?.135:.15})">${esc(nombre)}</span></div>`};
 const backOf=th=>`<div class="face backf" data-th="${esc(th)}"><span class="lb">${esc(TH_LABEL[th]||"Hitster")}</span><span class="q">?</span></div>`;
 const cardUp=(id,cls="",style="")=>`<div class="card ${cls}" style="${style}">${front(id)}</div>`;
 const cardDown=(cls="",attrs="")=>`<div class="card ${cls}" ${attrs}>${backOf(deckTh())}</div>`;
@@ -992,10 +977,10 @@ const cardFlip=(id,cls="",attrs="")=>`<div class="card flipwrap ${cls}" ${attrs}
 /* carta de la línea: normal, o angosta con el año en vertical si no hay lugar (fit = {slim,w,h,fs}) */
 function lineCard(id,fit,attrs="",cls="",style=""){
   if(ui.canje&&ui.canje.id===id){attrs+=" data-canje";cls+=ui.canje.vuela?" canje-espera":""}
-  if(fit&&fit.bar){const s=song(id);return `<div class="card bar ${cls.replace("tilt","")}" ${attrs} title="${esc(s.a)} — ${s.cu?esc(`${s.v} ${s.t}`):`${esc(s.t)} (${s.y})`}" style="--w:${fit.w}px;--h:${fit.h}px;--fs:${fit.fs}px;${style.replace(/--r:[^;]*;?/,"")}"><div class="barf" data-th="${esc(s.mz||"")}" style="--c:${dec(s)}"><span class="yr">${num(s)}</span>${fit.h>=22?`<span class="ar">${esc(s.a)}</span>`:""}</div></div>`}
+  if(fit&&fit.bar){const s=song(id);return `<div class="card bar ${cls.replace("tilt","")}" ${attrs} title="${esc(s.a)} — ${esc(s.t)} (${s.y})" style="--w:${fit.w}px;--h:${fit.h}px;--fs:${fit.fs}px;${style.replace(/--r:[^;]*;?/,"")}"><div class="barf" data-th="${esc(s.mz||"")}" style="--c:${dec(s)}"><span class="yr">${s.y}</span>${fit.h>=22?`<span class="ar">${esc(s.a)}</span>`:""}</div></div>`}
   if(!fit||!fit.slim)return `<div class="card ${cls}" ${attrs} style="${style}">${front(id)}</div>`;
   const s=song(id);
-  return `<div class="card slim ${cls}" ${attrs} title="${esc(s.a)} — ${s.cu?esc(`${s.v} ${s.t}`):`${esc(s.t)} (${s.y})`}" style="--w:${fit.w}px;--h:${fit.h}px;--fs:${fit.fs}px;${style}"><div class="slimf" data-th="${esc(s.mz||"")}" style="--c:${dec(s)}"><span class="yr"${chica(s,"var(--fs)")}>${num(s)}</span>${fit.h>=96?`<span class="ar">${esc(s.a)}</span>`:""}</div></div>`;
+  return `<div class="card slim ${cls}" ${attrs} title="${esc(s.a)} — ${esc(s.t)} (${s.y})" style="--w:${fit.w}px;--h:${fit.h}px;--fs:${fit.fs}px;${style}"><div class="slimf" data-th="${esc(s.mz||"")}" style="--c:${dec(s)}"><span class="yr">${s.y}</span>${fit.h>=96?`<span class="ar">${esc(s.a)}</span>`:""}</div></div>`;
 }
 const tokensHTML=n=>`<span class="tokens" aria-label="${n} fichas">${Array.from({length:Math.max(maxTok(),n)},(_,i)=>`<i class="${i<n?"f":""}"></i>`).join("")}</span>`;
 const chip=(p,cls="")=>`<span class="chip ${cls}" style="--pc:${p.color}" title="${esc(p.name)}">${esc((p.name[0]||"?").toUpperCase())}</span>`;
@@ -1166,7 +1151,7 @@ function stageInner(cw){
           ${s.dato?`<div class="soft" style="font-size:14px;max-width:340px"><b style="color:var(--ink)">${esc(s.a)}.</b> ${esc(s.dato)}</div>`:""}
         </div>
         ${todos?cercaHTML():`<div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
-          ${siNo("guess",s.cu?`¿${esc(a.name)} dijo un ${TIEMPO(s)?"tiempo":"número"} cercano? Vale ${margen(s)}.`:`¿${esc(a.name)} dijo el año exacto?`)}
+          ${siNo("guess",`¿${esc(a.name)} dijo el año exacto?`)}
         </div>`}
         <button class="btn dark" data-act="next" ${todos&&r.pid==null?"disabled":""}>${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
     }
@@ -1201,12 +1186,12 @@ function stageInner(cw){
   const eligible=state.players.filter(p=>p.id!==a.id&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
   let msg;
   if(choosing){const c=P(state.pending);msg=`<b style="color:${c.color}">${esc(c.name)}</b> cantó Hitster: que toque dónde lo pondría.`}
-  else if(esp==="todos")msg=`Cada uno dice un ${CU()?"número":"año"} en voz alta. Cuando ya hablaron todos, denla vuelta.`;
+  else if(esp==="todos")msg=`Cada uno dice un año en voz alta. Cuando ya hablaron todos, denla vuelta.`;
   else if(esp==="duelo"){const d=state.duelo,b=d.riv!==null?P(d.riv):null,nb=b?`<b style="color:${b.color}">${esc(b.name)}</b>`:"";
     msg=!b?`${esc(a.name)}, ¿contra quién es el duelo?`:!placed?`Duelo contra ${nb}. Primero la ubica ${esc(a.name)} en su línea.`:d.slot===null?`Ahora ${nb} la ubica en su propia línea.`:`¡Ya jugaron los dos! Denla vuelta.`;
     if(!placed&&state.players.length>2)msg+=`<span class="tools" style="justify-content:center;margin-top:8px">${state.players.filter(p=>p.id!==a.id).map(p=>`<button class="btn small ${d.riv===p.id?"sel":""}" data-act="duelor" data-pid="${p.id}">${esc(p.name)}</button>`).join("")}</span>`}
   else if(esp==="escudo"&&placed)msg=`Tiene escudo: nadie puede cantar Hitster. ¡Denla vuelta!`;
-  else if(!placed)msg=song(state.card).cu?`Lean la carta en voz alta y ubíquenla de menor a mayor. Antes de darla vuelta, digan qué número creen que es.`:song(state.card).he?`Lean la carta en voz alta y ubíquenla en la línea. Antes de darla vuelta, digan el año exacto.`:song(state.card).fr?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
+  else if(!placed)msg=song(state.card).he?`Lean la carta en voz alta y ubíquenla en la línea. Antes de darla vuelta, digan el año exacto.`:song(state.card).fr?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
   else msg=state.challenges.length?`¿Alguien más canta Hitster? Si no, denla vuelta.`:`¿Todos de acuerdo? Si no, ¡Hitster!`;
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown(espActual()?"wobble oro":"wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
     <div class="note" style="--pc:${a.color}">
@@ -1250,30 +1235,19 @@ function viewSetup(){
     ${EQ()?`<div class="opt"><label>Quiénes juegan (tocá para sumar o sacar; tocá a alguien en su equipo para pasarlo al otro)</label>${grilla("eqj",u=>{const t=enEquipo(u);return t<0?null:{color:PCOLORS[t],badge:esc((setup.names[t]||"").trim().replace(/^Equipo /,"")[0]||t+1)}},"eqotro")}</div><div><button class="btn small" data-act="eqarmar">Armar equipos parejos</button> <span class="soft" style="font-size:13px">según el ranking; los que no tienen partidas, al azar</span></div>`:""}
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
     
-    <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":CU()?"Mazo de ¿Cuánto?":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":CU()?"cuanto-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":CU()?"Todo ¿Cuánto? mezclado":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":CU()?"preguntas":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
+    <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
     <div class="opts">
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
-      ${(HE()||CU()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
-      <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${espD(k)}</span></div>`).join("")}</div>`:""}</div>
+      ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
+      <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
       <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k||"principal"}"></i>${t}</button>`).join("")}</div></div>
-      ${FR()||HE()||CU()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
+      ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
   </div>
-  ${FR()||HE()||CU()?"":spotifyPanel()}
-  ${CU()?`<div class="panel">
-    <h3>Reglas</h3>
-    <ul class="rules">
-      <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
-      <li>Acá no se ordena por año: se ordena <b>por cantidad, de menor a mayor</b>. En tu turno aparece una pregunta. Léanla en voz alta y tocá <b>entre qué números va</b> en tu línea. Si acertás, te la quedás.</li>
-      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
-      <li>Si antes de darla vuelta decís <b>un número cercano</b> (hasta un 10 % de más o de menos), ganás 1 ficha. Al darla vuelta se ve qué números valen. Máximo ${maxTok()}.</li>
-      <li>Con fichas también podés <b>saltear una carta</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
-      ${esTodos(MAZO)||esMix(MAZO)?"<li>Con varios mazos mezclados <b>vale solo el número</b>: 50 metros va antes que 85 kilos.</li>":""}
-    </ul>
-    <p class="hint">No hace falta Spotify: todo se lee en la pantalla.</p>
-  </div>`:HE()?`<div class="panel">
+  ${FR()||HE()?"":spotifyPanel()}
+  ${HE()?`<div class="panel">
     <h3>Reglas</h3>
     <ul class="rules">
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
@@ -1377,7 +1351,7 @@ function registrarFin(){
   Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
     jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
 }
-const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_C?"Mix de ¿Cuánto?":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
+const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
   const w=state.winner!==null?P(state.winner):null;
   const ranked=state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
@@ -1419,7 +1393,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="recital"?fxRecital():f==="boliche"?fxBoliche():f==="navidad"?fxNieve():"";
+  fx.dataset.f=f;fx.innerHTML=f==="recital"?fxRecital():f==="boliche"?fxBoliche():f==="navidad"?fxNoel()+fxNieve():"";
 }
 function fxRecital(){
   let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647,n=v=>v.toFixed(1);
@@ -1441,6 +1415,25 @@ function fxRecital(){
     return g.map((p,j)=>`<g class="${cls} s${j}" fill="${c}">${p}</g>`).join("")};
   return H.map(([c,x,a1,a2],i)=>`<div class="haz" style="left:${x-13}%;--c:${c};--a1:${a1}deg;--a2:${a2}deg;--t:${3.2+i*.7}s;--d:-${i*1.3}s"></div>`).join("")
     +`<div class="flash"></div><div class="publico"><svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice">${fila("#17132A",215,.82,74,"atras")}${fila("#050409",300,1.05,92,"adelante")}</svg></div>`;
+}
+function fxNoel(){
+  if(reduce)return "";
+  // un reno galopando hacia la derecha; el primero es Rodolfo (nariz roja)
+  const reno=(x,i)=>{const c=i%2?"#8A5A35":"#9C6A40",o="#5E3B20",pata=(px,b)=>`<path class="pata${b?" b":""}" d="M${px} 20v24" stroke="${o}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+    return `<g transform="translate(${x} 0)"><g class="reno" style="animation-delay:-${(i*.27).toFixed(2)}s">${pata(-20)}${pata(-13,1)}${pata(13)}${pata(20,1)}<ellipse cx="0" cy="10" rx="27" ry="13" fill="${c}"/><path d="M-26 4l-9-6 3 11z" fill="#F3E6D3"/><path d="M14 8L26-22l12 4-10 32z" fill="${c}"/><ellipse cx="38" cy="-21" rx="13" ry="8" fill="${c}" transform="rotate(14 38 -21)"/><path d="M26-27l-9-5 3 9z" fill="${o}"/><path d="M29-28c-3-9-9-10-10-20m4 11l-9-3M34-29c1-9 7-10 6-20m-3 11l9-4" stroke="#D9B98C" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="37" cy="-24" r="1.9" fill="#1a0f0a"/>${i===0?'<circle cx="51" cy="-17" r="9" fill="#FF3B30" opacity=".35"/><circle cx="51" cy="-17" r="4.6" fill="#FF3B30"/>':'<circle cx="50" cy="-18" r="3" fill="#2A1712"/>'}<path d="M16 3l14 5" stroke="#D5232B" stroke-width="5"/><circle cx="24" cy="8" r="3.4" fill="#FFD23F"/></g></g>`};
+  const regalo=(x,y,w,h,c,l)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2" fill="${c}"/><path d="M${x+w/2} ${y}v${h}M${x} ${y+h/2}h${w}" stroke="${l}" stroke-width="3.5"/><path d="M${x+w/2} ${y}c-12-13-15 1 0 0c12-13 15 1 0 0" fill="none" stroke="${l}" stroke-width="3"/>`;
+  let chispas="";for(let i=0;i<16;i++)chispas+=`<circle class="chispa" style="animation-delay:-${(i*.37%2.2).toFixed(2)}s" cx="${-70-i*13}" cy="${(28+Math.sin(i*1.9)*15).toFixed(0)}" r="${(3.4-i*.15).toFixed(1)}" fill="${i%3?"#FFE9B8":"#fff"}"/>`;
+  const trineo=`<g class="trineo">${chispas}<path d="M60 14L375 4" stroke="#C99A4B" stroke-width="2.5" fill="none"/>${[3,2,1,0].map((n,k)=>reno(130+k*80,n)).join("")}
+<path d="M-62-52c-20 2-26 30-10 40 8 6 30 8 42 0 10-12 0-38-14-40z" fill="#7A4A22"/><path d="M-60-52q8 6 17 0l-4-8h-9z" fill="#94602F"/>${regalo(-40,-46,20,20,"#2E7D4F","#FFD23F")}${regalo(-72,-66,17,17,"#2A5DA8","#fff")}
+<path d="M-22 6c-6-34 4-52 20-52s28 18 24 52z" fill="#D5232B"/><path d="M-20-6h42" stroke="#1a0f0a" stroke-width="6"/><rect x="0" y="-11" width="10" height="10" fill="none" stroke="#FFD23F" stroke-width="2.5"/><path d="M8-32l30 26" stroke="#D5232B" stroke-width="11" stroke-linecap="round"/><circle cx="41" cy="-4" r="6" fill="#fff"/><g class="saluda"><path d="M-10-34L-24-66" stroke="#D5232B" stroke-width="11" stroke-linecap="round"/><circle cx="-26" cy="-72" r="6.5" fill="#fff"/></g>
+<circle cx="5" cy="-58" r="14" fill="#F2C09A"/><path d="M-10-58c-2 26 30 30 31 2-6 6-22 6-31-2z" fill="#fff"/><path d="M4-56q7-4 14 0-6 6-14 0z" fill="#fff"/><circle cx="14" cy="-58" r="3.4" fill="#E88A72"/><circle cx="11" cy="-63" r="1.9" fill="#1a0f0a"/><path d="M-10-67C-8-90 12-92 18-68z" fill="#D5232B"/><path d="M-2-85c-14-2-22 6-24 14" stroke="#D5232B" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="-26" cy="-69" r="5.5" fill="#fff"/><path d="M-11-67h30" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M-92-30c-4 40 6 58 26 60H36c22 0 32-14 30-36-16 14-34 8-44 8h-70c-20 0-28-14-44-32z" fill="#A8262C"/><path d="M-92-30c16 18 24 32 44 32h70c10 0 28 6 44-8" stroke="#FFD23F" stroke-width="4" fill="none"/><path d="M-48 30v14M22 30v14M-84 44H54c18 0 24-10 22-20" stroke="#FFD23F" stroke-width="5" stroke-linecap="round" fill="none"/></g>`;
+  const casa=`<g class="adentro"><rect x="246" y="684" width="30" height="58" rx="2" fill="#FFC861"/></g><g class="hoja"><rect x="246" y="684" width="30" height="58" rx="2" fill="#5B1E16"/><circle cx="261" cy="703" r="7" fill="none" stroke="#2E7D4F" stroke-width="3.5"/></g>`;
+  // Mamá Noel: los pies están en 0,0
+  const mama=`<g class="mama"><ellipse cx="0" cy="1" rx="30" ry="5" fill="#0a1226" opacity=".4"/><g class="paso"><path d="M-9-8v7h-7M9-8v7h7" stroke="#1a0f0a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M-13-62C-20-40-28-24-30-8H30C28-24 20-40 13-62z" fill="#D5232B"/><path d="M-30-9h60" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M-9-56L-14-15H14L9-56z" fill="#fff" opacity=".94"/><path d="M-15-44h30" stroke="#2E7D4F" stroke-width="5"/>
+<circle cx="0" cy="-76" r="17" fill="#F1F1F4"/><circle cx="0" cy="-94" r="8" fill="#F1F1F4"/><circle cx="0" cy="-74" r="13" fill="#F2C09A"/><path d="M-14-79C-10-92 10-92 14-79 6-85-6-85-14-79z" fill="#F1F1F4"/><g fill="none" stroke="#7A5A2A" stroke-width="1.6"><circle cx="-5" cy="-75" r="4.2"/><circle cx="5" cy="-75" r="4.2"/></g><circle cx="-5" cy="-75" r="1.6" fill="#1a0f0a"/><circle cx="5" cy="-75" r="1.6" fill="#1a0f0a"/><path d="M-5-67q5 5 10 0" stroke="#B23A3A" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="-9" cy="-69" r="2.4" fill="#E88A72"/><circle cx="9" cy="-69" r="2.4" fill="#E88A72"/><path d="M-14-88C-12-108 12-108 14-88z" fill="#D5232B"/><path d="M-14-88h28" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-105" r="5" fill="#fff"/>
+<path d="M-13-54L-24-34" stroke="#B81D25" stroke-width="9" stroke-linecap="round"/><circle cx="-25" cy="-31" r="5" fill="#F2C09A"/><g class="lleva"><path d="M13-54L30-38" stroke="#B81D25" stroke-width="9" stroke-linecap="round"/>${regalo(24,-52,26,24,"#2A5DA8","#FFD23F")}<circle cx="31" cy="-34" r="5" fill="#F2C09A"/></g><g class="chau"><g class="saluda"><path d="M13-54L30-76" stroke="#B81D25" stroke-width="9" stroke-linecap="round"/><circle cx="32" cy="-80" r="5.5" fill="#F2C09A"/></g></g></g></g>`;
+  return `<svg class="noel" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">${trineo}${casa}<g class="deja">${regalo(-15,-28,30,28,"#2A5DA8","#FFD23F")}</g>${mama}</svg>`;
 }
 function fxNieve(){
   if(reduce)return "";const R=Math.random;let p="";
@@ -1471,7 +1464,7 @@ function render(){
   $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
-  if(state&&state.phase==="win"&&!state.festejoSono){const v=$app.querySelector(".fxl video");if(v){state.festejoSono=true;callar();conSonido(v);setTimeout(()=>{v.muted=true},3300)}} // el festejo suena una vez; después sigue mudo
+  if(state&&state.phase==="win"&&!state.festejoSono){const vs=[...$app.querySelectorAll(".fxl video")];if(vs.length){state.festejoSono=true;callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
   ui.lastCurrent=inGame?state.current:null;
   if(cambio)setTimeout(()=>{if(state&&state.phase!=="win")cartel(cur(),state.equipos?"Le toca al equipo":"Le toca a","",1500)},turno?250:0);
   if(turno){
@@ -1602,7 +1595,7 @@ document.addEventListener("click",e=>{
     case "tgt":setup.target=Math.min(20,Math.max(3,setup.target+ +b.dataset.d));render();break;
     case "tok":setup.tokens=Math.min(maxTok(),Math.max(0,setup.tokens+ +b.dataset.d));render();break;
     case "start":if(setup.names.filter(n=>n.trim()).length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");break}
-      if(FR()||HE()||CU()){newGame();break} // las frases suenan por YouTube en la tablet: no hace falta Spotify
+      if(FR()||HE()){newGame();break} // las frases suenan por YouTube en la tablet: no hace falta Spotify
       ui.screen="devices";loadDevices();break;
     case "vidagain":ui.vid=null;render();playReveal();break;
     case "smode":setup.start=b.dataset.v;render();break;

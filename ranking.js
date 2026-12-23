@@ -168,7 +168,7 @@ const Ranking = (() => {
     const R = [
       ["racha", "Racha ganadora", v => s(v, "partida ganada seguida", "partidas ganadas seguidas")],
       ["cartas", "Mejor partida", v => s(v, "carta acertada", "cartas acertadas")],
-      ["temas", frases === "cuanto" ? "Ojo de buen cubero" : frases === "hechos" ? "Memoria de elefante" : frases ? "Completa frases" : "Sabelotodo", v => (frases === "cuanto" ? s(v, "número cercano", "números cercanos") : frases === "hechos" ? s(v, "año exacto", "años exactos") : frases ? s(v, "frase completada", "frases completadas") : s(v, "tema y artista", "temas y artistas")) + " en una partida"],
+      ["temas", frases === "hechos" ? "Memoria de elefante" : frases ? "Completa frases" : "Sabelotodo", v => (frases === "hechos" ? s(v, "año exacto", "años exactos") : frases ? s(v, "frase completada", "frases completadas") : s(v, "tema y artista", "temas y artistas")) + " en una partida"],
       ["robos", "Ladrón de cartas", v => s(v, "carta robada", "cartas robadas") + " con Hitster en una partida"],
       ["hitsters", "Gritón", v => s(v, "Hitster cantado", "Hitsters cantados") + " en una partida"],
       ["jugadas", "No se pierde una", v => s(v, "partida jugada", "partidas jugadas")],
