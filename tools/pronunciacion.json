@@ -1,6 +1,8 @@
 {
  "_explicacion": "Cómo tiene que decir la voz (Piper, en castellano) las palabras en inglés. Se reemplaza solo en lo que se lee en voz alta, no en lo que se ve escrito. Va la palabra o frase tal como está en el hecho → cómo se pronuncia escrito en castellano (el acento marca dónde cae la fuerza). Las frases largas se aplican antes que las palabras sueltas.",
  "palabras": {
+  "Forever": "Foréver",
+  "Chris Brown": "Cris Bráun",
   "Empire State": "Émpair Stéit",
   "Burj Khalifa": "Burch Jalífa",
   "London Eye": "Lóndon Ái",
