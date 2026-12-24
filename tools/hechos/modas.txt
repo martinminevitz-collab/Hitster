@@ -1,0 +1,54 @@
+# nombre: Modas y costumbres
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El New Look de Dior | 1947 | Christian Dior presenta su «New Look»: cintura marcada y pollera bien amplia | Fue en París, después de años de ropa austera por la guerra.
+El Chanel N.º 5 | 1921 | Coco Chanel lanza el perfume Chanel número 5 | Marilyn dijo que dormía solo con unas gotas de Chanel número 5.
+Twiggy, la cara del año | 1966 | Eligen a Twiggy, flaquita y de pelo corto, como la cara del año en Inglaterra | Tenía 16 años.
+El esmoquin para mujeres | 1966 | Yves Saint Laurent hace un esmoquin para mujeres | Se llamó «Le Smoking».
+Las Doc Martens | 1960 | Salen a la venta en Inglaterra los borcegos Dr. Martens | El modelo 1460 lleva la fecha: 1 de abril de ese año.
+Las primeras Air Jordan | 1985 | Salen a la venta las primeras Air Jordan | Eran las zapatillas de Michael Jordan, de Nike.
+El reloj Swatch | 1983 | Salen los relojes Swatch, de plástico y de colores | Salvaron a la industria relojera suiza.
+Gimnasia con Jane Fonda | 1982 | Jane Fonda saca su video de gimnasia y todos hacen aerobics en el living | Fue uno de los VHS más vendidos de la historia.
+«Selfie», palabra del año | 2013 | El diccionario Oxford elige «selfie» como la palabra del año | Se usó por primera vez en un foro australiano.
+Un emoji, palabra del año | 2015 | El diccionario Oxford elige un emoji como la palabra del año | Era la carita que llora de risa.
+La primera carita :-) | 1982 | Un profesor propone usar :-) para marcar los chistes en la computadora | Fue Scott Fahlman, en una universidad de Estados Unidos.
+El primer hashtag | 2007 | Alguien usa por primera vez un hashtag en Twitter | Lo propuso Chris Messina: «#barcamp».
+Musical.ly pasa a ser TikTok | 2018 | La aplicación Musical.ly se une a TikTok y todos sus videos pasan ahí | Las dos eran de la empresa china ByteDance.
+Nace Twitch | 2011 | Nace Twitch, la página para ver a otros jugar videojuegos en vivo | A los tres años la compró Amazon.
+Nace Airbnb | 2008 | Nace Airbnb, para alquilar la casa de otro en las vacaciones | Empezó con unos colchones inflables en San Francisco.
+Nace PedidosYa | 2009 | Nace PedidosYa en Uruguay | La crearon tres estudiantes en Montevideo.
+Las bicis públicas porteñas | 2010 | La ciudad de Buenos Aires estrena las bicis públicas | Al principio se llamaban «Mejor en Bici».
+El primer Metrobus | 2011 | Inauguran el primer Metrobus de Buenos Aires, en Juan B. Justo | Iba de Palermo a Liniers.
+El primer subte porteño | 1913 | Buenos Aires inaugura su primer subte, el primero de América Latina | Fue la línea A.
+Abre Unicenter | 1988 | Abre el shopping Unicenter, en Martínez | Es uno de los más grandes del país.
+El Abasto se vuelve shopping | 1998 | El viejo mercado del Abasto reabre convertido en shopping | Había cerrado como mercado en 1984.
+Abre Pumper Nic | 1974 | Abre Pumper Nic, la primera cadena argentina de hamburguesas | Llegó más de diez años antes que McDonald's.
+El Tren de la Costa | 1995 | Inauguran el Tren de la Costa, de Olivos a Tigre | Usa las vías del viejo Tren del Bajo.
+Abre el Parque de la Costa | 1997 | Abre el Parque de la Costa, en Tigre | Está al lado de la última estación del Tren de la Costa.
+Abre Temaikèn | 2002 | Abre el parque Temaikèn, en Escobar | El nombre junta dos palabras tehuelches: tierra y vida.
+La fiebre de los Cabbage Patch | 1983 | La gente se pelea en las jugueterías de Estados Unidos por los muñecos Cabbage Patch, los Repollitos | Hubo empujones y heridos en Navidad.
+La fiebre del pop it | 2021 | Todos los chicos aprietan las burbujas de silicona de un «pop it» | El invento era de los años 70.
+La patineta eléctrica | 2015 | Todos quieren un «hoverboard», la patineta eléctrica de dos ruedas, pero algunas se prenden fuego | Las aerolíneas las prohibieron.
+Los monopatines de alquiler | 2019 | Llegan los monopatines eléctricos de alquiler a Buenos Aires | Se desbloqueaban con el celular.
+Candy Crush | 2012 | Sale «Candy Crush Saga» y todos piden vidas por Facebook | Lo hizo la empresa King.
+FarmVille | 2009 | Sale «FarmVille» y todos cuidan una granja en Facebook | Llegó a tener más de 80 millones de jugadores por mes.
+Angry Birds | 2009 | Sale «Angry Birds», el juego de tirar pájaros con una gomera | Lo hizo una empresa de Finlandia.
+Chau Flappy Bird | 2014 | El creador de «Flappy Bird» borra el juego en pleno éxito | Decía que era demasiado adictivo.
+Guitar Hero | 2005 | Sale el primer «Guitar Hero», con la guitarrita de plástico | Los botones eran cinco colores.
+Los Sims | 2000 | Sale el primer juego de «Los Sims» | Lo creó Will Wright.
+Minecraft | 2011 | Sale la versión completa de «Minecraft», el juego de los cubitos | Es el videojuego más vendido de la historia.
+GTA San Andreas | 2004 | Sale el «GTA: San Andreas» | El protagonista se llama CJ.
+El Pac-Man | 1980 | Sale el Pac-Man en los fichines | Los fantasmas se llaman Blinky, Pinky, Inky y Clyde.
+El chocolate de Dubái | 2024 | Todo el mundo quiere probar el chocolate de Dubái, relleno de pistacho | Se hizo famoso por un video de TikTok.
+El cronut | 2013 | Inventan el cronut, mitad medialuna y mitad dona, y la gente hace cola de madrugada | Fue en una pastelería de Nueva York.
+El café de calabaza | 2003 | Starbucks empieza a vender su café con especias de calabaza | Vuelve todos los otoños.
+La pastilla azul | 1998 | Sale a la venta el Viagra | Lo estaban probando para el corazón.
+La pastilla anticonceptiva | 1960 | Aprueban en Estados Unidos la primera pastilla anticonceptiva | Se llamaba Enovid.
+El monokini | 1964 | Presentan el monokini, la malla que dejaba los pechos al aire | Lo diseñó Rudi Gernreich.
+Los Tupperware | 1946 | Salen a la venta los primeros Tupperware | Después llegaron las reuniones para venderlos en las casas.
+Carpool Karaoke | 2015 | James Corden canta con famosos en el auto por primera vez en su programa: empieza «Carpool Karaoke» | La primera invitada fue Mariah Carey.
+La primera Fiesta Bresh | 2016 | Se hace la primera Fiesta Bresh, en Buenos Aires | Después llegó a España, Estados Unidos e Israel.
+Los vasos Stanley | 2024 | La gente se pelea en los supermercados de Estados Unidos por un vaso térmico Stanley rosa | Lo sacaron por San Valentín.
+El primer Cyber Monday argentino | 2012 | Se hace el primer Cyber Monday en la Argentina | En Estados Unidos existía desde 2005.
+La primera Marcha del Orgullo | 1992 | Se hace la primera Marcha del Orgullo en Buenos Aires | Varios fueron con máscaras para que no los reconocieran en el trabajo.
+Sin humo en los bares | 2006 | Prohíben fumar en los bares y boliches de la ciudad de Buenos Aires | La ley nacional llegó cinco años después.

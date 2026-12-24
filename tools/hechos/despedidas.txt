@@ -1,0 +1,55 @@
+# nombre: Despedidas y finales
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El último capítulo de Friends | 2004 | Termina «Friends»: los seis dejan las llaves del departamento | Lo vieron más de 50 millones de personas en Estados Unidos.
+El final de Seinfeld | 1998 | Termina «Seinfeld», con los cuatro protagonistas presos | Fueron nueve temporadas.
+El final de Lost | 2010 | Termina «Lost» y muchos no entienden el final | Empezó con un ojo que se abre y terminó con uno que se cierra.
+El final de Breaking Bad | 2013 | Termina «Breaking Bad» | Se despidió con la canción «Baby Blue».
+El final de Los Soprano | 2007 | Termina «Los Soprano» con la pantalla en negro de golpe | Muchos creyeron que se les había cortado el cable.
+El final de The Big Bang Theory | 2019 | Termina «The Big Bang Theory», después de doce temporadas | En el final, por fin arreglan el ascensor.
+El final de How I Met Your Mother | 2014 | Termina «How I Met Your Mother» y el final enoja a medio mundo | Duró nueve temporadas.
+La última de Harry Potter | 2011 | Se estrena la última película de Harry Potter | Fueron ocho en diez años.
+El último Sábado Gigante | 2015 | Don Francisco se despide de «Sábado Gigante» | Estuvo 53 años al aire.
+Se despide Oprah | 2011 | Oprah Winfrey hace el último programa de su ciclo, después de 25 años | Una vez le regaló un auto a cada persona del público.
+El último CQC argentino | 2014 | Termina «Caiga quien caiga», el programa de los hombres de negro | Había empezado en 1995 con Mario Pergolini.
+«La pelota no se mancha» | 2001 | Maradona se despide en la Bombonera: «La pelota no se mancha» | Fue un partido homenaje, con la camiseta de Boca debajo de la de la Selección.
+Se retira Palermo | 2011 | Martín Palermo se retira y se lleva el arco de la Bombonera de regalo | Es el máximo goleador de la historia de Boca.
+La despedida de Riquelme | 2023 | Riquelme hace su partido despedida en la Bombonera, con Messi en la cancha | Fue el día que cumplió 45 años.
+El último partido de Pelé | 1977 | Pelé juega su último partido, en Nueva York: un tiempo para cada equipo | Fue entre el Cosmos y el Santos.
+Se retira Ronaldo | 2011 | Se retira Ronaldo, el Fenómeno brasileño | Contó que tenía hipotiroidismo.
+Se retira Beckham | 2013 | Se retira David Beckham | Su último club fue el Paris Saint-Germain.
+La despedida de Totti | 2017 | Francesco Totti se despide de la Roma y llora toda la cancha | Jugó 25 temporadas en el mismo club.
+La última carrera de Bolt | 2017 | Usain Bolt se lesiona en la última carrera de su vida | Fue en la posta 4x100 del Mundial de Londres.
+La última carrera de Schumacher | 2012 | Michael Schumacher corre su última carrera en la Fórmula 1 | Se había retirado una vez, seis años antes.
+Se retira Gabriela Sabatini | 1996 | Gabriela Sabatini anuncia que se retira del tenis, con 26 años | Lo contó en el Madison Square Garden.
+Se despide Lucha Aymar | 2014 | Luciana Aymar juega su último torneo con Las Leonas y sale campeona | Ganó ocho veces el premio a la mejor del mundo.
+El último partido de Kobe | 2016 | Kobe Bryant hace 60 puntos en su último partido | Se despidió diciendo «Mamba out».
+Se despide Del Potro | 2022 | Del Potro se despide llorando en el Buenos Aires Lawn Tennis y deja la vincha en la red | Perdió con Federico Delbonis.
+Di María deja la Selección | 2024 | Ángel Di María juega su último partido con la Selección | Fue la final de la Copa América contra Colombia.
+La gira final de Elton John | 2023 | Elton John da el último show de su gira de despedida, en Estocolmo | La gira había empezado cinco años antes.
+Se separa R.E.M. | 2011 | Se separa R.E.M., la banda de «Losing My Religion» | Llevaban 31 años juntos.
+Los Piojos se despiden en River | 2009 | Los Piojos se despiden en la cancha de River | Quince años después volvieron.
+La despedida de Serrat | 2022 | Joan Manuel Serrat da el último concierto de su vida, en Barcelona | La gira se llamó «El vicio de cantar».
+El último show de Kiss | 2023 | Kiss da su último show, en Nueva York, y presenta avatares digitales para seguir | Ya habían hecho otra gira de despedida en 2000.
+Quiebra Blockbuster | 2010 | Quiebra Blockbuster, la cadena para alquilar películas | Años antes había rechazado comprar Netflix.
+Cierra el Messenger | 2013 | Microsoft cierra el Messenger y manda a todos a Skype | Se terminaron los zumbidos.
+Cierra Skype | 2025 | Microsoft cierra Skype para siempre | Existía desde 2003.
+Cierra Google+ | 2019 | Cierra Google Plus, la red social que casi nadie usaba | Google la había sacado para competir con Facebook.
+Cierra Orkut | 2014 | Google cierra Orkut, la red social que era furor en Brasil | Había nacido el mismo año que Facebook.
+Chau Internet Explorer | 2022 | Microsoft jubila al Internet Explorer | Un coreano le hizo una lápida: «Era una buena herramienta para bajar otros navegadores».
+Chau Flash | 2020 | Deja de funcionar Flash y desaparecen miles de jueguitos de internet | Lo había hecho Macromedia y después lo compró Adobe.
+Quiebra Kodak | 2012 | Kodak se declara en quiebra | Un empleado suyo había inventado la cámara digital en 1975.
+El último Escarabajo | 2019 | Volkswagen fabrica el último Escarabajo, en México | El original había dejado de hacerse en 2003.
+El último Falcon | 1991 | Sale de fábrica el último Ford Falcon argentino | Se fabricó casi 30 años en el país.
+El último Citroën 2CV | 1990 | Fabrican el último Citroën 2CV, en Portugal | Había salido en 1948.
+El último transbordador | 2011 | Aterriza el último transbordador espacial de la NASA | Era el Atlantis.
+Cae la estación Mir | 2001 | Rusia hace caer la estación espacial Mir en el océano Pacífico | Estuvo quince años en órbita.
+La última videocasetera | 2016 | Fabrican la última videocasetera del mundo, en Japón | La hacía la empresa Funai.
+El último tomo de la Britannica | 2012 | La Enciclopedia Británica anuncia que deja de imprimirse, después de 244 años | Siguió solo en internet.
+Cierra el zoológico porteño | 2016 | Cierra el zoológico de Buenos Aires para convertirse en Ecoparque | Tenía más de 120 años.
+Cierra el Italpark | 1990 | Cierra el Italpark, el parque de diversiones de Recoleta, después de un accidente | Ahí hoy está el Parque Thays.
+Cierra la Confitería del Molino | 1997 | Cierra la Confitería del Molino, frente al Congreso | La crearon unos pasteleros italianos.
+La última tira de Mafalda | 1973 | Quino publica la última tira de Mafalda | La dibujó durante nueve años.
+La última tira de Snoopy | 2000 | Se publica la última tira de Snoopy, un día después de la muerte de su autor | Charles Schulz la dibujó casi 50 años.
+La última guillotina | 1977 | Francia usa la guillotina por última vez | Ese mismo año se estrenó «Star Wars».
+Termina la colimba | 1994 | Se termina el servicio militar obligatorio en la Argentina | Fue después de la muerte del soldado Omar Carrasco.

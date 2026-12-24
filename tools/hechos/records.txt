@@ -1,0 +1,53 @@
+# nombre: Récords y primeras veces
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Cien metros en menos de 10 | 1968 | Un hombre corre por primera vez los cien metros en menos de diez segundos en una final olímpica | Jim Hines, 9,95 segundos, en México.
+La milla en 4 minutos | 1954 | Roger Bannister es el primero en correr una milla en menos de cuatro minutos | Era estudiante de medicina.
+El salto de Bob Beamon | 1968 | Bob Beamon salta en largo 8,90 metros y rompe el récord por más de medio metro | Duró casi 23 años.
+El récord de Sotomayor | 1993 | El cubano Javier Sotomayor salta en alto 2,45 metros, un récord que duró décadas | Es más alto que un arco de fútbol.
+Isinbáyeva pasa los 5 metros | 2005 | Yelena Isinbáyeva es la primera mujer en saltar cinco metros con garrocha | Fue en Londres.
+Los siete oros de Mark Spitz | 1972 | El nadador Mark Spitz gana siete medallas de oro en un mismo Juego Olímpico | El récord duró hasta Phelps.
+Los cuatro oros de Carl Lewis | 1984 | Carl Lewis gana cuatro oros en Los Ángeles, igual que Jesse Owens | Ganó 100, 200, posta y salto en largo.
+El primer Ironman | 1978 | Se corre el primer Ironman, en Hawái | Es nadar, andar en bici y correr una maratón, todo seguido.
+La primera mujer en el Everest | 1975 | Una mujer llega por primera vez a la cima del Everest | Fue la japonesa Junko Tabei.
+El Everest sin oxígeno | 1978 | Dos escaladores llegan por primera vez a la cima del Everest sin tubos de oxígeno | Eran Reinhold Messner y Peter Habeler.
+La llegada al Polo Sur | 1911 | Llegan los primeros hombres al Polo Sur | Fue la expedición del noruego Roald Amundsen.
+La primera vuelta al mundo | 1522 | Un barco completa por primera vez la vuelta al mundo | Salió con Magallanes y volvió con Elcano.
+Lindbergh cruza el Atlántico | 1927 | Charles Lindbergh es el primero en cruzar el Atlántico volando solo y sin escalas | Tardó 33 horas y media.
+Amelia Earhart cruza sola | 1932 | Amelia Earhart es la primera mujer en cruzar el Atlántico volando sola | Desapareció cinco años después en el Pacífico.
+La barrera del sonido | 1947 | Un piloto rompe por primera vez la barrera del sonido | Fue Chuck Yeager.
+La vuelta al mundo en globo | 1999 | Dan por primera vez la vuelta al mundo en globo sin parar | Tardaron casi 20 días.
+Al fondo del mar | 1960 | Dos hombres bajan por primera vez al punto más profundo del océano | Fue en la fosa de las Marianas, con el batiscafo Trieste.
+James Cameron bajo el mar | 2012 | El director de «Titanic» baja solo al punto más profundo del océano | James Cameron fue el primero en hacerlo solo.
+A nado por el canal de la Mancha | 1926 | Una mujer cruza nadando por primera vez el canal de la Mancha | Gertrude Ederle le ganó por dos horas al récord de los hombres.
+El equilibrista de las Torres | 1974 | Un francés camina por un cable entre las Torres Gemelas | Era Philippe Petit y cruzó ocho veces.
+La Torre Eiffel | 1889 | Inauguran la Torre Eiffel, la construcción más alta del mundo | La iban a desarmar a los 20 años.
+El Empire State | 1931 | Inauguran el Empire State, el edificio más alto del mundo | Lo construyeron en poco más de un año.
+El Burj Khalifa | 2010 | Inauguran en Dubái el edificio más alto del mundo, el Burj Khalifa | Mide 828 metros.
+Somos 5.000 millones | 1987 | La población mundial llega a los 5.000 millones de personas | Lo celebraron con un bebé nacido en Zagreb.
+Somos 6.000 millones | 1999 | La población mundial llega a los 6.000 millones de personas | La ONU eligió a un bebé de Sarajevo.
+Somos 7.000 millones | 2011 | La población mundial llega a los 7.000 millones de personas | Fue un 31 de octubre.
+Somos 8.000 millones | 2022 | La población mundial llega a los 8.000 millones de personas | Fue un 15 de noviembre.
+La persona más longeva | 1997 | Muere a los 122 años la persona que más vivió en la historia | Era la francesa Jeanne Calment.
+El primer libro Guinness | 1955 | Sale el primer libro Guinness de los récords | Nació de una discusión sobre qué pájaro era más rápido.
+Apple vale un billón | 2018 | Apple es la primera empresa estadounidense en valer un millón de millones de dólares | Cuatro años después llegó a los tres.
+Malala gana el Nobel | 2014 | Malala gana el Nobel de la Paz con 17 años: la más joven de la historia | Le dispararon por defender que las chicas estudien.
+El cuadro más caro | 2017 | Se vende el cuadro más caro de la historia, atribuido a Leonardo da Vinci | «Salvator Mundi», 450 millones de dólares.
+Neymar pasa al PSG | 2017 | El PSG paga 222 millones de euros por Neymar, el pase más caro del fútbol | Venía del Barcelona.
+Maradona llega al Napoli | 1984 | El Napoli compra a Maradona, el jugador más caro del mundo hasta ese momento | Lo recibieron más de 70.000 personas.
+Cristiano pasa al Real Madrid | 2009 | El Real Madrid paga una cifra récord por Cristiano Ronaldo | Venía del Manchester United.
+Los 13 goles de Fontaine | 1958 | Just Fontaine hace trece goles en un solo Mundial, un récord que nadie igualó | Jugó con botines prestados.
+Klose, el goleador | 2014 | Miroslav Klose hace su gol 16 y es el máximo goleador de los Mundiales | Se lo hizo a Brasil en el 7 a 1.
+Los 900 goles de Cristiano | 2024 | Cristiano Ronaldo llega a los 900 goles | Fue jugando para Portugal contra Croacia.
+El primer gol olímpico | 1924 | Cesáreo Onzari hace un gol directo de córner contra Uruguay: el primer gol olímpico | Uruguay era el campeón olímpico, y de ahí viene el nombre.
+Los 11 Oscar de Titanic | 1998 | «Titanic» gana once premios Oscar e iguala el récord | Lo tenía «Ben-Hur».
+Los 11 Oscar de El Señor de los Anillos | 2004 | «El señor de los anillos: el retorno del rey» gana los once Oscar a los que estaba nominada | Igualó a «Ben-Hur» y «Titanic».
+El primer Oscar de una actriz negra | 1940 | Una actriz negra gana un Oscar por primera vez, por «Lo que el viento se llevó» | A Hattie McDaniel la sentaron en una mesa aparte.
+Halle Berry gana el Oscar | 2002 | Halle Berry es la primera mujer negra en ganar el Oscar a mejor actriz | Fue por «Monster's Ball».
+La primera directora con Oscar | 2010 | Una mujer gana por primera vez el Oscar a mejor dirección | Kathryn Bigelow, por «Vivir al límite». Le ganó a su exmarido, James Cameron.
+Isabel Perón, presidenta | 1974 | Una mujer llega por primera vez a presidenta de un país en el mundo, y es argentina | Isabel Perón asumió cuando murió Perón.
+Margaret Thatcher | 1979 | Una mujer llega por primera vez a primera ministra del Reino Unido | Margaret Thatcher gobernó más de once años.
+Michelle Bachelet | 2006 | Chile tiene por primera vez una presidenta | Michelle Bachelet gobernó dos veces.
+El récord de Kiptum | 2023 | Kelvin Kiptum baja el récord de maratón a dos horas y 35 segundos | Fue en Chicago. Murió cuatro meses después en un accidente.
+Los 14 gigantes de Messner | 1986 | Reinhold Messner es el primero en subir las catorce montañas de más de 8.000 metros | Había empezado dieciséis años antes.
+El tren más rápido | 2015 | Un tren japonés alcanza los 603 kilómetros por hora, récord mundial | Flota sobre imanes.

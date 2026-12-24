@@ -17,6 +17,10 @@
    "nombre": "Deportes"
   },
   {
+   "id": "hechos-despedidas",
+   "nombre": "Despedidas y finales"
+  },
+  {
    "id": "hechos-famosos",
    "nombre": "Famosos"
   },
@@ -33,6 +37,10 @@
    "nombre": "Memes y virales"
   },
   {
+   "id": "hechos-modas",
+   "nombre": "Modas y costumbres"
+  },
+  {
    "id": "hechos-mundo",
    "nombre": "Mundo"
   },
@@ -43,6 +51,14 @@
   {
    "id": "hechos-nacimientos",
    "nombre": "Nacimientos"
+  },
+  {
+   "id": "hechos-papelones",
+   "nombre": "Papelones y escándalos"
+  },
+  {
+   "id": "hechos-records",
+   "nombre": "Récords y primeras veces"
   },
   {
    "id": "hechos-tecnologia",
@@ -3051,6 +3067,554 @@
    "voz": "voz/hechos-deportes-124.mp3?h=59d58503"
   },
   {
+   "id": "hechos-despedidas-001",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último capítulo de Friends",
+   "anio": 2004,
+   "titular": "Termina «Friends»: los seis dejan las llaves del departamento",
+   "dato": "Lo vieron más de 50 millones de personas en Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-001.mp3?h=62f152b6",
+   "decir": "Termina «Frends»: los seis dejan las llaves del departamento"
+  },
+  {
+   "id": "hechos-despedidas-002",
+   "mazo": "hechos-despedidas",
+   "titulo": "El final de Seinfeld",
+   "anio": 1998,
+   "titular": "Termina «Seinfeld», con los cuatro protagonistas presos",
+   "dato": "Fueron nueve temporadas.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-002.mp3?h=9a5b5935",
+   "decir": "Termina «Sáinfeld», con los cuatro protagonistas presos"
+  },
+  {
+   "id": "hechos-despedidas-003",
+   "mazo": "hechos-despedidas",
+   "titulo": "El final de Lost",
+   "anio": 2010,
+   "titular": "Termina «Lost» y muchos no entienden el final",
+   "dato": "Empezó con un ojo que se abre y terminó con uno que se cierra.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-003.mp3?h=8403713a"
+  },
+  {
+   "id": "hechos-despedidas-004",
+   "mazo": "hechos-despedidas",
+   "titulo": "El final de Breaking Bad",
+   "anio": 2013,
+   "titular": "Termina «Breaking Bad»",
+   "dato": "Se despidió con la canción «Baby Blue».",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-004.mp3?h=25ee5a4e",
+   "decir": "Termina «Bréiking Bad»"
+  },
+  {
+   "id": "hechos-despedidas-005",
+   "mazo": "hechos-despedidas",
+   "titulo": "El final de Los Soprano",
+   "anio": 2007,
+   "titular": "Termina «Los Soprano» con la pantalla en negro de golpe",
+   "dato": "Muchos creyeron que se les había cortado el cable.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-005.mp3?h=056834c7"
+  },
+  {
+   "id": "hechos-despedidas-006",
+   "mazo": "hechos-despedidas",
+   "titulo": "El final de The Big Bang Theory",
+   "anio": 2019,
+   "titular": "Termina «The Big Bang Theory», después de doce temporadas",
+   "dato": "En el final, por fin arreglan el ascensor.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-006.mp3?h=e1dbb42d",
+   "decir": "Termina «De Big Bang Zíori», después de doce temporadas"
+  },
+  {
+   "id": "hechos-despedidas-007",
+   "mazo": "hechos-despedidas",
+   "titulo": "El final de How I Met Your Mother",
+   "anio": 2014,
+   "titular": "Termina «How I Met Your Mother» y el final enoja a medio mundo",
+   "dato": "Duró nueve temporadas.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-007.mp3?h=336fad1d",
+   "decir": "Termina «Jau Ai Met Iór Móder» y el final enoja a medio mundo"
+  },
+  {
+   "id": "hechos-despedidas-008",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última de Harry Potter",
+   "anio": 2011,
+   "titular": "Se estrena la última película de Harry Potter",
+   "dato": "Fueron ocho en diez años.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-008.mp3?h=05a9d490",
+   "decir": "Se estrena la última película de Járri Póter"
+  },
+  {
+   "id": "hechos-despedidas-009",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último Sábado Gigante",
+   "anio": 2015,
+   "titular": "Don Francisco se despide de «Sábado Gigante»",
+   "dato": "Estuvo 53 años al aire.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-009.mp3?h=8106ff55"
+  },
+  {
+   "id": "hechos-despedidas-010",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se despide Oprah",
+   "anio": 2011,
+   "titular": "Oprah Winfrey hace el último programa de su ciclo, después de 25 años",
+   "dato": "Una vez le regaló un auto a cada persona del público.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-010.mp3?h=e8623017",
+   "decir": "Ópra Uínfri hace el último programa de su ciclo, después de 25 años"
+  },
+  {
+   "id": "hechos-despedidas-011",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último CQC argentino",
+   "anio": 2014,
+   "titular": "Termina «Caiga quien caiga», el programa de los hombres de negro",
+   "dato": "Había empezado en 1995 con Mario Pergolini.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-011.mp3?h=ec424ac0"
+  },
+  {
+   "id": "hechos-despedidas-012",
+   "mazo": "hechos-despedidas",
+   "titulo": "«La pelota no se mancha»",
+   "anio": 2001,
+   "titular": "Maradona se despide en la Bombonera: «La pelota no se mancha»",
+   "dato": "Fue un partido homenaje, con la camiseta de Boca debajo de la de la Selección.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-012.mp3?h=e088ea10"
+  },
+  {
+   "id": "hechos-despedidas-013",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se retira Palermo",
+   "anio": 2011,
+   "titular": "Martín Palermo se retira y se lleva el arco de la Bombonera de regalo",
+   "dato": "Es el máximo goleador de la historia de Boca.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-013.mp3?h=8de3ce80"
+  },
+  {
+   "id": "hechos-despedidas-014",
+   "mazo": "hechos-despedidas",
+   "titulo": "La despedida de Riquelme",
+   "anio": 2023,
+   "titular": "Riquelme hace su partido despedida en la Bombonera, con Messi en la cancha",
+   "dato": "Fue el día que cumplió 45 años.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-014.mp3?h=f0c610d5"
+  },
+  {
+   "id": "hechos-despedidas-015",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último partido de Pelé",
+   "anio": 1977,
+   "titular": "Pelé juega su último partido, en Nueva York: un tiempo para cada equipo",
+   "dato": "Fue entre el Cosmos y el Santos.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-015.mp3?h=07757534"
+  },
+  {
+   "id": "hechos-despedidas-016",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se retira Ronaldo",
+   "anio": 2011,
+   "titular": "Se retira Ronaldo, el Fenómeno brasileño",
+   "dato": "Contó que tenía hipotiroidismo.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-016.mp3?h=ad1086eb"
+  },
+  {
+   "id": "hechos-despedidas-017",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se retira Beckham",
+   "anio": 2013,
+   "titular": "Se retira David Beckham",
+   "dato": "Su último club fue el Paris Saint-Germain.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-017.mp3?h=bce85edc",
+   "decir": "Se retira Déivid Békam"
+  },
+  {
+   "id": "hechos-despedidas-018",
+   "mazo": "hechos-despedidas",
+   "titulo": "La despedida de Totti",
+   "anio": 2017,
+   "titular": "Francesco Totti se despide de la Roma y llora toda la cancha",
+   "dato": "Jugó 25 temporadas en el mismo club.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-018.mp3?h=ed40cea8",
+   "decir": "Franchésco Tóti se despide de la Roma y llora toda la cancha"
+  },
+  {
+   "id": "hechos-despedidas-019",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última carrera de Bolt",
+   "anio": 2017,
+   "titular": "Usain Bolt se lesiona en la última carrera de su vida",
+   "dato": "Fue en la posta 4x100 del Mundial de Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-019.mp3?h=aed9633c",
+   "decir": "Iuséin Bolt se lesiona en la última carrera de su vida"
+  },
+  {
+   "id": "hechos-despedidas-020",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última carrera de Schumacher",
+   "anio": 2012,
+   "titular": "Michael Schumacher corre su última carrera en la Fórmula 1",
+   "dato": "Se había retirado una vez, seis años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-020.mp3?h=1c4f0ce2",
+   "decir": "Mijael Shúmajer corre su última carrera en la Fórmula 1"
+  },
+  {
+   "id": "hechos-despedidas-021",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se retira Gabriela Sabatini",
+   "anio": 1996,
+   "titular": "Gabriela Sabatini anuncia que se retira del tenis, con 26 años",
+   "dato": "Lo contó en el Madison Square Garden.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-021.mp3?h=b49ad450"
+  },
+  {
+   "id": "hechos-despedidas-022",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se despide Lucha Aymar",
+   "anio": 2014,
+   "titular": "Luciana Aymar juega su último torneo con Las Leonas y sale campeona",
+   "dato": "Ganó ocho veces el premio a la mejor del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-022.mp3?h=d0fbc63d"
+  },
+  {
+   "id": "hechos-despedidas-023",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último partido de Kobe",
+   "anio": 2016,
+   "titular": "Kobe Bryant hace 60 puntos en su último partido",
+   "dato": "Se despidió diciendo «Mamba out».",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-023.mp3?h=ae32b76e",
+   "decir": "Cóubi Bráian hace 60 puntos en su último partido"
+  },
+  {
+   "id": "hechos-despedidas-024",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se despide Del Potro",
+   "anio": 2022,
+   "titular": "Del Potro se despide llorando en el Buenos Aires Lawn Tennis y deja la vincha en la red",
+   "dato": "Perdió con Federico Delbonis.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-024.mp3?h=4eb362c6",
+   "decir": "Del Potro se despide llorando en el Buenos Aires Lon Ténis y deja la vincha en la red"
+  },
+  {
+   "id": "hechos-despedidas-025",
+   "mazo": "hechos-despedidas",
+   "titulo": "Di María deja la Selección",
+   "anio": 2024,
+   "titular": "Ángel Di María juega su último partido con la Selección",
+   "dato": "Fue la final de la Copa América contra Colombia.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-025.mp3?h=431b660c"
+  },
+  {
+   "id": "hechos-despedidas-026",
+   "mazo": "hechos-despedidas",
+   "titulo": "La gira final de Elton John",
+   "anio": 2023,
+   "titular": "Elton John da el último show de su gira de despedida, en Estocolmo",
+   "dato": "La gira había empezado cinco años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-026.mp3?h=99bd4e22",
+   "decir": "Élton Yon da el último show de su gira de despedida, en Estocolmo"
+  },
+  {
+   "id": "hechos-despedidas-027",
+   "mazo": "hechos-despedidas",
+   "titulo": "Se separa R.E.M.",
+   "anio": 2011,
+   "titular": "Se separa R.E.M., la banda de «Losing My Religion»",
+   "dato": "Llevaban 31 años juntos.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-027.mp3?h=8e833955",
+   "decir": "Se separa Erre E Eme, la banda de «Lúsin Mai Relíyon»"
+  },
+  {
+   "id": "hechos-despedidas-028",
+   "mazo": "hechos-despedidas",
+   "titulo": "Los Piojos se despiden en River",
+   "anio": 2009,
+   "titular": "Los Piojos se despiden en la cancha de River",
+   "dato": "Quince años después volvieron.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-028.mp3?h=c63255f6"
+  },
+  {
+   "id": "hechos-despedidas-029",
+   "mazo": "hechos-despedidas",
+   "titulo": "La despedida de Serrat",
+   "anio": 2022,
+   "titular": "Joan Manuel Serrat da el último concierto de su vida, en Barcelona",
+   "dato": "La gira se llamó «El vicio de cantar».",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-029.mp3?h=23628ab5"
+  },
+  {
+   "id": "hechos-despedidas-030",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último show de Kiss",
+   "anio": 2023,
+   "titular": "Kiss da su último show, en Nueva York, y presenta avatares digitales para seguir",
+   "dato": "Ya habían hecho otra gira de despedida en 2000.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-030.mp3?h=0de88d39",
+   "decir": "Kis da su último show, en Nueva York, y presenta avatares digitales para seguir"
+  },
+  {
+   "id": "hechos-despedidas-031",
+   "mazo": "hechos-despedidas",
+   "titulo": "Quiebra Blockbuster",
+   "anio": 2010,
+   "titular": "Quiebra Blockbuster, la cadena para alquilar películas",
+   "dato": "Años antes había rechazado comprar Netflix.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-031.mp3?h=8fc4ff7e",
+   "decir": "Quiebra Blókbaster, la cadena para alquilar películas"
+  },
+  {
+   "id": "hechos-despedidas-032",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra el Messenger",
+   "anio": 2013,
+   "titular": "Microsoft cierra el Messenger y manda a todos a Skype",
+   "dato": "Se terminaron los zumbidos.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-032.mp3?h=db90cb48",
+   "decir": "Máicrosoft cierra el Mésenyer y manda a todos a Eskáip"
+  },
+  {
+   "id": "hechos-despedidas-033",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra Skype",
+   "anio": 2025,
+   "titular": "Microsoft cierra Skype para siempre",
+   "dato": "Existía desde 2003.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-033.mp3?h=5b3093c5",
+   "decir": "Máicrosoft cierra Eskáip para siempre"
+  },
+  {
+   "id": "hechos-despedidas-034",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra Google+",
+   "anio": 2019,
+   "titular": "Cierra Google Plus, la red social que casi nadie usaba",
+   "dato": "Google la había sacado para competir con Facebook.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-034.mp3?h=77a44678",
+   "decir": "Cierra Gúguel Plas, la red social que casi nadie usaba"
+  },
+  {
+   "id": "hechos-despedidas-035",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra Orkut",
+   "anio": 2014,
+   "titular": "Google cierra Orkut, la red social que era furor en Brasil",
+   "dato": "Había nacido el mismo año que Facebook.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-035.mp3?h=71842509",
+   "decir": "Gúgol cierra Órkut, la red social que era furor en Brasil"
+  },
+  {
+   "id": "hechos-despedidas-036",
+   "mazo": "hechos-despedidas",
+   "titulo": "Chau Internet Explorer",
+   "anio": 2022,
+   "titular": "Microsoft jubila al Internet Explorer",
+   "dato": "Un coreano le hizo una lápida: «Era una buena herramienta para bajar otros navegadores».",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-036.mp3?h=9c8c8126",
+   "decir": "Máicrosoft jubila al Ínternet Explórer"
+  },
+  {
+   "id": "hechos-despedidas-037",
+   "mazo": "hechos-despedidas",
+   "titulo": "Chau Flash",
+   "anio": 2020,
+   "titular": "Deja de funcionar Flash y desaparecen miles de jueguitos de internet",
+   "dato": "Lo había hecho Macromedia y después lo compró Adobe.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-037.mp3?h=0d41335c"
+  },
+  {
+   "id": "hechos-despedidas-038",
+   "mazo": "hechos-despedidas",
+   "titulo": "Quiebra Kodak",
+   "anio": 2012,
+   "titular": "Kodak se declara en quiebra",
+   "dato": "Un empleado suyo había inventado la cámara digital en 1975.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-038.mp3?h=df353215",
+   "decir": "Kódak se declara en quiebra"
+  },
+  {
+   "id": "hechos-despedidas-039",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último Escarabajo",
+   "anio": 2019,
+   "titular": "Volkswagen fabrica el último Escarabajo, en México",
+   "dato": "El original había dejado de hacerse en 2003.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-039.mp3?h=51431cde",
+   "decir": "Fólcsvaguen fabrica el último Escarabajo, en México"
+  },
+  {
+   "id": "hechos-despedidas-040",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último Falcon",
+   "anio": 1991,
+   "titular": "Sale de fábrica el último Ford Falcon argentino",
+   "dato": "Se fabricó casi 30 años en el país.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-040.mp3?h=abfaea43",
+   "decir": "Sale de fábrica el último Ford Fálcon argentino"
+  },
+  {
+   "id": "hechos-despedidas-041",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último Citroën 2CV",
+   "anio": 1990,
+   "titular": "Fabrican el último Citroën 2CV, en Portugal",
+   "dato": "Había salido en 1948.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-041.mp3?h=f3e93a9f",
+   "decir": "Fabrican el último Citroén dos ce ve, en Portugal"
+  },
+  {
+   "id": "hechos-despedidas-042",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último transbordador",
+   "anio": 2011,
+   "titular": "Aterriza el último transbordador espacial de la NASA",
+   "dato": "Era el Atlantis.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-042.mp3?h=d8e98125",
+   "decir": "Aterriza el último transbordador espacial de la Nasa"
+  },
+  {
+   "id": "hechos-despedidas-043",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cae la estación Mir",
+   "anio": 2001,
+   "titular": "Rusia hace caer la estación espacial Mir en el océano Pacífico",
+   "dato": "Estuvo quince años en órbita.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-043.mp3?h=42504926"
+  },
+  {
+   "id": "hechos-despedidas-044",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última videocasetera",
+   "anio": 2016,
+   "titular": "Fabrican la última videocasetera del mundo, en Japón",
+   "dato": "La hacía la empresa Funai.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-044.mp3?h=5370284f"
+  },
+  {
+   "id": "hechos-despedidas-045",
+   "mazo": "hechos-despedidas",
+   "titulo": "El último tomo de la Britannica",
+   "anio": 2012,
+   "titular": "La Enciclopedia Británica anuncia que deja de imprimirse, después de 244 años",
+   "dato": "Siguió solo en internet.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-045.mp3?h=a1e020c8"
+  },
+  {
+   "id": "hechos-despedidas-046",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra el zoológico porteño",
+   "anio": 2016,
+   "titular": "Cierra el zoológico de Buenos Aires para convertirse en Ecoparque",
+   "dato": "Tenía más de 120 años.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-046.mp3?h=5960ed15"
+  },
+  {
+   "id": "hechos-despedidas-047",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra el Italpark",
+   "anio": 1990,
+   "titular": "Cierra el Italpark, el parque de diversiones de Recoleta, después de un accidente",
+   "dato": "Ahí hoy está el Parque Thays.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-047.mp3?h=613a2590"
+  },
+  {
+   "id": "hechos-despedidas-048",
+   "mazo": "hechos-despedidas",
+   "titulo": "Cierra la Confitería del Molino",
+   "anio": 1997,
+   "titular": "Cierra la Confitería del Molino, frente al Congreso",
+   "dato": "La crearon unos pasteleros italianos.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-048.mp3?h=1317e374"
+  },
+  {
+   "id": "hechos-despedidas-049",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última tira de Mafalda",
+   "anio": 1973,
+   "titular": "Quino publica la última tira de Mafalda",
+   "dato": "La dibujó durante nueve años.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-049.mp3?h=e7651770"
+  },
+  {
+   "id": "hechos-despedidas-050",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última tira de Snoopy",
+   "anio": 2000,
+   "titular": "Se publica la última tira de Snoopy, un día después de la muerte de su autor",
+   "dato": "Charles Schulz la dibujó casi 50 años.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-050.mp3?h=0ce0192a",
+   "decir": "Se publica la última tira de Esnúpi, un día después de la muerte de su autor"
+  },
+  {
+   "id": "hechos-despedidas-051",
+   "mazo": "hechos-despedidas",
+   "titulo": "La última guillotina",
+   "anio": 1977,
+   "titular": "Francia usa la guillotina por última vez",
+   "dato": "Ese mismo año se estrenó «Star Wars».",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-051.mp3?h=3db70349"
+  },
+  {
+   "id": "hechos-despedidas-052",
+   "mazo": "hechos-despedidas",
+   "titulo": "Termina la colimba",
+   "anio": 1994,
+   "titular": "Se termina el servicio militar obligatorio en la Argentina",
+   "dato": "Fue después de la muerte del soldado Omar Carrasco.",
+   "fuera": false,
+   "voz": "voz/hechos-despedidas-052.mp3?h=07d87c13"
+  },
+  {
    "id": "hechos-famosos-001",
    "mazo": "hechos-famosos",
    "titulo": "Muere Michael Jackson",
@@ -5048,7 +5612,8 @@
    "titular": "Sale a la venta la primera cámara Kodak",
    "dato": "«Usted aprieta el botón, nosotros hacemos el resto».",
    "fuera": false,
-   "voz": "voz/hechos-inventos-038.mp3?h=69946e65"
+   "voz": "voz/hechos-inventos-038.mp3?h=567af423",
+   "decir": "Sale a la venta la primera cámara Kódak"
   },
   {
    "id": "hechos-inventos-039",
@@ -5787,6 +6352,552 @@
    "fuera": false,
    "voz": "voz/hechos-memes-064.mp3?h=428d60ad",
    "decir": "Video viral de Iutiúb: los novios, los padrinos y las damas de honor entran a la iglesia bailando «Foréver», de Cris Bráun"
+  },
+  {
+   "id": "hechos-modas-001",
+   "mazo": "hechos-modas",
+   "titulo": "El New Look de Dior",
+   "anio": 1947,
+   "titular": "Christian Dior presenta su «New Look»: cintura marcada y pollera bien amplia",
+   "dato": "Fue en París, después de años de ropa austera por la guerra.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-001.mp3?h=e53777be",
+   "decir": "Cristián Diór presenta su «Niú Luk»: cintura marcada y pollera bien amplia"
+  },
+  {
+   "id": "hechos-modas-002",
+   "mazo": "hechos-modas",
+   "titulo": "El Chanel N.º 5",
+   "anio": 1921,
+   "titular": "Coco Chanel lanza el perfume Chanel número 5",
+   "dato": "Marilyn dijo que dormía solo con unas gotas de Chanel número 5.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-002.mp3?h=3f2d97e6",
+   "decir": "Cocó Chanél lanza el perfume Chanél número 5"
+  },
+  {
+   "id": "hechos-modas-003",
+   "mazo": "hechos-modas",
+   "titulo": "Twiggy, la cara del año",
+   "anio": 1966,
+   "titular": "Eligen a Twiggy, flaquita y de pelo corto, como la cara del año en Inglaterra",
+   "dato": "Tenía 16 años.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-003.mp3?h=b5bd4c36",
+   "decir": "Eligen a Tuígui, flaquita y de pelo corto, como la cara del año en Inglaterra"
+  },
+  {
+   "id": "hechos-modas-004",
+   "mazo": "hechos-modas",
+   "titulo": "El esmoquin para mujeres",
+   "anio": 1966,
+   "titular": "Yves Saint Laurent hace un esmoquin para mujeres",
+   "dato": "Se llamó «Le Smoking».",
+   "fuera": false,
+   "voz": "voz/hechos-modas-004.mp3?h=58c983aa",
+   "decir": "Iv San Lorán hace un esmoquin para mujeres"
+  },
+  {
+   "id": "hechos-modas-005",
+   "mazo": "hechos-modas",
+   "titulo": "Las Doc Martens",
+   "anio": 1960,
+   "titular": "Salen a la venta en Inglaterra los borcegos Dr. Martens",
+   "dato": "El modelo 1460 lleva la fecha: 1 de abril de ese año.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-005.mp3?h=10d357db",
+   "decir": "Salen a la venta en Inglaterra los borcegos Dóctor Mártens"
+  },
+  {
+   "id": "hechos-modas-006",
+   "mazo": "hechos-modas",
+   "titulo": "Las primeras Air Jordan",
+   "anio": 1985,
+   "titular": "Salen a la venta las primeras Air Jordan",
+   "dato": "Eran las zapatillas de Michael Jordan, de Nike.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-006.mp3?h=c4bc9670",
+   "decir": "Salen a la venta las primeras Er Yórdan"
+  },
+  {
+   "id": "hechos-modas-007",
+   "mazo": "hechos-modas",
+   "titulo": "El reloj Swatch",
+   "anio": 1983,
+   "titular": "Salen los relojes Swatch, de plástico y de colores",
+   "dato": "Salvaron a la industria relojera suiza.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-007.mp3?h=1c5c4ab2",
+   "decir": "Salen los relojes Suótch, de plástico y de colores"
+  },
+  {
+   "id": "hechos-modas-008",
+   "mazo": "hechos-modas",
+   "titulo": "Gimnasia con Jane Fonda",
+   "anio": 1982,
+   "titular": "Jane Fonda saca su video de gimnasia y todos hacen aerobics en el living",
+   "dato": "Fue uno de los VHS más vendidos de la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-008.mp3?h=d571547b",
+   "decir": "Yein Fonda saca su video de gimnasia y todos hacen eróbics en el lívin"
+  },
+  {
+   "id": "hechos-modas-009",
+   "mazo": "hechos-modas",
+   "titulo": "«Selfie», palabra del año",
+   "anio": 2013,
+   "titular": "El diccionario Oxford elige «selfie» como la palabra del año",
+   "dato": "Se usó por primera vez en un foro australiano.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-009.mp3?h=71efaa7b",
+   "decir": "El diccionario Óxford elige «sélfi» como la palabra del año"
+  },
+  {
+   "id": "hechos-modas-010",
+   "mazo": "hechos-modas",
+   "titulo": "Un emoji, palabra del año",
+   "anio": 2015,
+   "titular": "El diccionario Oxford elige un emoji como la palabra del año",
+   "dato": "Era la carita que llora de risa.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-010.mp3?h=e7781a4a",
+   "decir": "El diccionario Óxford elige un emoji como la palabra del año"
+  },
+  {
+   "id": "hechos-modas-011",
+   "mazo": "hechos-modas",
+   "titulo": "La primera carita :-)",
+   "anio": 1982,
+   "titular": "Un profesor propone usar :-) para marcar los chistes en la computadora",
+   "dato": "Fue Scott Fahlman, en una universidad de Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-011.mp3?h=92d08e43",
+   "decir": "Un profesor propone usar una carita sonriente para marcar los chistes en la computadora"
+  },
+  {
+   "id": "hechos-modas-012",
+   "mazo": "hechos-modas",
+   "titulo": "El primer hashtag",
+   "anio": 2007,
+   "titular": "Alguien usa por primera vez un hashtag en Twitter",
+   "dato": "Lo propuso Chris Messina: «#barcamp».",
+   "fuera": false,
+   "voz": "voz/hechos-modas-012.mp3?h=bf98d18f",
+   "decir": "Alguien usa por primera vez un jáshtag en Tuíter"
+  },
+  {
+   "id": "hechos-modas-013",
+   "mazo": "hechos-modas",
+   "titulo": "Musical.ly pasa a ser TikTok",
+   "anio": 2018,
+   "titular": "La aplicación Musical.ly se une a TikTok y todos sus videos pasan ahí",
+   "dato": "Las dos eran de la empresa china ByteDance.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-013.mp3?h=78c9dd99",
+   "decir": "La aplicación Miúsicali se une a Tíktok y todos sus videos pasan ahí"
+  },
+  {
+   "id": "hechos-modas-014",
+   "mazo": "hechos-modas",
+   "titulo": "Nace Twitch",
+   "anio": 2011,
+   "titular": "Nace Twitch, la página para ver a otros jugar videojuegos en vivo",
+   "dato": "A los tres años la compró Amazon.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-014.mp3?h=ea0742f6",
+   "decir": "Nace Tuích, la página para ver a otros jugar videojuegos en vivo"
+  },
+  {
+   "id": "hechos-modas-015",
+   "mazo": "hechos-modas",
+   "titulo": "Nace Airbnb",
+   "anio": 2008,
+   "titular": "Nace Airbnb, para alquilar la casa de otro en las vacaciones",
+   "dato": "Empezó con unos colchones inflables en San Francisco.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-015.mp3?h=dfb6966b",
+   "decir": "Nace Erbienbí, para alquilar la casa de otro en las vacaciones"
+  },
+  {
+   "id": "hechos-modas-016",
+   "mazo": "hechos-modas",
+   "titulo": "Nace PedidosYa",
+   "anio": 2009,
+   "titular": "Nace PedidosYa en Uruguay",
+   "dato": "La crearon tres estudiantes en Montevideo.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-016.mp3?h=21dd8a87",
+   "decir": "Nace Pedidos Ya en Uruguay"
+  },
+  {
+   "id": "hechos-modas-017",
+   "mazo": "hechos-modas",
+   "titulo": "Las bicis públicas porteñas",
+   "anio": 2010,
+   "titular": "La ciudad de Buenos Aires estrena las bicis públicas",
+   "dato": "Al principio se llamaban «Mejor en Bici».",
+   "fuera": false,
+   "voz": "voz/hechos-modas-017.mp3?h=ed06239c"
+  },
+  {
+   "id": "hechos-modas-018",
+   "mazo": "hechos-modas",
+   "titulo": "El primer Metrobus",
+   "anio": 2011,
+   "titular": "Inauguran el primer Metrobus de Buenos Aires, en Juan B. Justo",
+   "dato": "Iba de Palermo a Liniers.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-018.mp3?h=e02996af",
+   "decir": "Inauguran el primer Metrobús de Buenos Aires, en Juan B. Justo"
+  },
+  {
+   "id": "hechos-modas-019",
+   "mazo": "hechos-modas",
+   "titulo": "El primer subte porteño",
+   "anio": 1913,
+   "titular": "Buenos Aires inaugura su primer subte, el primero de América Latina",
+   "dato": "Fue la línea A.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-019.mp3?h=b61f13d8"
+  },
+  {
+   "id": "hechos-modas-020",
+   "mazo": "hechos-modas",
+   "titulo": "Abre Unicenter",
+   "anio": 1988,
+   "titular": "Abre el shopping Unicenter, en Martínez",
+   "dato": "Es uno de los más grandes del país.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-020.mp3?h=e3701535",
+   "decir": "Abre el shopping Unicénter, en Martínez"
+  },
+  {
+   "id": "hechos-modas-021",
+   "mazo": "hechos-modas",
+   "titulo": "El Abasto se vuelve shopping",
+   "anio": 1998,
+   "titular": "El viejo mercado del Abasto reabre convertido en shopping",
+   "dato": "Había cerrado como mercado en 1984.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-021.mp3?h=1cd5c9c1"
+  },
+  {
+   "id": "hechos-modas-022",
+   "mazo": "hechos-modas",
+   "titulo": "Abre Pumper Nic",
+   "anio": 1974,
+   "titular": "Abre Pumper Nic, la primera cadena argentina de hamburguesas",
+   "dato": "Llegó más de diez años antes que McDonald's.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-022.mp3?h=ae812c62",
+   "decir": "Abre Pámper Nic, la primera cadena argentina de hamburguesas"
+  },
+  {
+   "id": "hechos-modas-023",
+   "mazo": "hechos-modas",
+   "titulo": "El Tren de la Costa",
+   "anio": 1995,
+   "titular": "Inauguran el Tren de la Costa, de Olivos a Tigre",
+   "dato": "Usa las vías del viejo Tren del Bajo.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-023.mp3?h=143593b0"
+  },
+  {
+   "id": "hechos-modas-024",
+   "mazo": "hechos-modas",
+   "titulo": "Abre el Parque de la Costa",
+   "anio": 1997,
+   "titular": "Abre el Parque de la Costa, en Tigre",
+   "dato": "Está al lado de la última estación del Tren de la Costa.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-024.mp3?h=bf4eeb12"
+  },
+  {
+   "id": "hechos-modas-025",
+   "mazo": "hechos-modas",
+   "titulo": "Abre Temaikèn",
+   "anio": 2002,
+   "titular": "Abre el parque Temaikèn, en Escobar",
+   "dato": "El nombre junta dos palabras tehuelches: tierra y vida.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-025.mp3?h=0b5b6cff"
+  },
+  {
+   "id": "hechos-modas-026",
+   "mazo": "hechos-modas",
+   "titulo": "La fiebre de los Cabbage Patch",
+   "anio": 1983,
+   "titular": "La gente se pelea en las jugueterías de Estados Unidos por los muñecos Cabbage Patch, los Repollitos",
+   "dato": "Hubo empujones y heridos en Navidad.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-026.mp3?h=48bc2c48",
+   "decir": "La gente se pelea en las jugueterías de Estados Unidos por los muñecos Cábich Patch, los Repollitos"
+  },
+  {
+   "id": "hechos-modas-027",
+   "mazo": "hechos-modas",
+   "titulo": "La fiebre del pop it",
+   "anio": 2021,
+   "titular": "Todos los chicos aprietan las burbujas de silicona de un «pop it»",
+   "dato": "El invento era de los años 70.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-027.mp3?h=36d25f5d",
+   "decir": "Todos los chicos aprietan las burbujas de silicona de un «pópit»"
+  },
+  {
+   "id": "hechos-modas-028",
+   "mazo": "hechos-modas",
+   "titulo": "La patineta eléctrica",
+   "anio": 2015,
+   "titular": "Todos quieren un «hoverboard», la patineta eléctrica de dos ruedas, pero algunas se prenden fuego",
+   "dato": "Las aerolíneas las prohibieron.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-028.mp3?h=4b878341",
+   "decir": "Todos quieren un «jóverbord», la patineta eléctrica de dos ruedas, pero algunas se prenden fuego"
+  },
+  {
+   "id": "hechos-modas-029",
+   "mazo": "hechos-modas",
+   "titulo": "Los monopatines de alquiler",
+   "anio": 2019,
+   "titular": "Llegan los monopatines eléctricos de alquiler a Buenos Aires",
+   "dato": "Se desbloqueaban con el celular.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-029.mp3?h=2a2d5913"
+  },
+  {
+   "id": "hechos-modas-030",
+   "mazo": "hechos-modas",
+   "titulo": "Candy Crush",
+   "anio": 2012,
+   "titular": "Sale «Candy Crush Saga» y todos piden vidas por Facebook",
+   "dato": "Lo hizo la empresa King.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-030.mp3?h=511b8a84",
+   "decir": "Sale «Cándi Crash Saga» y todos piden vidas por Féisbuk"
+  },
+  {
+   "id": "hechos-modas-031",
+   "mazo": "hechos-modas",
+   "titulo": "FarmVille",
+   "anio": 2009,
+   "titular": "Sale «FarmVille» y todos cuidan una granja en Facebook",
+   "dato": "Llegó a tener más de 80 millones de jugadores por mes.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-031.mp3?h=89107d07",
+   "decir": "Sale «Farmvíl» y todos cuidan una granja en Féisbuk"
+  },
+  {
+   "id": "hechos-modas-032",
+   "mazo": "hechos-modas",
+   "titulo": "Angry Birds",
+   "anio": 2009,
+   "titular": "Sale «Angry Birds», el juego de tirar pájaros con una gomera",
+   "dato": "Lo hizo una empresa de Finlandia.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-032.mp3?h=348de092",
+   "decir": "Sale «Ángri Berds», el juego de tirar pájaros con una gomera"
+  },
+  {
+   "id": "hechos-modas-033",
+   "mazo": "hechos-modas",
+   "titulo": "Chau Flappy Bird",
+   "anio": 2014,
+   "titular": "El creador de «Flappy Bird» borra el juego en pleno éxito",
+   "dato": "Decía que era demasiado adictivo.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-033.mp3?h=c5519135",
+   "decir": "El creador de «Flápi Berd» borra el juego en pleno éxito"
+  },
+  {
+   "id": "hechos-modas-034",
+   "mazo": "hechos-modas",
+   "titulo": "Guitar Hero",
+   "anio": 2005,
+   "titular": "Sale el primer «Guitar Hero», con la guitarrita de plástico",
+   "dato": "Los botones eran cinco colores.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-034.mp3?h=3a10a461",
+   "decir": "Sale el primer «Guitár Jírou», con la guitarrita de plástico"
+  },
+  {
+   "id": "hechos-modas-035",
+   "mazo": "hechos-modas",
+   "titulo": "Los Sims",
+   "anio": 2000,
+   "titular": "Sale el primer juego de «Los Sims»",
+   "dato": "Lo creó Will Wright.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-035.mp3?h=42fb54ca"
+  },
+  {
+   "id": "hechos-modas-036",
+   "mazo": "hechos-modas",
+   "titulo": "Minecraft",
+   "anio": 2011,
+   "titular": "Sale la versión completa de «Minecraft», el juego de los cubitos",
+   "dato": "Es el videojuego más vendido de la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-036.mp3?h=5193435f",
+   "decir": "Sale la versión completa de «Máincraft», el juego de los cubitos"
+  },
+  {
+   "id": "hechos-modas-037",
+   "mazo": "hechos-modas",
+   "titulo": "GTA San Andreas",
+   "anio": 2004,
+   "titular": "Sale el «GTA: San Andreas»",
+   "dato": "El protagonista se llama CJ.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-037.mp3?h=5adb7588",
+   "decir": "Sale el «Yi Ti Ei San Andréas»"
+  },
+  {
+   "id": "hechos-modas-038",
+   "mazo": "hechos-modas",
+   "titulo": "El Pac-Man",
+   "anio": 1980,
+   "titular": "Sale el Pac-Man en los fichines",
+   "dato": "Los fantasmas se llaman Blinky, Pinky, Inky y Clyde.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-038.mp3?h=2ecc548b",
+   "decir": "Sale el Pácman en los fichines"
+  },
+  {
+   "id": "hechos-modas-039",
+   "mazo": "hechos-modas",
+   "titulo": "El chocolate de Dubái",
+   "anio": 2024,
+   "titular": "Todo el mundo quiere probar el chocolate de Dubái, relleno de pistacho",
+   "dato": "Se hizo famoso por un video de TikTok.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-039.mp3?h=c692f226"
+  },
+  {
+   "id": "hechos-modas-040",
+   "mazo": "hechos-modas",
+   "titulo": "El cronut",
+   "anio": 2013,
+   "titular": "Inventan el cronut, mitad medialuna y mitad dona, y la gente hace cola de madrugada",
+   "dato": "Fue en una pastelería de Nueva York.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-040.mp3?h=6cac67f4",
+   "decir": "Inventan el crónat, mitad medialuna y mitad dona, y la gente hace cola de madrugada"
+  },
+  {
+   "id": "hechos-modas-041",
+   "mazo": "hechos-modas",
+   "titulo": "El café de calabaza",
+   "anio": 2003,
+   "titular": "Starbucks empieza a vender su café con especias de calabaza",
+   "dato": "Vuelve todos los otoños.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-041.mp3?h=4f26ef05",
+   "decir": "Stárbacs empieza a vender su café con especias de calabaza"
+  },
+  {
+   "id": "hechos-modas-042",
+   "mazo": "hechos-modas",
+   "titulo": "La pastilla azul",
+   "anio": 1998,
+   "titular": "Sale a la venta el Viagra",
+   "dato": "Lo estaban probando para el corazón.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-042.mp3?h=0f27e92d"
+  },
+  {
+   "id": "hechos-modas-043",
+   "mazo": "hechos-modas",
+   "titulo": "La pastilla anticonceptiva",
+   "anio": 1960,
+   "titular": "Aprueban en Estados Unidos la primera pastilla anticonceptiva",
+   "dato": "Se llamaba Enovid.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-043.mp3?h=917c36a1"
+  },
+  {
+   "id": "hechos-modas-044",
+   "mazo": "hechos-modas",
+   "titulo": "El monokini",
+   "anio": 1964,
+   "titular": "Presentan el monokini, la malla que dejaba los pechos al aire",
+   "dato": "Lo diseñó Rudi Gernreich.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-044.mp3?h=59967aa1"
+  },
+  {
+   "id": "hechos-modas-045",
+   "mazo": "hechos-modas",
+   "titulo": "Los Tupperware",
+   "anio": 1946,
+   "titular": "Salen a la venta los primeros Tupperware",
+   "dato": "Después llegaron las reuniones para venderlos en las casas.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-045.mp3?h=e0c5f151",
+   "decir": "Salen a la venta los primeros Táper"
+  },
+  {
+   "id": "hechos-modas-046",
+   "mazo": "hechos-modas",
+   "titulo": "Carpool Karaoke",
+   "anio": 2015,
+   "titular": "James Corden canta con famosos en el auto por primera vez en su programa: empieza «Carpool Karaoke»",
+   "dato": "La primera invitada fue Mariah Carey.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-046.mp3?h=ce7584d6",
+   "decir": "Yéims Córden canta con famosos en el auto por primera vez en su programa: empieza «Cárpul Karaóuki»"
+  },
+  {
+   "id": "hechos-modas-047",
+   "mazo": "hechos-modas",
+   "titulo": "La primera Fiesta Bresh",
+   "anio": 2016,
+   "titular": "Se hace la primera Fiesta Bresh, en Buenos Aires",
+   "dato": "Después llegó a España, Estados Unidos e Israel.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-047.mp3?h=58c8a2eb"
+  },
+  {
+   "id": "hechos-modas-048",
+   "mazo": "hechos-modas",
+   "titulo": "Los vasos Stanley",
+   "anio": 2024,
+   "titular": "La gente se pelea en los supermercados de Estados Unidos por un vaso térmico Stanley rosa",
+   "dato": "Lo sacaron por San Valentín.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-048.mp3?h=d991e754",
+   "decir": "La gente se pelea en los supermercados de Estados Unidos por un vaso térmico Estánli rosa"
+  },
+  {
+   "id": "hechos-modas-049",
+   "mazo": "hechos-modas",
+   "titulo": "El primer Cyber Monday argentino",
+   "anio": 2012,
+   "titular": "Se hace el primer Cyber Monday en la Argentina",
+   "dato": "En Estados Unidos existía desde 2005.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-049.mp3?h=e9eb0269",
+   "decir": "Se hace el primer Sáiber Mándei en la Argentina"
+  },
+  {
+   "id": "hechos-modas-050",
+   "mazo": "hechos-modas",
+   "titulo": "La primera Marcha del Orgullo",
+   "anio": 1992,
+   "titular": "Se hace la primera Marcha del Orgullo en Buenos Aires",
+   "dato": "Varios fueron con máscaras para que no los reconocieran en el trabajo.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-050.mp3?h=df08dea5"
+  },
+  {
+   "id": "hechos-modas-051",
+   "mazo": "hechos-modas",
+   "titulo": "Sin humo en los bares",
+   "anio": 2006,
+   "titular": "Prohíben fumar en los bares y boliches de la ciudad de Buenos Aires",
+   "dato": "La ley nacional llegó cinco años después.",
+   "fuera": false,
+   "voz": "voz/hechos-modas-051.mp3?h=7734332a"
   },
   {
    "id": "hechos-mundo-001",
@@ -7066,7 +8177,8 @@
    "titular": "Se entregan los primeros premios Grammy",
    "dato": "La canción del año fue «Volare».",
    "fuera": false,
-   "voz": "voz/hechos-musica-055.mp3?h=4654ead9"
+   "voz": "voz/hechos-musica-055.mp3?h=03516b86",
+   "decir": "Se entregan los primeros premios Grámi"
   },
   {
    "id": "hechos-musica-056",
@@ -8531,8 +9643,8 @@
    "titular": "Nace Stephen Hawking en Oxford",
    "dato": "Fue justo 300 años después de la muerte de Galileo.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-134.mp3?h=0f125920",
-   "decir": "Nace Stíven Jókin en Oxford"
+   "voz": "voz/hechos-nacimientos-134.mp3?h=e858f6d0",
+   "decir": "Nace Stíven Jókin en Óxford"
   },
   {
    "id": "hechos-nacimientos-135",
@@ -8565,6 +9677,1059 @@
    "fuera": false,
    "voz": "voz/hechos-nacimientos-137.mp3?h=a9530386",
    "decir": "Nace Uíliam Shéikspir en Strátford"
+  },
+  {
+   "id": "hechos-papelones-001",
+   "mazo": "hechos-papelones",
+   "titulo": "El sobre equivocado",
+   "anio": 2017,
+   "titular": "Anuncian «La La Land» como mejor película en los Oscar, pero la ganadora era «Moonlight»",
+   "dato": "A los presentadores les habían dado otro sobre.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-001.mp3?h=3aa9522d",
+   "decir": "Anuncian «La La Land» como mejor película en los Oscar, pero la ganadora era «Múnlait»"
+  },
+  {
+   "id": "hechos-papelones-002",
+   "mazo": "hechos-papelones",
+   "titulo": "La Miss Universo equivocada",
+   "anio": 2015,
+   "titular": "Coronan a la Miss Universo equivocada y a los minutos le sacan la corona en vivo",
+   "dato": "Era Miss Colombia; había ganado Miss Filipinas.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-002.mp3?h=3d36a00f"
+  },
+  {
+   "id": "hechos-papelones-003",
+   "mazo": "hechos-papelones",
+   "titulo": "Renuncia Nixon",
+   "anio": 1974,
+   "titular": "Renuncia el presidente Nixon por el escándalo de Watergate",
+   "dato": "Es el único presidente de Estados Unidos que renunció.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-003.mp3?h=bb9dc364",
+   "decir": "Renuncia el presidente Níxon por el escándalo de Uótergueit"
+  },
+  {
+   "id": "hechos-papelones-004",
+   "mazo": "hechos-papelones",
+   "titulo": "Clinton y Lewinsky",
+   "anio": 1998,
+   "titular": "Sale a la luz la relación de Bill Clinton con la becaria Monica Lewinsky",
+   "dato": "«No tuve relaciones sexuales con esa mujer», dijo Clinton.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-004.mp3?h=63ab32b5",
+   "decir": "Sale a la luz la relación de Bil Clínton con la becaria Mónica Leuínski"
+  },
+  {
+   "id": "hechos-papelones-005",
+   "mazo": "hechos-papelones",
+   "titulo": "Milli Vanilli",
+   "anio": 1990,
+   "titular": "Se descubre que los Milli Vanilli no cantaban sus canciones y les sacan el Grammy",
+   "dato": "Eran dos bailarines que hacían playback.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-005.mp3?h=48981667",
+   "decir": "Se descubre que los Míli Vaníli no cantaban sus canciones y les sacan el Grámi"
+  },
+  {
+   "id": "hechos-papelones-006",
+   "mazo": "hechos-papelones",
+   "titulo": "Playback en la tele",
+   "anio": 2004,
+   "titular": "A Ashlee Simpson le arranca la canción equivocada en «Saturday Night Live» y se descubre que hacía playback",
+   "dato": "Se puso a bailar y se fue del escenario.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-006.mp3?h=2ab58545",
+   "decir": "A Áshli Símpson le arranca la canción equivocada en «Sáterdei Nait Laiv» y se descubre que hacía pléibak"
+  },
+  {
+   "id": "hechos-papelones-007",
+   "mazo": "hechos-papelones",
+   "titulo": "Las emisiones de Volkswagen",
+   "anio": 2015,
+   "titular": "Descubren que Volkswagen hacía trampa en los controles de contaminación de sus autos",
+   "dato": "Eran unos once millones de autos.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-007.mp3?h=0d52a84a",
+   "decir": "Descubren que Fólcsvaguen hacía trampa en los controles de contaminación de sus autos"
+  },
+  {
+   "id": "hechos-papelones-008",
+   "mazo": "hechos-papelones",
+   "titulo": "El FIFA Gate",
+   "anio": 2015,
+   "titular": "Detienen en un hotel de Suiza a varios dirigentes de la FIFA por coimas",
+   "dato": "A los pocos días, Blatter anunció que dejaba el cargo.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-008.mp3?h=59cb3a4f"
+  },
+  {
+   "id": "hechos-papelones-009",
+   "mazo": "hechos-papelones",
+   "titulo": "Cambridge Analytica",
+   "anio": 2018,
+   "titular": "Se descubre que una empresa usó datos de millones de usuarios de Facebook para campañas políticas",
+   "dato": "Era Cambridge Analytica. Zuckerberg tuvo que declarar en el Congreso.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-009.mp3?h=63b9464e",
+   "decir": "Se descubre que una empresa usó datos de millones de usuarios de Féisbuk para campañas políticas"
+  },
+  {
+   "id": "hechos-papelones-010",
+   "mazo": "hechos-papelones",
+   "titulo": "Los cables de WikiLeaks",
+   "anio": 2010,
+   "titular": "WikiLeaks publica miles de cables secretos de las embajadas de Estados Unidos",
+   "dato": "Al frente estaba Julian Assange.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-010.mp3?h=eb14c41d",
+   "decir": "Uíkilíks publica miles de cables secretos de las embajadas de Estados Unidos"
+  },
+  {
+   "id": "hechos-papelones-011",
+   "mazo": "hechos-papelones",
+   "titulo": "Edward Snowden",
+   "anio": 2013,
+   "titular": "Edward Snowden revela que Estados Unidos espiaba teléfonos y mails de todo el mundo",
+   "dato": "Terminó viviendo en Rusia.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-011.mp3?h=1e2f68db",
+   "decir": "Éduard Esnóuden revela que Estados Unidos espiaba teléfonos y mails de todo el mundo"
+  },
+  {
+   "id": "hechos-papelones-012",
+   "mazo": "hechos-papelones",
+   "titulo": "Los Panama Papers",
+   "anio": 2016,
+   "titular": "Salen a la luz los «Panama Papers», con las cuentas secretas de políticos y famosos",
+   "dato": "Aparecían Mauricio Macri y Lionel Messi, entre muchos otros.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-012.mp3?h=8b04dabd",
+   "decir": "Salen a la luz los «Pánama Péipers», con las cuentas secretas de políticos y famosos"
+  },
+  {
+   "id": "hechos-papelones-013",
+   "mazo": "hechos-papelones",
+   "titulo": "La Coca-Cola nueva",
+   "anio": 1985,
+   "titular": "Coca-Cola cambia su receta, la gente se enoja y a los tres meses vuelve a la de siempre",
+   "dato": "Se la conoce como «New Coke».",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-013.mp3?h=1467d8fb"
+  },
+  {
+   "id": "hechos-papelones-014",
+   "mazo": "hechos-papelones",
+   "titulo": "El celular que se prendía fuego",
+   "anio": 2016,
+   "titular": "Samsung saca de la venta el Galaxy Note 7 porque se prendía fuego",
+   "dato": "Lo prohibieron en los aviones.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-014.mp3?h=e395f503",
+   "decir": "Samsung saca de la venta el Gálaxi Nout siete porque se prendía fuego"
+  },
+  {
+   "id": "hechos-papelones-015",
+   "mazo": "hechos-papelones",
+   "titulo": "La valija de Antonini Wilson",
+   "anio": 2007,
+   "titular": "Encuentran una valija con casi 800.000 dólares en un vuelo que llegaba de Venezuela a Aeroparque",
+   "dato": "La traía Guido Antonini Wilson.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-015.mp3?h=131897b3"
+  },
+  {
+   "id": "hechos-papelones-016",
+   "mazo": "hechos-papelones",
+   "titulo": "Los bolsos de López",
+   "anio": 2016,
+   "titular": "Un exfuncionario argentino revolea bolsos con millones de dólares en un convento",
+   "dato": "Era José López y lo filmó una cámara de seguridad.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-016.mp3?h=59fe2062"
+  },
+  {
+   "id": "hechos-papelones-017",
+   "mazo": "hechos-papelones",
+   "titulo": "El gas pimienta",
+   "anio": 2015,
+   "titular": "Suspenden un Boca–River de la Libertadores porque a los jugadores de River les tiran gas pimienta",
+   "dato": "A Boca lo eliminaron y River terminó campeón.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-017.mp3?h=8d3b429f"
+  },
+  {
+   "id": "hechos-papelones-018",
+   "mazo": "hechos-papelones",
+   "titulo": "Suárez muerde a Chiellini",
+   "anio": 2014,
+   "titular": "Luis Suárez muerde a Chiellini en pleno Mundial",
+   "dato": "Le dieron nueve partidos de suspensión.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-018.mp3?h=d4ba9eea",
+   "decir": "Luis Suárez muerde a Quielíni en pleno Mundial"
+  },
+  {
+   "id": "hechos-papelones-019",
+   "mazo": "hechos-papelones",
+   "titulo": "La mano de Henry",
+   "anio": 2009,
+   "titular": "Francia se clasifica al Mundial eliminando a Irlanda con una mano de Thierry Henry",
+   "dato": "Irlanda pidió jugar el Mundial como equipo número 33.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-019.mp3?h=0cddb840",
+   "decir": "Francia se clasifica al Mundial eliminando a Irlanda con una mano de Tierrí Anrí"
+  },
+  {
+   "id": "hechos-papelones-020",
+   "mazo": "hechos-papelones",
+   "titulo": "El bidón de Branco",
+   "anio": 1990,
+   "titular": "En un Argentina–Brasil del Mundial, Branco toma agua de un bidón argentino y se marea",
+   "dato": "Argentina ganó 1 a 0, con gol de Caniggia.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-020.mp3?h=e00f43b9",
+   "decir": "En un Argentina–Brasil del Mundial, Bránco toma agua de un bidón argentino y se marea"
+  },
+  {
+   "id": "hechos-papelones-021",
+   "mazo": "hechos-papelones",
+   "titulo": "El 6 a 0 a Perú",
+   "anio": 1978,
+   "titular": "Argentina le gana 6 a 0 a Perú, pasa a la final de su Mundial y muchos sospechan",
+   "dato": "Necesitaba ganar por cuatro goles.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-021.mp3?h=159dabaf"
+  },
+  {
+   "id": "hechos-papelones-022",
+   "mazo": "hechos-papelones",
+   "titulo": "La maratón en subte",
+   "anio": 1980,
+   "titular": "Rosie Ruiz gana la maratón de Boston, pero había hecho trampa y no la había corrido entera",
+   "dato": "Apareció a menos de dos kilómetros de la meta.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-022.mp3?h=b0375f8f",
+   "decir": "Rósi Ruíz gana la maratón de Boston, pero había hecho trampa y no la había corrido entera"
+  },
+  {
+   "id": "hechos-papelones-023",
+   "mazo": "hechos-papelones",
+   "titulo": "Marion Jones",
+   "anio": 2007,
+   "titular": "Marion Jones confiesa que se dopó y devuelve sus cinco medallas olímpicas",
+   "dato": "Las había ganado en Sídney 2000.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-023.mp3?h=aa5f337d",
+   "decir": "Márion Yóuns confiesa que se dopó y devuelve sus cinco medallas olímpicas"
+  },
+  {
+   "id": "hechos-papelones-024",
+   "mazo": "hechos-papelones",
+   "titulo": "El falso intérprete",
+   "anio": 2013,
+   "titular": "Un intérprete de señas inventa los gestos en el funeral de Mandela",
+   "dato": "Estuvo al lado de Obama durante su discurso.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-024.mp3?h=09b7d53e"
+  },
+  {
+   "id": "hechos-papelones-025",
+   "mazo": "hechos-papelones",
+   "titulo": "Los zapatazos a Bush",
+   "anio": 2008,
+   "titular": "Un periodista iraquí le revolea los dos zapatos a George Bush en una conferencia",
+   "dato": "Bush los esquivó.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-025.mp3?h=bdbf118d",
+   "decir": "Un periodista iraquí le revolea los dos zapatos a Yorsh Bush en una conferencia"
+  },
+  {
+   "id": "hechos-papelones-026",
+   "mazo": "hechos-papelones",
+   "titulo": "La patada de Cantona",
+   "anio": 1995,
+   "titular": "Éric Cantona le pega una patada voladora a un hincha en la tribuna",
+   "dato": "Lo suspendieron ocho meses.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-026.mp3?h=3594ba66",
+   "decir": "Erík Cantoná le pega una patada voladora a un hincha en la tribuna"
+  },
+  {
+   "id": "hechos-papelones-027",
+   "mazo": "hechos-papelones",
+   "titulo": "Las infidelidades de Tiger Woods",
+   "anio": 2009,
+   "titular": "Tiger Woods choca con su camioneta y se descubren todas sus infidelidades",
+   "dato": "Perdió a varios de sus patrocinadores.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-027.mp3?h=a03fda9f",
+   "decir": "Táiguer Uuds choca con su camioneta y se descubren todas sus infidelidades"
+  },
+  {
+   "id": "hechos-papelones-028",
+   "mazo": "hechos-papelones",
+   "titulo": "El beso de Rubiales",
+   "anio": 2023,
+   "titular": "El presidente del fútbol español besa a Jenni Hermoso sin permiso en la entrega de medallas del Mundial",
+   "dato": "Era Luis Rubiales. Tuvo que renunciar.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-028.mp3?h=64534630",
+   "decir": "El presidente del fútbol español besa a Yéni Hermoso sin permiso en la entrega de medallas del Mundial"
+  },
+  {
+   "id": "hechos-papelones-029",
+   "mazo": "hechos-papelones",
+   "titulo": "Actrices y universidades",
+   "anio": 2019,
+   "titular": "Descubren que famosos pagaban coimas para que sus hijos entraran a la universidad en Estados Unidos",
+   "dato": "Cayeron las actrices Felicity Huffman y Lori Loughlin.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-029.mp3?h=a43fc3ff"
+  },
+  {
+   "id": "hechos-papelones-030",
+   "mazo": "hechos-papelones",
+   "titulo": "El Fyre Festival",
+   "anio": 2017,
+   "titular": "Prometen un festival de lujo en una isla y la gente encuentra carpas y sánguches de queso",
+   "dato": "Era el Fyre Festival, en las Bahamas.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-030.mp3?h=9f3a4e9a"
+  },
+  {
+   "id": "hechos-papelones-031",
+   "mazo": "hechos-papelones",
+   "titulo": "La estafa de Madoff",
+   "anio": 2008,
+   "titular": "Detienen a Bernie Madoff por la estafa piramidal más grande de la historia",
+   "dato": "Lo condenaron a 150 años de cárcel.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-031.mp3?h=116bb708",
+   "decir": "Detienen a Bérni Méidof por la estafa piramidal más grande de la historia"
+  },
+  {
+   "id": "hechos-papelones-032",
+   "mazo": "hechos-papelones",
+   "titulo": "La quiebra de Enron",
+   "anio": 2001,
+   "titular": "Quiebra Enron, el gigante de la energía que inventaba sus ganancias",
+   "dato": "Era una de las empresas más grandes de Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-032.mp3?h=c1443fe6",
+   "decir": "Quiebra Énron, el gigante de la energía que inventaba sus ganancias"
+  },
+  {
+   "id": "hechos-papelones-033",
+   "mazo": "hechos-papelones",
+   "titulo": "Se derrumba FTX",
+   "anio": 2022,
+   "titular": "Quiebra FTX, una de las plataformas de criptomonedas más grandes del mundo",
+   "dato": "A su creador, Sam Bankman-Fried, le dieron 25 años de cárcel.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-033.mp3?h=ec77e305",
+   "decir": "Quiebra efe te equis, una de las plataformas de criptomonedas más grandes del mundo"
+  },
+  {
+   "id": "hechos-papelones-034",
+   "mazo": "hechos-papelones",
+   "titulo": "La cripto $LIBRA",
+   "anio": 2025,
+   "titular": "Milei promociona la criptomoneda $LIBRA, que sube y se desploma en pocas horas",
+   "dato": "Después borró la publicación.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-034.mp3?h=0cdf16f1",
+   "decir": "Milei promociona la criptomoneda Libra, que sube y se desploma en pocas horas"
+  },
+  {
+   "id": "hechos-papelones-035",
+   "mazo": "hechos-papelones",
+   "titulo": "El robo del siglo",
+   "anio": 2006,
+   "titular": "Roban el Banco Río de Acassuso y se escapan en un gomón por un túnel",
+   "dato": "Dejaron un cartel: «En barrio de ricachones, sin armas ni rencores».",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-035.mp3?h=2e11301c"
+  },
+  {
+   "id": "hechos-papelones-036",
+   "mazo": "hechos-papelones",
+   "titulo": "Se roban la Gioconda",
+   "anio": 1911,
+   "titular": "Se roban «La Gioconda» del Louvre",
+   "dato": "La encontraron dos años después en Italia.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-036.mp3?h=386962ca",
+   "decir": "Se roban «La Gioconda» del Luvr"
+  },
+  {
+   "id": "hechos-papelones-037",
+   "mazo": "hechos-papelones",
+   "titulo": "Robo de joyas en el Louvre",
+   "anio": 2025,
+   "titular": "Unos ladrones se llevan joyas de la corona del Louvre en menos de ocho minutos, en pleno día",
+   "dato": "Entraron por una ventana con un montacargas.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-037.mp3?h=9d0c5909",
+   "decir": "Unos ladrones se llevan joyas de la corona del Luvr en menos de ocho minutos, en pleno día"
+  },
+  {
+   "id": "hechos-papelones-038",
+   "mazo": "hechos-papelones",
+   "titulo": "La guerra de los mundos",
+   "anio": 1938,
+   "titular": "Orson Welles lee «La guerra de los mundos» en la radio y algunos creen que llegaron los marcianos",
+   "dato": "Lo transmitieron en la víspera de Halloween.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-038.mp3?h=d6e2ff0d",
+   "decir": "Órson Uéls lee «La guerra de los mundos» en la radio y algunos creen que llegaron los marcianos"
+  },
+  {
+   "id": "hechos-papelones-039",
+   "mazo": "hechos-papelones",
+   "titulo": "Los falsos diarios de Hitler",
+   "anio": 1983,
+   "titular": "Una revista alemana publica los diarios secretos de Hitler, pero eran falsos",
+   "dato": "La revista era «Stern».",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-039.mp3?h=5dd3b238"
+  },
+  {
+   "id": "hechos-papelones-040",
+   "mazo": "hechos-papelones",
+   "titulo": "La autopsia del extraterrestre",
+   "anio": 1995,
+   "titular": "La tele muestra la supuesta autopsia de un extraterrestre",
+   "dato": "Años después admitieron que era un muñeco.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-040.mp3?h=dd20dc5d"
+  },
+  {
+   "id": "hechos-papelones-041",
+   "mazo": "hechos-papelones",
+   "titulo": "La foto del lago Ness",
+   "anio": 1934,
+   "titular": "Publican la foto más famosa del monstruo del lago Ness",
+   "dato": "Era un submarino de juguete con una cabeza pegada.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-041.mp3?h=0ad21828"
+  },
+  {
+   "id": "hechos-papelones-042",
+   "mazo": "hechos-papelones",
+   "titulo": "Adele Dazeem",
+   "anio": 2014,
+   "titular": "John Travolta presenta a Idina Menzel en los Oscar y la llama «Adele Dazeem»",
+   "dato": "Idina iba a cantar «Let It Go».",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-042.mp3?h=642c3bfa",
+   "decir": "Yon Travolta presenta a Idína Menzél en los Oscar y la llama «Adél Dazím»"
+  },
+  {
+   "id": "hechos-papelones-043",
+   "mazo": "hechos-papelones",
+   "titulo": "La fuga de Carlos Ghosn",
+   "anio": 2019,
+   "titular": "El exjefe de Nissan se escapa de Japón escondido en una caja de equipos de música",
+   "dato": "Era Carlos Ghosn y terminó en el Líbano.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-043.mp3?h=ea9e4bb9",
+   "decir": "El exjefe de Nísan se escapa de Japón escondido en una caja de equipos de música"
+  },
+  {
+   "id": "hechos-papelones-044",
+   "mazo": "hechos-papelones",
+   "titulo": "El túnel del Chapo",
+   "anio": 2015,
+   "titular": "El Chapo Guzmán se escapa de la cárcel por un túnel que empezaba en la ducha",
+   "dato": "Tenía una moto sobre rieles.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-044.mp3?h=43777203"
+  },
+  {
+   "id": "hechos-papelones-045",
+   "mazo": "hechos-papelones",
+   "titulo": "El apagón de CrowdStrike",
+   "anio": 2024,
+   "titular": "Una actualización mal hecha cuelga millones de computadoras y paraliza aeropuertos en todo el mundo",
+   "dato": "El error era de la empresa CrowdStrike.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-045.mp3?h=d7a0b770"
+  },
+  {
+   "id": "hechos-papelones-046",
+   "mazo": "hechos-papelones",
+   "titulo": "Corte de luz en el Super Bowl",
+   "anio": 2013,
+   "titular": "Se corta la luz en pleno Super Bowl, justo después del show de Beyoncé",
+   "dato": "Estuvo parado 34 minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-046.mp3?h=2b3c9cc4",
+   "decir": "Se corta la luz en pleno Súper Boul, justo después del show de Biyonsé"
+  },
+  {
+   "id": "hechos-papelones-047",
+   "mazo": "hechos-papelones",
+   "titulo": "El apagón del Día del Padre",
+   "anio": 2019,
+   "titular": "Un Día del Padre, toda la Argentina y el Uruguay se quedan sin luz",
+   "dato": "Fue un domingo a la mañana.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-047.mp3?h=b61592fb"
+  },
+  {
+   "id": "hechos-papelones-048",
+   "mazo": "hechos-papelones",
+   "titulo": "El Brasil–Argentina suspendido",
+   "anio": 2021,
+   "titular": "Suspenden un Brasil–Argentina porque entran funcionarios de sanidad a la cancha",
+   "dato": "Se habían jugado cinco minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-048.mp3?h=e2737bad"
+  },
+  {
+   "id": "hechos-papelones-049",
+   "mazo": "hechos-papelones",
+   "titulo": "El choque a propósito",
+   "anio": 2008,
+   "titular": "Nelson Piquet hijo choca a propósito en Singapur para que gane su compañero Fernando Alonso",
+   "dato": "Se supo un año después y se lo llamó «Crashgate».",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-049.mp3?h=f4b1c4e6",
+   "decir": "Nélson Piqué hijo choca a propósito en Singapur para que gane su compañero Fernando Alonso"
+  },
+  {
+   "id": "hechos-papelones-050",
+   "mazo": "hechos-papelones",
+   "titulo": "Los cuadernos de las coimas",
+   "anio": 2018,
+   "titular": "Aparecen los cuadernos donde un chofer anotaba los bolsos de las coimas",
+   "dato": "Los escribía Oscar Centeno.",
+   "fuera": false,
+   "voz": "voz/hechos-papelones-050.mp3?h=6ff345ac"
+  },
+  {
+   "id": "hechos-records-001",
+   "mazo": "hechos-records",
+   "titulo": "Cien metros en menos de 10",
+   "anio": 1968,
+   "titular": "Un hombre corre por primera vez los cien metros en menos de diez segundos en una final olímpica",
+   "dato": "Jim Hines, 9,95 segundos, en México.",
+   "fuera": false,
+   "voz": "voz/hechos-records-001.mp3?h=8b97ba43"
+  },
+  {
+   "id": "hechos-records-002",
+   "mazo": "hechos-records",
+   "titulo": "La milla en 4 minutos",
+   "anio": 1954,
+   "titular": "Roger Bannister es el primero en correr una milla en menos de cuatro minutos",
+   "dato": "Era estudiante de medicina.",
+   "fuera": false,
+   "voz": "voz/hechos-records-002.mp3?h=2d3bb9e2",
+   "decir": "Róyer Bánister es el primero en correr una milla en menos de cuatro minutos"
+  },
+  {
+   "id": "hechos-records-003",
+   "mazo": "hechos-records",
+   "titulo": "El salto de Bob Beamon",
+   "anio": 1968,
+   "titular": "Bob Beamon salta en largo 8,90 metros y rompe el récord por más de medio metro",
+   "dato": "Duró casi 23 años.",
+   "fuera": false,
+   "voz": "voz/hechos-records-003.mp3?h=48fe9ab3",
+   "decir": "Bob Bímon salta en largo ocho metros con noventa y rompe el récord por más de medio metro"
+  },
+  {
+   "id": "hechos-records-004",
+   "mazo": "hechos-records",
+   "titulo": "El récord de Sotomayor",
+   "anio": 1993,
+   "titular": "El cubano Javier Sotomayor salta en alto 2,45 metros, un récord que duró décadas",
+   "dato": "Es más alto que un arco de fútbol.",
+   "fuera": false,
+   "voz": "voz/hechos-records-004.mp3?h=c663e6fb",
+   "decir": "El cubano Javier Sotomayor salta en alto dos metros con cuarenta y cinco, un récord que duró décadas"
+  },
+  {
+   "id": "hechos-records-005",
+   "mazo": "hechos-records",
+   "titulo": "Isinbáyeva pasa los 5 metros",
+   "anio": 2005,
+   "titular": "Yelena Isinbáyeva es la primera mujer en saltar cinco metros con garrocha",
+   "dato": "Fue en Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-records-005.mp3?h=90ed122c",
+   "decir": "Yeléna Isinbáyeva es la primera mujer en saltar cinco metros con garrocha"
+  },
+  {
+   "id": "hechos-records-006",
+   "mazo": "hechos-records",
+   "titulo": "Los siete oros de Mark Spitz",
+   "anio": 1972,
+   "titular": "El nadador Mark Spitz gana siete medallas de oro en un mismo Juego Olímpico",
+   "dato": "El récord duró hasta Phelps.",
+   "fuera": false,
+   "voz": "voz/hechos-records-006.mp3?h=7b3d4858",
+   "decir": "El nadador Mark Espíts gana siete medallas de oro en un mismo Juego Olímpico"
+  },
+  {
+   "id": "hechos-records-007",
+   "mazo": "hechos-records",
+   "titulo": "Los cuatro oros de Carl Lewis",
+   "anio": 1984,
+   "titular": "Carl Lewis gana cuatro oros en Los Ángeles, igual que Jesse Owens",
+   "dato": "Ganó 100, 200, posta y salto en largo.",
+   "fuera": false,
+   "voz": "voz/hechos-records-007.mp3?h=a460b093",
+   "decir": "Carl Lúis gana cuatro oros en Los Ángeles, igual que Yési Óuens"
+  },
+  {
+   "id": "hechos-records-008",
+   "mazo": "hechos-records",
+   "titulo": "El primer Ironman",
+   "anio": 1978,
+   "titular": "Se corre el primer Ironman, en Hawái",
+   "dato": "Es nadar, andar en bici y correr una maratón, todo seguido.",
+   "fuera": false,
+   "voz": "voz/hechos-records-008.mp3?h=21321b71",
+   "decir": "Se corre el primer Áironman, en Hawái"
+  },
+  {
+   "id": "hechos-records-009",
+   "mazo": "hechos-records",
+   "titulo": "La primera mujer en el Everest",
+   "anio": 1975,
+   "titular": "Una mujer llega por primera vez a la cima del Everest",
+   "dato": "Fue la japonesa Junko Tabei.",
+   "fuera": false,
+   "voz": "voz/hechos-records-009.mp3?h=8b056992"
+  },
+  {
+   "id": "hechos-records-010",
+   "mazo": "hechos-records",
+   "titulo": "El Everest sin oxígeno",
+   "anio": 1978,
+   "titular": "Dos escaladores llegan por primera vez a la cima del Everest sin tubos de oxígeno",
+   "dato": "Eran Reinhold Messner y Peter Habeler.",
+   "fuera": false,
+   "voz": "voz/hechos-records-010.mp3?h=1d97a8da"
+  },
+  {
+   "id": "hechos-records-011",
+   "mazo": "hechos-records",
+   "titulo": "La llegada al Polo Sur",
+   "anio": 1911,
+   "titular": "Llegan los primeros hombres al Polo Sur",
+   "dato": "Fue la expedición del noruego Roald Amundsen.",
+   "fuera": false,
+   "voz": "voz/hechos-records-011.mp3?h=61920fae"
+  },
+  {
+   "id": "hechos-records-012",
+   "mazo": "hechos-records",
+   "titulo": "La primera vuelta al mundo",
+   "anio": 1522,
+   "titular": "Un barco completa por primera vez la vuelta al mundo",
+   "dato": "Salió con Magallanes y volvió con Elcano.",
+   "fuera": false,
+   "voz": "voz/hechos-records-012.mp3?h=0631c158"
+  },
+  {
+   "id": "hechos-records-013",
+   "mazo": "hechos-records",
+   "titulo": "Lindbergh cruza el Atlántico",
+   "anio": 1927,
+   "titular": "Charles Lindbergh es el primero en cruzar el Atlántico volando solo y sin escalas",
+   "dato": "Tardó 33 horas y media.",
+   "fuera": false,
+   "voz": "voz/hechos-records-013.mp3?h=973e8960",
+   "decir": "Charls Líndberg es el primero en cruzar el Atlántico volando solo y sin escalas"
+  },
+  {
+   "id": "hechos-records-014",
+   "mazo": "hechos-records",
+   "titulo": "Amelia Earhart cruza sola",
+   "anio": 1932,
+   "titular": "Amelia Earhart es la primera mujer en cruzar el Atlántico volando sola",
+   "dato": "Desapareció cinco años después en el Pacífico.",
+   "fuera": false,
+   "voz": "voz/hechos-records-014.mp3?h=4c4313ec",
+   "decir": "Amélia Érjart es la primera mujer en cruzar el Atlántico volando sola"
+  },
+  {
+   "id": "hechos-records-015",
+   "mazo": "hechos-records",
+   "titulo": "La barrera del sonido",
+   "anio": 1947,
+   "titular": "Un piloto rompe por primera vez la barrera del sonido",
+   "dato": "Fue Chuck Yeager.",
+   "fuera": false,
+   "voz": "voz/hechos-records-015.mp3?h=f04d7cf7"
+  },
+  {
+   "id": "hechos-records-016",
+   "mazo": "hechos-records",
+   "titulo": "La vuelta al mundo en globo",
+   "anio": 1999,
+   "titular": "Dan por primera vez la vuelta al mundo en globo sin parar",
+   "dato": "Tardaron casi 20 días.",
+   "fuera": false,
+   "voz": "voz/hechos-records-016.mp3?h=a60e6440"
+  },
+  {
+   "id": "hechos-records-017",
+   "mazo": "hechos-records",
+   "titulo": "Al fondo del mar",
+   "anio": 1960,
+   "titular": "Dos hombres bajan por primera vez al punto más profundo del océano",
+   "dato": "Fue en la fosa de las Marianas, con el batiscafo Trieste.",
+   "fuera": false,
+   "voz": "voz/hechos-records-017.mp3?h=be866d82"
+  },
+  {
+   "id": "hechos-records-018",
+   "mazo": "hechos-records",
+   "titulo": "James Cameron bajo el mar",
+   "anio": 2012,
+   "titular": "El director de «Titanic» baja solo al punto más profundo del océano",
+   "dato": "James Cameron fue el primero en hacerlo solo.",
+   "fuera": false,
+   "voz": "voz/hechos-records-018.mp3?h=8f592149",
+   "decir": "El director de «Titánic» baja solo al punto más profundo del océano"
+  },
+  {
+   "id": "hechos-records-019",
+   "mazo": "hechos-records",
+   "titulo": "A nado por el canal de la Mancha",
+   "anio": 1926,
+   "titular": "Una mujer cruza nadando por primera vez el canal de la Mancha",
+   "dato": "Gertrude Ederle le ganó por dos horas al récord de los hombres.",
+   "fuera": false,
+   "voz": "voz/hechos-records-019.mp3?h=f8b25f4e"
+  },
+  {
+   "id": "hechos-records-020",
+   "mazo": "hechos-records",
+   "titulo": "El equilibrista de las Torres",
+   "anio": 1974,
+   "titular": "Un francés camina por un cable entre las Torres Gemelas",
+   "dato": "Era Philippe Petit y cruzó ocho veces.",
+   "fuera": false,
+   "voz": "voz/hechos-records-020.mp3?h=f9533390"
+  },
+  {
+   "id": "hechos-records-021",
+   "mazo": "hechos-records",
+   "titulo": "La Torre Eiffel",
+   "anio": 1889,
+   "titular": "Inauguran la Torre Eiffel, la construcción más alta del mundo",
+   "dato": "La iban a desarmar a los 20 años.",
+   "fuera": false,
+   "voz": "voz/hechos-records-021.mp3?h=b7479cbe"
+  },
+  {
+   "id": "hechos-records-022",
+   "mazo": "hechos-records",
+   "titulo": "El Empire State",
+   "anio": 1931,
+   "titular": "Inauguran el Empire State, el edificio más alto del mundo",
+   "dato": "Lo construyeron en poco más de un año.",
+   "fuera": false,
+   "voz": "voz/hechos-records-022.mp3?h=5c29ac3f",
+   "decir": "Inauguran el Émpair Stéit, el edificio más alto del mundo"
+  },
+  {
+   "id": "hechos-records-023",
+   "mazo": "hechos-records",
+   "titulo": "El Burj Khalifa",
+   "anio": 2010,
+   "titular": "Inauguran en Dubái el edificio más alto del mundo, el Burj Khalifa",
+   "dato": "Mide 828 metros.",
+   "fuera": false,
+   "voz": "voz/hechos-records-023.mp3?h=151ef32d",
+   "decir": "Inauguran en Dubái el edificio más alto del mundo, el Burch Jalífa"
+  },
+  {
+   "id": "hechos-records-024",
+   "mazo": "hechos-records",
+   "titulo": "Somos 5.000 millones",
+   "anio": 1987,
+   "titular": "La población mundial llega a los 5.000 millones de personas",
+   "dato": "Lo celebraron con un bebé nacido en Zagreb.",
+   "fuera": false,
+   "voz": "voz/hechos-records-024.mp3?h=e3a4b445"
+  },
+  {
+   "id": "hechos-records-025",
+   "mazo": "hechos-records",
+   "titulo": "Somos 6.000 millones",
+   "anio": 1999,
+   "titular": "La población mundial llega a los 6.000 millones de personas",
+   "dato": "La ONU eligió a un bebé de Sarajevo.",
+   "fuera": false,
+   "voz": "voz/hechos-records-025.mp3?h=a412a557"
+  },
+  {
+   "id": "hechos-records-026",
+   "mazo": "hechos-records",
+   "titulo": "Somos 7.000 millones",
+   "anio": 2011,
+   "titular": "La población mundial llega a los 7.000 millones de personas",
+   "dato": "Fue un 31 de octubre.",
+   "fuera": false,
+   "voz": "voz/hechos-records-026.mp3?h=26ced83d"
+  },
+  {
+   "id": "hechos-records-027",
+   "mazo": "hechos-records",
+   "titulo": "Somos 8.000 millones",
+   "anio": 2022,
+   "titular": "La población mundial llega a los 8.000 millones de personas",
+   "dato": "Fue un 15 de noviembre.",
+   "fuera": false,
+   "voz": "voz/hechos-records-027.mp3?h=b531a1b2"
+  },
+  {
+   "id": "hechos-records-028",
+   "mazo": "hechos-records",
+   "titulo": "La persona más longeva",
+   "anio": 1997,
+   "titular": "Muere a los 122 años la persona que más vivió en la historia",
+   "dato": "Era la francesa Jeanne Calment.",
+   "fuera": false,
+   "voz": "voz/hechos-records-028.mp3?h=5ba59e4a"
+  },
+  {
+   "id": "hechos-records-029",
+   "mazo": "hechos-records",
+   "titulo": "El primer libro Guinness",
+   "anio": 1955,
+   "titular": "Sale el primer libro Guinness de los récords",
+   "dato": "Nació de una discusión sobre qué pájaro era más rápido.",
+   "fuera": false,
+   "voz": "voz/hechos-records-029.mp3?h=573fe99e",
+   "decir": "Sale el primer libro Guínes de los récords"
+  },
+  {
+   "id": "hechos-records-030",
+   "mazo": "hechos-records",
+   "titulo": "Apple vale un billón",
+   "anio": 2018,
+   "titular": "Apple es la primera empresa estadounidense en valer un millón de millones de dólares",
+   "dato": "Cuatro años después llegó a los tres.",
+   "fuera": false,
+   "voz": "voz/hechos-records-030.mp3?h=ae05b289",
+   "decir": "Ápol es la primera empresa estadounidense en valer un millón de millones de dólares"
+  },
+  {
+   "id": "hechos-records-031",
+   "mazo": "hechos-records",
+   "titulo": "Malala gana el Nobel",
+   "anio": 2014,
+   "titular": "Malala gana el Nobel de la Paz con 17 años: la más joven de la historia",
+   "dato": "Le dispararon por defender que las chicas estudien.",
+   "fuera": false,
+   "voz": "voz/hechos-records-031.mp3?h=608ebe51",
+   "decir": "Malála gana el Nobel de la Paz con 17 años: la más joven de la historia"
+  },
+  {
+   "id": "hechos-records-032",
+   "mazo": "hechos-records",
+   "titulo": "El cuadro más caro",
+   "anio": 2017,
+   "titular": "Se vende el cuadro más caro de la historia, atribuido a Leonardo da Vinci",
+   "dato": "«Salvator Mundi», 450 millones de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-records-032.mp3?h=a261cde3"
+  },
+  {
+   "id": "hechos-records-033",
+   "mazo": "hechos-records",
+   "titulo": "Neymar pasa al PSG",
+   "anio": 2017,
+   "titular": "El PSG paga 222 millones de euros por Neymar, el pase más caro del fútbol",
+   "dato": "Venía del Barcelona.",
+   "fuera": false,
+   "voz": "voz/hechos-records-033.mp3?h=5ed34f73",
+   "decir": "El pe ese ge paga 222 millones de euros por Neimár, el pase más caro del fútbol"
+  },
+  {
+   "id": "hechos-records-034",
+   "mazo": "hechos-records",
+   "titulo": "Maradona llega al Napoli",
+   "anio": 1984,
+   "titular": "El Napoli compra a Maradona, el jugador más caro del mundo hasta ese momento",
+   "dato": "Lo recibieron más de 70.000 personas.",
+   "fuera": false,
+   "voz": "voz/hechos-records-034.mp3?h=1867f5cc"
+  },
+  {
+   "id": "hechos-records-035",
+   "mazo": "hechos-records",
+   "titulo": "Cristiano pasa al Real Madrid",
+   "anio": 2009,
+   "titular": "El Real Madrid paga una cifra récord por Cristiano Ronaldo",
+   "dato": "Venía del Manchester United.",
+   "fuera": false,
+   "voz": "voz/hechos-records-035.mp3?h=0fea2eff"
+  },
+  {
+   "id": "hechos-records-036",
+   "mazo": "hechos-records",
+   "titulo": "Los 13 goles de Fontaine",
+   "anio": 1958,
+   "titular": "Just Fontaine hace trece goles en un solo Mundial, un récord que nadie igualó",
+   "dato": "Jugó con botines prestados.",
+   "fuera": false,
+   "voz": "voz/hechos-records-036.mp3?h=689cb0cf",
+   "decir": "Yust Fontén hace trece goles en un solo Mundial, un récord que nadie igualó"
+  },
+  {
+   "id": "hechos-records-037",
+   "mazo": "hechos-records",
+   "titulo": "Klose, el goleador",
+   "anio": 2014,
+   "titular": "Miroslav Klose hace su gol 16 y es el máximo goleador de los Mundiales",
+   "dato": "Se lo hizo a Brasil en el 7 a 1.",
+   "fuera": false,
+   "voz": "voz/hechos-records-037.mp3?h=f82c98b6",
+   "decir": "Míroslav Clóse hace su gol 16 y es el máximo goleador de los Mundiales"
+  },
+  {
+   "id": "hechos-records-038",
+   "mazo": "hechos-records",
+   "titulo": "Los 900 goles de Cristiano",
+   "anio": 2024,
+   "titular": "Cristiano Ronaldo llega a los 900 goles",
+   "dato": "Fue jugando para Portugal contra Croacia.",
+   "fuera": false,
+   "voz": "voz/hechos-records-038.mp3?h=fee6e7d3"
+  },
+  {
+   "id": "hechos-records-039",
+   "mazo": "hechos-records",
+   "titulo": "El primer gol olímpico",
+   "anio": 1924,
+   "titular": "Cesáreo Onzari hace un gol directo de córner contra Uruguay: el primer gol olímpico",
+   "dato": "Uruguay era el campeón olímpico, y de ahí viene el nombre.",
+   "fuera": false,
+   "voz": "voz/hechos-records-039.mp3?h=1991beb7"
+  },
+  {
+   "id": "hechos-records-040",
+   "mazo": "hechos-records",
+   "titulo": "Los 11 Oscar de Titanic",
+   "anio": 1998,
+   "titular": "«Titanic» gana once premios Oscar e iguala el récord",
+   "dato": "Lo tenía «Ben-Hur».",
+   "fuera": false,
+   "voz": "voz/hechos-records-040.mp3?h=c1dba128",
+   "decir": "«Titánic» gana once premios Oscar e iguala el récord"
+  },
+  {
+   "id": "hechos-records-041",
+   "mazo": "hechos-records",
+   "titulo": "Los 11 Oscar de El Señor de los Anillos",
+   "anio": 2004,
+   "titular": "«El señor de los anillos: el retorno del rey» gana los once Oscar a los que estaba nominada",
+   "dato": "Igualó a «Ben-Hur» y «Titanic».",
+   "fuera": false,
+   "voz": "voz/hechos-records-041.mp3?h=6aa20df7"
+  },
+  {
+   "id": "hechos-records-042",
+   "mazo": "hechos-records",
+   "titulo": "El primer Oscar de una actriz negra",
+   "anio": 1940,
+   "titular": "Una actriz negra gana un Oscar por primera vez, por «Lo que el viento se llevó»",
+   "dato": "A Hattie McDaniel la sentaron en una mesa aparte.",
+   "fuera": false,
+   "voz": "voz/hechos-records-042.mp3?h=284ac5fa"
+  },
+  {
+   "id": "hechos-records-043",
+   "mazo": "hechos-records",
+   "titulo": "Halle Berry gana el Oscar",
+   "anio": 2002,
+   "titular": "Halle Berry es la primera mujer negra en ganar el Oscar a mejor actriz",
+   "dato": "Fue por «Monster's Ball».",
+   "fuera": false,
+   "voz": "voz/hechos-records-043.mp3?h=5e382924",
+   "decir": "Jáli Béri es la primera mujer negra en ganar el Oscar a mejor actriz"
+  },
+  {
+   "id": "hechos-records-044",
+   "mazo": "hechos-records",
+   "titulo": "La primera directora con Oscar",
+   "anio": 2010,
+   "titular": "Una mujer gana por primera vez el Oscar a mejor dirección",
+   "dato": "Kathryn Bigelow, por «Vivir al límite». Le ganó a su exmarido, James Cameron.",
+   "fuera": false,
+   "voz": "voz/hechos-records-044.mp3?h=95d01669"
+  },
+  {
+   "id": "hechos-records-045",
+   "mazo": "hechos-records",
+   "titulo": "Isabel Perón, presidenta",
+   "anio": 1974,
+   "titular": "Una mujer llega por primera vez a presidenta de un país en el mundo, y es argentina",
+   "dato": "Isabel Perón asumió cuando murió Perón.",
+   "fuera": false,
+   "voz": "voz/hechos-records-045.mp3?h=e5f2fa30"
+  },
+  {
+   "id": "hechos-records-046",
+   "mazo": "hechos-records",
+   "titulo": "Margaret Thatcher",
+   "anio": 1979,
+   "titular": "Una mujer llega por primera vez a primera ministra del Reino Unido",
+   "dato": "Margaret Thatcher gobernó más de once años.",
+   "fuera": false,
+   "voz": "voz/hechos-records-046.mp3?h=d8c88f30"
+  },
+  {
+   "id": "hechos-records-047",
+   "mazo": "hechos-records",
+   "titulo": "Michelle Bachelet",
+   "anio": 2006,
+   "titular": "Chile tiene por primera vez una presidenta",
+   "dato": "Michelle Bachelet gobernó dos veces.",
+   "fuera": false,
+   "voz": "voz/hechos-records-047.mp3?h=eafd3729"
+  },
+  {
+   "id": "hechos-records-048",
+   "mazo": "hechos-records",
+   "titulo": "El récord de Kiptum",
+   "anio": 2023,
+   "titular": "Kelvin Kiptum baja el récord de maratón a dos horas y 35 segundos",
+   "dato": "Fue en Chicago. Murió cuatro meses después en un accidente.",
+   "fuera": false,
+   "voz": "voz/hechos-records-048.mp3?h=e56011a1",
+   "decir": "Kélvin Kíptum baja el récord de maratón a dos horas y 35 segundos"
+  },
+  {
+   "id": "hechos-records-049",
+   "mazo": "hechos-records",
+   "titulo": "Los 14 gigantes de Messner",
+   "anio": 1986,
+   "titular": "Reinhold Messner es el primero en subir las catorce montañas de más de 8.000 metros",
+   "dato": "Había empezado dieciséis años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-records-049.mp3?h=5204f714",
+   "decir": "Ráinjold Mésner es el primero en subir las catorce montañas de más de 8.000 metros"
+  },
+  {
+   "id": "hechos-records-050",
+   "mazo": "hechos-records",
+   "titulo": "El tren más rápido",
+   "anio": 2015,
+   "titular": "Un tren japonés alcanza los 603 kilómetros por hora, récord mundial",
+   "dato": "Flota sobre imanes.",
+   "fuera": false,
+   "voz": "voz/hechos-records-050.mp3?h=7ead1046"
   },
   {
    "id": "hechos-tecnologia-001",
