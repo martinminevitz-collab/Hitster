@@ -68,7 +68,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx .mama.anda .paso{animation:fx-paso .45s ease-in-out infinite alternate}@keyframes fx-paso{from{transform:rotate(-1deg)}to{transform:rotate(1.2deg) translateY(-1.5px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -79,17 +79,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 .cuenta10 b{font-size:min(48vh,48vw);line-height:1;animation:cuenta-pum 1s ease-out both}.cuenta10.fin b{font-size:min(17vh,13vw);animation:cuenta-pum 1.2s ease-out both}
 @keyframes cuenta-pum{from{transform:scale(1.7);opacity:0}25%{opacity:1}to{transform:scale(1)}}
 #mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
-#mesa-fx[data-f="recital"]{background:radial-gradient(ellipse 90% 40% at 50% 100%,rgba(122,92,255,.18),transparent 70%),#0A0912}
-#mesa-fx .haz{position:absolute;top:-6%;width:26%;height:125%;transform-origin:50% 0;mix-blend-mode:screen;filter:blur(14px);will-change:transform;
-  background:linear-gradient(180deg,var(--c) 0%,transparent 92%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);opacity:.32;animation:fx-barre var(--t) ease-in-out var(--d) infinite alternate}
-#mesa-fx .haz::after{content:"";position:absolute;left:50%;top:0;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:var(--c);filter:blur(10px)}
-@keyframes fx-barre{0%{transform:rotate(var(--a1))}100%{transform:rotate(var(--a2))}}
-#mesa-fx .flash{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 30%,rgba(255,255,255,.12),transparent 70%);animation:fx-flash 2.6s steps(1) infinite;opacity:0}
-@keyframes fx-flash{0%,100%{opacity:0}46%{opacity:1}50%{opacity:0}54%{opacity:.7}58%{opacity:0}}
-#mesa-fx .publico{position:absolute;left:0;right:0;bottom:0;height:30%}#mesa-fx .publico svg{width:100%;height:100%;display:block}
-#mesa-fx .publico g{animation:fx-salto .95s ease-in-out infinite alternate}#mesa-fx .publico .s1{animation-duration:1.1s;animation-delay:-.4s}#mesa-fx .publico .s2{animation-duration:.85s;animation-delay:-.7s}
-#mesa-fx .publico .atras{opacity:.9}#mesa-fx .publico .atras.s0{animation-delay:-.2s}
-@keyframes fx-salto{from{transform:translateY(0)}to{transform:translateY(9px)}}
+#mesa-fx[data-f="recital"]{background:url(fondos/recital-foto.jpg?v=1) center bottom/cover #060812}
 #mesa-fx[data-f="boliche"]{background:#0B0816}
 #mesa-fx .piso{position:absolute;inset:-2px;display:grid;grid-template-columns:repeat(16,1fr);grid-auto-rows:calc(100% / 10);gap:4px;padding:4px}
 #mesa-fx .piso i{border-radius:7px;background:var(--c);opacity:var(--b)}#mesa-fx .piso i.v{animation:fx-prende var(--t) ease-in-out var(--d) infinite}
@@ -270,7 +260,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fondos .fsw.sel{border-color:#1ED760}
 .fsw i{display:block;width:64px;height:42px;border-radius:8px;background-size:cover;background-position:center}
 .fsw i[data-f="principal"]{background:radial-gradient(circle at 30% 20%,#1d5e3a,transparent 60%),radial-gradient(circle at 80% 90%,#1b2f5e,transparent 60%),#121212}
-.fsw i[data-f="recital"]{background:conic-gradient(from 160deg at 50% 0,transparent 0 10deg,rgba(176,77,255,.6) 14deg,transparent 22deg 30deg,rgba(47,211,224,.55) 34deg,transparent 42deg),linear-gradient(transparent 70%,#000 70%),#0A0912}
+.fsw i[data-f="recital"]{background:url(fondos/recital-foto.jpg?v=1) center/cover #0A0912}
 .fsw i[data-f="boliche"]{background:repeating-conic-gradient(#FF3EA5 0 25%,#0B0816 0 50%) 0 0/16px 16px;opacity:.85}
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
@@ -1405,7 +1395,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="recital"?fxRecital():f==="boliche"?fxBoliche():f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="boliche"?fxBoliche():f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -1484,26 +1474,29 @@ function jazz(fx){
     g.globalAlpha=1;g.globalCompositeOperation="source-over";
   })();
 }
-function fxRecital(){
-  let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647,n=v=>v.toFixed(1);
-  const H=[["#B04DFF",12,-18,24],["#2FD3E0",37,22,-16],["#FFB547",62,-20,18],["#FF5DA2",87,16,-22]];
-  // una persona de espaldas: cabeza, cuello, hombros redondeados y a veces brazos arriba (puño, cuernitos o celular)
-  const brazo=(x,y,k,lado,c,ho)=>{const ex=x+lado*(12+R()*14)*k,ey=y-(40+R()*8)*k,hx=x-lado*(ho*.25-R()*14*k),hy=y-(84+R()*16)*k;
-    return `<path d="M${n(x)} ${n(y)} L${n(ex)} ${n(ey)} L${n(hx)} ${n(hy)}" fill="none" stroke="${c}" stroke-width="${n(17*k)}" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="${n(hx)}" cy="${n(hy-6*k)}" rx="${n(9.5*k)}" ry="${n(11*k)}"/>`
-      +(R()<.22?`<rect x="${n(hx-6.5*k)}" y="${n(hy-30*k)}" width="${n(13*k)}" height="${n(21*k)}" rx="${n(2.5*k)}"/><rect x="${n(hx-5*k)}" y="${n(hy-28.5*k)}" width="${n(10*k)}" height="${n(18*k)}" rx="1.5" fill="#BFD8FF" opacity=".55"/>`:"");};
-  const persona=(x,b,k,c)=>{const hy=b-150*k,rx=(13+R()*3)*k,ry=rx*1.2,ho=(42+R()*10)*k;let p="";
-    p+=`<ellipse cx="${n(x)}" cy="${n(hy)}" rx="${n(rx)}" ry="${n(ry)}"/>`;
-    if(R()<.3)p+=`<circle cx="${n(x+(R()-.5)*8*k)}" cy="${n(hy-ry*.95)}" r="${n(rx*.55)}"/>`; // rodete
-    else if(R()<.3)p+=`<path d="M${n(x-rx)} ${n(hy)} Q${n(x-rx*1.3)} ${n(hy+ry*2.2)} ${n(x-rx*.2)} ${n(hy+ry*2.4)} L${n(x+rx*.2)} ${n(hy+ry*2.4)} Q${n(x+rx*1.3)} ${n(hy+ry*2.2)} ${n(x+rx)} ${n(hy)}Z"/>`; // pelo largo
-    const cy=hy+ry*.8,sy=b-112*k;
-    p+=`<path d="M${n(x-7*k)} ${n(cy)} L${n(x-8*k)} ${n(sy-10*k)} C${n(x-ho*.6)} ${n(sy-8*k)} ${n(x-ho)} ${n(sy-2*k)} ${n(x-ho-2*k)} ${n(sy+22*k)} L${n(x-ho-6*k)} ${n(b+40)} L${n(x+ho+6*k)} ${n(b+40)} L${n(x+ho+2*k)} ${n(sy+22*k)} C${n(x+ho)} ${n(sy-2*k)} ${n(x+ho*.6)} ${n(sy-8*k)} ${n(x+8*k)} ${n(sy-10*k)} L${n(x+7*k)} ${n(cy)}Z"/>`;
-    const r=R();if(r<.28)p+=brazo(x+ho*.78,sy+10*k,k,1,c,ho);else if(r<.44)p+=brazo(x-ho*.78,sy+10*k,k,-1,c,ho);else if(r<.56)p+=brazo(x-ho*.78,sy+10*k,k,-1,c,ho)+brazo(x+ho*.78,sy+10*k,k,1,c,ho);
-    return p};
-  // cada fila en 3 grupos que saltan desfasados, así no se mueve todo junto
-  const fila=(c,b,k,paso,cls)=>{const g=["","",""];let i=0;for(let x=-40+R()*30;x<1640;x+=paso*(.75+R()*.5)){g[i++%3]+=persona(x,b+(R()-.5)*14,k*(.88+R()*.24),c)}
-    return g.map((p,j)=>`<g class="${cls} s${j}" fill="${c}">${p}</g>`).join("")};
-  return H.map(([c,x,a1,a2],i)=>`<div class="haz" style="left:${x-13}%;--c:${c};--a1:${a1}deg;--a2:${a2}deg;--t:${3.2+i*.7}s;--d:-${i*1.3}s"></div>`).join("")
-    +`<div class="flash"></div><div class="publico"><svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice">${fila("#17132A",215,.82,74,"atras")}${fila("#050409",300,1.05,92,"adelante")}</svg></div>`;
+function recital(fx){
+  const sen=Math.sin,im=new Image(),W=1600,H=550,lienzo=()=>{const c=document.createElement("canvas");c.width=W;c.height=H+20;return[c,c.getContext("2d")]},[sal,qs]=lienzo(),[mec,qm]=lienzo();
+  const C=["176,77,255","47,190,240","255,170,70","255,80,165"];
+  // cada luz: x, y, ángulo (0 = para arriba), cuánto barre, largo, velocidad, color
+  const L=[[205,212,-22,20,620,.5,0],[300,205,10,18,640,.43,1],[1300,205,-10,18,640,.47,2],[1395,212,22,20,620,.4,3],[135,600,-14,22,760,.37,3],[330,592,-30,24,720,.52,2],[1270,592,30,24,720,.45,0],[1465,600,14,22,760,.41,1],
+    [510,285,205,16,520,.6,1],[1090,285,155,16,520,.56,3],[690,285,190,22,480,.48,0],[910,285,170,22,480,.53,2]];
+  // el público es una foto: salta en ola (franjas verticales) y mece los brazos (franjas de arriba)
+  const gente=(t,f,alto,sombra)=>{qs.clearRect(0,0,W,H+20);for(let x=0;x<W;x+=8)qs.drawImage(im,x,0,8,H,x,10-alto*Math.abs(sen(t*2.9+f+sen(x*.0052+f)*1.5+x*.0031)),8,H);
+    qm.clearRect(0,0,W,H+20);const v=sen(t*1.45+f)*13;for(let y=0;y<200;y+=5)qm.drawImage(sal,0,y,W,5,Math.round(v*(1-y/200)*(1-y/200)*4)/4,y,W,5);qm.drawImage(sal,0,200,W,H-180,0,200,W,H-180);qm.globalCompositeOperation="source-atop";qm.fillStyle=`rgba(6,4,16,${sombra})`;qm.fillRect(0,0,W,H+20);qm.globalCompositeOperation="source-over";return mec};
+  im.onload=sobreFoto(fx,"",(g,t)=>{
+    g.globalCompositeOperation="lighter";
+    const golpe=Math.abs(sen(t*1.45))**6,fondo=(c,a)=>{const l=g.createRadialGradient(800,520,30,800,520,640);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(160,-120,1280,750)};
+    C.forEach((c,i)=>{const a=Math.max(0,sen(t*.35+i*1.571));if(a>.02)fondo(c,a*(.2+.12*golpe))});
+    L.forEach(([x,y,an,ba,la,ve,co],i)=>{
+      const a=.62+.38*sen(t*.9+i*1.9),r=(an+ba*sen(t*ve+i*2.3))*Math.PI/180,c=C[(co+Math.floor(t/9))%4];g.save();g.translate(x,y);g.rotate(r);
+      const l=g.createLinearGradient(0,0,0,-la);l.addColorStop(0,`rgba(${c},${(.085*a).toFixed(3)})`);l.addColorStop(.4,`rgba(${c},${(.04*a).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;
+      for(const b of[.035,.05,.065,.08,.095,.11,.125,.14]){g.beginPath();g.moveTo(-5,0);g.lineTo(5,0);g.lineTo(5+la*b,-la);g.lineTo(-5-la*b,-la);g.fill()}
+      const p=g.createRadialGradient(0,0,0,0,0,34);p.addColorStop(0,`rgba(255,255,255,${(.9*a).toFixed(3)})`);p.addColorStop(.18,`rgba(${c},${(.65*a).toFixed(3)})`);p.addColorStop(1,`rgba(${c},0)`);g.fillStyle=p;g.fillRect(-34,-34,68,68);g.restore()});
+    g.globalCompositeOperation="source-over";
+    // la fila de atrás, más chica y espejada, y la de adelante
+    const at=gente(t,2.1,8,.52);g.drawImage(at,-196,582,996,356);g.save();g.translate(1600,0);g.scale(-1,1);g.drawImage(at,-196,582,996,356);g.restore();
+    g.drawImage(gente(t,0,11,.24),-24,638,1648,587);
+  });im.src="fondos/recital-publico.webp?v=1";
 }
 function fxNoel(){
   if(reduce)return "";
