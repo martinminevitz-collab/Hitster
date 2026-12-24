@@ -67,10 +67,11 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx .mama.anda .paso{animation:fx-paso .45s ease-in-out infinite alternate}@keyframes fx-paso{from{transform:rotate(-1deg)}to{transform:rotate(1.2deg) translateY(-1.5px)}}
-#mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-nuevo.svg?v=1) center/cover #0A0A20}
+#mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
 #mesa-fx[data-f="anio-nuevo"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis{position:absolute;inset:0;width:100%;height:100%}
-#mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 910px}#mesa-fx .copa.b{transform-origin:348px 910px;--g:-1}
+#mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
+#mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
 @keyframes fx-copa{0%,70%,100%{transform:rotate(0)}78%{transform:rotate(calc(var(--g,1)*-4deg))}83%{transform:rotate(calc(var(--g,1)*9.5deg))}86%{transform:rotate(calc(var(--g,1)*7deg))}93%{transform:rotate(calc(var(--g,1)*-1deg))}}
 #mesa-fx .chin{transform-box:fill-box;transform-origin:center;animation:fx-chin 14s ease-out infinite}@keyframes fx-chin{0%,82.4%{opacity:0;transform:scale(.2)}83.5%{opacity:1;transform:scale(1)}89%,100%{opacity:0;transform:scale(1.7)}}
 #mesa-fx .burb{animation:fx-burb var(--t) linear var(--d) infinite}@keyframes fx-burb{0%{transform:translateY(0);opacity:0}15%{opacity:.9}85%{opacity:.8}100%{transform:translateY(-78px);opacity:0}}
@@ -274,7 +275,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/guirnaldas.svg?v=20261219b)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon.svg?v=20261219b)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz.svg);background-color:#1A0F0C}
-.fsw i[data-f="anio-nuevo"]{background-image:url(fondos/anio-nuevo.svg?v=1);background-color:#0A0A20}
+.fsw i[data-f="anio-nuevo"]{background-image:url(fondos/anio-foto.jpg?v=1);background-color:#0A0A20}
 .fsw i[data-f="navidad"]{background-image:url(fondos/navidad-foto.jpg?v=1);background-position:50% 100%;background-color:#071226}
 .fsw i[data-f="diario"]{background-image:url(fondos/diario.svg);background-color:#1E1A14}
 .rail{position:absolute;transform:rotate(var(--rot));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;padding:4px 6px}
@@ -1562,10 +1563,10 @@ function noelVivo(svg){
   setTimeout(papa,5000);setTimeout(mama,20000);
 }
 /* Modo Año Nuevo: fuegos artificiales, copas que brindan y un cartel con lo que falta. El 31 a la noche cuenta los últimos 10 segundos en grande. */
-function faltaAnio(ahora){
-  const a=ahora.getFullYear();
-  if(ahora.getMonth()===0&&ahora.getDate()<=15)return{anio:a,ms:0};
-  return{anio:a+1,ms:new Date(a+1,0,1)-ahora};
+function faltaAnio(ahora){ // siempre con la hora de Buenos Aires (GMT-3), aunque el aparato tenga otra zona
+  const b=new Date(ahora-3*36e5),a=b.getUTCFullYear();
+  if(b.getUTCMonth()===0&&b.getUTCDate()<=15)return{anio:a,ms:0};
+  return{anio:a+1,ms:Date.UTC(a+1,0,1,3)-ahora};
 }
 function cartelAnio({anio,ms}){
   if(!ms)return["¡Feliz",String(anio)+"!",""];
@@ -1574,11 +1575,13 @@ function cartelAnio({anio,ms}){
   return["Falta",s>=3600?`${Math.floor(s/3600)}:${dos(Math.floor(s/60)%60)}:${dos(s%60)}`:`${dos(Math.floor(s/60))}:${dos(s%60)}`,"para "+anio];
 }
 function fxAnio(){
-  const copa=(c,x)=>{let u="";for(let i=0;i<7;i++)u+=`<circle class="burb" cx="${x-11+i*3.7}" cy="${796-(i%3)*6}" r="${1.3+i%3*.5}" fill="#fff" style="--t:${(1.7+i%4*.45).toFixed(2)}s;--d:-${(i*.53).toFixed(2)}s"/>`;
-    return `<g class="copa ${c}"><ellipse cx="${x}" cy="911" rx="34" ry="5" fill="#E9F1FF" opacity=".5"/><path d="M${x} 822v88" stroke="#E9F1FF" stroke-width="4" opacity=".6"/><path d="M${x-19} 716q-3 62 4 82 6 20 15 25 9-5 15-25 7-20 4-82z" fill="url(#an-ch)"/>${u}<path d="M${x-22} 682q-4 84 5 114 6 22 17 28 11-6 17-28 9-30 5-114z" fill="#fff" fill-opacity=".09" stroke="#E9F1FF" stroke-opacity=".75" stroke-width="2.5"/><path d="M${x-14} 694q-3 60 3 92" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none" opacity=".55"/></g>`};
-  return `<canvas class="fuegos"></canvas><svg class="brindis" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="an-ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset="1" stop-color="#E0A33A"/></linearGradient></defs>
-${copa("a",212)}${copa("b",348)}<g class="chin"><path d="M280 660v-24M280 712v20M256 686h-22M304 686h22M263 669l-14-14M297 669l14-14M263 703l-12 12M297 703l12 12" stroke="#FFF3C9" stroke-width="4.5" stroke-linecap="round"/></g>
-<g class="carteln" text-anchor="middle" font-family="inherit" font-weight="800"><path d="M1300 890v24M1430 890v24" stroke="#2a1a3c" stroke-width="7"/><rect x="1272" y="770" width="186" height="124" rx="16" fill="#150D2B" stroke="#FFD27A" stroke-width="3"/><text x="1365" y="803" font-size="20" fill="#FFE9B8"></text><text x="1365" y="848" font-size="42" fill="#FFD23F"></text><text x="1365" y="878" font-size="20" fill="#FFE9B8"></text></g></svg>`;
+  // en las medidas de la foto (1600 de ancho, 900 de alto + 300 de cielo arriba); las copas y el cartel se apoyan en la barra
+  const copa=(c,x)=>{let u="";for(let i=0;i<7;i++)u+=`<circle class="burb" cx="${x-12+i*4}" cy="${985-(i%3)*8}" r="${.9+i%3*.4}" fill="#FFF3CF" style="--t:${(1.7+i%4*.45).toFixed(2)}s;--d:-${(i*.53).toFixed(2)}s"/>`;
+    return `<ellipse cx="${x}" cy="1101" rx="40" ry="6" fill="#000" opacity=".5"/><g class="copa ${c}"><path d="M${x-29} 881q-4 62 14 94 8 13 15 13t15-13q18-32 14-94z" fill="url(#an-ch)" opacity=".42"/>${u}<image href="fondos/anio-copa.webp?v=1" x="${x-41}" y="839" width="82" height="269.4"/></g>`};
+  return `<canvas class="fuegos"></canvas><svg class="brindis" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="an-ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF74"/><stop offset="1" stop-color="#B9781C"/></linearGradient><linearGradient id="an-mar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D48A"/><stop offset=".45" stop-color="#9A6B25"/><stop offset=".6" stop-color="#E6BE6C"/><stop offset="1" stop-color="#7A5018"/></linearGradient><linearGradient id="an-piz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D1B22"/><stop offset="1" stop-color="#0D0C11"/></linearGradient><radialGradient id="an-luz"><stop offset="0" stop-color="#FFF3CC" stop-opacity=".9"/><stop offset=".35" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFC45C" stop-opacity="0"/></radialGradient><clipPath id="an-ob"><path d="M1208 591L1226 620L1241 1016H1179L1191 620Z"/></clipPath></defs>
+<image href="fondos/anio-foto.jpg?v=1" width="1600" height="1200" clip-path="url(#an-ob)"/>
+${copa("a",212)}${copa("b",348)}<g class="chin"><circle cx="280" cy="864" r="46" fill="url(#an-luz)"/><path d="M280 826L281.3 862.7L312 864L281.3 865.3L280 902L278.7 865.3L248 864L278.7 862.7Z" fill="#FFF8E2" opacity=".9"/></g>
+<g class="carteln" text-anchor="middle" font-family="inherit" font-weight="800"><ellipse cx="1365" cy="1099" rx="112" ry="7" fill="#000" opacity=".55"/><rect x="1264" y="962" width="202" height="137" rx="7" fill="url(#an-mar)"/><rect x="1273" y="971" width="184" height="119" rx="3" fill="url(#an-piz)" stroke="#000" stroke-opacity=".6" stroke-width="2"/><text x="1365" y="1001" font-size="20" fill="#F3E3C0"></text><text x="1365" y="1046" font-size="42" fill="#FFD777"></text><text x="1365" y="1076" font-size="20" fill="#F3E3C0"></text></g></svg>`;
 }
 function anioNuevo(fx){
   fx.innerHTML=fxAnio();
@@ -1599,7 +1602,7 @@ function horaAnio(){return new Date()} // aparte, para poder probar la medianoch
 function fuegos(cv,vivo,deFiesta){
   const g=cv.getContext("2d"),C=["255,196,92","255,110,150","120,200,255","170,140,255","140,240,170","255,240,210"],R=Math.random;let P=[],prox=0,antes=performance.now();
   const medir=()=>{const e=Math.min(1,1280/innerWidth);cv.width=innerWidth*e;cv.height=innerHeight*e};medir();
-  const cohete=()=>{const W=cv.width,H=cv.height;P.push({sube:1,x:W*(.06+R()*.88),y:H*.7,vx:(R()-.5)*W*.03,vy:-H*(.52+R()*.16),c:C[Math.floor(R()*C.length)],v:1,k:1})};
+  const cohete=()=>{const W=cv.width,H=cv.height;const y=H-Math.max(.27*W,.36*H),sube=Math.max(.1,y/H-.06-R()*.26);P.push({sube:1,x:W*(.06+R()*.88),y,vx:(R()-.5)*W*.03,vy:-H*Math.sqrt(.017+.6*sube),c:C[Math.floor(R()*C.length)],v:1,k:1})};
   const estalla=p=>{const H=cv.height,tipo=R(),N=tipo<.3?46:64,f=H*(.13+R()*.1),c2=C[Math.floor(R()*C.length)];
     for(let i=0;i<N;i++){const a=R()*6.283,r=tipo<.3?1:Math.sqrt(R());P.push({x:p.x,y:p.y,vx:Math.cos(a)*f*r,vy:Math.sin(a)*f*r,c:i%4?p.c:c2,v:1,k:.42+R()*.3,sauce:tipo>.75})}
     P.push({luz:1,x:p.x,y:p.y,c:p.c,v:1,k:2.2,r:H*.24})};
