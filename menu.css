@@ -81,9 +81,7 @@
 
 /* tapa: el dorso del mazo hecho cuadrado (los colores y dibujos vienen de las reglas [data-th] del juego) */
 .m-cv{position:relative;overflow:hidden;background:var(--motif),var(--back);display:block;container-type:inline-size}
-.m-cv[data-th^="frases-"],.m-cv[data-th^="hechos-"]{background-size:78% auto,cover;background-repeat:no-repeat,repeat;background-position:50% 28%,center}
 .m-cv .m-t{position:absolute;left:9%;right:9%;bottom:8%;font-family:"Bitter",Georgia,serif;font-weight:800;font-size:min(17px,11cqi);line-height:1.05;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65);text-wrap:balance}
-.m-cv[data-th="frases-maradona"] .m-t{color:#102A5C;text-shadow:0 0 6px #fff,0 0 3px #fff}
 .m-bar .m-cv .m-t{display:none}
 
 .m-play{width:48px;height:48px;border-radius:50%;background:var(--m-g)!important;color:var(--m-gi)!important;display:grid;place-items:center;box-shadow:0 8px 18px rgba(0,0,0,.45);flex:none;transition:transform .15s}
@@ -468,6 +466,9 @@ body .card.oro .backf>*{display:none}
 body .card.oro .backf:before,body .card.oro .backf:after{display:none}
 body .card.oro{box-shadow:0 0 26px 6px rgba(245,197,66,.6);border-radius:calc(var(--w)*.09)}
 .cartaesp{width:min(300px,70vw);aspect-ratio:5/7;border-radius:24px;border:8px solid #FFE79A;position:relative;background:var(--e) center/cover;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding:20px 18px 22px;text-shadow:0 2px 8px rgba(0,0,0,.85);text-align:center;box-shadow:0 0 70px 12px rgba(245,197,66,.55),0 20px 50px rgba(0,0,0,.5)}
+.espcv{position:absolute;left:-36.667%;top:-26.19%;width:173.333%;height:152.381%;pointer-events:none;max-width:none}
+.cartaesp>:is(b,span,small){z-index:1}.cartaesp>:is(b,span){position:relative}
+.espdorso{position:absolute;inset:-1px;border-radius:15px;background:url(fondos/esp-dorso.webp?v=1) center/cover;z-index:3;opacity:0}
 .cartel.cesp .cartaesp small{position:absolute;top:14px;left:0;right:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;opacity:.9;color:#fff}
 .cartel.cesp .cartaesp b{font-size:32px;line-height:1.05;font-weight:900;color:#fff}.cartaesp span{font-size:17px;line-height:1.3;font-weight:600}
 .esplista{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:10px;width:100%}
