@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="menu.css?v=20261222f">
+<link rel="stylesheet" href="menu.css?v=20261224a">
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -46,6 +46,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:none}
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz-foto.jpg?v=1) center bottom/cover #0B0604}
+#mesa-fx[data-f="bar"]{background:url(fondos/bar-foto.jpg?v=1) center bottom/cover #0C0704}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
 #mesa-fx[data-f="guirnaldas"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx[data-f="fogon"]{background:url(fondos/fogon-foto.jpg?v=1) center bottom/cover #03070F}
@@ -68,7 +69,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx .mama.anda .paso{animation:fx-paso .45s ease-in-out infinite alternate}@keyframes fx-paso{from{transform:rotate(-1deg)}to{transform:rotate(1.2deg) translateY(-1.5px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -259,6 +260,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="boliche"]{background:linear-gradient(transparent 60%,rgba(255,62,165,.55)),url(fondos/boliche-foto.jpg?v=1) center/cover #0B0816}
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
+.fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz-foto.jpg?v=1);background-color:#1A0F0C}
 .fsw i[data-f="anio-nuevo"]{background-image:url(fondos/anio-foto.jpg?v=1);background-color:#0A0A20}
 .fsw i[data-f="navidad"]{background-image:url(fondos/navidad-foto.jpg?v=1);background-position:50% 100%;background-color:#071226}
@@ -611,14 +613,14 @@ function newGame(){
 const ESP_KEY="hitster-especiales";
 const espOn=()=>{try{return localStorage.getItem(ESP_KEY)!=="no"}catch(e){return true}};
 const ESP={
-  doble:{n:"Vale doble",d:"Si acertás, te llevás esta carta y otra más del mazo.",c:"#C98A12",i:'<rect x="8" y="14" width="28" height="38" rx="4" transform="rotate(-8 22 33)"/><rect x="28" y="12" width="28" height="38" rx="4" transform="rotate(8 42 31)"/>'},
-  ladron:{n:"Ladrón",d:"Si acertás, le robás una ficha a quien quieras.",c:"#B8362E",i:'<path d="M6 26q26-14 52 0-2 18-17 18-6 0-9-7-3 7-9 7-15 0-17-18z"/><path d="M17 31q6-4 11 1M36 32q5-5 11-1"/>'},
-  todos:{n:"Juegan todos",d:"Todos dicen un año. El que queda más cerca se lleva la carta.",c:"#2E7D4F",i:'<circle cx="32" cy="20" r="8"/><circle cx="13" cy="26" r="6"/><circle cx="51" cy="26" r="6"/><path d="M18 52q0-18 14-18t14 18M4 50q0-13 9-13M60 50q0-13-9-13"/>'},
-  nada:{n:"A todo o nada",d:"Si acertás, ganás 3 fichas. Si errás, perdés una de tus cartas.",c:"#7A4FA6",i:'<path d="M36 4 14 36h16l-4 24 24-34H33z"/>'},
-  pista:{n:"Pista",d:"Te decimos la década antes de que elijas el lugar.",c:"#1F8A8A",i:'<circle cx="32" cy="26" r="17"/><path d="M25 43v7h14v-7M27 56h10M26 27l6 6 6-6"/>'},
-  duelo:{n:"Duelo",d:"Elegís un rival: los dos ubican la carta, cada uno en su línea. Se la lleva el que acierte.",c:"#B4552A",i:'<path d="M12 8l30 34M52 8 22 42M34 48l12-12M18 36l12 12M42 44l10 11M22 44 12 55"/>'},
-  escudo:{n:"Escudo",d:"En este turno nadie te puede cantar Hitster.",c:"#2A5DA8",i:'<path d="M32 6 54 14v16q0 18-22 28Q10 48 10 30V14z"/><path d="m22 31 7 7 13-14"/>'}};
-const espIco=k=>`<svg viewBox="0 0 64 64" aria-hidden="true">${ESP[k].i}</svg>`;
+  doble:{n:"Vale doble",d:"Si acertás, te llevás esta carta y otra más del mazo.",c:"#C98A12"},
+  ladron:{n:"Ladrón",d:"Si acertás, le robás una ficha a quien quieras.",c:"#B8362E"},
+  todos:{n:"Juegan todos",d:"Todos dicen un año. El que queda más cerca se lleva la carta.",c:"#2E7D4F"},
+  nada:{n:"A todo o nada",d:"Si acertás, ganás 3 fichas. Si errás, perdés una de tus cartas.",c:"#7A4FA6"},
+  pista:{n:"Pista",d:"Te decimos la década antes de que elijas el lugar.",c:"#1F8A8A"},
+  duelo:{n:"Duelo",d:"Elegís un rival: los dos ubican la carta, cada uno en su línea. Se la lleva el que acierte.",c:"#B4552A"},
+  escudo:{n:"Escudo",d:"En este turno nadie te puede cantar Hitster.",c:"#2A5DA8"}};
+const espIco=k=>`<i class="espf" style="--n:${Object.keys(ESP).indexOf(k)}" aria-hidden="true"></i>`;
 const espActual=()=>state&&state.phase!=="win"&&state.esp&&ESP[state.esp]?state.esp:null;
 /* salen de una bolsa mezclada, así no se repite siempre la misma; en la última vuelta no salen */
 function sortearEsp(){
@@ -651,7 +653,7 @@ function anunciarEsp(){
   const e=ESP[k],a=cur();document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel cesp";c.style.setProperty("--e",e.c);
   const rail=document.querySelector(`.rail[data-pid="${a.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg");
-  c.innerHTML=`<div class="crot"><div class="cbox"><div class="cartaesp"><small>Carta especial</small>${espIco(k)}<b>${e.n}</b><span>${ESP[k].d}</span></div></div></div>`;
+  c.innerHTML=`<div class="crot"><div class="cbox"><div class="cartaesp" style="background-image:linear-gradient(transparent 48%,rgba(0,0,0,.62) 72%,rgba(0,0,0,.8)),url(fondos/esp-${k}.webp?v=1)"><small>Carta especial</small><b>${e.n}</b><span>${ESP[k].d}</span></div></div></div>`;
   document.body.appendChild(c);
   let ido=false;const irse=()=>{if(ido)return;ido=true;if(reduce){c.remove();return}c.animate([{opacity:1},{opacity:0}],{duration:300}).onfinish=()=>c.remove()};
   c.addEventListener("click",irse);setTimeout(irse,3600);
@@ -700,7 +702,7 @@ function espTurnoHTML(){
 }
 function startTurn(){
   Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null});
-  state.esp=sortearEsp();state.duelo=state.esp==="duelo"?{riv:state.players.length===2?state.players.find(p=>p.id!==cur().id).id:null,slot:null}:null;clearTimeout(espT);if(state.esp)espT=setTimeout(anunciarEsp,2000);
+  state.esp=sortearEsp();state.duelo=state.esp==="duelo"?{riv:state.players.length===2?state.players.find(p=>p.id!==cur().id).id:null,slot:null}:null;clearTimeout(espT);if(state.esp){new Image().src=`fondos/esp-${state.esp}.webp?v=1`;espT=setTimeout(anunciarEsp,2000)}
   ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
   if(state.card===null){state.phase="win";state.winner=null;stopMusic()}
   render();playCurrent();
@@ -1374,7 +1376,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1390,7 +1392,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -1690,6 +1692,41 @@ function fxNieve(){
   if(reduce)return "";const R=Math.random;let p="";
   for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
   return p;
+}
+function bar(fx){
+  const sen=Math.sin,PI=Math.PI,R=Math.random,V=[];
+  // los vidrios de la foto: [x, y, ancho, alto]; la lluvia solo se ve ahí
+  for(const[a,b]of[[318,386],[410,475],[503,568],[625,690],[719,881],[909,974],[1040,1106],[1135,1298],[1327,1393]])V.push([a,145,b-a,79]);
+  for(const[a,b]of[[318,382],[408,475],[503,568],[625,691],[719,787],[814,881],[909,975],[1040,1107],[1135,1203],[1231,1298],[1327,1393]]){V.push([a,263,b-a,a===1327?124:145]);if(a<1231)V.push([a,416,b-a,a>620&&a<910?147:118])}
+  const lados=[[[63,152],[119,186],[119,398],[63,391]],[[63,400],[119,405],[119,545],[63,560]],[[142,206],[192,226],[192,403],[142,400]],[[142,408],[192,410],[192,535],[142,535]],[[209,236],[246,250],[246,406],[209,404]],[[209,412],[246,413],[246,535],[209,535]]];
+  const vid=new Path2D(),todo=new Path2D(),lam=[[386,210],[799,210],[1367,210]];
+  for(const[x,y,w,h]of V)vid.rect(x,y,w,h);for(const p of lados){vid.moveTo(...p[0]);for(const q of p.slice(1))vid.lineTo(...q);vid.closePath()}
+  todo.rect(0,-300,1600,1200);for(const[x,y]of lam){todo.moveTo(x+46,y);todo.ellipse(x,y+2,46,32,0,0,2*PI);todo.rect(x-20,y-60,40,36)}
+  const donde=()=>{const v=V[Math.floor(R()*V.length)];return[v[0]+R()*v[2],v[1]+R()*v[3]]};
+  const cae=[...Array(150)].map(()=>({x:300+R()*1100,y:R()*600,v:620+R()*420,l:14+R()*22,a:.05+R()*.13})).concat([...Array(26)].map(()=>({x:60+R()*190,y:R()*600,v:700+R()*400,l:18+R()*24,a:.06+R()*.13})));
+  const gotas=[...Array(330)].map(()=>{const[x,y]=donde();return[x,y,.5+R()*1.25,.1+R()*.25]});
+  const corre=[...Array(22)].map(()=>({p:donde(),s:R()*9,d:5+R()*8,l:50+R()*90}));
+  const humo=[...Array(7)].map((_,i)=>({f:i/7,s:R()*6})),autos=[{t0:3,dir:-1,c:"255,226,180"},{t0:12,dir:1,c:"255,70,45"}];
+  const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.35,`rgba(${c},${(a*.32).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  sobreFoto(fx,"",(g,t,d)=>{
+    g.save();g.clip(vid);g.clip(todo,"evenodd");g.globalCompositeOperation="lighter";
+    // autos que pasan por la calle y dejan el reflejo en el empedrado
+    for(const A of autos){const u=((t+A.t0)%18)/6.5;if(u>1)continue;const x=A.dir<0?1450-u*1500:-50+u*1500,b=Math.min(1,u*6,(1-u)*6);for(const k of[0,34]){halo(g,x+k,474,70,A.c,.5*b);halo(g,x+k,474,13,"255,250,240",.6*b)}
+      g.save();g.translate(x+17,530);g.scale(1,.32);halo(g,0,0,150,A.c,.26*b);g.restore()}
+    // la lluvia de afuera
+    g.lineWidth=1;g.strokeStyle="rgb(200,215,235)";for(const L of cae){L.y+=L.v*d;L.x-=L.v*d*.07;if(L.y>600){L.y=100-R()*60;L.x=L.x<300?60+R()*200:300+R()*1130}g.globalAlpha=L.a;g.beginPath();g.moveTo(L.x,L.y);g.lineTo(L.x+L.l*.07,L.y-L.l);g.stroke()}
+    // las gotitas pegadas al vidrio y las que se escurren
+    g.fillStyle="rgb(225,225,215)";for(const[x,y,r,a]of gotas){g.globalAlpha=a;g.beginPath();g.ellipse(x,y,r,r*1.25,0,0,2*PI);g.fill()}
+    for(const C of corre){C.s+=d;const u=C.s/C.d;if(u>1){C.s=0;C.d=5+R()*8;C.p=donde();C.l=50+R()*90;continue}
+      const av=(u+sen(u*22)*.03)*C.l,[x,y]=C.p,b=Math.min(1,u*8,(1-u)*5),l=g.createLinearGradient(0,y,0,y+av+.1);l.addColorStop(0,"rgba(210,220,230,0)");l.addColorStop(1,"rgba(225,230,235,.4)");
+      g.globalAlpha=.7*b;g.strokeStyle=l;g.lineWidth=1.3;g.beginPath();for(let k=0;k<=8;k++)g.lineTo(x+sen(k*1.3+x)*1.2,y+av*k/8);g.stroke();g.globalAlpha=.75*b;g.beginPath();g.ellipse(x+sen(10.4+x)*1.2,y+av,1.7,2.5,0,0,2*PI);g.fill()}
+    g.restore();g.globalAlpha=1;g.globalCompositeOperation="lighter";
+    // las lámparas y su reflejo en el piso
+    lam.forEach(([x,y],i)=>{const b=.93+.05*sen(t*.9+i*2)+.02*sen(t*7.3+i*5);halo(g,x,y+4,190,"255,190,110",.27*b);halo(g,x,y+4,52,"255,232,196",.5*b);g.save();g.translate(x,790);g.scale(1,.3);halo(g,0,0,230,"255,180,100",.12*b);g.restore()});
+    // el vapor del cafecito y el de la máquina
+    for(const[x0,y0,k,a]of[[104,620,1,.13],[1352,402,1.5,.08]])for(const h of humo){const u=(t*.13+h.f)%1,x=x0+sen(t*.7+h.s+u*4)*(3+u*11)*k,r=(5+u*17)*k;halo(g,x,y0-u*72*k,r,"235,225,215",a*sen(u*PI))}
+    g.globalCompositeOperation="source-over";
+  })();
 }
 function boliche(fx){
   const sen=Math.sin,cos=Math.cos,PI=Math.PI,azar=n=>{const v=sen(n*127.1+31.7)*43758.5453;return v-Math.floor(v)},carga=u=>new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.src=u});
