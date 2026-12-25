@@ -64,10 +64,12 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .vuela .brinca{animation:fx-reno .3s ease-in-out infinite alternate}@keyframes fx-reno{from{transform:translateY(-14px)}to{transform:translateY(12px)}}
 #mesa-fx .chispa{animation:fx-chispa 1.1s ease-in-out infinite alternate}@keyframes fx-chispa{from{opacity:.1}to{opacity:1}}
 #mesa-fx .hoja{transform-box:fill-box!important}
-#mesa-fx .duende.anda .paso{animation:fx-trote .34s ease-in-out infinite alternate}@keyframes fx-trote{from{transform:translateY(0) rotate(1deg)}to{transform:translateY(-2.5px) rotate(-1.5deg)}}#mesa-fx .duende.anda .tras{animation:fx-tras .34s ease-in-out infinite alternate}#mesa-fx .duende.anda .del{animation:fx-del .34s ease-in-out infinite alternate}@keyframes fx-tras{to{transform:rotate(-27deg)}}@keyframes fx-del{to{transform:rotate(23deg)}}#mesa-fx .noel .brazo{display:none}#mesa-fx [data-b="lleva"] .lleva,#mesa-fx [data-b="shh"] .shh,#mesa-fx [data-b="baja"] .baja,#mesa-fx [data-b="chau"] .chau{display:inline}#mesa-fx .tiznado.anda .paso{animation:fx-trote .4s ease-in-out infinite alternate}#mesa-fx .tiznado.anda .tras{animation:fx-tras .4s ease-in-out infinite alternate}#mesa-fx .tiznado.anda .del{animation:fx-del .4s ease-in-out infinite alternate}#mesa-fx .mama.anda .bt{animation:fx-bt .45s ease-in-out infinite alternate}#mesa-fx .mama.anda .bd{animation:fx-bd .45s ease-in-out infinite alternate}@keyframes fx-bt{to{transform:rotate(-20deg)}}@keyframes fx-bd{to{transform:rotate(17deg)}}
+/* caminata: --pt es lo que dura un paso (lo calcula pasoDe según la distancia). Cada pierna cruza a la otra: una apoya y va para atrás mientras la otra se levanta y pasa adelante */
+#mesa-fx .anda .paso{animation:fx-sube calc(var(--pt,.5s)/2) ease-out infinite alternate}@keyframes fx-sube{to{transform:translateY(-2.8px)}}#mesa-fx .anda .tras{animation:fx-tras calc(var(--pt,.5s)*2) linear infinite}#mesa-fx .anda .del{animation:fx-del calc(var(--pt,.5s)*2) linear infinite}
+@keyframes fx-tras{0%,100%{transform:rotate(0)}25%{transform:translateY(-26px) rotate(calc(var(--g,42deg)/-2))}50%{transform:rotate(calc(var(--g,42deg)*-1))}}@keyframes fx-del{0%,100%{transform:rotate(0)}25%{transform:translateY(-10px) rotate(calc(var(--g,42deg)/2))}50%{transform:translateY(-14px) rotate(var(--g,42deg))}75%{transform:translateY(-26px) rotate(calc(var(--g,42deg)/2))}}#mesa-fx .tiznado{--g:32deg}
+#mesa-fx .mama.arma .paso{animation:fx-trote .4s ease-in-out infinite alternate}@keyframes fx-trote{from{transform:translateY(0) rotate(1deg)}to{transform:translateY(-2.5px) rotate(-1.5deg)}}#mesa-fx .noel .brazo{display:none}#mesa-fx [data-b="lleva"] .lleva,#mesa-fx [data-b="shh"] .shh,#mesa-fx [data-b="baja"] .baja,#mesa-fx [data-b="chau"] .chau{display:inline}
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
-#mesa-fx .mama.anda .paso{animation:fx-paso .45s ease-in-out infinite alternate}@keyframes fx-paso{from{transform:rotate(-1deg)}to{transform:rotate(1.2deg) translateY(-1.5px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
 #mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
@@ -1628,6 +1630,8 @@ function fxNoel(){
     return `<image href="fondos/nav-${arch}.webp?v=1" x="${x-cel*ancho}" y="${y0}" width="${ancho*x0.length}" height="${alto}" preserveAspectRatio="none" clip-path="url(#${id})"/>`};
   const mueve=(clase,x,y,dentro,extra="")=>`<g class="${clase}" style="transform-origin:${x}px ${y}px;${extra}">${dentro}</g>`,sombra=(rx,op=.45)=>`<ellipse cx="0" cy="0" rx="${rx}" ry="${(rx*.15).toFixed(1)}" fill="#0a1226" opacity="${op}"/>`;
   const pose=(clase,esc,x,y,dentro)=>`<g class="brazo ${clase}"><g transform="scale(${esc}) translate(${-x} ${-y})">${dentro}</g></g>`;
+  // las dos piernas giran desde la misma cadera (x,y); "relleno" completa lo que en la foto tapaba la ropa o la otra pierna
+  const piernas=(x,y,color,atras,adel)=>[["del",adel],["tras",atras]].map(([c,[relleno,foto]])=>mueve("pierna "+c,x,y,`<polygon points="${relleno.map(p=>p.join(",")).join(" ")}" fill="${color}"/>`+foto)).join("");
   // --- renos ---
   const R=hoja("reno",530,435,212,[70,518,1090]);
   const galopa=(x,q)=>{const t="animation-delay:-"+q+"s";return `<g transform="translate(${x} -52) scale(.27) translate(-518 -212)"><g class="brinca" style="${t}">${mueve("tranco atras",690,475,R(1,[[518,646],[518,540],[600,474],[640,440],[720,440],[738,505],[700,545],[640,646]]),t)}${mueve("tranco adel",880,480,R(1,[[830,505],[850,440],[930,440],[950,480],[1046,535],[1046,646],[850,646],[858,540]]),t)}${R(1,[[519,212],[1047,212],[1047,470],[935,478],[905,490],[830,512],[730,502],[700,492],[640,480],[606,472],[519,470]])}</g></g>`};
@@ -1638,22 +1642,22 @@ function fxNoel(){
   const casa=`<g class="adentro"><path d="M339 496H382V604L339 606z" fill="url(#noel-luz)"/></g><g class="hoja"><image href="fondos/navidad-puerta.jpg?v=1" x="338.8" y="495.9" width="44.1" height="110" preserveAspectRatio="none"/></g>`;
   // --- Mamá Noel ---
   const M=hoja("mama",400,745,85,[90,575,1060]);
-  const anda=(cel,dx)=>{const p=L=>L.map(([a,b])=>[a+dx,b]);return mueve("pierna bt",235+dx,590,M(cel,p([[130,830],[130,760],[165,700],[290,700],[290,830]])))+mueve("pierna bd",300+dx,590,M(cel,p([[291,830],[291,700],[420,700],[470,770],[470,830]])))+M(cel,p([[91,86],[485,86],[485,700],[446,722],[400,737],[330,743],[260,740],[190,729],[150,716],[125,700],[91,700]]))};
+  const anda=(cel,dx)=>{const p=L=>L.map(([a,b])=>[a+dx,b]);return piernas(295+dx,590,"#1a0e0a",[p([[205,745],[250,745],[300,600],[270,600]]),M(cel,p([[186,727],[225,731],[262,738],[266,830],[130,830],[130,760],[180,745]]))],[p([[333,745],[380,745],[320,600],[290,600]]),M(cel,p([[322,742],[388,737],[402,775],[470,800],[470,830],[315,830],[322,770]]))])+M(cel,p([[91,86],[485,86],[485,700],[446,720],[410,728],[385,732],[330,738],[255,734],[190,722],[150,714],[125,700],[91,700]]))};
   const mama=`<g class="mama">${sombra(26)}<g class="paso">${pose("baja",.15,290,818,anda(0,0))}${pose("lleva",.15,755,818,anda(1,465))}${pose("chau",.15,1267,820,M(2,[[1147,86],[1459,86],[1459,829],[1061,829],[1061,242],[1100,232],[1146,236]])+mueve("mano",1105,232,M(2,[[1061,86],[1147,86],[1146,236],[1100,244],[1061,242]])))}</g></g>`;
   const regalo=`<image href="fondos/nav-regalo.webp?v=1" x="-13" y="-30" width="26" height="31"/>`;
   // --- muñeco de nieve, en tres partes ---
   const N=hoja("muneco",895,1150,225,[345]),muneco=`<g class="cosa muneco">${sombra(30)}${[["m1",[[346,940],[1239,940],[1239,1375],[346,1375]]],["m2",[[346,500],[600,500],[600,690],[965,690],[985,500],[1239,500],[1239,800],[1030,850],[1000,965],[590,965],[560,850],[346,800]]],["m3",[[570,225],[960,225],[975,700],[740,705],[596,712],[596,600],[570,500]]]].map(([c,p])=>`<g class="${c}"><g transform="scale(.09) translate(-800 -1362)">${N(0,p)}</g></g>`).join("")}</g>`;
   // --- el duende ---
   const D=hoja("duende",345,590,160,[140,625,1085]),X=(x,L)=>L.map(([a,b])=>[a+x,b+160]);
-  const pasea=(cel,x,t,d,c)=>`<ellipse cx="${x+165}" cy="562" rx="72" ry="26" fill="#14241a"/>`+mueve("pierna tras",x+130,550,D(cel,X(x,t)))+mueve("pierna del",x+205,558,D(cel,X(x,d)))+D(cel,X(x,c));
-  const duende=`<g class="cosa duende">${sombra(30)}<g class="paso">${pose("baja",.19,310,732,pasea(0,140,[[86,388],[175,407],[165,430],[165,590],[0,590],[0,500],[80,440]],[[175,407],[192,411],[243,396],[262,420],[344,450],[344,590],[165,590],[165,430]],[[0,0],[345,0],[345,395],[243,398],[192,413],[38,370],[0,370]]))}${pose("lleva",.19,800,732,pasea(1,625,[[88,386],[180,397],[172,430],[165,590],[1,590],[1,500],[82,440]],[[180,395],[213,398],[240,391],[262,420],[345,450],[345,590],[165,590],[172,430]],[[1,0],[345,0],[345,392],[240,393],[213,400],[44,381],[1,381]]))}${pose("shh",.19,1293,732,D(2))}</g></g>`;
+  const pasea=(cel,x,t,d,c)=>`<ellipse cx="${x+165}" cy="552" rx="52" ry="26" fill="#14241a"/>`+piernas(x+165,490,"#0c1610",[X(x,[[88,396],[161,423],[195,405],[180,350],[105,330]]),D(cel,X(x,t))],[X(x,[[161,424],[190,440],[228,406],[188,372],[135,350],[132,400]]),D(cel,X(x,d))])+D(cel,X(x,c));
+  const duende=`<g class="cosa duende">${sombra(30)}<g class="paso">${pose("baja",.19,310,732,pasea(0,140,[[88,396],[130,404],[175,414],[165,430],[165,590],[0,590],[0,500],[80,440]],[[175,414],[192,417],[238,404],[262,420],[344,450],[344,590],[165,590],[165,430]],[[0,0],[345,0],[345,395],[243,401],[192,416],[130,404],[86,395],[38,373],[0,370]]))}${pose("lleva",.19,800,732,pasea(1,625,[[90,394],[180,402],[172,430],[165,590],[1,590],[1,500],[82,440]],[[180,402],[213,404],[234,402],[262,420],[345,450],[345,590],[165,590],[172,430]],[[1,0],[345,0],[345,392],[242,396],[213,403],[180,401],[90,393],[44,383],[1,381]]))}${pose("shh",.19,1293,732,D(2))}</g></g>`;
   // --- el reno dormilón ---
   const zeta=[0,1,2].map(i=>`<text class="zeta" style="animation-delay:${-i*1.1}s" x="66" y="-52" font-size="20" font-weight="800" fill="#DCE8FF">Z</text>`).join("");
   const dormilon=`<g class="cosa dormilon">${sombra(62)}<g class="parado"><g transform="scale(.3) translate(-285 -640)">${mueve("pata b",185,490,R(0,[[178,490],[190,455],[235,455],[235,510],[212,560],[248,646],[150,646],[140,580],[142,540]]))}${mueve("pata",355,490,R(0,[[335,455],[378,455],[398,646],[337,646],[331,560]]))}${mueve("pata",140,490,R(0,[[71,646],[71,540],[100,455],[190,455],[178,490],[142,540],[140,580],[150,646]]))}${mueve("pata b",310,490,R(0,[[280,646],[285,455],[335,455],[331,560],[337,646]]))}${R(0,[[71,212],[519,212],[519,520],[395,520],[335,508],[290,500],[250,503],[190,492],[175,500],[100,487],[71,487]])}</g></g><g class="echado"><g class="respira"><g transform="scale(.3) translate(-1315 -636)">${R(2)}</g></g>${zeta}</g></g>`;
   // --- Papá Noel suelto: trabado en la chimenea y todo tiznado ---
   const P=hoja("papa",410,700,120,[115,610,1130]);
   const trabado=`<g class="cosa trabado"><g transform="scale(.2) translate(-318 -812)">${P(0,[[215,121],[430,121],[438,262],[480,272],[524,262],[524,819],[116,819],[116,272],[165,276],[214,262]])}${mueve("mano",165,262,P(0,[[116,121],[213,121],[213,262],[165,276],[116,272]]))}${mueve("mano",480,258,P(0,[[431,121],[524,121],[524,262],[480,272],[438,262]]),"animation-delay:-.35s")}</g></g>`;
-  const tiznado=`<g class="cosa tiznado">${sombra(26)}<g class="paso">${pose("baja",.145,1290,812,mueve("pierna tras",1250,570,P(2,[[1190,560],[1290,560],[1292,660],[1270,819],[1131,819],[1131,700],[1190,640]]))+mueve("pierna del",1335,575,P(2,[[1290,560],[1388,560],[1400,660],[1470,740],[1470,819],[1270,819],[1292,660]]))+P(2,[[1131,121],[1539,121],[1539,560],[1412,570],[1390,574],[1290,574],[1220,564],[1155,548],[1131,548]]))}${pose("chau",.145,812,812,P(1,[[735,121],[1019,121],[1019,819],[611,819],[611,285],[665,288],[710,268],[735,180]])+mueve("mano",670,275,P(1,[[611,121],[735,121],[735,180],[710,268],[665,288],[611,285]])))}</g></g>`;
+  const tiznado=`<g class="cosa tiznado">${sombra(26)}<g class="paso">${pose("baja",.145,1290,812,piernas(1296,530,"#33060c",[[[1198,562],[1290,664],[1340,574],[1340,490],[1215,490]],P(2,[[1190,560],[1337,574],[1290,664],[1270,819],[1131,819],[1131,640]])],[[[1290,664],[1340,650],[1386,580],[1375,490],[1240,490],[1258,600]],P(2,[[1337,577],[1376,577],[1394,600],[1400,660],[1470,740],[1470,819],[1270,819],[1290,664]])])+P(2,[[1131,121],[1539,121],[1539,560],[1412,571],[1390,573],[1330,575],[1290,570],[1220,560],[1155,546],[1131,548]]))}${pose("chau",.145,812,812,P(1,[[735,121],[1019,121],[1019,819],[611,819],[611,285],[665,288],[710,268],[735,180]])+mueve("mano",670,275,P(1,[[611,121],[735,121],[735,180],[710,268],[665,288],[611,285]])))}</g></g>`;
   const humo=[[-9,0,11],[8,-3,12],[0,-12,14],[-14,-15,9],[14,-17,9]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#8F92A8"/>`).join("");
   return `<svg class="noel" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><defs><clipPath id="noel-techo"><rect x="0" y="-300" width="1600" height="652"/></clipPath><linearGradient id="noel-luz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9812F"/><stop offset=".55" stop-color="#FFCB74"/><stop offset="1" stop-color="#D98E3C"/></linearGradient>${recortes}</defs><g transform="translate(0 300)">${trineo}<g clip-path="url(#noel-techo)">${trabado}</g><g class="cosa humo">${humo}</g>${casa}${tiznado}${dormilon}${duende}<g class="cosa regalito">${sombra(15)}${regalo}</g>${muneco}${mama}<circle class="cosa bola" r="8" fill="#fff"/></g></svg>`;
 }
@@ -1684,11 +1688,14 @@ function volar(svg,cual){
 const MAMA=["regalo","arbol","saluda","muneco","nieve"];
 /* Sorpresas: entran en el mismo sorteo que Mamá Noel, así nunca se pisan entre ellas */
 const SORPRESAS=["duende","dormilon","chimenea"];
+/* cuánto dura cada paso para que el pie apoyado no patine: largo = lo que avanza con un paso; siempre un número par, así termina en la misma pose en que quedó la foto */
+const LARGO={duende:33,tiznado:23,mama:25};
+function pasoDe(e,largo,a,b,ms){const n=ms*largo*(a[2]+b[2])/2/Math.hypot(b[0]-a[0],b[1]-a[1]);e.style.setProperty("--pt",ms/Math.max(2,2*Math.round(ms/Math.min(700,Math.max(360,n))/2))+"ms")}
 async function sorpresa(svg,que,vivo){
   const $=c=>svg.querySelector(c),T=([x,y,k,s=1])=>`translate(${x}px,${y}px) scale(${k*s},${k})`,espera=ms=>new Promise((ok,no)=>setTimeout(()=>vivo()?ok():no(new Error("fin")),ms));
   const anima=(c,K,ms,easing="linear")=>$(c).animate(K,{duration:ms,easing,fill:"forwards"}),ver=(c,a,ms=1)=>anima(c,[{opacity:a},{opacity:a}],ms);
   // caminata: s=-1 mira para la izquierda
-  const ir=async(c,a,b,ms)=>{$(c).classList.add("anda");anima(c,[{opacity:1,transform:T(a)},{opacity:1,transform:T(b)}],ms);await espera(ms);$(c).classList.remove("anda")};
+  const ir=async(c,a,b,ms)=>{pasoDe($(c),LARGO[c.slice(1)]||30,a,b,ms);$(c).classList.add("anda");anima(c,[{opacity:1,transform:T(a)},{opacity:1,transform:T(b)}],ms);await espera(ms);$(c).classList.remove("anda")};
   if(que==="duende"){
     const d=$(".duende"),brazo=b=>{d.dataset.b=b};brazo("baja");
     await ir(".duende",[-120,850,1.95],[330,850,1.95],4200);await espera(900);                   // entra en puntas de pie y mira
@@ -1718,7 +1725,7 @@ async function mamaHace(svg,que,vivo){
   const espera=ms=>new Promise((ok,no)=>setTimeout(()=>vivo()?ok():no(new Error("fin")),ms));
   const anima=(e,k,ms,easing="ease-in-out")=>{e.animate(k,{duration:ms,easing,fill:"forwards"})};
   const brazo=b=>{m.dataset.b=b};
-  const ir=async(a,ms)=>{const s=a[0]<pos[0]?-1:1;m.classList.add("anda");anima(m,[{transform:T(pos,s),opacity:1},{transform:T(a,s),opacity:1}],ms,"linear");pos=a;await espera(ms);m.classList.remove("anda")};
+  const ir=async(a,ms)=>{const s=a[0]<pos[0]?-1:1;pasoDe(m,LARGO.mama,pos,a,ms);m.classList.add("anda");anima(m,[{transform:T(pos,s),opacity:1},{transform:T(a,s),opacity:1}],ms,"linear");pos=a;await espera(ms);m.classList.remove("anda")};
   const hoja=(de,a)=>anima($(".hoja"),[{transform:`scaleX(${de})`},{transform:`scaleX(${a})`}],700);
   const pone=(c,x,y,k=1)=>anima($(c),[{opacity:0,transform:T([x,y-26,k])},{opacity:1,transform:T([x,y,k])}],450,"ease-in");
   const saca=c=>anima($(c),[{opacity:getComputedStyle($(c)).opacity},{opacity:0}],1500);
@@ -1732,7 +1739,7 @@ async function mamaHace(svg,que,vivo){
     if(que==="regalo"){pone(".regalito",480,882,2.2)}
     if(que==="muneco"){
       const c=[".m1",".m2",".m3"];c.forEach(x=>anima($(x),[{opacity:0},{opacity:0}],1));anima($(".muneco"),[{opacity:1,transform:T([565,880,2.1])},{opacity:1,transform:T([565,880,2.1])}],1);
-      m.classList.add("anda");for(const x of c){await espera(1100);anima($(x),[{opacity:0,transform:"translate(0px,-22px)"},{opacity:1,transform:"translate(0px,0px)"}],500,"ease-in")}await espera(700);m.classList.remove("anda");
+      m.classList.add("arma");for(const x of c){await espera(1100);anima($(x),[{opacity:0,transform:"translate(0px,-22px)"},{opacity:1,transform:"translate(0px,0px)"}],500,"ease-in")}await espera(700);m.classList.remove("arma");
     }
     if(que==="nieve")for(let i=0;i<4;i++){
       brazo("chau");await espera(450);brazo("baja");const v=170+i*50,K=[];for(let j=0;j<=12;j++){const t=j/12;K.push({opacity:t<1?1:0,transform:`translate(${330+v*t*1.5}px,${665-380*t+590*t*t}px)`})}
@@ -1744,15 +1751,20 @@ async function mamaHace(svg,que,vivo){
   anima(m,[{opacity:1,transform:T(puerta)},{opacity:0,transform:T(puerta)}],300);await espera(300);
   hoja(.16,1);await espera(700);anima($(".adentro"),[{opacity:0},{opacity:0}],1);
 }
-/* mientras el fondo sea el navideño, los dos van apareciendo cada tanto; se sortea de una bolsa, así no se repite enseguida */
-function noelVivo(svg){
-  if(!svg)return;const vivo=()=>svg.isConnected;
-  const bolsa=L=>{let b=[],u=null;return()=>{if(!b.length){b=mezclar(L);if(b.length>1&&b[b.length-1]===u)b.unshift(b.pop())}return u=b.pop()}};
-  const mezclar=L=>{L=L.slice();for(let i=L.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[L[i],L[j]]=[L[j],L[i]]}return L};
-  const ruta=bolsa(Object.keys(RUTAS)),cosa=bolsa([...MAMA,...SORPRESAS]),azar=(a,b)=>(a+Math.random()*(b-a))*1000;
-  let enCasa=false,volando=false;const papa=()=>{if(!vivo())return;if(enCasa)return setTimeout(papa,5000);volando=true;volar(svg,ruta()).onfinish=()=>{volando=false;setTimeout(papa,azar(20,40))}};
-  const mama=()=>{if(!vivo())return;if(volando)return setTimeout(mama,3000);const q=cosa();enCasa=q==="chimenea";(SORPRESAS.includes(q)?sorpresa:mamaHace)(svg,q,vivo).then(()=>{enCasa=false;setTimeout(mama,azar(12,28))},()=>{})};
-  setTimeout(papa,5000);setTimeout(mama,20000);
+/* Mientras el fondo sea el navideño van pasando de a uno, por rondas: en cada ronda aparece una vez cada personaje, en orden sorteado.
+   El trineo y la chimenea son los dos Papá Noel, así que nunca van seguidos. */
+const mezclar=L=>{L=L.slice();for(let i=L.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[L[i],L[j]]=[L[j],L[i]]}return L};
+const bolsa=(L,choca=(a,b)=>a===b)=>{let b=[],u=null;return()=>{if(!b.length)do b=mezclar(L);while([u,...b].some((x,i,t)=>i&&choca(t[i-1],x)));return u=b.shift()}};
+const esPapa=q=>q==="trineo"||q==="chimenea";
+const turnoNavidad=bolsa(["trineo","mama",...SORPRESAS],(a,b)=>a===b||esPapa(a)&&esPapa(b)),rutaTrineo=bolsa(Object.keys(RUTAS)),cosaMama=bolsa(MAMA);
+async function noelVivo(svg){
+  if(!svg)return;const vivo=()=>svg.isConnected,espera=s=>new Promise(ok=>setTimeout(ok,s*1000));
+  await espera(5);
+  while(vivo()){
+    const q=turnoNavidad();
+    try{await(q==="trineo"?volar(svg,rutaTrineo()).finished:q==="mama"?mamaHace(svg,cosaMama(),vivo):sorpresa(svg,q,vivo))}catch(e){return} // cambió el fondo
+    await espera(8+Math.random()*8);
+  }
 }
 /* Modo Año Nuevo: fuegos artificiales, copas que brindan y un cartel con lo que falta. El 31 a la noche cuenta los últimos 10 segundos en grande. */
 function faltaAnio(ahora){ // siempre con la hora de Buenos Aires (GMT-3), aunque el aparato tenga otra zona
