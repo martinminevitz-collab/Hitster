@@ -9,6 +9,16 @@
   "robo": "ana-robo.mp4",
   "roboTam": "360x450"
  },
+ "denu": {
+  "nombre": "Denu",
+  "canje": "denu-canje.mp4",
+  "canjeTam": "360x450",
+  "festejo": "denu-festejo.mp4",
+  "festejoTam": "360x450",
+  "robo": "denu-robo.mp4",
+  "roboTam": "360x450",
+  "foto": "denu.webp"
+ },
  "dora": {
   "nombre": "Dora",
   "canje": "dora-canje.mp4",
