@@ -552,3 +552,7 @@ body .card.oro.flipwrap{box-shadow:none}
 .rnuevo .roster{margin-top:0;grid-template-columns:repeat(4,minmax(0,96px))}
 .rnuevo .rtile .rfoto img{filter:none}
 .rnuevo .rtile.on{--pc:#1ED760}
+
+/* la corona del campeón vigente (quien ganó la última partida) */
+.cor{display:inline-block;width:1.35em;height:1em;margin-right:.35em;vertical-align:-.08em;overflow:visible;filter:drop-shadow(0 1px 1px rgba(0,0,0,.5))}
+.fcor{color:#FFC93C}

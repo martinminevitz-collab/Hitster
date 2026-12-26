@@ -170,12 +170,12 @@ const Menu = (() => {
   }
   function hojaMedallas(n) {
     ED = null; const s = $("#m-hoja"), L = [...medDe(n)].sort((a, b) => b.nivel - a.nivel), c = L.filter(l => l.nivel).length;
-    s.innerHTML = `<div class="m-hbox m-hmed" role="dialog" aria-label="Medallas de ${esc(n)}"><div class="m-quien">${avatar(n)}<span><b>${esc(n)}</b><small>${c} de ${L.length} medallas · cuentan todos los juegos</small></span></div>
+    s.innerHTML = `<div class="m-hbox m-hmed" role="dialog" aria-label="Medallas de ${esc(n)}"><div class="m-quien">${avatar(n)}<span><b>${Ranking.corona(n)}${esc(n)}</b><small>${c} de ${L.length} medallas · cuentan todos los juegos</small></span></div>
       <div class="m-mlist">${L.map(l => `<div class="m-med ${l.nivel ? "m-f" + l.nivel : "m-off"}"><i class="m-md m-gr2 m-l${l.nivel}">${l.ico}</i><span><b>${esc(l.titulo)}${l.nivel ? `<em class="m-t${l.nivel}">${NIV[l.nivel]}</em>` : ""}</b><small>${esc(l.que)}</small><u class="m-b${Math.min(3, l.nivel + 1)}" style="--p:${l.nivel === 3 ? 100 : Math.min(100, Math.round(100 * l.valor / l.meta))}%"></u><small class="m-cta">${l.nivel === 3 ? `${l.valor} · ¡nivel máximo!` : `${l.valor} de ${l.meta} · ${l.meta - l.valor === 1 ? "falta" : "faltan"} ${l.meta - l.valor} para ${NIV[l.nivel + 1].toLowerCase()}`}</small></span></div>`).join("")}</div>
       <button class="m-op" data-m="cerrarhoja">Cerrar</button></div>`;
     s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
   }
-  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"} · ${f.empatadas} ${f.empatadas === 1 ? "empatada" : "empatadas"} · ${f.jugadas - f.ganadas - f.empatadas} ${f.jugadas - f.ganadas - f.empatadas === 1 ? "perdida" : "perdidas"}</small>${chipMed(f.nombre)}</span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
+  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${Ranking.corona(f.nombre)}${esc(f.nombre)}</b><small>${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"} · ${f.empatadas} ${f.empatadas === 1 ? "empatada" : "empatadas"} · ${f.jugadas - f.ganadas - f.empatadas} ${f.jugadas - f.ganadas - f.empatadas === 1 ? "perdida" : "perdidas"}</small>${chipMed(f.nombre)}</span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
   function mejores(id) {
     medallas = Ranking.logros();
     const j = juegoId(id); let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);

@@ -160,15 +160,18 @@ const Ranking = (() => {
   const local = n => leer(FOTOS, {})[clave(n)] || null;
   // en las fiestas (1 de diciembre al 6 de enero) las fotos del juego llevan gorrito (las arma tools/gorritos.mjs)
   const deJuego = n => { const c = comp[clave(n)]; return c && c.foto ? BASE + c.foto : null; };
-  // caras inventadas para los que no están en el juego (jugadores/invitado-N.webp); la elegida se comparte cuando esa persona juega
-  const CARAS = "hitster-caras", NCARAS = 8, caraURL = i => `${BASE}invitado-${i}.webp?v=1`;
-  const cara = n => { const k = clave(n), i = leer(CARAS, {})[k] || (datos().usuarios[idDe(k)] || {}).cara; return i ? caraURL(i) : null; };
+  // invitados para los que no están en el juego: 1 mujer, 2 hombre (jugadores/invitado-N.webp, y sus videos invitado-N-robo.mp4, etc.); la elegida se comparte cuando esa persona juega
+  const CARAS = "hitster-caras", NCARAS = 2, caraURL = i => `${BASE}invitado-${i}.webp?v=1`;
+  // hubo ocho caras: las que ya no están pasan a la mujer o al hombre
+  const nCara = n => { const k = clave(n), i = leer(CARAS, {})[k] || (datos().usuarios[idDe(k)] || {}).cara; return i ? ([2, 4, 6, 7].includes(i) ? 2 : 1) : 0; };
+  const cara = n => { const i = nCara(n); return i ? caraURL(i) : null; };
+  const videoInv = n => !local(n) && !comp[clave(n)] ? nCara(n) : 0;
   function ponerCara(n, i) { const c = leer(CARAS, {}); if (i) c[clave(n)] = i; else delete c[clave(n)]; escribir(CARAS, c); }
   const foto = n => local(n) || deJuego(n) || cara(n);
   // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
   const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!(deJuego(n) || cara(n)); };
-  const video = (n, tipo) => { const c = comp[clave(n)]; return c && c[tipo] ? BASE + c[tipo] + "?s=1" : null; }; // ?s=1: los videos con sonido (que no use los viejos mudos guardados)
-  const videoTam = (n, tipo) => { const c = comp[clave(n)], t = c && c[tipo + "Tam"]; return t ? t.split("x") : null; };
+  const video = (n, tipo) => { const c = comp[clave(n)]; if (c) return c[tipo] ? BASE + c[tipo] + "?s=1" : null; const i = videoInv(n); return i ? `${BASE}invitado-${i}-${tipo}.mp4?v=1` : null; }; // ?s=1: los videos con sonido (que no use los viejos mudos guardados)
+  const videoTam = (n, tipo) => { const c = comp[clave(n)], t = c && c[tipo + "Tam"]; return t ? t.split("x") : videoInv(n) ? ["360", "480"] : null; };
   // los que no juegan pero aparecen con alguien (Pipe con Marto y Sofi): "acompana" en jugadores.json
   const acompanantes = n => Object.values(comp).filter(c => (c.acompana || []).some(x => clave(x) === clave(n))).map(c => c.nombre);
   function ponerFoto(n, dataUrl) { const f = leer(FOTOS, {}); if (dataUrl) f[clave(n)] = dataUrl; else delete f[clave(n)]; escribir(FOTOS, f); avisar(); }
@@ -245,9 +248,22 @@ const Ranking = (() => {
       const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)], desde: nivel ? metas[nivel - 1] : 0 }; })]));
   }
 
+  /* La corona: la tiene quien ganó la última partida. Un empate o el triunfo de alguien sin nombre no la mueven. */
+  let camp = { de: null, n: null };
+  function campeon() {
+    const crudo = localStorage.getItem(LOCAL);
+    if (crudo !== camp.de) {
+      let u = null;
+      for (const p of Object.values(datos().partidas)) { const g = (p.jugadores || []).find(j => j.gano && !porDefecto(j.nombre)); if (g && (!u || String(p.fecha) > String(u.f))) u = { f: p.fecha, n: g.nombre }; }
+      camp = { de: crudo, n: u && u.n };
+    }
+    return camp.n;
+  }
+  const corona = n => campeon() && clave(n) === clave(campeon()) ? '<svg class="cor" viewBox="0 0 24 18" role="img" aria-label="Campeón vigente"><path d="M2 4.5 7 9l5-8 5 8 5-4.5-2 9.5H4z" fill="#FFC93C" stroke="#8A5A00" stroke-width="1" stroke-linejoin="round"/><path d="M4 15.2h16v2H4z" fill="#E8A317"/><circle cx="12" cy="10.5" r="1.5" fill="#E23D4B"/></svg>' : "";
+
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { ponerCara, caraURL, NCARAS, registrar, guardarPartida, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { campeon, corona, ponerCara, caraURL, NCARAS, registrar, guardarPartida, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();
