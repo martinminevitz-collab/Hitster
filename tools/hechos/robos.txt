@@ -1,0 +1,80 @@
+# nombre: Robos, estafas y fugas
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El robo del siglo | 2006 | Roban el Banco Río de Acassuso y se escapan en un gomón por un túnel | Dejaron un cartel: «En barrio de ricachones, sin armas ni rencores».
+Se roban la Gioconda | 1911 | Se roban «La Gioconda» del Louvre | La encontraron dos años después en Italia.
+Robo de joyas en el Louvre | 2025 | Unos ladrones se llevan joyas de la corona del Louvre en menos de ocho minutos, en pleno día | Entraron por una ventana con un montacargas.
+La estafa de Madoff | 2008 | Detienen a Bernie Madoff por la estafa piramidal más grande de la historia | Lo condenaron a 150 años de cárcel.
+La fuga de Carlos Ghosn | 2019 | El exjefe de Nissan se escapa de Japón escondido en una caja de equipos de música | Era Carlos Ghosn y terminó en el Líbano.
+El túnel del Chapo | 2015 | El Chapo Guzmán se escapa de la cárcel por un túnel que empezaba en la ducha | Tenía una moto sobre rieles.
+El asalto al tren correo | 1963 | Asaltan el tren correo que iba de Glasgow a Londres | Se llevaron más de dos millones y medio de libras.
+D. B. Cooper | 1971 | Un hombre secuestra un avión, cobra el rescate y salta en paracaídas en plena noche | Lo llaman D. B. Cooper y nunca se supo quién era.
+La fuga de Alcatraz | 1962 | Tres presos se escapan de Alcatraz y dejan cabezas falsas en las camas | Nunca los encontraron.
+El museo de Boston | 1990 | Dos ladrones disfrazados de policías roban trece obras de un museo de Boston | Los marcos vacíos siguen colgados.
+Se roban El grito | 1994 | Se roban «El grito» de Munch el mismo día que empiezan los Juegos Olímpicos de Invierno | Dejaron una nota: «Gracias por la mala seguridad».
+El Banco Central de Fortaleza | 2005 | Roban el Banco Central de Fortaleza, en Brasil, con un túnel de ochenta metros | Para taparlo pusieron un negocio de pasto sintético.
+Los diamantes de Amberes | 2003 | Roban más de cien cajas de seguridad en el centro de diamantes de Amberes | A uno lo descubrieron por un sánguche a medio comer.
+Los jubilados de Hatton Garden | 2015 | Una banda de jubilados roba las cajas de seguridad de Hatton Garden, en Londres | Uno llegaba en colectivo con el pase gratis.
+Los Van Gogh robados | 2002 | Roban dos cuadros del museo Van Gogh con una escalera apoyada en el techo | Aparecieron catorce años después, en Italia.
+El museo de México | 1985 | Roban más de cien piezas del Museo de Antropología de México en Nochebuena | Eran dos estudiantes de veterinaria.
+Robo en el Bellas Artes | 1980 | Roban cuadros de Renoir y Cézanne del Museo de Bellas Artes de Buenos Aires en Navidad | Tres de los cuadros aparecieron más de veinte años después.
+Carlo Ponzi | 1920 | Detienen a Carlo Ponzi, el que le dio nombre a las estafas piramidales | Prometía ganar un cincuenta por ciento en 45 días.
+Venden la Torre Eiffel | 1925 | Un estafador vende la Torre Eiffel como chatarra | Era Victor Lustig. Le salió tan bien que lo intentó de nuevo.
+El falso Vermeer | 1945 | Un pintor holandés confiesa que el Vermeer que le vendió a un jerarca nazi era falso | Era Han van Meegeren, y lo tomaron por un héroe.
+El hombre de Piltdown | 1953 | Descubren que el hombre de Piltdown, el «eslabón perdido», era un fraude | Era un cráneo humano con mandíbula de orangután.
+Las hadas de Cottingley | 1917 | Dos primas inglesas sacan fotos con «hadas» y medio mundo les cree | Eran dibujos recortados. Las defendió el autor de Sherlock Holmes.
+Theranos | 2022 | Condenan a Elizabeth Holmes por el fraude de los análisis con una gota de sangre | Su empresa, Theranos, había llegado a valer 9.000 millones de dólares.
+La falsa heredera | 2017 | Detienen a Anna Delvey, la falsa heredera que estafó a la alta sociedad de Nueva York | Netflix hizo la serie «Inventando a Anna».
+El estafador de Tinder | 2022 | Se estrena en Netflix «El estafador de Tinder» | Decía ser hijo de un magnate de los diamantes.
+La quiebra de Mt. Gox | 2014 | Quiebra Mt. Gox, el sitio de bitcoins más grande, después de perder cientos de miles de monedas | Había empezado como un sitio de cartas de «Magic».
+El hackeo a Bangladesh | 2016 | Unos hackers le roban 81 millones de dólares al banco central de Bangladesh | Querían mil millones, pero un error de tipeo levantó sospechas.
+El hackeo a Sony Pictures | 2014 | Hackean Sony Pictures y publican sus mails y películas sin estrenar | Culparon a Corea del Norte, por la comedia «The Interview».
+El hackeo de Ashley Madison | 2015 | Hackean Ashley Madison, el sitio para infieles, y publican los datos de sus usuarios | Eran más de treinta millones de cuentas.
+PlayStation fuera de línea | 2011 | Hackean la red de PlayStation y la dejan más de tres semanas sin funcionar | Afectó a 77 millones de cuentas.
+El tesoro de Dresde | 2019 | Roban joyas de la Bóveda Verde del palacio de Dresde, en Alemania | Recuperaron casi todas tres años después.
+La moneda de cien kilos | 2017 | Se roban una moneda de oro de cien kilos de un museo de Berlín | La sacaron en una carretilla y nunca apareció.
+El inodoro de oro | 2019 | Se roban un inodoro de oro macizo de un palacio inglés | Era una obra de arte y se podía usar.
+El Códice Calixtino | 2011 | Se roban el Códice Calixtino de la catedral de Santiago de Compostela | Lo tenía en un garaje un electricista que había trabajado ahí.
+El sable de San Martín | 1963 | Se roban por primera vez el sable corvo de San Martín del Museo Histórico Nacional | Fue la Juventud Peronista, que pedía la vuelta de Perón.
+Las manos de Perón | 1987 | Abren la tumba de Perón y le roban las manos | Pidieron ocho millones de dólares. Nunca aparecieron.
+El cajón de Chaplin | 1978 | Se roban el cajón de Charles Chaplin para pedir rescate | La viuda se negó a pagar: «A Charlie le parecería ridículo».
+La fuga de Punta Carretas | 1971 | Más de cien presos se escapan por un túnel de la cárcel de Punta Carretas, en Montevideo | Hoy en ese lugar hay un shopping.
+La fuga en helicóptero | 2018 | Un preso se escapa en helicóptero de una cárcel cerca de París | Era Rédoine Faïd, y ya era su segunda fuga.
+La gran evasión | 1944 | Setenta y seis prisioneros se escapan por un túnel de un campo alemán | Inspiró la película «El gran escape», con Steve McQueen.
+La fuga de Casanova | 1756 | Casanova se escapa de la cárcel de Venecia por los techos | Después escribió un libro contando cómo lo hizo.
+La pistola de madera | 1934 | John Dillinger se escapa de la cárcel, según él, con una pistola de madera | Huyó en el auto de la sheriff.
+Butch Cassidy en la Patagonia | 1905 | Asaltan el banco de Río Gallegos, y sospechan de la banda de Butch Cassidy | Butch Cassidy vivió unos años en Cholila, Chubut.
+La fuga del Gordo Valor | 1994 | El Gordo Valor se escapa de la cárcel de Devoto | Bajaron por una soga hecha con sábanas.
+La triple fuga | 2015 | Los hermanos Lanatta y Víctor Schillaci se escapan de la cárcel de General Alvear | Los buscaron durante dos semanas.
+Generación Zoe | 2022 | Detienen a Leonardo Cositorto, el líder de Generación Zoe | Lo encontraron en República Dominicana.
+El Turco | 1770 | Presentan una máquina que juega al ajedrez sola, pero tenía a una persona escondida adentro | Le decían «El Turco» y le ganó a Napoleón.
+La vida en la Luna | 1835 | Un diario de Nueva York publica que hay hombres murciélago viviendo en la Luna | Era un invento para vender más ejemplares.
+El collar de la reina | 1785 | Estalla en Francia la estafa del collar de diamantes, que ensucia a María Antonieta | Ella no había tenido nada que ver.
+Las joyas de la Corona | 1671 | Thomas Blood intenta robarse las joyas de la Corona inglesa de la Torre de Londres | El rey lo perdonó y hasta le dio tierras.
+El país inventado | 1822 | Un escocés vende tierras de Poyais, un país que no existía | Dos barcos llenos de gente viajaron para mudarse ahí.
+La caída del Barings | 1995 | Un solo empleado funde al Barings, uno de los bancos más antiguos de Inglaterra | Era Nick Leeson, de 28 años.
+El escándalo de Parmalat | 2003 | Quiebra Parmalat y descubren que le faltaban miles de millones | Un documento bancario clave era falso.
+El falso primo de Weah | 1996 | Un jugador amateur debuta en la Premier League gracias a un llamado falso de George Weah | Ali Dia jugó 53 minutos en el Southampton.
+La espada tramposa | 1976 | Descubren a un esgrimista olímpico con un botón en la espada para sumar puntos | Era el soviético Boris Onishchenko, en Montreal.
+Los Pink Panthers en Dubái | 2007 | Los Pink Panthers entran con dos autos a un shopping de Dubái y roban una joyería | El golpe duró menos de tres minutos.
+Las joyas de Cannes | 2013 | Un ladrón solo se lleva más de cien millones de euros en joyas de un hotel de Cannes | En ese hotel se filmó «Para atrapar al ladrón».
+Las cloacas de Niza | 1976 | Roban un banco de Niza entrando por las cloacas | Escribieron en la pared: «Sin armas, sin odio y sin violencia».
+El síndrome de Estocolmo | 1973 | En un robo con rehenes en un banco sueco nace la frase «síndrome de Estocolmo» | Los rehenes defendían a los ladrones.
+Las tres toneladas de oro | 1983 | Unos ladrones buscan plata en un depósito de Heathrow y encuentran tres toneladas de oro | Fue el robo de Brink's-Mat, en Londres.
+El robo a Lufthansa | 1978 | Roban casi seis millones de dólares de Lufthansa en el aeropuerto de Nueva York | Es el golpe de la película «Buenos muchachos».
+El oro de Toronto | 2023 | Se roban más de seis mil lingotes de oro del aeropuerto de Toronto | Los retiraron con un papel falso.
+El robo del jarabe | 2012 | Descubren que faltan casi tres mil toneladas de jarabe de arce en Canadá | Habían rellenado los barriles con agua.
+Los zapatitos rojos | 2005 | Se roban los zapatos rojos de Dorothy, de «El mago de Oz» | El FBI los encontró trece años después.
+El cerebro de Einstein | 1955 | Un médico se lleva a escondidas el cerebro de Einstein | Lo guardó más de cuarenta años en frascos.
+La Piedra del Destino | 1950 | Cuatro estudiantes escoceses se roban la Piedra del Destino de la abadía de Westminster | Fue en Navidad, y se les partió en dos.
+La cabeza de la Sirenita | 1964 | Le cortan y se roban por primera vez la cabeza a la Sirenita de Copenhague | Nunca apareció: la que tiene es una copia.
+Los Oscar perdidos | 2000 | Se roban 55 estatuillas del Oscar pocos días antes de la ceremonia | Un hombre encontró casi todas al lado de un tacho de basura.
+El Goya del colectivero | 1961 | Se roban un Goya de la National Gallery de Londres | Se entregó un colectivero jubilado, que pedía tele gratis para los viejos.
+La biografía falsa | 1972 | Un escritor confiesa que inventó la autobiografía del millonario Howard Hughes | Clifford Irving fue preso.
+El hackeo a los famosos | 2020 | Hackean las cuentas de Twitter de Obama, Bill Gates y Elon Musk para pedir bitcoins | Uno de los responsables tenía 17 años.
+Cae Kevin Mitnick | 1995 | El FBI detiene a Kevin Mitnick, el hacker más buscado | Después trabajó como asesor de seguridad.
+La falsa Anastasia | 1994 | Un análisis de ADN demuestra que Anna Anderson no era la princesa Anastasia | Lo había asegurado durante más de sesenta años.
+El capitán de Köpenick | 1906 | Un zapatero se disfraza de capitán y se lleva la plata de una municipalidad | Hasta le hicieron caso los soldados. Fue en Köpenick, Alemania.
+El perro Pickles | 1966 | Un perro encuentra la Copa del Mundo que habían robado en Londres | Se llamaba Pickles. Estaba envuelta en diario, bajo un arbusto.
+La Jules Rimet | 1983 | Se roban para siempre la copa Jules Rimet, en Río de Janeiro | Brasil se la había quedado por ganar tres Mundiales.
+El banco central de Irak | 2003 | Se llevan casi mil millones de dólares del Banco Central de Irak horas antes de la guerra | Los cargaron en tres camiones, por orden de Saddam Hussein.

@@ -77,6 +77,10 @@
    "nombre": "Récords y primeras veces"
   },
   {
+   "id": "hechos-robos",
+   "nombre": "Robos, estafas y fugas"
+  },
+  {
    "id": "hechos-tecnologia",
    "nombre": "Tecnología"
   },
@@ -13026,7 +13030,7 @@
    "anio": 2008,
    "titular": "Detienen a Bernie Madoff por la estafa piramidal más grande de la historia",
    "dato": "Lo condenaron a 150 años de cárcel.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-papelones-031.mp3?h=116bb708",
    "decir": "Detienen a Bérni Méidof por la estafa piramidal más grande de la historia"
   },
@@ -13070,8 +13074,9 @@
    "anio": 2006,
    "titular": "Roban el Banco Río de Acassuso y se escapan en un gomón por un túnel",
    "dato": "Dejaron un cartel: «En barrio de ricachones, sin armas ni rencores».",
-   "fuera": false,
-   "voz": "voz/hechos-papelones-035.mp3?h=2e11301c"
+   "fuera": true,
+   "voz": "voz/hechos-papelones-035.mp3?h=2e11301c",
+   "decir": "Roban el Banco Río de Acasúso y se escapan en un gomón por un túnel"
   },
   {
    "id": "hechos-papelones-036",
@@ -13080,7 +13085,7 @@
    "anio": 1911,
    "titular": "Se roban «La Gioconda» del Louvre",
    "dato": "La encontraron dos años después en Italia.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-papelones-036.mp3?h=386962ca",
    "decir": "Se roban «La Gioconda» del Luvr"
   },
@@ -13091,7 +13096,7 @@
    "anio": 2025,
    "titular": "Unos ladrones se llevan joyas de la corona del Louvre en menos de ocho minutos, en pleno día",
    "dato": "Entraron por una ventana con un montacargas.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-papelones-037.mp3?h=9d0c5909",
    "decir": "Unos ladrones se llevan joyas de la corona del Luvr en menos de ocho minutos, en pleno día"
   },
@@ -13154,7 +13159,7 @@
    "anio": 2019,
    "titular": "El exjefe de Nissan se escapa de Japón escondido en una caja de equipos de música",
    "dato": "Era Carlos Ghosn y terminó en el Líbano.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-papelones-043.mp3?h=ea9e4bb9",
    "decir": "El exjefe de Nísan se escapa de Japón escondido en una caja de equipos de música"
   },
@@ -13165,7 +13170,7 @@
    "anio": 2015,
    "titular": "El Chapo Guzmán se escapa de la cárcel por un túnel que empezaba en la ducha",
    "dato": "Tenía una moto sobre rieles.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-papelones-044.mp3?h=43777203"
   },
   {
@@ -13751,6 +13756,818 @@
    "dato": "Flota sobre imanes.",
    "fuera": false,
    "voz": "voz/hechos-records-050.mp3?h=7ead1046"
+  },
+  {
+   "id": "hechos-robos-001",
+   "mazo": "hechos-robos",
+   "titulo": "El robo del siglo",
+   "anio": 2006,
+   "titular": "Roban el Banco Río de Acassuso y se escapan en un gomón por un túnel",
+   "dato": "Dejaron un cartel: «En barrio de ricachones, sin armas ni rencores».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-001.mp3?h=6aa56c44",
+   "decir": "Roban el Banco Río de Acasúso y se escapan en un gomón por un túnel"
+  },
+  {
+   "id": "hechos-robos-002",
+   "mazo": "hechos-robos",
+   "titulo": "Se roban la Gioconda",
+   "anio": 1911,
+   "titular": "Se roban «La Gioconda» del Louvre",
+   "dato": "La encontraron dos años después en Italia.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-002.mp3?h=386962ca",
+   "decir": "Se roban «La Gioconda» del Luvr"
+  },
+  {
+   "id": "hechos-robos-003",
+   "mazo": "hechos-robos",
+   "titulo": "Robo de joyas en el Louvre",
+   "anio": 2025,
+   "titular": "Unos ladrones se llevan joyas de la corona del Louvre en menos de ocho minutos, en pleno día",
+   "dato": "Entraron por una ventana con un montacargas.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-003.mp3?h=9d0c5909",
+   "decir": "Unos ladrones se llevan joyas de la corona del Luvr en menos de ocho minutos, en pleno día"
+  },
+  {
+   "id": "hechos-robos-004",
+   "mazo": "hechos-robos",
+   "titulo": "La estafa de Madoff",
+   "anio": 2008,
+   "titular": "Detienen a Bernie Madoff por la estafa piramidal más grande de la historia",
+   "dato": "Lo condenaron a 150 años de cárcel.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-004.mp3?h=116bb708",
+   "decir": "Detienen a Bérni Méidof por la estafa piramidal más grande de la historia"
+  },
+  {
+   "id": "hechos-robos-005",
+   "mazo": "hechos-robos",
+   "titulo": "La fuga de Carlos Ghosn",
+   "anio": 2019,
+   "titular": "El exjefe de Nissan se escapa de Japón escondido en una caja de equipos de música",
+   "dato": "Era Carlos Ghosn y terminó en el Líbano.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-005.mp3?h=ea9e4bb9",
+   "decir": "El exjefe de Nísan se escapa de Japón escondido en una caja de equipos de música"
+  },
+  {
+   "id": "hechos-robos-006",
+   "mazo": "hechos-robos",
+   "titulo": "El túnel del Chapo",
+   "anio": 2015,
+   "titular": "El Chapo Guzmán se escapa de la cárcel por un túnel que empezaba en la ducha",
+   "dato": "Tenía una moto sobre rieles.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-006.mp3?h=43777203"
+  },
+  {
+   "id": "hechos-robos-007",
+   "mazo": "hechos-robos",
+   "titulo": "El asalto al tren correo",
+   "anio": 1963,
+   "titular": "Asaltan el tren correo que iba de Glasgow a Londres",
+   "dato": "Se llevaron más de dos millones y medio de libras.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-007.mp3?h=c45293da",
+   "decir": "Asaltan el tren correo que iba de Glásgou a Londres"
+  },
+  {
+   "id": "hechos-robos-008",
+   "mazo": "hechos-robos",
+   "titulo": "D. B. Cooper",
+   "anio": 1971,
+   "titular": "Un hombre secuestra un avión, cobra el rescate y salta en paracaídas en plena noche",
+   "dato": "Lo llaman D. B. Cooper y nunca se supo quién era.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-008.mp3?h=17d2f5f7"
+  },
+  {
+   "id": "hechos-robos-009",
+   "mazo": "hechos-robos",
+   "titulo": "La fuga de Alcatraz",
+   "anio": 1962,
+   "titular": "Tres presos se escapan de Alcatraz y dejan cabezas falsas en las camas",
+   "dato": "Nunca los encontraron.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-009.mp3?h=dab1155e",
+   "decir": "Tres presos se escapan de Álcatraz y dejan cabezas falsas en las camas"
+  },
+  {
+   "id": "hechos-robos-010",
+   "mazo": "hechos-robos",
+   "titulo": "El museo de Boston",
+   "anio": 1990,
+   "titular": "Dos ladrones disfrazados de policías roban trece obras de un museo de Boston",
+   "dato": "Los marcos vacíos siguen colgados.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-010.mp3?h=1252e26f"
+  },
+  {
+   "id": "hechos-robos-011",
+   "mazo": "hechos-robos",
+   "titulo": "Se roban El grito",
+   "anio": 1994,
+   "titular": "Se roban «El grito» de Munch el mismo día que empiezan los Juegos Olímpicos de Invierno",
+   "dato": "Dejaron una nota: «Gracias por la mala seguridad».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-011.mp3?h=a930253b",
+   "decir": "Se roban «El grito» de Munk el mismo día que empiezan los Juegos Olímpicos de Invierno"
+  },
+  {
+   "id": "hechos-robos-012",
+   "mazo": "hechos-robos",
+   "titulo": "El Banco Central de Fortaleza",
+   "anio": 2005,
+   "titular": "Roban el Banco Central de Fortaleza, en Brasil, con un túnel de ochenta metros",
+   "dato": "Para taparlo pusieron un negocio de pasto sintético.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-012.mp3?h=cadc168f"
+  },
+  {
+   "id": "hechos-robos-013",
+   "mazo": "hechos-robos",
+   "titulo": "Los diamantes de Amberes",
+   "anio": 2003,
+   "titular": "Roban más de cien cajas de seguridad en el centro de diamantes de Amberes",
+   "dato": "A uno lo descubrieron por un sánguche a medio comer.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-013.mp3?h=b10cbb9c"
+  },
+  {
+   "id": "hechos-robos-014",
+   "mazo": "hechos-robos",
+   "titulo": "Los jubilados de Hatton Garden",
+   "anio": 2015,
+   "titular": "Una banda de jubilados roba las cajas de seguridad de Hatton Garden, en Londres",
+   "dato": "Uno llegaba en colectivo con el pase gratis.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-014.mp3?h=645378e3",
+   "decir": "Una banda de jubilados roba las cajas de seguridad de Játon Gárden, en Londres"
+  },
+  {
+   "id": "hechos-robos-015",
+   "mazo": "hechos-robos",
+   "titulo": "Los Van Gogh robados",
+   "anio": 2002,
+   "titular": "Roban dos cuadros del museo Van Gogh con una escalera apoyada en el techo",
+   "dato": "Aparecieron catorce años después, en Italia.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-015.mp3?h=e55f8a2d",
+   "decir": "Roban dos cuadros del museo Van Gog con una escalera apoyada en el techo"
+  },
+  {
+   "id": "hechos-robos-016",
+   "mazo": "hechos-robos",
+   "titulo": "El museo de México",
+   "anio": 1985,
+   "titular": "Roban más de cien piezas del Museo de Antropología de México en Nochebuena",
+   "dato": "Eran dos estudiantes de veterinaria.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-016.mp3?h=5c9dc075"
+  },
+  {
+   "id": "hechos-robos-017",
+   "mazo": "hechos-robos",
+   "titulo": "Robo en el Bellas Artes",
+   "anio": 1980,
+   "titular": "Roban cuadros de Renoir y Cézanne del Museo de Bellas Artes de Buenos Aires en Navidad",
+   "dato": "Tres de los cuadros aparecieron más de veinte años después.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-017.mp3?h=d180af0c",
+   "decir": "Roban cuadros de Renuár y Sesán del Museo de Bellas Artes de Buenos Aires en Navidad"
+  },
+  {
+   "id": "hechos-robos-018",
+   "mazo": "hechos-robos",
+   "titulo": "Carlo Ponzi",
+   "anio": 1920,
+   "titular": "Detienen a Carlo Ponzi, el que le dio nombre a las estafas piramidales",
+   "dato": "Prometía ganar un cincuenta por ciento en 45 días.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-018.mp3?h=cb168822"
+  },
+  {
+   "id": "hechos-robos-019",
+   "mazo": "hechos-robos",
+   "titulo": "Venden la Torre Eiffel",
+   "anio": 1925,
+   "titular": "Un estafador vende la Torre Eiffel como chatarra",
+   "dato": "Era Victor Lustig. Le salió tan bien que lo intentó de nuevo.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-019.mp3?h=41a8a6b4"
+  },
+  {
+   "id": "hechos-robos-020",
+   "mazo": "hechos-robos",
+   "titulo": "El falso Vermeer",
+   "anio": 1945,
+   "titular": "Un pintor holandés confiesa que el Vermeer que le vendió a un jerarca nazi era falso",
+   "dato": "Era Han van Meegeren, y lo tomaron por un héroe.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-020.mp3?h=8d18ae89",
+   "decir": "Un pintor holandés confiesa que el Verméer que le vendió a un jerarca nazi era falso"
+  },
+  {
+   "id": "hechos-robos-021",
+   "mazo": "hechos-robos",
+   "titulo": "El hombre de Piltdown",
+   "anio": 1953,
+   "titular": "Descubren que el hombre de Piltdown, el «eslabón perdido», era un fraude",
+   "dato": "Era un cráneo humano con mandíbula de orangután.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-021.mp3?h=ec25a813",
+   "decir": "Descubren que el hombre de Píltdaun, el «eslabón perdido», era un fraude"
+  },
+  {
+   "id": "hechos-robos-022",
+   "mazo": "hechos-robos",
+   "titulo": "Las hadas de Cottingley",
+   "anio": 1917,
+   "titular": "Dos primas inglesas sacan fotos con «hadas» y medio mundo les cree",
+   "dato": "Eran dibujos recortados. Las defendió el autor de Sherlock Holmes.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-022.mp3?h=dd34b2be"
+  },
+  {
+   "id": "hechos-robos-023",
+   "mazo": "hechos-robos",
+   "titulo": "Theranos",
+   "anio": 2022,
+   "titular": "Condenan a Elizabeth Holmes por el fraude de los análisis con una gota de sangre",
+   "dato": "Su empresa, Theranos, había llegado a valer 9.000 millones de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-023.mp3?h=8e5ce0d4",
+   "decir": "Condenan a Elísabet Jóulms por el fraude de los análisis con una gota de sangre"
+  },
+  {
+   "id": "hechos-robos-024",
+   "mazo": "hechos-robos",
+   "titulo": "La falsa heredera",
+   "anio": 2017,
+   "titular": "Detienen a Anna Delvey, la falsa heredera que estafó a la alta sociedad de Nueva York",
+   "dato": "Netflix hizo la serie «Inventando a Anna».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-024.mp3?h=e35c169c",
+   "decir": "Detienen a Ána Délvi, la falsa heredera que estafó a la alta sociedad de Nueva York"
+  },
+  {
+   "id": "hechos-robos-025",
+   "mazo": "hechos-robos",
+   "titulo": "El estafador de Tinder",
+   "anio": 2022,
+   "titular": "Se estrena en Netflix «El estafador de Tinder»",
+   "dato": "Decía ser hijo de un magnate de los diamantes.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-025.mp3?h=169b3560",
+   "decir": "Se estrena en Nétflix «El estafador de Tínder»"
+  },
+  {
+   "id": "hechos-robos-026",
+   "mazo": "hechos-robos",
+   "titulo": "La quiebra de Mt. Gox",
+   "anio": 2014,
+   "titular": "Quiebra Mt. Gox, el sitio de bitcoins más grande, después de perder cientos de miles de monedas",
+   "dato": "Había empezado como un sitio de cartas de «Magic».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-026.mp3?h=78d98b49",
+   "decir": "Quiebra Máunt Gox, el sitio de bítcoins más grande, después de perder cientos de miles de monedas"
+  },
+  {
+   "id": "hechos-robos-027",
+   "mazo": "hechos-robos",
+   "titulo": "El hackeo a Bangladesh",
+   "anio": 2016,
+   "titular": "Unos hackers le roban 81 millones de dólares al banco central de Bangladesh",
+   "dato": "Querían mil millones, pero un error de tipeo levantó sospechas.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-027.mp3?h=9cb5ad34",
+   "decir": "Unos jákers le roban 81 millones de dólares al banco central de Bangladesh"
+  },
+  {
+   "id": "hechos-robos-028",
+   "mazo": "hechos-robos",
+   "titulo": "El hackeo a Sony Pictures",
+   "anio": 2014,
+   "titular": "Hackean Sony Pictures y publican sus mails y películas sin estrenar",
+   "dato": "Culparon a Corea del Norte, por la comedia «The Interview».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-028.mp3?h=583da926",
+   "decir": "Jákean Sóni Pícchers y publican sus mails y películas sin estrenar"
+  },
+  {
+   "id": "hechos-robos-029",
+   "mazo": "hechos-robos",
+   "titulo": "El hackeo de Ashley Madison",
+   "anio": 2015,
+   "titular": "Hackean Ashley Madison, el sitio para infieles, y publican los datos de sus usuarios",
+   "dato": "Eran más de treinta millones de cuentas.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-029.mp3?h=eef34b20",
+   "decir": "Jákean Áshli Mádison, el sitio para infieles, y publican los datos de sus usuarios"
+  },
+  {
+   "id": "hechos-robos-030",
+   "mazo": "hechos-robos",
+   "titulo": "PlayStation fuera de línea",
+   "anio": 2011,
+   "titular": "Hackean la red de PlayStation y la dejan más de tres semanas sin funcionar",
+   "dato": "Afectó a 77 millones de cuentas.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-030.mp3?h=3b4aa699",
+   "decir": "Jákean la red de Pléisteishon y la dejan más de tres semanas sin funcionar"
+  },
+  {
+   "id": "hechos-robos-031",
+   "mazo": "hechos-robos",
+   "titulo": "El tesoro de Dresde",
+   "anio": 2019,
+   "titular": "Roban joyas de la Bóveda Verde del palacio de Dresde, en Alemania",
+   "dato": "Recuperaron casi todas tres años después.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-031.mp3?h=d015755e"
+  },
+  {
+   "id": "hechos-robos-032",
+   "mazo": "hechos-robos",
+   "titulo": "La moneda de cien kilos",
+   "anio": 2017,
+   "titular": "Se roban una moneda de oro de cien kilos de un museo de Berlín",
+   "dato": "La sacaron en una carretilla y nunca apareció.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-032.mp3?h=b1e60a4b"
+  },
+  {
+   "id": "hechos-robos-033",
+   "mazo": "hechos-robos",
+   "titulo": "El inodoro de oro",
+   "anio": 2019,
+   "titular": "Se roban un inodoro de oro macizo de un palacio inglés",
+   "dato": "Era una obra de arte y se podía usar.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-033.mp3?h=503ce9ce"
+  },
+  {
+   "id": "hechos-robos-034",
+   "mazo": "hechos-robos",
+   "titulo": "El Códice Calixtino",
+   "anio": 2011,
+   "titular": "Se roban el Códice Calixtino de la catedral de Santiago de Compostela",
+   "dato": "Lo tenía en un garaje un electricista que había trabajado ahí.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-034.mp3?h=ac8d876a"
+  },
+  {
+   "id": "hechos-robos-035",
+   "mazo": "hechos-robos",
+   "titulo": "El sable de San Martín",
+   "anio": 1963,
+   "titular": "Se roban por primera vez el sable corvo de San Martín del Museo Histórico Nacional",
+   "dato": "Fue la Juventud Peronista, que pedía la vuelta de Perón.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-035.mp3?h=198a80a6"
+  },
+  {
+   "id": "hechos-robos-036",
+   "mazo": "hechos-robos",
+   "titulo": "Las manos de Perón",
+   "anio": 1987,
+   "titular": "Abren la tumba de Perón y le roban las manos",
+   "dato": "Pidieron ocho millones de dólares. Nunca aparecieron.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-036.mp3?h=8864100e"
+  },
+  {
+   "id": "hechos-robos-037",
+   "mazo": "hechos-robos",
+   "titulo": "El cajón de Chaplin",
+   "anio": 1978,
+   "titular": "Se roban el cajón de Charles Chaplin para pedir rescate",
+   "dato": "La viuda se negó a pagar: «A Charlie le parecería ridículo».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-037.mp3?h=d04f8812",
+   "decir": "Se roban el cajón de Charls Cháplin para pedir rescate"
+  },
+  {
+   "id": "hechos-robos-038",
+   "mazo": "hechos-robos",
+   "titulo": "La fuga de Punta Carretas",
+   "anio": 1971,
+   "titular": "Más de cien presos se escapan por un túnel de la cárcel de Punta Carretas, en Montevideo",
+   "dato": "Hoy en ese lugar hay un shopping.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-038.mp3?h=46799e4d"
+  },
+  {
+   "id": "hechos-robos-039",
+   "mazo": "hechos-robos",
+   "titulo": "La fuga en helicóptero",
+   "anio": 2018,
+   "titular": "Un preso se escapa en helicóptero de una cárcel cerca de París",
+   "dato": "Era Rédoine Faïd, y ya era su segunda fuga.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-039.mp3?h=d0d2b7c5"
+  },
+  {
+   "id": "hechos-robos-040",
+   "mazo": "hechos-robos",
+   "titulo": "La gran evasión",
+   "anio": 1944,
+   "titular": "Setenta y seis prisioneros se escapan por un túnel de un campo alemán",
+   "dato": "Inspiró la película «El gran escape», con Steve McQueen.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-040.mp3?h=a1c88c05"
+  },
+  {
+   "id": "hechos-robos-041",
+   "mazo": "hechos-robos",
+   "titulo": "La fuga de Casanova",
+   "anio": 1756,
+   "titular": "Casanova se escapa de la cárcel de Venecia por los techos",
+   "dato": "Después escribió un libro contando cómo lo hizo.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-041.mp3?h=f35d6ff5"
+  },
+  {
+   "id": "hechos-robos-042",
+   "mazo": "hechos-robos",
+   "titulo": "La pistola de madera",
+   "anio": 1934,
+   "titular": "John Dillinger se escapa de la cárcel, según él, con una pistola de madera",
+   "dato": "Huyó en el auto de la sheriff.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-042.mp3?h=e67c9c83",
+   "decir": "Yon Dílinyer se escapa de la cárcel, según él, con una pistola de madera"
+  },
+  {
+   "id": "hechos-robos-043",
+   "mazo": "hechos-robos",
+   "titulo": "Butch Cassidy en la Patagonia",
+   "anio": 1905,
+   "titular": "Asaltan el banco de Río Gallegos, y sospechan de la banda de Butch Cassidy",
+   "dato": "Butch Cassidy vivió unos años en Cholila, Chubut.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-043.mp3?h=6406ad10",
+   "decir": "Asaltan el banco de Río Gallegos, y sospechan de la banda de Buch Cásidi"
+  },
+  {
+   "id": "hechos-robos-044",
+   "mazo": "hechos-robos",
+   "titulo": "La fuga del Gordo Valor",
+   "anio": 1994,
+   "titular": "El Gordo Valor se escapa de la cárcel de Devoto",
+   "dato": "Bajaron por una soga hecha con sábanas.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-044.mp3?h=105344bf"
+  },
+  {
+   "id": "hechos-robos-045",
+   "mazo": "hechos-robos",
+   "titulo": "La triple fuga",
+   "anio": 2015,
+   "titular": "Los hermanos Lanatta y Víctor Schillaci se escapan de la cárcel de General Alvear",
+   "dato": "Los buscaron durante dos semanas.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-045.mp3?h=87418e86",
+   "decir": "Los hermanos Lanata y Víctor Squiláchi se escapan de la cárcel de General Alvear"
+  },
+  {
+   "id": "hechos-robos-046",
+   "mazo": "hechos-robos",
+   "titulo": "Generación Zoe",
+   "anio": 2022,
+   "titular": "Detienen a Leonardo Cositorto, el líder de Generación Zoe",
+   "dato": "Lo encontraron en República Dominicana.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-046.mp3?h=4954986c"
+  },
+  {
+   "id": "hechos-robos-047",
+   "mazo": "hechos-robos",
+   "titulo": "El Turco",
+   "anio": 1770,
+   "titular": "Presentan una máquina que juega al ajedrez sola, pero tenía a una persona escondida adentro",
+   "dato": "Le decían «El Turco» y le ganó a Napoleón.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-047.mp3?h=670b77ae"
+  },
+  {
+   "id": "hechos-robos-048",
+   "mazo": "hechos-robos",
+   "titulo": "La vida en la Luna",
+   "anio": 1835,
+   "titular": "Un diario de Nueva York publica que hay hombres murciélago viviendo en la Luna",
+   "dato": "Era un invento para vender más ejemplares.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-048.mp3?h=7c7e095f"
+  },
+  {
+   "id": "hechos-robos-049",
+   "mazo": "hechos-robos",
+   "titulo": "El collar de la reina",
+   "anio": 1785,
+   "titular": "Estalla en Francia la estafa del collar de diamantes, que ensucia a María Antonieta",
+   "dato": "Ella no había tenido nada que ver.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-049.mp3?h=aef63e65"
+  },
+  {
+   "id": "hechos-robos-050",
+   "mazo": "hechos-robos",
+   "titulo": "Las joyas de la Corona",
+   "anio": 1671,
+   "titular": "Thomas Blood intenta robarse las joyas de la Corona inglesa de la Torre de Londres",
+   "dato": "El rey lo perdonó y hasta le dio tierras.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-050.mp3?h=f27d7e93",
+   "decir": "Tómas Blad intenta robarse las joyas de la Corona inglesa de la Torre de Londres"
+  },
+  {
+   "id": "hechos-robos-051",
+   "mazo": "hechos-robos",
+   "titulo": "El país inventado",
+   "anio": 1822,
+   "titular": "Un escocés vende tierras de Poyais, un país que no existía",
+   "dato": "Dos barcos llenos de gente viajaron para mudarse ahí.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-051.mp3?h=0ce0f704",
+   "decir": "Un escocés vende tierras de Poiáis, un país que no existía"
+  },
+  {
+   "id": "hechos-robos-052",
+   "mazo": "hechos-robos",
+   "titulo": "La caída del Barings",
+   "anio": 1995,
+   "titular": "Un solo empleado funde al Barings, uno de los bancos más antiguos de Inglaterra",
+   "dato": "Era Nick Leeson, de 28 años.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-052.mp3?h=6ab47bc2",
+   "decir": "Un solo empleado funde al Bérings, uno de los bancos más antiguos de Inglaterra"
+  },
+  {
+   "id": "hechos-robos-053",
+   "mazo": "hechos-robos",
+   "titulo": "El escándalo de Parmalat",
+   "anio": 2003,
+   "titular": "Quiebra Parmalat y descubren que le faltaban miles de millones",
+   "dato": "Un documento bancario clave era falso.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-053.mp3?h=abf1f112"
+  },
+  {
+   "id": "hechos-robos-054",
+   "mazo": "hechos-robos",
+   "titulo": "El falso primo de Weah",
+   "anio": 1996,
+   "titular": "Un jugador amateur debuta en la Premier League gracias a un llamado falso de George Weah",
+   "dato": "Ali Dia jugó 53 minutos en el Southampton.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-054.mp3?h=50416986",
+   "decir": "Un jugador amateur debuta en la Prémier Lig gracias a un llamado falso de Yorch Uéa"
+  },
+  {
+   "id": "hechos-robos-055",
+   "mazo": "hechos-robos",
+   "titulo": "La espada tramposa",
+   "anio": 1976,
+   "titular": "Descubren a un esgrimista olímpico con un botón en la espada para sumar puntos",
+   "dato": "Era el soviético Boris Onishchenko, en Montreal.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-055.mp3?h=23d25768"
+  },
+  {
+   "id": "hechos-robos-056",
+   "mazo": "hechos-robos",
+   "titulo": "Los Pink Panthers en Dubái",
+   "anio": 2007,
+   "titular": "Los Pink Panthers entran con dos autos a un shopping de Dubái y roban una joyería",
+   "dato": "El golpe duró menos de tres minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-056.mp3?h=dd0a9521",
+   "decir": "Los Pinc Pánzers entran con dos autos a un shopping de Dubái y roban una joyería"
+  },
+  {
+   "id": "hechos-robos-057",
+   "mazo": "hechos-robos",
+   "titulo": "Las joyas de Cannes",
+   "anio": 2013,
+   "titular": "Un ladrón solo se lleva más de cien millones de euros en joyas de un hotel de Cannes",
+   "dato": "En ese hotel se filmó «Para atrapar al ladrón».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-057.mp3?h=9126baf2",
+   "decir": "Un ladrón solo se lleva más de cien millones de euros en joyas de un hotel de Can"
+  },
+  {
+   "id": "hechos-robos-058",
+   "mazo": "hechos-robos",
+   "titulo": "Las cloacas de Niza",
+   "anio": 1976,
+   "titular": "Roban un banco de Niza entrando por las cloacas",
+   "dato": "Escribieron en la pared: «Sin armas, sin odio y sin violencia».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-058.mp3?h=631d8b9a"
+  },
+  {
+   "id": "hechos-robos-059",
+   "mazo": "hechos-robos",
+   "titulo": "El síndrome de Estocolmo",
+   "anio": 1973,
+   "titular": "En un robo con rehenes en un banco sueco nace la frase «síndrome de Estocolmo»",
+   "dato": "Los rehenes defendían a los ladrones.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-059.mp3?h=4082cf1c"
+  },
+  {
+   "id": "hechos-robos-060",
+   "mazo": "hechos-robos",
+   "titulo": "Las tres toneladas de oro",
+   "anio": 1983,
+   "titular": "Unos ladrones buscan plata en un depósito de Heathrow y encuentran tres toneladas de oro",
+   "dato": "Fue el robo de Brink's-Mat, en Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-060.mp3?h=462c8589",
+   "decir": "Unos ladrones buscan plata en un depósito de Jízrou y encuentran tres toneladas de oro"
+  },
+  {
+   "id": "hechos-robos-061",
+   "mazo": "hechos-robos",
+   "titulo": "El robo a Lufthansa",
+   "anio": 1978,
+   "titular": "Roban casi seis millones de dólares de Lufthansa en el aeropuerto de Nueva York",
+   "dato": "Es el golpe de la película «Buenos muchachos».",
+   "fuera": false,
+   "voz": "voz/hechos-robos-061.mp3?h=1ae272fd",
+   "decir": "Roban casi seis millones de dólares de Lúftjansa en el aeropuerto de Nueva York"
+  },
+  {
+   "id": "hechos-robos-062",
+   "mazo": "hechos-robos",
+   "titulo": "El oro de Toronto",
+   "anio": 2023,
+   "titular": "Se roban más de seis mil lingotes de oro del aeropuerto de Toronto",
+   "dato": "Los retiraron con un papel falso.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-062.mp3?h=e23d6477"
+  },
+  {
+   "id": "hechos-robos-063",
+   "mazo": "hechos-robos",
+   "titulo": "El robo del jarabe",
+   "anio": 2012,
+   "titular": "Descubren que faltan casi tres mil toneladas de jarabe de arce en Canadá",
+   "dato": "Habían rellenado los barriles con agua.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-063.mp3?h=5b94b2a4"
+  },
+  {
+   "id": "hechos-robos-064",
+   "mazo": "hechos-robos",
+   "titulo": "Los zapatitos rojos",
+   "anio": 2005,
+   "titular": "Se roban los zapatos rojos de Dorothy, de «El mago de Oz»",
+   "dato": "El FBI los encontró trece años después.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-064.mp3?h=bbfa4668",
+   "decir": "Se roban los zapatos rojos de Dóroti, de «El mago de Oz»"
+  },
+  {
+   "id": "hechos-robos-065",
+   "mazo": "hechos-robos",
+   "titulo": "El cerebro de Einstein",
+   "anio": 1955,
+   "titular": "Un médico se lleva a escondidas el cerebro de Einstein",
+   "dato": "Lo guardó más de cuarenta años en frascos.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-065.mp3?h=9c6742e8",
+   "decir": "Un médico se lleva a escondidas el cerebro de Áinstain"
+  },
+  {
+   "id": "hechos-robos-066",
+   "mazo": "hechos-robos",
+   "titulo": "La Piedra del Destino",
+   "anio": 1950,
+   "titular": "Cuatro estudiantes escoceses se roban la Piedra del Destino de la abadía de Westminster",
+   "dato": "Fue en Navidad, y se les partió en dos.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-066.mp3?h=69c781b8",
+   "decir": "Cuatro estudiantes escoceses se roban la Piedra del Destino de la abadía de Uéstminster"
+  },
+  {
+   "id": "hechos-robos-067",
+   "mazo": "hechos-robos",
+   "titulo": "La cabeza de la Sirenita",
+   "anio": 1964,
+   "titular": "Le cortan y se roban por primera vez la cabeza a la Sirenita de Copenhague",
+   "dato": "Nunca apareció: la que tiene es una copia.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-067.mp3?h=9bccfe29"
+  },
+  {
+   "id": "hechos-robos-068",
+   "mazo": "hechos-robos",
+   "titulo": "Los Oscar perdidos",
+   "anio": 2000,
+   "titular": "Se roban 55 estatuillas del Oscar pocos días antes de la ceremonia",
+   "dato": "Un hombre encontró casi todas al lado de un tacho de basura.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-068.mp3?h=f9c373ff"
+  },
+  {
+   "id": "hechos-robos-069",
+   "mazo": "hechos-robos",
+   "titulo": "El Goya del colectivero",
+   "anio": 1961,
+   "titular": "Se roban un Goya de la National Gallery de Londres",
+   "dato": "Se entregó un colectivero jubilado, que pedía tele gratis para los viejos.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-069.mp3?h=6fd05823",
+   "decir": "Se roban un Goya de la Náshonal Gáleri de Londres"
+  },
+  {
+   "id": "hechos-robos-070",
+   "mazo": "hechos-robos",
+   "titulo": "La biografía falsa",
+   "anio": 1972,
+   "titular": "Un escritor confiesa que inventó la autobiografía del millonario Howard Hughes",
+   "dato": "Clifford Irving fue preso.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-070.mp3?h=f554c434",
+   "decir": "Un escritor confiesa que inventó la autobiografía del millonario Jáuard Jius"
+  },
+  {
+   "id": "hechos-robos-071",
+   "mazo": "hechos-robos",
+   "titulo": "El hackeo a los famosos",
+   "anio": 2020,
+   "titular": "Hackean las cuentas de Twitter de Obama, Bill Gates y Elon Musk para pedir bitcoins",
+   "dato": "Uno de los responsables tenía 17 años.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-071.mp3?h=3bd0035e",
+   "decir": "Jákean las cuentas de Tuíter de Obama, Bil Guéits y Ílon Mask para pedir bítcoins"
+  },
+  {
+   "id": "hechos-robos-072",
+   "mazo": "hechos-robos",
+   "titulo": "Cae Kevin Mitnick",
+   "anio": 1995,
+   "titular": "El FBI detiene a Kevin Mitnick, el hacker más buscado",
+   "dato": "Después trabajó como asesor de seguridad.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-072.mp3?h=ac8c6d2e",
+   "decir": "El efe be i detiene a Kévin Mítnic, el jáker más buscado"
+  },
+  {
+   "id": "hechos-robos-073",
+   "mazo": "hechos-robos",
+   "titulo": "La falsa Anastasia",
+   "anio": 1994,
+   "titular": "Un análisis de ADN demuestra que Anna Anderson no era la princesa Anastasia",
+   "dato": "Lo había asegurado durante más de sesenta años.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-073.mp3?h=b6cca27c",
+   "decir": "Un análisis de ADN demuestra que Ána Ánderson no era la princesa Anastasia"
+  },
+  {
+   "id": "hechos-robos-074",
+   "mazo": "hechos-robos",
+   "titulo": "El capitán de Köpenick",
+   "anio": 1906,
+   "titular": "Un zapatero se disfraza de capitán y se lleva la plata de una municipalidad",
+   "dato": "Hasta le hicieron caso los soldados. Fue en Köpenick, Alemania.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-074.mp3?h=f1671c45"
+  },
+  {
+   "id": "hechos-robos-075",
+   "mazo": "hechos-robos",
+   "titulo": "El perro Pickles",
+   "anio": 1966,
+   "titular": "Un perro encuentra la Copa del Mundo que habían robado en Londres",
+   "dato": "Se llamaba Pickles. Estaba envuelta en diario, bajo un arbusto.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-075.mp3?h=cd01b796"
+  },
+  {
+   "id": "hechos-robos-076",
+   "mazo": "hechos-robos",
+   "titulo": "La Jules Rimet",
+   "anio": 1983,
+   "titular": "Se roban para siempre la copa Jules Rimet, en Río de Janeiro",
+   "dato": "Brasil se la había quedado por ganar tres Mundiales.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-076.mp3?h=ac4fe796",
+   "decir": "Se roban para siempre la copa Yul Rimé, en Río de Janeiro"
+  },
+  {
+   "id": "hechos-robos-077",
+   "mazo": "hechos-robos",
+   "titulo": "El banco central de Irak",
+   "anio": 2003,
+   "titular": "Se llevan casi mil millones de dólares del Banco Central de Irak horas antes de la guerra",
+   "dato": "Los cargaron en tres camiones, por orden de Saddam Hussein.",
+   "fuera": false,
+   "voz": "voz/hechos-robos-077.mp3?h=deebe919"
   },
   {
    "id": "hechos-tecnologia-001",
