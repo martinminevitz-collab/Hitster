@@ -29,6 +29,16 @@
   "roboTam": "360x450",
   "foto": "dora.webp"
  },
+ "eve": {
+  "nombre": "Eve",
+  "foto": "eve.webp",
+  "canje": "eve-canje.mp4",
+  "canjeTam": "360x480",
+  "festejo": "eve-festejo.mp4",
+  "festejoTam": "360x480",
+  "robo": "eve-robo.mp4",
+  "roboTam": "360x480"
+ },
  "fede": {
   "nombre": "Fede",
   "foto": "fede.webp",
