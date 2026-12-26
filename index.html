@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261226a">
+<link rel="stylesheet" href="menu.css?v=20261226b">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -490,8 +490,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261226a"></script>
-<script src="menu.js?v=20261226a"></script>
+<script src="ranking.js?v=20261226b"></script>
+<script src="menu.js?v=20261226b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -581,6 +581,8 @@ let state=null;
 let setup={names:["Jugador 1","Jugador 2","Jugador 3","Jugador 4"],target:10,tokens:2,start:"begin",device:null,modo:"individual",otros:["Equipo 1","Equipo 2"],miembros:[[],[]]};
 const EQ=()=>setup.modo==="equipos"; // por equipos: cada línea es un equipo; no entra al ranking
 function cambiarModo(m){if(setup.modo===m)return;[setup.names,setup.otros]=[setup.otros,setup.names];setup.modo=m;syncM()}
+/* sumar a alguien que no está en el juego: nombre y una de las caras inventadas */
+const nuevoHTML=()=>`<div class="rcaja rnuevo"><b>Sumar a alguien que no está</b><input id="nuevo-n" data-nuevo value="${esc(ui.nuevo.nombre)}" maxlength="14" placeholder="Nombre (o dejalo vacío)" aria-label="Nombre del jugador nuevo" autocomplete="off"><span class="soft" style="font-size:13px">Elegí una cara:</span><div class="roster">${[...Array(Ranking.NCARAS)].map((_,i)=>`<button class="rtile ${ui.nuevo.cara===i+1?"on":""}" data-act="nuevocara" data-i="${i+1}" aria-pressed="${ui.nuevo.cara===i+1}" aria-label="Cara ${i+1}"><span class="rfoto st"><img src="${Ranking.caraURL(i+1)}" alt=""></span></button>`).join("")}</div><div class="btnrow"><button class="btn start" data-act="nuevook">Sumar</button><button class="btn small" data-act="nuevono">Cancelar</button></div><span class="soft" style="font-size:13px">Con nombre entra al ranking. Si lo dejás vacío juega como «Invitado» y no suma.</span></div>`;
 /* grilla para elegir jugadores, con las fotos (como elegir personaje) */
 function grilla(act,elegido,otro){
   const vistos=new Map();
@@ -591,7 +593,7 @@ function grilla(act,elegido,otro){
   const archi=(u,si)=>`<button class="rtile archi ${si?"":"fue"}" data-act="archivar" data-v="${esc(u)}" data-si="${si?1:""}" aria-label="${si?"Archivar a":"Reactivar a"} ${esc(u)}">${cara(u)}<em>${si?"✕":"+"}</em></button>`;
   if(ui.archivando)return `<div class="roster">${us.map(u=>archi(u,1)).join("")}</div><div class="rcaja"><b>Archivados</b>${fuera.length?`<div class="roster">${fuera.map(u=>archi(u,0)).join("")}</div>`:'<p class="soft" style="margin:6px 0 0">Todavía no hay nadie archivado.</p>'}</div>${boton}`;
   return `<div class="roster">${us.map(u=>{const e=elegido(u),f=Ranking.foto(u),st=f&&Ranking.sticker(u);
-    return `<button class="rtile ${e?"on":""}" style="--pc:${e?e.color:"#555"}" data-act="${act}" data-v="${esc(u)}" aria-pressed="${!!e}"><span class="rfoto ${st?"st":""}">${f?`<img src="${f}" alt="" loading="lazy">`:`<i>${esc((u.trim()[0]||"?").toUpperCase())}</i>`}</span><b>${esc(u)}</b>${e?`<em>${e.badge}</em>`:""}</button>`}).join("")}<button class="rtile rmas" data-act="${otro}"><span class="rfoto"><i>+</i></span><b>Otro</b></button></div>${boton}`;
+    return `<button class="rtile ${e?"on":""}" style="--pc:${e?e.color:"#555"}" data-act="${act}" data-v="${esc(u)}" aria-pressed="${!!e}"><span class="rfoto ${st?"st":""}">${f?`<img src="${f}" alt="" loading="lazy">`:`<i>${esc((u.trim()[0]||"?").toUpperCase())}</i>`}</span><b>${esc(u)}</b>${e?`<em>${e.badge}</em>`:""}</button>`}).join("")}<button class="rtile rmas" data-act="${otro}"><span class="rfoto"><i>+</i></span><b>Otro</b></button></div>${ui.nuevo?nuevoHTML():""}${boton}`;
 }
 /* equipos: quiénes están en cada uno (para las animaciones, que van rotando entre ellos) */
 const listaEq=()=>EQ()?setup.names:setup.otros;
@@ -2186,7 +2188,8 @@ function steal(){
 }
 
 /* ---------- eventos ---------- */
-document.addEventListener("input",e=>{const i=e.target.dataset.name;if(i!==undefined)setup.names[+i]=e.target.value});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.id==="nuevo-n"){e.preventDefault();document.querySelector('[data-act="nuevook"]')?.click()}});
+document.addEventListener("input",e=>{if(e.target.id==="nuevo-n"){ui.nuevo.nombre=e.target.value;return}const i=e.target.dataset.name;if(i!==undefined)setup.names[+i]=e.target.value});
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-act]");if(!b||b.disabled)return;
   const act=b.dataset.act;
@@ -2205,9 +2208,15 @@ document.addEventListener("click",e=>{
       if(i>=0){if(setup.names.length>2)setup.names.splice(i,1);else setup.names[i]=`Jugador ${i+1}`}
       else{const j=setup.names.findIndex(n=>!n.trim()||/^Jugador \d+$/.test(n.trim()));if(j>=0)setup.names[j]=v;else if(setup.names.length<8)setup.names.push(v);else{toast("Ya hay 8 jugadores");break}}
       render();break}
-    case "rotro":{const v=(prompt("Nombre del jugador")||"").trim().slice(0,14);if(v&&!setup.names.some(n=>Ranking.clave(n)===Ranking.clave(v))){const j=setup.names.findIndex(n=>!n.trim()||/^Jugador \d+$/.test(n.trim()));if(j>=0)setup.names[j]=v;else if(setup.names.length<8)setup.names.push(v);else{toast("Ya hay 8 jugadores");break}render()}break}
+    case "rotro":case "eqotro":{const usadas=[...setup.names,...(EQ()?setup.miembros.flat():[])].map(Ranking.foto),libres=[...Array(Ranking.NCARAS)].map((_,i)=>i+1).filter(i=>!usadas.includes(Ranking.caraURL(i)));ui.nuevo=ui.nuevo?null:{nombre:"",cara:libres[Math.floor(Math.random()*libres.length)]||1};render();document.querySelector(".rnuevo")?.scrollIntoView({block:"nearest",behavior:"smooth"});break}
+    case "nuevocara":ui.nuevo.cara=+b.dataset.i;render();break;
+    case "nuevono":ui.nuevo=null;render();break;
+    case "nuevook":{let v=ui.nuevo.nombre.trim().slice(0,14);const todos=EQ()?setup.miembros.flat():setup.names,esta=n=>todos.some(x=>Ranking.clave(x)===Ranking.clave(n));
+      if(!v)for(let i=1;!v||esta(v);i++)v="Invitado "+i;
+      if(esta(v)){toast(v+" ya está en la partida");break}
+      if(EQ()){syncM();alMasChico(v)}else{const j=setup.names.findIndex(n=>!n.trim()||/^Jugador \d+$/.test(n.trim()));if(j>=0)setup.names[j]=v;else if(setup.names.length<8)setup.names.push(v);else{toast("Ya hay 8 jugadores");break}}
+      Ranking.ponerCara(v,ui.nuevo.cara);if(Ranking.archivado(v))Ranking.archivar(v,false);ui.nuevo=null;render();break}
     case "eqj":{const v=b.dataset.v;if(enEquipo(v)>=0)sacarDeEquipo(v);else{syncM();alMasChico(v)}render();break}
-    case "eqotro":{const v=(prompt("Nombre del jugador")||"").trim().slice(0,14);if(v&&enEquipo(v)<0){syncM();alMasChico(v);render()}break}
     case "eqmover":{const t=+b.dataset.t,j=+b.dataset.j,m=setup.miembros,[n]=m[t].splice(j,1);m[(t+1)%m.length].push(n);render();break}
     case "eqarmar":armarParejos();render();break;
     case "modo":cambiarModo(b.dataset.v);render();break;

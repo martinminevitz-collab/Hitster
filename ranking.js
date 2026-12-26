@@ -12,7 +12,7 @@ const Ranking = (() => {
   const escribir = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   const datos = () => { const d = leer(LOCAL, {}); d.usuarios = d.usuarios || {}; d.partidas = d.partidas || {}; return d; };
   const idDe = k => k.replace(/[.#$/\[\]]/g, "_"); // las claves de Firebase no admiten esos caracteres
-  const porDefecto = n => /^jugador ?\d+$/.test(clave(n)) || /^(equipo|team)\b/.test(clave(n)); // "Jugador 3" o cualquier "Equipo …" no es nadie: no entra al ranking
+  const porDefecto = n => /^(jugador|invitado) ?\d+$/.test(clave(n)) || /^(equipo|team)\b/.test(clave(n)); // "Jugador 3" o cualquier "Equipo …" no es nadie: no entra al ranking
 
   /* En el ranking, todas las mezclas de mazos (y "todos mezclados") van juntas en una sola categoría: Mix. */
   const grupo = id => {
@@ -158,9 +158,13 @@ const Ranking = (() => {
   const local = n => leer(FOTOS, {})[clave(n)] || null;
   // en las fiestas (1 de diciembre al 6 de enero) las fotos del juego llevan gorrito (las arma tools/gorritos.mjs)
   const deJuego = n => { const c = comp[clave(n)]; return c && c.foto ? BASE + c.foto : null; };
-  const foto = n => local(n) || deJuego(n);
+  // caras inventadas para los que no están en el juego (jugadores/invitado-N.webp); la elegida queda en este dispositivo
+  const CARAS = "hitster-caras", NCARAS = 8, caraURL = i => `${BASE}invitado-${i}.webp?v=1`;
+  const cara = n => { const i = leer(CARAS, {})[clave(n)]; return i ? caraURL(i) : null; };
+  function ponerCara(n, i) { const c = leer(CARAS, {}); if (i) c[clave(n)] = i; else delete c[clave(n)]; escribir(CARAS, c); }
+  const foto = n => local(n) || deJuego(n) || cara(n);
   // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
-  const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!deJuego(n); };
+  const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!(deJuego(n) || cara(n)); };
   const video = (n, tipo) => { const c = comp[clave(n)]; return c && c[tipo] ? BASE + c[tipo] + "?s=1" : null; }; // ?s=1: los videos con sonido (que no use los viejos mudos guardados)
   const videoTam = (n, tipo) => { const c = comp[clave(n)], t = c && c[tipo + "Tam"]; return t ? t.split("x") : null; };
   // los que no juegan pero aparecen con alguien (Pipe con Marto y Sofi): "acompana" en jugadores.json
@@ -235,12 +239,13 @@ const Ranking = (() => {
       }
     }
     // Map: clave del jugador → sus medallas, con nivel 0 (nada) a 3 (oro) y cuánto pide el próximo
-    return new Map([...por].map(([k, f]) => [k, LOGROS.map(([id, ico, titulo, que, metas]) => { const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)], desde: nivel ? metas[nivel - 1] : 0 }; })]));
+    return new Map([...por].map(([k, f]) => [k, LOGROS.map(([id, , titulo, que, metas], n) => { const ico = `<span class="mico" style="--x:${(n % 4 * 100 / 3).toFixed(2)}%;--y:${(n >> 2) * 50}%"></span>`; // dibujo en fondos/medallas.webp, en el mismo orden que LOGROS
+      const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)], desde: nivel ? metas[nivel - 1] : 0 }; })]));
   }
 
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { ponerCara, caraURL, NCARAS, registrar, guardarPartida, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

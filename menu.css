@@ -539,3 +539,16 @@ body .card.oro.flipwrap{box-shadow:none}
 .rcaja>b{font-size:14px}
 .rtile.archi.fue .rfoto img,.rtile.archi.fue .rfoto i{opacity:.55}
 .rtile.archi.fue em{background:#1ED760;color:#04140A}
+
+/* dibujos de las medallas (fondos/medallas.webp: 4 x 3) */
+.mico{display:block;width:78%;height:78%;margin:auto;background:url(fondos/medallas.webp?v=1) var(--x) var(--y)/400% 300% no-repeat;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.45))}
+.m-md.m-gr2{width:56px;height:56px}
+.medpop .m-md{width:92px;height:92px}
+@media (max-width:480px){.medpop .m-md{width:70px;height:70px}}
+/* sumar a alguien que no está en el juego */
+.rnuevo{display:grid;gap:12px}
+.rnuevo input{box-sizing:border-box;width:100%;max-width:340px;min-height:46px;padding:0 14px;border-radius:12px;border:1px solid #3a3a3a;background:#1d1d1d;color:#fff;font:inherit;font-size:16px}
+.rnuevo input:focus{outline:2px solid var(--m-g,#1ED760);outline-offset:1px}
+.rnuevo .roster{margin-top:0;grid-template-columns:repeat(4,minmax(0,96px))}
+.rnuevo .rtile .rfoto img{filter:none}
+.rnuevo .rtile.on{--pc:#1ED760}
