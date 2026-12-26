@@ -1,0 +1,87 @@
+# nombre: Libros e historietas
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Mafalda | 1964 | Sale la primera tira de Mafalda | Quino la había pensado para una publicidad de electrodomésticos.
+Rayuela | 1963 | Julio Cortázar publica «Rayuela» | Se puede leer en más de un orden.
+Bestiario | 1951 | Julio Cortázar publica «Bestiario», su primer libro de cuentos | Ahí está «Casa tomada».
+Ficciones | 1944 | Borges publica «Ficciones» | Tiene «La biblioteca de Babel» y «Funes el memorioso».
+El Aleph | 1949 | Borges publica «El Aleph» | El Aleph estaba en el sótano de una casa de la calle Garay.
+El túnel | 1948 | Ernesto Sabato publica «El túnel» | «Bastará decir que soy Juan Pablo Castel».
+Sobre héroes y tumbas | 1961 | Ernesto Sabato publica «Sobre héroes y tumbas» | Adentro está el «Informe sobre ciegos».
+El Martín Fierro | 1872 | José Hernández publica la primera parte del «Martín Fierro» | La vuelta llegó siete años después.
+Facundo | 1845 | Sarmiento publica «Facundo» | Lo escribió exiliado en Chile.
+Don Segundo Sombra | 1926 | Ricardo Güiraldes publica «Don Segundo Sombra» | Es la historia de un resero.
+La invención de Morel | 1940 | Adolfo Bioy Casares publica «La invención de Morel» | El prólogo es de Borges.
+Los siete locos | 1929 | Roberto Arlt publica «Los siete locos» | Sigue en «Los lanzallamas».
+Cuentos de la selva | 1918 | Horacio Quiroga publica «Cuentos de la selva» | Ahí está «La tortuga gigante».
+Operación masacre | 1957 | Rodolfo Walsh publica «Operación masacre» | Cuenta los fusilamientos de José León Suárez.
+Boquitas pintadas | 1969 | Manuel Puig publica «Boquitas pintadas» | Está contada como un folletín por entregas.
+El beso de la mujer araña | 1976 | Manuel Puig publica «El beso de la mujer araña» | Son dos presos que hablan de películas.
+Dailan Kifki | 1966 | María Elena Walsh publica «Dailan Kifki» | Una familia que recibe un elefante en la puerta.
+La historieta El Eternauta | 1957 | Empieza a publicarse la historieta «El Eternauta» | Salía en la revista Hora Cero.
+Patoruzú | 1928 | Aparece por primera vez Patoruzú | Lo creó Dante Quinterno.
+Las locuras de Isidoro | 1968 | Sale el primer número de la revista «Locuras de Isidoro» | Isidoro Cañones ya aparecía en las historietas de Patoruzú.
+Inodoro Pereyra | 1972 | Fontanarrosa publica por primera vez «Inodoro Pereyra» | El perro se llama Mendieta.
+Boogie, el aceitoso | 1972 | Aparece «Boogie, el aceitoso», de Fontanarrosa | Se burlaba de los duros del cine.
+Macanudo | 2002 | Liniers empieza a publicar «Macanudo» | Con Enriqueta, Fellini y los duendes.
+Gaturro | 1993 | Nik dibuja por primera vez a Gaturro | Empezó como mascota de los chistes políticos.
+Hijitus | 1955 | García Ferré publica por primera vez a Hijitus | Fue personaje de historieta antes que de la tele.
+La revista Billiken | 1919 | Sale el primer número de Billiken | La fundó Constancio Vigil.
+La revista Anteojito | 1964 | Sale el primer número de Anteojito | Dejó de salir en 2001.
+El Gráfico | 1919 | Sale el primer número de El Gráfico | Al principio no era solo de deportes.
+La revista Humor | 1978 | Sale el primer número de la revista Humor | Se reía de los militares en plena dictadura.
+La revista Gente | 1965 | Sale el primer número de la revista Gente | Todos los años hace la tapa con los personajes.
+El diario Clarín | 1945 | Sale el primer número de Clarín | Lo fundó Roberto Noble.
+El diario La Nación | 1870 | Bartolomé Mitre funda el diario La Nación | «La Nación será una tribuna de doctrina».
+Página/12 | 1987 | Sale el primer número de «Página 12» | El primer director fue Jorge Lanata.
+La primera Feria del Libro | 1975 | Se hace la primera Feria del Libro de Buenos Aires | Fue en el Centro Municipal de Exposiciones.
+Elige tu propia aventura | 1979 | Sale el primer libro de «Elige tu propia aventura», en Estados Unidos | Según qué elegías, el final cambiaba.
+Condorito | 1949 | Aparece Condorito en Chile | Siempre termina en «¡Plop!».
+Astérix | 1959 | Aparece Astérix por primera vez | Lo crearon Goscinny y Uderzo.
+Tintín | 1929 | Aparece Tintín por primera vez | Lo creó Hergé, en Bélgica.
+Los Pitufos | 1958 | Aparecen los Pitufos | Empezaron como personajes secundarios de otra historieta.
+Garfield | 1978 | Sale la primera tira de Garfield | Odia los lunes y ama la lasaña.
+Snoopy | 1950 | Sale la primera tira de Snoopy y Charlie Brown | En inglés se llama «Peanuts».
+Superman | 1938 | Aparece Superman en una historieta por primera vez | La revista costaba diez centavos.
+Batman | 1939 | Aparece Batman en una historieta por primera vez | Un año después llegó Robin.
+La Mujer Maravilla | 1941 | Aparece la Mujer Maravilla en una historieta por primera vez | La creó un psicólogo.
+El Hombre Araña | 1962 | Aparece el Hombre Araña en una historieta por primera vez | Lo crearon Stan Lee y Steve Ditko.
+Capitán América | 1941 | Aparece el Capitán América, pegándole una piña a Hitler en la tapa | Estados Unidos todavía no había entrado en la guerra.
+Los X-Men | 1963 | Salen los X-Men en historieta | Los crearon Stan Lee y Jack Kirby.
+El manga de Dragon Ball | 1984 | Empieza el manga de «Dragon Ball» | Lo dibujaba Akira Toriyama.
+El manga de One Piece | 1997 | Empieza el manga de «One Piece» | Lo dibuja Eiichirō Oda.
+El manga de Naruto | 1999 | Empieza a publicarse el manga de «Naruto» | Lo hizo Masashi Kishimoto.
+El Quijote | 1605 | Se publica la primera parte de «Don Quijote de la Mancha» | La segunda salió diez años después.
+Frankenstein | 1818 | Mary Shelley publica «Frankenstein» | Lo empezó a escribir a los 18 años.
+Drácula | 1897 | Bram Stoker publica «Drácula» | Está escrita con cartas y diarios íntimos.
+Los miserables | 1862 | Victor Hugo publica «Los miserables» | Es la historia de Jean Valjean.
+Moby Dick | 1851 | Herman Melville publica «Moby Dick» | En su época vendió muy poco.
+Orgullo y prejuicio | 1813 | Jane Austen publica «Orgullo y prejuicio» | Salió sin su nombre en la tapa.
+Alicia | 1865 | Lewis Carroll publica «Alicia en el país de las maravillas» | Era profesor de matemática.
+Pinocho | 1883 | Carlo Collodi publica el libro de «Pinocho» | Antes había salido por capítulos en una revista para chicos.
+La vuelta al mundo en 80 días | 1872 | Julio Verne empieza a publicar «La vuelta al mundo en ochenta días» | Salió primero por entregas en un diario.
+Sherlock Holmes | 1887 | Se publica la primera historia de Sherlock Holmes | Era «Estudio en escarlata».
+Peter Pan | 1904 | Se estrena la obra de teatro de «Peter Pan» | El libro salió siete años después.
+El principito | 1943 | Saint-Exupéry publica «El principito» | Salió primero en Nueva York.
+El hobbit | 1937 | Tolkien publica «El hobbit» | Se lo había contado antes a sus hijos.
+Los libros de El señor de los anillos | 1954 | Tolkien publica el primer libro de «El señor de los anillos» | «La comunidad del anillo».
+La novela 1984 | 1949 | George Orwell publica la novela del Gran Hermano que te vigila | Es «1984».
+Rebelión en la granja | 1945 | George Orwell publica «Rebelión en la granja» | «Todos los animales son iguales, pero algunos son más iguales que otros».
+Asesinato en el Orient Express | 1934 | Agatha Christie publica «Asesinato en el Orient Express» | El detective es Hércules Poirot.
+El diario de Ana Frank | 1947 | Se publica «El diario de Ana Frank» | Lo hizo publicar el papá, el único de la familia que sobrevivió.
+Cien años de soledad | 1967 | García Márquez publica «Cien años de soledad» | Salió primero en Buenos Aires.
+Crónica de una muerte anunciada | 1981 | García Márquez publica «Crónica de una muerte anunciada» | Al año siguiente ganó el Nobel.
+La casa de los espíritus | 1982 | Isabel Allende publica «La casa de los espíritus» | Fue su primera novela.
+Carrie | 1974 | Stephen King publica «Carrie», su primera novela | Había tirado las primeras páginas a la basura.
+It | 1986 | Stephen King publica «It», la del payaso | El payaso se llama Pennywise.
+El alquimista | 1988 | Paulo Coelho publica «El alquimista» | Un pastor que busca un tesoro en las pirámides.
+El código Da Vinci | 2003 | Dan Brown publica «El código Da Vinci» | Tres años después salió la película.
+Juego de tronos | 1996 | Sale el primer libro de «Juego de tronos» | El autor, George R. R. Martin, todavía no terminó la saga.
+Crepúsculo | 2005 | Sale el primer libro de «Crepúsculo» | Stephenie Meyer dijo que lo soñó.
+Los juegos del hambre | 2008 | Sale el primer libro de «Los juegos del hambre» | Es de Suzanne Collins.
+Cincuenta sombras de Grey | 2011 | Sale el primer libro de «Cincuenta sombras de Grey» | Empezó como un fanfic de «Crepúsculo».
+Bajo la misma estrella | 2012 | John Green publica «Bajo la misma estrella» | La película salió dos años después.
+Las cosas que perdimos | 2016 | Mariana Enriquez publica «Las cosas que perdimos en el fuego» | Son cuentos de terror.
+El primer Wally | 1987 | Sale el primer libro de «¿Dónde está Wally?» | Hay que buscarlo entre la multitud.
+Diario de Greg | 2007 | Sale el primer «Diario de Greg» | Había empezado en internet.
+Padre rico, padre pobre | 1997 | Robert Kiyosaki publica «Padre rico, padre pobre» | Al principio lo imprimió él mismo.
