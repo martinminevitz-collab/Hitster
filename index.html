@@ -1645,7 +1645,7 @@ function viewWin(){
   const c0=state.camp&&camp(),cp=c0&&c0.id===state.camp&&state.campN?c0:null;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
-    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).flatMap(([p,m])=>[[p,m],...Ranking.acompanantes(m||p.name).filter(n=>Ranking.video(n,"festejo")).map(n=>[p,n,1])]).map(([p,m,ac],i,todos)=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m||todos.length>1?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
+    ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).flatMap(([p,m])=>[[p,m],...Ranking.acompanantes(m||p.name).filter(n=>Ranking.video(n,"festejo")).map(n=>[p,n,1])]).filter(([,m,ac],i,l)=>!ac||l.findIndex(x=>x[2]&&x[1]===m)===i).map(([p,m,ac],i,todos)=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m||todos.length>1?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
     <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · a ${state.target} cartas</div>
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}${state.corona?` <b class="fcor">${esc(state.corona)}</b>`:""}</p>

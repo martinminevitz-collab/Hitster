@@ -69,6 +69,19 @@
   "festejoTam": "360x454",
   "canjeTam": "360x454"
  },
+ "frida": {
+  "nombre": "Frida",
+  "canje": "frida-canje.mp4",
+  "canjeTam": "360x480",
+  "festejo": "frida-festejo.mp4",
+  "festejoTam": "360x480",
+  "robo": "frida-robo.mp4",
+  "roboTam": "360x480",
+  "acompana": [
+   "Eve",
+   "Fran"
+  ]
+ },
  "gabi": {
   "nombre": "Gabi",
   "foto": "gabi.webp",
