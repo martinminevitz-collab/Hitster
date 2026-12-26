@@ -165,13 +165,13 @@ const Menu = (() => {
   let medallas = new Map();
   const medDe = n => medallas.get(Ranking.clave(n)) || [];
   function chipMed(n) {
-    const L = medDe(n), g = [3, 2, 1].map(v => [v, L.filter(l => l.nivel === v).length]).filter(x => x[1]);
+    const L = medDe(n), g = [4, 3, 2, 1].map(v => [v, L.filter(l => l.nivel === v).length]).filter(x => x[1]);
     return g.length ? `<button class="m-meds" data-m="medallas" data-v="${esc(n)}" aria-label="Medallas de ${esc(n)}">${g.map(([v, c]) => `<i class="m-md m-l${v}"></i>${c}`).join("")}<span>Ver</span></button>` : `<button class="m-meds" data-m="medallas" data-v="${esc(n)}">Ver medallas</button>`;
   }
   function hojaMedallas(n) {
-    ED = null; const s = $("#m-hoja"), L = [...medDe(n)].sort((a, b) => b.nivel - a.nivel), c = L.filter(l => l.nivel).length;
-    s.innerHTML = `<div class="m-hbox m-hmed" role="dialog" aria-label="Medallas de ${esc(n)}"><div class="m-quien">${avatar(n)}<span><b>${Ranking.corona(n)}${esc(n)}</b><small>${c} de ${L.length} medallas · cuentan todos los juegos</small></span></div>
-      <div class="m-mlist">${L.map(l => `<div class="m-med ${l.nivel ? "m-f" + l.nivel : "m-off"}"><i class="m-md m-gr2 m-l${l.nivel}">${l.ico}</i><span><b>${esc(l.titulo)}${l.nivel ? `<em class="m-t${l.nivel}">${NIV[l.nivel]}</em>` : ""}</b><small>${esc(l.que)}</small><u class="m-b${Math.min(3, l.nivel + 1)}" style="--p:${l.nivel === 3 ? 100 : Math.min(100, Math.round(100 * l.valor / l.meta))}%"></u><small class="m-cta">${l.nivel === 3 ? `${l.valor} · ¡nivel máximo!` : `${l.valor} de ${l.meta} · ${l.meta - l.valor === 1 ? "falta" : "faltan"} ${l.meta - l.valor} para ${NIV[l.nivel + 1].toLowerCase()}`}</small></span></div>`).join("")}</div>
+    ED = null; const s = $("#m-hoja"), T = medDe(n), L = T.filter(l => !l.secreta).sort((a, b) => b.nivel - a.nivel), S = T.filter(l => l.secreta), G = S.filter(l => l.nivel), q = S.length - G.length, c = L.filter(l => l.nivel).length;
+    s.innerHTML = `<div class="m-hbox m-hmed" role="dialog" aria-label="Medallas de ${esc(n)}"><div class="m-quien">${avatar(n)}<span><b>${Ranking.corona(n)}${esc(n)}</b><small>${c} de ${L.length} medallas${G.length ? ` y ${G.length} ${G.length === 1 ? "secreta" : "secretas"}` : ""} · cuentan todos los juegos</small></span></div>
+      <div class="m-mlist">${G.map(l => `<div class="m-med m-f4"><i class="m-md m-gr2 m-l4">${l.ico}</i><span><b>${esc(l.titulo)}<em>Secreta</em></b><small>${esc(l.que)}</small><small class="m-cta">${l.valor === 1 ? "Una vez" : l.valor + " veces"}</small></span></div>`).join("")}${q ? `<div class="m-med m-off m-inc"><i class="m-md m-gr2">?</i><span><b>${q === 1 ? "Queda 1 medalla secreta" : `Quedan ${q} medallas secretas`}</b><small>Se descubren recién cuando las ganás.</small></span></div>` : ""}${L.map(l => `<div class="m-med ${l.nivel ? "m-f" + l.nivel : "m-off"}"><i class="m-md m-gr2 m-l${l.nivel}">${l.ico}</i><span><b>${esc(l.titulo)}${l.nivel ? `<em class="m-t${l.nivel}">${NIV[l.nivel]}</em>` : ""}</b><small>${esc(l.que)}</small><u class="m-b${Math.min(3, l.nivel + 1)}" style="--p:${l.nivel === 3 ? 100 : Math.min(100, Math.round(100 * l.valor / l.meta))}%"></u><small class="m-cta">${l.nivel === 3 ? `${l.valor} · ¡nivel máximo!` : `${l.valor} de ${l.meta} · ${l.meta - l.valor === 1 ? "falta" : "faltan"} ${l.meta - l.valor} para ${NIV[l.nivel + 1].toLowerCase()}`}</small></span></div>`).join("")}</div>
       <button class="m-op" data-m="cerrarhoja">Cerrar</button></div>`;
     s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
   }

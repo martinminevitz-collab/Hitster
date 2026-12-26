@@ -556,3 +556,12 @@ body .card.oro.flipwrap{box-shadow:none}
 /* la corona del campeón vigente (quien ganó la última partida) */
 .cor{display:inline-block;width:1.35em;height:1em;margin-right:.35em;vertical-align:-.08em;overflow:visible;filter:drop-shadow(0 1px 1px rgba(0,0,0,.5))}
 .fcor{color:#FFC93C}
+
+/* medallas secretas */
+.m-md.m-l4{background:linear-gradient(145deg,#D9B8FF,#7A35D6)}
+.m-med.m-f4{background:linear-gradient(120deg,#5b2a9c,#2c1450);box-shadow:inset 0 0 0 1.5px #A56BF5}
+.m-hbox .m-med.m-f4 small{color:rgba(255,255,255,.86)}.m-med.m-f4 em{color:#fff}.m-t4{color:#C79BFF}
+.medpop.m-f4{--mc:#A56BF5;background:linear-gradient(120deg,#5b2a9c,#241041);border:2px solid var(--mc)}
+.m-gr2.m-l4{font-size:28px;line-height:1}
+.m-off.m-inc .m-md{opacity:1;color:#c9a6ff;background:#3a2a52;font-size:26px;font-weight:800;filter:none}
+.mico.msec{background-image:url(fondos/medallas-secretas.webp?v=1);background-size:400% 200%}

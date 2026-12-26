@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261226d">
+<link rel="stylesheet" href="menu.css?v=20261226e">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -490,8 +490,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261226d"></script>
-<script src="menu.js?v=20261226d"></script>
+<script src="ranking.js?v=20261226e"></script>
+<script src="menu.js?v=20261226e"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -1018,6 +1018,9 @@ function reveal(){
 function nextTurn(){
   if(state.result&&state.result.type==="todos"&&state.result.pid===null)return;
   const a=cur();
+  // para las medallas secretas: robos en cartas seguidas y cuántas cartas llegó a ir abajo cada uno
+  {const ladron=state.result&&state.result.type==="challenger"?state.result.pid:null,max=Math.max(...state.players.map(p=>p.timeline.length));
+  for(const p of state.players){const x=st(p);x.seg=p.id===ladron?(x.seg||0)+1:0;x.segMax=Math.max(x.segMax||0,x.seg);x.atras=Math.max(x.atras||0,max-p.timeline.length)}}
   // tema y artista: +1 ficha; en temas de películas, decir la película: +1 más (con el tope del mazo)
   if(state.guess===true)st(a).temas++;
   a.tokens=Math.min(maxTok(),a.tokens+(state.guess===true?1:0)+(state.guessMovie===true?1:0));
@@ -1508,13 +1511,13 @@ function modalHTML(rot){
 }
 
 const datosPartida=()=>({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
-    jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
+    jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,atras:st(p).atras||0,robosSeg:st(p).segMax||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
 /* Medallas en el momento: las que se juntan jugando (cartas, temas, robos y Hitsters) se avisan apenas alguien llega.
    Las que dependen de cómo termina la partida (ganar, racha, partidas jugadas…) recién se saben al final. */
-const MED_YA=new Set(["aciertos","temas","robos","hitsters"]);let medT=null;
+const MED_YA=new Set(["aciertos","temas","robos","hitsters","doble"]);let medT=null;
 function medallasYa(){
   if(!state||state.phase==="win"||state.recorded||state.equipos)return;
-  const k=state.players.map(p=>[st(p).ok,st(p).robos,st(p).temas,st(p).hitsters].map(x=>x||0)).join("|");
+  const k=state.players.map(p=>[st(p).ok,st(p).robos,st(p).temas,st(p).hitsters,st(p).segMax].map(x=>x||0)).join("|");
   if(k===state.medK)return;state.medK=k;
   if(!/[1-9]/.test(k))return;
   const antes=Ranking.logros(),ahora=Ranking.logros(datosPartida());state.medVistas=state.medVistas||[];state.medCola=state.medCola||[];
@@ -1529,7 +1532,7 @@ function mostrarMedalla(ms){
     if(document.querySelector(".cartel,.medpop")||ui.screen)return mostrarMedalla(400); // espera a que termine lo que se está mostrando
     const m=state.medCola.shift(),p=P(m.pid),e=document.createElement("div");save();
     e.className="medpop m-f"+m.nivel;e.setAttribute("role","status");
-    e.innerHTML=`<i class="m-md m-l${m.nivel}">${m.ico}</i><span><small>¡Medalla de ${["","bronce","plata","oro"][m.nivel]}!</small><b>${esc(p.name)}</b><em>${esc(m.titulo)}</em><small>${esc(m.que)}: ${m.valor}</small></span>`;
+    e.innerHTML=`<i class="m-md m-l${m.nivel}">${m.ico}</i><span><small>¡Medalla ${["","de bronce","de plata","de oro","secreta"][m.nivel]}!</small><b>${esc(p.name)}</b><em>${esc(m.titulo)}</em><small>${esc(m.que)}${m.nivel===4?"":": "+m.valor}</small></span>`;
     document.body.appendChild(e);
     const c="translate(-50%,-50%) ";e.animate(reduce?[{opacity:0},{opacity:1,offset:.05},{opacity:1,offset:.93},{opacity:0}]:[{opacity:0,transform:c+"scale(.4)"},{opacity:1,transform:c+"scale(1.08)",offset:.09},{opacity:1,transform:c+"scale(1)",offset:.14},{opacity:1,transform:c+"scale(1)",offset:.92},{opacity:0,transform:c+"translateY(-30px) scale(.9)"}],{duration:3400,easing:"ease-out",fill:"forwards"}).onfinish=()=>e.remove();
     if(!reduce)e.firstChild.animate([{transform:"rotateY(0)"},{transform:"rotateY(720deg)"}],{duration:1300,easing:"cubic-bezier(.2,.7,.3,1)"});
@@ -1553,7 +1556,7 @@ function registrarFin(){
 }
 function medallasHTML(){
   const M=state.medallas||[];if(!M.length)return "";
-  return `<div class="panel"><h3>${M.length===1?"La medalla de esta partida":"Las medallas de esta partida"}</h3><div class="medn">${M.map((m,i)=>{const p=P(m.pid);return `<div class="medi" style="--pc:${p.color};--i:${i}"><i class="m-md m-gr2 m-l${m.nivel}">${m.ico}</i><span><b>${esc(p.name)}</b><span>${esc(m.titulo)} · <em class="m-t${m.nivel}">${["","Bronce","Plata","Oro"][m.nivel]}</em></span><small class="soft">${esc(m.que)}: ${m.valor}</small></span></div>`}).join("")}</div></div>`;
+  return `<div class="panel"><h3>${M.length===1?"La medalla de esta partida":"Las medallas de esta partida"}</h3><div class="medn">${M.map((m,i)=>{const p=P(m.pid);return `<div class="medi" style="--pc:${p.color};--i:${i}"><i class="m-md m-gr2 m-l${m.nivel}">${m.ico}</i><span><b>${esc(p.name)}</b><span>${esc(m.titulo)} · <em class="m-t${m.nivel}">${["","Bronce","Plata","Oro","Secreta"][m.nivel]}</em></span><small class="soft">${esc(m.que)}${m.nivel===4?"":": "+m.valor}</small></span></div>`}).join("")}</div></div>`;
 }
 const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
