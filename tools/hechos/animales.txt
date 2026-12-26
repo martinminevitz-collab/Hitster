@@ -1,0 +1,88 @@
+# nombre: Animales famosos
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+La oveja Dolly | 1996 | Nace la oveja Dolly, el primer mamífero clonado de una célula adulta | Se llamó así por la cantante Dolly Parton.
+La perra Laika | 1957 | La perra Laika es el primer animal en dar vueltas a la Tierra | Viajó en el Sputnik 2.
+El pulpo Paul | 2010 | El pulpo Paul acierta los resultados de Alemania en el Mundial | Elegía entre dos cajas con comida y la bandera de cada equipo.
+Belka y Strelka | 1960 | Dos perras rusas dan vueltas a la Tierra y vuelven sanas y salvas | Eran Belka y Strelka. Una cachorra de Strelka terminó en la casa de los Kennedy.
+El chimpancé astronauta | 1961 | Un chimpancé llamado Ham viaja al espacio y vuelve vivo | Movía palancas durante el vuelo a cambio de bolitas de banana.
+La gata astronauta | 1963 | Francia manda al espacio a la primera gata astronauta | Se llamaba Félicette y volvió con vida.
+Hachiko | 1935 | Muere Hachiko, el perro que esperó a su dueño casi diez años en la estación | Fue en Shibuya, Tokio, donde hoy tiene su estatua.
+Balto | 1925 | Unos perros de trineo cruzan Alaska con un remedio para salvar a un pueblo de la difteria | Balto corrió el último tramo y se hizo famoso.
+La gorila Koko | 2018 | Muere Koko, la gorila que hablaba con señas | Tenía 46 años y de mascota, un gatito.
+El Solitario George | 2012 | Muere el Solitario George, la última tortuga de su especie en las Galápagos | Tenía más de cien años y no dejó crías.
+Liberen a Willy | 1993 | Se estrena la primera «Liberen a Willy» | La orca de verdad se llamaba Keiko y después la soltaron en el mar.
+La orca Tilikum | 2010 | La orca Tilikum mata a su entrenadora en SeaWorld, en Orlando | El documental «Blackfish» cuenta su historia.
+Lassie | 1943 | Se estrena la primera película de Lassie | El perro que hacía de Lassie era macho y se llamaba Pal.
+Flipper | 1964 | Se estrena la serie de tele del delfín Flipper | El papel lo hacían varias delfinas.
+El caballo que habla | 1961 | Se estrena «Mister Ed», la serie del caballo que habla | El caballo se llamaba Bamboo Harvester.
+Beethoven, el perro | 1992 | Se estrena la primera «Beethoven», la del san bernardo gigante | El perro se llamaba Chris.
+Babe, el chanchito | 1995 | Se estrena «Babe», la del chanchito que quiere ser perro pastor | Usaron casi cincuenta chanchitos porque crecían demasiado rápido.
+Dumbo | 1941 | Disney estrena la primera «Dumbo», la de dibujos animados | Dumbo no dice ni una palabra en toda la película.
+Bambi | 1942 | Disney estrena «Bambi» | Hizo llorar a todo el mundo con la mamá.
+101 dálmatas | 1961 | Disney estrena la primera «101 dálmatas», la de dibujos animados | La mala es Cruella de Vil.
+La dama y el vagabundo | 1955 | Disney estrena la primera «La dama y el vagabundo», la de dibujos animados | Walt Disney casi saca la escena de los fideos.
+Los aristogatos | 1970 | Disney estrena «Los aristogatos» | Pasa en París.
+Ratatouille | 2007 | Se estrena «Ratatouille», la de la rata cocinera | La rata se llama Remy.
+Madagascar | 2005 | Se estrena la primera «Madagascar» | Los pingüinos después tuvieron película propia.
+Kung Fu Panda | 2008 | Se estrena la primera «Kung Fu Panda» | El panda se llama Po.
+La era de hielo | 2002 | Se estrena la primera «La era de hielo» | Scrat, la ardilla de la bellota, no paraba nunca.
+Los pájaros | 1963 | Hitchcock estrena «Los pájaros» | No tiene música: los ruidos se hicieron con un aparato electrónico.
+King Kong | 1933 | Se estrena la primera «King Kong» | El gorila gigante era un muñeco de menos de medio metro.
+Marley y yo | 2008 | Se estrena «Marley y yo», la del labrador terrible | Está basada en un perro de verdad.
+Zootopia | 2016 | Se estrena la primera «Zootopia» | Los perezosos atienden la oficina de tránsito.
+Mickey Mouse | 1928 | Mickey debuta en el cine con el dibujito del barco a vapor | Se llama «Steamboat Willie».
+El Pato Donald | 1934 | Aparece por primera vez el Pato Donald | Fue en un corto llamado «La gallinita sabia».
+Tom y Jerry | 1940 | Se estrena el primer corto de Tom y Jerry | Al principio el gato se llamaba Jasper.
+La Pantera Rosa | 1963 | La Pantera Rosa aparece por primera vez, en los títulos de una película | En la película, la Pantera Rosa era un diamante.
+Scooby-Doo | 1969 | Se estrena la primera serie de Scooby-Doo | Es un gran danés.
+Sonic | 1991 | Sale el primer videojuego de Sonic, el erizo azul | Era la competencia de Mario.
+Peppa Pig | 2004 | Se estrena Peppa Pig | Es inglesa y le encanta saltar en los charcos.
+Paw Patrol | 2013 | Se estrena «Paw Patrol», la patrulla de cachorros | El nene que los manda se llama Ryder.
+Hello Kitty | 1974 | Crean a Hello Kitty en Japón | No tiene boca. Lo primero que se vendió fue un monederito.
+La película de Manuelita | 1999 | Se estrena la película argentina de Manuelita, la tortuga de Pehuajó | La hizo García Ferré, el de Hijitus.
+El perro Fernando | 1963 | Muere Fernando, el perro que vivía suelto en Resistencia y era amigo de todos | Iba a los conciertos y tiene su escultura.
+Mancha y Gato | 1928 | Un jinete llega a Nueva York después de salir a caballo de Buenos Aires | Era Aimé Tschiffely, con los criollos Mancha y Gato. Tardó más de tres años.
+Orangutana Sandra | 2014 | La justicia argentina reconoce derechos a la orangutana Sandra, del zoológico porteño | La llamaron «persona no humana».
+El oso Arturo | 2016 | Muere el oso polar Arturo, del zoológico de Mendoza | Miles de personas habían pedido que lo llevaran a Canadá.
+La elefanta Mara | 2020 | La elefanta Mara viaja por ruta de Buenos Aires a un santuario en Brasil | Había trabajado en circos.
+Carpinchos en Nordelta | 2021 | Los carpinchos invaden Nordelta y los vecinos se quejan | Los memes estaban del lado de los carpinchos.
+Los castores fueguinos | 1946 | Sueltan castores canadienses en Tierra del Fuego | Eran unos pocos para hacer pieles. Hoy son una plaga.
+El perro Capitán | 2018 | Muere Capitán, el perro cordobés que vivía junto a la tumba de su dueño | Fue en Villa Carlos Paz.
+La marmota Phil | 1887 | Una marmota de Estados Unidos anuncia por primera vez si sigue el invierno | Es la que hizo famosa la película «Hechizo del tiempo».
+El elefante Jumbo | 1882 | El circo de Barnum le compra el elefante Jumbo al zoológico de Londres | Los ingleses protestaron: hasta la reina quería que se quedara.
+La jirafa de París | 1827 | Una jirafa llega caminando a París y toda la ciudad va a verla | Era un regalo de Egipto para el rey.
+Rinoceronte de Durero | 1515 | Durero dibuja un rinoceronte sin haber visto nunca uno | Le puso armadura y un cuerno de más.
+Los primeros en globo | 1783 | Una oveja, un pato y un gallo son los primeros pasajeros de un globo | Los subieron los hermanos Montgolfier, en Versalles.
+La paloma Martha | 1914 | Muere Martha, la última paloma migratoria del mundo | Habían sido miles de millones.
+Tigre de Tasmania | 1936 | Muere en un zoológico el último tigre de Tasmania conocido | No era un tigre: era un marsupial.
+El celacanto | 1938 | Encuentran vivo un pez que se creía extinguido desde los dinosaurios | Era un celacanto, en Sudáfrica.
+El último rinoceronte | 2018 | Muere Sudán, el último macho de rinoceronte blanco del norte | Quedaron solo dos hembras: su hija y su nieta.
+El león Cecil | 2015 | Un dentista estadounidense mata al león Cecil en Zimbabue | Se indignó el mundo entero.
+Guerra a los emúes | 1932 | El ejército australiano sale con ametralladoras contra los emúes, y pierde | Eran unos veinte mil y se comían el trigo.
+El caballo Hans | 1907 | Descubren que el caballo que sabía sumar en realidad leía la cara de su dueño | Le decían «Hans, el Listo».
+La elefanta Topsy | 1903 | Electrocutan a la elefanta Topsy en un parque de Nueva York | Lo filmó la compañía de Edison.
+Los leones de Tsavo | 1898 | Dos leones atacan durante meses a los obreros que construían un puente en Kenia | Hay película: «Garras».
+Seabiscuit | 1938 | El caballo Seabiscuit le gana la carrera del siglo a War Admiral | Es la historia de la película «Alma de héroes».
+Secretariat | 1973 | El caballo Secretariat gana la Triple Corona en Estados Unidos | La última carrera la ganó por 31 cuerpos.
+El oso soldado | 1942 | Unos soldados polacos adoptan a un oso que termina teniendo rango | Se llamaba Wojtek y cargaba cajas de municiones.
+La paloma Cher Ami | 1918 | Una paloma mensajera herida salva a casi doscientos soldados | Se llamaba Cher Ami, «querido amigo».
+El panda de la WWF | 1961 | Nace la organización ecologista del logo del panda | Es la WWF. El logo está inspirado en la panda Chi Chi.
+Jane Goodall | 1960 | Jane Goodall llega a la selva de Tanzania para estudiar a los chimpancés | Tenía 26 años.
+El león Christian | 1971 | Dos amigos se reencuentran en África con el león que habían criado en Londres | El video del abrazo explotó en internet décadas después.
+La gata clonada | 2001 | Nace el primer gato clonado | Le pusieron CopyCat.
+Snuppy | 2005 | Nace en Corea del Sur el primer perro clonado | Era un galgo afgano.
+El osito Knut | 2006 | Nace Knut, el osito polar del zoológico de Berlín que enamoró al mundo | Lo crió un cuidador porque la mamá lo abandonó.
+El gato Larry | 2011 | El gato Larry se muda a la casa del primer ministro británico | Su cargo oficial es «jefe cazador de ratones».
+La selfie del mono | 2011 | Se hace famosa la selfie que un mono se sacó con la cámara de un fotógrafo | Terminó en un juicio por los derechos de la foto.
+La rata de la pizza | 2015 | Se hace viral una rata que baja una porción de pizza por la escalera del subte | Fue en Nueva York.
+La beluga espía | 2019 | Aparece en Noruega una ballena blanca con un arnés: creen que era espía rusa | La llamaron Hvaldimir.
+El búho Flaco | 2023 | El búho Flaco se escapa del zoológico de Central Park | Vivió un año suelto entre los edificios de Nueva York.
+El pingüino caballero | 2008 | Un pingüino recibe el título de caballero de la Guardia Real noruega | Se llama Nils Olav y vive en Edimburgo.
+El loro Alex | 2007 | Muere Alex, el loro que sabía contar y reconocer colores | Lo último que dijo fue «portate bien, te quiero».
+Pavlov y los perros | 1904 | Pavlov, el de los perros que babean con la campana, gana el Nobel | Se lo dieron por sus estudios sobre la digestión.
+La bestia de Gévaudan | 1764 | Una bestia misteriosa empieza a matar gente en el sur de Francia | La llamaron «la bestia de Gévaudan».
+El Giganotosaurio | 1993 | Un mecánico encuentra en Neuquén un dinosaurio más grande que el T. rex | Es el Giganotosaurio. Lo encontró Rubén Carolini, en El Chocón.
+Topo Gigio | 1959 | El Topo Gigio aparece por primera vez en la tele italiana | Acá lo hizo famoso Juan Carlos Mareco.
+Winnie the Pooh | 1926 | Sale el primer libro de Winnie the Pooh | Se llamó así por una osa del zoológico de Londres.
+Bugs Bunny | 1940 | Se estrena el primer corto oficial de Bugs Bunny | «¿Qué hay de nuevo, viejo?».

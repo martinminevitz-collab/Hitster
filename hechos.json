@@ -1,6 +1,10 @@
 {
  "mazos": [
   {
+   "id": "hechos-animales",
+   "nombre": "Animales famosos"
+  },
+  {
    "id": "hechos-argentina",
    "nombre": "Argentina"
   },
@@ -90,6 +94,902 @@
   }
  ],
  "hechos": [
+  {
+   "id": "hechos-animales-001",
+   "mazo": "hechos-animales",
+   "titulo": "La oveja Dolly",
+   "anio": 1996,
+   "titular": "Nace la oveja Dolly, el primer mamífero clonado de una célula adulta",
+   "dato": "Se llamó así por la cantante Dolly Parton.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-001.mp3?h=f7100b29",
+   "decir": "Nace la oveja Dóli, el primer mamífero clonado de una célula adulta"
+  },
+  {
+   "id": "hechos-animales-002",
+   "mazo": "hechos-animales",
+   "titulo": "La perra Laika",
+   "anio": 1957,
+   "titular": "La perra Laika es el primer animal en dar vueltas a la Tierra",
+   "dato": "Viajó en el Sputnik 2.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-002.mp3?h=c780770e"
+  },
+  {
+   "id": "hechos-animales-003",
+   "mazo": "hechos-animales",
+   "titulo": "El pulpo Paul",
+   "anio": 2010,
+   "titular": "El pulpo Paul acierta los resultados de Alemania en el Mundial",
+   "dato": "Elegía entre dos cajas con comida y la bandera de cada equipo.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-003.mp3?h=8a401188"
+  },
+  {
+   "id": "hechos-animales-004",
+   "mazo": "hechos-animales",
+   "titulo": "Belka y Strelka",
+   "anio": 1960,
+   "titular": "Dos perras rusas dan vueltas a la Tierra y vuelven sanas y salvas",
+   "dato": "Eran Belka y Strelka. Una cachorra de Strelka terminó en la casa de los Kennedy.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-004.mp3?h=0e4d8f82"
+  },
+  {
+   "id": "hechos-animales-005",
+   "mazo": "hechos-animales",
+   "titulo": "El chimpancé astronauta",
+   "anio": 1961,
+   "titular": "Un chimpancé llamado Ham viaja al espacio y vuelve vivo",
+   "dato": "Movía palancas durante el vuelo a cambio de bolitas de banana.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-005.mp3?h=f911e060",
+   "decir": "Un chimpancé llamado Jam viaja al espacio y vuelve vivo"
+  },
+  {
+   "id": "hechos-animales-006",
+   "mazo": "hechos-animales",
+   "titulo": "La gata astronauta",
+   "anio": 1963,
+   "titular": "Francia manda al espacio a la primera gata astronauta",
+   "dato": "Se llamaba Félicette y volvió con vida.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-006.mp3?h=a9997682"
+  },
+  {
+   "id": "hechos-animales-007",
+   "mazo": "hechos-animales",
+   "titulo": "Hachiko",
+   "anio": 1935,
+   "titular": "Muere Hachiko, el perro que esperó a su dueño casi diez años en la estación",
+   "dato": "Fue en Shibuya, Tokio, donde hoy tiene su estatua.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-007.mp3?h=ea2922fe",
+   "decir": "Muere Jáchico, el perro que esperó a su dueño casi diez años en la estación"
+  },
+  {
+   "id": "hechos-animales-008",
+   "mazo": "hechos-animales",
+   "titulo": "Balto",
+   "anio": 1925,
+   "titular": "Unos perros de trineo cruzan Alaska con un remedio para salvar a un pueblo de la difteria",
+   "dato": "Balto corrió el último tramo y se hizo famoso.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-008.mp3?h=e53d18a5"
+  },
+  {
+   "id": "hechos-animales-009",
+   "mazo": "hechos-animales",
+   "titulo": "La gorila Koko",
+   "anio": 2018,
+   "titular": "Muere Koko, la gorila que hablaba con señas",
+   "dato": "Tenía 46 años y de mascota, un gatito.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-009.mp3?h=64c663e7",
+   "decir": "Muere Cóco, la gorila que hablaba con señas"
+  },
+  {
+   "id": "hechos-animales-010",
+   "mazo": "hechos-animales",
+   "titulo": "El Solitario George",
+   "anio": 2012,
+   "titular": "Muere el Solitario George, la última tortuga de su especie en las Galápagos",
+   "dato": "Tenía más de cien años y no dejó crías.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-010.mp3?h=54db8e9d",
+   "decir": "Muere el Solitario Yorch, la última tortuga de su especie en las Galápagos"
+  },
+  {
+   "id": "hechos-animales-011",
+   "mazo": "hechos-animales",
+   "titulo": "Liberen a Willy",
+   "anio": 1993,
+   "titular": "Se estrena la primera «Liberen a Willy»",
+   "dato": "La orca de verdad se llamaba Keiko y después la soltaron en el mar.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-011.mp3?h=b66a0d67",
+   "decir": "Se estrena la primera «Liberen a Uíli»"
+  },
+  {
+   "id": "hechos-animales-012",
+   "mazo": "hechos-animales",
+   "titulo": "La orca Tilikum",
+   "anio": 2010,
+   "titular": "La orca Tilikum mata a su entrenadora en SeaWorld, en Orlando",
+   "dato": "El documental «Blackfish» cuenta su historia.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-012.mp3?h=edbd0b71",
+   "decir": "La orca Tílicum mata a su entrenadora en Si Uórld, en Orlándo"
+  },
+  {
+   "id": "hechos-animales-013",
+   "mazo": "hechos-animales",
+   "titulo": "Lassie",
+   "anio": 1943,
+   "titular": "Se estrena la primera película de Lassie",
+   "dato": "El perro que hacía de Lassie era macho y se llamaba Pal.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-013.mp3?h=30d3e285",
+   "decir": "Se estrena la primera película de Lási"
+  },
+  {
+   "id": "hechos-animales-014",
+   "mazo": "hechos-animales",
+   "titulo": "Flipper",
+   "anio": 1964,
+   "titular": "Se estrena la serie de tele del delfín Flipper",
+   "dato": "El papel lo hacían varias delfinas.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-014.mp3?h=53d34e70",
+   "decir": "Se estrena la serie de tele del delfín Flíper"
+  },
+  {
+   "id": "hechos-animales-015",
+   "mazo": "hechos-animales",
+   "titulo": "El caballo que habla",
+   "anio": 1961,
+   "titular": "Se estrena «Mister Ed», la serie del caballo que habla",
+   "dato": "El caballo se llamaba Bamboo Harvester.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-015.mp3?h=ed2504f9",
+   "decir": "Se estrena «Míster Ed», la serie del caballo que habla"
+  },
+  {
+   "id": "hechos-animales-016",
+   "mazo": "hechos-animales",
+   "titulo": "Beethoven, el perro",
+   "anio": 1992,
+   "titular": "Se estrena la primera «Beethoven», la del san bernardo gigante",
+   "dato": "El perro se llamaba Chris.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-016.mp3?h=54442e0d",
+   "decir": "Se estrena la primera «Betóven», la del san bernardo gigante"
+  },
+  {
+   "id": "hechos-animales-017",
+   "mazo": "hechos-animales",
+   "titulo": "Babe, el chanchito",
+   "anio": 1995,
+   "titular": "Se estrena «Babe», la del chanchito que quiere ser perro pastor",
+   "dato": "Usaron casi cincuenta chanchitos porque crecían demasiado rápido.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-017.mp3?h=4b7fae87",
+   "decir": "Se estrena «Béib», la del chanchito que quiere ser perro pastor"
+  },
+  {
+   "id": "hechos-animales-018",
+   "mazo": "hechos-animales",
+   "titulo": "Dumbo",
+   "anio": 1941,
+   "titular": "Disney estrena la primera «Dumbo», la de dibujos animados",
+   "dato": "Dumbo no dice ni una palabra en toda la película.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-018.mp3?h=ec1306d9",
+   "decir": "Dísni estrena la primera «Dámbo», la de dibujos animados"
+  },
+  {
+   "id": "hechos-animales-019",
+   "mazo": "hechos-animales",
+   "titulo": "Bambi",
+   "anio": 1942,
+   "titular": "Disney estrena «Bambi»",
+   "dato": "Hizo llorar a todo el mundo con la mamá.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-019.mp3?h=1d0bc26b",
+   "decir": "Dísni estrena «Bámbi»"
+  },
+  {
+   "id": "hechos-animales-020",
+   "mazo": "hechos-animales",
+   "titulo": "101 dálmatas",
+   "anio": 1961,
+   "titular": "Disney estrena la primera «101 dálmatas», la de dibujos animados",
+   "dato": "La mala es Cruella de Vil.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-020.mp3?h=31b045d9",
+   "decir": "Dísni estrena la primera «101 dálmatas», la de dibujos animados"
+  },
+  {
+   "id": "hechos-animales-021",
+   "mazo": "hechos-animales",
+   "titulo": "La dama y el vagabundo",
+   "anio": 1955,
+   "titular": "Disney estrena la primera «La dama y el vagabundo», la de dibujos animados",
+   "dato": "Walt Disney casi saca la escena de los fideos.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-021.mp3?h=e305ee99",
+   "decir": "Dísni estrena la primera «La dama y el vagabundo», la de dibujos animados"
+  },
+  {
+   "id": "hechos-animales-022",
+   "mazo": "hechos-animales",
+   "titulo": "Los aristogatos",
+   "anio": 1970,
+   "titular": "Disney estrena «Los aristogatos»",
+   "dato": "Pasa en París.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-022.mp3?h=53ca1d32",
+   "decir": "Dísni estrena «Los aristogatos»"
+  },
+  {
+   "id": "hechos-animales-023",
+   "mazo": "hechos-animales",
+   "titulo": "Ratatouille",
+   "anio": 2007,
+   "titular": "Se estrena «Ratatouille», la de la rata cocinera",
+   "dato": "La rata se llama Remy.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-023.mp3?h=b4c70c79",
+   "decir": "Se estrena «Ratatúi», la de la rata cocinera"
+  },
+  {
+   "id": "hechos-animales-024",
+   "mazo": "hechos-animales",
+   "titulo": "Madagascar",
+   "anio": 2005,
+   "titular": "Se estrena la primera «Madagascar»",
+   "dato": "Los pingüinos después tuvieron película propia.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-024.mp3?h=f26a1b62"
+  },
+  {
+   "id": "hechos-animales-025",
+   "mazo": "hechos-animales",
+   "titulo": "Kung Fu Panda",
+   "anio": 2008,
+   "titular": "Se estrena la primera «Kung Fu Panda»",
+   "dato": "El panda se llama Po.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-025.mp3?h=0334e728",
+   "decir": "Se estrena la primera «Kung Fu Pánda»"
+  },
+  {
+   "id": "hechos-animales-026",
+   "mazo": "hechos-animales",
+   "titulo": "La era de hielo",
+   "anio": 2002,
+   "titular": "Se estrena la primera «La era de hielo»",
+   "dato": "Scrat, la ardilla de la bellota, no paraba nunca.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-026.mp3?h=bd16daa6"
+  },
+  {
+   "id": "hechos-animales-027",
+   "mazo": "hechos-animales",
+   "titulo": "Los pájaros",
+   "anio": 1963,
+   "titular": "Hitchcock estrena «Los pájaros»",
+   "dato": "No tiene música: los ruidos se hicieron con un aparato electrónico.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-027.mp3?h=baab9162",
+   "decir": "Jíchcok estrena «Los pájaros»"
+  },
+  {
+   "id": "hechos-animales-028",
+   "mazo": "hechos-animales",
+   "titulo": "King Kong",
+   "anio": 1933,
+   "titular": "Se estrena la primera «King Kong»",
+   "dato": "El gorila gigante era un muñeco de menos de medio metro.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-028.mp3?h=d17605c4"
+  },
+  {
+   "id": "hechos-animales-029",
+   "mazo": "hechos-animales",
+   "titulo": "Marley y yo",
+   "anio": 2008,
+   "titular": "Se estrena «Marley y yo», la del labrador terrible",
+   "dato": "Está basada en un perro de verdad.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-029.mp3?h=98231953",
+   "decir": "Se estrena «Márli y yo», la del labrador terrible"
+  },
+  {
+   "id": "hechos-animales-030",
+   "mazo": "hechos-animales",
+   "titulo": "Zootopia",
+   "anio": 2016,
+   "titular": "Se estrena la primera «Zootopia»",
+   "dato": "Los perezosos atienden la oficina de tránsito.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-030.mp3?h=8018d6a6",
+   "decir": "Se estrena la primera «Zutópia»"
+  },
+  {
+   "id": "hechos-animales-031",
+   "mazo": "hechos-animales",
+   "titulo": "Mickey Mouse",
+   "anio": 1928,
+   "titular": "Mickey debuta en el cine con el dibujito del barco a vapor",
+   "dato": "Se llama «Steamboat Willie».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-031.mp3?h=aec55da4",
+   "decir": "Míqui debuta en el cine con el dibujito del barco a vapor"
+  },
+  {
+   "id": "hechos-animales-032",
+   "mazo": "hechos-animales",
+   "titulo": "El Pato Donald",
+   "anio": 1934,
+   "titular": "Aparece por primera vez el Pato Donald",
+   "dato": "Fue en un corto llamado «La gallinita sabia».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-032.mp3?h=52eb1632",
+   "decir": "Aparece por primera vez el Pato Dónald"
+  },
+  {
+   "id": "hechos-animales-033",
+   "mazo": "hechos-animales",
+   "titulo": "Tom y Jerry",
+   "anio": 1940,
+   "titular": "Se estrena el primer corto de Tom y Jerry",
+   "dato": "Al principio el gato se llamaba Jasper.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-033.mp3?h=73a5b5eb",
+   "decir": "Se estrena el primer corto de Tom y Yérri"
+  },
+  {
+   "id": "hechos-animales-034",
+   "mazo": "hechos-animales",
+   "titulo": "La Pantera Rosa",
+   "anio": 1963,
+   "titular": "La Pantera Rosa aparece por primera vez, en los títulos de una película",
+   "dato": "En la película, la Pantera Rosa era un diamante.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-034.mp3?h=dd8f3866"
+  },
+  {
+   "id": "hechos-animales-035",
+   "mazo": "hechos-animales",
+   "titulo": "Scooby-Doo",
+   "anio": 1969,
+   "titular": "Se estrena la primera serie de Scooby-Doo",
+   "dato": "Es un gran danés.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-035.mp3?h=8d4bd97a",
+   "decir": "Se estrena la primera serie de Scúbi Du"
+  },
+  {
+   "id": "hechos-animales-036",
+   "mazo": "hechos-animales",
+   "titulo": "Sonic",
+   "anio": 1991,
+   "titular": "Sale el primer videojuego de Sonic, el erizo azul",
+   "dato": "Era la competencia de Mario.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-036.mp3?h=eb31e8c9",
+   "decir": "Sale el primer videojuego de Sónic, el erizo azul"
+  },
+  {
+   "id": "hechos-animales-037",
+   "mazo": "hechos-animales",
+   "titulo": "Peppa Pig",
+   "anio": 2004,
+   "titular": "Se estrena Peppa Pig",
+   "dato": "Es inglesa y le encanta saltar en los charcos.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-037.mp3?h=e8c45beb",
+   "decir": "Se estrena Pépa Pig"
+  },
+  {
+   "id": "hechos-animales-038",
+   "mazo": "hechos-animales",
+   "titulo": "Paw Patrol",
+   "anio": 2013,
+   "titular": "Se estrena «Paw Patrol», la patrulla de cachorros",
+   "dato": "El nene que los manda se llama Ryder.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-038.mp3?h=6cf9353a",
+   "decir": "Se estrena «Po Patról», la patrulla de cachorros"
+  },
+  {
+   "id": "hechos-animales-039",
+   "mazo": "hechos-animales",
+   "titulo": "Hello Kitty",
+   "anio": 1974,
+   "titular": "Crean a Hello Kitty en Japón",
+   "dato": "No tiene boca. Lo primero que se vendió fue un monederito.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-039.mp3?h=2698f315",
+   "decir": "Crean a Jélou Kíti en Japón"
+  },
+  {
+   "id": "hechos-animales-040",
+   "mazo": "hechos-animales",
+   "titulo": "La película de Manuelita",
+   "anio": 1999,
+   "titular": "Se estrena la película argentina de Manuelita, la tortuga de Pehuajó",
+   "dato": "La hizo García Ferré, el de Hijitus.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-040.mp3?h=35826dff"
+  },
+  {
+   "id": "hechos-animales-041",
+   "mazo": "hechos-animales",
+   "titulo": "El perro Fernando",
+   "anio": 1963,
+   "titular": "Muere Fernando, el perro que vivía suelto en Resistencia y era amigo de todos",
+   "dato": "Iba a los conciertos y tiene su escultura.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-041.mp3?h=da864c47"
+  },
+  {
+   "id": "hechos-animales-042",
+   "mazo": "hechos-animales",
+   "titulo": "Mancha y Gato",
+   "anio": 1928,
+   "titular": "Un jinete llega a Nueva York después de salir a caballo de Buenos Aires",
+   "dato": "Era Aimé Tschiffely, con los criollos Mancha y Gato. Tardó más de tres años.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-042.mp3?h=b09f73de"
+  },
+  {
+   "id": "hechos-animales-043",
+   "mazo": "hechos-animales",
+   "titulo": "Orangutana Sandra",
+   "anio": 2014,
+   "titular": "La justicia argentina reconoce derechos a la orangutana Sandra, del zoológico porteño",
+   "dato": "La llamaron «persona no humana».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-043.mp3?h=05eefc1e"
+  },
+  {
+   "id": "hechos-animales-044",
+   "mazo": "hechos-animales",
+   "titulo": "El oso Arturo",
+   "anio": 2016,
+   "titular": "Muere el oso polar Arturo, del zoológico de Mendoza",
+   "dato": "Miles de personas habían pedido que lo llevaran a Canadá.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-044.mp3?h=4a09cb93"
+  },
+  {
+   "id": "hechos-animales-045",
+   "mazo": "hechos-animales",
+   "titulo": "La elefanta Mara",
+   "anio": 2020,
+   "titular": "La elefanta Mara viaja por ruta de Buenos Aires a un santuario en Brasil",
+   "dato": "Había trabajado en circos.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-045.mp3?h=a713cc8a"
+  },
+  {
+   "id": "hechos-animales-046",
+   "mazo": "hechos-animales",
+   "titulo": "Carpinchos en Nordelta",
+   "anio": 2021,
+   "titular": "Los carpinchos invaden Nordelta y los vecinos se quejan",
+   "dato": "Los memes estaban del lado de los carpinchos.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-046.mp3?h=61e9b28c"
+  },
+  {
+   "id": "hechos-animales-047",
+   "mazo": "hechos-animales",
+   "titulo": "Los castores fueguinos",
+   "anio": 1946,
+   "titular": "Sueltan castores canadienses en Tierra del Fuego",
+   "dato": "Eran unos pocos para hacer pieles. Hoy son una plaga.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-047.mp3?h=af0d93da"
+  },
+  {
+   "id": "hechos-animales-048",
+   "mazo": "hechos-animales",
+   "titulo": "El perro Capitán",
+   "anio": 2018,
+   "titular": "Muere Capitán, el perro cordobés que vivía junto a la tumba de su dueño",
+   "dato": "Fue en Villa Carlos Paz.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-048.mp3?h=3266b4f1"
+  },
+  {
+   "id": "hechos-animales-049",
+   "mazo": "hechos-animales",
+   "titulo": "La marmota Phil",
+   "anio": 1887,
+   "titular": "Una marmota de Estados Unidos anuncia por primera vez si sigue el invierno",
+   "dato": "Es la que hizo famosa la película «Hechizo del tiempo».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-049.mp3?h=1690afda"
+  },
+  {
+   "id": "hechos-animales-050",
+   "mazo": "hechos-animales",
+   "titulo": "El elefante Jumbo",
+   "anio": 1882,
+   "titular": "El circo de Barnum le compra el elefante Jumbo al zoológico de Londres",
+   "dato": "Los ingleses protestaron: hasta la reina quería que se quedara.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-050.mp3?h=3bdcc299",
+   "decir": "El circo de Bárnum le compra el elefante Yúmbo al zoológico de Londres"
+  },
+  {
+   "id": "hechos-animales-051",
+   "mazo": "hechos-animales",
+   "titulo": "La jirafa de París",
+   "anio": 1827,
+   "titular": "Una jirafa llega caminando a París y toda la ciudad va a verla",
+   "dato": "Era un regalo de Egipto para el rey.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-051.mp3?h=5c14c15b"
+  },
+  {
+   "id": "hechos-animales-052",
+   "mazo": "hechos-animales",
+   "titulo": "Rinoceronte de Durero",
+   "anio": 1515,
+   "titular": "Durero dibuja un rinoceronte sin haber visto nunca uno",
+   "dato": "Le puso armadura y un cuerno de más.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-052.mp3?h=7aaa0b9b",
+   "decir": "Duréro dibuja un rinoceronte sin haber visto nunca uno"
+  },
+  {
+   "id": "hechos-animales-053",
+   "mazo": "hechos-animales",
+   "titulo": "Los primeros en globo",
+   "anio": 1783,
+   "titular": "Una oveja, un pato y un gallo son los primeros pasajeros de un globo",
+   "dato": "Los subieron los hermanos Montgolfier, en Versalles.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-053.mp3?h=ada6d955"
+  },
+  {
+   "id": "hechos-animales-054",
+   "mazo": "hechos-animales",
+   "titulo": "La paloma Martha",
+   "anio": 1914,
+   "titular": "Muere Martha, la última paloma migratoria del mundo",
+   "dato": "Habían sido miles de millones.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-054.mp3?h=1189a780"
+  },
+  {
+   "id": "hechos-animales-055",
+   "mazo": "hechos-animales",
+   "titulo": "Tigre de Tasmania",
+   "anio": 1936,
+   "titular": "Muere en un zoológico el último tigre de Tasmania conocido",
+   "dato": "No era un tigre: era un marsupial.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-055.mp3?h=32f93a08"
+  },
+  {
+   "id": "hechos-animales-056",
+   "mazo": "hechos-animales",
+   "titulo": "El celacanto",
+   "anio": 1938,
+   "titular": "Encuentran vivo un pez que se creía extinguido desde los dinosaurios",
+   "dato": "Era un celacanto, en Sudáfrica.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-056.mp3?h=e25f6794"
+  },
+  {
+   "id": "hechos-animales-057",
+   "mazo": "hechos-animales",
+   "titulo": "El último rinoceronte",
+   "anio": 2018,
+   "titular": "Muere Sudán, el último macho de rinoceronte blanco del norte",
+   "dato": "Quedaron solo dos hembras: su hija y su nieta.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-057.mp3?h=eddfd003"
+  },
+  {
+   "id": "hechos-animales-058",
+   "mazo": "hechos-animales",
+   "titulo": "El león Cecil",
+   "anio": 2015,
+   "titular": "Un dentista estadounidense mata al león Cecil en Zimbabue",
+   "dato": "Se indignó el mundo entero.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-058.mp3?h=2dabbe18",
+   "decir": "Un dentista estadounidense mata al león Sésil en Zimbabue"
+  },
+  {
+   "id": "hechos-animales-059",
+   "mazo": "hechos-animales",
+   "titulo": "Guerra a los emúes",
+   "anio": 1932,
+   "titular": "El ejército australiano sale con ametralladoras contra los emúes, y pierde",
+   "dato": "Eran unos veinte mil y se comían el trigo.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-059.mp3?h=959f52df"
+  },
+  {
+   "id": "hechos-animales-060",
+   "mazo": "hechos-animales",
+   "titulo": "El caballo Hans",
+   "anio": 1907,
+   "titular": "Descubren que el caballo que sabía sumar en realidad leía la cara de su dueño",
+   "dato": "Le decían «Hans, el Listo».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-060.mp3?h=f24a68f9"
+  },
+  {
+   "id": "hechos-animales-061",
+   "mazo": "hechos-animales",
+   "titulo": "La elefanta Topsy",
+   "anio": 1903,
+   "titular": "Electrocutan a la elefanta Topsy en un parque de Nueva York",
+   "dato": "Lo filmó la compañía de Edison.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-061.mp3?h=9eff6c15",
+   "decir": "Electrocutan a la elefanta Tópsi en un parque de Nueva York"
+  },
+  {
+   "id": "hechos-animales-062",
+   "mazo": "hechos-animales",
+   "titulo": "Los leones de Tsavo",
+   "anio": 1898,
+   "titular": "Dos leones atacan durante meses a los obreros que construían un puente en Kenia",
+   "dato": "Hay película: «Garras».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-062.mp3?h=7e4cee01"
+  },
+  {
+   "id": "hechos-animales-063",
+   "mazo": "hechos-animales",
+   "titulo": "Seabiscuit",
+   "anio": 1938,
+   "titular": "El caballo Seabiscuit le gana la carrera del siglo a War Admiral",
+   "dato": "Es la historia de la película «Alma de héroes».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-063.mp3?h=79e06686",
+   "decir": "El caballo Sibísquit le gana la carrera del siglo a Uór Ádmiral"
+  },
+  {
+   "id": "hechos-animales-064",
+   "mazo": "hechos-animales",
+   "titulo": "Secretariat",
+   "anio": 1973,
+   "titular": "El caballo Secretariat gana la Triple Corona en Estados Unidos",
+   "dato": "La última carrera la ganó por 31 cuerpos.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-064.mp3?h=fc97a38c",
+   "decir": "El caballo Secretáriat gana la Triple Corona en Estados Unidos"
+  },
+  {
+   "id": "hechos-animales-065",
+   "mazo": "hechos-animales",
+   "titulo": "El oso soldado",
+   "anio": 1942,
+   "titular": "Unos soldados polacos adoptan a un oso que termina teniendo rango",
+   "dato": "Se llamaba Wojtek y cargaba cajas de municiones.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-065.mp3?h=743d725b"
+  },
+  {
+   "id": "hechos-animales-066",
+   "mazo": "hechos-animales",
+   "titulo": "La paloma Cher Ami",
+   "anio": 1918,
+   "titular": "Una paloma mensajera herida salva a casi doscientos soldados",
+   "dato": "Se llamaba Cher Ami, «querido amigo».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-066.mp3?h=62e7ef8e"
+  },
+  {
+   "id": "hechos-animales-067",
+   "mazo": "hechos-animales",
+   "titulo": "El panda de la WWF",
+   "anio": 1961,
+   "titular": "Nace la organización ecologista del logo del panda",
+   "dato": "Es la WWF. El logo está inspirado en la panda Chi Chi.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-067.mp3?h=c8007c03"
+  },
+  {
+   "id": "hechos-animales-068",
+   "mazo": "hechos-animales",
+   "titulo": "Jane Goodall",
+   "anio": 1960,
+   "titular": "Jane Goodall llega a la selva de Tanzania para estudiar a los chimpancés",
+   "dato": "Tenía 26 años.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-068.mp3?h=09459f21",
+   "decir": "Yéin Gúdol llega a la selva de Tanzania para estudiar a los chimpancés"
+  },
+  {
+   "id": "hechos-animales-069",
+   "mazo": "hechos-animales",
+   "titulo": "El león Christian",
+   "anio": 1971,
+   "titular": "Dos amigos se reencuentran en África con el león que habían criado en Londres",
+   "dato": "El video del abrazo explotó en internet décadas después.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-069.mp3?h=5f0f0eb9"
+  },
+  {
+   "id": "hechos-animales-070",
+   "mazo": "hechos-animales",
+   "titulo": "La gata clonada",
+   "anio": 2001,
+   "titular": "Nace el primer gato clonado",
+   "dato": "Le pusieron CopyCat.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-070.mp3?h=16fcc9dc"
+  },
+  {
+   "id": "hechos-animales-071",
+   "mazo": "hechos-animales",
+   "titulo": "Snuppy",
+   "anio": 2005,
+   "titular": "Nace en Corea del Sur el primer perro clonado",
+   "dato": "Era un galgo afgano.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-071.mp3?h=5fb32e19"
+  },
+  {
+   "id": "hechos-animales-072",
+   "mazo": "hechos-animales",
+   "titulo": "El osito Knut",
+   "anio": 2006,
+   "titular": "Nace Knut, el osito polar del zoológico de Berlín que enamoró al mundo",
+   "dato": "Lo crió un cuidador porque la mamá lo abandonó.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-072.mp3?h=b889b071",
+   "decir": "Nace Cnut, el osito polar del zoológico de Berlín que enamoró al mundo"
+  },
+  {
+   "id": "hechos-animales-073",
+   "mazo": "hechos-animales",
+   "titulo": "El gato Larry",
+   "anio": 2011,
+   "titular": "El gato Larry se muda a la casa del primer ministro británico",
+   "dato": "Su cargo oficial es «jefe cazador de ratones».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-073.mp3?h=c85c59ea",
+   "decir": "El gato Lárri se muda a la casa del primer ministro británico"
+  },
+  {
+   "id": "hechos-animales-074",
+   "mazo": "hechos-animales",
+   "titulo": "La selfie del mono",
+   "anio": 2011,
+   "titular": "Se hace famosa la selfie que un mono se sacó con la cámara de un fotógrafo",
+   "dato": "Terminó en un juicio por los derechos de la foto.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-074.mp3?h=1a29d568",
+   "decir": "Se hace famosa la sélfi que un mono se sacó con la cámara de un fotógrafo"
+  },
+  {
+   "id": "hechos-animales-075",
+   "mazo": "hechos-animales",
+   "titulo": "La rata de la pizza",
+   "anio": 2015,
+   "titular": "Se hace viral una rata que baja una porción de pizza por la escalera del subte",
+   "dato": "Fue en Nueva York.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-075.mp3?h=c2b56ee1"
+  },
+  {
+   "id": "hechos-animales-076",
+   "mazo": "hechos-animales",
+   "titulo": "La beluga espía",
+   "anio": 2019,
+   "titular": "Aparece en Noruega una ballena blanca con un arnés: creen que era espía rusa",
+   "dato": "La llamaron Hvaldimir.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-076.mp3?h=967c1ddd"
+  },
+  {
+   "id": "hechos-animales-077",
+   "mazo": "hechos-animales",
+   "titulo": "El búho Flaco",
+   "anio": 2023,
+   "titular": "El búho Flaco se escapa del zoológico de Central Park",
+   "dato": "Vivió un año suelto entre los edificios de Nueva York.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-077.mp3?h=83994e4b",
+   "decir": "El búho Flaco se escapa del zoológico de Céntral Park"
+  },
+  {
+   "id": "hechos-animales-078",
+   "mazo": "hechos-animales",
+   "titulo": "El pingüino caballero",
+   "anio": 2008,
+   "titular": "Un pingüino recibe el título de caballero de la Guardia Real noruega",
+   "dato": "Se llama Nils Olav y vive en Edimburgo.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-078.mp3?h=04cd99cc"
+  },
+  {
+   "id": "hechos-animales-079",
+   "mazo": "hechos-animales",
+   "titulo": "El loro Alex",
+   "anio": 2007,
+   "titular": "Muere Alex, el loro que sabía contar y reconocer colores",
+   "dato": "Lo último que dijo fue «portate bien, te quiero».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-079.mp3?h=33e6a8bf",
+   "decir": "Muere Álex, el loro que sabía contar y reconocer colores"
+  },
+  {
+   "id": "hechos-animales-080",
+   "mazo": "hechos-animales",
+   "titulo": "Pavlov y los perros",
+   "anio": 1904,
+   "titular": "Pavlov, el de los perros que babean con la campana, gana el Nobel",
+   "dato": "Se lo dieron por sus estudios sobre la digestión.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-080.mp3?h=594227ab"
+  },
+  {
+   "id": "hechos-animales-081",
+   "mazo": "hechos-animales",
+   "titulo": "La bestia de Gévaudan",
+   "anio": 1764,
+   "titular": "Una bestia misteriosa empieza a matar gente en el sur de Francia",
+   "dato": "La llamaron «la bestia de Gévaudan».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-081.mp3?h=01974eea"
+  },
+  {
+   "id": "hechos-animales-082",
+   "mazo": "hechos-animales",
+   "titulo": "El Giganotosaurio",
+   "anio": 1993,
+   "titular": "Un mecánico encuentra en Neuquén un dinosaurio más grande que el T. rex",
+   "dato": "Es el Giganotosaurio. Lo encontró Rubén Carolini, en El Chocón.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-082.mp3?h=649365ea",
+   "decir": "Un mecánico encuentra en Neuquén un dinosaurio más grande que el té rex"
+  },
+  {
+   "id": "hechos-animales-083",
+   "mazo": "hechos-animales",
+   "titulo": "Topo Gigio",
+   "anio": 1959,
+   "titular": "El Topo Gigio aparece por primera vez en la tele italiana",
+   "dato": "Acá lo hizo famoso Juan Carlos Mareco.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-083.mp3?h=c7a4cf43",
+   "decir": "El Topo Yíyo aparece por primera vez en la tele italiana"
+  },
+  {
+   "id": "hechos-animales-084",
+   "mazo": "hechos-animales",
+   "titulo": "Winnie the Pooh",
+   "anio": 1926,
+   "titular": "Sale el primer libro de Winnie the Pooh",
+   "dato": "Se llamó así por una osa del zoológico de Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-animales-084.mp3?h=bcb4c479",
+   "decir": "Sale el primer libro de Uíni de Pu"
+  },
+  {
+   "id": "hechos-animales-085",
+   "mazo": "hechos-animales",
+   "titulo": "Bugs Bunny",
+   "anio": 1940,
+   "titular": "Se estrena el primer corto oficial de Bugs Bunny",
+   "dato": "«¿Qué hay de nuevo, viejo?».",
+   "fuera": false,
+   "voz": "voz/hechos-animales-085.mp3?h=2e394ddc",
+   "decir": "Se estrena el primer corto oficial de Bags Báni"
+  },
   {
    "id": "hechos-argentina-001",
    "mazo": "hechos-argentina",
@@ -790,7 +1690,7 @@
    "anio": 1996,
    "titular": "Nace la oveja Dolly, el primer mamífero clonado",
    "dato": "Se llamó así por la cantante Dolly Parton.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-ciencia-y-espacio-005.mp3?h=c09abc09",
    "decir": "Nace la oveja Dóli, el primer mamífero clonado"
   },
@@ -896,7 +1796,7 @@
    "anio": 1957,
    "titular": "La perra Laika es el primer animal en dar vueltas a la Tierra",
    "dato": "Viajó en el Sputnik 2.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-ciencia-y-espacio-015.mp3?h=c780770e"
   },
   {
@@ -2914,7 +3814,8 @@
    "titular": "Riquelme le hace un gol a River y lo festeja como el Topo Gigio, mirando al palco",
    "dato": "En un 3 a 0 por el Clausura, en la Bombonera.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-039.mp3?h=4f0dafb1"
+   "voz": "voz/hechos-deportes-039.mp3?h=695245cc",
+   "decir": "Riquelme le hace un gol a River y lo festeja como el Topo Yíyo, mirando al palco"
   },
   {
    "id": "hechos-deportes-040",
@@ -7793,8 +8694,8 @@
    "titular": "Abre Disney World en Orlando",
    "dato": "Walt Disney había muerto cinco años antes.",
    "fuera": false,
-   "voz": "voz/hechos-lugares-049.mp3?h=aac254d9",
-   "decir": "Abre Dísnei Uorld en Orlando"
+   "voz": "voz/hechos-lugares-049.mp3?h=746835c7",
+   "decir": "Abre Dísnei Uorld en Orlándo"
   },
   {
    "id": "hechos-lugares-050",
