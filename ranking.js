@@ -36,6 +36,7 @@ const Ranking = (() => {
       if (archivado(n)) { const l = leer(ARCH, {}); l[id] = false; escribir(ARCH, l); } // si vuelve a jugar, deja de estar archivado
       if (d.usuarios[id]) delete d.usuarios[id].archivado;
       if (!d.usuarios[id]) d.usuarios[id] = { nombre: n.trim(), alta: new Date().toISOString() };
+      const c = leer(CARAS, {})[k]; if (c) d.usuarios[id].cara = c; // la cara de invitado viaja con el usuario, así se ve en todos los aparatos
       encolar("usuarios/" + id, d.usuarios[id]);
     }
     escribir(LOCAL, d);
@@ -75,7 +76,8 @@ const Ranking = (() => {
   function sincronizar() {
     if (!DB_URL) return Promise.resolve();
     if (enCurso) { otraVez = true; return enCurso; } // llegó algo nuevo mientras subía: se vuelve a subir al terminar
-    estado = { sync: "sincronizando", error: null }; avisar();
+    const previo = localStorage.getItem(LOCAL), estabaBien = estado.sync === "ok";
+    estado = { sync: "sincronizando", error: null }; if (!estabaBien) avisar();
     enCurso = (async () => {
       try {
         const q = leer(PEND, {});
@@ -102,7 +104,7 @@ const Ranking = (() => {
       } catch (e) {
         estado = { sync: "error", error: "No se pudo conectar con el ranking online. Lo nuevo queda guardado y se sube después." };
       } finally {
-        enCurso = null; avisar();
+        enCurso = null; if (!estabaBien || estado.sync !== "ok" || localStorage.getItem(LOCAL) !== previo) avisar();
         if (otraVez) { otraVez = false; setTimeout(sincronizar, 0); }
       }
     })();
@@ -158,9 +160,9 @@ const Ranking = (() => {
   const local = n => leer(FOTOS, {})[clave(n)] || null;
   // en las fiestas (1 de diciembre al 6 de enero) las fotos del juego llevan gorrito (las arma tools/gorritos.mjs)
   const deJuego = n => { const c = comp[clave(n)]; return c && c.foto ? BASE + c.foto : null; };
-  // caras inventadas para los que no están en el juego (jugadores/invitado-N.webp); la elegida queda en este dispositivo
+  // caras inventadas para los que no están en el juego (jugadores/invitado-N.webp); la elegida se comparte cuando esa persona juega
   const CARAS = "hitster-caras", NCARAS = 8, caraURL = i => `${BASE}invitado-${i}.webp?v=1`;
-  const cara = n => { const i = leer(CARAS, {})[clave(n)]; return i ? caraURL(i) : null; };
+  const cara = n => { const k = clave(n), i = leer(CARAS, {})[k] || (datos().usuarios[idDe(k)] || {}).cara; return i ? caraURL(i) : null; };
   function ponerCara(n, i) { const c = leer(CARAS, {}); if (i) c[clave(n)] = i; else delete c[clave(n)]; escribir(CARAS, c); }
   const foto = n => local(n) || deJuego(n) || cara(n);
   // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
