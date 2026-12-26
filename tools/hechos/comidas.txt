@@ -1,0 +1,72 @@
+# nombre: Comidas y bares
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+La pizzería Güerrin | 1932 | Abre la pizzería Güerrin en la avenida Corrientes | Un clásico para comer una porción de parado.
+El Cuartito | 1934 | Abre la pizzería El Cuartito en Buenos Aires | Las paredes están llenas de fotos de deportistas.
+Banchero | 1932 | Abre la pizzería Banchero en La Boca | Dicen que ahí nació la fugazza con queso.
+Las Violetas | 1884 | Abre la confitería Las Violetas en Almagro | Es famosa por sus vitrales.
+La Confitería Ideal | 1912 | Abre la Confitería Ideal en Buenos Aires | Ahí se filmaron escenas de «Evita» y «Tango».
+Abre la Confitería del Molino | 1916 | Inauguran el edificio de la Confitería del Molino, frente al Congreso | Las aspas del molino giraban.
+La heladería Freddo | 1969 | Abre la primera heladería Freddo | Fue en Buenos Aires.
+La heladería Grido | 2000 | Abre la primera heladería Grido | Fue en Córdoba.
+Mostaza | 1998 | Abre el primer local de Mostaza, la cadena argentina de hamburguesas | Hoy tiene más de cien locales.
+Burger King en Argentina | 1989 | Abre el primer Burger King de Argentina | Llegó tres años después que McDonald's.
+La Hesperidina | 1864 | Sale la Hesperidina, el licor de naranja argentino | Fue la primera marca registrada del país.
+Las Chocolinas | 1975 | Bagley lanza las Chocolinas | Unos años después llegó la chocotorta.
+Nace Arcor | 1951 | Se funda Arcor en Arroyito, Córdoba | El nombre junta Arroyito y Córdoba.
+La Serenísima | 1929 | Se funda La Serenísima | La fundó Antonino Mastellone, un inmigrante italiano.
+Nace SanCor | 1938 | Un grupo de tamberos funda SanCor | El nombre junta Santa Fe y Córdoba.
+Terrabusi | 1911 | Se funda Terrabusi | La crearon unos hermanos italianos.
+Guaymallén | 1945 | Se funda la fábrica de alfajores Guaymallén | El nombre es de un departamento de Mendoza.
+La chocotorta | 1982 | Una publicidad inventa la chocotorta | Juntaron Chocolinas y queso crema Mendicrim.
+Las Marías | 1924 | Plantan la primera yerba de Las Marías, la empresa de Taragüí | Fue en Virasoro, Corrientes.
+El dulce de leche | 1829 | Según la leyenda, una criada de Rosas se olvida la leche con azúcar en el fuego y nace el dulce de leche | Varios países discuten quién lo inventó.
+Chau saleros | 2011 | Empiezan a sacar los saleros de las mesas de los restaurantes en la provincia de Buenos Aires | Había que pedirlos.
+Los sellos negros | 2021 | Se aprueba en Argentina la ley de los octógonos negros en los alimentos | «Exceso en azúcares», «exceso en sodio»…
+Las estrellas Michelin argentinas | 2023 | Dan las primeras estrellas Michelin en Argentina | Entre los premiados estuvo la parrilla Don Julio.
+El canal El Gourmet | 2000 | Empieza el canal de cocina El Gourmet | Tuvo a Narda Lepes y a Francis Mallmann.
+La pizza Margarita | 1889 | Según la leyenda, le hacen una pizza a la reina de Italia y le ponen su nombre: Margarita | Con tomate, muzzarella y albahaca, los colores de la bandera.
+El sándwich | 1762 | Según cuentan, un conde inglés pide carne entre dos panes para no dejar de jugar a las cartas | Era el conde de Sandwich.
+La ensalada César | 1924 | Inventan la ensalada César | Fue en Tijuana, México, y César era el cocinero.
+Las papas chips | 1853 | Según la leyenda, un cocinero corta papas finitas para vengarse de un cliente quejoso y nacen las papas chips | Los historiadores dicen que es mentira, pero la historia quedó.
+Los nachos | 1943 | Inventan los nachos en México | Se le ocurrieron a un tal Ignacio, «Nacho» Anaya.
+El kétchup Heinz | 1876 | Heinz empieza a vender su kétchup | El frasco dice «57 variedades», pero ya tenían más.
+El Tabasco | 1868 | Sale la salsa Tabasco | Se hace en Luisiana, Estados Unidos.
+El primer McDonald's | 1940 | Los hermanos McDonald abren su primer restaurante, en California | Al principio vendían sobre todo carne a la parrilla.
+McDonald's en Moscú | 1990 | Abre el primer McDonald's de Moscú, con colas de miles de personas | Cerró en 2022.
+Nace Burger King | 1954 | Se funda Burger King en Miami | Antes se llamaba «Insta-Burger King».
+Nace KFC | 1952 | Abre el primer local de KFC, el pollo frito del coronel Sanders | Lo de coronel era un título honorario.
+Nace Pizza Hut | 1958 | Dos hermanos abren el primer Pizza Hut | Les prestó la plata la mamá.
+Nace Domino's | 1960 | Dos hermanos compran una pizzería y nace Domino's Pizza | Uno le vendió su mitad al otro por un auto.
+Nace Subway | 1965 | Un chico de 17 años abre el primer Subway | Quería pagarse la carrera de Medicina.
+Nace Starbucks | 1971 | Abre el primer Starbucks, en Seattle | El nombre viene de un personaje de «Moby Dick».
+El Hard Rock Cafe | 1971 | Abre el primer Hard Rock Cafe, en Londres | La primera guitarra de la pared fue de Eric Clapton.
+La Pepsi | 1898 | Un farmacéutico le pone Pepsi-Cola a su bebida | Antes se llamaba «la bebida de Brad».
+La 7Up | 1929 | Sale la 7Up | Al principio tenía litio, que se usa como remedio.
+La Guinness | 1759 | Arthur Guinness empieza a hacer cerveza en Dublín | Firmó un alquiler por 9.000 años.
+La Corona | 1925 | Sale la cerveza Corona en México | La costumbre es tomarla con lima.
+La ley seca | 1920 | Empieza la ley seca en Estados Unidos | Hizo rico a Al Capone.
+El fin de la ley seca | 1933 | Termina la ley seca en Estados Unidos | Había durado trece años.
+El Aperol | 1919 | Sale el Aperol en Italia | La naranja del Aperol Spritz.
+El Campari | 1860 | Gaspare Campari crea el Campari | El color rojo se sacaba de un insecto.
+El Jägermeister | 1935 | Sale el Jägermeister en Alemania | El nombre quiere decir «maestro de cazadores».
+El Baileys | 1974 | Sale el Baileys, el licor de crema irlandesa | El apellido Bailey es inventado.
+El Nescafé | 1938 | Nestlé lanza el Nescafé | Brasil le había pedido ayuda porque le sobraba café.
+Los fideos instantáneos | 1958 | Un japonés inventa los fideos instantáneos | Era Momofuku Ando, el fundador de Nissin.
+La vaca que ríe | 1921 | Sale el queso La vaca que ríe en Francia | Los aros de la vaca son cajitas del mismo queso.
+El chocolate con leche | 1875 | Un suizo inventa el chocolate con leche | Era Daniel Peter, vecino de Henri Nestlé.
+La Milka | 1901 | Registran la marca Milka | Junta las palabras leche y cacao en alemán.
+Los ositos de goma | 1922 | Haribo inventa los ositos de goma | Haribo es Hans Riegel de Bonn.
+Las Tic Tac | 1969 | Salen las pastillas Tic Tac | El nombre es por el ruidito de la caja.
+El Snickers | 1930 | Sale el Snickers | Es el nombre de un caballo de la familia Mars.
+El chicle globo | 1928 | Inventan el chicle globo | Es rosa porque era el único colorante que había a mano.
+El pan en rebanadas | 1928 | Se vende por primera vez pan cortado en rebanadas | Fue en Estados Unidos.
+La comida en lata | 1810 | Se patenta la lata de conservas | El abrelatas llegó más de cuarenta años después.
+La guía Michelin | 1900 | Sale la primera guía Michelin | La hacía la fábrica de neumáticos para que la gente viajara más.
+Los copos de cereal | 1894 | Los hermanos Kellogg inventan los copos de cereal | Se les había pasado una masa de trigo; los de maíz vinieron después.
+La hamburguesa de laboratorio | 2013 | Se cocina y se prueba la primera hamburguesa hecha en un laboratorio | Costó unos 330.000 dólares.
+Cierra El Bulli | 2011 | Cierra El Bulli, el restaurante de Ferran Adrià | Lo habían elegido cinco veces el mejor del mundo.
+La Whopper | 1957 | Burger King lanza la Whopper | Costaba 37 centavos.
+Los Cheetos | 1948 | Salen los Cheetos | Los inventó el mismo que creó los Fritos.
+Rappi | 2015 | Nace Rappi en Colombia | Al principio repartían donas gratis para hacerse conocer.
+Dunkin' Donuts | 1950 | Abre el primer Dunkin' Donuts | Fue cerca de Boston.

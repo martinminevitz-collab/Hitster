@@ -13,6 +13,10 @@
    "nombre": "Cine y series"
   },
   {
+   "id": "hechos-comidas",
+   "nombre": "Comidas y bares"
+  },
+  {
    "id": "hechos-deportes",
    "nombre": "Deportes"
   },
@@ -1785,6 +1789,722 @@
    "dato": "Un viudo con tres hijas.",
    "fuera": false,
    "voz": "voz/hechos-cine-y-series-057.mp3?h=283e68ca"
+  },
+  {
+   "id": "hechos-comidas-001",
+   "mazo": "hechos-comidas",
+   "titulo": "La pizzería Güerrin",
+   "anio": 1932,
+   "titular": "Abre la pizzería Güerrin en la avenida Corrientes",
+   "dato": "Un clásico para comer una porción de parado.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-001.mp3?h=7ea25d9b",
+   "decir": "Abre la pizzería Güerrín en la avenida Corrientes"
+  },
+  {
+   "id": "hechos-comidas-002",
+   "mazo": "hechos-comidas",
+   "titulo": "El Cuartito",
+   "anio": 1934,
+   "titular": "Abre la pizzería El Cuartito en Buenos Aires",
+   "dato": "Las paredes están llenas de fotos de deportistas.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-002.mp3?h=d18b762c"
+  },
+  {
+   "id": "hechos-comidas-003",
+   "mazo": "hechos-comidas",
+   "titulo": "Banchero",
+   "anio": 1932,
+   "titular": "Abre la pizzería Banchero en La Boca",
+   "dato": "Dicen que ahí nació la fugazza con queso.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-003.mp3?h=bfce5b5f"
+  },
+  {
+   "id": "hechos-comidas-004",
+   "mazo": "hechos-comidas",
+   "titulo": "Las Violetas",
+   "anio": 1884,
+   "titular": "Abre la confitería Las Violetas en Almagro",
+   "dato": "Es famosa por sus vitrales.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-004.mp3?h=caee4004"
+  },
+  {
+   "id": "hechos-comidas-005",
+   "mazo": "hechos-comidas",
+   "titulo": "La Confitería Ideal",
+   "anio": 1912,
+   "titular": "Abre la Confitería Ideal en Buenos Aires",
+   "dato": "Ahí se filmaron escenas de «Evita» y «Tango».",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-005.mp3?h=79321bf0"
+  },
+  {
+   "id": "hechos-comidas-006",
+   "mazo": "hechos-comidas",
+   "titulo": "Abre la Confitería del Molino",
+   "anio": 1916,
+   "titular": "Inauguran el edificio de la Confitería del Molino, frente al Congreso",
+   "dato": "Las aspas del molino giraban.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-006.mp3?h=9508354c"
+  },
+  {
+   "id": "hechos-comidas-007",
+   "mazo": "hechos-comidas",
+   "titulo": "La heladería Freddo",
+   "anio": 1969,
+   "titular": "Abre la primera heladería Freddo",
+   "dato": "Fue en Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-007.mp3?h=333325ca"
+  },
+  {
+   "id": "hechos-comidas-008",
+   "mazo": "hechos-comidas",
+   "titulo": "La heladería Grido",
+   "anio": 2000,
+   "titular": "Abre la primera heladería Grido",
+   "dato": "Fue en Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-008.mp3?h=a8949e05"
+  },
+  {
+   "id": "hechos-comidas-009",
+   "mazo": "hechos-comidas",
+   "titulo": "Mostaza",
+   "anio": 1998,
+   "titular": "Abre el primer local de Mostaza, la cadena argentina de hamburguesas",
+   "dato": "Hoy tiene más de cien locales.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-009.mp3?h=4654e859"
+  },
+  {
+   "id": "hechos-comidas-010",
+   "mazo": "hechos-comidas",
+   "titulo": "Burger King en Argentina",
+   "anio": 1989,
+   "titular": "Abre el primer Burger King de Argentina",
+   "dato": "Llegó tres años después que McDonald's.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-010.mp3?h=c22ceb93",
+   "decir": "Abre el primer Búrguer King de Argentina"
+  },
+  {
+   "id": "hechos-comidas-011",
+   "mazo": "hechos-comidas",
+   "titulo": "La Hesperidina",
+   "anio": 1864,
+   "titular": "Sale la Hesperidina, el licor de naranja argentino",
+   "dato": "Fue la primera marca registrada del país.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-011.mp3?h=6cdc3343"
+  },
+  {
+   "id": "hechos-comidas-012",
+   "mazo": "hechos-comidas",
+   "titulo": "Las Chocolinas",
+   "anio": 1975,
+   "titular": "Bagley lanza las Chocolinas",
+   "dato": "Unos años después llegó la chocotorta.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-012.mp3?h=30cb00e4"
+  },
+  {
+   "id": "hechos-comidas-013",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace Arcor",
+   "anio": 1951,
+   "titular": "Se funda Arcor en Arroyito, Córdoba",
+   "dato": "El nombre junta Arroyito y Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-013.mp3?h=25412589"
+  },
+  {
+   "id": "hechos-comidas-014",
+   "mazo": "hechos-comidas",
+   "titulo": "La Serenísima",
+   "anio": 1929,
+   "titular": "Se funda La Serenísima",
+   "dato": "La fundó Antonino Mastellone, un inmigrante italiano.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-014.mp3?h=81e66687"
+  },
+  {
+   "id": "hechos-comidas-015",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace SanCor",
+   "anio": 1938,
+   "titular": "Un grupo de tamberos funda SanCor",
+   "dato": "El nombre junta Santa Fe y Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-015.mp3?h=befc9da0",
+   "decir": "Un grupo de tamberos funda Sancór"
+  },
+  {
+   "id": "hechos-comidas-016",
+   "mazo": "hechos-comidas",
+   "titulo": "Terrabusi",
+   "anio": 1911,
+   "titular": "Se funda Terrabusi",
+   "dato": "La crearon unos hermanos italianos.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-016.mp3?h=67b5e0c2"
+  },
+  {
+   "id": "hechos-comidas-017",
+   "mazo": "hechos-comidas",
+   "titulo": "Guaymallén",
+   "anio": 1945,
+   "titular": "Se funda la fábrica de alfajores Guaymallén",
+   "dato": "El nombre es de un departamento de Mendoza.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-017.mp3?h=3b0d18eb"
+  },
+  {
+   "id": "hechos-comidas-018",
+   "mazo": "hechos-comidas",
+   "titulo": "La chocotorta",
+   "anio": 1982,
+   "titular": "Una publicidad inventa la chocotorta",
+   "dato": "Juntaron Chocolinas y queso crema Mendicrim.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-018.mp3?h=c04f6242"
+  },
+  {
+   "id": "hechos-comidas-019",
+   "mazo": "hechos-comidas",
+   "titulo": "Las Marías",
+   "anio": 1924,
+   "titular": "Plantan la primera yerba de Las Marías, la empresa de Taragüí",
+   "dato": "Fue en Virasoro, Corrientes.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-019.mp3?h=224da842"
+  },
+  {
+   "id": "hechos-comidas-020",
+   "mazo": "hechos-comidas",
+   "titulo": "El dulce de leche",
+   "anio": 1829,
+   "titular": "Según la leyenda, una criada de Rosas se olvida la leche con azúcar en el fuego y nace el dulce de leche",
+   "dato": "Varios países discuten quién lo inventó.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-020.mp3?h=46f1d682"
+  },
+  {
+   "id": "hechos-comidas-021",
+   "mazo": "hechos-comidas",
+   "titulo": "Chau saleros",
+   "anio": 2011,
+   "titular": "Empiezan a sacar los saleros de las mesas de los restaurantes en la provincia de Buenos Aires",
+   "dato": "Había que pedirlos.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-021.mp3?h=c6c97691"
+  },
+  {
+   "id": "hechos-comidas-022",
+   "mazo": "hechos-comidas",
+   "titulo": "Los sellos negros",
+   "anio": 2021,
+   "titular": "Se aprueba en Argentina la ley de los octógonos negros en los alimentos",
+   "dato": "«Exceso en azúcares», «exceso en sodio»…",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-022.mp3?h=59ca19b9"
+  },
+  {
+   "id": "hechos-comidas-023",
+   "mazo": "hechos-comidas",
+   "titulo": "Las estrellas Michelin argentinas",
+   "anio": 2023,
+   "titular": "Dan las primeras estrellas Michelin en Argentina",
+   "dato": "Entre los premiados estuvo la parrilla Don Julio.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-023.mp3?h=d1189ba7",
+   "decir": "Dan las primeras estrellas Míchelin en Argentina"
+  },
+  {
+   "id": "hechos-comidas-024",
+   "mazo": "hechos-comidas",
+   "titulo": "El canal El Gourmet",
+   "anio": 2000,
+   "titular": "Empieza el canal de cocina El Gourmet",
+   "dato": "Tuvo a Narda Lepes y a Francis Mallmann.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-024.mp3?h=c0ac8e38"
+  },
+  {
+   "id": "hechos-comidas-025",
+   "mazo": "hechos-comidas",
+   "titulo": "La pizza Margarita",
+   "anio": 1889,
+   "titular": "Según la leyenda, le hacen una pizza a la reina de Italia y le ponen su nombre: Margarita",
+   "dato": "Con tomate, muzzarella y albahaca, los colores de la bandera.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-025.mp3?h=9a2b804e"
+  },
+  {
+   "id": "hechos-comidas-026",
+   "mazo": "hechos-comidas",
+   "titulo": "El sándwich",
+   "anio": 1762,
+   "titular": "Según cuentan, un conde inglés pide carne entre dos panes para no dejar de jugar a las cartas",
+   "dato": "Era el conde de Sandwich.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-026.mp3?h=a371ac2f"
+  },
+  {
+   "id": "hechos-comidas-027",
+   "mazo": "hechos-comidas",
+   "titulo": "La ensalada César",
+   "anio": 1924,
+   "titular": "Inventan la ensalada César",
+   "dato": "Fue en Tijuana, México, y César era el cocinero.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-027.mp3?h=13a1bd26"
+  },
+  {
+   "id": "hechos-comidas-028",
+   "mazo": "hechos-comidas",
+   "titulo": "Las papas chips",
+   "anio": 1853,
+   "titular": "Según la leyenda, un cocinero corta papas finitas para vengarse de un cliente quejoso y nacen las papas chips",
+   "dato": "Los historiadores dicen que es mentira, pero la historia quedó.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-028.mp3?h=220b1e05"
+  },
+  {
+   "id": "hechos-comidas-029",
+   "mazo": "hechos-comidas",
+   "titulo": "Los nachos",
+   "anio": 1943,
+   "titular": "Inventan los nachos en México",
+   "dato": "Se le ocurrieron a un tal Ignacio, «Nacho» Anaya.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-029.mp3?h=07a5d9f6"
+  },
+  {
+   "id": "hechos-comidas-030",
+   "mazo": "hechos-comidas",
+   "titulo": "El kétchup Heinz",
+   "anio": 1876,
+   "titular": "Heinz empieza a vender su kétchup",
+   "dato": "El frasco dice «57 variedades», pero ya tenían más.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-030.mp3?h=394729f8",
+   "decir": "Jainz empieza a vender su kétchup"
+  },
+  {
+   "id": "hechos-comidas-031",
+   "mazo": "hechos-comidas",
+   "titulo": "El Tabasco",
+   "anio": 1868,
+   "titular": "Sale la salsa Tabasco",
+   "dato": "Se hace en Luisiana, Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-031.mp3?h=2dc62dca"
+  },
+  {
+   "id": "hechos-comidas-032",
+   "mazo": "hechos-comidas",
+   "titulo": "El primer McDonald's",
+   "anio": 1940,
+   "titular": "Los hermanos McDonald abren su primer restaurante, en California",
+   "dato": "Al principio vendían sobre todo carne a la parrilla.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-032.mp3?h=333dc7f4"
+  },
+  {
+   "id": "hechos-comidas-033",
+   "mazo": "hechos-comidas",
+   "titulo": "McDonald's en Moscú",
+   "anio": 1990,
+   "titular": "Abre el primer McDonald's de Moscú, con colas de miles de personas",
+   "dato": "Cerró en 2022.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-033.mp3?h=ef39e6f3",
+   "decir": "Abre el primer Macdónals de Moscú, con colas de miles de personas"
+  },
+  {
+   "id": "hechos-comidas-034",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace Burger King",
+   "anio": 1954,
+   "titular": "Se funda Burger King en Miami",
+   "dato": "Antes se llamaba «Insta-Burger King».",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-034.mp3?h=515635f3",
+   "decir": "Se funda Búrguer King en Miami"
+  },
+  {
+   "id": "hechos-comidas-035",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace KFC",
+   "anio": 1952,
+   "titular": "Abre el primer local de KFC, el pollo frito del coronel Sanders",
+   "dato": "Lo de coronel era un título honorario.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-035.mp3?h=e494e89b",
+   "decir": "Abre el primer local de ka efe ce, el pollo frito del coronel Sánders"
+  },
+  {
+   "id": "hechos-comidas-036",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace Pizza Hut",
+   "anio": 1958,
+   "titular": "Dos hermanos abren el primer Pizza Hut",
+   "dato": "Les prestó la plata la mamá.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-036.mp3?h=d3284f78",
+   "decir": "Dos hermanos abren el primer Pítsa Jat"
+  },
+  {
+   "id": "hechos-comidas-037",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace Domino's",
+   "anio": 1960,
+   "titular": "Dos hermanos compran una pizzería y nace Domino's Pizza",
+   "dato": "Uno le vendió su mitad al otro por un auto.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-037.mp3?h=b31f1a1e",
+   "decir": "Dos hermanos compran una pizzería y nace Dóminos Pítsa"
+  },
+  {
+   "id": "hechos-comidas-038",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace Subway",
+   "anio": 1965,
+   "titular": "Un chico de 17 años abre el primer Subway",
+   "dato": "Quería pagarse la carrera de Medicina.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-038.mp3?h=07bdd682",
+   "decir": "Un chico de 17 años abre el primer Sábuey"
+  },
+  {
+   "id": "hechos-comidas-039",
+   "mazo": "hechos-comidas",
+   "titulo": "Nace Starbucks",
+   "anio": 1971,
+   "titular": "Abre el primer Starbucks, en Seattle",
+   "dato": "El nombre viene de un personaje de «Moby Dick».",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-039.mp3?h=f18c0898",
+   "decir": "Abre el primer Stárbacs, en Siátl"
+  },
+  {
+   "id": "hechos-comidas-040",
+   "mazo": "hechos-comidas",
+   "titulo": "El Hard Rock Cafe",
+   "anio": 1971,
+   "titular": "Abre el primer Hard Rock Cafe, en Londres",
+   "dato": "La primera guitarra de la pared fue de Eric Clapton.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-040.mp3?h=b15c78f2",
+   "decir": "Abre el primer Jard Roc Café, en Londres"
+  },
+  {
+   "id": "hechos-comidas-041",
+   "mazo": "hechos-comidas",
+   "titulo": "La Pepsi",
+   "anio": 1898,
+   "titular": "Un farmacéutico le pone Pepsi-Cola a su bebida",
+   "dato": "Antes se llamaba «la bebida de Brad».",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-041.mp3?h=1a401ffd",
+   "decir": "Un farmacéutico le pone Pépsi Cola a su bebida"
+  },
+  {
+   "id": "hechos-comidas-042",
+   "mazo": "hechos-comidas",
+   "titulo": "La 7Up",
+   "anio": 1929,
+   "titular": "Sale la 7Up",
+   "dato": "Al principio tenía litio, que se usa como remedio.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-042.mp3?h=ecf3dc7f",
+   "decir": "Sale la Séven Ap"
+  },
+  {
+   "id": "hechos-comidas-043",
+   "mazo": "hechos-comidas",
+   "titulo": "La Guinness",
+   "anio": 1759,
+   "titular": "Arthur Guinness empieza a hacer cerveza en Dublín",
+   "dato": "Firmó un alquiler por 9.000 años.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-043.mp3?h=1ac3159f",
+   "decir": "Árzur Guínes empieza a hacer cerveza en Dublín"
+  },
+  {
+   "id": "hechos-comidas-044",
+   "mazo": "hechos-comidas",
+   "titulo": "La Corona",
+   "anio": 1925,
+   "titular": "Sale la cerveza Corona en México",
+   "dato": "La costumbre es tomarla con lima.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-044.mp3?h=af8057f6"
+  },
+  {
+   "id": "hechos-comidas-045",
+   "mazo": "hechos-comidas",
+   "titulo": "La ley seca",
+   "anio": 1920,
+   "titular": "Empieza la ley seca en Estados Unidos",
+   "dato": "Hizo rico a Al Capone.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-045.mp3?h=0970bc33"
+  },
+  {
+   "id": "hechos-comidas-046",
+   "mazo": "hechos-comidas",
+   "titulo": "El fin de la ley seca",
+   "anio": 1933,
+   "titular": "Termina la ley seca en Estados Unidos",
+   "dato": "Había durado trece años.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-046.mp3?h=ca599b51"
+  },
+  {
+   "id": "hechos-comidas-047",
+   "mazo": "hechos-comidas",
+   "titulo": "El Aperol",
+   "anio": 1919,
+   "titular": "Sale el Aperol en Italia",
+   "dato": "La naranja del Aperol Spritz.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-047.mp3?h=f7d9a8d1"
+  },
+  {
+   "id": "hechos-comidas-048",
+   "mazo": "hechos-comidas",
+   "titulo": "El Campari",
+   "anio": 1860,
+   "titular": "Gaspare Campari crea el Campari",
+   "dato": "El color rojo se sacaba de un insecto.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-048.mp3?h=fbfd8a05"
+  },
+  {
+   "id": "hechos-comidas-049",
+   "mazo": "hechos-comidas",
+   "titulo": "El Jägermeister",
+   "anio": 1935,
+   "titular": "Sale el Jägermeister en Alemania",
+   "dato": "El nombre quiere decir «maestro de cazadores».",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-049.mp3?h=4bf819c7",
+   "decir": "Sale el Yéguermaister en Alemania"
+  },
+  {
+   "id": "hechos-comidas-050",
+   "mazo": "hechos-comidas",
+   "titulo": "El Baileys",
+   "anio": 1974,
+   "titular": "Sale el Baileys, el licor de crema irlandesa",
+   "dato": "El apellido Bailey es inventado.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-050.mp3?h=da232466",
+   "decir": "Sale el Béilis, el licor de crema irlandesa"
+  },
+  {
+   "id": "hechos-comidas-051",
+   "mazo": "hechos-comidas",
+   "titulo": "El Nescafé",
+   "anio": 1938,
+   "titular": "Nestlé lanza el Nescafé",
+   "dato": "Brasil le había pedido ayuda porque le sobraba café.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-051.mp3?h=db75615a"
+  },
+  {
+   "id": "hechos-comidas-052",
+   "mazo": "hechos-comidas",
+   "titulo": "Los fideos instantáneos",
+   "anio": 1958,
+   "titular": "Un japonés inventa los fideos instantáneos",
+   "dato": "Era Momofuku Ando, el fundador de Nissin.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-052.mp3?h=e68aea3e"
+  },
+  {
+   "id": "hechos-comidas-053",
+   "mazo": "hechos-comidas",
+   "titulo": "La vaca que ríe",
+   "anio": 1921,
+   "titular": "Sale el queso La vaca que ríe en Francia",
+   "dato": "Los aros de la vaca son cajitas del mismo queso.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-053.mp3?h=21a3e105"
+  },
+  {
+   "id": "hechos-comidas-054",
+   "mazo": "hechos-comidas",
+   "titulo": "El chocolate con leche",
+   "anio": 1875,
+   "titular": "Un suizo inventa el chocolate con leche",
+   "dato": "Era Daniel Peter, vecino de Henri Nestlé.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-054.mp3?h=36e5c202"
+  },
+  {
+   "id": "hechos-comidas-055",
+   "mazo": "hechos-comidas",
+   "titulo": "La Milka",
+   "anio": 1901,
+   "titular": "Registran la marca Milka",
+   "dato": "Junta las palabras leche y cacao en alemán.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-055.mp3?h=fb4c6c97"
+  },
+  {
+   "id": "hechos-comidas-056",
+   "mazo": "hechos-comidas",
+   "titulo": "Los ositos de goma",
+   "anio": 1922,
+   "titular": "Haribo inventa los ositos de goma",
+   "dato": "Haribo es Hans Riegel de Bonn.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-056.mp3?h=bbdfa6f4",
+   "decir": "Járibo inventa los ositos de goma"
+  },
+  {
+   "id": "hechos-comidas-057",
+   "mazo": "hechos-comidas",
+   "titulo": "Las Tic Tac",
+   "anio": 1969,
+   "titular": "Salen las pastillas Tic Tac",
+   "dato": "El nombre es por el ruidito de la caja.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-057.mp3?h=5852f198"
+  },
+  {
+   "id": "hechos-comidas-058",
+   "mazo": "hechos-comidas",
+   "titulo": "El Snickers",
+   "anio": 1930,
+   "titular": "Sale el Snickers",
+   "dato": "Es el nombre de un caballo de la familia Mars.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-058.mp3?h=77520d2f",
+   "decir": "Sale el Sníquers"
+  },
+  {
+   "id": "hechos-comidas-059",
+   "mazo": "hechos-comidas",
+   "titulo": "El chicle globo",
+   "anio": 1928,
+   "titular": "Inventan el chicle globo",
+   "dato": "Es rosa porque era el único colorante que había a mano.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-059.mp3?h=13bf2e7b"
+  },
+  {
+   "id": "hechos-comidas-060",
+   "mazo": "hechos-comidas",
+   "titulo": "El pan en rebanadas",
+   "anio": 1928,
+   "titular": "Se vende por primera vez pan cortado en rebanadas",
+   "dato": "Fue en Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-060.mp3?h=b6f7a9fd"
+  },
+  {
+   "id": "hechos-comidas-061",
+   "mazo": "hechos-comidas",
+   "titulo": "La comida en lata",
+   "anio": 1810,
+   "titular": "Se patenta la lata de conservas",
+   "dato": "El abrelatas llegó más de cuarenta años después.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-061.mp3?h=5a177f4e"
+  },
+  {
+   "id": "hechos-comidas-062",
+   "mazo": "hechos-comidas",
+   "titulo": "La guía Michelin",
+   "anio": 1900,
+   "titular": "Sale la primera guía Michelin",
+   "dato": "La hacía la fábrica de neumáticos para que la gente viajara más.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-062.mp3?h=68db7422",
+   "decir": "Sale la primera guía Míchelin"
+  },
+  {
+   "id": "hechos-comidas-063",
+   "mazo": "hechos-comidas",
+   "titulo": "Los copos de cereal",
+   "anio": 1894,
+   "titular": "Los hermanos Kellogg inventan los copos de cereal",
+   "dato": "Se les había pasado una masa de trigo; los de maíz vinieron después.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-063.mp3?h=e72364fe",
+   "decir": "Los hermanos Kélog inventan los copos de cereal"
+  },
+  {
+   "id": "hechos-comidas-064",
+   "mazo": "hechos-comidas",
+   "titulo": "La hamburguesa de laboratorio",
+   "anio": 2013,
+   "titular": "Se cocina y se prueba la primera hamburguesa hecha en un laboratorio",
+   "dato": "Costó unos 330.000 dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-064.mp3?h=2d885e7b"
+  },
+  {
+   "id": "hechos-comidas-065",
+   "mazo": "hechos-comidas",
+   "titulo": "Cierra El Bulli",
+   "anio": 2011,
+   "titular": "Cierra El Bulli, el restaurante de Ferran Adrià",
+   "dato": "Lo habían elegido cinco veces el mejor del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-065.mp3?h=61e8eb74",
+   "decir": "Cierra El Búli, el restaurante de Ferrán Adriá"
+  },
+  {
+   "id": "hechos-comidas-066",
+   "mazo": "hechos-comidas",
+   "titulo": "La Whopper",
+   "anio": 1957,
+   "titular": "Burger King lanza la Whopper",
+   "dato": "Costaba 37 centavos.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-066.mp3?h=db0d69ee",
+   "decir": "Búrguer King lanza la Uóper"
+  },
+  {
+   "id": "hechos-comidas-067",
+   "mazo": "hechos-comidas",
+   "titulo": "Los Cheetos",
+   "anio": 1948,
+   "titular": "Salen los Cheetos",
+   "dato": "Los inventó el mismo que creó los Fritos.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-067.mp3?h=7e1985d5",
+   "decir": "Salen los Chítos"
+  },
+  {
+   "id": "hechos-comidas-068",
+   "mazo": "hechos-comidas",
+   "titulo": "Rappi",
+   "anio": 2015,
+   "titular": "Nace Rappi en Colombia",
+   "dato": "Al principio repartían donas gratis para hacerse conocer.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-068.mp3?h=caacb5a0"
+  },
+  {
+   "id": "hechos-comidas-069",
+   "mazo": "hechos-comidas",
+   "titulo": "Dunkin' Donuts",
+   "anio": 1950,
+   "titular": "Abre el primer Dunkin' Donuts",
+   "dato": "Fue cerca de Boston.",
+   "fuera": false,
+   "voz": "voz/hechos-comidas-069.mp3?h=4a3ed33b",
+   "decir": "Abre el primer Dánkin Dónats"
   },
   {
    "id": "hechos-deportes-001",
