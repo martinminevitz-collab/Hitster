@@ -47,6 +47,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz-foto.jpg?v=1) center bottom/cover #0B0604}
 #mesa-fx[data-f="bar"]{background:url(fondos/bar-foto.jpg?v=1) center bottom/cover #0C0704}
+#mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=1) center bottom/cover #0A0504}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
 #mesa-fx[data-f="guirnaldas"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx[data-f="fogon"]{background:url(fondos/fogon-foto.jpg?v=1) center bottom/cover #03070F}
@@ -73,7 +74,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -342,6 +343,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
 .fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
+.fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=1)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
 .fsw i[data-f="halloween"]{background-image:url(fondos/halloween-foto.jpg?v=1)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz-foto.jpg?v=1);background-color:#1A0F0C}
@@ -1662,7 +1664,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1676,7 +1678,7 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22]};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24]};
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"}catch(e){return true}};
 const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
 const algoSuena=()=>{const a=ui.audio&&ui.audio.st;return a==="loading"||a==="playing"||ui.vid==="loading"||ui.vid==="playing"||!!(vozAudio&&!vozAudio.paused&&!vozAudio.ended)||!!(window.speechSynthesis&&speechSynthesis.speaking)||[...document.querySelectorAll("video")].some(v=>!v.muted&&!v.paused&&!v.ended)};
@@ -1703,7 +1705,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -2150,6 +2152,76 @@ function fxNieve(){
   if(reduce)return "";const R=Math.random;let p="";
   for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
   return p;
+}
+/* vagón antiguo de noche: por las ventanillas pasan el campo, los pueblos con luces, los postes con sus cables y un paso a nivel; llueve de costado, por la velocidad */
+function tren(fx){
+  const sen=Math.sin,PI=Math.PI,R=Math.random,V=new Path2D(),panos=[];
+  // los vidrios de la foto: arriba tres ventanitas y abajo el paño grande, en cada una de las cuatro ventanas (y lo que asoma de las de los costados)
+  const pano=(x,y,w,h,r)=>{V.roundRect?V.roundRect(x,y,w,h,r):V.rect(x,y,w,h);panos.push([x,y,w,h])};
+  for(const[a,b,c,d,e,f]of[[159,212,223,316,327,382],[511,565,577,669,680,735],[865,919,931,1022,1034,1089],[1218,1272,1284,1376,1388,1441]]){pano(a,174,b-a,56,[20,0,0,0]);pano(c,173,d-c,57,0);pano(e,174,f-e,56,[0,20,0,0]);pano(a,247,f-a,206,[0,0,22,22])}
+  for(const x of[0,1571]){pano(x,174,29,56,0);pano(x,247,29,71,0)}
+  const grandes=panos.filter(p=>p[3]>200),donde=()=>{const v=panos[Math.floor(R()*4)*4+(R()<.22?Math.floor(R()*3):3)];return[v[0]+4+R()*(v[2]-8),v[1]+4+R()*(v[3]-14)]};
+  const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.35,`rgba(${c},${(a*.3).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  const estrellas=[...Array(20)].map(()=>[R()*1600,172+R()*110,.4+R()*.5,.1+R()*.22]);
+  // el pueblo: casas, faroles e iglesia en una tira que da la vuelta cada 50 segundos, con campo en el medio
+  const LP=5600,casas=[],faroles=[];
+  for(const[x0,n]of[[300,11],[2900,8]]){let x=x0;for(let i=0;i<n;i++){const w=46+R()*60,h=20+R()*24,ig=i===Math.floor(n/2),v=[];for(let k=0;k<(ig?2:1+Math.floor(w/28));k++)if(R()<.72)v.push([9+k*24,ig?h*.5:h*.38,R()<.8?"255,190,105":"190,215,255",R()<.12]);casas.push({x,w,h:ig?34:h,ig,v,b:372+R()*10,techo:R()<.6});if(i%3!==1)faroles.push([x+w+12,336+R()*6]);x+=w+14+R()*52}}
+  for(const x of[1750,2280,4350,5150])casas.push({x,w:34,h:17,v:[[12,7,"255,185,100",false]],b:370,techo:true}); // ranchos sueltos en el campo
+  const LA=3800,arboles=[...Array(44)].map(()=>{const h=26+R()*52;return{x:R()*LA,h,b:[...Array(5)].map(()=>[(R()-.5)*h*.9,-h*(.45+R()*.5),h*(.22+R()*.2)]),alamo:R()<.3}});
+  const lluvia=[...Array(120)].map(()=>({x:R()*1600,y:160+R()*300,v:900+R()*500,l:26+R()*40,a:.04+R()*.09}));
+  const gotas=[...Array(380)].map(()=>{const[x,y]=donde();return[x,y,.5+R()*1.2,.05+R()*.15]});
+  const corre=[...Array(20)].map(()=>({p:donde(),s:R()*6,d:2.6+R()*4,l:40+R()*80}));
+  let salto=R()*30,sacudon=0;
+  const largo=(g,x,y)=>{const k=40;g.beginPath();g.moveTo(-40,460);for(let i=-40;i<=1640;i+=k)g.lineTo(i,y(i+x));g.lineTo(1640,460);g.fill()};
+  const arranca=sobreFoto(fx,"",(g,t0,d)=>{
+    const t=t0+salto;let barrido=0,bx=0;
+    g.save();g.clip(V);
+    let l=g.createLinearGradient(0,170,0,380);l.addColorStop(0,"#0A1020");l.addColorStop(1,"#222B40");g.fillStyle=l;g.fillRect(0,160,1600,300);
+    g.fillStyle="#E8EEFF";for(const[x,y,r,a]of estrellas){g.globalAlpha=a*(.7+.3*sen(t*1.7+x));g.fillRect(x,y,r*1.6,r*1.6)}g.globalAlpha=1;
+    // la luna queda quieta: está muy lejos
+    halo(g,276,276,120,"190,205,240",.3);g.fillStyle="#E9ECF2";g.beginPath();g.arc(276,276,13,0,2*PI);g.fill();g.fillStyle="rgba(170,178,196,.5)";for(const[a,b,r]of[[-4,-3,3.4],[4,3,2.6],[2,-6,2]]){g.beginPath();g.arc(276+a,276+b,r,0,2*PI);g.fill()}
+    g.fillStyle="rgba(20,27,42,.55)";for(let i=0;i<5;i++){const x=((i*430-t*5)%2100+2100)%2100-250;g.beginPath();g.ellipse(x,270+i%3*17,170,9+i%2*5,0,0,2*PI);g.fill()}
+    // sierras, y después el campo
+    g.fillStyle="#141C2B";largo(g,t*14,x=>352-16*sen(x*.0051)-9*sen(x*.013+1));
+    g.fillStyle="#0C121B";largo(g,t*46,x=>371-5*sen(x*.007)-3*sen(x*.019));
+    // pueblos
+    const px=t*112%LP;
+    for(const c of casas){const x=((c.x-px)%LP+LP)%LP-200;if(x>1620)continue;
+      g.fillStyle="#1A2130";g.fillRect(x,c.b-c.h,c.w,c.h+12);
+      if(c.ig){g.fillRect(x+c.w/2-9,c.b-c.h-34,18,40);g.beginPath();g.moveTo(x+c.w/2-11,c.b-c.h-33);g.lineTo(x+c.w/2,c.b-c.h-62);g.lineTo(x+c.w/2+11,c.b-c.h-33);g.fill();g.fillRect(x+c.w/2-.8,c.b-c.h-74,1.6,13);g.fillRect(x+c.w/2-4,c.b-c.h-70,8,1.6);halo(g,x+c.w/2,c.b-c.h-20,20,"255,205,130",.5)}
+      else if(c.techo){g.fillStyle="#121824";g.beginPath();g.moveTo(x-4,c.b-c.h);g.lineTo(x+c.w/2,c.b-c.h-13);g.lineTo(x+c.w+4,c.b-c.h);g.fill()}
+      for(const[a,b,col,tv]of c.v){const k=tv?.55+.45*sen(t*9+sen(t*23)*2):1;g.fillStyle=`rgba(${tv?"150,190,255":col},${.88*k})`;g.fillRect(x+a,c.b-c.h+b,7,8);halo(g,x+a+3.5,c.b-c.h+b+4,20,tv?"130,170,255":col,.3*k)}}
+    for(const[fxx,y]of faroles){const x=((fxx-px)%LP+LP)%LP-200;if(x>1650)continue;g.fillStyle="#0A0E15";g.fillRect(x-.9,y,1.8,48);halo(g,x,y,46,"255,196,110",.62);g.fillStyle="#FFF0CC";g.beginPath();g.arc(x,y,2.4,0,2*PI);g.fill();if(x>0&&x<1600){barrido+=.012;bx=x}}
+    // árboles cerca de la vía
+    const ax=t*235%LA;g.fillStyle="#070B11";
+    for(const a of arboles){const x=((a.x-ax)%LA+LA)%LA-120;if(x>1680)continue;g.fillRect(x-1.6,400-a.h*.6,3.2,a.h*.8);if(a.alamo){g.beginPath();g.ellipse(x,404-a.h,a.h*.17,a.h*.85,0,0,2*PI);g.fill()}else for(const[p,q,r]of a.b){g.beginPath();g.arc(x+p,412+q,r,0,2*PI);g.fill()}}
+    g.fillStyle="#05080C";largo(g,t*420,x=>413-4*sen(x*.011)-3*sen(x*.031));
+    // paso a nivel: cada tanto, con las luces rojas que se alternan y un auto esperando
+    const pn=t%43;if(pn<5.6){const x=1760-pn*350,on=sen(t*7)>0;g.fillStyle="#0B0F15";g.fillRect(x-2,330,4,96);g.fillRect(x-17,333,34,4);
+      for(const[k,q]of[[-13,on],[13,!on]]){halo(g,x+k,335,q?60:14,"255,40,30",q?.75:.15);g.fillStyle=q?"#FF8A78":"#3A0E0C";g.beginPath();g.arc(x+k,335,5,0,2*PI);g.fill()}
+      for(let i=0;i<9;i++){g.fillStyle=i%2?"#A9A9A9":"#7E1712";g.fillRect(x+10+i*13,384,13,4)}
+      for(const k of[70,98]){halo(g,x+k,404,58,"255,238,200",.7);g.fillStyle="#FFFBEF";g.beginPath();g.arc(x+k,404,4,0,2*PI);g.fill()}if(x>0&&x<1600){barrido+=.05;bx=x}}
+    // postes del telégrafo: pasan volando, y los cables suben y bajan entre uno y otro
+    const S=3000,pp=t*1180%S;g.strokeStyle="rgba(8,11,17,.85)";g.lineWidth=1.6;for(const y0 of[196,207]){g.beginPath();for(let x=0;x<=1600;x+=40){const q=((x+pp)%S)/S,y=y0+30*4*q*(1-q);x?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}
+    for(const x of[S-pp,-pp]){if(x<-60||x>1660)continue;l=g.createLinearGradient(x-26,0,x+26,0);l.addColorStop(0,"rgba(4,6,9,0)");l.addColorStop(.5,"rgba(4,6,9,.95)");l.addColorStop(1,"rgba(4,6,9,0)");g.fillStyle=l;g.fillRect(x-26,160,52,300);g.fillStyle="rgba(4,6,9,.7)";g.fillRect(x-50,193,100,6)}
+    g.globalCompositeOperation="lighter";
+    // lluvia de costado
+    g.lineWidth=1;g.strokeStyle="rgb(190,205,230)";for(const L of lluvia){L.x-=L.v*d;L.y+=L.v*d*.42;if(L.x<-40||L.y>465){L.x=R()*2000;L.y=150+R()*200}g.globalAlpha=L.a;g.beginPath();g.moveTo(L.x,L.y);g.lineTo(L.x+L.l,L.y-L.l*.42);g.stroke()}
+    // el reflejo de las lámparas en el vidrio
+    g.globalAlpha=1;for(const x of[190,350,556,700,908,1052,1262,1408])halo(g,x,214,30,"255,190,110",.13);
+    // gotitas pegadas y las que el viento arrastra en diagonal
+    g.fillStyle="rgb(215,222,232)";for(const[x,y,r,a]of gotas){g.globalAlpha=a;g.beginPath();g.ellipse(x,y,r*1.2,r,-.4,0,2*PI);g.fill()}
+    for(const C of corre){C.s+=d;const q=C.s/C.d;if(q>1){C.s=0;C.d=2.6+R()*4;C.p=donde();C.l=40+R()*80;continue}
+      const av=(q+sen(q*17)*.04)*C.l,[x,y]=C.p,b=Math.min(1,q*8,(1-q)*5),X=x-av,Y=y+av*.5+sen(q*30)*1.2;l=g.createLinearGradient(x,y,X-.1,Y);l.addColorStop(0,"rgba(210,220,235,0)");l.addColorStop(1,"rgba(205,216,232,.26)");
+      g.globalAlpha=.7*b;g.strokeStyle=l;g.lineWidth=1.3;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo((x+X)/2,(y+Y)/2+2,X,Y);g.stroke();g.globalAlpha=.34*b;g.beginPath();g.ellipse(X,Y,2.1,1.6,.45,0,2*PI);g.fill()}
+    g.restore();g.globalAlpha=1;g.globalCompositeOperation="lighter";
+    // adentro: las lámparas tiemblan apenas con las juntas de la vía (mismo ritmo que el sonido) y la luz de afuera barre las mesas
+    const j=t%1.4815;sacudon=j<.05||j>.17&&j<.22?1:sacudon*Math.exp(-d*7);
+    [66,432,799,1166,1533].forEach((x,i)=>{const k=1+.05*sen(t*1.3+i*2)+.03*sen(t*7.1+i)-.14*sacudon*(.5+.5*sen(i*3+Math.floor(t/1.4815)));halo(g,x,212,150,"255,170,85",.2*k);halo(g,x,210,34,"255,215,150",.26*k)});
+    if(barrido){g.save();g.translate(bx,520);g.scale(1,.3);halo(g,0,0,300,"255,215,150",Math.min(.1,barrido)*Math.min(1,bx/200,(1600-bx)/200));g.restore()}
+    g.globalCompositeOperation="source-over";
+  });
+  fx.salto=n=>{salto+=n};fx.faltaPaso=()=>43-(performance.now()/1000+salto)%43;arranca();
 }
 function bar(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,V=[];
