@@ -176,9 +176,48 @@ const Ranking = (() => {
     return R.filter(([id]) => mejor[id]).map(([id, titulo, txt]) => ({ id, titulo, nombre: mejor[id].nombre, texto: txt(mejor[id].valor) }));
   }
 
+  /* Medallas por jugador: se calculan con todas las partidas guardadas (de todos los juegos), así que valen también para las viejas.
+     Cada una tiene tres niveles: bronce, plata y oro. */
+  const LOGROS = [
+    ["jugadas", "🎲", "Infaltable", "Partidas jugadas", [5, 20, 100]],
+    ["ganadas", "🏆", "La copa", "Partidas ganadas", [1, 5, 30]],
+    ["racha", "🔥", "En llamas", "Partidas ganadas al hilo", [2, 3, 6]],
+    ["aciertos", "🎯", "Buen ojo", "Cartas acertadas en total", [25, 100, 500]],
+    ["impecable", "💎", "Impecable", "Partidas sin errarle a ninguna carta en su turno", [1, 3, 10]],
+    ["temas", "🧠", "Enciclopedia", "Temas, frases o años exactos que adivinó", [10, 40, 200]],
+    ["robos", "🧤", "Manos largas", "Cartas robadas con Hitster", [3, 15, 40]],
+    ["hitsters", "📣", "A los gritos", "Hitsters cantados", [5, 20, 60]],
+    ["mazos", "🃏", "Curiosidad", "Mazos distintos que jugó", [3, 10, 25]],
+    ["casi", "🤏", "Casi casi", "Partidas que perdió por una sola carta", [1, 3, 10]],
+    ["trasnoche", "🦉", "Trasnoche", "Partidas terminadas entre las 0 y las 6", [1, 5, 15]],
+    ["maraton", "🏃", "Maratón", "Partidas en una misma noche", [3, 5, 8]],
+  ];
+  function logros() {
+    const ps = Object.values(datos().partidas).sort((a, b) => String(a.fecha).localeCompare(String(b.fecha))), por = new Map();
+    for (const p of ps) {
+      const t = Date.parse(p.fecha) - 3 * 36e5, hora = new Date(t).getUTCHours(), noche = Math.floor((t - 6 * 36e5) / 864e5); // hora de Buenos Aires; la noche termina a las 6
+      const js = p.jugadores || [], gana = js.find(j => j.gano);
+      for (const j of js) {
+        if (porDefecto(j.nombre)) continue;
+        const k = clave(j.nombre), f = por.get(k) || { v: Object.fromEntries(LOGROS.map(l => [l[0], 0])), mz: new Set(), noches: {}, racha: 0 }, v = f.v;
+        v.jugadas++; v.aciertos += j.acertadas || 0; v.temas += j.temas || 0; v.robos += j.robos || 0; v.hitsters += j.hitsters || 0;
+        if (j.gano) v.ganadas++;
+        f.racha = j.gano ? f.racha + 1 : 0; v.racha = Math.max(v.racha, f.racha);
+        if (j.turnos >= 5 && (j.acertadas || 0) - (j.robos || 0) >= j.turnos) v.impecable++;
+        if (gana && !j.gano && (gana.cartas || 0) - (j.cartas || 0) === 1) v.casi++;
+        if (t && hora < 6) v.trasnoche++;
+        if (t) { f.noches[noche] = (f.noches[noche] || 0) + 1; v.maraton = Math.max(v.maraton, f.noches[noche]); }
+        if (p.mazo) f.mz.add(grupo(p.mazo)); v.mazos = f.mz.size;
+        por.set(k, f);
+      }
+    }
+    // Map: clave del jugador → sus medallas, con nivel 0 (nada) a 3 (oro) y cuánto pide el próximo
+    return new Map([...por].map(([k, f]) => [k, LOGROS.map(([id, ico, titulo, que, metas]) => { const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)] }; })]));
+  }
+
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

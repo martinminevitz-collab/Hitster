@@ -160,8 +160,24 @@ const Menu = (() => {
     return `<span class="m-av ${f ? "m-foto" : ""} ${edit ? "m-edit" : ""}" ${edit ? `data-m="foto" data-v="${esc(n)}" role="button" tabindex="0" aria-label="Foto de ${esc(n)}"` : ""} style="--c:${COLORES[s % COLORES.length]}${f ? `;background-image:url(${f})` : ""}">${esc(ini)}${edit && !f ? `<span class="m-cam">${IC.cam}</span>` : ""}</span>`;
   }
   const pct = v => v === null ? "–" : Math.round(100 * v) + "%";
-  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"} · ${f.empatadas} ${f.empatadas === 1 ? "empatada" : "empatadas"} · ${f.jugadas - f.ganadas - f.empatadas} ${f.jugadas - f.ganadas - f.empatadas === 1 ? "perdida" : "perdidas"}</small></span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
+  /* medallas: el resumen va en la fila del ranking y al tocarlo se abren todas */
+  const NIV = ["", "Bronce", "Plata", "Oro"];
+  let medallas = new Map();
+  const medDe = n => medallas.get(Ranking.clave(n)) || [];
+  function chipMed(n) {
+    const L = medDe(n), g = [3, 2, 1].map(v => [v, L.filter(l => l.nivel === v).length]).filter(x => x[1]);
+    return g.length ? `<button class="m-meds" data-m="medallas" data-v="${esc(n)}" aria-label="Medallas de ${esc(n)}">${g.map(([v, c]) => `<i class="m-md m-l${v}"></i>${c}`).join("")}<span>Ver</span></button>` : `<button class="m-meds" data-m="medallas" data-v="${esc(n)}">Ver medallas</button>`;
+  }
+  function hojaMedallas(n) {
+    ED = null; const s = $("#m-hoja"), L = [...medDe(n)].sort((a, b) => b.nivel - a.nivel), c = L.filter(l => l.nivel).length;
+    s.innerHTML = `<div class="m-hbox m-hmed" role="dialog" aria-label="Medallas de ${esc(n)}"><div class="m-quien">${avatar(n)}<span><b>${esc(n)}</b><small>${c} de ${L.length} medallas · cuentan todos los juegos</small></span></div>
+      <div class="m-mlist">${L.map(l => `<div class="m-med ${l.nivel ? "" : "m-off"}"><i class="m-md m-gr2 m-l${l.nivel}">${l.ico}</i><span><b>${esc(l.titulo)}${l.nivel ? `<em class="m-t${l.nivel}">${NIV[l.nivel]}</em>` : ""}</b><small>${esc(l.que)}</small><u style="--p:${Math.min(100, Math.round(100 * l.valor / l.meta))}%"></u><small class="m-cta">${l.nivel === 3 ? `${l.valor} · ¡nivel máximo!` : `${l.valor} de ${l.meta} para ${NIV[l.nivel + 1].toLowerCase()}`}</small></span></div>`).join("")}</div>
+      <button class="m-op" data-m="cerrarhoja">Cerrar</button></div>`;
+    s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
+  }
+  const filaR = (f, i) => `<div class="m-rr ${i < 3 ? "m-p" + (i + 1) : ""} ${f.v === null ? "m-sin" : ""}" style="animation-delay:${Math.min(.04 * i, .6)}s"><span class="m-n">${i + 1}</span>${avatar(f.nombre, 0, true)}<span class="m-rnm"><b>${esc(f.nombre)}</b><small>${f.ganadas} ${f.ganadas === 1 ? "ganada" : "ganadas"} · ${f.empatadas} ${f.empatadas === 1 ? "empatada" : "empatadas"} · ${f.jugadas - f.ganadas - f.empatadas} ${f.jugadas - f.ganadas - f.empatadas === 1 ? "perdida" : "perdidas"}</small>${chipMed(f.nombre)}</span><span class="m-pc"><b>${pct(f.v)}</b><small>${f.v === null ? "sin datos" : f.x}</small></span></div>`;
   function mejores(id) {
+    medallas = Ranking.logros();
     const j = juegoId(id); let o = "acierto", F = filas(j, id, o).filter(f => f.v !== null);
     if (!F.length) { o = "ganadas"; F = filas(j, id, o).filter(f => f.v !== null); }
     F = F.slice(0, 10);
@@ -172,6 +188,7 @@ const Menu = (() => {
     return R.length ? `<div class="m-lbl">Récords curiosos</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${R.map(r => `<div class="m-rec">${avatar(r.nombre, 0, false)}<span><small>${esc(r.titulo)}</small><b>${esc(r.nombre)}</b><em>${esc(r.texto)}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>` : "";
   }
   function ranking() {
+    medallas = Ranking.logros();
     const col = COLS.find(c => c.id === RK.orden) || COLS[0], F = filas(RK.juego, RK.mazo, RK.orden), e = Ranking.estado();
     const colN = c => RK.juego === "frases" && c.nf || RK.juego === "hechos" && c.nh || c.n, colD = c => RK.juego === "frases" && c.df || RK.juego === "hechos" && c.dh || c.d;
     const mz = Ranking.mazosJugados().filter(id => id && juegoId(id) === RK.juego).sort((a, b) => nombreId(a).localeCompare(nombreId(b), "es"));
@@ -291,6 +308,7 @@ const Menu = (() => {
       case "flecha": { const s = t.parentElement.querySelector(".m-fila"); s.scrollBy({ left: +v * s.clientWidth * .7, behavior: "smooth" }); break; }
       case "foto": hoja(v); break;
       case "elegirfoto": $("#m-archivo").click(); break;
+      case "medallas": hojaMedallas(v); break;
       case "reacomodar": editar(Ranking.foto(fotoDe)); break;
       case "guardarfoto": if (ED) { Ranking.ponerFoto(fotoDe, recortar()); cerrarHoja(); toast("¡Foto lista!"); } break;
       case "sacarfoto": Ranking.ponerFoto(fotoDe, null); cerrarHoja(); toast(Ranking.fotoDelJuego(fotoDe) ? "Volvió la foto del juego" : "Foto sacada"); break;
