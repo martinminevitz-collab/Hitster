@@ -427,6 +427,12 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .fan{display:flex;padding:6px 0 4px 14px}
 .fan .card{--w:58px;margin-left:-14px}
 .panel h3{font-size:19px;font-weight:700}
+/* medallas ganadas en esta partida (los colores de cada nivel están en menu.css) */
+.medn{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.medi{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.06);border-left:4px solid var(--pc);animation:medi .5s cubic-bezier(.3,1.5,.5,1) calc(.3s + var(--i)*.12s) both}
+.medi>span{display:grid;gap:2px;min-width:0}.medi em{font-style:normal;font-weight:800}.medi small{font-size:12.5px;line-height:1.25}
+@keyframes medi{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.medi{animation:none}}
 .plist{display:grid;gap:8px}
 .prow{display:flex;gap:8px;align-items:center}
 .prow .dot{width:18px;height:18px;border-radius:50%;background:var(--pc);border:2px solid var(--paper);box-shadow:0 1px 2px var(--shadow);flex:none}
@@ -1493,8 +1499,16 @@ function registrarFin(){
   state.recorded=true;
   if(state.equipos)return; // las partidas por equipos no van al ranking
   if(!state.players.some(p=>st(p).ok||st(p).robos))return; // partida sin jugadas: no cuenta
+  const antes=Ranking.logros();
   Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
     jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
+  // medallas que subieron de nivel con esta partida: se avisan en la pantalla final
+  const despues=Ranking.logros(),nivelDe=(m,k,id)=>((m.get(k)||[]).find(l=>l.id===id)||{nivel:0}).nivel;
+  state.medallas=state.players.flatMap(p=>{const k=Ranking.clave(p.name);return (despues.get(k)||[]).filter(l=>l.nivel>nivelDe(antes,k,l.id)).map(l=>({pid:p.id,ico:l.ico,titulo:l.titulo,que:l.que,valor:l.valor,nivel:l.nivel}))}).sort((a,b)=>b.nivel-a.nivel);
+}
+function medallasHTML(){
+  const M=state.medallas||[];if(!M.length)return "";
+  return `<div class="panel"><h3>${M.length===1?"¡Medalla nueva!":"¡Medallas nuevas!"}</h3><div class="medn">${M.map((m,i)=>{const p=P(m.pid);return `<div class="medi" style="--pc:${p.color};--i:${i}"><i class="m-md m-gr2 m-l${m.nivel}">${m.ico}</i><span><b>${esc(p.name)}</b><span>${esc(m.titulo)} · <em class="m-t${m.nivel}">${["","Bronce","Plata","Oro"][m.nivel]}</em></span><small class="soft">${esc(m.que)}: ${m.valor}</small></span></div>`}).join("")}</div></div>`;
 }
 const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
@@ -1513,6 +1527,7 @@ function viewWin(){
       <button class="btn start" data-act="again">Jugar de nuevo</button></div>
     <div class="btnrow"><button class="btn small" data-act="quit">Cambiar jugadores</button><button class="btn small" data-act="ranking">Ver ranking</button></div>
   </div>
+  ${medallasHTML()}
   <div class="panel"><h3>Cómo quedaron</h3><div class="flist">${ranked.map((p,i)=>`<div class="frr ${p===top?"top":""}" style="--pc:${p.color}"><span class="mono fn">${i+1}</span>${caraHTML(p,"fcara")}<b>${esc(p.name)}</b><span class="soft">${p.tokens} ${p.tokens===1?"ficha":"fichas"}</span><span class="mono fc">${p.timeline.length} ${p.timeline.length===1?"carta":"cartas"}</span><i class="fbar" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>`).join("")}</div></div>
   <div class="panel"><h3>La línea de ${esc(top.name)}</h3><div class="wline">${top.timeline.map(id=>cardUp(id)).join("")}</div></div>
 </div>`);
