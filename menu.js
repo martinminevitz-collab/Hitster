@@ -171,7 +171,7 @@ const Menu = (() => {
   function hojaMedallas(n) {
     ED = null; const s = $("#m-hoja"), L = [...medDe(n)].sort((a, b) => b.nivel - a.nivel), c = L.filter(l => l.nivel).length;
     s.innerHTML = `<div class="m-hbox m-hmed" role="dialog" aria-label="Medallas de ${esc(n)}"><div class="m-quien">${avatar(n)}<span><b>${esc(n)}</b><small>${c} de ${L.length} medallas · cuentan todos los juegos</small></span></div>
-      <div class="m-mlist">${L.map(l => `<div class="m-med ${l.nivel ? "" : "m-off"}"><i class="m-md m-gr2 m-l${l.nivel}">${l.ico}</i><span><b>${esc(l.titulo)}${l.nivel ? `<em class="m-t${l.nivel}">${NIV[l.nivel]}</em>` : ""}</b><small>${esc(l.que)}</small><u style="--p:${Math.min(100, Math.round(100 * l.valor / l.meta))}%"></u><small class="m-cta">${l.nivel === 3 ? `${l.valor} · ¡nivel máximo!` : `${l.valor} de ${l.meta} para ${NIV[l.nivel + 1].toLowerCase()}`}</small></span></div>`).join("")}</div>
+      <div class="m-mlist">${L.map(l => `<div class="m-med ${l.nivel ? "m-f" + l.nivel : "m-off"}"><i class="m-md m-gr2 m-l${l.nivel}">${l.ico}</i><span><b>${esc(l.titulo)}${l.nivel ? `<em class="m-t${l.nivel}">${NIV[l.nivel]}</em>` : ""}</b><small>${esc(l.que)}</small><u class="m-b${Math.min(3, l.nivel + 1)}" style="--p:${l.nivel === 3 ? 100 : Math.min(100, Math.round(100 * l.valor / l.meta))}%"></u><small class="m-cta">${l.nivel === 3 ? `${l.valor} · ¡nivel máximo!` : `${l.valor} de ${l.meta} · ${l.meta - l.valor === 1 ? "falta" : "faltan"} ${l.meta - l.valor} para ${NIV[l.nivel + 1].toLowerCase()}`}</small></span></div>`).join("")}</div>
       <button class="m-op" data-m="cerrarhoja">Cerrar</button></div>`;
     s.classList.add("m-open"); s.setAttribute("aria-hidden", "false");
   }

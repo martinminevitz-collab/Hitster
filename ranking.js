@@ -33,6 +33,8 @@ const Ranking = (() => {
       const k = clave(n);
       if (!k || porDefecto(n)) continue;
       const id = idDe(k);
+      if (archivado(n)) { const l = leer(ARCH, {}); l[id] = false; escribir(ARCH, l); } // si vuelve a jugar, deja de estar archivado
+      if (d.usuarios[id]) delete d.usuarios[id].archivado;
       if (!d.usuarios[id]) d.usuarios[id] = { nombre: n.trim(), alta: new Date().toISOString() };
       encolar("usuarios/" + id, d.usuarios[id]);
     }
@@ -46,6 +48,25 @@ const Ranking = (() => {
     escribir(LOCAL, d);
     encolar("partidas/" + id, p);
     sincronizar();
+  }
+
+  /* Archivados: no aparecen para elegir en la mesa, pero no pierden nada del ranking.
+     Va aparte de la cola de partidas: si la base no lo aceptara, queda en este dispositivo y lo demás se sube igual. */
+  const ARCH = "hitster-archivados";
+  const archivado = n => { const id = idDe(clave(n)), l = leer(ARCH, {}); return id in l ? l[id] : !!(datos().usuarios[id] || {}).archivado; };
+  function archivar(n, si) { const l = leer(ARCH, {}); l[idDe(clave(n))] = !!si; escribir(ARCH, l); nombres.set(idDe(clave(n)), n); sincronizar(); }
+  const nombres = new Map();
+  async function subirArchivados() {
+    for (const [id, si] of Object.entries(leer(ARCH, {}))) {
+      const u = datos().usuarios[id] || { nombre: nombres.get(id) || (Object.values(comp).find(c => idDe(clave(c.nombre)) === id) || {}).nombre, alta: new Date().toISOString() };
+      if (!u.nombre) continue;
+      try {
+        const r = await fetch(`${DB_URL}/hitster/usuarios/${encodeURIComponent(id)}.json`, { method: "PATCH", body: JSON.stringify({ nombre: u.nombre, alta: u.alta, archivado: si || null }) });
+        if (!r.ok) continue;
+        const l = leer(ARCH, {}); if (l[id] === si) { delete l[id]; escribir(ARCH, l); }
+        const d = datos(); d.usuarios[id] = { ...u, ...(si ? { archivado: true } : {}) }; if (!si) delete d.usuarios[id].archivado; escribir(LOCAL, d);
+      } catch (e) {}
+    }
   }
 
   function encolar(ruta, valor) { const q = leer(PEND, {}); q[ruta] = valor; escribir(PEND, q); }
@@ -67,6 +88,7 @@ const Ranking = (() => {
           for (const k of rutas) if (JSON.stringify(ahora[k]) === JSON.stringify(q[k])) delete ahora[k];
           escribir(PEND, ahora);
         }
+        await subirArchivados();
         const r = await fetch(`${DB_URL}/hitster.json`);
         if (!r.ok) throw new Error("La base respondió " + r.status);
         const remoto = (await r.json()) || {};
@@ -192,8 +214,9 @@ const Ranking = (() => {
     ["trasnoche", "🦉", "Trasnoche", "Partidas terminadas entre las 0 y las 6", [1, 5, 15]],
     ["maraton", "🏃", "Maratón", "Partidas en una misma noche", [3, 5, 8]],
   ];
-  function logros() {
-    const ps = Object.values(datos().partidas).sort((a, b) => String(a.fecha).localeCompare(String(b.fecha))), por = new Map();
+  // extra: la partida que se está jugando, para saber en el momento si alguien llegó a una medalla
+  function logros(extra) {
+    const ps = [...Object.values(datos().partidas), ...(extra ? [extra] : [])].sort((a, b) => String(a.fecha).localeCompare(String(b.fecha))), por = new Map();
     for (const p of ps) {
       const t = Date.parse(p.fecha) - 3 * 36e5, hora = new Date(t).getUTCHours(), noche = Math.floor((t - 6 * 36e5) / 864e5); // hora de Buenos Aires; la noche termina a las 6
       const js = p.jugadores || [], gana = js.find(j => j.gano);
@@ -212,12 +235,12 @@ const Ranking = (() => {
       }
     }
     // Map: clave del jugador → sus medallas, con nivel 0 (nada) a 3 (oro) y cuánto pide el próximo
-    return new Map([...por].map(([k, f]) => [k, LOGROS.map(([id, ico, titulo, que, metas]) => { const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)] }; })]));
+    return new Map([...por].map(([k, f]) => [k, LOGROS.map(([id, ico, titulo, que, metas]) => { const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)], desde: nivel ? metas[nivel - 1] : 0 }; })]));
   }
 
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { registrar, guardarPartida, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { registrar, guardarPartida, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

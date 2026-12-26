@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261225c">
+<link rel="stylesheet" href="menu.css?v=20261226a">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -490,8 +490,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261225c"></script>
-<script src="menu.js?v=20261225c"></script>
+<script src="ranking.js?v=20261226a"></script>
+<script src="menu.js?v=20261226a"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -585,9 +585,13 @@ function cambiarModo(m){if(setup.modo===m)return;[setup.names,setup.otros]=[setu
 function grilla(act,elegido,otro){
   const vistos=new Map();
   for(const u of [...Ranking.usuarios(),...Ranking.delJuego(),...setup.names.filter(n=>n.trim()&&!/^(Jugador|Equipo) \d+$/.test(n.trim())&&!EQ()),...(EQ()?setup.miembros.flat():[])])if(!vistos.has(Ranking.clave(u)))vistos.set(Ranking.clave(u),u);
-  const us=[...vistos.values()].sort((a,b)=>!!Ranking.foto(b)-!!Ranking.foto(a)||a.localeCompare(b,"es"));
+  const orden=[...vistos.values()].sort((a,b)=>!!Ranking.foto(b)-!!Ranking.foto(a)||a.localeCompare(b,"es")),fuera=orden.filter(u=>Ranking.archivado(u)),us=orden.filter(u=>!Ranking.archivado(u));
+  const cara=u=>{const f=Ranking.foto(u),st=f&&Ranking.sticker(u);return `<span class="rfoto ${st?"st":""}">${f?`<img src="${f}" alt="" loading="lazy">`:`<i>${esc((u.trim()[0]||"?").toUpperCase())}</i>`}</span><b>${esc(u)}</b>`};
+  const boton=`<div class="rarch"><button class="btn small" data-act="archmodo" aria-pressed="${!!ui.archivando}">${ui.archivando?"Listo":"Archivar jugadores"}</button><span class="soft">${ui.archivando?"Tocá a los que no juegan nunca: se guardan abajo y no pierden nada del ranking.":fuera.length?fuera.length+(fuera.length===1?" archivado":" archivados")+". Para traerlos de vuelta, entrá acá.":"Para esconder de la lista a los que no juegan nunca."}</span></div>`;
+  const archi=(u,si)=>`<button class="rtile archi ${si?"":"fue"}" data-act="archivar" data-v="${esc(u)}" data-si="${si?1:""}" aria-label="${si?"Archivar a":"Reactivar a"} ${esc(u)}">${cara(u)}<em>${si?"✕":"+"}</em></button>`;
+  if(ui.archivando)return `<div class="roster">${us.map(u=>archi(u,1)).join("")}</div><div class="rcaja"><b>Archivados</b>${fuera.length?`<div class="roster">${fuera.map(u=>archi(u,0)).join("")}</div>`:'<p class="soft" style="margin:6px 0 0">Todavía no hay nadie archivado.</p>'}</div>${boton}`;
   return `<div class="roster">${us.map(u=>{const e=elegido(u),f=Ranking.foto(u),st=f&&Ranking.sticker(u);
-    return `<button class="rtile ${e?"on":""}" style="--pc:${e?e.color:"#555"}" data-act="${act}" data-v="${esc(u)}" aria-pressed="${!!e}"><span class="rfoto ${st?"st":""}">${f?`<img src="${f}" alt="" loading="lazy">`:`<i>${esc((u.trim()[0]||"?").toUpperCase())}</i>`}</span><b>${esc(u)}</b>${e?`<em>${e.badge}</em>`:""}</button>`}).join("")}<button class="rtile rmas" data-act="${otro}"><span class="rfoto"><i>+</i></span><b>Otro</b></button></div>`;
+    return `<button class="rtile ${e?"on":""}" style="--pc:${e?e.color:"#555"}" data-act="${act}" data-v="${esc(u)}" aria-pressed="${!!e}"><span class="rfoto ${st?"st":""}">${f?`<img src="${f}" alt="" loading="lazy">`:`<i>${esc((u.trim()[0]||"?").toUpperCase())}</i>`}</span><b>${esc(u)}</b>${e?`<em>${e.badge}</em>`:""}</button>`}).join("")}<button class="rtile rmas" data-act="${otro}"><span class="rfoto"><i>+</i></span><b>Otro</b></button></div>${boton}`;
 }
 /* equipos: quiénes están en cada uno (para las animaciones, que van rotando entre ellos) */
 const listaEq=()=>EQ()?setup.names:setup.otros;
@@ -736,6 +740,7 @@ function revelarDuelo(a){
 /* anuncio grande, después del cartel de turno */
 function anunciarEsp(){
   const k=espActual();if(!k||state.phase!=="turn"||state.placement!==null)return;
+  if(document.querySelector(".medpop")){clearTimeout(espT);espT=setTimeout(anunciarEsp,500);return}
   const ini=performance.now(),e=ESP[k],a=cur();document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel cesp";c.style.setProperty("--e",e.c);
   const rail=document.querySelector(`.rail[data-pid="${a.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg");
@@ -1498,21 +1503,50 @@ function modalHTML(rot){
   </div></div>`;
 }
 
+const datosPartida=()=>({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
+    jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
+/* Medallas en el momento: las que se juntan jugando (cartas, temas, robos y Hitsters) se avisan apenas alguien llega.
+   Las que dependen de cómo termina la partida (ganar, racha, partidas jugadas…) recién se saben al final. */
+const MED_YA=new Set(["aciertos","temas","robos","hitsters"]);let medT=null;
+function medallasYa(){
+  if(!state||state.phase==="win"||state.recorded||state.equipos)return;
+  const k=state.players.map(p=>[st(p).ok,st(p).robos,st(p).temas,st(p).hitsters].map(x=>x||0)).join("|");
+  if(k===state.medK)return;state.medK=k;
+  if(!/[1-9]/.test(k))return;
+  const antes=Ranking.logros(),ahora=Ranking.logros(datosPartida());state.medVistas=state.medVistas||[];state.medCola=state.medCola||[];
+  for(const p of state.players){const c=Ranking.clave(p.name);for(const l of ahora.get(c)||[]){
+    const v=((antes.get(c)||[]).find(x=>x.id===l.id)||{nivel:0}).nivel,id=[p.id,l.id,l.nivel].join(":");
+    if(MED_YA.has(l.id)&&l.nivel>v&&!state.medVistas.includes(id)){state.medVistas.push(id);state.medCola.push({pid:p.id,ico:l.ico,titulo:l.titulo,que:l.que,valor:l.valor,nivel:l.nivel})}}}
+  if(state.medCola.length)mostrarMedalla(state.phase==="reveal"?2300:500);
+}
+function mostrarMedalla(ms){
+  clearTimeout(medT);medT=setTimeout(()=>{
+    if(!state||state.phase==="win"||!(state.medCola||[]).length)return;
+    if(document.querySelector(".cartel,.medpop")||ui.screen)return mostrarMedalla(400); // espera a que termine lo que se está mostrando
+    const m=state.medCola.shift(),p=P(m.pid),e=document.createElement("div");save();
+    e.className="medpop m-f"+m.nivel;e.setAttribute("role","status");
+    e.innerHTML=`<i class="m-md m-l${m.nivel}">${m.ico}</i><span><small>¡Medalla de ${["","bronce","plata","oro"][m.nivel]}!</small><b>${esc(p.name)}</b><em>${esc(m.titulo)}</em><small>${esc(m.que)}: ${m.valor}</small></span>`;
+    document.body.appendChild(e);
+    const c="translate(-50%,-50%) ";e.animate(reduce?[{opacity:0},{opacity:1,offset:.05},{opacity:1,offset:.93},{opacity:0}]:[{opacity:0,transform:c+"scale(.4)"},{opacity:1,transform:c+"scale(1.08)",offset:.09},{opacity:1,transform:c+"scale(1)",offset:.14},{opacity:1,transform:c+"scale(1)",offset:.92},{opacity:0,transform:c+"translateY(-30px) scale(.9)"}],{duration:3400,easing:"ease-out",fill:"forwards"}).onfinish=()=>e.remove();
+    if(!reduce)e.firstChild.animate([{transform:"rotateY(0)"},{transform:"rotateY(720deg)"}],{duration:1300,easing:"cubic-bezier(.2,.7,.3,1)"});
+    navigator.vibrate?.([60,60,120]);
+    if(state.medCola.length)mostrarMedalla(3700);
+  },ms);
+}
 function registrarFin(){
   if(!state||state.phase!=="win"||state.recorded)return;
   state.recorded=true;
   if(state.equipos)return; // las partidas por equipos no van al ranking
   if(!state.players.some(p=>st(p).ok||st(p).robos))return; // partida sin jugadas: no cuenta
   const antes=Ranking.logros();
-  Ranking.guardarPartida({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,objetivo:state.target,
-    jugadores:state.players.map(p=>({nombre:p.name,cartas:p.timeline.length,acertadas:st(p).ok+st(p).robos,robos:st(p).robos,temas:st(p).temas,turnos:st(p).turnos||0,hitsters:st(p).hitsters||0,gano:state.winner===p.id,empato:!!(state.empate&&state.empate.includes(p.id))}))});
+  clearTimeout(medT);Ranking.guardarPartida(datosPartida());
   // medallas que subieron de nivel con esta partida: se avisan en la pantalla final
   const despues=Ranking.logros(),nivelDe=(m,k,id)=>((m.get(k)||[]).find(l=>l.id===id)||{nivel:0}).nivel;
   state.medallas=state.players.flatMap(p=>{const k=Ranking.clave(p.name);return (despues.get(k)||[]).filter(l=>l.nivel>nivelDe(antes,k,l.id)).map(l=>({pid:p.id,ico:l.ico,titulo:l.titulo,que:l.que,valor:l.valor,nivel:l.nivel}))}).sort((a,b)=>b.nivel-a.nivel);
 }
 function medallasHTML(){
   const M=state.medallas||[];if(!M.length)return "";
-  return `<div class="panel"><h3>${M.length===1?"¡Medalla nueva!":"¡Medallas nuevas!"}</h3><div class="medn">${M.map((m,i)=>{const p=P(m.pid);return `<div class="medi" style="--pc:${p.color};--i:${i}"><i class="m-md m-gr2 m-l${m.nivel}">${m.ico}</i><span><b>${esc(p.name)}</b><span>${esc(m.titulo)} · <em class="m-t${m.nivel}">${["","Bronce","Plata","Oro"][m.nivel]}</em></span><small class="soft">${esc(m.que)}: ${m.valor}</small></span></div>`}).join("")}</div></div>`;
+  return `<div class="panel"><h3>${M.length===1?"La medalla de esta partida":"Las medallas de esta partida"}</h3><div class="medn">${M.map((m,i)=>{const p=P(m.pid);return `<div class="medi" style="--pc:${p.color};--i:${i}"><i class="m-md m-gr2 m-l${m.nivel}">${m.ico}</i><span><b>${esc(p.name)}</b><span>${esc(m.titulo)} · <em class="m-t${m.nivel}">${["","Bronce","Plata","Oro"][m.nivel]}</em></span><small class="soft">${esc(m.que)}: ${m.valor}</small></span></div>`}).join("")}</div></div>`;
 }
 const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
@@ -2034,7 +2068,7 @@ function render(){
   // para animar el cambio de turno: dónde estaba cada línea antes de redibujar
   const cambio=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current,turno=cambio&&!reduce,antes={};
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
-  registrarFin();
+  registrarFin();medallasYa();
   if(inGame)precargarVideos();
   if(state&&state.phase!=="win"&&state.card!=null&&!song(state.card).fr&&!song(state.card).he)pedirTapa(song(state.card)); // así al darla vuelta ya está
   const menu=ui.screen==="menu"||ui.screen==="ranking";
@@ -2159,6 +2193,10 @@ document.addEventListener("click",e=>{
   if(act==="closemodal"&&b.classList.contains("modal")&&e.target!==b)return;
   switch(act){
     case "adduser":{const v=b.dataset.v,i=setup.names.findIndex(n=>!n.trim()||/^Jugador \d+$/.test(n.trim()));if(i>=0)setup.names[i]=v;else if(setup.names.length<8)setup.names.push(v);else{toast("Ya hay 8 jugadores");break}render();break}
+    case "archmodo":ui.archivando=!ui.archivando;render();break;
+    case "archivar":{const v=b.dataset.v,si=!!b.dataset.si;Ranking.archivar(v,si);
+      if(si){const i=EQ()?-1:setup.names.findIndex(n=>Ranking.clave(n)===Ranking.clave(v));if(i>=0){if(setup.names.length>2)setup.names.splice(i,1);else setup.names[i]=`Jugador ${i+1}`}if(EQ())sacarDeEquipo(v)}
+      render();toast(si?`${v} quedó archivado`:`${v} volvió a la lista`);break}
     case "ranking":Menu.abrirRanking(state?juegoDe(state.mazo):JUEGO,"afuera");ui.screen="ranking";render();Ranking.sincronizar();break;
     case "menu":Menu.abrir(MAZO);ui.screen="menu";render();break;
     case "rkback":ui.screen=null;render();break;
