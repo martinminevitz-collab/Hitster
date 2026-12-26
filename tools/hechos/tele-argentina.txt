@@ -1,0 +1,65 @@
+# nombre: Tele argentina
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Los almuerzos de Mirtha | 1968 | Mirtha Legrand hace el primero de sus almuerzos en la tele | Al principio se llamaba «Almorzando con las estrellas».
+Empieza Hola Susana | 1987 | Susana Giménez estrena su programa de los llamados telefónicos | «Hola, Susana» empezó en ATC.
+Sábados circulares | 1962 | Pipo Mancera estrena «Sábados circulares» | Un programa ómnibus que duraba toda la tarde.
+La familia Falcón | 1962 | Se estrena «La familia Falcón» | La auspiciaba Ford, por eso el apellido.
+Titanes en el ring | 1962 | Martín Karadagian lleva «Titanes en el ring» a la tele por primera vez | Con la Momia y el Caballero Rojo, entre muchos otros.
+El Capitán Piluso | 1960 | Alberto Olmedo empieza a hacer el Capitán Piluso | Lo acompañaba Coquito.
+Los Campanelli | 1969 | Se estrena «Los Campanelli», la familia que se junta a comer los domingos | «¡No hay nada más lindo que la familia unita!».
+Rolando Rivas, taxista | 1972 | Se estrena la novela «Rolando Rivas, taxista» | Con Claudio García Satur y Soledad Silveyra.
+Rosa de lejos | 1980 | Se estrena la novela «Rosa de lejos» con Leonor Benedetto | Fue una de las primeras telenovelas argentinas en colores.
+No toca botón | 1981 | Olmedo estrena «No toca botón» | De ahí salieron el Manosanta y Rogelio Roldán.
+Las 24 horas de Malvinas | 1982 | Famosos juntan donaciones en la tele durante 24 horas por los soldados de Malvinas | Lo condujeron Pinky y Cacho Fontana.
+Badía y compañía | 1983 | Juan Alberto Badía estrena «Badía y compañía» | Pasaron por ahí Charly, Spinetta y Soda Stereo.
+Fútbol de primera | 1985 | Empieza «Fútbol de primera», el programa con los goles de la fecha | El primero lo hicieron Macaya Márquez y Mauro Viale.
+La extraña dama | 1989 | Luisa Kuliok y Jorge Martínez estrenan «La extraña dama» | Ella hacía de monja.
+Amigos son los amigos | 1990 | Se estrena «Amigos son los amigos», con Carlín Calvo y Pablo Rago | También actuaba Cris Morena.
+Jugate conmigo | 1991 | Cris Morena estrena «Jugate conmigo» | De ahí salieron Romina Yan, Luciano Castro y Michel Brown.
+Xuxa en Argentina | 1991 | Xuxa estrena en Telefe su primer programa en castellano | Bajaba de una nave espacial.
+Ritmo de la noche | 1991 | Tinelli estrena «Ritmo de la noche» los domingos | Tenía números musicales y juegos con premios.
+La familia Benvenuto | 1991 | Guillermo Francella estrena «La familia Benvenuto» | Iba en vivo, los domingos al mediodía.
+Brigada Cola | 1992 | Francella estrena «Brigada Cola» | Un grupo de policías bastante torpes.
+Mi cuñado | 1993 | Ricardo Darín y Luis Brandoni estrenan su versión de «Mi cuñado» | La original era de 1976, con Osvaldo Miranda y Ernesto Bianco.
+Empieza TN | 1993 | Empieza a transmitir el canal de noticias TN | TN quiere decir Todo Noticias.
+Montaña rusa | 1994 | Se estrena «Montaña rusa», la tira de adolescentes con Gastón Pauls y Nancy Dupláa | Dos años después tuvo una segunda parte con otro elenco.
+Nano | 1994 | Araceli González y Gustavo Bermúdez estrenan «Nano» | Ella hacía de una chica sordomuda.
+Empieza CQC | 1995 | Mario Pergolini estrena «Caiga quien caiga» | Los noteros iban de traje y anteojos negros.
+Cebollitas | 1997 | Se estrena «Cebollitas», la tira de chicos que juegan al fútbol | «¡Cebollitas subcampeón!».
+Verano del 98 | 1998 | Se estrena «Verano del 98» | Pasaba en un pueblo inventado, Costa Esperanza.
+Todo por dos pesos | 1999 | Se estrena «Todo por dos pesos», con Diego Capusotto y Fabio Alberti | «¿Qué nos pasa a los argentinos? ¿Estamos locos?».
+Campeones de la vida | 1999 | Osvaldo Laport y Soledad Silveyra estrenan «Campeones de la vida» | Laport hacía de Guevara, un boxeador.
+Expedición Robinson | 2000 | Se estrena «Expedición Robinson» con Julián Weich, el reality de la isla | La isla quedaba en Panamá.
+El bar | 2001 | Se estrena «El bar», el reality donde los participantes atienden un boliche | Lo hizo la productora de CQC.
+Popstars | 2001 | Se estrena el primer «Popstars» argentino, el reality que arma una banda de chicas | Así nació Bandana.
+Empieza Intrusos | 2001 | Jorge Rial estrena «Intrusos» | Rial lo condujo hasta 2020.
+Viale contra Samid | 2002 | Mauro Viale y Alberto Samid se agarran a trompadas en vivo | Fue en «Impacto a las 12», el programa de Viale.
+Son amores | 2002 | Mariano Martínez y Nicolás Cabré estrenan «Son amores» | El tío era Miguel Ángel Rodríguez.
+Tumberos | 2002 | Se estrena «Tumberos», con Germán Palacios preso | La creó Adrián Caetano.
+Resistiré | 2003 | Pablo Echarri y Celeste Cid estrenan «Resistiré» | El malo era Fabián Vena.
+Operación Triunfo | 2003 | Empieza la primera «Operación Triunfo» argentina | La ganó Claudio Basso.
+Padre Coraje | 2004 | Facundo Arana estrena «Padre Coraje» | Un justiciero que se hace pasar por cura.
+La noche del 10 | 2005 | Maradona estrena su propio programa de tele | En el primero jugó de cabeza con Pelé.
+Mujeres asesinas | 2005 | Se estrena «Mujeres asesinas» | Cada capítulo contaba un caso real.
+Peter Capusotto | 2006 | Se estrena «Peter Capusotto y sus videos» | De ahí salieron Pomelo y Violencia Rivas.
+Montecristo | 2006 | Se estrena la novela «Montecristo» con Pablo Echarri y Paola Krum | Hablaba de los nietos que buscan las Abuelas.
+Sos mi vida | 2006 | Natalia Oreiro y Facundo Arana estrenan «Sos mi vida» | Ella era la Monita, una boxeadora.
+Patito feo | 2007 | Se estrena «Patito feo», con las Divinas y las Populares | «Nadie pasa de esta esquina, aquí mandan las Divinas».
+Lalola | 2007 | Se estrena «Lalola», con Carla Peterson como un hombre que se despierta mujer | La versión se hizo en muchos países.
+Talento Argentino | 2008 | Se estrena «Talento Argentino» | Lo conducía Mariano Peluffo.
+Los exitosos Pells | 2008 | Se estrena «Los exitosos Pells», la pareja de conductores que finge en cámara | Con Mike Amigorena y Carla Peterson.
+Valientes | 2009 | Luciano Castro, Mariano Martínez y Gonzalo Heredia estrenan «Valientes» | Tres hermanos que buscan venganza.
+Fútbol para todos | 2009 | Los partidos de primera pasan a verse gratis por la tele pública | El programa se llamó «Fútbol para Todos».
+El puntero | 2011 | Se estrena «El puntero», con Julio Chávez y Rodrigo de la Serna | Chávez era el Gitano y De la Serna, Lombardo.
+La Voz Argentina | 2012 | Se estrena la primera «La Voz Argentina» | Los jurados eligen de espaldas.
+Dulce amor | 2012 | Se estrena «Dulce amor», la novela de la fábrica de golosinas | Con Sebastián Estevanez.
+El primer MasterChef | 2014 | Se estrena el primer «MasterChef» argentino | Con Germán Martitegui, Donato de Santis y Christophe Krywonis de jurado.
+Historia de un clan | 2015 | Se estrena «Historia de un clan», la serie sobre los Puccio | El Chino Darín hacía de Alejandro.
+Esperanza mía | 2015 | Lali Espósito y Mariano Martínez estrenan «Esperanza mía» | Ella se hacía pasar por monja y él era cura.
+100 días para enamorarse | 2018 | Se estrena «100 días para enamorarse» | Una pareja se separa por cien días para probar.
+Piel naranja | 1975 | Arnaldo André y Marilina Ross estrenan la novela «Piel naranja» | Fue una de las primeras novelas con final trágico.
+Vuelve Gran Hermano | 2022 | Vuelve Gran Hermano a la tele argentina después de seis años, con Santiago del Moro | Lo ganó Marcos Ginocchio.
+El encargado | 2022 | Se estrena «El encargado», con Francella como el portero de un edificio | El personaje se llama Eliseo.
+División Palermo | 2023 | Se estrena «División Palermo», la serie de la guardia urbana | La creó y la protagoniza Santiago Korovsky.
+El Eternauta | 2025 | Se estrena la serie de «El Eternauta», con Ricardo Darín | Es de Netflix y la nieve cae sobre Buenos Aires.

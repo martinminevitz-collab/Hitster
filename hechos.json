@@ -63,6 +63,10 @@
   {
    "id": "hechos-tecnologia",
    "nombre": "Tecnología"
+  },
+  {
+   "id": "hechos-tele-argentina",
+   "nombre": "Tele argentina"
   }
  ],
  "hechos": [
@@ -11406,6 +11410,629 @@
    "fuera": true,
    "voz": "voz/hechos-tecnologia-063.mp3?h=06924733",
    "decir": "El robot Quiuriósiti aterriza en Marte"
+  },
+  {
+   "id": "hechos-tele-argentina-001",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Los almuerzos de Mirtha",
+   "anio": 1968,
+   "titular": "Mirtha Legrand hace el primero de sus almuerzos en la tele",
+   "dato": "Al principio se llamaba «Almorzando con las estrellas».",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-001.mp3?h=a9805912"
+  },
+  {
+   "id": "hechos-tele-argentina-002",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Empieza Hola Susana",
+   "anio": 1987,
+   "titular": "Susana Giménez estrena su programa de los llamados telefónicos",
+   "dato": "«Hola, Susana» empezó en ATC.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-002.mp3?h=0bb81c1c"
+  },
+  {
+   "id": "hechos-tele-argentina-003",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Sábados circulares",
+   "anio": 1962,
+   "titular": "Pipo Mancera estrena «Sábados circulares»",
+   "dato": "Un programa ómnibus que duraba toda la tarde.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-003.mp3?h=d2a52ee2"
+  },
+  {
+   "id": "hechos-tele-argentina-004",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "La familia Falcón",
+   "anio": 1962,
+   "titular": "Se estrena «La familia Falcón»",
+   "dato": "La auspiciaba Ford, por eso el apellido.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-004.mp3?h=95632aa2"
+  },
+  {
+   "id": "hechos-tele-argentina-005",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Titanes en el ring",
+   "anio": 1962,
+   "titular": "Martín Karadagian lleva «Titanes en el ring» a la tele por primera vez",
+   "dato": "Con la Momia y el Caballero Rojo, entre muchos otros.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-005.mp3?h=1a867550"
+  },
+  {
+   "id": "hechos-tele-argentina-006",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "El Capitán Piluso",
+   "anio": 1960,
+   "titular": "Alberto Olmedo empieza a hacer el Capitán Piluso",
+   "dato": "Lo acompañaba Coquito.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-006.mp3?h=57848966"
+  },
+  {
+   "id": "hechos-tele-argentina-007",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Los Campanelli",
+   "anio": 1969,
+   "titular": "Se estrena «Los Campanelli», la familia que se junta a comer los domingos",
+   "dato": "«¡No hay nada más lindo que la familia unita!».",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-007.mp3?h=bab76b19"
+  },
+  {
+   "id": "hechos-tele-argentina-008",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Rolando Rivas, taxista",
+   "anio": 1972,
+   "titular": "Se estrena la novela «Rolando Rivas, taxista»",
+   "dato": "Con Claudio García Satur y Soledad Silveyra.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-008.mp3?h=f14c298c"
+  },
+  {
+   "id": "hechos-tele-argentina-009",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Rosa de lejos",
+   "anio": 1980,
+   "titular": "Se estrena la novela «Rosa de lejos» con Leonor Benedetto",
+   "dato": "Fue una de las primeras telenovelas argentinas en colores.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-009.mp3?h=d2396a89"
+  },
+  {
+   "id": "hechos-tele-argentina-010",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "No toca botón",
+   "anio": 1981,
+   "titular": "Olmedo estrena «No toca botón»",
+   "dato": "De ahí salieron el Manosanta y Rogelio Roldán.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-010.mp3?h=17c5d14f"
+  },
+  {
+   "id": "hechos-tele-argentina-011",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Las 24 horas de Malvinas",
+   "anio": 1982,
+   "titular": "Famosos juntan donaciones en la tele durante 24 horas por los soldados de Malvinas",
+   "dato": "Lo condujeron Pinky y Cacho Fontana.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-011.mp3?h=7c22c722"
+  },
+  {
+   "id": "hechos-tele-argentina-012",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Badía y compañía",
+   "anio": 1983,
+   "titular": "Juan Alberto Badía estrena «Badía y compañía»",
+   "dato": "Pasaron por ahí Charly, Spinetta y Soda Stereo.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-012.mp3?h=0d08dd63"
+  },
+  {
+   "id": "hechos-tele-argentina-013",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Fútbol de primera",
+   "anio": 1985,
+   "titular": "Empieza «Fútbol de primera», el programa con los goles de la fecha",
+   "dato": "El primero lo hicieron Macaya Márquez y Mauro Viale.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-013.mp3?h=67f2dd27"
+  },
+  {
+   "id": "hechos-tele-argentina-014",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "La extraña dama",
+   "anio": 1989,
+   "titular": "Luisa Kuliok y Jorge Martínez estrenan «La extraña dama»",
+   "dato": "Ella hacía de monja.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-014.mp3?h=03c38f32"
+  },
+  {
+   "id": "hechos-tele-argentina-015",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Amigos son los amigos",
+   "anio": 1990,
+   "titular": "Se estrena «Amigos son los amigos», con Carlín Calvo y Pablo Rago",
+   "dato": "También actuaba Cris Morena.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-015.mp3?h=80c4634a"
+  },
+  {
+   "id": "hechos-tele-argentina-016",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Jugate conmigo",
+   "anio": 1991,
+   "titular": "Cris Morena estrena «Jugate conmigo»",
+   "dato": "De ahí salieron Romina Yan, Luciano Castro y Michel Brown.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-016.mp3?h=c3731823"
+  },
+  {
+   "id": "hechos-tele-argentina-017",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Xuxa en Argentina",
+   "anio": 1991,
+   "titular": "Xuxa estrena en Telefe su primer programa en castellano",
+   "dato": "Bajaba de una nave espacial.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-017.mp3?h=672de298"
+  },
+  {
+   "id": "hechos-tele-argentina-018",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Ritmo de la noche",
+   "anio": 1991,
+   "titular": "Tinelli estrena «Ritmo de la noche» los domingos",
+   "dato": "Tenía números musicales y juegos con premios.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-018.mp3?h=b74dc9c7"
+  },
+  {
+   "id": "hechos-tele-argentina-019",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "La familia Benvenuto",
+   "anio": 1991,
+   "titular": "Guillermo Francella estrena «La familia Benvenuto»",
+   "dato": "Iba en vivo, los domingos al mediodía.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-019.mp3?h=8bf46cca"
+  },
+  {
+   "id": "hechos-tele-argentina-020",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Brigada Cola",
+   "anio": 1992,
+   "titular": "Francella estrena «Brigada Cola»",
+   "dato": "Un grupo de policías bastante torpes.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-020.mp3?h=04ceff47"
+  },
+  {
+   "id": "hechos-tele-argentina-021",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Mi cuñado",
+   "anio": 1993,
+   "titular": "Ricardo Darín y Luis Brandoni estrenan su versión de «Mi cuñado»",
+   "dato": "La original era de 1976, con Osvaldo Miranda y Ernesto Bianco.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-021.mp3?h=ea37bc3f"
+  },
+  {
+   "id": "hechos-tele-argentina-022",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Empieza TN",
+   "anio": 1993,
+   "titular": "Empieza a transmitir el canal de noticias TN",
+   "dato": "TN quiere decir Todo Noticias.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-022.mp3?h=ea6c7474",
+   "decir": "Empieza a transmitir el canal de noticias te ene"
+  },
+  {
+   "id": "hechos-tele-argentina-023",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Montaña rusa",
+   "anio": 1994,
+   "titular": "Se estrena «Montaña rusa», la tira de adolescentes con Gastón Pauls y Nancy Dupláa",
+   "dato": "Dos años después tuvo una segunda parte con otro elenco.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-023.mp3?h=de72375d"
+  },
+  {
+   "id": "hechos-tele-argentina-024",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Nano",
+   "anio": 1994,
+   "titular": "Araceli González y Gustavo Bermúdez estrenan «Nano»",
+   "dato": "Ella hacía de una chica sordomuda.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-024.mp3?h=c75a2418"
+  },
+  {
+   "id": "hechos-tele-argentina-025",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Empieza CQC",
+   "anio": 1995,
+   "titular": "Mario Pergolini estrena «Caiga quien caiga»",
+   "dato": "Los noteros iban de traje y anteojos negros.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-025.mp3?h=1815341b"
+  },
+  {
+   "id": "hechos-tele-argentina-026",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Cebollitas",
+   "anio": 1997,
+   "titular": "Se estrena «Cebollitas», la tira de chicos que juegan al fútbol",
+   "dato": "«¡Cebollitas subcampeón!».",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-026.mp3?h=d241534e"
+  },
+  {
+   "id": "hechos-tele-argentina-027",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Verano del 98",
+   "anio": 1998,
+   "titular": "Se estrena «Verano del 98»",
+   "dato": "Pasaba en un pueblo inventado, Costa Esperanza.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-027.mp3?h=738f895b"
+  },
+  {
+   "id": "hechos-tele-argentina-028",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Todo por dos pesos",
+   "anio": 1999,
+   "titular": "Se estrena «Todo por dos pesos», con Diego Capusotto y Fabio Alberti",
+   "dato": "«¿Qué nos pasa a los argentinos? ¿Estamos locos?».",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-028.mp3?h=6fa9a4c0"
+  },
+  {
+   "id": "hechos-tele-argentina-029",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Campeones de la vida",
+   "anio": 1999,
+   "titular": "Osvaldo Laport y Soledad Silveyra estrenan «Campeones de la vida»",
+   "dato": "Laport hacía de Guevara, un boxeador.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-029.mp3?h=f3f56616"
+  },
+  {
+   "id": "hechos-tele-argentina-030",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Expedición Robinson",
+   "anio": 2000,
+   "titular": "Se estrena «Expedición Robinson» con Julián Weich, el reality de la isla",
+   "dato": "La isla quedaba en Panamá.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-030.mp3?h=85db06fb"
+  },
+  {
+   "id": "hechos-tele-argentina-031",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "El bar",
+   "anio": 2001,
+   "titular": "Se estrena «El bar», el reality donde los participantes atienden un boliche",
+   "dato": "Lo hizo la productora de CQC.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-031.mp3?h=efd6a465"
+  },
+  {
+   "id": "hechos-tele-argentina-032",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Popstars",
+   "anio": 2001,
+   "titular": "Se estrena el primer «Popstars» argentino, el reality que arma una banda de chicas",
+   "dato": "Así nació Bandana.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-032.mp3?h=0f14db27",
+   "decir": "Se estrena el primer «Pópstars» argentino, el reality que arma una banda de chicas"
+  },
+  {
+   "id": "hechos-tele-argentina-033",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Empieza Intrusos",
+   "anio": 2001,
+   "titular": "Jorge Rial estrena «Intrusos»",
+   "dato": "Rial lo condujo hasta 2020.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-033.mp3?h=ca207ebc"
+  },
+  {
+   "id": "hechos-tele-argentina-034",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Viale contra Samid",
+   "anio": 2002,
+   "titular": "Mauro Viale y Alberto Samid se agarran a trompadas en vivo",
+   "dato": "Fue en «Impacto a las 12», el programa de Viale.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-034.mp3?h=1a38183e"
+  },
+  {
+   "id": "hechos-tele-argentina-035",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Son amores",
+   "anio": 2002,
+   "titular": "Mariano Martínez y Nicolás Cabré estrenan «Son amores»",
+   "dato": "El tío era Miguel Ángel Rodríguez.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-035.mp3?h=9f53998e"
+  },
+  {
+   "id": "hechos-tele-argentina-036",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Tumberos",
+   "anio": 2002,
+   "titular": "Se estrena «Tumberos», con Germán Palacios preso",
+   "dato": "La creó Adrián Caetano.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-036.mp3?h=6c3120d9"
+  },
+  {
+   "id": "hechos-tele-argentina-037",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Resistiré",
+   "anio": 2003,
+   "titular": "Pablo Echarri y Celeste Cid estrenan «Resistiré»",
+   "dato": "El malo era Fabián Vena.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-037.mp3?h=a2dc0661"
+  },
+  {
+   "id": "hechos-tele-argentina-038",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Operación Triunfo",
+   "anio": 2003,
+   "titular": "Empieza la primera «Operación Triunfo» argentina",
+   "dato": "La ganó Claudio Basso.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-038.mp3?h=d4c5f5bd"
+  },
+  {
+   "id": "hechos-tele-argentina-039",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Padre Coraje",
+   "anio": 2004,
+   "titular": "Facundo Arana estrena «Padre Coraje»",
+   "dato": "Un justiciero que se hace pasar por cura.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-039.mp3?h=654de386"
+  },
+  {
+   "id": "hechos-tele-argentina-040",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "La noche del 10",
+   "anio": 2005,
+   "titular": "Maradona estrena su propio programa de tele",
+   "dato": "En el primero jugó de cabeza con Pelé.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-040.mp3?h=1d7accd8"
+  },
+  {
+   "id": "hechos-tele-argentina-041",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Mujeres asesinas",
+   "anio": 2005,
+   "titular": "Se estrena «Mujeres asesinas»",
+   "dato": "Cada capítulo contaba un caso real.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-041.mp3?h=8c167697"
+  },
+  {
+   "id": "hechos-tele-argentina-042",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Peter Capusotto",
+   "anio": 2006,
+   "titular": "Se estrena «Peter Capusotto y sus videos»",
+   "dato": "De ahí salieron Pomelo y Violencia Rivas.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-042.mp3?h=1311e87e"
+  },
+  {
+   "id": "hechos-tele-argentina-043",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Montecristo",
+   "anio": 2006,
+   "titular": "Se estrena la novela «Montecristo» con Pablo Echarri y Paola Krum",
+   "dato": "Hablaba de los nietos que buscan las Abuelas.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-043.mp3?h=fda2bff5"
+  },
+  {
+   "id": "hechos-tele-argentina-044",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Sos mi vida",
+   "anio": 2006,
+   "titular": "Natalia Oreiro y Facundo Arana estrenan «Sos mi vida»",
+   "dato": "Ella era la Monita, una boxeadora.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-044.mp3?h=5f54b286"
+  },
+  {
+   "id": "hechos-tele-argentina-045",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Patito feo",
+   "anio": 2007,
+   "titular": "Se estrena «Patito feo», con las Divinas y las Populares",
+   "dato": "«Nadie pasa de esta esquina, aquí mandan las Divinas».",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-045.mp3?h=54b8032f"
+  },
+  {
+   "id": "hechos-tele-argentina-046",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Lalola",
+   "anio": 2007,
+   "titular": "Se estrena «Lalola», con Carla Peterson como un hombre que se despierta mujer",
+   "dato": "La versión se hizo en muchos países.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-046.mp3?h=99e64ad6"
+  },
+  {
+   "id": "hechos-tele-argentina-047",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Talento Argentino",
+   "anio": 2008,
+   "titular": "Se estrena «Talento Argentino»",
+   "dato": "Lo conducía Mariano Peluffo.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-047.mp3?h=415500a9"
+  },
+  {
+   "id": "hechos-tele-argentina-048",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Los exitosos Pells",
+   "anio": 2008,
+   "titular": "Se estrena «Los exitosos Pells», la pareja de conductores que finge en cámara",
+   "dato": "Con Mike Amigorena y Carla Peterson.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-048.mp3?h=99602e25"
+  },
+  {
+   "id": "hechos-tele-argentina-049",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Valientes",
+   "anio": 2009,
+   "titular": "Luciano Castro, Mariano Martínez y Gonzalo Heredia estrenan «Valientes»",
+   "dato": "Tres hermanos que buscan venganza.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-049.mp3?h=caca4c66"
+  },
+  {
+   "id": "hechos-tele-argentina-050",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Fútbol para todos",
+   "anio": 2009,
+   "titular": "Los partidos de primera pasan a verse gratis por la tele pública",
+   "dato": "El programa se llamó «Fútbol para Todos».",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-050.mp3?h=c30db773"
+  },
+  {
+   "id": "hechos-tele-argentina-051",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "El puntero",
+   "anio": 2011,
+   "titular": "Se estrena «El puntero», con Julio Chávez y Rodrigo de la Serna",
+   "dato": "Chávez era el Gitano y De la Serna, Lombardo.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-051.mp3?h=a4439e01"
+  },
+  {
+   "id": "hechos-tele-argentina-052",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "La Voz Argentina",
+   "anio": 2012,
+   "titular": "Se estrena la primera «La Voz Argentina»",
+   "dato": "Los jurados eligen de espaldas.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-052.mp3?h=23e45ffd"
+  },
+  {
+   "id": "hechos-tele-argentina-053",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Dulce amor",
+   "anio": 2012,
+   "titular": "Se estrena «Dulce amor», la novela de la fábrica de golosinas",
+   "dato": "Con Sebastián Estevanez.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-053.mp3?h=d69066e8"
+  },
+  {
+   "id": "hechos-tele-argentina-054",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "El primer MasterChef",
+   "anio": 2014,
+   "titular": "Se estrena el primer «MasterChef» argentino",
+   "dato": "Con Germán Martitegui, Donato de Santis y Christophe Krywonis de jurado.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-054.mp3?h=5f460067",
+   "decir": "Se estrena el primer «Másterchef» argentino"
+  },
+  {
+   "id": "hechos-tele-argentina-055",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Historia de un clan",
+   "anio": 2015,
+   "titular": "Se estrena «Historia de un clan», la serie sobre los Puccio",
+   "dato": "El Chino Darín hacía de Alejandro.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-055.mp3?h=d1e4a66d"
+  },
+  {
+   "id": "hechos-tele-argentina-056",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Esperanza mía",
+   "anio": 2015,
+   "titular": "Lali Espósito y Mariano Martínez estrenan «Esperanza mía»",
+   "dato": "Ella se hacía pasar por monja y él era cura.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-056.mp3?h=4b9f98d1"
+  },
+  {
+   "id": "hechos-tele-argentina-057",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "100 días para enamorarse",
+   "anio": 2018,
+   "titular": "Se estrena «100 días para enamorarse»",
+   "dato": "Una pareja se separa por cien días para probar.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-057.mp3?h=a464e12d"
+  },
+  {
+   "id": "hechos-tele-argentina-058",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Piel naranja",
+   "anio": 1975,
+   "titular": "Arnaldo André y Marilina Ross estrenan la novela «Piel naranja»",
+   "dato": "Fue una de las primeras novelas con final trágico.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-058.mp3?h=a65388d5"
+  },
+  {
+   "id": "hechos-tele-argentina-059",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "Vuelve Gran Hermano",
+   "anio": 2022,
+   "titular": "Vuelve Gran Hermano a la tele argentina después de seis años, con Santiago del Moro",
+   "dato": "Lo ganó Marcos Ginocchio.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-059.mp3?h=b11e7e20"
+  },
+  {
+   "id": "hechos-tele-argentina-060",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "El encargado",
+   "anio": 2022,
+   "titular": "Se estrena «El encargado», con Francella como el portero de un edificio",
+   "dato": "El personaje se llama Eliseo.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-060.mp3?h=9e3cfb8a"
+  },
+  {
+   "id": "hechos-tele-argentina-061",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "División Palermo",
+   "anio": 2023,
+   "titular": "Se estrena «División Palermo», la serie de la guardia urbana",
+   "dato": "La creó y la protagoniza Santiago Korovsky.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-061.mp3?h=9070d7e9"
+  },
+  {
+   "id": "hechos-tele-argentina-062",
+   "mazo": "hechos-tele-argentina",
+   "titulo": "El Eternauta",
+   "anio": 2025,
+   "titular": "Se estrena la serie de «El Eternauta», con Ricardo Darín",
+   "dato": "Es de Netflix y la nieve cae sobre Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-tele-argentina-062.mp3?h=dd9232c7"
   }
  ],
  "vozPrueba": "voz/prueba.mp3?h=0e13fdf5"
