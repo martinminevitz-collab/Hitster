@@ -71,7 +71,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="carnaval"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -83,6 +83,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 @keyframes cuenta-pum{from{transform:scale(1.7);opacity:0}25%{opacity:1}to{transform:scale(1)}}
 #mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
 #mesa-fx[data-f="recital"]{background:url(fondos/recital-foto.jpg?v=1) center bottom/cover #060812}
+#mesa-fx[data-f="carnaval"]{background:url(fondos/carnaval-foto.jpg?v=1) center bottom/cover #0A070C}
 #mesa-fx[data-f="boliche"]{background:url(fondos/boliche-foto.jpg?v=1) center bottom/cover #07060A}
 @media (prefers-reduced-motion:reduce){#mesa-fx *{animation:none!important}}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
@@ -335,6 +336,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
 .fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
+.fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz-foto.jpg?v=1);background-color:#1A0F0C}
 .fsw i[data-f="anio-nuevo"]{background-image:url(fondos/anio-foto.jpg?v=1);background-color:#0A0A20}
 .fsw i[data-f="navidad"]{background-image:url(fondos/navidad-foto.jpg?v=1);background-position:50% 100%;background-color:#071226}
@@ -1537,7 +1539,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1555,7 +1557,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="carnaval")carnaval(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -1633,6 +1635,47 @@ function jazz(fx){
     g.fillStyle="#FFE2B0";for(const p of polvo){p.y+=p.s*.018*d;if(p.y>1)p.y-=1;const[x,y,dx]=focos[p.c],l=p.y*500+20,a=sen(Math.PI*p.y)*(.35+.3*sen(t*p.s*1.7+p.f));if(a<=0)continue;g.globalAlpha=a;g.beginPath();g.arc(x+dx*l+(p.x-.5)*l*.62+sen(t*.4*p.s+p.f)*9,y+l,p.r,0,6.3);g.fill()}
     g.globalAlpha=1;g.globalCompositeOperation="source-over";
   })();
+}
+/* Carnaval: corso porteño de noche. Las lamparitas titilan, cae papel picado, vuelan serpentinas y tres murgueros saltan a los costados */
+function carnaval(fx){
+  const sen=Math.sin,PI=Math.PI,R=Math.random,im=new Image(),C={c:"255,205,130",t:"70,215,235",v:"90,240,150",r:"255,60,60",m:"255,70,200"},PAPEL=["#E8394A","#F6C445","#35C3D6","#C04BD8","#F4F0E6","#46C46F","#F4803A"];
+  // lamparitas de la foto (en medidas de la foto de 2000 px): x, y, color
+  const L=[[383,409,"c"],[474,436,"t"],[564,457,"v"],[656,476,"r"],[749,490,"c"],[842,502,"t"],[936,509,"c"],[1028,511,"r"],[1120,509,"v"],[1211,503,"c"],[1300,494,"r"],[1387,481,"t"],[1472,464,"c"],[1555,445,"r"],[1634,423,"c"],
+    [752,612,"r"],[822,614,"c"],[893,616,"t"],[959,612,"r"],[1036,605,"c"],[1116,594,"m"],[1198,574,"c"],[1281,557,"t"],[1368,534,"m"],[1523,480,"v"]].map(([x,y,c],i)=>({x:x*.8,y:y*.8-300,c:C[c],r:i<15?1:.75,f:R()*9,v:.7+R()*.9}));
+  const faroles=[[560,712,1],[822,853,.6],[1221,833,.6],[1540,772,.8],[1688,716,1]].map(([x,y,k])=>[x*.8,y*.8-300,k]);
+  const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.3,`rgba(${c},${(a*.35).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  // papel picado: el que cae siempre y el que sale en puñados desde los costados
+  const nuevo=(p={})=>Object.assign(p,{x:R()*1700-50,y:-320-R()*150,vx:-12+R()*24,vy:42+R()*48,s:4+R()*6,c:PAPEL[Math.floor(R()*7)],f:R()*7,g:1.5+R()*3.5,vida:1e9});
+  const papel=[...Array(95)].map(()=>{const p=nuevo();p.y=-300+R()*1200;return p}),punados=[],serp=[];let prox=2.5,lado=0;
+  // murgueros: columna de la hoja, x, piso, tamaño, desfase
+  const M=[{k:0,x:190,y:868,z:.53,d:0},{k:1,x:1215,y:848,z:.48,d:.11},{k:2,x:1415,y:872,z:.53,d:.05}],PASO=.92;
+  const murguero=(g,t,q)=>{
+    const u0=(t-q.d)/PASO,n=Math.floor(u0),u=u0-n,baila=(t%27)<18||t<1,aire=baila&&u>.42,v=aire?(u-.42)/.58:0,alto=aire?48*4*v*(1-v):0,esp=n%2?-1:1;
+    // la sombra se achica cuando está en el aire
+    g.save();g.translate(q.x,q.y-3);g.scale(1,.17);const l=g.createRadialGradient(0,0,5,0,0,115);l.addColorStop(0,`rgba(0,0,0,${(.72-alto*.005).toFixed(2)})`);l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(-115,-115,230,230);g.restore();
+    g.save();g.translate(q.x,q.y-alto);
+    if(aire){g.rotate(sen(v*PI)*.05*esp);g.scale(q.z*esp,q.z);g.drawImage(im,q.k*460,760,460,760,-230,-750,460,760)}
+    else{const f=baila?1-.075*sen(u/.42*PI):1-.02*(1+sen(t*4.2+q.k)),w=baila?0:sen(t*2.1+q.k*1.7)*.035;g.rotate(w);g.scale(q.z*(baila?-esp:1)*(2-f),q.z*f);g.drawImage(im,q.k*460,0,460,760,-230,-750,460,760)}
+    g.restore()};
+  im.onload=sobreFoto(fx,"",(g,t,d)=>{
+    g.globalCompositeOperation="lighter";
+    for(const b of L){const o=sen(t*b.v+b.f),a=.5+.5*o;halo(g,b.x,b.y,46*b.r,b.c,.12+.4*a);halo(g,b.x,b.y,11*b.r,"255,250,235",.15+.6*a);g.save();g.translate(b.x*.7+240,760);g.scale(1,.35);halo(g,0,0,120,b.c,.05*a);g.restore()}
+    faroles.forEach(([x,y,k],i)=>halo(g,x,y,125*k,"255,190,105",.26+.04*sen(t*1.1+i*2)+.02*sen(t*8+i)));
+    g.globalCompositeOperation="source-over";
+    for(const q of M)murguero(g,t,q);
+    // cada tanto tiran un puñado de papel picado y una serpentina, una vez de cada lado
+    if(t>prox||!prox){prox=t+5+R()*4;lado^=1;const x=lado?1600:0,s=lado?-1:1;for(let i=0;i<46;i++)punados.push({x,y:560+R()*60,vx:s*(120+R()*560),vy:-(260+R()*480),s:4+R()*6,c:PAPEL[Math.floor(R()*7)],f:R()*7,g:2+R()*5,vida:7});
+      serp.push({x,y:520,s,t0:t,c:PAPEL[Math.floor(R()*4)],l:430+R()*260,h:300+R()*150})}
+    for(const p of punados){p.vida-=d;p.vx*=1-1.3*d;p.vy+=(p.vy<70?520:0)*d;if(p.vy>80)p.vy=80}
+    for(let i=punados.length;i--;)if(punados[i].vida<=0||punados[i].y>920)punados.splice(i,1);
+    for(const p of [...papel,...punados]){p.x+=(p.vx+sen(t*1.3+p.f)*16)*d;p.y+=p.vy*d;if(p.y>915&&p.vida>1e8)nuevo(p);
+      const c=Math.cos(t*p.g+p.f),gi=t*p.g*.4+p.f;g.globalAlpha=Math.min(.9,p.vida)*(.55+.4*Math.abs(c));g.fillStyle=p.c;g.save();g.translate(p.x,p.y);g.rotate(gi);g.fillRect(-p.s/2,-p.s*.35*Math.abs(c)-.5,p.s,p.s*.7*Math.abs(c)+1);g.restore()}
+    g.globalAlpha=1;g.lineCap="round";
+    for(let i=serp.length;i--;){const p=serp[i],e=t-p.t0;if(e>4.5){serp.splice(i,1);continue}
+      const cab=Math.min(1,e/1.1),a=Math.min(1,(4.5-e)/1.2),cae=e>1.1?(e-1.1)**2*26:0;g.strokeStyle=p.c;g.globalAlpha=.85*a;g.lineWidth=5;g.beginPath();
+      for(let k=0;k<=70;k++){const w=k/70*cab;g.lineTo(p.x+p.s*(w*p.l+14*sen(w*46)),p.y-p.h*4*w*(1-w*.72)*.8+cae*(.6+.4*w)+13*Math.cos(w*46))}g.stroke()}
+    g.globalAlpha=1;
+  });im.src="fondos/carnaval-murga.webp?v=1";
 }
 function recital(fx){
   const sen=Math.sin,im=new Image(),W=1600,H=550,lienzo=()=>{const c=document.createElement("canvas");c.width=W;c.height=H+20;return[c,c.getContext("2d")]},[sal,qs]=lienzo(),[mec,qm]=lienzo();
