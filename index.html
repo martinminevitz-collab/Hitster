@@ -1481,7 +1481,7 @@ function viewSetup(){
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
-      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k||"principal"}"></i>${t}</button>`).join("")}</div></div>
+      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k||"principal"}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px"><span class="soft" style="font-size:13px">Sonido de fondo</span><button class="btn small ${ambOn()?"sel":""}" data-act="amb" data-v="1" aria-pressed="${ambOn()}">Sí</button><button class="btn small ${ambOn()?"":"sel"}" data-act="amb" data-v="0" aria-pressed="${!ambOn()}">No</button></div><small class="soft" style="font-size:12px">Bajito, y se calla cuando suena un tema o la voz</small>`:""}</div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">${cv?`Arrancar la partida ${cv.partidas.length+1} de ${cv.total}`:setup.camp?"Arrancar el campeonato":"Arrancar partida"}</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1566,7 +1566,7 @@ function viewGame(){
   const cw=Math.max(40,Math.min(84,(g.wide?g.h/1.9:g.h/4.4)));
   return `<button class="quit" data-act="quit">Salir</button>
     <div class="quitizq">${vista()==="mesa"?`<button class="quit orient" data-act="orientgame" title="Cambiar cómo miran las cartas">${orient()==="abajo"?"Cartas: a cada uno":"Cartas: abajo"}</button>`:""}
-<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
+<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${AMB[state.fondo]?`<button class="quit amb" data-act="ambgame" aria-pressed="${ambOn()}" aria-label="Sonido de fondo" title="Sonido de fondo">${ambOn()?"🔊":"🔇"}</button>`:""}${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
     ${state.players.map((p,i)=>railHTML(p,seats[i])).join("")}
     <div class="stage ${g.wide?"wide":""}" id="stage" style="left:${g.cx-g.w/2}px;top:${g.cy-g.h/2}px;width:${g.w}px;height:${g.h}px;--rot:${ui.angle}deg;--cw:${cw}px">${stageInner(cw)}</div>
     ${modalHTML(target)}`;
@@ -1674,6 +1674,29 @@ function entrarCentro(){
   if(geo.stage.wide&&geo.stage.w<580&&hijos[0].matches(".pair")&&alto()*.75>geo.stage.h+16)hijos.shift().remove();
   let k=1;for(let i=0;i<7&&alto()*k>geo.stage.h+16&&k>.66;i++){k-=.05;hijos.forEach(c=>{c.style.zoom=k})}
 }
+/* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
+   Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22]};
+const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"}catch(e){return true}};
+const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
+const algoSuena=()=>{const a=ui.audio&&ui.audio.st;return a==="loading"||a==="playing"||ui.vid==="loading"||ui.vid==="playing"||!!(vozAudio&&!vozAudio.paused&&!vozAudio.ended)||!!(window.speechSynthesis&&speechSynthesis.speaking)||[...document.querySelectorAll("video")].some(v=>!v.muted&&!v.paused&&!v.ended)};
+function ambiente(){
+  const f=state&&ui.screen!=="menu"&&AMB[fondoPuesto]&&ambOn()&&!document.hidden?fondoPuesto:null,C=window.AudioContext||window.webkitAudioContext;
+  if(!C||!f&&!amb.ctx)return;
+  if(!amb.ctx)amb.ctx=new C();const x=amb.ctx;
+  if(amb.de!==f&&(f||document.hidden===false)){ // cambió el fondo: el anterior se va apagando
+    if(amb.src){const v=amb.vol,o=amb.src;v.gain.setTargetAtTime(0,x.currentTime,.25);setTimeout(()=>{try{o.stop()}catch(e){}},1500)}
+    amb.src=amb.vol=null;amb.de=f;
+    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=1").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
+  }
+  const b=f&&amb.bufs[f];
+  if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);n.start(0,.5+Math.random()*AMB[f][0]);amb.src=n;amb.vol=v;amb.meta=0}
+  const meta=f&&!algoSuena()?AMB[f][1]:0;
+  if(meta){amb.quieto=0;if(x.state!=="running")x.resume().catch(()=>{})}else if(x.state==="running"&&++amb.quieto>16)x.suspend(); // si no hay nada que oír, no gasta
+  if(amb.vol&&meta!==amb.meta){amb.meta=meta;amb.vol.gain.cancelScheduledValues(x.currentTime);amb.vol.gain.setTargetAtTime(meta,x.currentTime,meta?.9:.12)} // vuelve de a poco y se calla rápido
+}
+setInterval(ambiente,200);
+document.addEventListener("pointerdown",()=>{if(amb.ctx&&amb.ctx.state!=="running"&&amb.meta)amb.ctx.resume().catch(()=>{})},true); // los navegadores piden un toque antes de dejar sonar algo
 function guardarFondo(f){try{localStorage.setItem(FONDO_KEY,f)}catch(e){}}
 let fondoPuesto=null;
 function ponerFondo(f){
@@ -2406,6 +2429,7 @@ document.addEventListener("click",e=>{
     case "reveal":reveal();break;
     case "probarvoz":sonarVoz(LIBS.hechos.vozPrueba,"Hola. Así suena la voz que lee las cartas.",true);break;
     case "leer":if(state&&state.card!=null)leerHecho(song(state.card),true);break;
+    case "amb":case "ambgame":{const si=b.dataset.act==="amb"?b.dataset.v==="1":!ambOn();try{localStorage.setItem(AMB_KEY,si?"si":"no")}catch(e){}render();ambiente();break}
     case "voz":try{localStorage.setItem(VOZ_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}if(b.dataset.v!=="1")callar();render();break;
     case "espon":try{localStorage.setItem(ESP_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}render();break;
     case "cerca":darCarta(+b.dataset.pid);render();break;
