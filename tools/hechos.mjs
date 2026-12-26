@@ -7,6 +7,7 @@
  *   - título corto: lo que queda escrito en la carta de la línea (que entre en dos renglones)
  *   - titular: lo que se lee en voz alta en el turno (sin el año ni pistas obvias)
  *   - dato: aparece al darla vuelta (opcional)
+ *   - foto: quinta columna, opcional: objetos/<foto>.webp (mazo «¿De qué época es?»)
  * Agregar líneas SIEMPRE al final: el número de línea es el id de la carta.
  * Una línea que empieza con "fuera |" no sale en el juego (para sacar una sin correr los ids).
  *
@@ -34,12 +35,13 @@ for (const f of fs.readdirSync(DIR).filter(f => f.endsWith(".txt")).sort()) {
     if (!l) continue;
     if (l.startsWith("#")) { const m = l.match(/^#\s*nombre:\s*(.+)$/i); if (m) nombre = m[1].trim(); continue; }
     n++;
-    let [titulo, a, titular, dato = ""] = l.split("|").map(x => x.trim()), fuera = false;
-    if (titulo.toLowerCase() === "fuera") { fuera = true; [titulo, a, titular, dato = ""] = l.split("|").slice(1).map(x => x.trim()); }
+    let [titulo, a, titular, dato = "", foto = ""] = l.split("|").map(x => x.trim()), fuera = false;
+    if (titulo.toLowerCase() === "fuera") { fuera = true; [titulo, a, titular, dato = "", foto = ""] = l.split("|").slice(1).map(x => x.trim()); }
     const anio = parseInt(a, 10) || null;
     if (!titulo || !titular || !anio) { problemas.push(`${f} línea ${n}: falta el título, el año o el titular`); continue; }
     if (titular.includes(String(anio))) problemas.push(`${f} línea ${n}: el titular dice el año (${anio})`);
-    hechos.push({ id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, titulo, anio, titular, dato: dato || null, fuera });
+    if (foto && !fs.existsSync(path.join(ROOT, "objetos", foto + ".webp"))) problemas.push(`${f} línea ${n}: falta la foto objetos/${foto}.webp`);
+    hechos.push({ id: `${id}-${String(n).padStart(3, "0")}`, mazo: id, titulo, anio, titular, dato: dato || null, fuera, ...(foto && { foto: `objetos/${foto}.webp` }) });
   }
   mazos.push({ id, nombre });
 }

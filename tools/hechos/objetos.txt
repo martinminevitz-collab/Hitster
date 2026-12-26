@@ -1,0 +1,56 @@
+# nombre: ¿De qué época es?
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta) | foto (objetos/<foto>.webp, 520x520)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+La máquina de coser Singer | 1851 | Isaac Singer patenta su máquina de coser | Fue de los primeros aparatos que se vendieron en cuotas. | singer
+La silla Thonet | 1859 | Sale la silla Thonet, la clásica de los bares | Se mandaba desarmada: es la abuela de los muebles para armar. | thonet
+La bicicleta de rueda grande | 1870 | Aparece la bicicleta de rueda gigante adelante | Cuanto más grande la rueda, más rápido iba. Y más dolía caerse. | biciclo
+El osito de peluche | 1902 | Nace el osito de peluche | En inglés se llama «Teddy» por el presidente Theodore Roosevelt. | osito
+El termo | 1904 | Se funda Thermos, la marca que le dio el nombre al termo | El invento era de un científico que quería guardar gases muy fríos. | termo
+La Victrola | 1906 | Sale la Victrola, el tocadiscos que escondía la bocina adentro del mueble | De ahí viene la palabra «vitrola». | victrola
+La botella de Coca-Cola | 1915 | Diseñan la botella de Coca-Cola con curvas | La idea era reconocerla al tacto, a oscuras o hasta rota. | botella
+La heladera con motor arriba | 1927 | Sale la heladera eléctrica con el motor arriba | La hizo General Electric y le decían «Monitor Top». | heladera
+El teléfono de baquelita | 1931 | Sale el teléfono negro de baquelita, con disco para marcar | Lo hizo la empresa sueca Ericsson. | telefono
+La cafetera Moka | 1933 | Sale la cafetera italiana Moka | La creó Bialetti. El señor de bigotes llegó después. | moka
+Los anteojos aviador | 1937 | Salen a la venta los anteojos de aviador | Los habían pensado para que a los pilotos no los encandilara el sol. | aviador
+El sillón BKF | 1938 | Diseñan en Buenos Aires el sillón BKF | Se llama así por Bonet, Kurchan y Ferrari Hardoy. | bkf
+El Escarabajo | 1938 | Empieza la producción del Escarabajo de Volkswagen | Se fabricó durante 65 años. | escarabajo
+El View-Master | 1939 | Sale el View-Master, el visor de fotos en 3D | Lo presentaron en la Feria Mundial de Nueva York. | viewmaster
+El Jeep | 1941 | Empiezan a fabricar el Jeep Willys para la guerra | Se hicieron más de 600.000 entre Willys y Ford. | jeep
+La Vespa | 1946 | Sale la Vespa | «Vespa» quiere decir «avispa» en italiano. | vespa
+La rocola de burbujas | 1946 | Sale la rocola Wurlitzer, la de las luces y las burbujas | Tenía lugar para 24 temas. | rocola
+El disco de vinilo | 1948 | Sale el disco de vinilo de larga duración, el elepé | Entraban más de 20 minutos por lado. | vinilo
+El Citroën 2CV | 1948 | Presentan el Citroën 2CV | Acá le dijimos «la ranita» y «el Citro». | citroen
+La Kombi | 1950 | Sale la Kombi de Volkswagen | Terminó siendo el símbolo de los hippies. | kombi
+El Rastrojero | 1952 | Sale el Rastrojero, la camioneta argentina | Los primeros usaban motores de tractores que habían sobrado. | rastrojero
+Los anteojos Wayfarer | 1952 | Salen los anteojos Wayfarer de Ray-Ban | Volvieron con todo en los 80, gracias a Tom Cruise. | wayfarer
+La Stratocaster | 1954 | Sale la guitarra Stratocaster de Fender | La tocaron Jimi Hendrix y Eric Clapton. | stratocaster
+El Fiat 600 | 1955 | Presentan el Fiat 600 | Acá le dijimos «el Fitito». | fitito
+El sillón Eames | 1956 | Sale el sillón Eames, el de cuero negro y madera | Lo diseñaron Charles y Ray Eames, que eran matrimonio. | eames
+El Frisbee | 1957 | El disco volador de plástico pasa a llamarse Frisbee | El nombre viene de una fábrica de tartas: los chicos revoleaban los moldes. | frisbee
+El cassette | 1963 | Philips presenta el cassette | Si se salía la cinta, se arreglaba con una birome. | cassette
+La lámpara de lava | 1963 | Inventan la lámpara de lava | La hizo el inglés Edward Craven Walker. | lava
+El Magiclick | 1963 | Sale el Magiclick, el encendedor de cocina argentino | Prometía durar 104 años. | magiclick
+La cámara Super 8 | 1965 | Kodak lanza el Super 8, para filmar películas caseras | Cada rollo duraba unos tres minutos. | super8
+El sifón Drago | 1965 | Sale el sifón Drago, para hacer soda en casa | Se cargaba con una garrafita de gas. | drago
+El Torino | 1966 | Sale el Torino, el auto argentino | Tres años después brilló en las 84 horas de Nürburgring. | torino
+El Minimoog | 1970 | Sale el Minimoog, el sintetizador para llevar a los recitales | Los de antes ocupaban una pared entera. | minimoog
+Los Playmobil | 1974 | Presentan los Playmobil | Los primeros fueron caballeros, obreros e indígenas. | playmobil
+La Atari 2600 | 1977 | Sale la consola Atari, la de la palanca y el botón | Venía con el juego «Combat». | atari
+El DeLorean | 1981 | Fabrican el primer DeLorean, el auto de las puertas que se abren para arriba | La empresa quebró al año siguiente. | delorean
+El disquete chico | 1981 | Sony presenta el disquete chico, el de plástico duro | Hoy sobrevive como el dibujito de «Guardar». | disquete
+La Commodore 64 | 1982 | Sale la computadora Commodore 64 | Los juegos se cargaban desde un cassette. | commodore
+La Family | 1983 | Nintendo lanza en Japón la consola que acá conocimos como Family | Allá se llamaba Famicom. Acá llegaron las copias. | family
+El Discman | 1984 | Sony lanza el primer Discman | Si caminabas, saltaba el tema. | discman
+La cámara descartable | 1986 | Fujifilm lanza la cámara de fotos descartable | Se entregaba entera para revelar el rollo. | camara
+El reloj Casio | 1989 | Sale el reloj Casio de plástico negro, el más vendido | Es el F-91W y se sigue fabricando igual. | casio
+La Nintendo 64 | 1996 | Sale la Nintendo 64 | Salió con el «Super Mario 64». | nintendo64
+El StarTAC | 1996 | Motorola lanza el StarTAC, el celular que se cerraba como una almeja | Pesaba menos de 100 gramos. | startac
+La iMac de colores | 1998 | Apple lanza la iMac transparente de colores | La primera era solo azul verdoso: los otros colores llegaron después. | imac
+El Nokia 3310 | 2000 | Sale el Nokia 3310, el indestructible | Traía el Snake II. | nokia
+El Segway | 2001 | Presentan el Segway, el transporte de dos ruedas que se maneja con el cuerpo | Prometía cambiar las ciudades. Terminó en los tours. | segway
+El Motorola finito | 2004 | Sale el Motorola V3, el celular finito con tapita | En inglés se llamaba Razr, por «navaja». | razr
+La freidora de aire | 2010 | Philips presenta la freidora de aire | La mostraron en una feria de Berlín. | airfryer
+El drone | 2013 | Sale el Phantom, el drone blanco que puso de moda filmar desde el aire | Lo hizo la empresa china DJI. | dron
+El parlante de Alexa | 2014 | Amazon presenta el parlante con Alexa | Al principio solo se compraba con invitación. | echo
+Los AirPods | 2016 | Apple presenta los AirPods | Fue el mismo día que sacó un iPhone sin entrada para auriculares. | airpods
+El Dyson Airwrap | 2018 | Sale el Dyson Airwrap, que enrula el pelo con aire | Se hizo tan famoso que hubo listas de espera. | airwrap
