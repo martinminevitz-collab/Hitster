@@ -494,7 +494,8 @@ body .card.oro.flipwrap{box-shadow:none}
 .m-meds:hover{background:rgba(255,255,255,.16)!important}
 .m-meds .m-md:not(:first-child){margin-left:5px}
 .m-meds span{color:var(--m-mu);font-weight:600;margin-left:4px}
-.m-hbox.m-hmed{width:min(720px,100%);max-height:88%;grid-template-rows:auto minmax(0,1fr) auto;box-sizing:border-box}
+.m-hbox.m-hmed{width:min(720px,100%);max-height:88%;grid-template-rows:auto auto minmax(0,1fr) auto;box-sizing:border-box}
+.m-mj{padding:0 4px 12px}.m-mj>div{display:flex;flex-wrap:wrap;gap:8px}.m-mj small{display:block;margin-top:8px;padding:0;color:var(--m-mu)}
 .m-hmed .m-quien span{display:grid;gap:2px}.m-hmed .m-quien small{padding:0}
 .m-rnm>small{display:block}
 .m-mlist{overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:8px;align-content:start}

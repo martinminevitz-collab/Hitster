@@ -207,18 +207,21 @@ const Ranking = (() => {
     return R.filter(([id]) => mejor[id]).map(([id, titulo, txt]) => ({ id, titulo, nombre: mejor[id].nombre, texto: txt(mejor[id].valor) }));
   }
 
-  /* Medallas por jugador: se calculan con todas las partidas guardadas (de todos los juegos), así que valen también para las viejas.
-     Cada una tiene tres niveles: bronce, plata y oro. */
+  /* Medallas por jugador: van separadas por formato (Música, Frases, ¿Cuándo pasó?) y se calculan con todas las partidas guardadas, así que valen también para las viejas.
+     En una partida mezclada, lo que se junta carta por carta (aciertos, temas, robos, Hitsters, doble golpe) suma en el formato de cada carta (j.por);
+     lo que depende de la partida entera (ganarla, la racha, la hora…) no suma en ninguno. Cada medalla tiene tres niveles: bronce, plata y oro. */
+  const FORMATOS = ["musica", "frases", "hechos"];
+  const formato = mazo => { const g = grupo(mazo); return g === "mezcla-todos" ? "mezcla" : g.startsWith("cuanto-") ? null : g.startsWith("frases-") ? "frases" : g.startsWith("hechos-") ? "hechos" : "musica"; };
   const LOGROS = [
     ["jugadas", "🎲", "Infaltable", "Partidas jugadas", [5, 20, 100]],
     ["ganadas", "🏆", "La copa", "Partidas ganadas", [1, 5, 30]],
     ["racha", "🔥", "En llamas", "Partidas ganadas al hilo", [2, 3, 6]],
     ["aciertos", "🎯", "Buen ojo", "Cartas acertadas en total", [25, 100, 500]],
     ["impecable", "💎", "Impecable", "Partidas sin errarle a ninguna carta en su turno", [1, 3, 10]],
-    ["temas", "🧠", "Enciclopedia", "Temas, frases o años exactos que adivinó", [10, 40, 200]],
+    ["temas", "🧠", "Enciclopedia", { musica: "Temas que adivinó", frases: "Frases que completó", hechos: "Años exactos que adivinó" }, [10, 40, 200]],
     ["robos", "🧤", "Manos largas", "Cartas robadas con Hitster", [3, 15, 40]],
     ["hitsters", "📣", "A los gritos", "Hitsters cantados", [5, 20, 60]],
-    ["mazos", "🃏", "Curiosidad", "Mazos distintos que jugó", [3, 10, 25]],
+    ["mazos", "🃏", "Curiosidad", "Mazos distintos que jugó", [3, 10, 20], { frases: [3, 5, 8] }],
     ["casi", "🤏", "Casi casi", "Partidas que perdió por una sola carta", [1, 3, 10]],
     ["trasnoche", "🦉", "Trasnoche", "Partidas terminadas entre las 0 y las 6", [1, 5, 15]],
     ["maraton", "🏃", "Maratón", "Partidas en una misma noche", [3, 5, 8]],
@@ -238,11 +241,20 @@ const Ranking = (() => {
   function logros(extra) {
     const ps = [...Object.values(datos().partidas), ...(extra ? [extra] : [])].sort((a, b) => String(a.fecha).localeCompare(String(b.fecha))), por = new Map();
     for (const p of ps) {
-      const t = Date.parse(p.fecha) - 3 * 36e5, hora = new Date(t).getUTCHours(), noche = Math.floor((t - 6 * 36e5) / 864e5); // hora de Buenos Aires; la noche termina a las 6
+      const t = Date.parse(p.fecha) - 3 * 36e5, fmt = formato(p.mazo), hora = new Date(t).getUTCHours(), noche = Math.floor((t - 6 * 36e5) / 864e5); // hora de Buenos Aires; la noche termina a las 6
       const js = p.jugadores || [], gana = js.find(j => j.gano);
+      if (!fmt) continue;
       for (const j of js) {
         if (porDefecto(j.nombre)) continue;
-        const k = clave(j.nombre), f = por.get(k) || { v: Object.fromEntries(LOGROS.map(l => [l[0], 0])), mz: new Set(), noches: {}, racha: 0, s: {}, gn: {} }, v = f.v, sec = (id, si) => { if (si) f.s[id] = (f.s[id] || 0) + 1; };
+        const k = clave(j.nombre), todo = por.get(k) || Object.fromEntries(FORMATOS.map(x => [x, { v: Object.fromEntries(LOGROS.map(l => [l[0], 0])), mz: new Set(), noches: {}, racha: 0, s: {}, gn: {} }]));
+        por.set(k, todo);
+        if (fmt === "mezcla") {
+          for (const x of FORMATOS) { const c = (j.por || {})[x], f = todo[x]; if (!c) continue;
+            f.v.aciertos += (c.ok || 0) + (c.robos || 0); f.v.temas += c.temas || 0; f.v.robos += c.robos || 0; f.v.hitsters += c.hitsters || 0;
+            if (c.doble) f.s.doble = (f.s.doble || 0) + 1; }
+          continue;
+        }
+        const f = todo[fmt], v = f.v, sec = (id, si) => { if (si) f.s[id] = (f.s[id] || 0) + 1; };
         v.jugadas++; v.aciertos += j.acertadas || 0; v.temas += j.temas || 0; v.robos += j.robos || 0; v.hitsters += j.hitsters || 0;
         if (j.gano) v.ganadas++;
         f.racha = j.gano ? f.racha + 1 : 0; v.racha = Math.max(v.racha, f.racha);
@@ -260,13 +272,12 @@ const Ranking = (() => {
         if (j.gano) { f.gn[noche] = (f.gn[noche] || 0) + 1; sec("noche", f.gn[noche] === 3); }
         sec("cero", j.turnos >= 4 && !j.gano && (j.acertadas || 0) - (j.robos || 0) <= 0);
         if (p.mazo) f.mz.add(grupo(p.mazo)); v.mazos = f.mz.size;
-        por.set(k, f);
       }
     }
-    // Map: clave del jugador → sus medallas, con nivel 0 (nada) a 3 (oro) y cuánto pide el próximo
-    return new Map([...por].map(([k, f]) => [k, LOGROS.map(([id, , titulo, que, metas], n) => { const ico = `<span class="mico" style="--x:${(n % 4 * 100 / 3).toFixed(2)}%;--y:${(n >> 2) * 50}%"></span>`; // dibujo en fondos/medallas.webp, en el mismo orden que LOGROS
-      const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)], desde: nivel ? metas[nivel - 1] : 0 }; })
-      .concat(SECRETAS.map(([id, , titulo, que], n) => ({ id, ico: `<span class="mico msec" style="--x:${(n % 4 * 100 / 3).toFixed(2)}%;--y:${(n >> 2) * 100}%"></span>`, titulo, que, secreta: true, valor: f.s[id] || 0, nivel: f.s[id] ? 4 : 0, meta: 1, desde: 0 })))]));
+    // Map: clave del jugador → sus medallas de los tres formatos (l.juego dice de cuál es), con nivel 0 (nada) a 3 (oro) y cuánto pide el próximo
+    return new Map([...por].map(([k, todo]) => [k, FORMATOS.flatMap(juego => { const f = todo[juego]; return LOGROS.map(([id, , titulo, q, m, aparte], n) => { const que = q[juego] || q, metas = (aparte || {})[juego] || m; const ico = `<span class="mico" style="--x:${(n % 4 * 100 / 3).toFixed(2)}%;--y:${(n >> 2) * 50}%"></span>`; // dibujo en fondos/medallas.webp, en el mismo orden que LOGROS
+      const valor = f.v[id], nivel = metas.filter(m => valor >= m).length; return { id, juego, ico, titulo, que, valor, nivel, meta: metas[Math.min(nivel, 2)], desde: nivel ? metas[nivel - 1] : 0 }; })
+      .concat(SECRETAS.map(([id, , titulo, que], n) => ({ id, juego, ico: `<span class="mico msec" style="--x:${(n % 4 * 100 / 3).toFixed(2)}%;--y:${(n >> 2) * 100}%"></span>`, titulo, que, secreta: true, valor: f.s[id] || 0, nivel: f.s[id] ? 4 : 0, meta: 1, desde: 0 }))); })]));
   }
 
   /* La corona: la tiene quien ganó la última partida. Un empate o el triunfo de alguien sin nombre no la mueven. */
