@@ -566,3 +566,24 @@ body .card.oro.flipwrap{box-shadow:none}
 .m-gr2.m-l4{font-size:28px;line-height:1}
 .m-off.m-inc .m-md{opacity:1;color:#c9a6ff;background:#3a2a52;font-size:26px;font-weight:800;filter:none}
 .mico.msec{background-image:url(fondos/medallas-secretas.webp?v=1);background-size:400% 200%}
+
+/* ---------- campeonato ---------- */
+.m-oscuro .campp{border-color:rgba(255,201,60,.45);background:linear-gradient(120deg,rgba(255,201,60,.12),transparent 60%),var(--m-s1)}
+.m-oscuro .ctab .fc em{font-style:normal;color:var(--m-g);margin-right:4px}
+.m-oscuro .ctab .frr{grid-template-columns:22px 38px minmax(0,1fr) auto auto}
+.m-oscuro .cpr{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:center;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.07)}
+.m-oscuro .cpr:last-child{border-bottom:0}.m-oscuro .cpr .fn{color:var(--m-mu)}.m-oscuro .cpr small{display:block;font-size:13px}
+.quit.campq{white-space:nowrap}
+.podio{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,150px);justify-content:center;align-items:end;gap:10px;padding-top:8px}
+.pod{display:grid;justify-items:center;gap:5px;text-align:center;min-width:0}
+.pod b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px}.pod span:not(.fcara){font-size:13px;color:var(--m-mu)}
+.m-oscuro .pod .fcara{margin:0;width:58px;height:58px}.m-oscuro .pod.p1 .fcara{width:78px;height:78px;border-color:#FFC93C}
+.pod>i{display:grid;place-items:center;width:100%;border-radius:12px 12px 0 0;font-style:normal;font-weight:900;font-size:34px;color:rgba(0,0,0,.55);transform-origin:bottom;animation:podsube .7s .15s var(--m-ease) both}
+.pod.p1>i{height:120px;background:linear-gradient(#FFE08A,#D99A1E)}.pod.p2>i{height:84px;background:linear-gradient(#E3E9EF,#98A3AE);animation-delay:.3s}.pod.p3>i{height:58px;background:linear-gradient(#E2A473,#9A5B2C);animation-delay:.45s}
+@keyframes podsube{from{transform:scaleY(0)}}
+.papelitos{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+.papelitos i{position:absolute;top:-20px;left:var(--x);width:9px;height:15px;background:var(--c);border-radius:2px;animation:papelito var(--t) var(--d) linear 3 both}
+@keyframes papelito{0%{transform:translate3d(0,0,0) rotate(var(--g));opacity:1}85%{opacity:1}100%{transform:translate3d(40px,105vh,0) rotate(calc(var(--g) + 900deg)) rotateY(720deg);opacity:0}}
+@media (max-width:520px){.m-oscuro .campeon h1.fgrad{font-size:clamp(34px,10vw,44px)}.m-oscuro .ctab .frr{gap:8px}}
+@media (prefers-reduced-motion:reduce){.pod>i{animation:none}}
+@media (max-width:520px){.m-oscuro .campeon .btn.start{padding:12px 24px;font-size:17px}.m-oscuro .ctab .frr .soft{display:none}.m-oscuro .ctab .frr{grid-template-columns:22px 38px minmax(0,1fr) auto}}

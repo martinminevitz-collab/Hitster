@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261226g">
+<link rel="stylesheet" href="menu.css?v=20261226h">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -495,8 +495,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261226g"></script>
-<script src="menu.js?v=20261226g"></script>
+<script src="ranking.js?v=20261226h"></script>
+<script src="menu.js?v=20261226h"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -695,18 +695,82 @@ function mezclarTipo(ids){
   return [...vistos,...nuevos];
 }
 function newGame(){
+  {const c=campVivo();if(c)campJugadores(c)}
   const names=setup.names.map(n=>n.trim()).filter(Boolean);
   if(names.length<2){toast(EQ()?"Hacen falta al menos 2 equipos":"Hacen falta al menos 2 jugadores");return}
   if(!SONGS.length){toast("No se pudieron cargar los temas. Revisá la conexión y recargá.");return}
   state={phase:"turn",mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:FR()||HE()?null:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
   state.players.forEach(p=>{p.timeline.push(draw());st(p)});
+  if(setup.camp&&!campVivo()){campNuevo(setup.camp);setup.camp=0}
+  {const c=campVivo();if(c)state.camp=c.id}
   state.fondo=fondoGuardado();state.especiales=espOn();
   state.equipos=EQ();
   if(state.equipos){syncM();const idx=setup.names.map((n,i)=>n.trim()?i:-1).filter(i=>i>=0);state.players.forEach((p,j)=>p.miembros=(setup.miembros[idx[j]]||[]).slice())}
   if(!state.equipos)Ranking.registrar(names);
   state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;
   ui.angle=null;keepAwake();startTurn();
+}
+/* ---------- campeonato: varias partidas seguidas con los mismos jugadores ----------
+   Cada partida reparte puntos según cómo quedaron: 3 al primero, 2 al segundo, 1 al tercero y nada al último (los que empatan se llevan lo mismo).
+   Va guardado aparte de la partida, así no se pierde si se recarga o si alguien sale en el medio. El ranking y las medallas siguen contando partida por partida. */
+const CAMP_KEY="hitster-campeonato";
+const camp=()=>{try{return JSON.parse(localStorage.getItem(CAMP_KEY)||"null")}catch(e){return null}};
+const ponerCamp=c=>{try{c?localStorage.setItem(CAMP_KEY,JSON.stringify(c)):localStorage.removeItem(CAMP_KEY)}catch(e){}};
+const campVivo=()=>{const c=camp();return c&&!c.fin?c:null};
+// mientras dura, los jugadores son siempre los mismos y en el mismo orden
+function campJugadores(c){cambiarModo(c.equipos?"equipos":"individual");setup.names=c.jugadores.map(j=>j.nombre);if(c.equipos)setup.miembros=c.jugadores.map(j=>(j.miembros||[]).slice())}
+function campNuevo(total){
+  const v=setup.names.map((n,i)=>[n.trim(),i]).filter(x=>x[0]);if(EQ())syncM();
+  ponerCamp({id:Date.now().toString(36),total,equipos:EQ(),partidas:[],jugadores:v.map(([nombre,i])=>({nombre,...(EQ()?{miembros:(setup.miembros[i]||[]).slice()}:{})}))});
+}
+function campPuntos(){
+  const n=state.players.length,primero=p=>state.winner===p.id||!!(state.empate&&state.empate.includes(p.id));
+  return state.players.map(p=>{const puesto=primero(p)?1:1+state.players.filter(o=>o!==p&&(primero(o)||o.timeline.length>p.timeline.length)).length;return puesto===1||puesto<n?[3,2,1][puesto-1]||0:0});
+}
+function campAnotar(){
+  const c=campVivo();if(!c||state.camp!==c.id||c.partidas.length>=c.total)return;
+  const gano=state.players.map(p=>state.winner===p.id||!!(state.empate&&state.empate.includes(p.id)));
+  c.partidas.push({mazo:state.mazo||MAZO,pts:campPuntos(),gano,cartas:state.players.map(p=>p.timeline.length)});
+  if(c.partidas.length>=c.total)c.fin=true;
+  ponerCamp(c);state.campN=c.partidas.length;
+}
+// la tabla: puntos, después partidas ganadas y después cartas juntadas. Si dos quedan iguales en todo, comparten el puesto
+function campTabla(c){
+  const f=c.jugadores.map((j,i)=>({...j,i,name:j.nombre,color:PCOLORS[i%PCOLORS.length],pts:0,gan:0,cartas:0,ult:0}));
+  c.partidas.forEach(p=>f.forEach(x=>{x.pts+=p.pts[x.i];x.gan+=p.gano[x.i]?1:0;x.cartas+=p.cartas[x.i];x.ult=p.pts[x.i]}));
+  const cmp=(a,b)=>b.pts-a.pts||b.gan-a.gan||b.cartas-a.cartas;f.sort(cmp);
+  f.forEach((x,k)=>x.puesto=k&&cmp(f[k-1],x)===0?f[k-1].puesto:k+1);return f;
+}
+const puntosTxt=n=>n===1?"1 punto":n+" puntos";
+function campTablaHTML(c,conUlt){
+  const f=campTabla(c),max=Math.max(1,f[0].pts);
+  return `<div class="flist ctab">${f.map(x=>`<div class="frr ${x.puesto===1&&c.partidas.length?"top":""}" style="--pc:${x.color}"><span class="mono fn">${x.puesto}</span>${caraHTML(x,"fcara")}<b>${esc(x.name)}</b><span class="soft">${x.gan} ${x.gan===1?"ganada":"ganadas"}</span><span class="mono fc">${conUlt&&x.ult?`<em>+${x.ult}</em> `:""}${puntosTxt(x.pts)}</span><i class="fbar" style="width:${(100*x.pts/max).toFixed(0)}%"></i></div>`).join("")}</div>`;
+}
+// en la pantalla de armar la partida, en lugar de la lista de jugadores
+function campPanel(c){
+  const k=c.partidas.length;
+  return `<div class="panel campp"><h3>🏆 ${c.fin?"Terminó el campeonato":`Campeonato: partida ${k+1} de ${c.total}`}</h3>
+    ${k?campTablaHTML(c):`<p class="hint">Juegan ${c.jugadores.map(j=>`<b>${esc(j.nombre)}</b>`).join(", ").replace(/, (?=[^,]*$)/," y ")}. 3 puntos al que gana, 2 al segundo, 1 al tercero y nada al último.</p>`}
+    <div class="btnrow">${c.fin?'<button class="btn start" data-act="campver">Ver al campeón</button><button class="btn small" data-act="campcerrar">Cerrar el campeonato</button>':`<button class="btn small" data-act="campfin">${ui.campSeguro?(k?"Sí, terminarlo ahora":"Sí, cancelarlo"):k?"Terminar el campeonato acá":"Cancelar el campeonato"}</button>${ui.campSeguro?'<button class="btn small" data-act="campno">No, seguir</button>':'<span class="soft" style="font-size:13px">Los jugadores quedan fijos hasta el final. El mazo se puede cambiar en cada partida.</span>'}`}</div></div>`;
+}
+function viewCampeon(){
+  const c=camp();if(!c)return viewSetup();
+  const f=campTabla(c),C=f.filter(x=>x.puesto===1),varios=C.length>1,k=c.partidas.length;
+  const orden=[f[1],f[0],f[2]].filter(Boolean);
+  const papel=reduce?"":`<div class="papelitos" aria-hidden="true">${Array.from({length:46},(_,i)=>`<i style="--x:${(i*37+11)%100}%;--d:${(i*53%40)/10}s;--t:${4+(i*29%30)/10}s;--c:${["#FFC93C","#1ED760","#2FD3E0","#B04DFF","#FF5C7A","#FFFFFF"][i%6]};--g:${(i*71)%360}deg"></i>`).join("")}</div>`;
+  return oscuro("Campeonato","campcerrar",`${papel}<div class="page fiesta campeon" style="--pc:${C[0].color}">
+  <div class="fhero">
+    <div class="fxl">${C.flatMap(p=>c.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).map(([p,m],i,t)=>`<span class="fxw"><span class="corona" aria-hidden="true">🏆</span>${fotoXL(p,"","festejo",m||(c.equipos?null:p.name))}${t.length>1?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>
+    <div class="flbl"><span class="fvivo">● Campeonato</span> · ${k} ${k===1?"partida":"partidas"}</div>
+    <h1 class="fgrad">${varios?`¡${C.map(p=>esc(p.name)).join(" y ")} comparten el campeonato!`:`¡${esc(C[0].name)} ganó el campeonato!`}</h1>
+    <p class="soft" style="margin:0">${puntosTxt(C[0].pts)} y ${C[0].gan} ${C[0].gan===1?"partida ganada":"partidas ganadas"}${varios?" cada uno":""}.</p>
+    <div class="btnrow"><button class="btn start" data-act="campotro">Jugar otro campeonato</button><button class="btn" data-act="campcerrar">Terminar</button></div>
+  </div>
+  <div class="panel"><h3>El podio</h3><div class="podio">${orden.map(p=>`<div class="pod p${Math.min(p.puesto,3)}" style="--pc:${p.color}">${caraHTML(p,"fcara")}<b>${esc(p.name)}</b><span>${puntosTxt(p.pts)}</span><i>${p.puesto}</i></div>`).join("")}</div></div>
+  <div class="panel"><h3>La tabla</h3>${campTablaHTML(c)}<p class="hint">Si empatan en puntos, va primero quien ganó más partidas y después quien juntó más cartas.</p></div>
+  <div class="panel"><h3>Partida por partida</h3><div class="flist cpart">${c.partidas.map((p,i)=>`<div class="cpr"><span class="mono fn">${i+1}</span><span><b>${esc(c.jugadores.filter((_,j)=>p.gano[j]).map(j=>j.nombre).join(" y ")||"Sin ganador")}</b><small class="soft">${esc(mazoNombre(p.mazo))}</small></span></div>`).join("")}</div></div>
+</div>`);
 }
 /* ---------- cartas especiales: cada tanto (al azar, en promedio cada 5 o 6 turnos) la carta del turno sale dorada y cambia una regla ---------- */
 const ESP_KEY="hitster-especiales";
@@ -1397,20 +1461,22 @@ function spotifyPanel(){
 /* pantallas antes de jugar: mismo estilo oscuro que el menú (menu.css, clase m-oscuro) */
 const oscuro=(titulo,atras,html)=>`<div class="m-fondo"></div><div class="m-stage m-oscuro"><div class="m-head"><button class="m-atras" data-act="${atras}" aria-label="Volver"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="m15 5-7 7 7 7"/></svg></button><img class="m-marca" src="icons/marca.svg" alt=""><b class="m-titulo">${titulo}</b></div><div class="m-scroll">${html}</div></div>`;
 function viewSetup(){
-  const saved=loadSaved();
+  const saved=loadSaved(),cp=camp(),cv=cp&&!cp.fin?cp:null;if(cv)campJugadores(cv);
   return oscuro("Armá la partida","menu",`<div class="page">
   ${saved?`<div class="panel"><h3>Hay una partida a medias</h3><div class="btnrow"><button class="btn dark" data-act="resume">Seguir partida</button><button class="btn" data-act="discard">Empezar de cero</button></div></div>`:""}
+  ${cp?campPanel(cp):""}
   <div class="panel">
-    <div class="btnrow" role="radiogroup" aria-label="Cómo se juega"><button class="btn small ${EQ()?"":"sel"}" role="radio" aria-checked="${!EQ()}" data-act="modo" data-v="individual">Individual</button><button class="btn small ${EQ()?"sel":""}" role="radio" aria-checked="${EQ()}" data-act="modo" data-v="equipos">Por equipos</button></div>
+    ${cv?"":`<div class="btnrow" role="radiogroup" aria-label="Cómo se juega"><button class="btn small ${EQ()?"":"sel"}" role="radio" aria-checked="${!EQ()}" data-act="modo" data-v="individual">Individual</button><button class="btn small ${EQ()?"sel":""}" role="radio" aria-checked="${EQ()}" data-act="modo" data-v="equipos">Por equipos</button></div>
     <h3>${EQ()?"Equipos":"Jugadores"}, en el orden de la ronda</h3>
     <p class="hint">${EQ()?"Cada equipo tiene su línea del tiempo. Poné los equipos empezando por el que tiene enfrente el lado de abajo de la tablet, y después como las agujas del reloj. Las partidas por equipos no suman al ranking.":"Primero el que tiene enfrente el lado de abajo de la tablet, y después siguiendo como las agujas del reloj. Así cada línea queda mirando a su dueño y los turnos van en ronda."}</p>
     ${EQ()?"":`<div class="opt"><label>Elegí quiénes juegan (tocá de nuevo para sacar)</label>${grilla("rost",u=>{const i=setup.names.findIndex(n=>Ranking.clave(n)===Ranking.clave(u));return i<0?null:{color:PCOLORS[i],badge:i+1}},"rotro")}</div>`}
     <div class="plist">${(EQ()&&syncM(),setup.names).map((n,i)=>`<div class="prow" style="--pc:${PCOLORS[i]}">${!EQ()&&Ranking.foto(n)?`<span class="dot conf"><img src="${Ranking.foto(n)}" alt=""></span>`:'<span class="dot"></span>'}<input id="name-${i}" data-name="${i}" value="${esc(n)}" maxlength="14" aria-label="Nombre del ${EQ()?"equipo":"jugador"} ${i+1}">${setup.names.length>2?`<button class="btn small" data-act="rm" data-i="${i}" aria-label="Sacar ${EQ()?"equipo":"jugador"}">✕</button>`:""}</div>${EQ()?`<div class="miem" style="--pc:${PCOLORS[i]}">${setup.miembros[i].length?setup.miembros[i].map((m,j)=>`<button class="uchip mchip" data-act="eqmover" data-t="${i}" data-j="${j}" title="Pasar al otro equipo">${Ranking.foto(m)?`<img src="${Ranking.foto(m)}" alt="">`:""}${esc(m)} ⇄</button>`).join(""):'<span class="soft">Sin integrantes</span>'}</div>`:""}`).join("")}</div>
     ${EQ()?`<div class="opt"><label>Quiénes juegan (tocá para sumar o sacar; tocá a alguien en su equipo para pasarlo al otro)</label>${grilla("eqj",u=>{const t=enEquipo(u);return t<0?null:{color:PCOLORS[t],badge:esc((setup.names[t]||"").trim().replace(/^Equipo /,"")[0]||t+1)}},"eqotro")}</div><div><button class="btn small" data-act="eqarmar">Armar equipos parejos</button> <span class="soft" style="font-size:13px">según el ranking; los que no tienen partidas, al azar</span></div>`:""}
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
-    
+    `}
     <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
     <div class="opts">
+      ${cv?"":`<div class="opt"><label>Campeonato</label><div class="stepper" role="radiogroup" aria-label="Campeonato">${[[0,"No"],[3,"3 partidas"],[5,"5"],[7,"7"]].map(([n,t])=>`<button class="btn small ${(setup.camp||0)===n?"sel":""}" role="radio" aria-checked="${(setup.camp||0)===n}" data-act="campn" data-v="${n}">${t}</button>`).join("")}</div><small class="soft" style="font-size:12px;max-width:300px">${setup.camp?"3 puntos al que gana, 2 al segundo, 1 al tercero y nada al último. Al final, el campeón.":"Varias partidas seguidas, con tabla de puntos y campeón"}</small></div>`}
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
@@ -1418,7 +1484,7 @@ function viewSetup(){
       <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k||"principal"}"></i>${t}</button>`).join("")}</div></div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
-    <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">Arrancar partida</button><button class="btn" data-act="ranking">Ver ranking</button></div>
+    <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">${cv?`Arrancar la partida ${cv.partidas.length+1} de ${cv.total}`:setup.camp?"Arrancar el campeonato":"Arrancar partida"}</button><button class="btn" data-act="ranking">Ver ranking</button></div>
   </div>
   ${FR()||HE()?"":spotifyPanel()}
   ${HE()?`<div class="panel">
@@ -1500,7 +1566,7 @@ function viewGame(){
   const cw=Math.max(40,Math.min(84,(g.wide?g.h/1.9:g.h/4.4)));
   return `<button class="quit" data-act="quit">Salir</button>
     <div class="quitizq">${vista()==="mesa"?`<button class="quit orient" data-act="orientgame" title="Cambiar cómo miran las cartas">${orient()==="abajo"?"Cartas: a cada uno":"Cartas: abajo"}</button>`:""}
-<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button></div>
+<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
     ${state.players.map((p,i)=>railHTML(p,seats[i])).join("")}
     <div class="stage ${g.wide?"wide":""}" id="stage" style="left:${g.cx-g.w/2}px;top:${g.cy-g.h/2}px;width:${g.w}px;height:${g.h}px;--rot:${ui.angle}deg;--cw:${cw}px">${stageInner(cw)}</div>
     ${modalHTML(target)}`;
@@ -1551,8 +1617,9 @@ function mostrarMedalla(ms){
 function registrarFin(){
   if(!state||state.phase!=="win"||state.recorded)return;
   state.recorded=true;
-  if(state.equipos)return; // las partidas por equipos no van al ranking
   if(!state.players.some(p=>st(p).ok||st(p).robos))return; // partida sin jugadas: no cuenta
+  campAnotar();
+  if(state.equipos)return; // las partidas por equipos no van al ranking
   const antes=Ranking.logros(),previo=Ranking.campeon();
   clearTimeout(medT);Ranking.guardarPartida(datosPartida());
   // medallas que subieron de nivel con esta partida: se avisan en la pantalla final
@@ -1573,6 +1640,7 @@ function viewWin(){
   const top=w||ranked[0],n=ranked.length;
   const titulo=w?`¡Ganó ${esc(w.name)}!`:state.empate?"¡Empate!":"Se terminó el mazo";
   const sub=state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
+  const c0=state.camp&&camp(),cp=c0&&c0.id===state.camp&&state.campN?c0:null;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
     ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).flatMap(([p,m])=>[[p,m],...Ranking.acompanantes(m||p.name).filter(n=>Ranking.video(n,"festejo")).map(n=>[p,n,1])]).map(([p,m,ac],i,todos)=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m||todos.length>1?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
@@ -1580,9 +1648,10 @@ function viewWin(){
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}${state.corona?` <b class="fcor">${esc(state.corona)}</b>`:""}</p>
     <div class="frow"><div class="caras">${ranked.map(p=>caraHTML(p,"fcara")).join("")}</div><span class="soft">${n} ${state.equipos?"equipos":"jugadores"}</span>
-      <button class="btn start" data-act="again">Jugar de nuevo</button></div>
-    <div class="btnrow"><button class="btn small" data-act="quit">Cambiar jugadores</button><button class="btn small" data-act="ranking">Ver ranking</button></div>
+      ${cp?cp.fin?'<button class="btn start" data-act="campver">Ver al campeón 🏆</button>':`<button class="btn start" data-act="again">Partida ${cp.partidas.length+1} de ${cp.total}</button>`:'<button class="btn start" data-act="again">Jugar de nuevo</button>'}</div>
+    <div class="btnrow">${cp?cp.fin?"":'<button class="btn small" data-act="campmazo">Cambiar de mazo</button>':'<button class="btn small" data-act="quit">Cambiar jugadores</button>'}<button class="btn small" data-act="ranking">Ver ranking</button></div>
   </div>
+  ${cp?`<div class="panel"><h3>Campeonato: ${cp.fin?"así terminó":`van ${cp.partidas.length} de ${cp.total}`}</h3>${campTablaHTML(cp,true)}</div>`:""}
   ${medallasHTML()}
   <div class="panel"><h3>Cómo quedaron</h3><div class="flist">${ranked.map((p,i)=>`<div class="frr ${p===top?"top":""}" style="--pc:${p.color}"><span class="mono fn">${i+1}</span>${caraHTML(p,"fcara")}<b>${corona(p)}${esc(p.name)}</b><span class="soft">${p.tokens} ${p.tokens===1?"ficha":"fichas"}</span><span class="mono fc">${p.timeline.length} ${p.timeline.length===1?"carta":"cartas"}</span><i class="fbar" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>`).join("")}</div></div>
   <div class="panel"><h3>La línea de ${esc(top.name)}</h3><div class="wline">${top.timeline.map(id=>cardUp(id)).join("")}</div></div>
@@ -2155,16 +2224,17 @@ function render(){
   registrarFin();medallasYa();
   if(inGame)precargarVideos();
   if(state&&state.phase!=="win"&&state.card!=null&&!song(state.card).fr&&!song(state.card).he)pedirTapa(song(state.card)); // así al darla vuelta ya está
-  const menu=ui.screen==="menu"||ui.screen==="ranking";
+  const menu=ui.screen==="menu"||ui.screen==="ranking",campeon=ui.screen==="campeon"&&!!camp();
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
-  const pant=menu?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
+  const pant=menu||campeon?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
   // Modo Navidad: detrás de las fotos van escenas navideñas en vez del color liso (menu.css)
   document.body.classList.toggle("navidad",!menu&&(state?state.fondo:fondoGuardado())==="navidad");
   ponerFondo(state&&(pant==="game"||pant==="win")&&state.fondo||"");
-  $app.innerHTML=menu?Menu.view():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
+  $app.innerHTML=menu?Menu.view():campeon?viewCampeon():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
-  if(state&&state.phase==="win"&&!state.festejoSono){const vs=[...$app.querySelectorAll(".fxl video")];if(vs.length){state.festejoSono=true;callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
+  if(campeon&&!ui.campSono){const vs=[...$app.querySelectorAll(".fxl video")];ui.campSono=true;if(vs.length){callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}}
+  else if(!campeon&&state&&state.phase==="win"&&!state.festejoSono){const vs=[...$app.querySelectorAll(".fxl video")];if(vs.length){state.festejoSono=true;callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
   ui.lastCurrent=inGame?state.current:null;
   if(cambio)setTimeout(()=>{if(state&&state.phase!=="win")cartel(cur(),state.equipos?"Le toca al equipo":"Le toca a","",1500)},turno?250:0);
   if(turno){
@@ -2346,6 +2416,14 @@ document.addEventListener("click",e=>{
     case "skip":skip();break;
     case "buy":buy();break;
     case "again":cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
+    case "campn":setup.camp=+b.dataset.v;render();break;
+    case "campno":ui.campSeguro=false;render();break;
+    case "campfin":{const c=campVivo();if(!c){render();break}if(!ui.campSeguro){ui.campSeguro=true;render();break}
+      ui.campSeguro=false;if(!c.partidas.length){ponerCamp(null);render();break}c.fin=true;ponerCamp(c);ui.campSono=false;ui.screen="campeon";render();break}
+    case "campver":ui.campSono=false;ui.screen="campeon";render();$app.scrollTop=0;break;
+    case "campcerrar":{const c=camp();if(c)campJugadores(c);ponerCamp(null);state=null;ui.screen=null;save();render();break}
+    case "campotro":{const c=camp();if(c){campJugadores(c);setup.camp=[3,5,7].includes(c.total)?c.total:3}ponerCamp(null);state=null;ui.screen=null;save();render();break}
+    case "campmazo":state=null;save();Menu.abrir(MAZO);ui.screen="menu";render();break;
     case "quit":if(state){cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
   }
 });
