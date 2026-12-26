@@ -255,6 +255,18 @@
   "festejoTam": "360x454",
   "canjeTam": "360x454"
  },
+ "shuri y pascal": {
+  "nombre": "Shuri y Pascal",
+  "canje": "shuri-y-pascal-canje.mp4",
+  "canjeTam": "360x480",
+  "festejo": "shuri-y-pascal-festejo.mp4",
+  "festejoTam": "360x480",
+  "robo": "shuri-y-pascal-robo.mp4",
+  "roboTam": "360x480",
+  "acompana": [
+   "Tomi"
+  ]
+ },
  "sofi": {
   "nombre": "Sofi",
   "foto": "sofi.webp",
