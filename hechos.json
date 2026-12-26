@@ -33,6 +33,10 @@
    "nombre": "Inventos y objetos"
   },
   {
+   "id": "hechos-lugares",
+   "nombre": "Lugares y edificios"
+  },
+  {
    "id": "hechos-memes",
    "nombre": "Memes y virales"
   },
@@ -5688,6 +5692,796 @@
    "dato": "Los trenes andaban a vapor.",
    "fuera": false,
    "voz": "voz/hechos-inventos-045.mp3?h=1047eabb"
+  },
+  {
+   "id": "hechos-lugares-001",
+   "mazo": "hechos-lugares",
+   "titulo": "El Teatro Colón",
+   "anio": 1908,
+   "titular": "Inauguran el Teatro Colón actual con la ópera «Aída»",
+   "dato": "Tardaron unos veinte años en construirlo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-001.mp3?h=73c87cae"
+  },
+  {
+   "id": "hechos-lugares-002",
+   "mazo": "hechos-lugares",
+   "titulo": "La Bombonera",
+   "anio": 1940,
+   "titular": "Boca inaugura la Bombonera",
+   "dato": "El nombre viene de su parecido con una caja de bombones.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-002.mp3?h=4f9eb61c"
+  },
+  {
+   "id": "hechos-lugares-003",
+   "mazo": "hechos-lugares",
+   "titulo": "El Monumental",
+   "anio": 1938,
+   "titular": "River inaugura su cancha de Núñez, el Monumental",
+   "dato": "Al principio tenía forma de herradura.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-003.mp3?h=8df075b6"
+  },
+  {
+   "id": "hechos-lugares-004",
+   "mazo": "hechos-lugares",
+   "titulo": "El Café Tortoni",
+   "anio": 1858,
+   "titular": "Abre el Café Tortoni en Buenos Aires",
+   "dato": "Es el café más antiguo de la ciudad.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-004.mp3?h=51b0c4a8"
+  },
+  {
+   "id": "hechos-lugares-005",
+   "mazo": "hechos-lugares",
+   "titulo": "El Palacio Barolo",
+   "anio": 1923,
+   "titular": "Inauguran el Palacio Barolo en la Avenida de Mayo",
+   "dato": "Está inspirado en «La Divina Comedia».",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-005.mp3?h=4da62857"
+  },
+  {
+   "id": "hechos-lugares-006",
+   "mazo": "hechos-lugares",
+   "titulo": "El edificio Kavanagh",
+   "anio": 1936,
+   "titular": "Inauguran el edificio Kavanagh, el más alto de Sudamérica en ese momento",
+   "dato": "Lo mandó a hacer Corina Kavanagh.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-006.mp3?h=c2595000",
+   "decir": "Inauguran el edificio Cávana, el más alto de Sudamérica en ese momento"
+  },
+  {
+   "id": "hechos-lugares-007",
+   "mazo": "hechos-lugares",
+   "titulo": "El Planetario",
+   "anio": 1966,
+   "titular": "Inauguran el Planetario de Buenos Aires",
+   "dato": "Se llama Galileo Galilei.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-007.mp3?h=c8047e83"
+  },
+  {
+   "id": "hechos-lugares-008",
+   "mazo": "hechos-lugares",
+   "titulo": "El Malba",
+   "anio": 2001,
+   "titular": "Abre el Malba, el museo de arte latinoamericano de Buenos Aires",
+   "dato": "Lo fundó Eduardo Costantini.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-008.mp3?h=71e94e87"
+  },
+  {
+   "id": "hechos-lugares-009",
+   "mazo": "hechos-lugares",
+   "titulo": "La Floralis Genérica",
+   "anio": 2002,
+   "titular": "Inauguran la Floralis Genérica, la flor de metal gigante de Recoleta",
+   "dato": "La hizo y la regaló Eduardo Catalano.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-009.mp3?h=c33a01f6"
+  },
+  {
+   "id": "hechos-lugares-010",
+   "mazo": "hechos-lugares",
+   "titulo": "El Puente de la Mujer",
+   "anio": 2001,
+   "titular": "Inauguran el Puente de la Mujer en Puerto Madero",
+   "dato": "Lo diseñó Santiago Calatrava.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-010.mp3?h=7dc147c3"
+  },
+  {
+   "id": "hechos-lugares-011",
+   "mazo": "hechos-lugares",
+   "titulo": "El Monumento a la Bandera",
+   "anio": 1957,
+   "titular": "Inauguran el Monumento a la Bandera en Rosario",
+   "dato": "Está donde Belgrano la izó por primera vez.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-011.mp3?h=d5c3fa92"
+  },
+  {
+   "id": "hechos-lugares-012",
+   "mazo": "hechos-lugares",
+   "titulo": "El aeropuerto de Ezeiza",
+   "anio": 1949,
+   "titular": "Inauguran el aeropuerto de Ezeiza",
+   "dato": "En su momento era uno de los más grandes del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-012.mp3?h=cb52391d"
+  },
+  {
+   "id": "hechos-lugares-013",
+   "mazo": "hechos-lugares",
+   "titulo": "El Casino de Mar del Plata",
+   "anio": 1939,
+   "titular": "Abre el Casino Central de Mar del Plata",
+   "dato": "Lo diseñó Alejandro Bustillo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-013.mp3?h=8dc9cf51"
+  },
+  {
+   "id": "hechos-lugares-014",
+   "mazo": "hechos-lugares",
+   "titulo": "La Autopista 25 de Mayo",
+   "anio": 1980,
+   "titular": "Inauguran la Autopista 25 de Mayo en Buenos Aires",
+   "dato": "Para hacerla tiraron abajo cientos de casas.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-014.mp3?h=becdfaa1"
+  },
+  {
+   "id": "hechos-lugares-015",
+   "mazo": "hechos-lugares",
+   "titulo": "Zárate–Brazo Largo",
+   "anio": 1977,
+   "titular": "Inauguran el complejo de puentes Zárate–Brazo Largo",
+   "dato": "Une Buenos Aires con Entre Ríos.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-015.mp3?h=006d2d68"
+  },
+  {
+   "id": "hechos-lugares-016",
+   "mazo": "hechos-lugares",
+   "titulo": "El túnel subfluvial",
+   "anio": 1969,
+   "titular": "Inauguran el túnel que une Santa Fe con Paraná por debajo del río",
+   "dato": "Mide casi tres kilómetros.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-016.mp3?h=7c8e2eb3"
+  },
+  {
+   "id": "hechos-lugares-017",
+   "mazo": "hechos-lugares",
+   "titulo": "El puente Rosario–Victoria",
+   "anio": 2003,
+   "titular": "Inauguran el puente que une Rosario con Victoria",
+   "dato": "Cruza el Paraná y casi 60 kilómetros de islas.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-017.mp3?h=c939c42c"
+  },
+  {
+   "id": "hechos-lugares-018",
+   "mazo": "hechos-lugares",
+   "titulo": "La nueva Biblioteca Nacional",
+   "anio": 1992,
+   "titular": "Inauguran el edificio actual de la Biblioteca Nacional, en Recoleta",
+   "dato": "Lo diseñó Clorindo Testa; tardaron décadas en terminarlo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-018.mp3?h=efaa5dc3"
+  },
+  {
+   "id": "hechos-lugares-019",
+   "mazo": "hechos-lugares",
+   "titulo": "Alto Palermo",
+   "anio": 1990,
+   "titular": "Abre el shopping Alto Palermo",
+   "dato": "Está sobre la avenida Santa Fe.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-019.mp3?h=dfda39e3"
+  },
+  {
+   "id": "hechos-lugares-020",
+   "mazo": "hechos-lugares",
+   "titulo": "Patio Bullrich",
+   "anio": 1988,
+   "titular": "Un viejo local de remates se convierte en el shopping Patio Bullrich",
+   "dato": "Antes ahí se remataba ganado.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-020.mp3?h=456f1b54",
+   "decir": "Un viejo local de remates se convierte en el shopping Patio Búlrich"
+  },
+  {
+   "id": "hechos-lugares-021",
+   "mazo": "hechos-lugares",
+   "titulo": "El CCK",
+   "anio": 2015,
+   "titular": "El viejo Correo Central reabre como centro cultural",
+   "dato": "Adentro tiene una sala de conciertos con forma de ballena azul.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-021.mp3?h=ed4b77b2"
+  },
+  {
+   "id": "hechos-lugares-022",
+   "mazo": "hechos-lugares",
+   "titulo": "Tecnópolis",
+   "anio": 2011,
+   "titular": "Abre Tecnópolis en Villa Martelli",
+   "dato": "Es una feria de ciencia y tecnología con dinosaurios y todo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-022.mp3?h=c57a85ec"
+  },
+  {
+   "id": "hechos-lugares-023",
+   "mazo": "hechos-lugares",
+   "titulo": "El Estadio Único de La Plata",
+   "anio": 2003,
+   "titular": "Inauguran el Estadio Único de La Plata",
+   "dato": "El techo se lo pusieron años después.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-023.mp3?h=3e702080"
+  },
+  {
+   "id": "hechos-lugares-024",
+   "mazo": "hechos-lugares",
+   "titulo": "El Movistar Arena",
+   "anio": 2019,
+   "titular": "Abre el Movistar Arena en Villa Crespo",
+   "dato": "Está en el predio de Atlanta.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-024.mp3?h=531b7295",
+   "decir": "Abre el Móvistar Arena en Villa Crespo"
+  },
+  {
+   "id": "hechos-lugares-025",
+   "mazo": "hechos-lugares",
+   "titulo": "Se funda La Plata",
+   "anio": 1882,
+   "titular": "Dardo Rocha funda la ciudad de La Plata",
+   "dato": "La hicieron de cero, con diagonales y una plaza cada seis cuadras.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-025.mp3?h=843d8e0f"
+  },
+  {
+   "id": "hechos-lugares-026",
+   "mazo": "hechos-lugares",
+   "titulo": "El cementerio de la Recoleta",
+   "anio": 1822,
+   "titular": "Abre el cementerio de la Recoleta",
+   "dato": "Fue el primer cementerio público de Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-026.mp3?h=feccf52d"
+  },
+  {
+   "id": "hechos-lugares-027",
+   "mazo": "hechos-lugares",
+   "titulo": "La estación Retiro",
+   "anio": 1915,
+   "titular": "Inauguran la estación de trenes de Retiro del Mitre",
+   "dato": "Las piezas de hierro vinieron de Inglaterra.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-027.mp3?h=ec728ae0"
+  },
+  {
+   "id": "hechos-lugares-028",
+   "mazo": "hechos-lugares",
+   "titulo": "La 9 de Julio",
+   "anio": 1937,
+   "titular": "Inauguran el primer tramo de la avenida 9 de Julio",
+   "dato": "El Obelisco ya estaba desde el año anterior.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-028.mp3?h=b9d47852"
+  },
+  {
+   "id": "hechos-lugares-029",
+   "mazo": "hechos-lugares",
+   "titulo": "La Avenida de Mayo",
+   "anio": 1894,
+   "titular": "Inauguran la Avenida de Mayo, la primera avenida de Buenos Aires",
+   "dato": "Une la Casa Rosada con el Congreso.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-029.mp3?h=5693157f"
+  },
+  {
+   "id": "hechos-lugares-030",
+   "mazo": "hechos-lugares",
+   "titulo": "Caminito",
+   "anio": 1959,
+   "titular": "Caminito, en La Boca, se convierte en calle museo",
+   "dato": "La idea la impulsó Quinquela Martín.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-030.mp3?h=9d2f3518"
+  },
+  {
+   "id": "hechos-lugares-031",
+   "mazo": "hechos-lugares",
+   "titulo": "El Jardín Japonés",
+   "anio": 1967,
+   "titular": "Inauguran el Jardín Japonés de Palermo",
+   "dato": "Fue por la visita del príncipe Akihito.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-031.mp3?h=bbf8f14b"
+  },
+  {
+   "id": "hechos-lugares-032",
+   "mazo": "hechos-lugares",
+   "titulo": "Mundo Marino",
+   "anio": 1979,
+   "titular": "Abre Mundo Marino en San Clemente del Tuyú",
+   "dato": "Es uno de los oceanarios más grandes de Sudamérica.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-032.mp3?h=f54d55ca"
+  },
+  {
+   "id": "hechos-lugares-033",
+   "mazo": "hechos-lugares",
+   "titulo": "El Kempes",
+   "anio": 1978,
+   "titular": "Inauguran el estadio mundialista de Córdoba",
+   "dato": "Se llamaba Chateau Carreras; hoy se llama Mario Kempes.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-033.mp3?h=509c7f20"
+  },
+  {
+   "id": "hechos-lugares-034",
+   "mazo": "hechos-lugares",
+   "titulo": "El Palacio del Congreso",
+   "anio": 1906,
+   "titular": "Inauguran el Palacio del Congreso",
+   "dato": "Se terminó del todo muchos años después.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-034.mp3?h=5a04bee1"
+  },
+  {
+   "id": "hechos-lugares-035",
+   "mazo": "hechos-lugares",
+   "titulo": "El Ateneo Grand Splendid",
+   "anio": 2000,
+   "titular": "Un viejo teatro de la avenida Santa Fe se convierte en librería",
+   "dato": "Es El Ateneo Grand Splendid.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-035.mp3?h=96bafc0b"
+  },
+  {
+   "id": "hechos-lugares-036",
+   "mazo": "hechos-lugares",
+   "titulo": "La República de los Niños",
+   "anio": 1951,
+   "titular": "Perón inaugura la República de los Niños",
+   "dato": "Es una ciudad en miniatura, cerca de La Plata.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-036.mp3?h=70b11dc3"
+  },
+  {
+   "id": "hechos-lugares-037",
+   "mazo": "hechos-lugares",
+   "titulo": "El Cristo de los Andes",
+   "anio": 1904,
+   "titular": "Ponen el Cristo Redentor en la cordillera, entre Argentina y Chile",
+   "dato": "Festejaba la paz entre los dos países.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-037.mp3?h=7a64ee12"
+  },
+  {
+   "id": "hechos-lugares-038",
+   "mazo": "hechos-lugares",
+   "titulo": "Yacyretá",
+   "anio": 1994,
+   "titular": "Empieza a funcionar la represa de Yacyretá",
+   "dato": "Es de Argentina y Paraguay.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-038.mp3?h=a24332b9"
+  },
+  {
+   "id": "hechos-lugares-039",
+   "mazo": "hechos-lugares",
+   "titulo": "Tierra Santa",
+   "anio": 1999,
+   "titular": "Abre Tierra Santa, el parque temático religioso de la Costanera",
+   "dato": "Cada tanto resucita un Cristo gigante.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-039.mp3?h=a23fb018"
+  },
+  {
+   "id": "hechos-lugares-040",
+   "mazo": "hechos-lugares",
+   "titulo": "El Hotel Provincial",
+   "anio": 1950,
+   "titular": "Abre el Hotel Provincial de Mar del Plata",
+   "dato": "Es el edificio gemelo del casino.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-040.mp3?h=d256fcc7"
+  },
+  {
+   "id": "hechos-lugares-041",
+   "mazo": "hechos-lugares",
+   "titulo": "El Big Ben",
+   "anio": 1859,
+   "titular": "Empieza a sonar el Big Ben en Londres",
+   "dato": "Big Ben es en realidad la campana.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-041.mp3?h=959b7ce5"
+  },
+  {
+   "id": "hechos-lugares-042",
+   "mazo": "hechos-lugares",
+   "titulo": "La Estatua de la Libertad",
+   "anio": 1886,
+   "titular": "Inauguran la Estatua de la Libertad en Nueva York",
+   "dato": "Fue un regalo de Francia.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-042.mp3?h=19315125"
+  },
+  {
+   "id": "hechos-lugares-043",
+   "mazo": "hechos-lugares",
+   "titulo": "El Cristo Redentor de Río",
+   "anio": 1931,
+   "titular": "Inauguran el Cristo Redentor de Río de Janeiro",
+   "dato": "Mide 30 metros, sin contar la base.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-043.mp3?h=7a542f70"
+  },
+  {
+   "id": "hechos-lugares-044",
+   "mazo": "hechos-lugares",
+   "titulo": "El Golden Gate",
+   "anio": 1937,
+   "titular": "Inauguran el puente Golden Gate en San Francisco",
+   "dato": "El primer día lo cruzaron a pie.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-044.mp3?h=20391785",
+   "decir": "Inauguran el puente Gólden Guéit en San Francisco"
+  },
+  {
+   "id": "hechos-lugares-045",
+   "mazo": "hechos-lugares",
+   "titulo": "El puente de Brooklyn",
+   "anio": 1883,
+   "titular": "Inauguran el puente de Brooklyn en Nueva York",
+   "dato": "Un año después lo cruzaron con 21 elefantes para probar que aguantaba.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-045.mp3?h=70c8e8ea",
+   "decir": "Inauguran el puente de Brúklin en Nueva York"
+  },
+  {
+   "id": "hechos-lugares-046",
+   "mazo": "hechos-lugares",
+   "titulo": "El Canal de Panamá",
+   "anio": 1914,
+   "titular": "Inauguran el Canal de Panamá",
+   "dato": "Fue el mismo mes en que empezó la Primera Guerra.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-046.mp3?h=3cb8039a"
+  },
+  {
+   "id": "hechos-lugares-047",
+   "mazo": "hechos-lugares",
+   "titulo": "El Canal de Suez",
+   "anio": 1869,
+   "titular": "Inauguran el Canal de Suez en Egipto",
+   "dato": "Une el Mediterráneo con el mar Rojo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-047.mp3?h=61195e17"
+  },
+  {
+   "id": "hechos-lugares-048",
+   "mazo": "hechos-lugares",
+   "titulo": "Disneylandia",
+   "anio": 1955,
+   "titular": "Walt Disney inaugura Disneylandia, su primer parque, en California",
+   "dato": "El primer día hubo entradas truchas y se rompió de todo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-048.mp3?h=9f293c7f",
+   "decir": "Uólt Dísni inaugura Disneilandia, su primer parque, en California"
+  },
+  {
+   "id": "hechos-lugares-049",
+   "mazo": "hechos-lugares",
+   "titulo": "Disney World",
+   "anio": 1971,
+   "titular": "Abre Disney World en Orlando",
+   "dato": "Walt Disney había muerto cinco años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-049.mp3?h=aac254d9",
+   "decir": "Abre Dísnei Uorld en Orlando"
+  },
+  {
+   "id": "hechos-lugares-050",
+   "mazo": "hechos-lugares",
+   "titulo": "Disney en París",
+   "anio": 1992,
+   "titular": "Abre el parque de Disney en París",
+   "dato": "Al principio se llamaba Euro Disney.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-050.mp3?h=be6875a5",
+   "decir": "Abre el parque de Dísni en París"
+  },
+  {
+   "id": "hechos-lugares-051",
+   "mazo": "hechos-lugares",
+   "titulo": "La Ópera de Sídney",
+   "anio": 1973,
+   "titular": "Inauguran la Ópera de Sídney",
+   "dato": "Tardaron 14 años en construirla.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-051.mp3?h=0c381020"
+  },
+  {
+   "id": "hechos-lugares-052",
+   "mazo": "hechos-lugares",
+   "titulo": "Levantan el Muro de Berlín",
+   "anio": 1961,
+   "titular": "Alemania Oriental levanta el Muro de Berlín",
+   "dato": "Lo empezaron de un día para el otro.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-052.mp3?h=436c6127"
+  },
+  {
+   "id": "hechos-lugares-053",
+   "mazo": "hechos-lugares",
+   "titulo": "Las Torres Gemelas",
+   "anio": 1973,
+   "titular": "Inauguran las Torres Gemelas de Nueva York",
+   "dato": "Tenían 110 pisos cada una.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-053.mp3?h=d18d668a"
+  },
+  {
+   "id": "hechos-lugares-054",
+   "mazo": "hechos-lugares",
+   "titulo": "La pirámide del Louvre",
+   "anio": 1989,
+   "titular": "Abren al público la pirámide de vidrio del Louvre",
+   "dato": "Al principio muchos franceses la odiaban.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-054.mp3?h=c92bcd07",
+   "decir": "Abren al público la pirámide de vidrio del Luvr"
+  },
+  {
+   "id": "hechos-lugares-055",
+   "mazo": "hechos-lugares",
+   "titulo": "El Louvre se hace museo",
+   "anio": 1793,
+   "titular": "El Louvre abre como museo",
+   "dato": "Antes era un palacio de los reyes.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-055.mp3?h=b51220de",
+   "decir": "El Luvr abre como museo"
+  },
+  {
+   "id": "hechos-lugares-056",
+   "mazo": "hechos-lugares",
+   "titulo": "El Guggenheim de Bilbao",
+   "anio": 1997,
+   "titular": "Abre el museo Guggenheim de Bilbao",
+   "dato": "Lo diseñó Frank Gehry.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-056.mp3?h=f78df2ee",
+   "decir": "Abre el museo Gúguenjaim de Bilbao"
+  },
+  {
+   "id": "hechos-lugares-057",
+   "mazo": "hechos-lugares",
+   "titulo": "El London Eye",
+   "anio": 2000,
+   "titular": "Abre al público el London Eye, la rueda gigante de Londres",
+   "dato": "Cada vuelta dura media hora.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-057.mp3?h=d62aa30e",
+   "decir": "Abre al público el Lóndon Ái, la rueda gigante de Londres"
+  },
+  {
+   "id": "hechos-lugares-058",
+   "mazo": "hechos-lugares",
+   "titulo": "El Eurotúnel",
+   "anio": 1994,
+   "titular": "Inauguran el Eurotúnel, que une Francia e Inglaterra por debajo del mar",
+   "dato": "Tiene unos 50 kilómetros.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-058.mp3?h=f61b021b"
+  },
+  {
+   "id": "hechos-lugares-059",
+   "mazo": "hechos-lugares",
+   "titulo": "El Maracaná",
+   "anio": 1950,
+   "titular": "Inauguran el Maracaná para el Mundial de Brasil",
+   "dato": "Era el estadio más grande del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-059.mp3?h=d7d5f109"
+  },
+  {
+   "id": "hechos-lugares-060",
+   "mazo": "hechos-lugares",
+   "titulo": "El Camp Nou",
+   "anio": 1957,
+   "titular": "El Barcelona inaugura el Camp Nou",
+   "dato": "Antes jugaba en Les Corts.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-060.mp3?h=baddf8cd",
+   "decir": "El Barcelona inaugura el Cam Nóu"
+  },
+  {
+   "id": "hechos-lugares-061",
+   "mazo": "hechos-lugares",
+   "titulo": "El Santiago Bernabéu",
+   "anio": 1947,
+   "titular": "El Real Madrid inaugura el estadio que hoy se llama Santiago Bernabéu",
+   "dato": "Bernabéu era el presidente del club.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-061.mp3?h=b7f5eeae"
+  },
+  {
+   "id": "hechos-lugares-062",
+   "mazo": "hechos-lugares",
+   "titulo": "El Estadio Azteca",
+   "anio": 1966,
+   "titular": "Inauguran el Estadio Azteca en México",
+   "dato": "Ahí Maradona levantó la Copa en 1986.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-062.mp3?h=74d8435d"
+  },
+  {
+   "id": "hechos-lugares-063",
+   "mazo": "hechos-lugares",
+   "titulo": "El nuevo Wembley",
+   "anio": 2007,
+   "titular": "Reabre el estadio de Wembley, hecho de nuevo y con un arco gigante",
+   "dato": "El viejo lo habían tirado abajo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-063.mp3?h=80d3bbc7",
+   "decir": "Reabre el estadio de Uémbli, hecho de nuevo y con un arco gigante"
+  },
+  {
+   "id": "hechos-lugares-064",
+   "mazo": "hechos-lugares",
+   "titulo": "Brasilia",
+   "anio": 1960,
+   "titular": "Brasil estrena capital: inauguran Brasilia",
+   "dato": "La construyeron en menos de cuatro años.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-064.mp3?h=807ee7df"
+  },
+  {
+   "id": "hechos-lugares-065",
+   "mazo": "hechos-lugares",
+   "titulo": "Empieza la Sagrada Familia",
+   "anio": 1882,
+   "titular": "Ponen la primera piedra de la Sagrada Familia en Barcelona",
+   "dato": "Gaudí se sumó al año siguiente.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-065.mp3?h=288274f5"
+  },
+  {
+   "id": "hechos-lugares-066",
+   "mazo": "hechos-lugares",
+   "titulo": "La torre de Toronto",
+   "anio": 1976,
+   "titular": "Abre la CN Tower de Toronto, la torre más alta del mundo en ese momento",
+   "dato": "Mide 553 metros.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-066.mp3?h=a220f408",
+   "decir": "Abre la Si En Táuer de Toronto, la torre más alta del mundo en ese momento"
+  },
+  {
+   "id": "hechos-lugares-067",
+   "mazo": "hechos-lugares",
+   "titulo": "El Atomium",
+   "anio": 1958,
+   "titular": "Construyen el Atomium en Bruselas para la Exposición Universal",
+   "dato": "Es un cristal de hierro agrandado 165.000 millones de veces.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-067.mp3?h=355a450c"
+  },
+  {
+   "id": "hechos-lugares-068",
+   "mazo": "hechos-lugares",
+   "titulo": "El cartel de Hollywood",
+   "anio": 1923,
+   "titular": "Ponen el cartel de Hollywood",
+   "dato": "Era la publicidad de un barrio y decía «Hollywoodland».",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-068.mp3?h=8515fada",
+   "decir": "Ponen el cartel de Jóliud"
+  },
+  {
+   "id": "hechos-lugares-069",
+   "mazo": "hechos-lugares",
+   "titulo": "La Casa Blanca",
+   "anio": 1800,
+   "titular": "Un presidente de Estados Unidos se muda por primera vez a la Casa Blanca",
+   "dato": "Fue John Adams.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-069.mp3?h=fb3e56fd"
+  },
+  {
+   "id": "hechos-lugares-070",
+   "mazo": "hechos-lugares",
+   "titulo": "El monte Rushmore",
+   "anio": 1941,
+   "titular": "Terminan de tallar las cuatro caras del monte Rushmore",
+   "dato": "Son Washington, Jefferson, Roosevelt y Lincoln.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-070.mp3?h=135d4be2",
+   "decir": "Terminan de tallar las cuatro caras del monte Ráshmor"
+  },
+  {
+   "id": "hechos-lugares-071",
+   "mazo": "hechos-lugares",
+   "titulo": "El Arco de Triunfo",
+   "anio": 1836,
+   "titular": "Inauguran el Arco de Triunfo de París",
+   "dato": "Lo había encargado Napoleón, que no llegó a verlo.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-071.mp3?h=4533b5f6"
+  },
+  {
+   "id": "hechos-lugares-072",
+   "mazo": "hechos-lugares",
+   "titulo": "Reabre la torre de Pisa",
+   "anio": 2001,
+   "titular": "Reabren la torre de Pisa después de enderezarla un poco",
+   "dato": "Estuvo cerrada más de once años.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-072.mp3?h=2243dd3b"
+  },
+  {
+   "id": "hechos-lugares-073",
+   "mazo": "hechos-lugares",
+   "titulo": "El Museo del Prado",
+   "anio": 1819,
+   "titular": "Abre el Museo del Prado en Madrid",
+   "dato": "Ahí están «Las Meninas».",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-073.mp3?h=9a4fbdb1"
+  },
+  {
+   "id": "hechos-lugares-074",
+   "mazo": "hechos-lugares",
+   "titulo": "El One World Trade Center",
+   "anio": 2014,
+   "titular": "Abre el rascacielos que reemplaza a las Torres Gemelas",
+   "dato": "Mide 1776 pies, por el año de la independencia.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-074.mp3?h=0424984d"
+  },
+  {
+   "id": "hechos-lugares-075",
+   "mazo": "hechos-lugares",
+   "titulo": "Cierra Alcatraz",
+   "anio": 1963,
+   "titular": "Cierra la cárcel de Alcatraz",
+   "dato": "Funcionó 29 años; ahí estuvo Al Capone.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-075.mp3?h=88cb699b",
+   "decir": "Cierra la cárcel de Álcatraz"
+  },
+  {
+   "id": "hechos-lugares-076",
+   "mazo": "hechos-lugares",
+   "titulo": "El Moulin Rouge",
+   "anio": 1889,
+   "titular": "Abre el Moulin Rouge en París",
+   "dato": "El mismo año que la Torre Eiffel.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-076.mp3?h=45c8b9e2",
+   "decir": "Abre el Mulán Ruch en París"
+  },
+  {
+   "id": "hechos-lugares-077",
+   "mazo": "hechos-lugares",
+   "titulo": "El hotel del barco en Singapur",
+   "anio": 2010,
+   "titular": "Abre en Singapur el Marina Bay Sands, el hotel de tres torres con un barco arriba",
+   "dato": "Tiene una pileta en el piso 57.",
+   "fuera": false,
+   "voz": "voz/hechos-lugares-077.mp3?h=0e2661df",
+   "decir": "Abre en Singapur el Marina Bei Sands, el hotel de tres torres con un barco arriba"
   },
   {
    "id": "hechos-memes-001",

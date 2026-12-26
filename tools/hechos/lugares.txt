@@ -1,0 +1,80 @@
+# nombre: Lugares y edificios
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El Teatro Colón | 1908 | Inauguran el Teatro Colón actual con la ópera «Aída» | Tardaron unos veinte años en construirlo.
+La Bombonera | 1940 | Boca inaugura la Bombonera | El nombre viene de su parecido con una caja de bombones.
+El Monumental | 1938 | River inaugura su cancha de Núñez, el Monumental | Al principio tenía forma de herradura.
+El Café Tortoni | 1858 | Abre el Café Tortoni en Buenos Aires | Es el café más antiguo de la ciudad.
+El Palacio Barolo | 1923 | Inauguran el Palacio Barolo en la Avenida de Mayo | Está inspirado en «La Divina Comedia».
+El edificio Kavanagh | 1936 | Inauguran el edificio Kavanagh, el más alto de Sudamérica en ese momento | Lo mandó a hacer Corina Kavanagh.
+El Planetario | 1966 | Inauguran el Planetario de Buenos Aires | Se llama Galileo Galilei.
+El Malba | 2001 | Abre el Malba, el museo de arte latinoamericano de Buenos Aires | Lo fundó Eduardo Costantini.
+La Floralis Genérica | 2002 | Inauguran la Floralis Genérica, la flor de metal gigante de Recoleta | La hizo y la regaló Eduardo Catalano.
+El Puente de la Mujer | 2001 | Inauguran el Puente de la Mujer en Puerto Madero | Lo diseñó Santiago Calatrava.
+El Monumento a la Bandera | 1957 | Inauguran el Monumento a la Bandera en Rosario | Está donde Belgrano la izó por primera vez.
+El aeropuerto de Ezeiza | 1949 | Inauguran el aeropuerto de Ezeiza | En su momento era uno de los más grandes del mundo.
+El Casino de Mar del Plata | 1939 | Abre el Casino Central de Mar del Plata | Lo diseñó Alejandro Bustillo.
+La Autopista 25 de Mayo | 1980 | Inauguran la Autopista 25 de Mayo en Buenos Aires | Para hacerla tiraron abajo cientos de casas.
+Zárate–Brazo Largo | 1977 | Inauguran el complejo de puentes Zárate–Brazo Largo | Une Buenos Aires con Entre Ríos.
+El túnel subfluvial | 1969 | Inauguran el túnel que une Santa Fe con Paraná por debajo del río | Mide casi tres kilómetros.
+El puente Rosario–Victoria | 2003 | Inauguran el puente que une Rosario con Victoria | Cruza el Paraná y casi 60 kilómetros de islas.
+La nueva Biblioteca Nacional | 1992 | Inauguran el edificio actual de la Biblioteca Nacional, en Recoleta | Lo diseñó Clorindo Testa; tardaron décadas en terminarlo.
+Alto Palermo | 1990 | Abre el shopping Alto Palermo | Está sobre la avenida Santa Fe.
+Patio Bullrich | 1988 | Un viejo local de remates se convierte en el shopping Patio Bullrich | Antes ahí se remataba ganado.
+El CCK | 2015 | El viejo Correo Central reabre como centro cultural | Adentro tiene una sala de conciertos con forma de ballena azul.
+Tecnópolis | 2011 | Abre Tecnópolis en Villa Martelli | Es una feria de ciencia y tecnología con dinosaurios y todo.
+El Estadio Único de La Plata | 2003 | Inauguran el Estadio Único de La Plata | El techo se lo pusieron años después.
+El Movistar Arena | 2019 | Abre el Movistar Arena en Villa Crespo | Está en el predio de Atlanta.
+Se funda La Plata | 1882 | Dardo Rocha funda la ciudad de La Plata | La hicieron de cero, con diagonales y una plaza cada seis cuadras.
+El cementerio de la Recoleta | 1822 | Abre el cementerio de la Recoleta | Fue el primer cementerio público de Buenos Aires.
+La estación Retiro | 1915 | Inauguran la estación de trenes de Retiro del Mitre | Las piezas de hierro vinieron de Inglaterra.
+La 9 de Julio | 1937 | Inauguran el primer tramo de la avenida 9 de Julio | El Obelisco ya estaba desde el año anterior.
+La Avenida de Mayo | 1894 | Inauguran la Avenida de Mayo, la primera avenida de Buenos Aires | Une la Casa Rosada con el Congreso.
+Caminito | 1959 | Caminito, en La Boca, se convierte en calle museo | La idea la impulsó Quinquela Martín.
+El Jardín Japonés | 1967 | Inauguran el Jardín Japonés de Palermo | Fue por la visita del príncipe Akihito.
+Mundo Marino | 1979 | Abre Mundo Marino en San Clemente del Tuyú | Es uno de los oceanarios más grandes de Sudamérica.
+El Kempes | 1978 | Inauguran el estadio mundialista de Córdoba | Se llamaba Chateau Carreras; hoy se llama Mario Kempes.
+El Palacio del Congreso | 1906 | Inauguran el Palacio del Congreso | Se terminó del todo muchos años después.
+El Ateneo Grand Splendid | 2000 | Un viejo teatro de la avenida Santa Fe se convierte en librería | Es El Ateneo Grand Splendid.
+La República de los Niños | 1951 | Perón inaugura la República de los Niños | Es una ciudad en miniatura, cerca de La Plata.
+El Cristo de los Andes | 1904 | Ponen el Cristo Redentor en la cordillera, entre Argentina y Chile | Festejaba la paz entre los dos países.
+Yacyretá | 1994 | Empieza a funcionar la represa de Yacyretá | Es de Argentina y Paraguay.
+Tierra Santa | 1999 | Abre Tierra Santa, el parque temático religioso de la Costanera | Cada tanto resucita un Cristo gigante.
+El Hotel Provincial | 1950 | Abre el Hotel Provincial de Mar del Plata | Es el edificio gemelo del casino.
+El Big Ben | 1859 | Empieza a sonar el Big Ben en Londres | Big Ben es en realidad la campana.
+La Estatua de la Libertad | 1886 | Inauguran la Estatua de la Libertad en Nueva York | Fue un regalo de Francia.
+El Cristo Redentor de Río | 1931 | Inauguran el Cristo Redentor de Río de Janeiro | Mide 30 metros, sin contar la base.
+El Golden Gate | 1937 | Inauguran el puente Golden Gate en San Francisco | El primer día lo cruzaron a pie.
+El puente de Brooklyn | 1883 | Inauguran el puente de Brooklyn en Nueva York | Un año después lo cruzaron con 21 elefantes para probar que aguantaba.
+El Canal de Panamá | 1914 | Inauguran el Canal de Panamá | Fue el mismo mes en que empezó la Primera Guerra.
+El Canal de Suez | 1869 | Inauguran el Canal de Suez en Egipto | Une el Mediterráneo con el mar Rojo.
+Disneylandia | 1955 | Walt Disney inaugura Disneylandia, su primer parque, en California | El primer día hubo entradas truchas y se rompió de todo.
+Disney World | 1971 | Abre Disney World en Orlando | Walt Disney había muerto cinco años antes.
+Disney en París | 1992 | Abre el parque de Disney en París | Al principio se llamaba Euro Disney.
+La Ópera de Sídney | 1973 | Inauguran la Ópera de Sídney | Tardaron 14 años en construirla.
+Levantan el Muro de Berlín | 1961 | Alemania Oriental levanta el Muro de Berlín | Lo empezaron de un día para el otro.
+Las Torres Gemelas | 1973 | Inauguran las Torres Gemelas de Nueva York | Tenían 110 pisos cada una.
+La pirámide del Louvre | 1989 | Abren al público la pirámide de vidrio del Louvre | Al principio muchos franceses la odiaban.
+El Louvre se hace museo | 1793 | El Louvre abre como museo | Antes era un palacio de los reyes.
+El Guggenheim de Bilbao | 1997 | Abre el museo Guggenheim de Bilbao | Lo diseñó Frank Gehry.
+El London Eye | 2000 | Abre al público el London Eye, la rueda gigante de Londres | Cada vuelta dura media hora.
+El Eurotúnel | 1994 | Inauguran el Eurotúnel, que une Francia e Inglaterra por debajo del mar | Tiene unos 50 kilómetros.
+El Maracaná | 1950 | Inauguran el Maracaná para el Mundial de Brasil | Era el estadio más grande del mundo.
+El Camp Nou | 1957 | El Barcelona inaugura el Camp Nou | Antes jugaba en Les Corts.
+El Santiago Bernabéu | 1947 | El Real Madrid inaugura el estadio que hoy se llama Santiago Bernabéu | Bernabéu era el presidente del club.
+El Estadio Azteca | 1966 | Inauguran el Estadio Azteca en México | Ahí Maradona levantó la Copa en 1986.
+El nuevo Wembley | 2007 | Reabre el estadio de Wembley, hecho de nuevo y con un arco gigante | El viejo lo habían tirado abajo.
+Brasilia | 1960 | Brasil estrena capital: inauguran Brasilia | La construyeron en menos de cuatro años.
+Empieza la Sagrada Familia | 1882 | Ponen la primera piedra de la Sagrada Familia en Barcelona | Gaudí se sumó al año siguiente.
+La torre de Toronto | 1976 | Abre la CN Tower de Toronto, la torre más alta del mundo en ese momento | Mide 553 metros.
+El Atomium | 1958 | Construyen el Atomium en Bruselas para la Exposición Universal | Es un cristal de hierro agrandado 165.000 millones de veces.
+El cartel de Hollywood | 1923 | Ponen el cartel de Hollywood | Era la publicidad de un barrio y decía «Hollywoodland».
+La Casa Blanca | 1800 | Un presidente de Estados Unidos se muda por primera vez a la Casa Blanca | Fue John Adams.
+El monte Rushmore | 1941 | Terminan de tallar las cuatro caras del monte Rushmore | Son Washington, Jefferson, Roosevelt y Lincoln.
+El Arco de Triunfo | 1836 | Inauguran el Arco de Triunfo de París | Lo había encargado Napoleón, que no llegó a verlo.
+Reabre la torre de Pisa | 2001 | Reabren la torre de Pisa después de enderezarla un poco | Estuvo cerrada más de once años.
+El Museo del Prado | 1819 | Abre el Museo del Prado en Madrid | Ahí están «Las Meninas».
+El One World Trade Center | 2014 | Abre el rascacielos que reemplaza a las Torres Gemelas | Mide 1776 pies, por el año de la independencia.
+Cierra Alcatraz | 1963 | Cierra la cárcel de Alcatraz | Funcionó 29 años; ahí estuvo Al Capone.
+El Moulin Rouge | 1889 | Abre el Moulin Rouge en París | El mismo año que la Torre Eiffel.
+El hotel del barco en Singapur | 2010 | Abre en Singapur el Marina Bay Sands, el hotel de tres torres con un barco arriba | Tiene una pileta en el piso 57.
