@@ -25,6 +25,10 @@
    "nombre": "Deportes"
   },
   {
+   "id": "hechos-desde-cuando",
+   "nombre": "¿Desde cuándo se puede?"
+  },
+  {
    "id": "hechos-despedidas",
    "nombre": "Despedidas y finales"
   },
@@ -1107,7 +1111,7 @@
    "anio": 2010,
    "titular": "Argentina es el primer país de América Latina en aprobar el matrimonio igualitario",
    "dato": "Se aprobó el 15 de julio, de madrugada.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-012.mp3?h=a725bafb"
   },
   {
@@ -1117,7 +1121,7 @@
    "anio": 2012,
    "titular": "Se aprueba la Ley de Identidad de Género, una de las más avanzadas del mundo",
    "dato": "Permite cambiar el nombre y el género en el DNI sin trámites judiciales.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-013.mp3?h=06bb5bf7"
   },
   {
@@ -1127,7 +1131,7 @@
    "anio": 2020,
    "titular": "El Congreso aprueba la interrupción voluntaria del embarazo",
    "dato": "Se votó en el Senado el 30 de diciembre.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-014.mp3?h=a928fa20"
   },
   {
@@ -1337,7 +1341,7 @@
    "anio": 1947,
    "titular": "Se aprueba la ley que les da a las mujeres el derecho a votar",
    "dato": "La impulsó Eva Perón; votaron por primera vez en 1951.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-035.mp3?h=5bb18860"
   },
   {
@@ -1447,7 +1451,7 @@
    "anio": 1912,
    "titular": "Se aprueba la ley del voto secreto y obligatorio para los varones",
    "dato": "Lleva el nombre del presidente que la impulsó.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-046.mp3?h=feb3b645"
   },
   {
@@ -1517,7 +1521,7 @@
    "anio": 1987,
    "titular": "Se aprueba la ley de divorcio vincular",
    "dato": "Hasta ahí, separarse no permitía volver a casarse.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-argentina-053.mp3?h=6687e81c"
   },
   {
@@ -4706,6 +4710,888 @@
    "dato": "Lo cuenta la película «Invictus».",
    "fuera": false,
    "voz": "voz/hechos-deportes-124.mp3?h=59d58503"
+  },
+  {
+   "id": "hechos-desde-cuando-001",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Matrimonio igualitario",
+   "anio": 2010,
+   "titular": "Argentina es el primer país de América Latina en aprobar el matrimonio igualitario",
+   "dato": "Se aprobó el 15 de julio, de madrugada.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-001.mp3?h=a725bafb"
+  },
+  {
+   "id": "hechos-desde-cuando-002",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Ley de Identidad de Género",
+   "anio": 2012,
+   "titular": "Argentina aprueba la Ley de Identidad de Género, una de las más avanzadas del mundo",
+   "dato": "Permite cambiar el nombre y el género en el DNI sin trámites judiciales.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-002.mp3?h=6b0d7860"
+  },
+  {
+   "id": "hechos-desde-cuando-003",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Aborto legal",
+   "anio": 2020,
+   "titular": "El Congreso argentino aprueba la interrupción voluntaria del embarazo",
+   "dato": "Se votó en el Senado el 30 de diciembre.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-003.mp3?h=5b01e5fc"
+  },
+  {
+   "id": "hechos-desde-cuando-004",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Voto femenino",
+   "anio": 1947,
+   "titular": "Se aprueba en Argentina la ley que les da a las mujeres el derecho a votar",
+   "dato": "La impulsó Eva Perón; votaron por primera vez en 1951.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-004.mp3?h=9be35644"
+  },
+  {
+   "id": "hechos-desde-cuando-005",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Ley Sáenz Peña",
+   "anio": 1912,
+   "titular": "Se aprueba en Argentina la ley del voto secreto y obligatorio para los varones",
+   "dato": "Lleva el nombre del presidente que la impulsó.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-005.mp3?h=1383038b"
+  },
+  {
+   "id": "hechos-desde-cuando-006",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Ley de divorcio",
+   "anio": 1987,
+   "titular": "Se aprueba en Argentina la ley de divorcio, la que sigue hasta hoy",
+   "dato": "Hasta ahí, separarse no permitía volver a casarse.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-006.mp3?h=6c691a95"
+  },
+  {
+   "id": "hechos-desde-cuando-007",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Sin humo en los bares",
+   "anio": 2006,
+   "titular": "Prohíben fumar en los bares y boliches de la ciudad de Buenos Aires",
+   "dato": "La ley para todo el país llegó cinco años después.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-007.mp3?h=7734332a"
+  },
+  {
+   "id": "hechos-desde-cuando-008",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las mujeres votan presidente",
+   "anio": 1951,
+   "titular": "Las argentinas votan por primera vez en una elección presidencial",
+   "dato": "Evita votó desde la cama del hospital.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-008.mp3?h=66b90a41"
+  },
+  {
+   "id": "hechos-desde-cuando-009",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El voto de Julieta Lanteri",
+   "anio": 1911,
+   "titular": "Julieta Lanteri es la primera mujer que vota en Argentina",
+   "dato": "Había nacido en Italia. Encontró un hueco en las reglas de la ciudad: no decían que hubiera que ser varón. Después lo cambiaron.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-009.mp3?h=7c5651d4"
+  },
+  {
+   "id": "hechos-desde-cuando-010",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Votar a los 16",
+   "anio": 2012,
+   "titular": "Se aprueba que en Argentina se pueda votar desde los 16 años",
+   "dato": "De los 16 a los 18 es optativo.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-010.mp3?h=0b12b2be"
+  },
+  {
+   "id": "hechos-desde-cuando-011",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Mayores a los 18",
+   "anio": 2009,
+   "titular": "En Argentina, la mayoría de edad baja de 21 a 18 años",
+   "dato": "Hasta entonces, con 20 años hacía falta permiso de los padres para salir del país.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-011.mp3?h=bc436d61"
+  },
+  {
+   "id": "hechos-desde-cuando-012",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Patria potestad compartida",
+   "anio": 1985,
+   "titular": "En Argentina, las madres pasan a tener la misma autoridad que los padres sobre sus hijos",
+   "dato": "Antes, si el matrimonio vivía junto, la ejercía el padre.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-012.mp3?h=e772c742"
+  },
+  {
+   "id": "hechos-desde-cuando-013",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El divorcio de Perón",
+   "anio": 1954,
+   "titular": "Se aprueba el primer divorcio argentino, que dura apenas un par de años",
+   "dato": "Lo suspendió el gobierno militar que derrocó a Perón.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-013.mp3?h=117e9174"
+  },
+  {
+   "id": "hechos-desde-cuando-014",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Casarse por civil",
+   "anio": 1888,
+   "titular": "Se aprueba la ley de matrimonio civil en Argentina",
+   "dato": "Hasta entonces, los casamientos los hacía la Iglesia.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-014.mp3?h=548c4bd1"
+  },
+  {
+   "id": "hechos-desde-cuando-015",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Divorcio sin explicaciones",
+   "anio": 2015,
+   "titular": "En Argentina ya se puede pedir el divorcio sin dar motivos y sin esperar tres años",
+   "dato": "Llegó con el nuevo Código Civil. Alcanza con que lo pida uno solo.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-015.mp3?h=165dba78"
+  },
+  {
+   "id": "hechos-desde-cuando-016",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las ocho horas",
+   "anio": 1929,
+   "titular": "Se aprueba en Argentina la ley de la jornada de ocho horas",
+   "dato": "El tope quedó en 48 horas por semana.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-016.mp3?h=6d75d4a1"
+  },
+  {
+   "id": "hechos-desde-cuando-017",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Domingo sin trabajar",
+   "anio": 1905,
+   "titular": "Se aprueba el descanso de los domingos en la ciudad de Buenos Aires",
+   "dato": "La ley la impulsó Alfredo Palacios. Primero valió solo para la Capital.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-017.mp3?h=5b870c76"
+  },
+  {
+   "id": "hechos-desde-cuando-018",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Nace el aguinaldo",
+   "anio": 1945,
+   "titular": "Se crea el aguinaldo para los trabajadores argentinos",
+   "dato": "Se decretó en diciembre, unos meses después del 17 de octubre.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-018.mp3?h=eb19bd87"
+  },
+  {
+   "id": "hechos-desde-cuando-019",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La ley de la silla",
+   "anio": 1935,
+   "titular": "Una ley obliga a los negocios argentinos a tener una silla para cada empleado",
+   "dato": "Hasta entonces, muchas vendedoras pasaban paradas toda la jornada.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-019.mp3?h=9a5adc6d"
+  },
+  {
+   "id": "hechos-desde-cuando-020",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La universidad es gratis",
+   "anio": 1949,
+   "titular": "La universidad pública argentina pasa a ser gratuita",
+   "dato": "El 22 de noviembre se celebra el Día de la Gratuidad Universitaria.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-020.mp3?h=d40de0e4"
+  },
+  {
+   "id": "hechos-desde-cuando-021",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El cupo femenino",
+   "anio": 1991,
+   "titular": "Argentina es el primer país con una ley que exige mujeres en las listas de diputados",
+   "dato": "Pedía al menos un 30 por ciento.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-021.mp3?h=ec537c75"
+  },
+  {
+   "id": "hechos-desde-cuando-022",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La paridad",
+   "anio": 2017,
+   "titular": "Se aprueba que las listas para el Congreso argentino tengan mitad mujeres y mitad varones",
+   "dato": "Se estrenó en las elecciones de 2019.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-022.mp3?h=89dabd22"
+  },
+  {
+   "id": "hechos-desde-cuando-023",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Alcohol cero",
+   "anio": 2023,
+   "titular": "Se aprueba la ley de alcohol cero al volante para toda la Argentina",
+   "dato": "Antes se permitían hasta 0,5 gramos por litro de sangre. Varias provincias ya tenían alcohol cero.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-023.mp3?h=928e1444"
+  },
+  {
+   "id": "hechos-desde-cuando-024",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Cambiar de compañía",
+   "anio": 2012,
+   "titular": "En Argentina ya se puede cambiar de compañía de celular sin perder el número",
+   "dato": "Se llama portabilidad numérica.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-024.mp3?h=10dee08d"
+  },
+  {
+   "id": "hechos-desde-cuando-025",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "No llame",
+   "anio": 2014,
+   "titular": "Argentina crea el registro «No llame» contra las llamadas para vender cosas",
+   "dato": "Hoy muchos están anotados y los siguen llamando igual.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-025.mp3?h=500a2836"
+  },
+  {
+   "id": "hechos-desde-cuando-026",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Cannabis medicinal",
+   "anio": 2017,
+   "titular": "Argentina aprueba el uso medicinal del cannabis",
+   "dato": "La pelearon madres que lo necesitaban para sus hijos.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-026.mp3?h=7fd69e4b"
+  },
+  {
+   "id": "hechos-desde-cuando-027",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Chau bolsitas",
+   "anio": 2017,
+   "titular": "Los supermercados de la ciudad de Buenos Aires dejan de dar bolsas de plástico",
+   "dato": "Desde entonces, todos tenemos una bolsa llena de bolsas.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-027.mp3?h=ae230ce6"
+  },
+  {
+   "id": "hechos-desde-cuando-028",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Chau sorbetes",
+   "anio": 2019,
+   "titular": "Prohíben los sorbetes de plástico en los bares y restaurantes porteños",
+   "dato": "Primero no se podían ofrecer y unos meses después no se podían entregar.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-028.mp3?h=98de254e"
+  },
+  {
+   "id": "hechos-desde-cuando-029",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Empieza la colimba",
+   "anio": 1901,
+   "titular": "Se crea el servicio militar obligatorio en Argentina",
+   "dato": "Lo impulsó el ministro Pablo Riccheri. Duró más de noventa años.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-029.mp3?h=5260d6db"
+  },
+  {
+   "id": "hechos-desde-cuando-030",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Por la derecha",
+   "anio": 1945,
+   "titular": "En Argentina se empieza a manejar por la derecha",
+   "dato": "Hasta entonces se iba por la izquierda, como los ingleses. El 10 de junio es el Día de la Seguridad Vial por eso.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-030.mp3?h=a417d832"
+  },
+  {
+   "id": "hechos-desde-cuando-031",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Vuelve el feriado de Carnaval",
+   "anio": 2011,
+   "titular": "Los argentinos vuelven a tener feriado de Carnaval después de 35 años",
+   "dato": "Lo había sacado la dictadura.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-031.mp3?h=59dd5e57"
+  },
+  {
+   "id": "hechos-desde-cuando-032",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La primera médica argentina",
+   "anio": 1889,
+   "titular": "Cecilia Grierson se recibe y es la primera médica argentina",
+   "dato": "Igual no la dejaron ser profesora de la facultad.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-032.mp3?h=b7efcd17",
+   "decir": "Cecilia Grírson se recibe y es la primera médica argentina"
+  },
+  {
+   "id": "hechos-desde-cuando-033",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Trabajar sin permiso del marido",
+   "anio": 1926,
+   "titular": "Una ley les permite a las argentinas casadas trabajar sin pedirle permiso al marido",
+   "dato": "También pudieron manejar su propio sueldo.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-033.mp3?h=f3e77310"
+  },
+  {
+   "id": "hechos-desde-cuando-034",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Casas particulares",
+   "anio": 2013,
+   "titular": "Se aprueba la ley que les da vacaciones, aguinaldo y licencias a las empleadas de casas particulares en Argentina",
+   "dato": "El régimen anterior era de 1956.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-034.mp3?h=1b12ffbf"
+  },
+  {
+   "id": "hechos-desde-cuando-035",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Tratamientos de fertilidad",
+   "anio": 2013,
+   "titular": "Argentina aprueba que las obras sociales y prepagas cubran los tratamientos para tener hijos",
+   "dato": "La ley no pide estar en pareja ni estar casado.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-035.mp3?h=fbd13838"
+  },
+  {
+   "id": "hechos-desde-cuando-036",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Chau carreras de galgos",
+   "anio": 2016,
+   "titular": "Argentina prohíbe las carreras de galgos",
+   "dato": "La multa puede ir acompañada de hasta cuatro años de cárcel.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-036.mp3?h=372a5447"
+  },
+  {
+   "id": "hechos-desde-cuando-037",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Libertad de vientres",
+   "anio": 1813,
+   "titular": "Se declara que nacen libres los hijos de las esclavas en el actual territorio argentino",
+   "dato": "Lo decidió la Asamblea del año XIII.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-037.mp3?h=0b961a02"
+  },
+  {
+   "id": "hechos-desde-cuando-038",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Nueva Zelanda, la primera",
+   "anio": 1893,
+   "titular": "Nueva Zelanda es el primer país donde las mujeres pueden votar",
+   "dato": "Kate Sheppard juntó casi 32.000 firmas. Está en el billete de 10 dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-038.mp3?h=8d844ee4"
+  },
+  {
+   "id": "hechos-desde-cuando-039",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Finlandia",
+   "anio": 1906,
+   "titular": "Las finlandesas son las primeras de Europa en poder votar",
+   "dato": "Al año siguiente eligieron a 19 diputadas.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-039.mp3?h=c5f16121"
+  },
+  {
+   "id": "hechos-desde-cuando-040",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El voto de las estadounidenses",
+   "anio": 1920,
+   "titular": "Las mujeres consiguen el derecho a votar en todo Estados Unidos",
+   "dato": "Se definió por un voto en Tennessee: el de un diputado al que le escribió la mamá.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-040.mp3?h=1155a236"
+  },
+  {
+   "id": "hechos-desde-cuando-041",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Ecuador",
+   "anio": 1929,
+   "titular": "Ecuador es el primer país de América Latina que les da el voto a las mujeres",
+   "dato": "Matilde Hidalgo ya había votado cinco años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-041.mp3?h=f4759426"
+  },
+  {
+   "id": "hechos-desde-cuando-042",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El voto de las francesas",
+   "anio": 1944,
+   "titular": "Las francesas consiguen el derecho a votar",
+   "dato": "Fue 150 años después de la Revolución Francesa.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-042.mp3?h=47356e47"
+  },
+  {
+   "id": "hechos-desde-cuando-043",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las suizas, muy tarde",
+   "anio": 1971,
+   "titular": "Las suizas consiguen el derecho a votar en las elecciones de todo el país",
+   "dato": "Lo decidieron los varones en un referéndum. Un cantón se resistió hasta 1990.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-043.mp3?h=04f8c45c"
+  },
+  {
+   "id": "hechos-desde-cuando-044",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las sauditas al volante",
+   "anio": 2018,
+   "titular": "Arabia Saudita empieza a darles registro de conducir a las mujeres",
+   "dato": "Era el único país del mundo donde no podían manejar.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-044.mp3?h=58b65f3b"
+  },
+  {
+   "id": "hechos-desde-cuando-045",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las iraníes en la cancha",
+   "anio": 2019,
+   "titular": "Las iraníes pueden volver a ir a la cancha a ver un partido de su selección después de casi 40 años",
+   "dato": "Irán le ganó 14 a 0 a Camboya.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-045.mp3?h=6039c415"
+  },
+  {
+   "id": "hechos-desde-cuando-046",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las inglesas, afuera de la cancha",
+   "anio": 1921,
+   "titular": "La federación inglesa prohíbe el fútbol femenino en sus canchas",
+   "dato": "Un año antes, un partido había juntado a 53.000 personas. La prohibición duró casi 50 años.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-046.mp3?h=4a680229"
+  },
+  {
+   "id": "hechos-desde-cuando-047",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La maratón de Boston",
+   "anio": 1967,
+   "titular": "Una mujer corre con número la maratón de Boston, y un organizador intenta sacarla a los empujones",
+   "dato": "Fue Kathrine Switzer. Llegó a la meta. Las mujeres se pudieron anotar recién en 1972.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-047.mp3?h=c56fac75"
+  },
+  {
+   "id": "hechos-desde-cuando-048",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Pantalones en París",
+   "anio": 2013,
+   "titular": "Francia anula una ley vieja que les prohibía a las parisinas usar pantalones",
+   "dato": "Era de 1800. Ya nadie la cumplía, pero seguía escrita.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-048.mp3?h=f0bb42bb"
+  },
+  {
+   "id": "hechos-desde-cuando-049",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La cuenta de las francesas",
+   "anio": 1965,
+   "titular": "Se aprueba en Francia que las casadas puedan trabajar y abrir una cuenta en el banco sin permiso del marido",
+   "dato": "Arrancó en febrero del año siguiente.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-049.mp3?h=9863c242"
+  },
+  {
+   "id": "hechos-desde-cuando-050",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El permiso marital español",
+   "anio": 1975,
+   "titular": "En España, las mujeres casadas dejan de necesitar permiso del marido para trabajar o abrir una cuenta",
+   "dato": "Fue pocos meses antes de la muerte de Franco.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-050.mp3?h=c6f8aac5"
+  },
+  {
+   "id": "hechos-desde-cuando-051",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La tarjeta de crédito",
+   "anio": 1974,
+   "titular": "Estados Unidos prohíbe que los bancos le nieguen un crédito a alguien por ser mujer",
+   "dato": "Muchos bancos les pedían la firma del marido.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-051.mp3?h=0519ef4c"
+  },
+  {
+   "id": "hechos-desde-cuando-052",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Matrimonio igualitario en Holanda",
+   "anio": 2001,
+   "titular": "Países Bajos es el primer país del mundo con matrimonio igualitario",
+   "dato": "Las primeras cuatro parejas se casaron a la medianoche en Ámsterdam.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-052.mp3?h=0d3551b9"
+  },
+  {
+   "id": "hechos-desde-cuando-053",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Matrimonio igualitario en España",
+   "anio": 2005,
+   "titular": "España aprueba el matrimonio igualitario",
+   "dato": "Fue el tercer país del mundo, después de Países Bajos y Bélgica.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-053.mp3?h=3eb76a6b"
+  },
+  {
+   "id": "hechos-desde-cuando-054",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Matrimonio igualitario en Estados Unidos",
+   "anio": 2015,
+   "titular": "El matrimonio igualitario pasa a ser legal en todo Estados Unidos",
+   "dato": "Esa noche iluminaron la Casa Blanca con los colores del arcoíris.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-054.mp3?h=2d948c23"
+  },
+  {
+   "id": "hechos-desde-cuando-055",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Taiwán, el primero de Asia",
+   "anio": 2019,
+   "titular": "Taiwán es el primer lugar de Asia con matrimonio igualitario",
+   "dato": "La ley entró en vigor una semana después de aprobarse.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-055.mp3?h=3129f358"
+  },
+  {
+   "id": "hechos-desde-cuando-056",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "No es una enfermedad",
+   "anio": 1990,
+   "titular": "La Organización Mundial de la Salud deja de considerar la homosexualidad como una enfermedad",
+   "dato": "Por eso el 17 de mayo es el día contra la homofobia.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-056.mp3?h=ea436b5f"
+  },
+  {
+   "id": "hechos-desde-cuando-057",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Divorcio en Chile",
+   "anio": 2004,
+   "titular": "Chile aprueba la ley de divorcio",
+   "dato": "Fue de los últimos países del mundo en tenerla.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-057.mp3?h=b14ed989"
+  },
+  {
+   "id": "hechos-desde-cuando-058",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Divorcio en Irlanda",
+   "anio": 1995,
+   "titular": "En Irlanda votan en un referéndum que se permita el divorcio",
+   "dato": "Ganó el sí por menos de un punto.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-058.mp3?h=93ade3d6"
+  },
+  {
+   "id": "hechos-desde-cuando-059",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Divorcio en Uruguay",
+   "anio": 1913,
+   "titular": "En Uruguay, las mujeres pueden divorciarse con solo pedirlo, sin dar explicaciones",
+   "dato": "A los varones no les alcanzaba con pedirlo.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-059.mp3?h=59acc206"
+  },
+  {
+   "id": "hechos-desde-cuando-060",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Ocho horas en Uruguay",
+   "anio": 1915,
+   "titular": "Uruguay aprueba la jornada de ocho horas",
+   "dato": "Fue de los primeros países de América. La impulsó José Batlle y Ordóñez.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-060.mp3?h=5083677f"
+  },
+  {
+   "id": "hechos-desde-cuando-061",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Marihuana legal en Uruguay",
+   "anio": 2013,
+   "titular": "Uruguay es el primer país del mundo en legalizar la marihuana",
+   "dato": "Se empezó a vender en farmacias cuatro años después.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-061.mp3?h=d6b072b2"
+  },
+  {
+   "id": "hechos-desde-cuando-062",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Marihuana legal en Canadá",
+   "anio": 2018,
+   "titular": "Canadá legaliza la marihuana para todos los adultos",
+   "dato": "Fue el segundo país, después de Uruguay.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-062.mp3?h=b6697033"
+  },
+  {
+   "id": "hechos-desde-cuando-063",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Portugal y las drogas",
+   "anio": 2001,
+   "titular": "Portugal deja de mandar a la cárcel a los que tienen drogas para consumo propio",
+   "dato": "Vender sigue siendo delito.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-063.mp3?h=c06fd113"
+  },
+  {
+   "id": "hechos-desde-cuando-064",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Fin de la esclavitud en Estados Unidos",
+   "anio": 1865,
+   "titular": "Estados Unidos prohíbe la esclavitud en todo el país",
+   "dato": "Es la enmienda número 13 de la Constitución.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-064.mp3?h=f243de19"
+  },
+  {
+   "id": "hechos-desde-cuando-065",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Fin de la esclavitud en Brasil",
+   "anio": 1888,
+   "titular": "Brasil termina con la esclavitud, el último país de América en hacerlo",
+   "dato": "Se llama Ley Áurea y la firmó la princesa Isabel.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-065.mp3?h=6faf3200"
+  },
+  {
+   "id": "hechos-desde-cuando-066",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Rosa Parks",
+   "anio": 1955,
+   "titular": "Rosa Parks se niega a dejarle el asiento del colectivo a un hombre blanco",
+   "dato": "La detuvieron. El boicot a los colectivos duró 381 días.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-066.mp3?h=01b9e1d2"
+  },
+  {
+   "id": "hechos-desde-cuando-067",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Ley de Derechos Civiles",
+   "anio": 1964,
+   "titular": "Estados Unidos prohíbe por ley separar a negros y blancos en los lugares públicos",
+   "dato": "La firmó el presidente Lyndon Johnson.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-067.mp3?h=27ac7fc4"
+  },
+  {
+   "id": "hechos-desde-cuando-068",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Los Loving",
+   "anio": 1967,
+   "titular": "Estados Unidos deja de prohibir los casamientos entre blancos y negros",
+   "dato": "El caso lo ganó un matrimonio que se apellidaba Loving.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-068.mp3?h=693a482e"
+  },
+  {
+   "id": "hechos-desde-cuando-069",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Los derechos humanos",
+   "anio": 1948,
+   "titular": "Las Naciones Unidas aprueban la Declaración Universal de los Derechos Humanos",
+   "dato": "Por eso el 10 de diciembre es su día. Tiene 30 artículos.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-069.mp3?h=e20d5a40"
+  },
+  {
+   "id": "hechos-desde-cuando-070",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Los derechos del niño",
+   "anio": 1989,
+   "titular": "Las Naciones Unidas aprueban la Convención sobre los Derechos del Niño",
+   "dato": "La firmaron todos los países, pero Estados Unidos nunca la ratificó.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-070.mp3?h=159e0126"
+  },
+  {
+   "id": "hechos-desde-cuando-071",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Sin chirlos en Suecia",
+   "anio": 1979,
+   "titular": "Suecia es el primer país que prohíbe por ley pegarles a los chicos",
+   "dato": "Para que se enteraran todos, lo contaron en los cartones de leche.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-071.mp3?h=92128325"
+  },
+  {
+   "id": "hechos-desde-cuando-072",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Irlanda sin humo",
+   "anio": 2004,
+   "titular": "Irlanda es el primer país que prohíbe fumar en los bares y en todos los lugares de trabajo",
+   "dato": "Los pubs llenaron las veredas de estufas.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-072.mp3?h=0a760667"
+  },
+  {
+   "id": "hechos-desde-cuando-073",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "El cinturón obligatorio",
+   "anio": 1970,
+   "titular": "Un estado de Australia es el primer lugar del mundo que obliga a usar el cinturón de seguridad",
+   "dato": "Fue Victoria, donde está Melbourne.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-073.mp3?h=7778467a"
+  },
+  {
+   "id": "hechos-desde-cuando-074",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Suecia cambia de mano",
+   "anio": 1967,
+   "titular": "Suecia pasa de manejar por la izquierda a manejar por la derecha, todos a la vez",
+   "dato": "Fue un domingo a las cinco de la mañana. Se llamó el Día H.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-074.mp3?h=1de0c663"
+  },
+  {
+   "id": "hechos-desde-cuando-075",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Chicle prohibido",
+   "anio": 1992,
+   "titular": "Singapur prohíbe la venta de chicles",
+   "dato": "Los pegaban en las puertas del subte y los trenes no podían arrancar.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-075.mp3?h=01d1db95"
+  },
+  {
+   "id": "hechos-desde-cuando-076",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Cerveza en Islandia",
+   "anio": 1989,
+   "titular": "En Islandia vuelve a ser legal tomar cerveza, después de más de 70 años",
+   "dato": "El 1 de marzo se festeja el Día de la Cerveza.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-076.mp3?h=901a19d7"
+  },
+  {
+   "id": "hechos-desde-cuando-077",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Tele en Bután",
+   "anio": 1999,
+   "titular": "Bután permite la televisión por primera vez",
+   "dato": "Fue el último país del mundo en tenerla. Llegó junto con internet.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-077.mp3?h=36ec57ff"
+  },
+  {
+   "id": "hechos-desde-cuando-078",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Celulares en Cuba",
+   "anio": 2008,
+   "titular": "Los cubanos ya pueden comprar un celular a su nombre",
+   "dato": "Hasta entonces era para extranjeros y algunos funcionarios.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-078.mp3?h=1c0cb7e3"
+  },
+  {
+   "id": "hechos-desde-cuando-079",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "La misa sin latín",
+   "anio": 1965,
+   "titular": "El Papa da por primera vez la misa en italiano y no toda en latín",
+   "dato": "Fue Pablo VI, en una parroquia de Roma.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-079.mp3?h=e1757893"
+  },
+  {
+   "id": "hechos-desde-cuando-080",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Las sacerdotas anglicanas",
+   "anio": 1994,
+   "titular": "La Iglesia de Inglaterra ordena a sus primeras mujeres sacerdotes",
+   "dato": "Fueron 32, en la catedral de Bristol.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-080.mp3?h=7129efa6"
+  },
+  {
+   "id": "hechos-desde-cuando-081",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Chau hijo único",
+   "anio": 2015,
+   "titular": "China anuncia que todas las parejas van a poder tener dos hijos",
+   "dato": "La política del hijo único había durado más de 35 años.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-081.mp3?h=80021de4"
+  },
+  {
+   "id": "hechos-desde-cuando-082",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Viajar sin frontera",
+   "anio": 1995,
+   "titular": "Siete países de Europa dejan de controlar el pasaporte entre ellos",
+   "dato": "Es el espacio Schengen, que lleva el nombre de un pueblito de Luxemburgo.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-082.mp3?h=86c464ee"
+  },
+  {
+   "id": "hechos-desde-cuando-083",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Celular sin roaming",
+   "anio": 2017,
+   "titular": "En la Unión Europea ya se puede usar el celular en otro país sin pagar de más",
+   "dato": "A eso le decían «roaming como en casa».",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-083.mp3?h=02e0d7da"
+  },
+  {
+   "id": "hechos-desde-cuando-084",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Líquidos en el avión",
+   "anio": 2006,
+   "titular": "Empiezan a prohibir los líquidos en el equipaje de mano de los aviones",
+   "dato": "Fue después de descubrir en Londres un plan para usar explosivos líquidos.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-084.mp3?h=557ae701"
+  },
+  {
+   "id": "hechos-desde-cuando-085",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Desconectarse del trabajo",
+   "anio": 2017,
+   "titular": "En Francia ya se puede no contestar mensajes del trabajo fuera de hora",
+   "dato": "Vale para las empresas de más de 50 empleados.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-085.mp3?h=f6609b9f"
+  },
+  {
+   "id": "hechos-desde-cuando-086",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Vacaciones pagas en Francia",
+   "anio": 1936,
+   "titular": "Los franceses consiguen por ley dos semanas de vacaciones pagas",
+   "dato": "Muchos vieron el mar por primera vez ese verano.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-086.mp3?h=1a7a1c93"
+  },
+  {
+   "id": "hechos-desde-cuando-087",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Bolsas de plástico en Bangladesh",
+   "anio": 2002,
+   "titular": "Bangladesh es el primer país que prohíbe las bolsas de plástico",
+   "dato": "Tapaban los desagües y empeoraban las inundaciones.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-087.mp3?h=968c9877",
+   "decir": "Bangladésh es el primer país que prohíbe las bolsas de plástico"
+  },
+  {
+   "id": "hechos-desde-cuando-088",
+   "mazo": "hechos-desde-cuando",
+   "titulo": "Europa sin sorbetes",
+   "anio": 2021,
+   "titular": "La Unión Europea prohíbe los sorbetes, los platos y los cubiertos de plástico descartables",
+   "dato": "También los hisopos con palito de plástico.",
+   "fuera": false,
+   "voz": "voz/hechos-desde-cuando-088.mp3?h=defa212b"
   },
   {
    "id": "hechos-despedidas-001",
@@ -10201,7 +11087,7 @@
    "anio": 2006,
    "titular": "Prohíben fumar en los bares y boliches de la ciudad de Buenos Aires",
    "dato": "La ley nacional llegó cinco años después.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-modas-051.mp3?h=7734332a"
   },
   {
@@ -14943,8 +15829,8 @@
    "titular": "Unos hackers le roban 81 millones de dólares al banco central de Bangladesh",
    "dato": "Querían mil millones, pero un error de tipeo levantó sospechas.",
    "fuera": false,
-   "voz": "voz/hechos-robos-027.mp3?h=9cb5ad34",
-   "decir": "Unos jákers le roban 81 millones de dólares al banco central de Bangladesh"
+   "voz": "voz/hechos-robos-027.mp3?h=837450d4",
+   "decir": "Unos jákers le roban 81 millones de dólares al banco central de Bangladésh"
   },
   {
    "id": "hechos-robos-028",

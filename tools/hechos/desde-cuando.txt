@@ -1,0 +1,91 @@
+# nombre: ¿Desde cuándo se puede?
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Matrimonio igualitario | 2010 | Argentina es el primer país de América Latina en aprobar el matrimonio igualitario | Se aprobó el 15 de julio, de madrugada.
+Ley de Identidad de Género | 2012 | Argentina aprueba la Ley de Identidad de Género, una de las más avanzadas del mundo | Permite cambiar el nombre y el género en el DNI sin trámites judiciales.
+Aborto legal | 2020 | El Congreso argentino aprueba la interrupción voluntaria del embarazo | Se votó en el Senado el 30 de diciembre.
+Voto femenino | 1947 | Se aprueba en Argentina la ley que les da a las mujeres el derecho a votar | La impulsó Eva Perón; votaron por primera vez en 1951.
+Ley Sáenz Peña | 1912 | Se aprueba en Argentina la ley del voto secreto y obligatorio para los varones | Lleva el nombre del presidente que la impulsó.
+Ley de divorcio | 1987 | Se aprueba en Argentina la ley de divorcio, la que sigue hasta hoy | Hasta ahí, separarse no permitía volver a casarse.
+Sin humo en los bares | 2006 | Prohíben fumar en los bares y boliches de la ciudad de Buenos Aires | La ley para todo el país llegó cinco años después.
+Las mujeres votan presidente | 1951 | Las argentinas votan por primera vez en una elección presidencial | Evita votó desde la cama del hospital.
+El voto de Julieta Lanteri | 1911 | Julieta Lanteri es la primera mujer que vota en Argentina | Había nacido en Italia. Encontró un hueco en las reglas de la ciudad: no decían que hubiera que ser varón. Después lo cambiaron.
+Votar a los 16 | 2012 | Se aprueba que en Argentina se pueda votar desde los 16 años | De los 16 a los 18 es optativo.
+Mayores a los 18 | 2009 | En Argentina, la mayoría de edad baja de 21 a 18 años | Hasta entonces, con 20 años hacía falta permiso de los padres para salir del país.
+Patria potestad compartida | 1985 | En Argentina, las madres pasan a tener la misma autoridad que los padres sobre sus hijos | Antes, si el matrimonio vivía junto, la ejercía el padre.
+El divorcio de Perón | 1954 | Se aprueba el primer divorcio argentino, que dura apenas un par de años | Lo suspendió el gobierno militar que derrocó a Perón.
+Casarse por civil | 1888 | Se aprueba la ley de matrimonio civil en Argentina | Hasta entonces, los casamientos los hacía la Iglesia.
+Divorcio sin explicaciones | 2015 | En Argentina ya se puede pedir el divorcio sin dar motivos y sin esperar tres años | Llegó con el nuevo Código Civil. Alcanza con que lo pida uno solo.
+Las ocho horas | 1929 | Se aprueba en Argentina la ley de la jornada de ocho horas | El tope quedó en 48 horas por semana.
+Domingo sin trabajar | 1905 | Se aprueba el descanso de los domingos en la ciudad de Buenos Aires | La ley la impulsó Alfredo Palacios. Primero valió solo para la Capital.
+Nace el aguinaldo | 1945 | Se crea el aguinaldo para los trabajadores argentinos | Se decretó en diciembre, unos meses después del 17 de octubre.
+La ley de la silla | 1935 | Una ley obliga a los negocios argentinos a tener una silla para cada empleado | Hasta entonces, muchas vendedoras pasaban paradas toda la jornada.
+La universidad es gratis | 1949 | La universidad pública argentina pasa a ser gratuita | El 22 de noviembre se celebra el Día de la Gratuidad Universitaria.
+El cupo femenino | 1991 | Argentina es el primer país con una ley que exige mujeres en las listas de diputados | Pedía al menos un 30 por ciento.
+La paridad | 2017 | Se aprueba que las listas para el Congreso argentino tengan mitad mujeres y mitad varones | Se estrenó en las elecciones de 2019.
+Alcohol cero | 2023 | Se aprueba la ley de alcohol cero al volante para toda la Argentina | Antes se permitían hasta 0,5 gramos por litro de sangre. Varias provincias ya tenían alcohol cero.
+Cambiar de compañía | 2012 | En Argentina ya se puede cambiar de compañía de celular sin perder el número | Se llama portabilidad numérica.
+No llame | 2014 | Argentina crea el registro «No llame» contra las llamadas para vender cosas | Hoy muchos están anotados y los siguen llamando igual.
+Cannabis medicinal | 2017 | Argentina aprueba el uso medicinal del cannabis | La pelearon madres que lo necesitaban para sus hijos.
+Chau bolsitas | 2017 | Los supermercados de la ciudad de Buenos Aires dejan de dar bolsas de plástico | Desde entonces, todos tenemos una bolsa llena de bolsas.
+Chau sorbetes | 2019 | Prohíben los sorbetes de plástico en los bares y restaurantes porteños | Primero no se podían ofrecer y unos meses después no se podían entregar.
+Empieza la colimba | 1901 | Se crea el servicio militar obligatorio en Argentina | Lo impulsó el ministro Pablo Riccheri. Duró más de noventa años.
+Por la derecha | 1945 | En Argentina se empieza a manejar por la derecha | Hasta entonces se iba por la izquierda, como los ingleses. El 10 de junio es el Día de la Seguridad Vial por eso.
+Vuelve el feriado de Carnaval | 2011 | Los argentinos vuelven a tener feriado de Carnaval después de 35 años | Lo había sacado la dictadura.
+La primera médica argentina | 1889 | Cecilia Grierson se recibe y es la primera médica argentina | Igual no la dejaron ser profesora de la facultad.
+Trabajar sin permiso del marido | 1926 | Una ley les permite a las argentinas casadas trabajar sin pedirle permiso al marido | También pudieron manejar su propio sueldo.
+Casas particulares | 2013 | Se aprueba la ley que les da vacaciones, aguinaldo y licencias a las empleadas de casas particulares en Argentina | El régimen anterior era de 1956.
+Tratamientos de fertilidad | 2013 | Argentina aprueba que las obras sociales y prepagas cubran los tratamientos para tener hijos | La ley no pide estar en pareja ni estar casado.
+Chau carreras de galgos | 2016 | Argentina prohíbe las carreras de galgos | La multa puede ir acompañada de hasta cuatro años de cárcel.
+Libertad de vientres | 1813 | Se declara que nacen libres los hijos de las esclavas en el actual territorio argentino | Lo decidió la Asamblea del año XIII.
+Nueva Zelanda, la primera | 1893 | Nueva Zelanda es el primer país donde las mujeres pueden votar | Kate Sheppard juntó casi 32.000 firmas. Está en el billete de 10 dólares.
+Finlandia | 1906 | Las finlandesas son las primeras de Europa en poder votar | Al año siguiente eligieron a 19 diputadas.
+El voto de las estadounidenses | 1920 | Las mujeres consiguen el derecho a votar en todo Estados Unidos | Se definió por un voto en Tennessee: el de un diputado al que le escribió la mamá.
+Ecuador | 1929 | Ecuador es el primer país de América Latina que les da el voto a las mujeres | Matilde Hidalgo ya había votado cinco años antes.
+El voto de las francesas | 1944 | Las francesas consiguen el derecho a votar | Fue 150 años después de la Revolución Francesa.
+Las suizas, muy tarde | 1971 | Las suizas consiguen el derecho a votar en las elecciones de todo el país | Lo decidieron los varones en un referéndum. Un cantón se resistió hasta 1990.
+Las sauditas al volante | 2018 | Arabia Saudita empieza a darles registro de conducir a las mujeres | Era el único país del mundo donde no podían manejar.
+Las iraníes en la cancha | 2019 | Las iraníes pueden volver a ir a la cancha a ver un partido de su selección después de casi 40 años | Irán le ganó 14 a 0 a Camboya.
+Las inglesas, afuera de la cancha | 1921 | La federación inglesa prohíbe el fútbol femenino en sus canchas | Un año antes, un partido había juntado a 53.000 personas. La prohibición duró casi 50 años.
+La maratón de Boston | 1967 | Una mujer corre con número la maratón de Boston, y un organizador intenta sacarla a los empujones | Fue Kathrine Switzer. Llegó a la meta. Las mujeres se pudieron anotar recién en 1972.
+Pantalones en París | 2013 | Francia anula una ley vieja que les prohibía a las parisinas usar pantalones | Era de 1800. Ya nadie la cumplía, pero seguía escrita.
+La cuenta de las francesas | 1965 | Se aprueba en Francia que las casadas puedan trabajar y abrir una cuenta en el banco sin permiso del marido | Arrancó en febrero del año siguiente.
+El permiso marital español | 1975 | En España, las mujeres casadas dejan de necesitar permiso del marido para trabajar o abrir una cuenta | Fue pocos meses antes de la muerte de Franco.
+La tarjeta de crédito | 1974 | Estados Unidos prohíbe que los bancos le nieguen un crédito a alguien por ser mujer | Muchos bancos les pedían la firma del marido.
+Matrimonio igualitario en Holanda | 2001 | Países Bajos es el primer país del mundo con matrimonio igualitario | Las primeras cuatro parejas se casaron a la medianoche en Ámsterdam.
+Matrimonio igualitario en España | 2005 | España aprueba el matrimonio igualitario | Fue el tercer país del mundo, después de Países Bajos y Bélgica.
+Matrimonio igualitario en Estados Unidos | 2015 | El matrimonio igualitario pasa a ser legal en todo Estados Unidos | Esa noche iluminaron la Casa Blanca con los colores del arcoíris.
+Taiwán, el primero de Asia | 2019 | Taiwán es el primer lugar de Asia con matrimonio igualitario | La ley entró en vigor una semana después de aprobarse.
+No es una enfermedad | 1990 | La Organización Mundial de la Salud deja de considerar la homosexualidad como una enfermedad | Por eso el 17 de mayo es el día contra la homofobia.
+Divorcio en Chile | 2004 | Chile aprueba la ley de divorcio | Fue de los últimos países del mundo en tenerla.
+Divorcio en Irlanda | 1995 | En Irlanda votan en un referéndum que se permita el divorcio | Ganó el sí por menos de un punto.
+Divorcio en Uruguay | 1913 | En Uruguay, las mujeres pueden divorciarse con solo pedirlo, sin dar explicaciones | A los varones no les alcanzaba con pedirlo.
+Ocho horas en Uruguay | 1915 | Uruguay aprueba la jornada de ocho horas | Fue de los primeros países de América. La impulsó José Batlle y Ordóñez.
+Marihuana legal en Uruguay | 2013 | Uruguay es el primer país del mundo en legalizar la marihuana | Se empezó a vender en farmacias cuatro años después.
+Marihuana legal en Canadá | 2018 | Canadá legaliza la marihuana para todos los adultos | Fue el segundo país, después de Uruguay.
+Portugal y las drogas | 2001 | Portugal deja de mandar a la cárcel a los que tienen drogas para consumo propio | Vender sigue siendo delito.
+Fin de la esclavitud en Estados Unidos | 1865 | Estados Unidos prohíbe la esclavitud en todo el país | Es la enmienda número 13 de la Constitución.
+Fin de la esclavitud en Brasil | 1888 | Brasil termina con la esclavitud, el último país de América en hacerlo | Se llama Ley Áurea y la firmó la princesa Isabel.
+Rosa Parks | 1955 | Rosa Parks se niega a dejarle el asiento del colectivo a un hombre blanco | La detuvieron. El boicot a los colectivos duró 381 días.
+Ley de Derechos Civiles | 1964 | Estados Unidos prohíbe por ley separar a negros y blancos en los lugares públicos | La firmó el presidente Lyndon Johnson.
+Los Loving | 1967 | Estados Unidos deja de prohibir los casamientos entre blancos y negros | El caso lo ganó un matrimonio que se apellidaba Loving.
+Los derechos humanos | 1948 | Las Naciones Unidas aprueban la Declaración Universal de los Derechos Humanos | Por eso el 10 de diciembre es su día. Tiene 30 artículos.
+Los derechos del niño | 1989 | Las Naciones Unidas aprueban la Convención sobre los Derechos del Niño | La firmaron todos los países, pero Estados Unidos nunca la ratificó.
+Sin chirlos en Suecia | 1979 | Suecia es el primer país que prohíbe por ley pegarles a los chicos | Para que se enteraran todos, lo contaron en los cartones de leche.
+Irlanda sin humo | 2004 | Irlanda es el primer país que prohíbe fumar en los bares y en todos los lugares de trabajo | Los pubs llenaron las veredas de estufas.
+El cinturón obligatorio | 1970 | Un estado de Australia es el primer lugar del mundo que obliga a usar el cinturón de seguridad | Fue Victoria, donde está Melbourne.
+Suecia cambia de mano | 1967 | Suecia pasa de manejar por la izquierda a manejar por la derecha, todos a la vez | Fue un domingo a las cinco de la mañana. Se llamó el Día H.
+Chicle prohibido | 1992 | Singapur prohíbe la venta de chicles | Los pegaban en las puertas del subte y los trenes no podían arrancar.
+Cerveza en Islandia | 1989 | En Islandia vuelve a ser legal tomar cerveza, después de más de 70 años | El 1 de marzo se festeja el Día de la Cerveza.
+Tele en Bután | 1999 | Bután permite la televisión por primera vez | Fue el último país del mundo en tenerla. Llegó junto con internet.
+Celulares en Cuba | 2008 | Los cubanos ya pueden comprar un celular a su nombre | Hasta entonces era para extranjeros y algunos funcionarios.
+La misa sin latín | 1965 | El Papa da por primera vez la misa en italiano y no toda en latín | Fue Pablo VI, en una parroquia de Roma.
+Las sacerdotas anglicanas | 1994 | La Iglesia de Inglaterra ordena a sus primeras mujeres sacerdotes | Fueron 32, en la catedral de Bristol.
+Chau hijo único | 2015 | China anuncia que todas las parejas van a poder tener dos hijos | La política del hijo único había durado más de 35 años.
+Viajar sin frontera | 1995 | Siete países de Europa dejan de controlar el pasaporte entre ellos | Es el espacio Schengen, que lleva el nombre de un pueblito de Luxemburgo.
+Celular sin roaming | 2017 | En la Unión Europea ya se puede usar el celular en otro país sin pagar de más | A eso le decían «roaming como en casa».
+Líquidos en el avión | 2006 | Empiezan a prohibir los líquidos en el equipaje de mano de los aviones | Fue después de descubrir en Londres un plan para usar explosivos líquidos.
+Desconectarse del trabajo | 2017 | En Francia ya se puede no contestar mensajes del trabajo fuera de hora | Vale para las empresas de más de 50 empleados.
+Vacaciones pagas en Francia | 1936 | Los franceses consiguen por ley dos semanas de vacaciones pagas | Muchos vieron el mar por primera vez ese verano.
+Bolsas de plástico en Bangladesh | 2002 | Bangladesh es el primer país que prohíbe las bolsas de plástico | Tapaban los desagües y empeoraban las inundaciones.
+Europa sin sorbetes | 2021 | La Unión Europea prohíbe los sorbetes, los platos y los cubiertos de plástico descartables | También los hisopos con palito de plástico.
