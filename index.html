@@ -2251,9 +2251,15 @@ function cancha(fx){
   // el trapo grande de la hinchada y dos banderas de palo: se pintan una vez y después flamean por franjas
   const tela=(w,h,pinta)=>{const c=document.createElement("canvas");c.width=w*2;c.height=h*2;const q=c.getContext("2d");q.scale(2,2);pinta(q,w,h);const l=q.createLinearGradient(0,0,0,h);l.addColorStop(0,"rgba(6,10,20,.12)");l.addColorStop(1,"rgba(6,10,20,.42)");q.fillStyle=l;q.fillRect(0,0,w,h);const o=document.createElement("canvas");o.width=c.width;o.height=c.height+36;return{c,w,h,o,q:o.getContext("2d")}};
   const franjas=(q,w,h)=>{q.fillStyle="#6FAEDB";q.fillRect(0,0,w,h);q.fillStyle="#E9EEF2";q.fillRect(0,h/3,w,h/3)};
-  const trapo=(texto,w,h)=>tela(w,h,q=>{q.fillStyle="#E9EEF2";q.fillRect(0,0,w,h);q.fillStyle="#6FAEDB";q.fillRect(0,0,w,h*.13);q.fillRect(0,h*.87,w,h*.13);q.fillStyle="#10223F";q.textAlign="center";q.textBaseline="middle";
+  const trapo=(texto,w,h,[pa,fr,le]=["#E9EEF2","#6FAEDB","#10223F"])=>tela(w,h,q=>{q.fillStyle=pa;q.fillRect(0,0,w,h);q.fillStyle=fr;q.fillRect(0,0,w,h*.13);q.fillRect(0,h*.87,w,h*.13);q.fillStyle=le;q.textAlign="center";q.textBaseline="middle";
     const f=n=>q.font=`900 ${n}px Figtree,"Arial Black",sans-serif`,al=h*.74/texto.length;let n=al*1.08;f(n);while(n>8&&texto.some(r=>q.measureText(r).width>w*.92))f(--n);texto.forEach((r,i)=>q.fillText(r,w/2,h*.13+al*(i+.54)))});
-  const palos=[{x:262,y:566,l:78,f:0,t:tela(92,54,(q,w,h)=>{franjas(q,w,h);q.fillStyle="#E8B64A";q.beginPath();q.arc(w/2,h/2,6.5,0,7);q.fill()})},{x:392,y:572,l:66,f:2.4,t:tela(74,44,franjas)}];
+  const palos=[{x:78,y:580,l:84,f:0,t:tela(92,54,(q,w,h)=>{franjas(q,w,h);q.fillStyle="#E8B64A";q.beginPath();q.arc(w/2,h/2,6.5,0,7);q.fill()})},{x:1448,y:578,l:70,f:2.4,t:tela(74,44,franjas)}];
+  // el otro trapo alienta al que juega: al cambiar el turno se pliega y vuelve a abrirse con el nombre nuevo
+  let aliento=null,vuelta=0,antes=0;
+  const alentar=(g,t)=>{const a=state&&state.players&&cur(),f=innerWidth<innerHeight*.9,d=Math.min(.3,t-antes);antes=t;if(!a)return;const id=a.id+a.name+f;if(!aliento)aliento={id:"",k:0};
+    if(aliento.id!==id){aliento.k-=d*3.2;if(aliento.k<=0){aliento={id,k:0,f,t:trapo([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")],f?150:210,f?56:60,["#10223F","#6FAEDB","#F2F6FA"])}}}else aliento.k=Math.min(1,aliento.k+d*2.4);
+    if(!aliento.t)return;const b=aliento.t,k=aliento.k*(2-aliento.k),x=aliento.f?920:226,y=(aliento.f?566:510)-1.8*Math.abs(sen(t*3.1+1.3));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,b.h+14);g.fillRect(x+b.w-.6,y-7,2.6,b.h+14);
+    if(k>.02){g.save();g.translate(0,y);g.scale(1,k);flamea(g,t,b,x,0,false,2);g.restore()}};
   let marto=null;const pintarMarto=()=>{const f=innerWidth<innerHeight*.9;marto=Object.assign(f?trapo(["LA BANDA","DEL MARTO"],150,56):trapo(["LA BANDA DEL MARTO"],316,54),{f})};
   const flamea=(g,t,b,x,y,suelta,fase)=>{const{c,w,h,o,q}=b,p=2;q.setTransform(2,0,0,2,0,18);q.clearRect(0,-9,w,h+18);for(let i=0;i<w;i+=p){const u=i/w,k=suelta?u:.35+.65*sen(u*PI),fa=i*(suelta?.085:.05)-t*(suelta?4.6:1.9)+fase,dy=k*(suelta?6:2.6)*sen(fa),lz=sen(fa+1.1)*k;
       q.drawImage(c,i*2,0,p*2,h*2,i,dy,p,h+(suelta?0:k*1.6*sen(fa*1.7)));q.globalAlpha=Math.abs(lz)*(suelta?.3:.17);q.fillStyle=lz>0?"#fff":"#000";q.fillRect(i,dy,p,h);q.globalAlpha=1}g.drawImage(o,x,y-9,w,h+18)};
@@ -2272,6 +2278,7 @@ function cancha(fx){
     for(const b of palos){const an=.2*sen(t*.8+b.f)+.05*sen(t*2.1+b.f);g.save();g.translate(b.x,b.y);g.rotate(an);g.fillStyle="#4A4238";g.fillRect(-1.2,-b.l,2.4,b.l);flamea(g,t,b.t,1,-b.l,true,b.f);g.restore()}
     if(!marto||marto.f!==innerWidth<innerHeight*.9)pintarMarto();
     {const x=marto.f?530:1064,y=(marto.f?566:512)-1.8*Math.abs(sen(t*3.1));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,marto.h+14);g.fillRect(x+marto.w-.6,y-7,2.6,marto.h+14);flamea(g,t,marto,x,y,false,0)}
+    if(!reduce)alentar(g,t);
     g.globalCompositeOperation="lighter";
     // torres de luz y la bruma que cruza por delante
     for(const[x,y,f]of[[170,157,0],[1433,157,2]]){const a=1+.06*sen(t*.9+f)+.03*sen(t*7+f);halo(g,x,y,330,"150,190,235",.16*a);halo(g,x,y,95,"235,244,255",.2*a)}
