@@ -42,7 +42,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
     linear-gradient(97deg,var(--wood),var(--wood-2) 38%,var(--wood-3) 66%,var(--wood-2));
   background-attachment:fixed}
 #app{height:100%;overflow-y:auto;position:relative;z-index:1}
-/* fondos de la mesa: uno al azar por partida (state.fondo). Sin fondo = el principal (el de body). */
+/* fondos de la mesa: uno al azar por partida (state.fondo). Sin fondo (el de body) queda solo el menú. */
 #mesa-fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;display:none}
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz-foto.jpg?v=1) center bottom/cover #0B0604}
@@ -62,6 +62,9 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .noel *{transform-box:view-box;transform-origin:0 0}
 #mesa-fx .trineo,#mesa-fx .mama,#mesa-fx .adentro,#mesa-fx .cosa{opacity:0}
 #mesa-fx .vuela .tranco{animation:fx-atras .3s ease-in-out infinite alternate}#mesa-fx .vuela .tranco.adel{animation-name:fx-adel}@keyframes fx-atras{to{transform:rotate(-42deg)}}@keyframes fx-adel{to{transform:rotate(40deg)}}
+.vol{display:inline-flex;align-items:center;gap:8px}.vol input{width:120px;accent-color:#4FC36A;height:28px}.vol output{min-width:42px;text-align:right;font-size:14px}.vol .btn{min-width:38px}
+.volpop .btn{background:#2c2c31;color:#fff;border-color:#ffffff33}
+.volpop{position:fixed;z-index:60;background:#1b1b1ef2;border:1px solid #ffffff26;border-radius:16px;padding:10px 14px 12px;box-shadow:0 12px 34px #000a;color:#fff}.volpop small{display:block;margin-bottom:6px;opacity:.75}
 #mesa-fx .mano{animation:fx-mano .5s ease-in-out infinite alternate}@keyframes fx-mano{from{transform:rotate(-9deg)}to{transform:rotate(11deg)}}
 @keyframes fx-pata{from{transform:rotate(13deg)}to{transform:rotate(-15deg)}}
 #mesa-fx .vuela .brinca{animation:fx-reno .3s ease-in-out infinite alternate}@keyframes fx-reno{from{transform:translateY(-14px)}to{transform:translateY(12px)}}
@@ -345,7 +348,6 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fondos .fsw{display:grid;justify-items:center;gap:4px;font-size:12px;padding:5px;border-radius:12px;border:2px solid transparent;background:rgba(255,255,255,.06);color:inherit;cursor:pointer}
 .fondos .fsw.sel{border-color:#1ED760}
 .fsw i{display:block;width:64px;height:42px;border-radius:8px;background-size:cover;background-position:center}
-.fsw i[data-f="principal"]{background:radial-gradient(circle at 30% 20%,#1d5e3a,transparent 60%),radial-gradient(circle at 80% 90%,#1b2f5e,transparent 60%),#121212}
 .fsw i[data-f="recital"]{background:url(fondos/recital-foto.jpg?v=1) center/cover #0A0912}
 .fsw i[data-f="boliche"]{background:linear-gradient(transparent 60%,rgba(255,62,165,.55)),url(fondos/boliche-foto.jpg?v=1) center/cover #0B0816}
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
@@ -806,7 +808,7 @@ const espIco=k=>`<i class="espf" style="--n:${Object.keys(ESP).indexOf(k)}" aria
 const espActual=()=>state&&state.phase!=="win"&&state.esp&&ESP[state.esp]?state.esp:null;
 /* salen de una bolsa mezclada, así no se repite siempre la misma; en la última vuelta no salen */
 function sortearEsp(){
-  if(!state.especiales||state.ultima)return null;
+  if(!state.especiales||state.ultima||state.players.some(p=>p.timeline.length>=state.target-2))return null; // tampoco cuando a alguien le faltan dos cartas o menos: el final se define sin ayudas
   // la espera entre una y otra es al azar, y a nadie le toca otra hasta que a todos les haya tocado la misma cantidad
   const azar=()=>1+Math.floor(Math.random()*8);
   state.espEn=(state.espEn==null?1+azar():state.espEn)-1;
@@ -1382,7 +1384,10 @@ function deEquipo(p,tipo){
   state.rota=state.rota||{};const k=p.id+tipo,i=(state.rota[k]||0)%lista.length;state.rota[k]=i+1;save();return lista[i];
 }
 /* a veces la animación la hace alguien que no juega y acompaña a este jugador (Pipe con Marto o Sofi): una de cada tres */
-function conAcomp(q,tipo){if(!q)return q;const a=Ranking.acompanantes(q).filter(n=>Ranking.video(n,tipo));return a.length&&Math.random()<1/3?a[Math.floor(Math.random()*a.length)]:q}
+/* Pipe, Frida y los demás salen 1 de cada 3 veces, pero repartidos: después de aparecer dejan pasar de una a tres, así nunca salen seguido */
+function conAcomp(q,tipo){if(!q)return q;const a=Ranking.acompanantes(q).filter(n=>Ranking.video(n,tipo));if(!a.length)return q;
+  const c=state.acomp||(state.acomp={}),k=Ranking.acompanantes(q).join();if(c[k]==null)c[k]=Math.floor(Math.random()*3);if(c[k]>0){c[k]--;return q}
+  c[k]=1+Math.floor(Math.random()*3);return a[Math.floor(Math.random()*a.length)]}
 /* cartel que aparece un ratito sobre la mesa (cambio de turno, robo con Hitster) */
 function cartel(p,arriba,cls,dur,tipo,quien,alIrse){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
@@ -1557,7 +1562,7 @@ function viewSetup(){
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
-      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k||"principal"}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px"><span class="soft" style="font-size:13px">Sonido de fondo</span><button class="btn small ${ambOn()?"sel":""}" data-act="amb" data-v="1" aria-pressed="${ambOn()}">Sí</button><button class="btn small ${ambOn()?"":"sel"}" data-act="amb" data-v="0" aria-pressed="${!ambOn()}">No</button></div><small class="soft" style="font-size:12px">Bajito, y se calla cuando suena un tema o la voz</small>`:""}</div>
+      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}</div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">${cv?`Arrancar la partida ${cv.partidas.length+1} de ${cv.total}`:setup.camp?"Arrancar el campeonato":"Arrancar partida"}</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1642,7 +1647,7 @@ function viewGame(){
   const cw=Math.max(40,Math.min(84,(g.wide?g.h/1.9:g.h/4.4)));
   return `${enRecta().length?`<div class="recta-fx" aria-hidden="true"></div>`:""}<button class="quit" data-act="quit">Salir</button>
     <div class="quitizq">${vista()==="mesa"?`<button class="quit orient" data-act="orientgame" title="Cambiar cómo miran las cartas">${orient()==="abajo"?"Cartas: a cada uno":"Cartas: abajo"}</button>`:""}
-<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${AMB[state.fondo]||enRecta().length?`<button class="quit amb" data-act="ambgame" aria-pressed="${ambOn()}" aria-label="Sonido de fondo" title="Sonido de fondo">${ambOn()?"🔊":"🔇"}</button>`:""}${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
+<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${AMB[state.fondo]||enRecta().length?`<button class="quit amb" data-act="ambgame" aria-label="Volumen del sonido de fondo" title="Volumen del sonido de fondo">${ambOn()?"🔊":"🔇"}</button>`:""}${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
     ${state.players.map((p,i)=>railHTML(p,seats[i])).join("")}
     <div class="stage ${g.wide?"wide":""}" id="stage" style="left:${g.cx-g.w/2}px;top:${g.cy-g.h/2}px;width:${g.w}px;height:${g.h}px;--rot:${ui.angle}deg;--cw:${cw}px">${stageInner(cw)}</div>
     ${modalHTML(target)}`;
@@ -1738,9 +1743,9 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
-function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
+function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:FONDOS[0][0]}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
 function entrarCentro(){
   const st=document.getElementById("stage");if(!st||!geo)return;
@@ -1752,8 +1757,17 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[40,.2],luna:[48,.16]};
-const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"}catch(e){return true}};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[40,.2],luna:[48,.16],carnaval:[40,.17]};
+const VOL_KEY="hitster-volumen",volAmb=()=>{let v=NaN;try{v=parseFloat(localStorage.getItem(VOL_KEY))}catch(e){}return v>=0&&v<=1?v:.5}; // 1 = lo que dice AMB; arranca en la mitad
+const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"&&volAmb()>0}catch(e){return true}};
+function ponerVol(v){v=Math.max(0,Math.min(1,Math.round(v*20)/20));try{localStorage.setItem(VOL_KEY,v);localStorage.setItem(AMB_KEY,v?"si":"no")}catch(e){}pintarVol();ambiente()}
+function callarAmb(){let si=!ambOn();if(si&&!volAmb())return ponerVol(.5);try{localStorage.setItem(AMB_KEY,si?"si":"no")}catch(e){}pintarVol();ambiente()}
+const volHTML=()=>`<span class="vol"><button type="button" class="btn small" data-vol="mudo" aria-label="${ambOn()?"Silenciar":"Activar"} el sonido de fondo">${ambOn()?"🔊":"🔇"}</button><button type="button" class="btn small" data-vol="-" aria-label="Bajar">−</button><input type="range" min="0" max="100" step="5" value="${ambOn()?Math.round(volAmb()*100):0}" aria-label="Volumen del sonido de fondo"><button type="button" class="btn small" data-vol="+" aria-label="Subir">+</button><output class="mono">${ambOn()?Math.round(volAmb()*100)+"%":"No"}</output></span>`;
+function pintarVol(){const si=ambOn(),n=si?Math.round(volAmb()*100):0;document.querySelectorAll(".vol").forEach(e=>{e.querySelector("input").value=n;e.querySelector("output").textContent=si?n+"%":"No";const m=e.querySelector('[data-vol="mudo"]');m.textContent=si?"🔊":"🔇";m.setAttribute("aria-label",(si?"Silenciar":"Activar")+" el sonido de fondo")});const b=document.querySelector(".quit.amb");if(b)b.textContent=si?"🔊":"🔇"}
+/* el cartelito del volumen va suelto en body, así no se cierra cuando se vuelve a dibujar la mesa */
+function abrirVol(b){const v=document.querySelector(".volpop");if(v){v.remove();return}const r=b.getBoundingClientRect(),d=document.createElement("div");d.className="volpop";d.innerHTML=`<small>Sonido de fondo</small>${volHTML()}`;document.body.appendChild(d);d.style.top=r.bottom+8+"px";d.style.left=Math.max(8,Math.min(r.left,innerWidth-d.offsetWidth-8))+"px"}
+document.addEventListener("input",e=>{if(e.target.closest(".vol"))ponerVol(e.target.value/100)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-vol]"),k=b&&b.dataset.vol;if(k==="mudo")callarAmb();else if(k)ponerVol((ambOn()?volAmb():0)+(k==="+"?.1:-.1));else if(!e.target.closest(".volpop,.quit.amb"))document.querySelectorAll(".volpop").forEach(v=>v.remove())});
 const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
 /* Recta final: a quién le falta una sola carta para ganar. Se mira durante el turno y al dar vuelta la carta queda igual, para no adelantar el resultado */
 function enRecta(){
@@ -1765,7 +1779,7 @@ const latiendo=()=>!!state&&!ui.screen&&state.phase==="turn"&&enRecta().includes
 /* un latido suave: dos golpes graves, el segundo más flojo */
 function latido(x,t){
   for(const[d,v,h]of[[0,.24,92],[.27,.15,78]]){const o=x.createOscillator(),g=x.createGain();o.type="triangle";o.frequency.setValueAtTime(h,t+d);o.frequency.exponentialRampToValueAtTime(h*.55,t+d+.16);
-    g.gain.setValueAtTime(.0001,t+d);g.gain.exponentialRampToValueAtTime(v,t+d+.018);g.gain.exponentialRampToValueAtTime(.0001,t+d+.24);o.connect(g);g.connect(x.destination);o.start(t+d);o.stop(t+d+.26)}
+    g.gain.setValueAtTime(.0001,t+d);g.gain.exponentialRampToValueAtTime(v*Math.min(1,.1+volAmb()*1.2),t+d+.018);g.gain.exponentialRampToValueAtTime(.0001,t+d+.24);o.connect(g);g.connect(x.destination);o.start(t+d);o.stop(t+d+.26)}
 }
 const algoSuena=()=>{const a=ui.audio&&ui.audio.st;return a==="loading"||a==="playing"||ui.vid==="loading"||ui.vid==="playing"||!!(vozAudio&&!vozAudio.paused&&!vozAudio.ended)||!!(window.speechSynthesis&&speechSynthesis.speaking)||[...document.querySelectorAll("video")].some(v=>!v.muted&&!v.paused&&!v.ended)};
 function ambiente(){
@@ -1775,14 +1789,14 @@ function ambiente(){
   if(amb.de!==f&&(f||document.hidden===false)){ // cambió el fondo: el anterior se va apagando
     if(amb.src){const v=amb.vol,o=amb.src;v.gain.setTargetAtTime(0,x.currentTime,.25);setTimeout(()=>{try{o.stop()}catch(e){}},1500)}
     amb.src=amb.vol=null;amb.de=f;
-    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=1").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
+    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=2").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
   }
   const b=f&&amb.bufs[f];
-  if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);n.start(0,.5+Math.random()*AMB[f][0]);amb.src=n;amb.vol=v;amb.meta=0}
-  const meta=f&&!algoSuena()?AMB[f][1]:0;
+  if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);n.start(0,.5+Math.random()*AMB[f][0]);amb.src=n;amb.vol=v;amb.meta=amb.antes=0}
+  const meta=f&&!algoSuena()?AMB[f][1]*volAmb():0;
   if(lat&&x.state==="running"){const h=x.currentTime;if((amb.lat||0)<h+.25){const t=Math.max(h+.03,amb.lat||0);latido(x,t);amb.lat=t+1.1}}
   if(meta||lat){amb.quieto=0;if(x.state!=="running")x.resume().catch(()=>{})}else if(x.state==="running"&&++amb.quieto>16)x.suspend(); // si no hay nada que oír, no gasta
-  if(amb.vol&&meta!==amb.meta){amb.meta=meta;amb.vol.gain.cancelScheduledValues(x.currentTime);amb.vol.gain.setTargetAtTime(meta,x.currentTime,meta?.9:.12)} // vuelve de a poco y se calla rápido
+  if(amb.vol&&meta!==amb.meta){amb.meta=meta;amb.vol.gain.cancelScheduledValues(x.currentTime);amb.vol.gain.setTargetAtTime(meta,x.currentTime,meta?(amb.antes?.08:.9):.12);amb.antes=meta} // vuelve de a poco y se calla rápido
 }
 setInterval(ambiente,200);
 document.addEventListener("pointerdown",()=>{if(amb.ctx&&amb.ctx.state!=="running"&&(amb.meta||latiendo()))amb.ctx.resume().catch(()=>{})},true); // los navegadores piden un toque antes de dejar sonar algo
@@ -2315,21 +2329,45 @@ function cancha(fx){
   const papel=[...Array(85)].map(()=>nuevo({},-300+R()*1200)),lejos=[],humo=[];let proxF=.6,proxP=4,beng=null,proxB=7;
   const nube=(()=>{const c=document.createElement("canvas");c.width=c.height=128;const q=c.getContext("2d");halo(q,64,64,64,"210,225,240",.5);return c})();
   const bruma=[...Array(7)].map((_,i)=>({x:i*260+R()*120,y:250+R()*150,r:230+R()*170,v:5+R()*8,f:R()*7}));
-  // el trapo grande de la hinchada y dos banderas de palo: se pintan una vez y después flamean por franjas
-  const tela=(w,h,pinta)=>{const c=document.createElement("canvas");c.width=w*2;c.height=h*2;const q=c.getContext("2d");q.scale(2,2);pinta(q,w,h);const l=q.createLinearGradient(0,0,0,h);l.addColorStop(0,"rgba(6,10,20,.12)");l.addColorStop(1,"rgba(6,10,20,.42)");q.fillStyle=l;q.fillRect(0,0,w,h);const o=document.createElement("canvas");o.width=c.width;o.height=c.height+36;return{c,w,h,o,q:o.getContext("2d")}};
+  // el trapo grande de la hinchada y dos banderas de palo: se pintan una vez y después flamean
+  const tela=(w,h,pinta)=>{const c=document.createElement("canvas");c.width=w*2;c.height=h*2;const q=c.getContext("2d");q.scale(2,2);pinta(q,w,h);const l=q.createLinearGradient(0,0,0,h);l.addColorStop(0,"rgba(6,10,20,.12)");l.addColorStop(1,"rgba(6,10,20,.36)");q.fillStyle=l;q.fillRect(0,0,w,h);
+    const o=document.createElement("canvas");o.width=(w+24)*2;o.height=(h+70)*2;return{c,w,h,o,q:o.getContext("2d"),z:document.createElement("canvas")}};
+  // dibuja la tela como una red de N x M pedacitos y le pasa por encima las luces y sombras, difuminadas. pos(u,v) da [x, y, luz de -1 a 1]; alto(u) = cuánto está desenrollado (1 = toda)
+  const red=(g,b,N,M,pos,X=0,Y=0,alto=()=>1)=>{const P=[],F=M+1,{q,o,z}=b;for(let i=0;i<=N;i++){const a=alto(i/N);for(let j=0;j<=M;j++)P.push(pos(i/N,j/M*a))}
+    if(z.width!==N+1||z.height!==F){z.width=N+1;z.height=F}const zq=z.getContext("2d"),D=zq.createImageData(N+1,F);
+    q.setTransform(1,0,0,1,0,0);q.clearRect(0,0,o.width,o.height);const cw=b.w/N;let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+    for(let i=0;i<=N;i++)for(let j=0;j<=M;j++){const p=P[i*F+j],k=(j*(N+1)+i)*4,l=Math.max(-1,Math.min(1,p[2]));x0=Math.min(x0,p[0]);x1=Math.max(x1,p[0]);y0=Math.min(y0,p[1]);y1=Math.max(y1,p[1]);D.data[k]=D.data[k+1]=D.data[k+2]=l>0?255:4;D.data[k+3]=l>0?l*85:-l*165;
+      if(i===N||j===M)continue;const ch=b.h*alto((i+.5)/N)/M;if(ch<.2)continue;const d=P[(i+1)*F+j],e=P[i*F+j+1];
+      q.setTransform((d[0]-p[0])/cw*2,(d[1]-p[1])/cw*2,(e[0]-p[0])/ch*2,(e[1]-p[1])/ch*2,(p[0]-X+12)*2,(p[1]-Y+22)*2);q.drawImage(b.c,i*cw*2,j*ch*2,cw*2,ch*2,0,0,cw+(i<N-1?1.3:0),ch+(j<M-1?1.3:0))}
+    if(y1-y0<1)return;zq.putImageData(D,0,0);q.setTransform(2,0,0,2,0,0);q.globalCompositeOperation="source-atop";q.imageSmoothingQuality="high";
+    const mx=(x1-x0)/(N+1)/2,my=(y1-y0)/F/2;q.drawImage(z,x0-X+12-mx,y0-Y+22-my,x1-x0+2*mx,y1-y0+2*my);q.globalCompositeOperation="source-over";g.drawImage(o,X-12,Y-22,b.w+24,b.h+70)};
+  // bandera de palo: la onda nace en el palo y viaja a la punta, cada vez más grande; donde la tela se va para atrás se ve más angosta y oscura, y los pliegues van en diagonal
+  const ondea=(g,t,b,f)=>{const V=.72+.2*sen(t*.43+f)+.13*sen(t*1.07+f*2.3),N=22,M=3,ds=b.w/N,fil=[];
+    for(let j=0;j<=M;j++){const v=j/M;let x=0,y=v*b.h;const l=[];for(let i=0;i<=N;i++){const u=i/N,s=u*b.w,k=Math.min(1,u*3.2)*(.55+.6*u)*V,A=k*(1.05*sen(s*.088-t*4.3+f-v*1.25)+.42*sen(s*.171-t*6.9+f*1.7+v*.9)+.2*sen(s*.05-t*2.1+v*2.4));
+      l.push([x,y,-.12*u+.72*sen(A)-.22*(1-Math.cos(A))]);x+=ds*(.22+.78*Math.cos(A*.95));y+=ds*(.3*sen(A)+.12+.42*(1-V)*u)}fil.push(l)}
+    red(g,b,N,M,(u,v)=>fil[Math.round(v*M)][Math.round(u*N)])};
+  // trapo atado de las dos puntas: se infla y se hunde con el viento, apenas. k = cuánto está desenrollado; eco = lo que todavía se sacude recién abierto
+  const cuelga=(g,t,b,x,y,f,k=1,eco=0)=>{const N=Math.round(b.w/13),abre=u=>Math.max(0,Math.min(1,k+(k<1?.05*sen(k*PI)*sen(u*3.3+f+k*5):0))),V=1+.35*sen(t*.5+f);
+    const pos=(u,v)=>{const s=u*b.w,m=Math.min(1,sen(u*PI)*1.6),lib=.35+.65*v,a=s*.034-t*1.55+f+v*.9,c=s*.071+t*1.05+f*2-v*1.3,z=m*lib*V*(sen(a)+.5*sen(c))+eco*m*v*1.5*sen(t*9-v*4+u*5);
+      return[x+s+1.1*m*lib*Math.cos(a)*V,y+v*b.h+1.7*m*sen(u*PI)*(1-v*.4)+1.5*z*v+.9*m*sen(a*.8),.34*m*lib*(Math.cos(a)+.6*Math.cos(c))+eco*.3*v*Math.cos(t*9-v*4)]};
+    red(g,b,N,3,pos,x,y,abre);
+    if(k<.995){ // el rollo: cuanto más tela falta, más gordo
+      const r=1.3+4.4*Math.sqrt(1-k),L=[];for(let i=0;i<=16;i++){const u=i/16,p=pos(u,abre(u));L.push([p[0],p[1]+r*.75])}
+      const raya=(c,w,dy)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();L.forEach(([a,b],i)=>i?g.lineTo(a,b+dy):g.moveTo(a,b+dy));g.stroke()};g.save();g.lineCap="butt";g.lineJoin="round";
+      raya("rgba(0,0,0,.35)",r*2.2,r*.9);raya("#16263f",r*2,0);raya("#2c4a70",r*1.25,-r*.2);raya("#5a83ad",r*.5,-r*.42);raya("rgba(4,8,18,.5)",.6,r*.35);
+      for(const[a,b]of[L[0],L[16]]){g.fillStyle="#3c5f88";g.beginPath();g.ellipse(a,b,r*.42,r,0,0,7);g.fill();g.strokeStyle="#0d1a2e";g.lineWidth=.6;g.beginPath();g.ellipse(a,b,r*.2,r*.5,0,0,7);g.stroke()}g.restore()}};
   const franjas=(q,w,h)=>{q.fillStyle="#6FAEDB";q.fillRect(0,0,w,h);q.fillStyle="#E9EEF2";q.fillRect(0,h/3,w,h/3)};
   const trapo=(texto,w,h,[pa,fr,le]=["#E9EEF2","#6FAEDB","#10223F"])=>tela(w,h,q=>{q.fillStyle=pa;q.fillRect(0,0,w,h);q.fillStyle=fr;q.fillRect(0,0,w,h*.13);q.fillRect(0,h*.87,w,h*.13);q.fillStyle=le;q.textAlign="center";q.textBaseline="middle";
     const f=n=>q.font=`900 ${n}px Figtree,"Arial Black",sans-serif`,al=h*.74/texto.length;let n=al*1.08;f(n);while(n>8&&texto.some(r=>q.measureText(r).width>w*.92))f(--n);texto.forEach((r,i)=>q.fillText(r,w/2,h*.13+al*(i+.54)))});
   const palos=[{x:78,y:580,l:84,f:0,t:tela(92,54,(q,w,h)=>{franjas(q,w,h);q.fillStyle="#E8B64A";q.beginPath();q.arc(w/2,h/2,6.5,0,7);q.fill()})},{x:1448,y:578,l:70,f:2.4,t:tela(74,44,franjas)}];
-  // el otro trapo alienta al que juega: al cambiar el turno se pliega y vuelve a abrirse con el nombre nuevo
+  // el otro trapo alienta al que juega: al cambiar el turno se enrolla para arriba y vuelve a desenrollarse con el nombre nuevo
   let aliento=null,vuelta=0,antes=0;
   const alentar=(g,t)=>{const a=state&&state.players&&cur(),f=innerWidth<innerHeight*.9,d=Math.min(.3,t-antes);antes=t;if(!a)return;const id=a.id+a.name+f;if(!aliento)aliento={id:"",k:0};
-    if(aliento.id!==id){aliento.k-=d*3.2;if(aliento.k<=0){aliento={id,k:0,f,t:trapo([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")],f?150:210,f?56:60,["#10223F","#6FAEDB","#F2F6FA"])}}}else aliento.k=Math.min(1,aliento.k+d*2.4);
-    if(!aliento.t)return;const b=aliento.t,k=aliento.k*(2-aliento.k),x=aliento.f?920:226,y=(aliento.f?566:510)-1.8*Math.abs(sen(t*3.1+1.3));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,b.h+14);g.fillRect(x+b.w-.6,y-7,2.6,b.h+14);
-    if(k>.02){g.save();g.translate(0,y);g.scale(1,k);flamea(g,t,b,x,0,false,2);g.restore()}};
+    if(aliento.id!==id){aliento.k-=aliento.t?d/1.15:9;if(aliento.k<=0){aliento={id,k:0,eco:0,f,t:trapo([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")],f?150:210,f?56:60,["#10223F","#6FAEDB","#F2F6FA"])}}}else{const a=aliento.k;aliento.k=Math.min(1,a+d/1.7);if(a<1&&aliento.k===1)aliento.eco=1;else aliento.eco=(aliento.eco||0)*Math.exp(-d*1.9)}
+    if(!aliento.t)return;const b=aliento.t,q=aliento.k,k=q*q*(3-2*q),x=aliento.f?920:226,y=(aliento.f?566:510)-1.8*Math.abs(sen(t*3.1+1.3));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,b.h+14);g.fillRect(x+b.w-.6,y-7,2.6,b.h+14);
+    cuelga(g,t,b,x,y,2,k,aliento.eco)};
   let marto=null;const pintarMarto=()=>{const f=innerWidth<innerHeight*.9;marto=Object.assign(f?trapo(["LA BANDA","DEL MARTO"],150,56):trapo(["LA BANDA DEL MARTO"],316,54),{f})};
-  const flamea=(g,t,b,x,y,suelta,fase)=>{const{c,w,h,o,q}=b,p=2;q.setTransform(2,0,0,2,0,18);q.clearRect(0,-9,w,h+18);for(let i=0;i<w;i+=p){const u=i/w,k=suelta?u:.35+.65*sen(u*PI),fa=i*(suelta?.085:.05)-t*(suelta?4.6:1.9)+fase,dy=k*(suelta?6:2.6)*sen(fa),lz=sen(fa+1.1)*k;
-      q.drawImage(c,i*2,0,p*2,h*2,i,dy,p,h+(suelta?0:k*1.6*sen(fa*1.7)));q.globalAlpha=Math.abs(lz)*(suelta?.3:.17);q.fillStyle=lz>0?"#fff":"#000";q.fillRect(i,dy,p,h);q.globalAlpha=1}g.drawImage(o,x,y-9,w,h+18)};
+
   // un punto de luz ya dibujado, para no armar un degradé por cada celular
   const punto=(()=>{const c=document.createElement("canvas");c.width=c.height=32;halo(c.getContext("2d"),16,16,16,"235,242,255",1);return c})();
   const recorte=(x,y,w,h)=>{const[c,q]=hoja(w,h);q.drawImage(im,x*E,(y+300)*E,w*E,h*E,0,0,w*E,h*E);return c};let gente,telas;
@@ -2342,9 +2380,9 @@ function cancha(fx){
     B.forEach((b,i)=>{const[c,q]=b.h;q.clearRect(0,0,c.width,c.height);
       for(let x=0;x<c.width;x+=3){const o=b.x+x/E,v=sen(o*.13-t*2.1+sen(t*.5+o*.01)*1.4),k=Math.min(1,x/16,(c.width-x)/16),dy=3.2*k*sen(o*.075-t*1.6);q.globalAlpha=1;q.drawImage(telas[i],x,0,3,58*E,x,0,3,(58+dy)*E);q.globalAlpha=Math.abs(v)*.2*k;q.globalCompositeOperation="source-atop";q.fillStyle=v>0?"#fff":"#000";if(v<0||(x/E+b.x)%33>4)q.fillRect(x,0,3,(47+dy)*E);q.globalCompositeOperation="source-over"}
       q.globalAlpha=1;g.drawImage(c,b.x,441,b.w,66)});
-    for(const b of palos){const an=.2*sen(t*.8+b.f)+.05*sen(t*2.1+b.f);g.save();g.translate(b.x,b.y);g.rotate(an);g.fillStyle="#4A4238";g.fillRect(-1.2,-b.l,2.4,b.l);flamea(g,t,b.t,1,-b.l,true,b.f);g.restore()}
+    for(const b of palos){const an=.2*sen(t*.8+b.f)+.05*sen(t*2.1+b.f);g.save();g.translate(b.x,b.y);g.rotate(an);g.fillStyle="#4A4238";g.fillRect(-1.2,-b.l,2.4,b.l);g.translate(1,-b.l);ondea(g,t,b.t,b.f);g.restore()}
     if(!marto||marto.f!==innerWidth<innerHeight*.9)pintarMarto();
-    {const x=marto.f?530:1064,y=(marto.f?566:512)-1.8*Math.abs(sen(t*3.1));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,marto.h+14);g.fillRect(x+marto.w-.6,y-7,2.6,marto.h+14);flamea(g,t,marto,x,y,false,0)}
+    {const x=marto.f?530:1064,y=(marto.f?566:512)-1.8*Math.abs(sen(t*3.1));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,marto.h+14);g.fillRect(x+marto.w-.6,y-7,2.6,marto.h+14);cuelga(g,t,marto,x,y,0)}
     if(!reduce)alentar(g,t);
     g.globalCompositeOperation="lighter";
     // torres de luz y la bruma que cruza por delante
@@ -2536,6 +2574,7 @@ function render(){
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
   const pant=menu||campeon?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
   // Modo Navidad: detrás de las fotos van escenas navideñas en vez del color liso (menu.css)
+  if(state&&!FONDOS.some(([k])=>k===state.fondo))state.fondo=fondoGuardado(); // partidas guardadas con el fondo principal, que ya no está
   document.body.classList.toggle("navidad",!menu&&(state?state.fondo:fondoGuardado())==="navidad");
   ponerFondo(state&&(pant==="game"||pant==="win")&&state.fondo||"");
   $app.innerHTML=menu?Menu.view():campeon?viewCampeon():!state?(ui.screen==="devices"?viewDevices():viewSetup()):state.phase==="win"?viewWin():viewGame();
@@ -2717,7 +2756,7 @@ document.addEventListener("click",e=>{
     case "reveal":reveal();break;
     case "probarvoz":sonarVoz(LIBS.hechos.vozPrueba,"Hola. Así suena la voz que lee las cartas.",true);break;
     case "leer":if(state&&state.card!=null)leerHecho(song(state.card),true);break;
-    case "amb":case "ambgame":{const si=b.dataset.act==="amb"?b.dataset.v==="1":!ambOn();try{localStorage.setItem(AMB_KEY,si?"si":"no")}catch(e){}render();ambiente();break}
+    case "ambgame":abrirVol(b);break
     case "voz":try{localStorage.setItem(VOZ_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}if(b.dataset.v!=="1")callar();render();break;
     case "espon":try{localStorage.setItem(ESP_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}render();break;
     case "cerca":darCarta(+b.dataset.pid);render();break;
