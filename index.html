@@ -47,6 +47,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz-foto.jpg?v=1) center bottom/cover #0B0604}
 #mesa-fx[data-f="bar"]{background:url(fondos/bar-foto.jpg?v=1) center bottom/cover #0C0704}
+#mesa-fx[data-f="luna"]{background:url(fondos/luna-foto.jpg?v=1) center bottom/cover #000}
 #mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center bottom/cover #04060A}
 #mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=1) center bottom/cover #0A0504}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
@@ -75,7 +76,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="luna"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -350,6 +351,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
 .fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
+.fsw i[data-f="luna"]{background:url(fondos/luna-tierra.webp?v=1) 74% 18%/36% no-repeat,url(fondos/luna-foto.jpg?v=1) 30% 88%/190% #000}
 .fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center 72%/150% #04060A}
 .fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=1)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
@@ -1736,7 +1738,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1750,7 +1752,7 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[40,.2]};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[40,.2],luna:[48,.16]};
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"}catch(e){return true}};
 const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
 /* Recta final: a quién le falta una sola carta para ganar. Se mira durante el turno y al dar vuelta la carta queda igual, para no adelantar el resultado */
@@ -1790,7 +1792,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="luna")luna(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -2237,6 +2239,35 @@ function fxNieve(){
   if(reduce)return "";const R=Math.random;let p="";
   for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
   return p;
+}
+/* En la Luna: la Tierra de fondo, estrellas que apenas titilan, un satélite de vez en cuando y un astronauta que cada tanto pasa flotando */
+function luna(fx){
+  const sen=Math.sin,PI=Math.PI,R=Math.random,tierra=new Image(),astro=new Image(),parada=()=>innerWidth<innerHeight*.9,techo=()=>900-innerHeight/Math.max(innerWidth/1600,innerHeight/1200); // techo: hasta dónde se ve de la foto
+  // las estrellas van de las lomas para arriba (en el medio el horizonte baja)
+  const piso=x=>x>740&&x<960?430:x>560&&x<1060?395:360,E=[...Array(230)].map(()=>{const x=R()*1600,b=R();return{x,y:-300+R()*(piso(x)+300),r:.45+b*b*b*1.7,a:.25+b*.6,f:R()*7,v:.3+R()*1.1,c:["#FFFFFF","#FFFFFF","#CFE0FF","#FFE9CF"][Math.floor(R()*4)]}});
+  let paseo=null,prox=9,turno=0,sat=null,proxS=16,ini=0;
+  // va: 0 cruza de izquierda a derecha; 1 se asoma por la derecha, saluda y se va para arriba
+  const sale=(va,t)=>{const p=parada();paseo={va,t0:t,dur:va?17:p?20:30,p,y:techo()+(p?70+R()*110:190+R()*130),f:R()*7}};
+  fx.paseo=va=>{paseo=null;prox=0;turno=va};
+  const astronauta=(g,t)=>{
+    if(!paseo){if(t<prox)return;sale(turno,t);turno=1-turno}
+    const q=paseo,u=(t-q.t0)/q.dur;if(u>=1){paseo=null;prox=t+38+R()*30;return}
+    const z=q.p?.36:.6,[a,b]=q.p?[490,1110]:[-160,1760];let x,y,gira,cel;
+    if(q.va){const s=v=>v*v*(3-2*v),e=s(Math.min(1,u/.38)),f=s(Math.max(0,(u-.68)/.32));cel=0;x=b-(q.p?100:400)*e+(q.p?20:90)*f;y=techo()+(q.p?170:320)-(q.p?20:40)*e+sen(t*.7+q.f)*8-f*(q.p?330:560);gira=.12-.2*e+sen(t*1.9)*.05*(e-f)+f*.5}
+    else{cel=1;x=a+(b-a)*u;y=q.y+60*(1-u)-90*sen(u*PI)+sen(t*.6+q.f)*10;gira=-.22+u*.55+sen(t*.45+q.f)*.06}
+    g.save();g.translate(x,y);g.rotate(gira);g.scale(z,z);g.drawImage(astro,cel*460,0,460,460,-230,-230,460,460);g.restore()};
+  const arranca=sobreFoto(fx,"",(g,t,d)=>{
+    if(!ini)ini=t;t-=ini;const p=parada(),X=p?606:326,Y=techo()+(p?238:212),r=p?72:122;
+    for(const s of E){if((s.x-X)**2+(s.y-Y)**2<(r+4)**2)continue;g.globalAlpha=s.a*(.72+.28*sen(t*s.v+s.f));g.fillStyle=s.c;g.beginPath();g.arc(s.x,s.y,s.r,0,6.3);g.fill()}
+    // el satélite: un puntito que cruza derecho y parpadea
+    if(!sat&&t>proxS)sat={x:1650,y:-230+R()*330,k:.05+R()*.16};
+    if(sat){sat.x-=46*d;const y=sat.y+(1650-sat.x)*sat.k;if(sat.x<-40||y>340){sat=null;proxS=t+30+R()*35}else if((sat.x-X)**2+(y-Y)**2>(r+6)**2){g.globalAlpha=.35+.55*Math.max(0,sen(t*3.4))**6;g.fillStyle="#fff";g.beginPath();g.arc(sat.x,y,1.7,0,6.3);g.fill()}}
+    // la Tierra, con el resplandor celeste de la atmósfera
+    g.globalAlpha=1;const h=g.createRadialGradient(X,Y,r*.96,X,Y,r*1.75);h.addColorStop(0,`rgba(110,170,255,${(.34+.04*sen(t*.4)).toFixed(3)})`);h.addColorStop(.22,"rgba(90,150,255,.11)");h.addColorStop(1,"rgba(80,140,255,0)");g.fillStyle=h;g.fillRect(X-r*1.8,Y-r*1.8,r*3.6,r*3.6);
+    g.save();g.translate(X,Y);g.rotate(.3);g.drawImage(tierra,-r,-r,r*2,r*2);g.restore();
+    if(!reduce)astronauta(g,t);
+  });
+  let faltan=2;tierra.onload=astro.onload=()=>{if(!--faltan)arranca()};tierra.src="fondos/luna-tierra.webp?v=1";astro.src="fondos/luna-astronauta.webp?v=1";
 }
 /* cancha de noche: la hinchada de abajo salta, se mueven las banderas, caen papelitos, hay flashes y celulares en las tribunas y cada tanto se prende una bengala */
 function cancha(fx){

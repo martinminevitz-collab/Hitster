@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna).
  * Se fabrican acá, no son grabaciones de nadie: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -97,6 +97,20 @@ const HACER = {
     for (let t = 0; t < s; t += -Math.log(1 - R()) / 9) { const x = vacio(.03); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (.005 * SR)) * Math.min(1, i / 6); sumar(can, filtroCorto(x, entre(900, 2200), 1), t, entre(.05, .22), entre(-1, 1)); }
     for (let t = entre(2, 6); t < s; t += entre(7, 13)) { const n = Math.round(entre(.35, .6) * SR), x = new Float32Array(n), f = entre(1700, 2300); let fa = 0; for (let i = 0; i < n; i++) { const u = i / n; fa += PI2 * f * (1 + .22 * Math.sin(PI2 * u * .5)) / SR; x[i] = Math.sin(fa) * Math.min(1, u / .1, (1 - u) / .3); } sumar(can, x, t, entre(.012, .03), entre(-1, 1)); }
     sala(can, 1.9, 1.5, 2200); for (const c of ["L", "R"]) for (let i = 0; i < p[c].length; i++) p[c][i] += can[c][i];
+    return p;
+  },
+  /* la Luna: acordes largos y muy suaves que se funden, un soplido apenas, campanitas lejanas y algún bip de radio */
+  luna(s = 48) {
+    const p = pista(s), n = p.L.length, PASO = s / 4; // cuatro acordes; cada uno entra y sale de a poco, encima del vecino
+    const A = [[110, 164.81, 220, 277.18, 329.63], [98, 146.83, 220, 246.94, 293.66], [92.5, 138.59, 220, 277.18, 329.63], [87.31, 130.81, 220, 261.63, 329.63]];
+    A.forEach((ac, i) => ac.forEach((f, k) => { for (const des of [-.0016, .0017]) { const m = Math.round(PASO * 1.9 * SR), x = new Float32Array(m), fi = R() * PI2, vib = entre(.05, .12), g = .16 / (1 + k * .35);
+      for (let j = 0; j < m; j++) { const u = j / m, t = j / SR, e = Math.sin(Math.PI * u) ** 2, fa = PI2 * f * (1 + des) * t + fi + .5 * Math.sin(PI2 * vib * t); x[j] = (Math.sin(fa) + .22 * Math.sin(2 * fa + 1) + .07 * Math.sin(3 * fa)) * e * g; }
+      sumar(p, x, i * PASO, 1, (des < 0 ? -1 : 1) * (.25 + k * .13)); } }));
+    for (const c of ["L", "R"]) { const o = onda([1, 2, 3]), z = modular(filtro(filtro(ruido(s), "banda", 520, .7), "bajo", 900), u => .02 + .05 * o(u)); for (let i = 0; i < n; i++) p[c][i] += z[i]; }
+    const lejos = pista(s), campana = (f, v, t, pan) => { const x = vacio(3.2); for (let i = 0; i < x.length; i++) { const u = i / SR; x[i] = (Math.sin(PI2 * f * u) + .3 * Math.sin(PI2 * f * 2.01 * u) * Math.exp(-u * 2)) * Math.exp(-u * 1.5) * Math.min(1, u / .03) * v; } sumar(lejos, x, t, 1, pan); };
+    const N = [659.26, 880, 987.77, 1108.73, 1318.51]; for (let t = entre(2, 4); t < s - 2; t += entre(3.5, 7)) campana(N[Math.floor(R() * (Math.floor(t / PASO) === 3 ? 2 : 3))], entre(.05, .1), t, entre(-.8, .8));
+    for (const t of [15.5, 38]) for (const [d, f] of [[0, 1180], [.42, 1180]]) { const x = vacio(.13); for (let i = 0; i < x.length; i++) x[i] = Math.sin(PI2 * f * i / SR) * Math.min(1, i / 300, (x.length - i) / 300) * .035; sumar(lejos, x, t + d, 1, .5); }
+    sala(lejos, 3.4, 1.3, 2400); for (const c of ["L", "R"]) for (let i = 0; i < n; i++) p[c][i] += lejos[c][i];
     return p;
   },
   /* vagón: el ronroneo grave, las juntas de las vías (ta-tán… ta-tán) y la lluvia en la ventanilla */
