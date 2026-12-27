@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261227a">
+<link rel="stylesheet" href="menu.css?v=20261227b">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -498,7 +498,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261226h"></script>
-<script src="menu.js?v=20261226h"></script>
+<script src="menu.js?v=20261227b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -1375,9 +1375,9 @@ function railHTML(p,seat){
   const inner=on?currentLine(fit):riv?rivalLine(p,fit):p.timeline.map(id=>id===stolen
     ?lineCard(id,fit,'data-anchor="stolen"',"tilt",`--r:${jitter(id)};${ui.stealDone?"":"visibility:hidden"}`)
     :lineCard(id,fit,"","tilt",`--r:${jitter(id)}`)).join("");
-  return `<div class="rail ${on?"on":""} ${riv?"on riv":""} ${seat.vert?"vert":seat.T<110?"mini":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px">
+  return `<div class="rail ${on?"on":""} ${riv?"on riv":""} ${enRecta().includes(p.id)?"recta":""} ${seat.vert?"vert":seat.T<110?"mini":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px">
     <div class="row ${fit.slim?"tight":""}">${inner}</div>
-    <div class="tag">${caraHTML(p)}<span class="tg"><small>${riv?"Duelo":on?"Juega ahora":state.equipos?"Equipo":"Jugador"} · <span class="mono">${p.timeline.length}/${state.target}</span></small><b>${corona(p)}${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${tokensHTML(p.tokens)}<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>
+    <div class="tag">${caraHTML(p)}<span class="tg"><small>${riv?"Duelo":enRecta().includes(p.id)?"¡Le falta una!":on?"Juega ahora":state.equipos?"Equipo":"Jugador"} · <span class="mono">${p.timeline.length}/${state.target}</span></small><b>${corona(p)}${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${tokensHTML(p.tokens)}<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>
   </div>`;
 }
 
@@ -1598,9 +1598,9 @@ function viewGame(){
   const d=((target-ui.angle)%360+540)%360-180;
   stageAngle=ui.angle+d;
   const cw=Math.max(40,Math.min(84,(g.wide?g.h/1.9:g.h/4.4)));
-  return `<button class="quit" data-act="quit">Salir</button>
+  return `${enRecta().length?`<div class="recta-fx" aria-hidden="true"></div>`:""}<button class="quit" data-act="quit">Salir</button>
     <div class="quitizq">${vista()==="mesa"?`<button class="quit orient" data-act="orientgame" title="Cambiar cómo miran las cartas">${orient()==="abajo"?"Cartas: a cada uno":"Cartas: abajo"}</button>`:""}
-<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${AMB[state.fondo]?`<button class="quit amb" data-act="ambgame" aria-pressed="${ambOn()}" aria-label="Sonido de fondo" title="Sonido de fondo">${ambOn()?"🔊":"🔇"}</button>`:""}${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
+<button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${AMB[state.fondo]||enRecta().length?`<button class="quit amb" data-act="ambgame" aria-pressed="${ambOn()}" aria-label="Sonido de fondo" title="Sonido de fondo">${ambOn()?"🔊":"🔇"}</button>`:""}${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
     ${state.players.map((p,i)=>railHTML(p,seats[i])).join("")}
     <div class="stage ${g.wide?"wide":""}" id="stage" style="left:${g.cx-g.w/2}px;top:${g.cy-g.h/2}px;width:${g.w}px;height:${g.h}px;--rot:${ui.angle}deg;--cw:${cw}px">${stageInner(cw)}</div>
     ${modalHTML(target)}`;
@@ -1713,10 +1713,22 @@ function entrarCentro(){
 const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24]};
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"}catch(e){return true}};
 const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
+/* Recta final: a quién le falta una sola carta para ganar. Se mira durante el turno y al dar vuelta la carta queda igual, para no adelantar el resultado */
+function enRecta(){
+  if(!state||state.phase==="win")return [];
+  if(state.phase==="turn"||!ui.recta)ui.recta=state.players.filter(p=>p.timeline.length===state.target-1).map(p=>p.id);
+  return ui.recta;
+}
+const latiendo=()=>!!state&&!ui.screen&&state.phase==="turn"&&enRecta().includes(cur().id)&&ambOn()&&!document.hidden&&!algoSuena();
+/* un latido suave: dos golpes graves, el segundo más flojo */
+function latido(x,t){
+  for(const[d,v,h]of[[0,.24,92],[.27,.15,78]]){const o=x.createOscillator(),g=x.createGain();o.type="triangle";o.frequency.setValueAtTime(h,t+d);o.frequency.exponentialRampToValueAtTime(h*.55,t+d+.16);
+    g.gain.setValueAtTime(.0001,t+d);g.gain.exponentialRampToValueAtTime(v,t+d+.018);g.gain.exponentialRampToValueAtTime(.0001,t+d+.24);o.connect(g);g.connect(x.destination);o.start(t+d);o.stop(t+d+.26)}
+}
 const algoSuena=()=>{const a=ui.audio&&ui.audio.st;return a==="loading"||a==="playing"||ui.vid==="loading"||ui.vid==="playing"||!!(vozAudio&&!vozAudio.paused&&!vozAudio.ended)||!!(window.speechSynthesis&&speechSynthesis.speaking)||[...document.querySelectorAll("video")].some(v=>!v.muted&&!v.paused&&!v.ended)};
 function ambiente(){
   const f=state&&ui.screen!=="menu"&&AMB[fondoPuesto]&&ambOn()&&!document.hidden?fondoPuesto:null,C=window.AudioContext||window.webkitAudioContext;
-  if(!C||!f&&!amb.ctx)return;
+  const lat=latiendo();if(!C||!f&&!lat&&!amb.ctx)return;
   if(!amb.ctx)amb.ctx=new C();const x=amb.ctx;
   if(amb.de!==f&&(f||document.hidden===false)){ // cambió el fondo: el anterior se va apagando
     if(amb.src){const v=amb.vol,o=amb.src;v.gain.setTargetAtTime(0,x.currentTime,.25);setTimeout(()=>{try{o.stop()}catch(e){}},1500)}
@@ -1726,11 +1738,12 @@ function ambiente(){
   const b=f&&amb.bufs[f];
   if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);n.start(0,.5+Math.random()*AMB[f][0]);amb.src=n;amb.vol=v;amb.meta=0}
   const meta=f&&!algoSuena()?AMB[f][1]:0;
-  if(meta){amb.quieto=0;if(x.state!=="running")x.resume().catch(()=>{})}else if(x.state==="running"&&++amb.quieto>16)x.suspend(); // si no hay nada que oír, no gasta
+  if(lat&&x.state==="running"){const h=x.currentTime;if((amb.lat||0)<h+.25){const t=Math.max(h+.03,amb.lat||0);latido(x,t);amb.lat=t+1.1}}
+  if(meta||lat){amb.quieto=0;if(x.state!=="running")x.resume().catch(()=>{})}else if(x.state==="running"&&++amb.quieto>16)x.suspend(); // si no hay nada que oír, no gasta
   if(amb.vol&&meta!==amb.meta){amb.meta=meta;amb.vol.gain.cancelScheduledValues(x.currentTime);amb.vol.gain.setTargetAtTime(meta,x.currentTime,meta?.9:.12)} // vuelve de a poco y se calla rápido
 }
 setInterval(ambiente,200);
-document.addEventListener("pointerdown",()=>{if(amb.ctx&&amb.ctx.state!=="running"&&amb.meta)amb.ctx.resume().catch(()=>{})},true); // los navegadores piden un toque antes de dejar sonar algo
+document.addEventListener("pointerdown",()=>{if(amb.ctx&&amb.ctx.state!=="running"&&(amb.meta||latiendo()))amb.ctx.resume().catch(()=>{})},true); // los navegadores piden un toque antes de dejar sonar algo
 function guardarFondo(f){try{localStorage.setItem(FONDO_KEY,f)}catch(e){}}
 let fondoPuesto=null;
 function ponerFondo(f){
@@ -2363,7 +2376,7 @@ function render(){
   if(campeon&&!ui.campSono){const vs=[...$app.querySelectorAll(".fxl video")];ui.campSono=true;if(vs.length){callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}}
   else if(!campeon&&state&&state.phase==="win"&&!state.festejoSono){const vs=[...$app.querySelectorAll(".fxl video")];if(vs.length){state.festejoSono=true;callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
   ui.lastCurrent=inGame?state.current:null;
-  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win")cartel(cur(),state.equipos?"Le toca al equipo":"Le toca a","",1500)},turno?250:0);
+  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win")cartel(cur(),enRecta().includes(cur().id)?"¡A una carta de ganar!":state.equipos?"Le toca al equipo":"Le toca a",enRecta().includes(cur().id)?"recta":"",1500)},turno?250:0);
   if(turno){
     // la mesa gira: cada línea viaja en arco alrededor del centro, todas en el mismo sentido
     const box=$app.getBoundingClientRect(),cx=box.left+box.width/2,cy=box.top+box.height/2;

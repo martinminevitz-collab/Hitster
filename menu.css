@@ -597,3 +597,12 @@ body .card.oro.flipwrap{box-shadow:none}
 .card.xoro{box-shadow:0 0 0 3px #F5C542,0 3px 8px var(--shadow)}
 .esprev .card{text-align:left;color:#1A1712}
 @keyframes cxt{from{opacity:0;transform:translateY(8px)}}
+/* Recta final: a alguien le falta una sola carta */
+.recta-fx{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 50%,transparent 45%,rgba(0,0,0,.62));animation:rectafx 1.1s ease-in-out infinite}
+@keyframes rectafx{0%,60%,100%{opacity:.82}12%{opacity:1}}
+body .rail.recta::before{content:"";position:absolute;inset:-4px 0 0;pointer-events:none;background:radial-gradient(ellipse 60% 75% at 50% 70%,rgba(255,200,60,.4),transparent 75%);animation:rectabr 1.1s ease-in-out infinite}
+@keyframes rectabr{0%,60%,100%{opacity:.6}12%{opacity:1}}
+body .rail.recta .tag{box-shadow:0 0 0 2px #F5C542,0 0 20px rgba(245,197,66,.55)}
+body .rail.recta .tag .tg small{color:#FFD54A}
+@media (prefers-reduced-motion:reduce){.recta-fx,body .rail.recta::before{animation:none}}
+.cartel.recta small{color:#FFD54A;opacity:1}
