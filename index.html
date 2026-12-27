@@ -1144,7 +1144,8 @@ function reveal(){
   if(fits(tl,state.placement,y)){insertSorted(a.timeline,state.card);anota(a,"ok");r={type:"active",pid:a.id}}
   else{
     const w=state.challenges.find(c=>fits(tl,c.slot,y));
-    if(w){insertSorted(P(w.pid).timeline,state.card);anota(P(w.pid),"robos");r={type:"challenger",pid:w.pid}}
+    if(w){insertSorted(P(w.pid).timeline,state.card);anota(P(w.pid),"robos");r={type:"challenger",pid:w.pid,dev:state.challenges.filter(c=>fits(tl,c.slot,y)).map(c=>c.pid)};
+      r.dev.forEach(i=>{const p=P(i);p.tokens=Math.min(maxTok(),p.tokens+1)})} // el que acierta el Hitster recupera la ficha
     else{state.discard.push(state.card);r={type:"none"}}
   }
   state.result=r;efectoEsp(a,r.type==="active");state.phase="reveal";ui.flipDone=false;ui.stealDone=r.type!=="challenger";render();if(ui.extraEspera==null)playReveal();
@@ -1413,7 +1414,7 @@ function railHTML(p,seat){
     :lineCard(id,fit,"","tilt",`--r:${jitter(id)}`)).join("");
   return `<div class="rail ${on?"on":""} ${riv?"on riv":""} ${enRecta().includes(p.id)?"recta":""} ${seat.vert?"vert":seat.T<110?"mini":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px">
     <div class="row ${fit.slim?"tight":""}">${inner}</div>
-    <div class="tag">${caraHTML(p)}<span class="tg"><small>${riv?"Duelo":enRecta().includes(p.id)?"¡Le falta una!":on?"Juega ahora":state.equipos?"Equipo":"Jugador"} · <span class="mono">${p.timeline.length}/${state.target}</span></small><b>${corona(p)}${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${tokensHTML(p.tokens)}<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>
+    <div class="tag">${caraHTML(p)}<span class="tg"><small>${riv?"Duelo":enRecta().includes(p.id)?"¡Le falta una!":on?"Juega ahora":state.equipos?"Equipo":"Jugador"} · <span class="mono">${p.timeline.length}/${state.target}</span></small><b>${corona(p)}${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${tokensHTML(p.tokens-(state.phase==="reveal"&&!ui.stealDone&&state.result&&state.result.dev&&state.result.dev.includes(p.id)?1:0))}<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>
   </div>`;
 }
 
@@ -1444,7 +1445,7 @@ function stageInner(cw){
     const usado=(state.guess===true?1:0)+(state.guessMovie===true?1:0),sinLugar=v=>v!==true&&usado>=room; // no se puede pasar de 5
     let head,cls;
     if(r.type==="active"){head=`¡Bien! ${esc(a.name)} se la queda.`;cls="ok"}
-    else if(r.type==="challenger"){head=`Le erró. ${esc(P(r.pid).name)} ganó el Hitster y se la lleva.`;cls="ko"}
+    else if(r.type==="challenger"){head=`Le erró. ${esc(P(r.pid).name)} ganó el Hitster: se la lleva y recupera la ficha.`;cls="ko"}
     else if(r.type==="rival"){head=`Le erró. ${esc(P(r.pid).name)} ganó el duelo y se la lleva.`;cls="ko"}
     else if(duelo()&&r.type==="none"){head="Erraron los dos. Carta afuera.";cls="ko"}
     else{head=`Le erró${state.challenges.length?" y el Hitster tampoco pegó":""}. Carta afuera.`;cls="ko"}
@@ -1563,7 +1564,7 @@ function viewSetup(){
     <ul class="rules">
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
       <li>En tu turno aparece algo que pasó, como un titular de diario. Léanlo en voz alta y tocá <b>en qué año va</b> en tu línea. Si acertás, te la quedás.</li>
-      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
+      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, apuesta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se lleva la carta y recupera la ficha. Si no, la pierde.</li>
       <li>Si antes de darla vuelta decís <b>el año exacto</b>, ganás 1 ficha. Máximo ${maxTok()}.</li>
       <li>Con fichas también podés <b>saltear una carta</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
     </ul>
@@ -1573,7 +1574,7 @@ function viewSetup(){
     <ul class="rules">
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
       <li>En tu turno suena una frase famosa, que se corta justo antes del final. Tocás <b>en qué año va</b> en tu línea. Si acertás, te la quedás.</li>
-      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
+      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, apuesta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se lleva la carta y recupera la ficha. Si no, la pierde.</li>
       <li>Si antes de darla vuelta <b>completás la frase</b>, ganás 1 ficha. Si además decís <b>quién la dijo</b>, otra más (en el mazo de Maradona, en vez de quién: <b>dónde o cuándo</b> la dijo). Máximo ${maxTok()}.</li>
       <li>Con fichas también podés <b>saltear una frase</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
     </ul>
@@ -1583,7 +1584,7 @@ function viewSetup(){
     <ul class="rules">
       <li>En cada turno puede tocar una <b>canción</b>, una <b>frase</b> o <b>algo que pasó</b>. Salen parejas, y van todas en la misma línea del tiempo.</li>
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
-      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
+      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, apuesta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se lleva la carta y recupera la ficha. Si no, la pierde.</li>
       <li>Ganás fichas así. <b>Canción:</b> 1 por decir tema y artista. <b>Frase:</b> 1 por completarla y otra por la pregunta que aparece. <b>Hecho:</b> 1 por decir el año exacto. Máximo ${maxTok()}.</li>
       <li>Con fichas también podés <b>saltear una carta</b> (1) o <b>canjear ${costoCanje()}</b> por una carta que entra directo a tu línea.</li>
     </ul>
@@ -1593,7 +1594,7 @@ function viewSetup(){
     <ul class="rules">
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
       <li>En tu turno suena un tema y tocás <b>dónde va</b> en tu línea. Si acertás, te la quedás.</li>
-      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, gasta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se la lleva él.</li>
+      <li>Si alguien no está de acuerdo, toca <b>Hitster</b>, apuesta 1 ficha y elige otro lugar. Si el que jugaba le erró y el del Hitster acertó, se lleva la carta y recupera la ficha. Si no, la pierde.</li>
       <li>Si decís <b>tema y artista</b> antes de darla vuelta, ganás 1 ficha (máximo ${maxTok()}).</li>
       <li>En los mazos de películas, series, dibujitos y videojuegos (no en las mezclas), si además decís <b>de dónde es</b> (la película, la serie, el dibujito o el juego), ganás otra ficha.</li>
       <li>Con fichas también podés <b>saltear un tema</b> (1) o <b>canjear 3</b> por una carta que entra directo a tu línea.</li>
@@ -1648,7 +1649,7 @@ function modalHTML(rot){
   const a=cur();
   const el=state.players.filter(p=>p.id!==a.id&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
   return `<div class="modal" data-act="closemodal"><div class="sheet" style="--rot:${rot}deg" role="dialog" aria-modal="true" aria-label="¿Quién cantó Hitster?">
-    <h3>¡Hitster!</h3><p class="soft" style="margin:0">¿Quién lo gritó primero? Gasta 1 ficha.</p>
+    <h3>¡Hitster!</h3><p class="soft" style="margin:0">¿Quién lo gritó primero? Apuesta 1 ficha: si acierta, la recupera.</p>
     <div class="who">${el.map(p=>`<button class="btn" style="--pc:${p.color}" data-act="pick" data-pid="${p.id}"><b>${esc(p.name)}</b>${tokensHTML(p.tokens)}</button>`).join("")}</div>
     <div><button class="btn small" data-act="closemodal">Cancelar</button></div>
   </div></div>`;
@@ -2548,6 +2549,8 @@ function steal(){
   ui.stealT=null;
   if(!state||state.phase!=="reveal"||ui.stealDone)return;
   ui.stealDone=true;
+  // la ficha que recupera se prende recién ahora, para no adelantar el resultado
+  for(const i of (state.result&&state.result.dev)||[]){const f=[...document.querySelectorAll(`.rail[data-pid="${i}"] .tokens i`)][P(i).tokens-1];if(f){f.classList.add("f");if(!reduce)f.animate([{transform:"scale(1)"},{transform:"scale(2.4)"},{transform:"scale(1)"}],{duration:900,easing:"ease-out"})}}
   if(state.result&&state.result.type==="challenger"){const l=P(state.result.pid),q=conAcomp(state.equipos?deEquipo(l,"robo"):l.name,"robo"),v=q&&Ranking.video(q,"robo");cartel(l,"¡Hitster! Se la robó","robo"+(v?" toca":""),v?2500:2000,"robo",q!==l.name?q:null)}
   const src=document.querySelector('[data-anchor="reveal"]'),dst=document.querySelector('[data-anchor="stolen"]');
   if(reduce||!src||!dst){render();return}
