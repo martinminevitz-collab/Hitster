@@ -9,6 +9,10 @@
    "nombre": "Argentina"
   },
   {
+   "id": "hechos-argentinos-mundo",
+   "nombre": "Argentinos por el mundo"
+  },
+  {
    "id": "hechos-bodas",
    "nombre": "Bodas, romances y divorcios"
   },
@@ -1649,6 +1653,984 @@
    "voz": "voz/hechos-argentina-065.mp3?h=861354d7"
   },
   {
+   "id": "hechos-argentinos-mundo-001",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El primer Nobel argentino",
+   "anio": 1936,
+   "titular": "Carlos Saavedra Lamas gana el Nobel de la Paz: es el primer Nobel de América Latina",
+   "dato": "Fue por ayudar a terminar la guerra entre Bolivia y Paraguay.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-001.mp3?h=aad0f70d"
+  },
+  {
+   "id": "hechos-argentinos-mundo-002",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Nobel para Pérez Esquivel",
+   "anio": 1980,
+   "titular": "Adolfo Pérez Esquivel gana el Nobel de la Paz",
+   "dato": "Fue por defender los derechos humanos en plena dictadura.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-002.mp3?h=695f98d3"
+  },
+  {
+   "id": "hechos-argentinos-mundo-003",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El corazón de Liotta",
+   "anio": 1969,
+   "titular": "Le ponen a un paciente el primer corazón artificial, creado con un médico argentino",
+   "dato": "Era Domingo Liotta. Fue en Houston, Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-003.mp3?h=cee73972"
+  },
+  {
+   "id": "hechos-argentinos-mundo-004",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El stent de Palmaz",
+   "anio": 1988,
+   "titular": "El argentino Julio Palmaz patenta en Estados Unidos el stent, que abre arterias tapadas",
+   "dato": "Dicen que lo empezó a probar en el garaje de su casa.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-004.mp3?h=fcbcd3e8",
+   "decir": "El argentino Julio Palmás patenta en Estados Unidos el estént, que abre arterias tapadas"
+  },
+  {
+   "id": "hechos-argentinos-mundo-005",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Abel de Caffarelli",
+   "anio": 2023,
+   "titular": "Luis Caffarelli es el primer latinoamericano en ganar el Abel, el «Nobel» de la matemática",
+   "dato": "Se especializa en ecuaciones muy difíciles.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-005.mp3?h=8d0f24dc",
+   "decir": "Luis Cafaréli es el primer latinoamericano en ganar el Abel, el «Nobel» de la matemática"
+  },
+  {
+   "id": "hechos-argentinos-mundo-006",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La idea de Maldacena",
+   "anio": 1997,
+   "titular": "El físico argentino Juan Maldacena publica una idea que revoluciona el estudio del universo",
+   "dato": "Al año siguiente, los físicos la festejaron cantando su propia versión de la «Macarena».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-006.mp3?h=d51ad4d0",
+   "decir": "El físico argentino Juan Maldaséna publica una idea que revoluciona el estudio del universo"
+  },
+  {
+   "id": "hechos-argentinos-mundo-007",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Un porteño en la NASA",
+   "anio": 1996,
+   "titular": "La NASA elige como astronauta a Frank Caldeiro, nacido en Buenos Aires",
+   "dato": "Nunca llegó a viajar al espacio.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-007.mp3?h=6366c7e0",
+   "decir": "La Nasa elige como astronauta a Frank Caldéiro, nacido en Buenos Aires"
+  },
+  {
+   "id": "hechos-argentinos-mundo-008",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Pelli y las Petronas",
+   "anio": 1998,
+   "titular": "Las torres Petronas, del tucumano César Pelli, pasan a ser oficialmente las más altas del mundo",
+   "dato": "Están en Malasia.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-008.mp3?h=4ba45d3a",
+   "decir": "Las torres Petrónas, del tucumano César Péli, pasan a ser oficialmente las más altas del mundo"
+  },
+  {
+   "id": "hechos-argentinos-mundo-009",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Mercado Libre en Nueva York",
+   "anio": 2007,
+   "titular": "Mercado Libre empieza a cotizar en la bolsa de Nueva York",
+   "dato": "Fue la primera empresa latinoamericana de tecnología en el Nasdaq.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-009.mp3?h=e0821c0c"
+  },
+  {
+   "id": "hechos-argentinos-mundo-010",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Moreno Ocampo en La Haya",
+   "anio": 2003,
+   "titular": "Un argentino asume como primer fiscal de la Corte Penal Internacional",
+   "dato": "Era Luis Moreno Ocampo, el del Juicio a las Juntas.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-010.mp3?h=2ffc51fc"
+  },
+  {
+   "id": "hechos-argentinos-mundo-011",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Grossi y la energía atómica",
+   "anio": 2019,
+   "titular": "Eligen al argentino Rafael Grossi para dirigir el organismo mundial de energía atómica",
+   "dato": "Es el que controla las centrales nucleares del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-011.mp3?h=87367ce9",
+   "decir": "Eligen al argentino Rafael Grósi para dirigir el organismo mundial de energía atómica"
+  },
+  {
+   "id": "hechos-argentinos-mundo-012",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Bouchard en California",
+   "anio": 1818,
+   "titular": "Hipólito Bouchard toma Monterrey, en California, y flamea la bandera argentina",
+   "dato": "Duró unos seis días.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-012.mp3?h=e2221d78",
+   "decir": "Hipólito Buchár toma Monterrey, en California, y flamea la bandera argentina"
+  },
+  {
+   "id": "hechos-argentinos-mundo-013",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "San Martín en Perú",
+   "anio": 1821,
+   "titular": "San Martín declara la independencia del Perú",
+   "dato": "Fue en la Plaza de Armas de Lima.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-013.mp3?h=55416c5f"
+  },
+  {
+   "id": "hechos-argentinos-mundo-014",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "San Martín en Chile",
+   "anio": 1817,
+   "titular": "San Martín cruza los Andes y gana la batalla de Chacabuco",
+   "dato": "Cruzó con más de cinco mil hombres.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-014.mp3?h=e433bf76"
+  },
+  {
+   "id": "hechos-argentinos-mundo-015",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Vito Dumas",
+   "anio": 1942,
+   "titular": "El navegante Vito Dumas zarpa solo a dar la vuelta al mundo en velero",
+   "dato": "Lo hizo en plena Segunda Guerra, por los mares más bravos.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-015.mp3?h=e6bdc828"
+  },
+  {
+   "id": "hechos-argentinos-mundo-016",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El cruce de Abertondo",
+   "anio": 1961,
+   "titular": "Antonio Abertondo es el primero en cruzar el Canal de la Mancha ida y vuelta a nado",
+   "dato": "Nadó más de 43 horas.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-016.mp3?h=fedb06f4"
+  },
+  {
+   "id": "hechos-argentinos-mundo-017",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Gardel en París",
+   "anio": 1928,
+   "titular": "Carlos Gardel debuta en París",
+   "dato": "Sus discos se agotaban en las vidrieras.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-017.mp3?h=fd1ae593"
+  },
+  {
+   "id": "hechos-argentinos-mundo-018",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Gardel en Nueva York",
+   "anio": 1935,
+   "titular": "Se estrena «El día que me quieras», la película que Gardel filmó en Nueva York",
+   "dato": "En una escena aparece un Astor Piazzolla de 13 años, de canillita.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-018.mp3?h=bb7d81ae"
+  },
+  {
+   "id": "hechos-argentinos-mundo-019",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El tango de Perfume de mujer",
+   "anio": 1992,
+   "titular": "Al Pacino baila «Por una cabeza», el tango de Gardel, en «Perfume de mujer»",
+   "dato": "Ganó el Oscar por ese papel.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-019.mp3?h=2d770c78",
+   "decir": "Al Pachíno baila «Por una cabeza», el tango de Gardel, en «Perfume de mujer»"
+  },
+  {
+   "id": "hechos-argentinos-mundo-020",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Libertango",
+   "anio": 1974,
+   "titular": "Astor Piazzolla graba «Libertango» en Italia",
+   "dato": "Es uno de los tangos más versionados del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-020.mp3?h=c41f0b39",
+   "decir": "Astor Piazzolla graba «Libertángo» en Italia"
+  },
+  {
+   "id": "hechos-argentinos-mundo-021",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Misión: Imposible",
+   "anio": 1966,
+   "titular": "Se estrena la serie «Misión: Imposible», con música del argentino Lalo Schifrin",
+   "dato": "Es la misma música que usan las películas de Tom Cruise.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-021.mp3?h=2bf1246f",
+   "decir": "Se estrena la serie «Misión: Imposible», con música del argentino Lalo Shífrin"
+  },
+  {
+   "id": "hechos-argentinos-mundo-022",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Oscar de Schifrin",
+   "anio": 2018,
+   "titular": "Le dan a Lalo Schifrin un Oscar honorífico por toda su carrera",
+   "dato": "Se lo entregó Clint Eastwood.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-022.mp3?h=b5f63c14",
+   "decir": "Le dan a Lalo Shífrin un Oscar honorífico por toda su carrera"
+  },
+  {
+   "id": "hechos-argentinos-mundo-023",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El primer Oscar de Santaolalla",
+   "anio": 2006,
+   "titular": "Gustavo Santaolalla gana su primer Oscar, por la música de «Secreto en la montaña»",
+   "dato": "Al año siguiente ganó otro, por «Babel».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-023.mp3?h=17c1c689"
+  },
+  {
+   "id": "hechos-argentinos-mundo-024",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Santaolalla y los videojuegos",
+   "anio": 2013,
+   "titular": "Sale «The Last of Us», el videojuego con música de Santaolalla",
+   "dato": "También hizo la música de la serie.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-024.mp3?h=e82ba8ae",
+   "decir": "Sale «De Last of As», el videojuego con música de Santaolalla"
+  },
+  {
+   "id": "hechos-argentinos-mundo-025",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Dos Oscar en una noche",
+   "anio": 1996,
+   "titular": "Luis Bacalov gana el Oscar por la música de «El cartero»",
+   "dato": "Esa misma noche ganó otro argentino: Eugenio Zanetti, director de arte.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-025.mp3?h=a3da3bd7",
+   "decir": "Luis Bacálov gana el Oscar por la música de «El cartero»"
+  },
+  {
+   "id": "hechos-argentinos-mundo-026",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Oscar de Birdman",
+   "anio": 2015,
+   "titular": "Dos argentinos ganan el Oscar por escribir «Birdman»",
+   "dato": "Eran Armando Bó y Nicolás Giacobone, que son primos.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-026.mp3?h=2f80aaaa",
+   "decir": "Dos argentinos ganan el Oscar por escribir «Bérdman»"
+  },
+  {
+   "id": "hechos-argentinos-mundo-027",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Norma Aleandro nominada",
+   "anio": 1988,
+   "titular": "Nominan a Norma Aleandro al Oscar como actriz de reparto",
+   "dato": "Fue por «Gaby», donde hacía de niñera mexicana.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-027.mp3?h=c1147bbe"
+  },
+  {
+   "id": "hechos-argentinos-mundo-028",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Bérénice Bejo",
+   "anio": 2012,
+   "titular": "Nominan al Oscar a Bérénice Bejo, nacida en Buenos Aires, por la película muda «El artista»",
+   "dato": "Se fue a Francia a los tres años.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-028.mp3?h=0142caba",
+   "decir": "Nominan al Oscar a Berenís Beyó, nacida en Buenos Aires, por la película muda «El artista»"
+  },
+  {
+   "id": "hechos-argentinos-mundo-029",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La Julieta porteña",
+   "anio": 1968,
+   "titular": "Se estrena «Romeo y Julieta» con una Julieta nacida en Buenos Aires",
+   "dato": "Era Olivia Hussey, que la filmó siendo adolescente.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-029.mp3?h=72044de5"
+  },
+  {
+   "id": "hechos-argentinos-mundo-030",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Anya Taylor-Joy",
+   "anio": 2021,
+   "titular": "Anya Taylor-Joy, que se crió en Buenos Aires, gana el Globo de Oro por «Gambito de dama»",
+   "dato": "Hasta los ocho años hablaba solo español.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-030.mp3?h=0096223b",
+   "decir": "Ánia Téilor Yói, que se crió en Buenos Aires, gana el Globo de Oro por «Gambito de dama»"
+  },
+  {
+   "id": "hechos-argentinos-mundo-031",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Argerich gana el Chopin",
+   "anio": 1965,
+   "titular": "La pianista Martha Argerich gana el concurso Chopin en Varsovia",
+   "dato": "Tenía 23 años.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-031.mp3?h=b988f95f",
+   "decir": "La pianista Marta Árguerich gana el concurso Shopán en Varsovia"
+  },
+  {
+   "id": "hechos-argentinos-mundo-032",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La orquesta de Barenboim",
+   "anio": 1999,
+   "titular": "Daniel Barenboim crea una orquesta con músicos árabes e israelíes",
+   "dato": "La fundó con el escritor palestino Edward Said.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-032.mp3?h=ce32c0fb",
+   "decir": "Daniel Bárenboim crea una orquesta con músicos árabes e israelíes"
+  },
+  {
+   "id": "hechos-argentinos-mundo-033",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Bocca en Moscú",
+   "anio": 1985,
+   "titular": "Julio Bocca gana la medalla de oro en el concurso de ballet de Moscú",
+   "dato": "Tenía 18 años.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-033.mp3?h=67e04c09"
+  },
+  {
+   "id": "hechos-argentinos-mundo-034",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El bolero de Donn",
+   "anio": 1981,
+   "titular": "Jorge Donn baila el «Bolero» de Ravel en la película «Los unos y los otros»",
+   "dato": "Bailaba descalzo sobre una mesa roja.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-034.mp3?h=475dbd16",
+   "decir": "Jorge Don baila el «Bolero» de Ravél en la película «Los unos y los otros»"
+  },
+  {
+   "id": "hechos-argentinos-mundo-035",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Marianela Núñez",
+   "anio": 2002,
+   "titular": "Marianela Núñez llega a primera bailarina del Royal Ballet de Londres",
+   "dato": "Se había ido sola a Londres de adolescente.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-035.mp3?h=975ed763",
+   "decir": "Marianela Núñez llega a primera bailarina del Róyal Balé de Londres"
+  },
+  {
+   "id": "hechos-argentinos-mundo-036",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Sandro en Nueva York",
+   "anio": 1970,
+   "titular": "Sandro canta en el Madison Square Garden y lo pasan por satélite",
+   "dato": "Fue uno de los primeros latinos en llenarlo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-036.mp3?h=6b900a94",
+   "decir": "Sandro canta en el Mádison Skuér Gárden y lo pasan por satélite"
+  },
+  {
+   "id": "hechos-argentinos-mundo-037",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Grammy de los Cadillacs",
+   "anio": 1998,
+   "titular": "Los Fabulosos Cadillacs ganan el primer Grammy al mejor disco de rock latino",
+   "dato": "Fue por «Fabulosos Calavera».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-037.mp3?h=f13245a2",
+   "decir": "Los Fabulosos Cadillacs ganan el primer Grámi al mejor disco de rock latino"
+  },
+  {
+   "id": "hechos-argentinos-mundo-038",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Duki en el Bernabéu",
+   "anio": 2024,
+   "titular": "Duki llena el Santiago Bernabéu, en Madrid",
+   "dato": "Fueron unas 65 mil personas.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-038.mp3?h=e8bf4fcd",
+   "decir": "Dúki llena el Santiago Bernabéu, en Madrid"
+  },
+  {
+   "id": "hechos-argentinos-mundo-039",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Ca7riel y Paco Amoroso",
+   "anio": 2024,
+   "titular": "Ca7riel y Paco Amoroso graban su Tiny Desk y se hacen virales en todo el mundo",
+   "dato": "Lo grabaron en una oficina de Washington.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-039.mp3?h=1c91627d",
+   "decir": "Catriél y Paco Amoroso graban su Táini Desk y se hacen virales en todo el mundo"
+  },
+  {
+   "id": "hechos-argentinos-mundo-040",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Evita, el musical",
+   "anio": 1978,
+   "titular": "Se estrena en Londres el musical «Evita»",
+   "dato": "Lo escribieron Andrew Lloyd Webber y Tim Rice.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-040.mp3?h=3c1aad53"
+  },
+  {
+   "id": "hechos-argentinos-mundo-041",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Tango en Broadway",
+   "anio": 1985,
+   "titular": "El espectáculo «Tango argentino» llega a Broadway",
+   "dato": "Puso de moda aprender tango en todo el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-041.mp3?h=6645e786",
+   "decir": "El espectáculo «Tango argentino» llega a Bróduei"
+  },
+  {
+   "id": "hechos-argentinos-mundo-042",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El tango, patrimonio",
+   "anio": 2009,
+   "titular": "La Unesco declara al tango patrimonio de la humanidad",
+   "dato": "Lo pidieron juntos Argentina y Uruguay.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-042.mp3?h=9032100a"
+  },
+  {
+   "id": "hechos-argentinos-mundo-043",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "De la Guarda en Nueva York",
+   "anio": 1998,
+   "titular": "Los argentinos de De la Guarda estrenan en Nueva York su show colgados del techo",
+   "dato": "Estuvo seis años en cartel.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-043.mp3?h=5457eba3",
+   "decir": "Los argentinos de De la Guarda estrenan en Nueva York su shóu colgados del techo"
+  },
+  {
+   "id": "hechos-argentinos-mundo-044",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Mirazur",
+   "anio": 2019,
+   "titular": "El restaurante del platense Mauro Colagreco es elegido el mejor del mundo",
+   "dato": "Es Mirazur, en el sur de Francia.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-044.mp3?h=464949cd",
+   "decir": "El restaurante del platense Mauro Colagréco es elegido el mejor del mundo"
+  },
+  {
+   "id": "hechos-argentinos-mundo-045",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Borges y Beckett",
+   "anio": 1961,
+   "titular": "Borges comparte el premio Formentor con Samuel Beckett y se hace conocido en el mundo",
+   "dato": "Después lo tradujeron a muchísimos idiomas.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-045.mp3?h=6c0f111b",
+   "decir": "Borges comparte el premio Formentór con Sámiuel Béket y se hace conocido en el mundo"
+  },
+  {
+   "id": "hechos-argentinos-mundo-046",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Cervantes de Borges",
+   "anio": 1979,
+   "titular": "Borges gana el premio Cervantes, el más importante en español",
+   "dato": "Lo compartió con el poeta Gerardo Diego.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-046.mp3?h=c616f30e"
+  },
+  {
+   "id": "hechos-argentinos-mundo-047",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Cervantes de Sabato",
+   "anio": 1984,
+   "titular": "Ernesto Sabato gana el premio Cervantes",
+   "dato": "Ese año también entregó el informe «Nunca más».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-047.mp3?h=12b1a640"
+  },
+  {
+   "id": "hechos-argentinos-mundo-048",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Quino, premiado en España",
+   "anio": 2014,
+   "titular": "Quino gana el premio Príncipe de Asturias, cuando Mafalda cumple 50 años",
+   "dato": "Mafalda tiene una estatua en Oviedo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-048.mp3?h=f42aaeeb"
+  },
+  {
+   "id": "hechos-argentinos-mundo-049",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Les Luthiers premiados",
+   "anio": 2017,
+   "titular": "Les Luthiers ganan el premio Princesa de Asturias",
+   "dato": "Ese año cumplían 50 años.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-049.mp3?h=aa7dd697",
+   "decir": "Le Lutiérs ganan el premio Princesa de Asturias"
+  },
+  {
+   "id": "hechos-argentinos-mundo-050",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Samanta Schweblin",
+   "anio": 2022,
+   "titular": "Samanta Schweblin gana el National Book Award, uno de los grandes premios de Estados Unidos",
+   "dato": "Fue por los cuentos de «Siete casas vacías».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-050.mp3?h=3cc07af2",
+   "decir": "Samanta Shuéblin gana el Náshonal Buk Auórd, uno de los grandes premios de Estados Unidos"
+  },
+  {
+   "id": "hechos-argentinos-mundo-051",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La deuda en choclos",
+   "anio": 1985,
+   "titular": "Marta Minujín le paga a Andy Warhol la deuda externa argentina con choclos",
+   "dato": "Lo hicieron para una serie de fotos en Nueva York.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-051.mp3?h=dc2257f0",
+   "decir": "Marta Minujín le paga a Ándi Uórjol la deuda externa argentina con choclos"
+  },
+  {
+   "id": "hechos-argentinos-mundo-052",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Partenón de libros en Alemania",
+   "anio": 2017,
+   "titular": "Marta Minujín arma en Alemania un Partenón gigante con libros prohibidos",
+   "dato": "La primera versión la había hecho en Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-052.mp3?h=daff0ede"
+  },
+  {
+   "id": "hechos-argentinos-mundo-053",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Berni en Venecia",
+   "anio": 1962,
+   "titular": "Antonio Berni gana un gran premio en la Bienal de Venecia",
+   "dato": "Fue con sus obras de Juanito Laguna.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-053.mp3?h=81ad2a16"
+  },
+  {
+   "id": "hechos-argentinos-mundo-054",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Le Parc en Venecia",
+   "anio": 1966,
+   "titular": "Julio Le Parc gana el gran premio de pintura en la Bienal de Venecia",
+   "dato": "Hacía obras con luces y movimiento.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-054.mp3?h=c48e89f6",
+   "decir": "Julio Le Park gana el gran premio de pintura en la Bienal de Venecia"
+  },
+  {
+   "id": "hechos-argentinos-mundo-055",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Miss Mundo argentina",
+   "anio": 1960,
+   "titular": "Una argentina gana Miss Mundo por primera vez",
+   "dato": "Era Norma Cappagli.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-055.mp3?h=e09241a1",
+   "decir": "Una argentina gana Mis Mundo por primera vez"
+  },
+  {
+   "id": "hechos-argentinos-mundo-056",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Miss Universo argentina",
+   "anio": 1962,
+   "titular": "Una argentina gana Miss Universo por primera vez",
+   "dato": "Era Norma Nolan.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-056.mp3?h=328fe6e7",
+   "decir": "Una argentina gana Mis Universo por primera vez"
+  },
+  {
+   "id": "hechos-argentinos-mundo-057",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Máxima, reina",
+   "anio": 2013,
+   "titular": "Máxima se convierte en reina de Holanda",
+   "dato": "Fue el mismo año en que eligieron a Francisco.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-057.mp3?h=3bd7f89e"
+  },
+  {
+   "id": "hechos-argentinos-mundo-058",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Di Stéfano al Real Madrid",
+   "anio": 1953,
+   "titular": "Alfredo Di Stéfano llega al Real Madrid, después de una pelea con el Barcelona por ficharlo",
+   "dato": "Ganó las cinco primeras Copas de Europa.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-058.mp3?h=37347e8b"
+  },
+  {
+   "id": "hechos-argentinos-mundo-059",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Maradona campeón con Napoli",
+   "anio": 1987,
+   "titular": "El Napoli de Maradona sale campeón de Italia por primera vez",
+   "dato": "En el cementerio pintaron: «No saben lo que se perdieron».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-059.mp3?h=2aaebd5d"
+  },
+  {
+   "id": "hechos-argentinos-mundo-060",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La servilleta de Messi",
+   "anio": 2000,
+   "titular": "El Barcelona promete fichar a Messi en una servilleta de papel",
+   "dato": "La servilleta se remató en 2024 por casi un millón de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-060.mp3?h=1e70c997"
+  },
+  {
+   "id": "hechos-argentinos-mundo-061",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El gol del Kun",
+   "anio": 2012,
+   "titular": "El Kun Agüero hace un gol en el último minuto y el Manchester City sale campeón",
+   "dato": "Fue a los 93 minutos y 20 segundos.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-061.mp3?h=71f8055f",
+   "decir": "El Kun Agüero hace un gol en el último minuto y el Mánchester Síti sale campeón"
+  },
+  {
+   "id": "hechos-argentinos-mundo-062",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La noche de Milito",
+   "anio": 2010,
+   "titular": "Diego Milito hace los dos goles de la final de la Champions que gana el Inter",
+   "dato": "El capitán era Javier Zanetti.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-062.mp3?h=306a42c6"
+  },
+  {
+   "id": "hechos-argentinos-mundo-063",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Batistuta y la Roma",
+   "anio": 2001,
+   "titular": "La Roma sale campeona de Italia con los goles de Batistuta",
+   "dato": "El técnico era Fabio Capello.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-063.mp3?h=f060f2f7"
+  },
+  {
+   "id": "hechos-argentinos-mundo-064",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Atlético de Simeone",
+   "anio": 2014,
+   "titular": "El Cholo Simeone sale campeón de España como técnico del Atlético de Madrid",
+   "dato": "Se aseguró el título en la cancha del Barcelona.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-064.mp3?h=e1d4084b"
+  },
+  {
+   "id": "hechos-argentinos-mundo-065",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Bielsa en Leeds",
+   "anio": 2020,
+   "titular": "El Leeds de Marcelo Bielsa asciende a la primera de Inglaterra después de 16 años",
+   "dato": "Le pusieron su nombre a una calle de la ciudad.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-065.mp3?h=7d1d3b86",
+   "decir": "El Lids de Marcelo Bielsa asciende a la primera de Inglaterra después de 16 años"
+  },
+  {
+   "id": "hechos-argentinos-mundo-066",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Pepe Sánchez en la NBA",
+   "anio": 2000,
+   "titular": "Un argentino juega por primera vez en la NBA",
+   "dato": "Era Pepe Sánchez. Rubén Wolkowyski debutó ese mismo día.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-066.mp3?h=0815a287",
+   "decir": "Un argentino juega por primera vez en la ene be a"
+  },
+  {
+   "id": "hechos-argentinos-mundo-067",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Ginóbili en el Salón de la Fama",
+   "anio": 2022,
+   "titular": "Manu Ginóbili entra al Salón de la Fama del básquet",
+   "dato": "Lo presentó su compañero Tim Duncan.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-067.mp3?h=66b2e6c4"
+  },
+  {
+   "id": "hechos-argentinos-mundo-068",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La octava de Lucha",
+   "anio": 2013,
+   "titular": "Eligen a Lucha Aymar mejor jugadora de hockey del mundo por octava vez",
+   "dato": "Nadie la ganó tantas veces.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-068.mp3?h=b62a8194"
+  },
+  {
+   "id": "hechos-argentinos-mundo-069",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El secuestro de Fangio",
+   "anio": 1958,
+   "titular": "Secuestran a Fangio en Cuba para que no corra una carrera",
+   "dato": "Lo trataron tan bien que se hizo amigo de los secuestradores.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-069.mp3?h=187188cb",
+   "decir": "Secuestran a Fányio en Cuba para que no corra una carrera"
+  },
+  {
+   "id": "hechos-argentinos-mundo-070",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "La primera de Ferrari",
+   "anio": 1951,
+   "titular": "José Froilán González le da a Ferrari su primera victoria en la Fórmula 1",
+   "dato": "Le decían «el Cabezón» y fue en Silverstone.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-070.mp3?h=cb8093d7",
+   "decir": "José Froilán González le da a Ferrári su primera victoria en la Fórmula 1"
+  },
+  {
+   "id": "hechos-argentinos-mundo-071",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Pechito en Le Mans",
+   "anio": 2021,
+   "titular": "Pechito López gana las 24 Horas de Le Mans",
+   "dato": "Fue con Toyota.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-071.mp3?h=0f51c6c4",
+   "decir": "Pechito López gana las veinticuatro horas de Le Man"
+  },
+  {
+   "id": "hechos-argentinos-mundo-072",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Patronelli en el Dakar",
+   "anio": 2010,
+   "titular": "Un argentino gana el Rally Dakar por primera vez",
+   "dato": "Era Marcos Patronelli, en cuatriciclo. Al año siguiente ganó su hermano Alejandro.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-072.mp3?h=065fae2e"
+  },
+  {
+   "id": "hechos-argentinos-mundo-073",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Nadia Podoroska",
+   "anio": 2020,
+   "titular": "Nadia Podoroska llega a semifinales de Roland Garros desde la clasificación",
+   "dato": "Ninguna mujer lo había logrado en ese torneo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-073.mp3?h=f8f32eb5",
+   "decir": "Nadia Podoroska llega a semifinales de Rolán Garrós desde la clasificación"
+  },
+  {
+   "id": "hechos-argentinos-mundo-074",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Zabala en Los Ángeles",
+   "anio": 1932,
+   "titular": "Juan Carlos Zabala gana el maratón olímpico",
+   "dato": "Tenía 20 años. Fue en Los Ángeles.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-074.mp3?h=426a986a"
+  },
+  {
+   "id": "hechos-argentinos-mundo-075",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Jeanette Campbell",
+   "anio": 1936,
+   "titular": "Una argentina gana por primera vez una medalla olímpica",
+   "dato": "Era la nadadora Jeanette Campbell, plata en Berlín.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-075.mp3?h=1d688c6c"
+  },
+  {
+   "id": "hechos-argentinos-mundo-076",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Meolans campeón",
+   "anio": 2002,
+   "titular": "José Meolans es campeón mundial de natación",
+   "dato": "Fue en los 50 metros libres, en Moscú.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-076.mp3?h=2bb9164d"
+  },
+  {
+   "id": "hechos-argentinos-mundo-077",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Faustino Oro",
+   "anio": 2024,
+   "titular": "Faustino Oro llega a ser, con 10 años, el maestro internacional de ajedrez más joven hasta ese momento",
+   "dato": "Le dicen «el Messi del ajedrez».",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-077.mp3?h=3bea4a05"
+  },
+  {
+   "id": "hechos-argentinos-mundo-078",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Najdorf a ciegas",
+   "anio": 1947,
+   "titular": "Miguel Najdorf juega 45 partidas de ajedrez a la vez y sin mirar los tableros",
+   "dato": "Buscaba que su familia, en Europa, se enterara de que estaba vivo.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-078.mp3?h=aecccb9a",
+   "decir": "Miguel Náidorf juega 45 partidas de ajedrez a la vez y sin mirar los tableros"
+  },
+  {
+   "id": "hechos-argentinos-mundo-079",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Al Polo Sur por tierra",
+   "anio": 1965,
+   "titular": "Una expedición argentina llega por primera vez por tierra al Polo Sur",
+   "dato": "La llamaron Operación 90.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-079.mp3?h=3866f4dc"
+  },
+  {
+   "id": "hechos-argentinos-mundo-080",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El bypass de Favaloro",
+   "anio": 1967,
+   "titular": "René Favaloro hace el primer bypass coronario",
+   "dato": "Fue en Cleveland, Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-080.mp3?h=2109e5bc",
+   "decir": "René Favaloro hace el primer báipas coronario"
+  },
+  {
+   "id": "hechos-argentinos-mundo-081",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Nobel para Houssay",
+   "anio": 1947,
+   "titular": "Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia",
+   "dato": "Por sus estudios sobre la hipófisis.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-081.mp3?h=435b40fa"
+  },
+  {
+   "id": "hechos-argentinos-mundo-082",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Nobel para Leloir",
+   "anio": 1970,
+   "titular": "Luis Federico Leloir gana el Nobel de Química",
+   "dato": "Se le atribuye haber inventado la salsa golf.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-082.mp3?h=e952f958"
+  },
+  {
+   "id": "hechos-argentinos-mundo-083",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Nobel para Milstein",
+   "anio": 1984,
+   "titular": "César Milstein gana el Nobel de Medicina",
+   "dato": "Por los anticuerpos monoclonales.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-083.mp3?h=fd290d0b"
+  },
+  {
+   "id": "hechos-argentinos-mundo-084",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Oscar para El secreto",
+   "anio": 2010,
+   "titular": "«El secreto de sus ojos» gana el Oscar a mejor película extranjera",
+   "dato": "Con Ricardo Darín y Soledad Villamil.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-084.mp3?h=1d63ae4a"
+  },
+  {
+   "id": "hechos-argentinos-mundo-085",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Oscar para La historia oficial",
+   "anio": 1986,
+   "titular": "«La historia oficial» es la primera película argentina en ganar el Oscar",
+   "dato": "Con Norma Aleandro y Héctor Alterio.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-085.mp3?h=4be841b6"
+  },
+  {
+   "id": "hechos-argentinos-mundo-086",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Firpo y Dempsey",
+   "anio": 1923,
+   "titular": "Luis Ángel Firpo saca del ring de una piña a Jack Dempsey, pero pierde la pelea",
+   "dato": "Por esa pelea, el 14 de septiembre es el Día del Boxeador.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-086.mp3?h=909021bc",
+   "decir": "Luis Ángel Firpo saca del ring de una piña a Yak Démpsi, pero pierde la pelea"
+  },
+  {
+   "id": "hechos-argentinos-mundo-087",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Ginóbili campeón de la NBA",
+   "anio": 2003,
+   "titular": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs",
+   "dato": "Después ganó tres más.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-087.mp3?h=fb1bb27a",
+   "decir": "Manu Ginóbili gana su primer anillo de la ene be a con los San Antonio Spers"
+  },
+  {
+   "id": "hechos-argentinos-mundo-088",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Del Potro en el US Open",
+   "anio": 2009,
+   "titular": "Juan Martín del Potro le gana la final del US Open a Federer",
+   "dato": "Tenía 20 años.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-088.mp3?h=9f489159",
+   "decir": "Juan Martín del Potro le gana la final del Iu És Óupen a Féderer"
+  },
+  {
+   "id": "hechos-argentinos-mundo-089",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Sabatini en el US Open",
+   "anio": 1990,
+   "titular": "Gabriela Sabatini gana el US Open",
+   "dato": "Le ganó la final a Steffi Graf.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-089.mp3?h=186c7d8f",
+   "decir": "Gabriela Sabatini gana el Iu És Óupen"
+  },
+  {
+   "id": "hechos-argentinos-mundo-090",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "De Vicenzo en el Abierto",
+   "anio": 1967,
+   "titular": "Roberto De Vicenzo es el primer argentino en ganar el Abierto Británico de golf",
+   "dato": "Le ganó a Jack Nicklaus por dos golpes.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-090.mp3?h=680d029b"
+  },
+  {
+   "id": "hechos-argentinos-mundo-091",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "El Pato Cabrera",
+   "anio": 2009,
+   "titular": "El Pato Cabrera gana el Masters de Augusta de golf",
+   "dato": "Fue el primer latinoamericano en ponerse el saco verde.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-091.mp3?h=27a5d1c7",
+   "decir": "El Pato Cabrera gana el Másters de Augusta de golf"
+  },
+  {
+   "id": "hechos-argentinos-mundo-092",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Colapinto en la Fórmula 1",
+   "anio": 2024,
+   "titular": "Franco Colapinto debuta en la Fórmula 1",
+   "dato": "Hacía 23 años que no corría un argentino.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-092.mp3?h=9ffd0972"
+  },
+  {
+   "id": "hechos-argentinos-mundo-093",
+   "mazo": "hechos-argentinos-mundo",
+   "titulo": "Maradona llega al Napoli",
+   "anio": 1984,
+   "titular": "El Napoli compra a Maradona, el jugador más caro del mundo hasta ese momento",
+   "dato": "Lo recibieron más de 70.000 personas.",
+   "fuera": false,
+   "voz": "voz/hechos-argentinos-mundo-093.mp3?h=1867f5cc"
+  },
+  {
    "id": "hechos-bodas-001",
    "mazo": "hechos-bodas",
    "titulo": "Boda de Wanda e Icardi",
@@ -2721,7 +3703,7 @@
    "anio": 1967,
    "titular": "René Favaloro hace el primer bypass coronario",
    "dato": "Fue en Cleveland, Estados Unidos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-ciencia-y-espacio-012.mp3?h=2109e5bc",
    "decir": "René Favaloro hace el primer báipas coronario"
   },
@@ -3005,7 +3987,7 @@
    "anio": 1947,
    "titular": "Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia",
    "dato": "Por sus estudios sobre la hipófisis.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-ciencia-y-espacio-039.mp3?h=435b40fa"
   },
   {
@@ -3015,7 +3997,7 @@
    "anio": 1970,
    "titular": "Luis Federico Leloir gana el Nobel de Química",
    "dato": "Se le atribuye haber inventado la salsa golf.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-ciencia-y-espacio-040.mp3?h=e952f958"
   },
   {
@@ -3025,7 +4007,7 @@
    "anio": 1984,
    "titular": "César Milstein gana el Nobel de Medicina",
    "dato": "Por los anticuerpos monoclonales.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-ciencia-y-espacio-041.mp3?h=fd290d0b"
   },
   {
@@ -3160,7 +4142,7 @@
    "anio": 2010,
    "titular": "«El secreto de sus ojos» gana el Oscar a mejor película extranjera",
    "dato": "Con Ricardo Darín y Soledad Villamil.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-010.mp3?h=1d63ae4a"
   },
   {
@@ -3170,7 +4152,7 @@
    "anio": 1986,
    "titular": "«La historia oficial» es la primera película argentina en ganar el Oscar",
    "dato": "Con Norma Aleandro y Héctor Alterio.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-011.mp3?h=4be841b6"
   },
   {
@@ -4509,7 +5491,7 @@
    "anio": 2003,
    "titular": "Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs",
    "dato": "Después ganó tres más.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-014.mp3?h=fb1bb27a",
    "decir": "Manu Ginóbili gana su primer anillo de la ene be a con los San Antonio Spers"
   },
@@ -4520,7 +5502,7 @@
    "anio": 2009,
    "titular": "Juan Martín del Potro le gana la final del US Open a Federer",
    "dato": "Tenía 20 años.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-015.mp3?h=9f489159",
    "decir": "Juan Martín del Potro le gana la final del Iu És Óupen a Féderer"
   },
@@ -4531,7 +5513,7 @@
    "anio": 1990,
    "titular": "Gabriela Sabatini gana el US Open",
    "dato": "Le ganó la final a Steffi Graf.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-016.mp3?h=186c7d8f",
    "decir": "Gabriela Sabatini gana el Iu És Óupen"
   },
@@ -4616,7 +5598,8 @@
    "titular": "Fangio gana su quinto campeonato de Fórmula 1",
    "dato": "Su récord de cinco títulos duró casi medio siglo.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-024.mp3?h=60995f56"
+   "voz": "voz/hechos-deportes-024.mp3?h=5c93b3e0",
+   "decir": "Fányio gana su quinto campeonato de Fórmula 1"
   },
   {
    "id": "hechos-deportes-025",
@@ -5037,7 +6020,7 @@
    "anio": 2024,
    "titular": "Franco Colapinto debuta en la Fórmula 1",
    "dato": "Hacía 23 años que no corría un argentino.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-065.mp3?h=9ffd0972"
   },
   {
@@ -5254,7 +6237,7 @@
    "anio": 1923,
    "titular": "Luis Ángel Firpo saca del ring de una piña a Jack Dempsey, pero pierde la pelea",
    "dato": "Por esa pelea, el 14 de septiembre es el Día del Boxeador.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-086.mp3?h=909021bc",
    "decir": "Luis Ángel Firpo saca del ring de una piña a Yak Démpsi, pero pierde la pelea"
   },
@@ -5308,7 +6291,8 @@
    "titular": "Fangio gana su primer campeonato de Fórmula 1",
    "dato": "Con un Alfa Romeo.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-091.mp3?h=32eed4e0"
+   "voz": "voz/hechos-deportes-091.mp3?h=56acd605",
+   "decir": "Fányio gana su primer campeonato de Fórmula 1"
   },
   {
    "id": "hechos-deportes-092",
@@ -5371,7 +6355,7 @@
    "anio": 1967,
    "titular": "Roberto De Vicenzo es el primer argentino en ganar el Abierto Británico de golf",
    "dato": "Le ganó a Jack Nicklaus por dos golpes.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-097.mp3?h=680d029b"
   },
   {
@@ -5381,7 +6365,7 @@
    "anio": 2009,
    "titular": "El Pato Cabrera gana el Masters de Augusta de golf",
    "dato": "Fue el primer latinoamericano en ponerse el saco verde.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-deportes-098.mp3?h=27a5d1c7",
    "decir": "El Pato Cabrera gana el Másters de Augusta de golf"
   },
@@ -13660,7 +14644,8 @@
    "titular": "Nace Juan Manuel Fangio en Balcarce",
    "dato": "Ganó su primer título de Fórmula 1 a los 40.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-027.mp3?h=d782decc"
+   "voz": "voz/hechos-nacimientos-027.mp3?h=eaec0f03",
+   "decir": "Nace Juan Manuel Fányio en Balcarce"
   },
   {
    "id": "hechos-nacimientos-028",
@@ -15468,7 +16453,8 @@
    "titular": "Coronan a la Miss Universo equivocada y a los minutos le sacan la corona en vivo",
    "dato": "Era Miss Colombia; había ganado Miss Filipinas.",
    "fuera": false,
-   "voz": "voz/hechos-papelones-002.mp3?h=3d36a00f"
+   "voz": "voz/hechos-papelones-002.mp3?h=a7b24b59",
+   "decir": "Coronan a la Mis Universo equivocada y a los minutos le sacan la corona en vivo"
   },
   {
    "id": "hechos-papelones-003",
@@ -16334,7 +17320,7 @@
    "anio": 1984,
    "titular": "El Napoli compra a Maradona, el jugador más caro del mundo hasta ese momento",
    "dato": "Lo recibieron más de 70.000 personas.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-records-034.mp3?h=1867f5cc"
   },
   {

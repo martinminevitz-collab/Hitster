@@ -12,7 +12,7 @@ El cohete que aterriza | 2015 | Por primera vez, un cohete de SpaceX despega y v
 El Sputnik | 1957 | La Unión Soviética lanza el Sputnik, el primer satélite artificial | Empezó la carrera espacial.
 El genoma humano | 2003 | Se termina de descifrar el genoma humano | Llevó 13 años.
 La penicilina | 1928 | Alexander Fleming descubre la penicilina por accidente | Por un hongo que creció en una placa olvidada.
-El bypass de Favaloro | 1967 | René Favaloro hace el primer bypass coronario | Fue en Cleveland, Estados Unidos.
+fuera | El bypass de Favaloro | 1967 | René Favaloro hace el primer bypass coronario | Fue en Cleveland, Estados Unidos.
 La foto del agujero negro | 2019 | Se publica la primera foto de un agujero negro | Parecía una dona naranja.
 Curiosity en Marte | 2012 | El robot Curiosity aterriza en Marte | Lo bajaron colgando de una «grúa» con cohetes.
 fuera | La perra Laika | 1957 | La perra Laika es el primer animal en dar vueltas a la Tierra | Viajó en el Sputnik 2.
@@ -39,9 +39,9 @@ El origen de las especies | 1859 | Darwin publica «El origen de las especies» 
 Los rayos X | 1895 | Röntgen descubre los rayos X | La primera radiografía fue la mano de su esposa.
 Nobel para Marie Curie | 1903 | Marie Curie es la primera mujer en ganar un premio Nobel | Después ganó un segundo, en otra ciencia.
 La vacuna contra la rabia | 1885 | Louis Pasteur prueba con éxito, por primera vez en una persona, la vacuna contra la rabia | Se la dio a un chico mordido por un perro.
-Nobel para Houssay | 1947 | Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia | Por sus estudios sobre la hipófisis.
-Nobel para Leloir | 1970 | Luis Federico Leloir gana el Nobel de Química | Se le atribuye haber inventado la salsa golf.
-Nobel para Milstein | 1984 | César Milstein gana el Nobel de Medicina | Por los anticuerpos monoclonales.
+fuera | Nobel para Houssay | 1947 | Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia | Por sus estudios sobre la hipófisis.
+fuera | Nobel para Leloir | 1970 | Luis Federico Leloir gana el Nobel de Química | Se le atribuye haber inventado la salsa golf.
+fuera | Nobel para Milstein | 1984 | César Milstein gana el Nobel de Medicina | Por los anticuerpos monoclonales.
 El ARSAT-1 | 2014 | Lanzan el ARSAT-1, el primer satélite de comunicaciones hecho en Argentina | Despegó desde la Guayana Francesa.
 El telescopio de Galileo | 1609 | Galileo apunta por primera vez un telescopio al cielo | Vio las montañas de la Luna y las lunas de Júpiter.
 Las leyes de Newton | 1687 | Newton publica sus leyes del movimiento y la gravedad | Dicen que se inspiró viendo caer una manzana.

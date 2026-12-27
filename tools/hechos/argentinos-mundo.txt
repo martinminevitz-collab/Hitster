@@ -1,0 +1,96 @@
+# nombre: Argentinos por el mundo
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El primer Nobel argentino | 1936 | Carlos Saavedra Lamas gana el Nobel de la Paz: es el primer Nobel de América Latina | Fue por ayudar a terminar la guerra entre Bolivia y Paraguay.
+Nobel para Pérez Esquivel | 1980 | Adolfo Pérez Esquivel gana el Nobel de la Paz | Fue por defender los derechos humanos en plena dictadura.
+El corazón de Liotta | 1969 | Le ponen a un paciente el primer corazón artificial, creado con un médico argentino | Era Domingo Liotta. Fue en Houston, Estados Unidos.
+El stent de Palmaz | 1988 | El argentino Julio Palmaz patenta en Estados Unidos el stent, que abre arterias tapadas | Dicen que lo empezó a probar en el garaje de su casa.
+El Abel de Caffarelli | 2023 | Luis Caffarelli es el primer latinoamericano en ganar el Abel, el «Nobel» de la matemática | Se especializa en ecuaciones muy difíciles.
+La idea de Maldacena | 1997 | El físico argentino Juan Maldacena publica una idea que revoluciona el estudio del universo | Al año siguiente, los físicos la festejaron cantando su propia versión de la «Macarena».
+Un porteño en la NASA | 1996 | La NASA elige como astronauta a Frank Caldeiro, nacido en Buenos Aires | Nunca llegó a viajar al espacio.
+Pelli y las Petronas | 1998 | Las torres Petronas, del tucumano César Pelli, pasan a ser oficialmente las más altas del mundo | Están en Malasia.
+Mercado Libre en Nueva York | 2007 | Mercado Libre empieza a cotizar en la bolsa de Nueva York | Fue la primera empresa latinoamericana de tecnología en el Nasdaq.
+Moreno Ocampo en La Haya | 2003 | Un argentino asume como primer fiscal de la Corte Penal Internacional | Era Luis Moreno Ocampo, el del Juicio a las Juntas.
+Grossi y la energía atómica | 2019 | Eligen al argentino Rafael Grossi para dirigir el organismo mundial de energía atómica | Es el que controla las centrales nucleares del mundo.
+Bouchard en California | 1818 | Hipólito Bouchard toma Monterrey, en California, y flamea la bandera argentina | Duró unos seis días.
+San Martín en Perú | 1821 | San Martín declara la independencia del Perú | Fue en la Plaza de Armas de Lima.
+San Martín en Chile | 1817 | San Martín cruza los Andes y gana la batalla de Chacabuco | Cruzó con más de cinco mil hombres.
+Vito Dumas | 1942 | El navegante Vito Dumas zarpa solo a dar la vuelta al mundo en velero | Lo hizo en plena Segunda Guerra, por los mares más bravos.
+El cruce de Abertondo | 1961 | Antonio Abertondo es el primero en cruzar el Canal de la Mancha ida y vuelta a nado | Nadó más de 43 horas.
+Gardel en París | 1928 | Carlos Gardel debuta en París | Sus discos se agotaban en las vidrieras.
+Gardel en Nueva York | 1935 | Se estrena «El día que me quieras», la película que Gardel filmó en Nueva York | En una escena aparece un Astor Piazzolla de 13 años, de canillita.
+El tango de Perfume de mujer | 1992 | Al Pacino baila «Por una cabeza», el tango de Gardel, en «Perfume de mujer» | Ganó el Oscar por ese papel.
+Libertango | 1974 | Astor Piazzolla graba «Libertango» en Italia | Es uno de los tangos más versionados del mundo.
+Misión: Imposible | 1966 | Se estrena la serie «Misión: Imposible», con música del argentino Lalo Schifrin | Es la misma música que usan las películas de Tom Cruise.
+El Oscar de Schifrin | 2018 | Le dan a Lalo Schifrin un Oscar honorífico por toda su carrera | Se lo entregó Clint Eastwood.
+El primer Oscar de Santaolalla | 2006 | Gustavo Santaolalla gana su primer Oscar, por la música de «Secreto en la montaña» | Al año siguiente ganó otro, por «Babel».
+Santaolalla y los videojuegos | 2013 | Sale «The Last of Us», el videojuego con música de Santaolalla | También hizo la música de la serie.
+Dos Oscar en una noche | 1996 | Luis Bacalov gana el Oscar por la música de «El cartero» | Esa misma noche ganó otro argentino: Eugenio Zanetti, director de arte.
+El Oscar de Birdman | 2015 | Dos argentinos ganan el Oscar por escribir «Birdman» | Eran Armando Bó y Nicolás Giacobone, que son primos.
+Norma Aleandro nominada | 1988 | Nominan a Norma Aleandro al Oscar como actriz de reparto | Fue por «Gaby», donde hacía de niñera mexicana.
+Bérénice Bejo | 2012 | Nominan al Oscar a Bérénice Bejo, nacida en Buenos Aires, por la película muda «El artista» | Se fue a Francia a los tres años.
+La Julieta porteña | 1968 | Se estrena «Romeo y Julieta» con una Julieta nacida en Buenos Aires | Era Olivia Hussey, que la filmó siendo adolescente.
+Anya Taylor-Joy | 2021 | Anya Taylor-Joy, que se crió en Buenos Aires, gana el Globo de Oro por «Gambito de dama» | Hasta los ocho años hablaba solo español.
+Argerich gana el Chopin | 1965 | La pianista Martha Argerich gana el concurso Chopin en Varsovia | Tenía 23 años.
+La orquesta de Barenboim | 1999 | Daniel Barenboim crea una orquesta con músicos árabes e israelíes | La fundó con el escritor palestino Edward Said.
+Bocca en Moscú | 1985 | Julio Bocca gana la medalla de oro en el concurso de ballet de Moscú | Tenía 18 años.
+El bolero de Donn | 1981 | Jorge Donn baila el «Bolero» de Ravel en la película «Los unos y los otros» | Bailaba descalzo sobre una mesa roja.
+Marianela Núñez | 2002 | Marianela Núñez llega a primera bailarina del Royal Ballet de Londres | Se había ido sola a Londres de adolescente.
+Sandro en Nueva York | 1970 | Sandro canta en el Madison Square Garden y lo pasan por satélite | Fue uno de los primeros latinos en llenarlo.
+El Grammy de los Cadillacs | 1998 | Los Fabulosos Cadillacs ganan el primer Grammy al mejor disco de rock latino | Fue por «Fabulosos Calavera».
+Duki en el Bernabéu | 2024 | Duki llena el Santiago Bernabéu, en Madrid | Fueron unas 65 mil personas.
+Ca7riel y Paco Amoroso | 2024 | Ca7riel y Paco Amoroso graban su Tiny Desk y se hacen virales en todo el mundo | Lo grabaron en una oficina de Washington.
+Evita, el musical | 1978 | Se estrena en Londres el musical «Evita» | Lo escribieron Andrew Lloyd Webber y Tim Rice.
+Tango en Broadway | 1985 | El espectáculo «Tango argentino» llega a Broadway | Puso de moda aprender tango en todo el mundo.
+El tango, patrimonio | 2009 | La Unesco declara al tango patrimonio de la humanidad | Lo pidieron juntos Argentina y Uruguay.
+De la Guarda en Nueva York | 1998 | Los argentinos de De la Guarda estrenan en Nueva York su show colgados del techo | Estuvo seis años en cartel.
+Mirazur | 2019 | El restaurante del platense Mauro Colagreco es elegido el mejor del mundo | Es Mirazur, en el sur de Francia.
+Borges y Beckett | 1961 | Borges comparte el premio Formentor con Samuel Beckett y se hace conocido en el mundo | Después lo tradujeron a muchísimos idiomas.
+El Cervantes de Borges | 1979 | Borges gana el premio Cervantes, el más importante en español | Lo compartió con el poeta Gerardo Diego.
+El Cervantes de Sabato | 1984 | Ernesto Sabato gana el premio Cervantes | Ese año también entregó el informe «Nunca más».
+Quino, premiado en España | 2014 | Quino gana el premio Príncipe de Asturias, cuando Mafalda cumple 50 años | Mafalda tiene una estatua en Oviedo.
+Les Luthiers premiados | 2017 | Les Luthiers ganan el premio Princesa de Asturias | Ese año cumplían 50 años.
+Samanta Schweblin | 2022 | Samanta Schweblin gana el National Book Award, uno de los grandes premios de Estados Unidos | Fue por los cuentos de «Siete casas vacías».
+La deuda en choclos | 1985 | Marta Minujín le paga a Andy Warhol la deuda externa argentina con choclos | Lo hicieron para una serie de fotos en Nueva York.
+El Partenón de libros en Alemania | 2017 | Marta Minujín arma en Alemania un Partenón gigante con libros prohibidos | La primera versión la había hecho en Buenos Aires.
+Berni en Venecia | 1962 | Antonio Berni gana un gran premio en la Bienal de Venecia | Fue con sus obras de Juanito Laguna.
+Le Parc en Venecia | 1966 | Julio Le Parc gana el gran premio de pintura en la Bienal de Venecia | Hacía obras con luces y movimiento.
+Miss Mundo argentina | 1960 | Una argentina gana Miss Mundo por primera vez | Era Norma Cappagli.
+Miss Universo argentina | 1962 | Una argentina gana Miss Universo por primera vez | Era Norma Nolan.
+Máxima, reina | 2013 | Máxima se convierte en reina de Holanda | Fue el mismo año en que eligieron a Francisco.
+Di Stéfano al Real Madrid | 1953 | Alfredo Di Stéfano llega al Real Madrid, después de una pelea con el Barcelona por ficharlo | Ganó las cinco primeras Copas de Europa.
+Maradona campeón con Napoli | 1987 | El Napoli de Maradona sale campeón de Italia por primera vez | En el cementerio pintaron: «No saben lo que se perdieron».
+La servilleta de Messi | 2000 | El Barcelona promete fichar a Messi en una servilleta de papel | La servilleta se remató en 2024 por casi un millón de dólares.
+El gol del Kun | 2012 | El Kun Agüero hace un gol en el último minuto y el Manchester City sale campeón | Fue a los 93 minutos y 20 segundos.
+La noche de Milito | 2010 | Diego Milito hace los dos goles de la final de la Champions que gana el Inter | El capitán era Javier Zanetti.
+Batistuta y la Roma | 2001 | La Roma sale campeona de Italia con los goles de Batistuta | El técnico era Fabio Capello.
+El Atlético de Simeone | 2014 | El Cholo Simeone sale campeón de España como técnico del Atlético de Madrid | Se aseguró el título en la cancha del Barcelona.
+Bielsa en Leeds | 2020 | El Leeds de Marcelo Bielsa asciende a la primera de Inglaterra después de 16 años | Le pusieron su nombre a una calle de la ciudad.
+Pepe Sánchez en la NBA | 2000 | Un argentino juega por primera vez en la NBA | Era Pepe Sánchez. Rubén Wolkowyski debutó ese mismo día.
+Ginóbili en el Salón de la Fama | 2022 | Manu Ginóbili entra al Salón de la Fama del básquet | Lo presentó su compañero Tim Duncan.
+La octava de Lucha | 2013 | Eligen a Lucha Aymar mejor jugadora de hockey del mundo por octava vez | Nadie la ganó tantas veces.
+El secuestro de Fangio | 1958 | Secuestran a Fangio en Cuba para que no corra una carrera | Lo trataron tan bien que se hizo amigo de los secuestradores.
+La primera de Ferrari | 1951 | José Froilán González le da a Ferrari su primera victoria en la Fórmula 1 | Le decían «el Cabezón» y fue en Silverstone.
+Pechito en Le Mans | 2021 | Pechito López gana las 24 Horas de Le Mans | Fue con Toyota.
+Patronelli en el Dakar | 2010 | Un argentino gana el Rally Dakar por primera vez | Era Marcos Patronelli, en cuatriciclo. Al año siguiente ganó su hermano Alejandro.
+Nadia Podoroska | 2020 | Nadia Podoroska llega a semifinales de Roland Garros desde la clasificación | Ninguna mujer lo había logrado en ese torneo.
+Zabala en Los Ángeles | 1932 | Juan Carlos Zabala gana el maratón olímpico | Tenía 20 años. Fue en Los Ángeles.
+Jeanette Campbell | 1936 | Una argentina gana por primera vez una medalla olímpica | Era la nadadora Jeanette Campbell, plata en Berlín.
+Meolans campeón | 2002 | José Meolans es campeón mundial de natación | Fue en los 50 metros libres, en Moscú.
+Faustino Oro | 2024 | Faustino Oro llega a ser, con 10 años, el maestro internacional de ajedrez más joven hasta ese momento | Le dicen «el Messi del ajedrez».
+Najdorf a ciegas | 1947 | Miguel Najdorf juega 45 partidas de ajedrez a la vez y sin mirar los tableros | Buscaba que su familia, en Europa, se enterara de que estaba vivo.
+Al Polo Sur por tierra | 1965 | Una expedición argentina llega por primera vez por tierra al Polo Sur | La llamaron Operación 90.
+El bypass de Favaloro | 1967 | René Favaloro hace el primer bypass coronario | Fue en Cleveland, Estados Unidos.
+Nobel para Houssay | 1947 | Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia | Por sus estudios sobre la hipófisis.
+Nobel para Leloir | 1970 | Luis Federico Leloir gana el Nobel de Química | Se le atribuye haber inventado la salsa golf.
+Nobel para Milstein | 1984 | César Milstein gana el Nobel de Medicina | Por los anticuerpos monoclonales.
+Oscar para El secreto | 2010 | «El secreto de sus ojos» gana el Oscar a mejor película extranjera | Con Ricardo Darín y Soledad Villamil.
+Oscar para La historia oficial | 1986 | «La historia oficial» es la primera película argentina en ganar el Oscar | Con Norma Aleandro y Héctor Alterio.
+Firpo y Dempsey | 1923 | Luis Ángel Firpo saca del ring de una piña a Jack Dempsey, pero pierde la pelea | Por esa pelea, el 14 de septiembre es el Día del Boxeador.
+Ginóbili campeón de la NBA | 2003 | Manu Ginóbili gana su primer anillo de la NBA con los San Antonio Spurs | Después ganó tres más.
+Del Potro en el US Open | 2009 | Juan Martín del Potro le gana la final del US Open a Federer | Tenía 20 años.
+Sabatini en el US Open | 1990 | Gabriela Sabatini gana el US Open | Le ganó la final a Steffi Graf.
+De Vicenzo en el Abierto | 1967 | Roberto De Vicenzo es el primer argentino en ganar el Abierto Británico de golf | Le ganó a Jack Nicklaus por dos golpes.
+El Pato Cabrera | 2009 | El Pato Cabrera gana el Masters de Augusta de golf | Fue el primer latinoamericano en ponerse el saco verde.
+Colapinto en la Fórmula 1 | 2024 | Franco Colapinto debuta en la Fórmula 1 | Hacía 23 años que no corría un argentino.
+Maradona llega al Napoli | 1984 | El Napoli compra a Maradona, el jugador más caro del mundo hasta ese momento | Lo recibieron más de 70.000 personas.
