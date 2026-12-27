@@ -76,7 +76,7 @@ const Spotify = (() => {
     const res = await fetch(API + path, { ...opts, headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", ...(opts.headers || {}) } });
     if (res.status === 401 && !retried) { const t = read(TOKENS_KEY); if (t) { t.expiresAt = 0; write(TOKENS_KEY, t); } return api(path, opts, true); }
     const text = await res.text();
-    const data = text ? JSON.parse(text) : null;
+    let data = null; try { data = text ? JSON.parse(text) : null; } catch (e) {} // al mover, pausar o poner un tema, Spotify a veces contesta un texto suelto: si salió bien, no es un error
     if (!res.ok) { const e = new Error((data && data.error && data.error.message) || "HTTP " + res.status); e.status = res.status; e.reason = data && (data.reason || (data.error && data.error.reason)); throw e; }
     return data;
   }

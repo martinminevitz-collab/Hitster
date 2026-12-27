@@ -400,9 +400,10 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 .note p{margin:0;color:var(--ink-soft);font-size:14px}
 .playing{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:11px;color:var(--ink-soft);letter-spacing:.08em;text-transform:uppercase}
 .player{display:flex;align-items:center;gap:8px;width:min(320px,100%)}
-.ptrack{flex:1;display:grid;gap:3px;min-width:90px}
-.pbar{display:block;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
-.pbar i{display:block;height:100%;background:var(--red);border-radius:inherit;transition:width .5s linear}
+.ptrack{flex:1;display:grid;gap:5px;min-width:90px;padding:11px 7px 5px;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+.pbar{display:block;height:6px;border-radius:99px;background:var(--line)}
+.pbar i::after{content:"";position:absolute;right:-7px;top:-4px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 4px #0009;transition:transform .15s}.ptrack.mueve i{transition:none}.ptrack.mueve i::after{transform:scale(1.35)}
+.pbar i{position:relative;display:block;height:100%;background:var(--red);border-radius:inherit;transition:width .5s linear}
 .ptime{font-size:11px;color:var(--ink-soft);text-align:center}
 .eq{display:inline-flex;gap:2px;height:12px;align-items:flex-end}
 .eq i{width:3px;background:var(--red);border-radius:2px;animation:eq 1s ease-in-out infinite}
@@ -507,7 +508,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <div id="app"></div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="spotify.js"></script>
+<script src="spotify.js?v=20261227e"></script>
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261227d"></script>
 <script src="menu.js?v=20261227d"></script>
@@ -1076,16 +1077,28 @@ function stopMusic(){callar();playSeq++;ui.audio={st:"stopped"};YouTube.pause();
 /* línea de reproducción: el tiempo se calcula acá (no se le pregunta a Spotify cada segundo) */
 const nowPos=a=>{const p=a.pos+(Date.now()-a.t0);return a.dur?Math.min(a.dur,p):p};
 const mmss=ms=>{const t=Math.floor(ms/1000);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")};
-function seekBy(d){
-  const a=ui.audio;if(a.st!=="playing"||!state)return;const yt=state.card!==null&&song(state.card).yt&&!song(state.card).spotify;if(!yt&&!state.device)return;
-  let to=nowPos(a)+d;to=Math.max(0,a.dur?Math.min(a.dur-1500,to):to);
+const seekBy=d=>seekTo(nowPos(ui.audio)+d);
+function seekTo(to){
+  const a=ui.audio;if(a.st!=="playing"||!state||state.card===null)return;const s=song(state.card),yt=s.yt&&!s.spotify;if(!s.fr&&!yt&&!state.device)return;
+  to=Math.max(0,a.dur?Math.min(a.dur-(s.fr?300:1500),to):to);
+  if(s.fr){YouTube.mover((to-nowPos(a))/1000);Object.assign(a,{pos:to,t0:Date.now()});updateAudio();return}
   Object.assign(a,{pos:to,t0:Date.now()});updateAudio();
   if(yt){YouTube.seek(to);return}
   Spotify.seek(state.device.id,to).catch(e=>toast(Spotify.playError(e)));
 }
+/* la barrita se toca o se arrastra; la canción salta recién al soltar. La mesa puede estar girada, así que se mide a lo largo de la barra */
+let arrastre=null;
+const enBarra=e=>{const b=document.querySelector("#audio .pbar"),a=ui.audio;if(!b||a.st!=="playing"||!a.dur)return null;const r=b.getBoundingClientRect(),g=(ui.angle||0)*Math.PI/180,x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;return Math.max(0,Math.min(1,.5+(x*Math.cos(g)+y*Math.sin(g))/b.offsetWidth))*a.dur};
+document.addEventListener("pointerdown",e=>{if(e.button||!e.target.closest("#audio .ptrack"))return;const p=enBarra(e);if(p===null)return;e.preventDefault();arrastre={id:e.pointerId,p,seq:playSeq};tickAudio()});
+document.addEventListener("pointermove",e=>{if(!arrastre||e.pointerId!==arrastre.id)return;const p=enBarra(e);if(p!==null){arrastre.p=p;tickAudio()}});
+document.addEventListener("pointerup",e=>{if(!arrastre||e.pointerId!==arrastre.id)return;const{p,seq}=arrastre;arrastre=null;if(seq===playSeq)seekTo(p)});
+document.addEventListener("pointercancel",()=>{arrastre=null;tickAudio()});
+document.addEventListener("keydown",e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d&&e.target.closest?.("#audio .ptrack")){e.preventDefault();seekBy(d*(ui.audio.dur>40000?5000:1000));document.querySelector("#audio .ptrack")?.focus()}});
+const barra=(p,dur)=>`<span class="pbar"><i style="width:${dur?(100*Math.min(1,p/dur)).toFixed(1):0}%"></i></span>`,ptrack=`<div class="ptrack" role="slider" tabindex="0" aria-label="Mover la canción" aria-valuemin="0" aria-valuemax="100"`;
 function tickAudio(){
   const a=ui.audio;if(a.st!=="playing")return;
-  const p=nowPos(a),b=document.querySelector("#audio .pbar i"),t=document.querySelector("#audio .ptime");
+  const p=arrastre?arrastre.p:nowPos(a),k=document.querySelector("#audio .ptrack");if(k){k.classList.toggle("mueve",!!arrastre);if(a.dur)k.setAttribute("aria-valuenow",Math.round(100*p/a.dur))}
+  const b=document.querySelector("#audio .pbar i"),t=document.querySelector("#audio .ptime");
   if(b&&a.dur)b.style.width=(100*Math.min(1,p/a.dur)).toFixed(1)+"%";
   if(t)t.textContent=mmss(p)+(a.dur?" / "+mmss(a.dur):"");
 }
@@ -1103,14 +1116,14 @@ function audioHTML(){
   if(state&&state.card!==null&&song(state.card).he)return hechoHTML(song(state.card),false)+`<div><button class="btn small" data-act="leer">🔊 Leer de nuevo</button></div>`;
   if(state&&state.card!==null&&song(state.card).fr){
     if(a.st==="playing"){const p=nowPos(a);return `<span class="playing"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Escuchen la frase</span>
-      <div class="player"><button class="btn small" data-act="frseek" data-d="-2" aria-label="Atrasar 2 segundos">−2s</button><div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*Math.min(1,p/a.dur)).toFixed(1):0}%"></i></span></div><button class="btn small" data-act="frseek" data-d="2" aria-label="Adelantar 2 segundos">+2s</button></div><div><button class="btn small" data-act="replay">De nuevo</button></div>`}
+      <div class="player"><button class="btn small" data-act="frseek" data-d="-2" aria-label="Atrasar 2 segundos">−2s</button>${ptrack}>${barra(p,a.dur)}</div><button class="btn small" data-act="frseek" data-d="2" aria-label="Adelantar 2 segundos">+2s</button></div><div><button class="btn small" data-act="replay">De nuevo</button></div>`}
     if(a.st==="cortada")return `<span class="playing">¿Cómo sigue?</span><div><button class="btn small" data-act="replay">Escuchar de nuevo</button></div>`;
     if(a.st==="error")return `<span style="font-size:13px;color:var(--bad);font-weight:600">${esc(a.msg)}</span><div><button class="btn small" data-act="replay">Reintentar</button></div>`;
     return `<span class="playing">Poniendo la frase…</span>`;
   }
   if(a.st==="playing"){const p=nowPos(a);return `<span class="playing"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>Sonando</span>
     <div class="player"><button class="btn small" data-act="seek" data-d="-10000" aria-label="Atrasar 10 segundos">−10s</button>
-      <div class="ptrack"><span class="pbar"><i style="width:${a.dur?(100*p/a.dur).toFixed(1):0}%"></i></span><span class="ptime mono">${mmss(p)}${a.dur?" / "+mmss(a.dur):""}</span></div>
+      ${ptrack}>${barra(p,a.dur)}<span class="ptime mono">${mmss(p)}${a.dur?" / "+mmss(a.dur):""}</span></div>
       <button class="btn small" data-act="seek" data-d="10000" aria-label="Adelantar 10 segundos">+10s</button></div>`}
   if(a.st==="error")return `<span style="font-size:13px;color:var(--bad);font-weight:600">${esc(a.msg)}</span><div><button class="btn small" data-act="replay">Reintentar</button></div>`;
   return `<span class="playing">Poniendo el tema…</span>`;
