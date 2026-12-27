@@ -20,13 +20,13 @@ const Menu = (() => {
   const CORTO = { "rock-nacional": "Rock Nacional", "rock-en-ingles": "Rock en inglés", "pop-internacional": "Pop", "pop-y-rock-latino": "Latino", "cumbia-y-cuarteto": "Cumbia y cuarteto", "canciones-de-peliculas": "Películas", "fiesta-y-casamiento": "Fiesta", "one-hit-wonders": "One hit wonders", "hip-hop-rap-y-trap": "Hip hop", "series-y-tv": "Series y TV", "dibujitos-e-infantiles": "Dibujitos", "videojuegos": "Videojuegos", "lentos-y-baladas": "Lentos", "rock-pesado-y-metal": "Metal", "electronica": "Electrónica", "folklore-y-tango": "Folklore y tango", "soul-jazz-y-clasicos": "Soul y jazz", "nuevo-milenio": "Nuevo Milenio", "boy-y-girl-bands": "Boy bands", "himnos-del-orgullo": "Orgullo", "frases-historia-argentina": "Argentina", "frases-historia-mundo": "Mundo", "frases-tele": "Tele", "frases-musicos": "Músicos" };
   const COLORES = ["#E13300", "#1E3264", "#8D67AB", "#E8115B", "#148A08", "#BA5D07", "#509BF5", "#AF2896", "#27856A", "#D84000", "#7358FF", "#477D95"];
   const COLS = [
-    { id: "acierto", n: "Aciertos en su turno", d: "cartas bien ubicadas sobre turnos jugados", v: f => f.turnos ? f.enTurno / f.turnos : null, x: f => f.enTurno + "/" + f.turnos },
     { id: "ganadas", n: "Partidas ganadas", d: "partidas ganadas sobre partidas jugadas", v: f => f.jugadas ? f.ganadas / f.jugadas : null, x: f => f.ganadas + "/" + f.jugadas },
+    { id: "acierto", n: "Aciertos en su turno", d: "cartas bien ubicadas sobre turnos jugados", v: f => f.turnos ? f.enTurno / f.turnos : null, x: f => f.enTurno + "/" + f.turnos },
     { id: "robos", n: "Hitster con robo", d: "veces que cantó Hitster y se llevó la carta", v: f => f.hitsters ? f.robosH / f.hitsters : null, x: f => f.robosH + "/" + f.hitsters },
     { id: "temas", n: "Temas adivinados", nf: "Frases completadas", nh: "Años exactos", d: "turnos en que dijo tema y artista", df: "turnos en que completó la frase", dh: "turnos en que dijo el año exacto", v: f => f.turnos ? f.temasT / f.turnos : null, x: f => f.temasT + "/" + f.turnos }];
 
   let MAZOS = [], filtro = "todo", q = "", elegidos = [], abierto = null, introHecha = false, conIntro = false;
-  let RK = { abierto: false, desde: "menu", juego: "musica", orden: "acierto", mazo: null }, fotoDe = null;
+  let RK = { abierto: false, desde: "menu", juego: "musica", orden: "ganadas", mazo: null }, fotoDe = null;
   const $ = s => document.querySelector(s);
   const esFr = id => String(id).replace(/^mix:/, "").startsWith("frases-");
   const juegoId = id => { if (juegoDe(String(id)) === "mezcla" || String(id).startsWith("mezcla-")) return "mezcla"; const s = String(id).replace(/^mix:/, ""); return s.startsWith("frases-") ? "frases" : s.startsWith("hechos-") ? "hechos" : s.startsWith("cuanto-") ? "cuanto" : "musica"; }; // "cuanto": un juego que se sacó; sus partidas viejas no van en ninguna pestaña del ranking
