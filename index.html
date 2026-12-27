@@ -487,7 +487,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
   .eq i{height:9px}
   .flipper,.stage{transition:none}
 }
-.stage.wide .hecho{width:min(430px,94%)}
+.stage.wide .note.nhe{width:470px}.stage.wide .hecho{width:min(430px,100%)}
 @media (max-width:620px){.stage.wide>.pair+.note{max-width:100%}.stage.wide .hecho{width:100%}} /* en el celular al lado del mazo no entra: el cartel va abajo, a todo el ancho */
 </style>
 
@@ -1417,10 +1417,10 @@ function stageInner(cw){
     const sg=siguiente(),nxt=sg.fin?null:state.players[sg.idx];
     const siNo=(k,q)=>`<span class="soft" style="font-size:13px">${q}</span><div class="tools"><button class="btn small ${state[k]===true?"sel":""}" data-act="${k==="guess"?"guess":"guessm"}" data-v="1" ${sinLugar(state[k])?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state[k]===false?"sel":""}" data-act="${k==="guess"?"guess":"guessm"}" data-v="0">No</button></div>`;
     if(s.he){ // hecho: el titular con el año sellado y un dato
-      return `<div class="note" style="--pc:${a.color}">
+      return `<div class="note nhe" style="--pc:${a.color}">
           <div class="result ${cls}">${head}</div>
           ${hechoHTML(s,true)}
-          ${s.dato?`<div class="soft" style="font-size:14px;max-width:340px"><b style="color:var(--ink)">${esc(s.a)}.</b> ${esc(s.dato)}</div>`:""}
+          ${s.dato?`<div class="soft" style="font-size:14px;text-wrap:balance"><b style="color:var(--ink)">${esc(s.a)}.</b> ${esc(s.dato)}</div>`:""}
         </div>
         ${todos?cercaHTML():`<div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
           ${siNo("guess",`¿${esc(a.name)} dijo el año exacto?`)}
@@ -1466,7 +1466,7 @@ function stageInner(cw){
   else if(!placed)msg=song(state.card).he?`Lean la carta en voz alta y ubíquenla en la línea. Antes de darla vuelta, digan el año exacto.`:song(state.card).fr?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
   else msg=state.challenges.length?`¿Alguien más canta Hitster? Si no, denla vuelta.`:`¿Todos de acuerdo? Si no, ¡Hitster!`;
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown(espActual()?"wobble oro":"wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
-    <div class="note" style="--pc:${a.color}">
+    <div class="note ${song(state.card).he?"nhe":""}" style="--pc:${a.color}">
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
       ${state.ultima?`<span class="ultima">Última vuelta: ${(k=>k>0?`¡canjeá${k>1?` ${k} veces`:""} y acertá para empatar!`:"¡a empatar!")(canjesParaEmpatar(a,Math.max(...state.players.map(p=>p.timeline.length))))}</span>`:""}
       ${song(state.card).fr&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
