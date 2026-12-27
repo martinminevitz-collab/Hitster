@@ -70,6 +70,22 @@ const Ranking = (() => {
     }
   }
 
+  /* Campeonatos terminados. Van aparte de la cola de partidas: si la base no los aceptara, quedan en este dispositivo y lo demás se sube igual. */
+  const CAMPS = "hitster-campeones-pend";
+  function guardarCampeonato(id, c) {
+    if (!c.tabla.some(x => (x.miembros || [x.nombre]).some(n => !porDefecto(n)))) return; // todos "Jugador 1", "Jugador 2"…: fue una prueba
+    const l = leer(CAMPS, {}); l[id] = c; escribir(CAMPS, l); sincronizar();
+  }
+  const campeonatos = () => Object.values({ ...(datos().campeonatos || {}), ...leer(CAMPS, {}) }).filter(c => c && c.tabla).sort((a, b) => String(b.fecha).localeCompare(String(a.fecha)));
+  async function subirCampeonatos() {
+    for (const [id, c] of Object.entries(leer(CAMPS, {}))) try {
+      const r = await fetch(`${DB_URL}/hitster/campeonatos/${encodeURIComponent(id)}.json`, { method: "PUT", body: JSON.stringify(c) });
+      if (!r.ok) continue;
+      const d = datos(); d.campeonatos = { ...(d.campeonatos || {}), [id]: c }; escribir(LOCAL, d);
+      const l = leer(CAMPS, {}); delete l[id]; escribir(CAMPS, l);
+    } catch (e) {}
+  }
+
   function encolar(ruta, valor) { const q = leer(PEND, {}); q[ruta] = valor; escribir(PEND, q); }
 
   let enCurso = null, otraVez = false;
@@ -90,7 +106,7 @@ const Ranking = (() => {
           for (const k of rutas) if (JSON.stringify(ahora[k]) === JSON.stringify(q[k])) delete ahora[k];
           escribir(PEND, ahora);
         }
-        await subirArchivados();
+        await subirArchivados(); await subirCampeonatos();
         const r = await fetch(`${DB_URL}/hitster.json`);
         if (!r.ok) throw new Error("La base respondió " + r.status);
         const remoto = (await r.json()) || {};
@@ -99,6 +115,7 @@ const Ranking = (() => {
         const falta = leer(PEND, {}), deCola = t => Object.fromEntries(Object.entries(falta).filter(([k]) => k.startsWith(t + "/")).map(([k, v]) => [k.slice(t.length + 1), v]));
         d.usuarios = { ...(remoto.usuarios || {}), ...deCola("usuarios") };
         d.partidas = { ...(remoto.partidas || {}), ...deCola("partidas") };
+        d.campeonatos = remoto.campeonatos || {};
         escribir(LOCAL, d);
         estado = { sync: "ok", error: null };
       } catch (e) {
@@ -296,6 +313,6 @@ const Ranking = (() => {
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { campeon, corona, ponerCara, caraURL, NCARAS, registrar, guardarPartida, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { campeon, corona, ponerCara, caraURL, NCARAS, registrar, guardarPartida, guardarCampeonato, campeonatos, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261227c">
+<link rel="stylesheet" href="menu.css?v=20261227d">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -497,8 +497,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261226h"></script>
-<script src="menu.js?v=20261227b"></script>
+<script src="ranking.js?v=20261227d"></script>
+<script src="menu.js?v=20261227d"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -734,8 +734,13 @@ function campAnotar(){
   const c=campVivo();if(!c||state.camp!==c.id||c.partidas.length>=c.total)return;
   const gano=state.players.map(p=>state.winner===p.id||!!(state.empate&&state.empate.includes(p.id)));
   c.partidas.push({mazo:state.mazo||MAZO,pts:campPuntos(),gano,cartas:state.players.map(p=>p.timeline.length)});
-  if(c.partidas.length>=c.total)c.fin=true;
+  if(c.partidas.length>=c.total){c.fin=true;campGuardar(c)}
   ponerCamp(c);state.campN=c.partidas.length;
+}
+// al terminar queda en el historial de campeones (Ranking, pestaña Campeones)
+function campGuardar(c){
+  if(c.guardado||!c.partidas.length)return;c.guardado=true;
+  Ranking.guardarCampeonato(c.id,{fecha:new Date().toISOString(),partidas:c.partidas.length,mazos:c.partidas.map(p=>p.mazo),tabla:campTabla(c).map(x=>({nombre:x.nombre,...(c.equipos&&(x.miembros||[]).length?{miembros:x.miembros}:{}),puesto:x.puesto,pts:x.pts,gan:x.gan}))});
 }
 // la tabla: puntos, después partidas ganadas y después cartas juntadas. Si dos quedan iguales en todo, comparten el puesto
 function campTabla(c){
@@ -768,6 +773,7 @@ function viewCampeon(){
     <h1 class="fgrad">${varios?`¡${C.map(p=>esc(p.name)).join(" y ")} comparten el campeonato!`:`¡${esc(C[0].name)} ganó el campeonato!`}</h1>
     <p class="soft" style="margin:0">${puntosTxt(C[0].pts)} y ${C[0].gan} ${C[0].gan===1?"partida ganada":"partidas ganadas"}${varios?" cada uno":""}.</p>
     <div class="btnrow"><button class="btn start" data-act="campotro">Jugar otro campeonato</button><button class="btn" data-act="campcerrar">Terminar</button></div>
+    <p class="hint">Queda guardado en Ranking, en la pestaña Campeones.</p>
   </div>
   <div class="panel"><h3>El podio</h3><div class="podio">${orden.map(p=>`<div class="pod p${Math.min(p.puesto,3)}" style="--pc:${p.color}">${caraHTML(p,"fcara")}<b>${esc(p.name)}</b><span>${puntosTxt(p.pts)}</span><i>${p.puesto}</i></div>`).join("")}</div></div>
   <div class="panel"><h3>La tabla</h3>${campTablaHTML(c)}<p class="hint">Si empatan en puntos, va primero quien ganó más partidas y después quien juntó más cartas.</p></div>
@@ -2586,7 +2592,7 @@ document.addEventListener("click",e=>{
     case "campn":setup.camp=+b.dataset.v;render();break;
     case "campno":ui.campSeguro=false;render();break;
     case "campfin":{const c=campVivo();if(!c){render();break}if(!ui.campSeguro){ui.campSeguro=true;render();break}
-      ui.campSeguro=false;if(!c.partidas.length){ponerCamp(null);render();break}c.fin=true;ponerCamp(c);ui.campSono=false;ui.screen="campeon";render();break}
+      ui.campSeguro=false;if(!c.partidas.length){ponerCamp(null);render();break}c.fin=true;campGuardar(c);ponerCamp(c);ui.campSono=false;ui.screen="campeon";render();break}
     case "campver":ui.campSono=false;ui.screen="campeon";render();$app.scrollTop=0;break;
     case "campcerrar":{const c=camp();if(c)campJugadores(c);ponerCamp(null);state=null;ui.screen=null;save();render();break}
     case "campotro":{const c=camp();if(c){campJugadores(c);setup.camp=[3,5,7].includes(c.total)?c.total:3}ponerCamp(null);state=null;ui.screen=null;save();render();break}

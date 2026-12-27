@@ -190,23 +190,38 @@ const Menu = (() => {
     const R = Ranking.records(RK.mazo, id => juegoId(id) === RK.juego, RK.juego === "musica" || RK.juego === "mezcla" ? false : RK.juego);
     return R.length ? `<div class="m-lbl">Récords curiosos</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${R.map(r => `<div class="m-rec">${avatar(r.nombre, 0, false)}<span><small>${esc(r.titulo)}</small><b>${esc(r.nombre)}</b><em>${esc(r.texto)}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>` : "";
   }
+  /* historial de campeonatos: quién ganó cada uno, y cuántos lleva cada persona */
+  function campeonesHTML() {
+    const L = Ranking.campeonatos(), y = a => a.join(", ").replace(/, (?=[^,]*$)/, " y "), quienes = x => x.miembros || [x.nombre], T = new Map();
+    if (!L.length) return '<p class="m-vacio">Todavía no hay campeones. Cuando terminen un campeonato, aparece acá con la fecha y la tabla.</p>';
+    L.forEach(c => c.tabla.filter(x => x.puesto === 1).flatMap(quienes).forEach(n => { const k = Ranking.clave(n), t = T.get(k) || { n, v: 0 }; t.v++; T.set(k, t); }));
+    const top = [...T.values()].sort((a, b) => b.v - a.v || a.n.localeCompare(b.n, "es"));
+    return `<div class="m-lbl">Campeonatos ganados</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${top.map(t => `<div class="m-rec m-ctit">${avatar(t.n)}<span><b>${esc(t.n)}</b><em>🏆 ${t.v} ${t.v === 1 ? "campeonato" : "campeonatos"}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>
+     <div class="m-lbl">Uno por uno</div><div class="m-camps">${L.map(c => {
+      const g = c.tabla.filter(x => x.puesto === 1), mz = [...new Set((c.mazos || []).map(nombreId))], f = new Date(c.fecha);
+      return `<div class="m-camp"><div class="m-cav">${g.flatMap(quienes).slice(0, 4).map(n => avatar(n)).join("")}</div><div class="m-cin"><small>${f.toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</small>
+       <b>${esc(y(g.map(x => x.nombre)))}${g.length > 1 ? " compartieron el título" : ""}</b>${g.some(x => x.miembros) ? `<em>${esc(y(g.flatMap(quienes)))}</em>` : ""}
+       <em>${c.partidas} ${c.partidas === 1 ? "partida" : "partidas"} · ${esc(y(mz.slice(0, 3)))}${mz.length > 3 ? " y más" : ""}</em>
+       <p>${c.tabla.map(x => `<span class="${x.puesto === 1 ? "m-1" : ""}"><i>${x.puesto}º</i> ${esc(x.nombre)} <u>${x.pts} ${x.pts === 1 ? "punto" : "puntos"}</u></span>`).join("")}</p></div></div>`; }).join("")}</div>`;
+  }
   function ranking() {
-    medallas = Ranking.logros(); medJ = RK.juego;
+    const campeones = RK.juego === "campeones";
+    medallas = Ranking.logros(); if (!campeones) medJ = RK.juego;
     const col = COLS.find(c => c.id === RK.orden) || COLS[0], F = filas(RK.juego, RK.mazo, RK.orden), e = Ranking.estado();
     const colN = c => RK.juego === "frases" && c.nf || RK.juego === "hechos" && c.nh || c.n, colD = c => RK.juego === "frases" && c.df || RK.juego === "hechos" && c.dh || c.d;
     const mz = Ranking.mazosJugados().filter(id => id && juegoId(id) === RK.juego).sort((a, b) => nombreId(a).localeCompare(nombreId(b), "es"));
     const chip = (k, v, act, txt, cls = "") => `<button class="m-chip ${cls}" data-m="${k}" data-v="${esc(v)}" aria-pressed="${act}">${esc(txt)}</button>`;
     const fila = x => `<div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${x}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>`;
     return `<button class="m-back" ${RK.desde === "menu" ? 'data-m="rkcerrar"' : 'data-act="rkback"'} aria-label="Volver">${IC.back}</button>
-     <div class="m-rkhd"><h1>Ranking</h1><p>Todo en porcentaje: jugar más no te sube solo.</p></div>
+     <div class="m-rkhd"><h1>Ranking</h1><p>${campeones ? "Quién ganó cada campeonato, y cuándo." : "Todo en porcentaje: jugar más no te sube solo."}</p></div>
      <div class="m-rkbody">
-      ${fila(Object.entries(JN).map(([v, n]) => chip("rkj", v, RK.juego === v, n)).join(""))}
-      <div class="m-lbl">Ordenar por</div>${fila(COLS.map(c => chip("rko", c.id, c === col, colN(c), "m-sm")).join(""))}
+      ${fila(Object.entries(JN).map(([v, n]) => chip("rkj", v, RK.juego === v, n)).join("") + chip("rkj", "campeones", campeones, "🏆 Campeones"))}
+      ${campeones ? campeonesHTML() : `      <div class="m-lbl">Ordenar por</div>${fila(COLS.map(c => chip("rko", c.id, c === col, colN(c), "m-sm")).join(""))}
       ${mz.length ? `<div class="m-lbl">Mazo</div>${fila(chip("rkm", "", !RK.mazo, "General", "m-sm") + mz.map(id => chip("rkm", id, RK.mazo === id, nombreId(id), "m-sm")).join(""))}` : ""}
       <p class="m-why"><b>${esc(colN(col))}</b>: ${esc(colD(col))}. Con pocas partidas los números saltan mucho. Tocá la foto de un jugador para cambiarla.</p>
       ${recordsHTML()}
       ${F.length ? `<div class="m-rl">${F.map(filaR).join("")}</div>` : `<p class="m-vacio">Todavía no hay partidas terminadas${RK.mazo ? " con este mazo" : ""}. Cuando alguien gane una, aparece acá.</p>`}
-      <p class="m-sync">${e.sync === "error" ? esc(e.error) : e.sync === "sincronizando" ? "Actualizando el ranking online…" : Ranking.online() ? "Ranking online: el mismo en la tablet y en la compu." : "Por ahora el ranking se guarda solo en este dispositivo."}</p>
+      `}<p class="m-sync">${e.sync === "error" ? esc(e.error) : e.sync === "sincronizando" ? "Actualizando el ranking online…" : Ranking.online() ? "Ranking online: el mismo en la tablet y en la compu." : "Por ahora el ranking se guarda solo en este dispositivo."}</p>
      </div>`;
   }
   function repintarRanking() { const v = $("#m-rk"); if (v && RK.abierto) { const b = v.querySelector(".m-rkbody"), y = b ? b.scrollTop : 0; v.innerHTML = ranking(); const b2 = v.querySelector(".m-rkbody"); if (b2) b2.scrollTop = y; flechas(); } }
@@ -221,7 +236,7 @@ const Menu = (() => {
       const s = w.querySelector(".m-fila"); if (!s) return;
       const act = () => { const l = s.scrollLeft > 4, r = s.scrollLeft + s.clientWidth < s.scrollWidth - 4; w.querySelector(".m-izq").classList.toggle("m-vis", l); w.querySelector(".m-der").classList.toggle("m-vis", r); w.classList.toggle("m-hay-izq", l); w.classList.toggle("m-hay-der", r); };
       if (!s.dataset.f) { s.dataset.f = 1; s.addEventListener("scroll", act, { passive: true }); }
-      const sel = s.querySelector(".m-sm[aria-pressed=true]"); if (sel && !s.dataset.c) { s.dataset.c = 1; const x = sel.offsetLeft - s.clientWidth / 2 + sel.offsetWidth / 2; if (x > 0) s.scrollLeft = x; }
+      const sel = s.querySelector(".m-chip[aria-pressed=true]"); if (sel && !s.dataset.c) { s.dataset.c = 1; const x = sel.offsetLeft - s.clientWidth / 2 + sel.offsetWidth / 2; if (x > 0) s.scrollLeft = x; }
       act();
     });
   }
