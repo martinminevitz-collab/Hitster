@@ -15,9 +15,9 @@ Muere Mercedes Sosa | 2009 | Muere Mercedes Sosa, «la Negra» | La velaron en e
 fuera | La despedida de Soda | 1997 | Soda Stereo hace su último concierto en River: «¡Gracias totales!» | Se llamó «El último concierto».
 fuera | Vuelve Soda Stereo | 2007 | Soda Stereo vuelve a tocar con la gira «Me verás volver» | Hicieron seis River seguidos.
 El cenicero de Susana | 1998 | Susana Giménez y Huberto Roviralta se pelean y vuela un cenicero | Ella dijo «me defendí y le tiré un cenicero».
-Boda de Wanda e Icardi | 2014 | Wanda Nara se casa con Mauro Icardi | Había estado casada con Maxi López, amigo de Icardi.
-Messi y Antonela se casan | 2017 | Messi se casa con Antonela Roccuzzo en Rosario | La llamaron «la boda del siglo».
-Shakira y Piqué se separan | 2022 | Shakira y Piqué anuncian que se separan | Después vino «Clara-mente».
+fuera | Boda de Wanda e Icardi | 2014 | Wanda Nara se casa con Mauro Icardi | Había estado casada con Maxi López, amigo de Icardi.
+fuera | Messi y Antonela se casan | 2017 | Messi se casa con Antonela Roccuzzo en Rosario | La llamaron «la boda del siglo».
+fuera | Shakira y Piqué se separan | 2022 | Shakira y Piqué anuncian que se separan | Después vino «Clara-mente».
 La sesión de Shakira | 2023 | Shakira saca su sesión con Bizarrap contra Piqué | «Las mujeres ya no lloran, las mujeres facturan».
 La sesión de Quevedo | 2022 | Bizarrap y Quevedo sacan «Quédate» y es número uno en el mundo | Fue la sesión número 52.
 Muere Ricardo Fort | 2013 | Muere Ricardo Fort | Tenía 45 años.
@@ -26,8 +26,8 @@ Empieza Videomatch | 1990 | Marcelo Tinelli estrena Videomatch | Lo hacía en un
 El primer Bailando | 2006 | Empieza el primer «Bailando por un sueño» | Era parte de «ShowMatch».
 Cachetada en los Oscar | 2022 | Will Smith le pega una cachetada a Chris Rock en los Oscar | Esa misma noche ganó el Oscar a mejor actor.
 Britney se rapa | 2007 | Britney Spears se rapa la cabeza en una peluquería | Los paparazzi la siguieron adentro.
-Se separan Brad y Jennifer | 2005 | Brad Pitt y Jennifer Aniston anuncian que se separan | Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.
-Se separan Brad y Angelina | 2016 | Angelina Jolie le pide el divorcio a Brad Pitt | Fin de «Brangelina».
+fuera | Se separan Brad y Jennifer | 2005 | Brad Pitt y Jennifer Aniston anuncian que se separan | Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.
+fuera | Se separan Brad y Angelina | 2016 | Angelina Jolie le pide el divorcio a Brad Pitt | Fin de «Brangelina».
 El primer Harry Potter | 1997 | Sale el primer libro de Harry Potter | J. K. Rowling lo escribió en cafés de Edimburgo.
 fuera | Empieza Friends | 1994 | Se estrena «Friends» | Duró diez temporadas.
 fuera | Estreno de Titanic | 1997 | Se estrena «Titanic», con DiCaprio y Kate Winslet | Ganó 11 premios Oscar.
@@ -72,7 +72,7 @@ fuera | Estreno de Avatar | 2009 | Se estrena «Avatar», de James Cameron, en 3
 fuera | La primera Star Wars | 1977 | Se estrena la primera «Star Wars» | Hoy se la conoce como «Episodio IV».
 fuera | Estreno de E.T. | 1982 | Se estrena «E.T., el extraterrestre» | «Mi casa… teléfono».
 Muere Marilyn Monroe | 1962 | Muere Marilyn Monroe | Tenía 36 años.
-Boda de Guillermo y Kate | 2011 | Se casan el príncipe Guillermo y Kate Middleton | Fue en la Abadía de Westminster.
+fuera | Boda de Guillermo y Kate | 2011 | Se casan el príncipe Guillermo y Kate Middleton | Fue en la Abadía de Westminster.
 Muere Robin Williams | 2014 | Muere Robin Williams | Actuó en «Papá por siempre» y «Jumanji».
 Muere Heath Ledger | 2008 | Muere Heath Ledger | Ganó el Oscar por el Guasón después de morir.
 Muere Paul Walker | 2013 | Muere Paul Walker en un choque | Era una de las estrellas de «Rápido y furioso».
@@ -85,7 +85,7 @@ Muere Carlitos Balá | 2022 | Muere Carlitos Balá | Tenía 97 años.
 Muere Quino | 2020 | Muere Quino, el creador de Mafalda | Murió un día después del cumpleaños de Mafalda.
 Muere María Elena Walsh | 2011 | Muere María Elena Walsh | Escribió «Manuelita» y «El reino del revés».
 Las Kardashian | 2007 | Empieza «Keeping Up with the Kardashians» | Duró 20 temporadas.
-Boda de Kim y Kanye | 2014 | Se casan Kim Kardashian y Kanye West | La fiesta fue en Florencia.
+fuera | Boda de Kim y Kanye | 2014 | Se casan Kim Kardashian y Kanye West | La fiesta fue en Florencia.
 Kanye interrumpe a Taylor | 2009 | Kanye West le saca el micrófono a Taylor Swift en plena premiación | Dijo que el premio lo merecía Beyoncé.
 El vestido de carne | 2010 | Lady Gaga va a una premiación con un vestido hecho de carne | Fue en los premios de MTV.
 El beso de Madonna y Britney | 2003 | Madonna y Britney Spears se dan un beso en el escenario de MTV | También besó a Christina Aguilera.
@@ -95,4 +95,4 @@ Janet y Justin en el Super Bowl | 2004 | Justin Timberlake le deja un pecho al a
 El juicio de Johnny Depp | 2022 | Johnny Depp le gana el juicio por difamación a Amber Heard | Se transmitió en vivo durante semanas.
 Absuelven a O. J. Simpson | 1995 | Declaran no culpable a O. J. Simpson | El veredicto lo miraron más de 100 millones de personas.
 Winona roba en una tienda | 2001 | Detienen a Winona Ryder por robar ropa en una tienda de lujo | Fue en Beverly Hills.
-JLo y Ben Affleck se casan | 2022 | Jennifer Lopez y Ben Affleck por fin se casan | Habían estado comprometidos casi 20 años antes.
+fuera | JLo y Ben Affleck se casan | 2022 | Jennifer Lopez y Ben Affleck por fin se casan | Habían estado comprometidos casi 20 años antes.

@@ -1,0 +1,93 @@
+# nombre: Bodas, romances y divorcios
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Boda de Wanda e Icardi | 2014 | Wanda Nara se casa con Mauro Icardi | Había estado casada con Maxi López, amigo de Icardi.
+Messi y Antonela se casan | 2017 | Messi se casa con Antonela Roccuzzo en Rosario | La llamaron «la boda del siglo».
+Shakira y Piqué se separan | 2022 | Shakira y Piqué anuncian que se separan | Después vino «Clara-mente».
+Se separan Brad y Jennifer | 2005 | Brad Pitt y Jennifer Aniston anuncian que se separan | Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.
+Se separan Brad y Angelina | 2016 | Angelina Jolie le pide el divorcio a Brad Pitt | Fin de «Brangelina».
+Boda de Guillermo y Kate | 2011 | Se casan el príncipe Guillermo y Kate Middleton | Fue en la Abadía de Westminster.
+Boda de Kim y Kanye | 2014 | Se casan Kim Kardashian y Kanye West | La fiesta fue en Florencia.
+JLo y Ben Affleck se casan | 2022 | Jennifer Lopez y Ben Affleck por fin se casan | Habían estado comprometidos casi 20 años antes.
+Boda de Harry y Meghan | 2018 | El príncipe Harry se casa con la actriz Meghan Markle | En el castillo de Windsor.
+Boda de Carlos y Diana | 1981 | El príncipe Carlos se casa con Diana en la catedral de San Pablo | La vieron más de 700 millones de personas por televisión.
+Maradona y Claudia | 1989 | Maradona se casa con Claudia Villafañe y hacen la fiesta en el Luna Park | Llevaban más de diez años juntos y ya tenían dos hijas.
+El divorcio de Maradona | 2003 | Maradona y Claudia Villafañe se divorcian | Habían estado casados unos trece años.
+Perón y Evita | 1945 | Juan Domingo Perón se casa con Eva Duarte | Se casaron por civil en Junín, pocos días después del 17 de octubre.
+Perón e Isabel | 1961 | Perón se casa con Isabel en Madrid, durante el exilio | Fue su tercer casamiento.
+San Martín y Remedios | 1812 | San Martín se casa con Remedios de Escalada | Ella tenía 14 años y él 34. Había llegado al país pocos meses antes.
+Camila O'Gorman | 1847 | Camila O'Gorman se escapa con el cura Ladislao Gutiérrez | Los encontraron en Corrientes y los fusilaron por orden de Rosas.
+Mirtha y Tinayre | 1946 | Mirtha Legrand se casa con el director Daniel Tinayre | Estuvieron juntos hasta que él murió, casi cincuenta años después.
+Susana y Roviralta | 1988 | Susana Giménez se casa con Huberto Roviralta | Se separaron unos diez años después, cenicero de por medio.
+Palito y Evangelina | 1967 | Palito Ortega se casa con Evangelina Salazar y lo pasan por televisión | Tuvieron seis hijos.
+Sandro se casa | 2007 | Sandro se casa con Olga Garaventa | Fue su único casamiento.
+Menem echa a Zulema | 1990 | Carlos Menem hace sacar a Zulema Yoma de la Quinta de Olivos | Ella se enteró cuando no la dejaron entrar.
+Menem y Bolocco | 2001 | Menem se casa con la exmiss Universo Cecilia Bolocco | La fiesta fue en La Rioja.
+Valeria Mazza se casa | 1998 | Valeria Mazza se casa con Alejandro Gravier | Tuvieron cuatro hijos.
+Luisana y Bublé | 2011 | Luisana Lopilato se casa con Michael Bublé | Se conocieron en Buenos Aires, después de un show de él.
+Néstor y Cristina | 1975 | Néstor Kirchner se casa con Cristina Fernández | Se habían conocido en la facultad, en La Plata.
+Macri y Juliana | 2010 | Mauricio Macri se casa con Juliana Awada | En la fiesta imitó a Freddie Mercury y casi se ahoga con el bigote postizo.
+Borges se casa | 1967 | Jorge Luis Borges se casa por primera vez, a los 68 años | Fue con Elsa Astete. Se separaron tres años después.
+Borges y Kodama | 1986 | Borges se casa con María Kodama | Fue pocas semanas antes de que él muriera.
+Fito y Cecilia Roth | 1999 | Fito Páez se casa con Cecilia Roth | Ella le había inspirado «Un vestido y un amor».
+El primer casamiento gay de la región | 2009 | Dos hombres se casan en Ushuaia: es el primer matrimonio gay de América Latina | Eran Alex Freyre y José María Di Bello. La ley argentina llegó al año siguiente.
+El Wandagate | 2021 | Wanda Nara se separa de Icardi por unos mensajes con la China Suárez | Lo llamaron «Wandagate». Se reconciliaron a los pocos días.
+Pampita y Moritán | 2019 | Pampita se casa con Roberto García Moritán | Se habían conocido pocos meses antes.
+Dybala y Oriana | 2024 | Paulo Dybala se casa con Oriana Sabatini | Ella es hija de Catherine Fulop y Osvaldo Sabatini.
+Ricky Montaner y Stefi | 2022 | Ricky Montaner se casa con Stefi Roitman | Él es hijo de Ricardo Montaner.
+Máxima y Guillermo | 2002 | La argentina Máxima Zorreguieta se casa con el príncipe de Holanda | Lloró cuando tocaron «Adiós Nonino» con bandoneón.
+Isabel y Fernando | 1469 | Se casan los Reyes Católicos, Isabel de Castilla y Fernando de Aragón | Eran primos segundos y se casaron casi en secreto.
+Enrique VIII y Ana Bolena | 1533 | Enrique VIII se casa con Ana Bolena, su segunda esposa | Para eso rompió con el Papa. Tuvo seis esposas.
+María Antonieta se casa | 1770 | María Antonieta se casa con el futuro rey de Francia | Ella tenía 14 años y él 15.
+Napoleón y Josefina | 1796 | Napoleón se casa con Josefina | A los dos días él se fue a la guerra.
+El divorcio de Napoleón | 1809 | Napoleón se divorcia de Josefina porque no tenían hijos | Al año siguiente se casó con una archiduquesa austríaca.
+La reina Victoria | 1840 | La reina Victoria se casa vestida de blanco y pone de moda el color para las novias | Se casó con su primo, el príncipe Alberto.
+Boda de Sissi | 1854 | Sissi se casa con el emperador de Austria, Francisco José | Ella tenía 16 años.
+El rey que renunció por amor | 1936 | El rey Eduardo VIII deja el trono para casarse con una mujer divorciada | Era Wallis Simpson, estadounidense.
+Boda de Isabel y Felipe | 1947 | La futura reina Isabel II se casa con Felipe | Estuvieron casados más de setenta años.
+Grace Kelly | 1956 | La actriz Grace Kelly se casa con el príncipe Rainiero de Mónaco | Dejó el cine para siempre.
+Marilyn y DiMaggio | 1954 | Marilyn Monroe se casa con el beisbolista Joe DiMaggio | El matrimonio duró nueve meses.
+Marilyn y Arthur Miller | 1956 | Marilyn Monroe se casa con el escritor Arthur Miller | Fue su tercer y último marido.
+Taylor y Burton | 1964 | Elizabeth Taylor y Richard Burton se casan por primera vez | Se habían enamorado filmando «Cleopatra».
+Taylor y Burton otra vez | 1975 | Elizabeth Taylor y Richard Burton se vuelven a casar entre ellos | Duraron menos de un año.
+La última boda de Liz Taylor | 1991 | Elizabeth Taylor se casa por octava vez, en el rancho de Michael Jackson | Fue con un obrero de la construcción, Larry Fortensky.
+Frida y Diego | 1929 | Frida Kahlo se casa con Diego Rivera | Los padres de ella decían que eran «un elefante y una paloma».
+Frida y Diego otra vez | 1940 | Frida Kahlo y Diego Rivera se vuelven a casar, un año después de divorciarse | Fue en San Francisco, el día del cumpleaños de él.
+John y Yoko | 1969 | John Lennon se casa con Yoko Ono y pasan la luna de miel en la cama, por la paz | Se casaron en Gibraltar.
+Elvis y Priscilla | 1967 | Elvis Presley se casa con Priscilla en Las Vegas | La ceremonia duró ocho minutos.
+Kennedy y Jackie | 1953 | John F. Kennedy se casa con Jacqueline Bouvier | Él todavía era senador.
+Jackie y Onassis | 1968 | Jackie Kennedy se casa con el magnate griego Aristóteles Onassis | Fue en Skorpios, la isla de él.
+Bogart y Bacall | 1945 | Humphrey Bogart se casa con Lauren Bacall | Él tenía 45 años y ella 20.
+Chaplin y Oona | 1943 | Charles Chaplin se casa con Oona O'Neill | Él tenía 54 años y ella 18. Tuvieron ocho hijos.
+Mick y Bianca Jagger | 1971 | Mick Jagger se casa con Bianca en Saint-Tropez | Ella usó un saco blanco en vez de vestido.
+Julio Iglesias e Isabel Preysler | 1971 | Julio Iglesias se casa con Isabel Preysler | Son los padres de Enrique Iglesias.
+Johnny Cash y June | 1968 | Johnny Cash le pide casamiento a June Carter en pleno show | Ella dijo que sí delante de siete mil personas.
+Juan Carlos y Sofía | 1962 | Juan Carlos de Borbón se casa con Sofía de Grecia | Fue en Atenas. Todavía faltaban trece años para que fuera rey.
+Carolina de Mónaco | 1978 | Carolina de Mónaco se casa por primera vez | Fue con Philippe Junot. Se divorciaron a los dos años.
+La boda de los Moon | 1982 | Más de dos mil parejas se casan a la vez en el Madison Square Garden | Las casó el reverendo Moon, que había elegido a muchas de las parejas.
+Madonna y Sean Penn | 1985 | Madonna se casa con Sean Penn | Los helicópteros de los periodistas casi tapan la ceremonia.
+Tom Cruise y Nicole Kidman | 1990 | Tom Cruise se casa con Nicole Kidman | Se habían conocido filmando «Días de trueno».
+Carlos y Diana se separan | 1992 | Anuncian que Carlos y Diana se separan | La reina llamó a ese año su «annus horribilis».
+«Éramos tres» | 1995 | Lady Di dice en una entrevista que en su matrimonio «éramos tres» | La tercera era Camilla.
+Michael Jackson y Lisa Marie | 1994 | Michael Jackson se casa con la hija de Elvis Presley | Era Lisa Marie. Duraron menos de dos años.
+Pamela y Tommy Lee | 1995 | Pamela Anderson se casa en la playa y en bikini con el baterista Tommy Lee | Se conocían hacía cuatro días.
+Carlos y Diana se divorcian | 1996 | Carlos y Diana firman el divorcio | Diana murió un año después.
+La infanta Cristina | 1997 | La infanta Cristina de España se casa con Iñaki Urdangarin | Fue en la catedral de Barcelona.
+Los Beckham | 1999 | David Beckham se casa con Victoria, la «Spice» elegante | En la fiesta se sentaron en dos tronos.
+Boda de Brad y Jennifer | 2000 | Brad Pitt se casa con Jennifer Aniston en Malibú | Hubo fuegos artificiales y coro de góspel.
+El casamiento de 55 horas | 2004 | Britney Spears se casa en Las Vegas y lo anulan a las 55 horas | Fue con un amigo de la infancia.
+Felipe y Letizia | 2004 | El príncipe Felipe de España se casa con la periodista Letizia Ortiz | Ella presentaba el noticiero.
+Carlos y Camilla | 2005 | El príncipe Carlos se casa con Camilla | Se conocían desde hacía más de treinta años.
+Tom Cruise en el sillón | 2005 | Tom Cruise salta en el sillón de Oprah para mostrar que está enamorado | Era por Katie Holmes. Se casaron al año siguiente.
+Elton John y David | 2005 | Elton John se une legalmente con David Furnish | Fue el primer día en que Inglaterra permitió las uniones civiles.
+Beyoncé y Jay-Z | 2008 | Beyoncé se casa en secreto con Jay-Z | Se tatuaron el número cuatro en el dedo.
+Shakira y Antonito | 2011 | Shakira anuncia que se separó de Antonio de la Rúa | Habían estado más de diez años juntos.
+Clooney se casa | 2014 | George Clooney se casa con Amal Alamuddin en Venecia | Ella es abogada de derechos humanos.
+El divorcio de Bezos | 2019 | Jeff Bezos se divorcia en uno de los divorcios más caros de la historia | MacKenzie Scott se quedó con el 4 % de Amazon.
+La boda de Bezos | 2025 | Jeff Bezos se casa con Lauren Sánchez y revoluciona Venecia | Hubo protestas de los vecinos.
+Los Gates se divorcian | 2021 | Bill y Melinda Gates anuncian que se divorcian | Llevaban 27 años casados.
+Taylor Swift se compromete | 2025 | Taylor Swift anuncia su compromiso con el jugador de fútbol americano Travis Kelce | «Tu profesora de inglés y tu profesor de gimnasia se van a casar», escribieron.
+Cuatro bodas y un funeral | 1994 | Se estrena «Cuatro bodas y un funeral» | Con Hugh Grant.
+La boda de mi mejor amigo | 1997 | Julia Roberts intenta arruinar un casamiento en «La boda de mi mejor amigo» | También estaba Cameron Diaz.
+Mi gran casamiento griego | 2002 | Se estrena «Mi gran casamiento griego», la primera | El papá de la novia curaba todo con limpiavidrios.
+Los candados de París | 2015 | París saca los candados que dejaban los enamorados en un puente | Era el Pont des Arts. Pesaban 45 toneladas.

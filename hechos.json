@@ -9,6 +9,10 @@
    "nombre": "Argentina"
   },
   {
+   "id": "hechos-bodas",
+   "nombre": "Bodas, romances y divorcios"
+  },
+  {
    "id": "hechos-ciencia-y-espacio",
    "nombre": "Ciencia y espacio"
   },
@@ -1645,6 +1649,955 @@
    "voz": "voz/hechos-argentina-065.mp3?h=861354d7"
   },
   {
+   "id": "hechos-bodas-001",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Wanda e Icardi",
+   "anio": 2014,
+   "titular": "Wanda Nara se casa con Mauro Icardi",
+   "dato": "Había estado casada con Maxi López, amigo de Icardi.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-001.mp3?h=a4599cda",
+   "decir": "Uánda Nára se casa con Mauro Icárdi"
+  },
+  {
+   "id": "hechos-bodas-002",
+   "mazo": "hechos-bodas",
+   "titulo": "Messi y Antonela se casan",
+   "anio": 2017,
+   "titular": "Messi se casa con Antonela Roccuzzo en Rosario",
+   "dato": "La llamaron «la boda del siglo».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-002.mp3?h=596e52ba"
+  },
+  {
+   "id": "hechos-bodas-003",
+   "mazo": "hechos-bodas",
+   "titulo": "Shakira y Piqué se separan",
+   "anio": 2022,
+   "titular": "Shakira y Piqué anuncian que se separan",
+   "dato": "Después vino «Clara-mente».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-003.mp3?h=40ac2c4d",
+   "decir": "Chakíra y Piqué anuncian que se separan"
+  },
+  {
+   "id": "hechos-bodas-004",
+   "mazo": "hechos-bodas",
+   "titulo": "Se separan Brad y Jennifer",
+   "anio": 2005,
+   "titular": "Brad Pitt y Jennifer Aniston anuncian que se separan",
+   "dato": "Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-004.mp3?h=76025f1f",
+   "decir": "Brad Pit y Yénifer Ániston anuncian que se separan"
+  },
+  {
+   "id": "hechos-bodas-005",
+   "mazo": "hechos-bodas",
+   "titulo": "Se separan Brad y Angelina",
+   "anio": 2016,
+   "titular": "Angelina Jolie le pide el divorcio a Brad Pitt",
+   "dato": "Fin de «Brangelina».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-005.mp3?h=5b14bdb9",
+   "decir": "Anyelína Yolí le pide el divorcio a Brad Pit"
+  },
+  {
+   "id": "hechos-bodas-006",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Guillermo y Kate",
+   "anio": 2011,
+   "titular": "Se casan el príncipe Guillermo y Kate Middleton",
+   "dato": "Fue en la Abadía de Westminster.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-006.mp3?h=a7462fa3",
+   "decir": "Se casan el príncipe Guillermo y Kéit Mídelton"
+  },
+  {
+   "id": "hechos-bodas-007",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Kim y Kanye",
+   "anio": 2014,
+   "titular": "Se casan Kim Kardashian y Kanye West",
+   "dato": "La fiesta fue en Florencia.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-007.mp3?h=cc57c49b",
+   "decir": "Se casan Kim Kardáshian y Kánie Güést"
+  },
+  {
+   "id": "hechos-bodas-008",
+   "mazo": "hechos-bodas",
+   "titulo": "JLo y Ben Affleck se casan",
+   "anio": 2022,
+   "titular": "Jennifer Lopez y Ben Affleck por fin se casan",
+   "dato": "Habían estado comprometidos casi 20 años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-008.mp3?h=d0c35f9c",
+   "decir": "Yénifer Lópes y Ben Áflek por fin se casan"
+  },
+  {
+   "id": "hechos-bodas-009",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Harry y Meghan",
+   "anio": 2018,
+   "titular": "El príncipe Harry se casa con la actriz Meghan Markle",
+   "dato": "En el castillo de Windsor.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-009.mp3?h=74bf5569",
+   "decir": "El príncipe Jári se casa con la actriz Mégan Márkel"
+  },
+  {
+   "id": "hechos-bodas-010",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Carlos y Diana",
+   "anio": 1981,
+   "titular": "El príncipe Carlos se casa con Diana en la catedral de San Pablo",
+   "dato": "La vieron más de 700 millones de personas por televisión.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-010.mp3?h=82d7569d"
+  },
+  {
+   "id": "hechos-bodas-011",
+   "mazo": "hechos-bodas",
+   "titulo": "Maradona y Claudia",
+   "anio": 1989,
+   "titular": "Maradona se casa con Claudia Villafañe y hacen la fiesta en el Luna Park",
+   "dato": "Llevaban más de diez años juntos y ya tenían dos hijas.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-011.mp3?h=684e588f"
+  },
+  {
+   "id": "hechos-bodas-012",
+   "mazo": "hechos-bodas",
+   "titulo": "El divorcio de Maradona",
+   "anio": 2003,
+   "titular": "Maradona y Claudia Villafañe se divorcian",
+   "dato": "Habían estado casados unos trece años.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-012.mp3?h=9f2df3ec"
+  },
+  {
+   "id": "hechos-bodas-013",
+   "mazo": "hechos-bodas",
+   "titulo": "Perón y Evita",
+   "anio": 1945,
+   "titular": "Juan Domingo Perón se casa con Eva Duarte",
+   "dato": "Se casaron por civil en Junín, pocos días después del 17 de octubre.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-013.mp3?h=95e927d4"
+  },
+  {
+   "id": "hechos-bodas-014",
+   "mazo": "hechos-bodas",
+   "titulo": "Perón e Isabel",
+   "anio": 1961,
+   "titular": "Perón se casa con Isabel en Madrid, durante el exilio",
+   "dato": "Fue su tercer casamiento.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-014.mp3?h=52e2ec62"
+  },
+  {
+   "id": "hechos-bodas-015",
+   "mazo": "hechos-bodas",
+   "titulo": "San Martín y Remedios",
+   "anio": 1812,
+   "titular": "San Martín se casa con Remedios de Escalada",
+   "dato": "Ella tenía 14 años y él 34. Había llegado al país pocos meses antes.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-015.mp3?h=6997941e"
+  },
+  {
+   "id": "hechos-bodas-016",
+   "mazo": "hechos-bodas",
+   "titulo": "Camila O'Gorman",
+   "anio": 1847,
+   "titular": "Camila O'Gorman se escapa con el cura Ladislao Gutiérrez",
+   "dato": "Los encontraron en Corrientes y los fusilaron por orden de Rosas.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-016.mp3?h=d5455ed8"
+  },
+  {
+   "id": "hechos-bodas-017",
+   "mazo": "hechos-bodas",
+   "titulo": "Mirtha y Tinayre",
+   "anio": 1946,
+   "titular": "Mirtha Legrand se casa con el director Daniel Tinayre",
+   "dato": "Estuvieron juntos hasta que él murió, casi cincuenta años después.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-017.mp3?h=fd564548"
+  },
+  {
+   "id": "hechos-bodas-018",
+   "mazo": "hechos-bodas",
+   "titulo": "Susana y Roviralta",
+   "anio": 1988,
+   "titular": "Susana Giménez se casa con Huberto Roviralta",
+   "dato": "Se separaron unos diez años después, cenicero de por medio.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-018.mp3?h=8db38839"
+  },
+  {
+   "id": "hechos-bodas-019",
+   "mazo": "hechos-bodas",
+   "titulo": "Palito y Evangelina",
+   "anio": 1967,
+   "titular": "Palito Ortega se casa con Evangelina Salazar y lo pasan por televisión",
+   "dato": "Tuvieron seis hijos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-019.mp3?h=0845af28"
+  },
+  {
+   "id": "hechos-bodas-020",
+   "mazo": "hechos-bodas",
+   "titulo": "Sandro se casa",
+   "anio": 2007,
+   "titular": "Sandro se casa con Olga Garaventa",
+   "dato": "Fue su único casamiento.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-020.mp3?h=9d6b9e45"
+  },
+  {
+   "id": "hechos-bodas-021",
+   "mazo": "hechos-bodas",
+   "titulo": "Menem echa a Zulema",
+   "anio": 1990,
+   "titular": "Carlos Menem hace sacar a Zulema Yoma de la Quinta de Olivos",
+   "dato": "Ella se enteró cuando no la dejaron entrar.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-021.mp3?h=1c776419"
+  },
+  {
+   "id": "hechos-bodas-022",
+   "mazo": "hechos-bodas",
+   "titulo": "Menem y Bolocco",
+   "anio": 2001,
+   "titular": "Menem se casa con la exmiss Universo Cecilia Bolocco",
+   "dato": "La fiesta fue en La Rioja.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-022.mp3?h=5b79a704"
+  },
+  {
+   "id": "hechos-bodas-023",
+   "mazo": "hechos-bodas",
+   "titulo": "Valeria Mazza se casa",
+   "anio": 1998,
+   "titular": "Valeria Mazza se casa con Alejandro Gravier",
+   "dato": "Tuvieron cuatro hijos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-023.mp3?h=8c4f782b"
+  },
+  {
+   "id": "hechos-bodas-024",
+   "mazo": "hechos-bodas",
+   "titulo": "Luisana y Bublé",
+   "anio": 2011,
+   "titular": "Luisana Lopilato se casa con Michael Bublé",
+   "dato": "Se conocieron en Buenos Aires, después de un show de él.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-024.mp3?h=b0817986",
+   "decir": "Luisana Lopilato se casa con Máikel Bublé"
+  },
+  {
+   "id": "hechos-bodas-025",
+   "mazo": "hechos-bodas",
+   "titulo": "Néstor y Cristina",
+   "anio": 1975,
+   "titular": "Néstor Kirchner se casa con Cristina Fernández",
+   "dato": "Se habían conocido en la facultad, en La Plata.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-025.mp3?h=86de1c98"
+  },
+  {
+   "id": "hechos-bodas-026",
+   "mazo": "hechos-bodas",
+   "titulo": "Macri y Juliana",
+   "anio": 2010,
+   "titular": "Mauricio Macri se casa con Juliana Awada",
+   "dato": "En la fiesta imitó a Freddie Mercury y casi se ahoga con el bigote postizo.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-026.mp3?h=09f32087",
+   "decir": "Mauricio Macri se casa con Juliána Auáda"
+  },
+  {
+   "id": "hechos-bodas-027",
+   "mazo": "hechos-bodas",
+   "titulo": "Borges se casa",
+   "anio": 1967,
+   "titular": "Jorge Luis Borges se casa por primera vez, a los 68 años",
+   "dato": "Fue con Elsa Astete. Se separaron tres años después.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-027.mp3?h=24d92422"
+  },
+  {
+   "id": "hechos-bodas-028",
+   "mazo": "hechos-bodas",
+   "titulo": "Borges y Kodama",
+   "anio": 1986,
+   "titular": "Borges se casa con María Kodama",
+   "dato": "Fue pocas semanas antes de que él muriera.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-028.mp3?h=c64d3f3c"
+  },
+  {
+   "id": "hechos-bodas-029",
+   "mazo": "hechos-bodas",
+   "titulo": "Fito y Cecilia Roth",
+   "anio": 1999,
+   "titular": "Fito Páez se casa con Cecilia Roth",
+   "dato": "Ella le había inspirado «Un vestido y un amor».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-029.mp3?h=1a160b7e"
+  },
+  {
+   "id": "hechos-bodas-030",
+   "mazo": "hechos-bodas",
+   "titulo": "El primer casamiento gay de la región",
+   "anio": 2009,
+   "titular": "Dos hombres se casan en Ushuaia: es el primer matrimonio gay de América Latina",
+   "dato": "Eran Alex Freyre y José María Di Bello. La ley argentina llegó al año siguiente.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-030.mp3?h=90a9a154"
+  },
+  {
+   "id": "hechos-bodas-031",
+   "mazo": "hechos-bodas",
+   "titulo": "El Wandagate",
+   "anio": 2021,
+   "titular": "Wanda Nara se separa de Icardi por unos mensajes con la China Suárez",
+   "dato": "Lo llamaron «Wandagate». Se reconciliaron a los pocos días.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-031.mp3?h=43134cc6",
+   "decir": "Uánda Nára se separa de Icardi por unos mensajes con la China Suárez"
+  },
+  {
+   "id": "hechos-bodas-032",
+   "mazo": "hechos-bodas",
+   "titulo": "Pampita y Moritán",
+   "anio": 2019,
+   "titular": "Pampita se casa con Roberto García Moritán",
+   "dato": "Se habían conocido pocos meses antes.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-032.mp3?h=f18cf0b1"
+  },
+  {
+   "id": "hechos-bodas-033",
+   "mazo": "hechos-bodas",
+   "titulo": "Dybala y Oriana",
+   "anio": 2024,
+   "titular": "Paulo Dybala se casa con Oriana Sabatini",
+   "dato": "Ella es hija de Catherine Fulop y Osvaldo Sabatini.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-033.mp3?h=cada3fe2"
+  },
+  {
+   "id": "hechos-bodas-034",
+   "mazo": "hechos-bodas",
+   "titulo": "Ricky Montaner y Stefi",
+   "anio": 2022,
+   "titular": "Ricky Montaner se casa con Stefi Roitman",
+   "dato": "Él es hijo de Ricardo Montaner.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-034.mp3?h=aa1ab300",
+   "decir": "Ríqui Montaner se casa con Stefi Roitman"
+  },
+  {
+   "id": "hechos-bodas-035",
+   "mazo": "hechos-bodas",
+   "titulo": "Máxima y Guillermo",
+   "anio": 2002,
+   "titular": "La argentina Máxima Zorreguieta se casa con el príncipe de Holanda",
+   "dato": "Lloró cuando tocaron «Adiós Nonino» con bandoneón.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-035.mp3?h=f54c29e4"
+  },
+  {
+   "id": "hechos-bodas-036",
+   "mazo": "hechos-bodas",
+   "titulo": "Isabel y Fernando",
+   "anio": 1469,
+   "titular": "Se casan los Reyes Católicos, Isabel de Castilla y Fernando de Aragón",
+   "dato": "Eran primos segundos y se casaron casi en secreto.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-036.mp3?h=a1b52b19"
+  },
+  {
+   "id": "hechos-bodas-037",
+   "mazo": "hechos-bodas",
+   "titulo": "Enrique VIII y Ana Bolena",
+   "anio": 1533,
+   "titular": "Enrique VIII se casa con Ana Bolena, su segunda esposa",
+   "dato": "Para eso rompió con el Papa. Tuvo seis esposas.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-037.mp3?h=950495ea",
+   "decir": "Enrique octavo se casa con Ana Bolena, su segunda esposa"
+  },
+  {
+   "id": "hechos-bodas-038",
+   "mazo": "hechos-bodas",
+   "titulo": "María Antonieta se casa",
+   "anio": 1770,
+   "titular": "María Antonieta se casa con el futuro rey de Francia",
+   "dato": "Ella tenía 14 años y él 15.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-038.mp3?h=9075c7c5"
+  },
+  {
+   "id": "hechos-bodas-039",
+   "mazo": "hechos-bodas",
+   "titulo": "Napoleón y Josefina",
+   "anio": 1796,
+   "titular": "Napoleón se casa con Josefina",
+   "dato": "A los dos días él se fue a la guerra.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-039.mp3?h=f7096ffd"
+  },
+  {
+   "id": "hechos-bodas-040",
+   "mazo": "hechos-bodas",
+   "titulo": "El divorcio de Napoleón",
+   "anio": 1809,
+   "titular": "Napoleón se divorcia de Josefina porque no tenían hijos",
+   "dato": "Al año siguiente se casó con una archiduquesa austríaca.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-040.mp3?h=24ecbc47"
+  },
+  {
+   "id": "hechos-bodas-041",
+   "mazo": "hechos-bodas",
+   "titulo": "La reina Victoria",
+   "anio": 1840,
+   "titular": "La reina Victoria se casa vestida de blanco y pone de moda el color para las novias",
+   "dato": "Se casó con su primo, el príncipe Alberto.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-041.mp3?h=68072ebb"
+  },
+  {
+   "id": "hechos-bodas-042",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Sissi",
+   "anio": 1854,
+   "titular": "Sissi se casa con el emperador de Austria, Francisco José",
+   "dato": "Ella tenía 16 años.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-042.mp3?h=a0e3c5de"
+  },
+  {
+   "id": "hechos-bodas-043",
+   "mazo": "hechos-bodas",
+   "titulo": "El rey que renunció por amor",
+   "anio": 1936,
+   "titular": "El rey Eduardo VIII deja el trono para casarse con una mujer divorciada",
+   "dato": "Era Wallis Simpson, estadounidense.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-043.mp3?h=212b27ad",
+   "decir": "El rey Eduardo octavo deja el trono para casarse con una mujer divorciada"
+  },
+  {
+   "id": "hechos-bodas-044",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Isabel y Felipe",
+   "anio": 1947,
+   "titular": "La futura reina Isabel II se casa con Felipe",
+   "dato": "Estuvieron casados más de setenta años.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-044.mp3?h=a5347e11",
+   "decir": "La futura reina Isabel segunda se casa con Felipe"
+  },
+  {
+   "id": "hechos-bodas-045",
+   "mazo": "hechos-bodas",
+   "titulo": "Grace Kelly",
+   "anio": 1956,
+   "titular": "La actriz Grace Kelly se casa con el príncipe Rainiero de Mónaco",
+   "dato": "Dejó el cine para siempre.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-045.mp3?h=b3e37252",
+   "decir": "La actriz Gréis Kéli se casa con el príncipe Reiniéro de Mónaco"
+  },
+  {
+   "id": "hechos-bodas-046",
+   "mazo": "hechos-bodas",
+   "titulo": "Marilyn y DiMaggio",
+   "anio": 1954,
+   "titular": "Marilyn Monroe se casa con el beisbolista Joe DiMaggio",
+   "dato": "El matrimonio duró nueve meses.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-046.mp3?h=e2267212",
+   "decir": "Márilin Monróu se casa con el beisbolista Yo Dimáyio"
+  },
+  {
+   "id": "hechos-bodas-047",
+   "mazo": "hechos-bodas",
+   "titulo": "Marilyn y Arthur Miller",
+   "anio": 1956,
+   "titular": "Marilyn Monroe se casa con el escritor Arthur Miller",
+   "dato": "Fue su tercer y último marido.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-047.mp3?h=6544c89d",
+   "decir": "Márilin Monróu se casa con el escritor Ártur Míler"
+  },
+  {
+   "id": "hechos-bodas-048",
+   "mazo": "hechos-bodas",
+   "titulo": "Taylor y Burton",
+   "anio": 1964,
+   "titular": "Elizabeth Taylor y Richard Burton se casan por primera vez",
+   "dato": "Se habían enamorado filmando «Cleopatra».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-048.mp3?h=3ebb8f9a",
+   "decir": "Elízabet Téilor y Ríchard Bérton se casan por primera vez"
+  },
+  {
+   "id": "hechos-bodas-049",
+   "mazo": "hechos-bodas",
+   "titulo": "Taylor y Burton otra vez",
+   "anio": 1975,
+   "titular": "Elizabeth Taylor y Richard Burton se vuelven a casar entre ellos",
+   "dato": "Duraron menos de un año.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-049.mp3?h=5ae93251",
+   "decir": "Elízabet Téilor y Ríchard Bérton se vuelven a casar entre ellos"
+  },
+  {
+   "id": "hechos-bodas-050",
+   "mazo": "hechos-bodas",
+   "titulo": "La última boda de Liz Taylor",
+   "anio": 1991,
+   "titular": "Elizabeth Taylor se casa por octava vez, en el rancho de Michael Jackson",
+   "dato": "Fue con un obrero de la construcción, Larry Fortensky.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-050.mp3?h=11027126",
+   "decir": "Elízabet Téilor se casa por octava vez, en el rancho de Máicol Yácson"
+  },
+  {
+   "id": "hechos-bodas-051",
+   "mazo": "hechos-bodas",
+   "titulo": "Frida y Diego",
+   "anio": 1929,
+   "titular": "Frida Kahlo se casa con Diego Rivera",
+   "dato": "Los padres de ella decían que eran «un elefante y una paloma».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-051.mp3?h=f31c4079"
+  },
+  {
+   "id": "hechos-bodas-052",
+   "mazo": "hechos-bodas",
+   "titulo": "Frida y Diego otra vez",
+   "anio": 1940,
+   "titular": "Frida Kahlo y Diego Rivera se vuelven a casar, un año después de divorciarse",
+   "dato": "Fue en San Francisco, el día del cumpleaños de él.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-052.mp3?h=2fb7ae92"
+  },
+  {
+   "id": "hechos-bodas-053",
+   "mazo": "hechos-bodas",
+   "titulo": "John y Yoko",
+   "anio": 1969,
+   "titular": "John Lennon se casa con Yoko Ono y pasan la luna de miel en la cama, por la paz",
+   "dato": "Se casaron en Gibraltar.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-053.mp3?h=baf51d69",
+   "decir": "Yon Lénon se casa con Yóko Óno y pasan la luna de miel en la cama, por la paz"
+  },
+  {
+   "id": "hechos-bodas-054",
+   "mazo": "hechos-bodas",
+   "titulo": "Elvis y Priscilla",
+   "anio": 1967,
+   "titular": "Elvis Presley se casa con Priscilla en Las Vegas",
+   "dato": "La ceremonia duró ocho minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-054.mp3?h=dcb3c159",
+   "decir": "Élvis Présli se casa con Prisíla en Las Végas"
+  },
+  {
+   "id": "hechos-bodas-055",
+   "mazo": "hechos-bodas",
+   "titulo": "Kennedy y Jackie",
+   "anio": 1953,
+   "titular": "John F. Kennedy se casa con Jacqueline Bouvier",
+   "dato": "Él todavía era senador.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-055.mp3?h=5d05a738",
+   "decir": "Yon Éf Kénedi se casa con Yákelin Buvié"
+  },
+  {
+   "id": "hechos-bodas-056",
+   "mazo": "hechos-bodas",
+   "titulo": "Jackie y Onassis",
+   "anio": 1968,
+   "titular": "Jackie Kennedy se casa con el magnate griego Aristóteles Onassis",
+   "dato": "Fue en Skorpios, la isla de él.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-056.mp3?h=c3778c3b",
+   "decir": "Yáki Kénedi se casa con el magnate griego Aristóteles Onassis"
+  },
+  {
+   "id": "hechos-bodas-057",
+   "mazo": "hechos-bodas",
+   "titulo": "Bogart y Bacall",
+   "anio": 1945,
+   "titular": "Humphrey Bogart se casa con Lauren Bacall",
+   "dato": "Él tenía 45 años y ella 20.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-057.mp3?h=facec94e",
+   "decir": "Jámfri Bógart se casa con Lóren Bacól"
+  },
+  {
+   "id": "hechos-bodas-058",
+   "mazo": "hechos-bodas",
+   "titulo": "Chaplin y Oona",
+   "anio": 1943,
+   "titular": "Charles Chaplin se casa con Oona O'Neill",
+   "dato": "Él tenía 54 años y ella 18. Tuvieron ocho hijos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-058.mp3?h=bac885a0",
+   "decir": "Charls Cháplin se casa con Úna Oníl"
+  },
+  {
+   "id": "hechos-bodas-059",
+   "mazo": "hechos-bodas",
+   "titulo": "Mick y Bianca Jagger",
+   "anio": 1971,
+   "titular": "Mick Jagger se casa con Bianca en Saint-Tropez",
+   "dato": "Ella usó un saco blanco en vez de vestido.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-059.mp3?h=80b808c2",
+   "decir": "Mic Yáguer se casa con Bianca en San Tropé"
+  },
+  {
+   "id": "hechos-bodas-060",
+   "mazo": "hechos-bodas",
+   "titulo": "Julio Iglesias e Isabel Preysler",
+   "anio": 1971,
+   "titular": "Julio Iglesias se casa con Isabel Preysler",
+   "dato": "Son los padres de Enrique Iglesias.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-060.mp3?h=0c872694"
+  },
+  {
+   "id": "hechos-bodas-061",
+   "mazo": "hechos-bodas",
+   "titulo": "Johnny Cash y June",
+   "anio": 1968,
+   "titular": "Johnny Cash le pide casamiento a June Carter en pleno show",
+   "dato": "Ella dijo que sí delante de siete mil personas.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-061.mp3?h=f20b3f7a",
+   "decir": "Yóni Kash le pide casamiento a Yun Cárter en pleno shóu"
+  },
+  {
+   "id": "hechos-bodas-062",
+   "mazo": "hechos-bodas",
+   "titulo": "Juan Carlos y Sofía",
+   "anio": 1962,
+   "titular": "Juan Carlos de Borbón se casa con Sofía de Grecia",
+   "dato": "Fue en Atenas. Todavía faltaban trece años para que fuera rey.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-062.mp3?h=120a4bbd"
+  },
+  {
+   "id": "hechos-bodas-063",
+   "mazo": "hechos-bodas",
+   "titulo": "Carolina de Mónaco",
+   "anio": 1978,
+   "titular": "Carolina de Mónaco se casa por primera vez",
+   "dato": "Fue con Philippe Junot. Se divorciaron a los dos años.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-063.mp3?h=7f4e0aa2"
+  },
+  {
+   "id": "hechos-bodas-064",
+   "mazo": "hechos-bodas",
+   "titulo": "La boda de los Moon",
+   "anio": 1982,
+   "titular": "Más de dos mil parejas se casan a la vez en el Madison Square Garden",
+   "dato": "Las casó el reverendo Moon, que había elegido a muchas de las parejas.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-064.mp3?h=13496c39",
+   "decir": "Más de dos mil parejas se casan a la vez en el Mádison Skuér Gárden"
+  },
+  {
+   "id": "hechos-bodas-065",
+   "mazo": "hechos-bodas",
+   "titulo": "Madonna y Sean Penn",
+   "anio": 1985,
+   "titular": "Madonna se casa con Sean Penn",
+   "dato": "Los helicópteros de los periodistas casi tapan la ceremonia.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-065.mp3?h=694100ab",
+   "decir": "Madonna se casa con Shon Pen"
+  },
+  {
+   "id": "hechos-bodas-066",
+   "mazo": "hechos-bodas",
+   "titulo": "Tom Cruise y Nicole Kidman",
+   "anio": 1990,
+   "titular": "Tom Cruise se casa con Nicole Kidman",
+   "dato": "Se habían conocido filmando «Días de trueno».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-066.mp3?h=469f6cb1",
+   "decir": "Tom Crus se casa con Nicól Kídman"
+  },
+  {
+   "id": "hechos-bodas-067",
+   "mazo": "hechos-bodas",
+   "titulo": "Carlos y Diana se separan",
+   "anio": 1992,
+   "titular": "Anuncian que Carlos y Diana se separan",
+   "dato": "La reina llamó a ese año su «annus horribilis».",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-067.mp3?h=a5102332"
+  },
+  {
+   "id": "hechos-bodas-068",
+   "mazo": "hechos-bodas",
+   "titulo": "«Éramos tres»",
+   "anio": 1995,
+   "titular": "Lady Di dice en una entrevista que en su matrimonio «éramos tres»",
+   "dato": "La tercera era Camilla.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-068.mp3?h=291da6fb",
+   "decir": "Léidi Dai dice en una entrevista que en su matrimonio «éramos tres»"
+  },
+  {
+   "id": "hechos-bodas-069",
+   "mazo": "hechos-bodas",
+   "titulo": "Michael Jackson y Lisa Marie",
+   "anio": 1994,
+   "titular": "Michael Jackson se casa con la hija de Elvis Presley",
+   "dato": "Era Lisa Marie. Duraron menos de dos años.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-069.mp3?h=10687ab6",
+   "decir": "Máicol Yácson se casa con la hija de Élvis Présli"
+  },
+  {
+   "id": "hechos-bodas-070",
+   "mazo": "hechos-bodas",
+   "titulo": "Pamela y Tommy Lee",
+   "anio": 1995,
+   "titular": "Pamela Anderson se casa en la playa y en bikini con el baterista Tommy Lee",
+   "dato": "Se conocían hacía cuatro días.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-070.mp3?h=50794dd9",
+   "decir": "Pámela Ánderson se casa en la playa y en bikini con el baterista Tómi Li"
+  },
+  {
+   "id": "hechos-bodas-071",
+   "mazo": "hechos-bodas",
+   "titulo": "Carlos y Diana se divorcian",
+   "anio": 1996,
+   "titular": "Carlos y Diana firman el divorcio",
+   "dato": "Diana murió un año después.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-071.mp3?h=9f9c539c"
+  },
+  {
+   "id": "hechos-bodas-072",
+   "mazo": "hechos-bodas",
+   "titulo": "La infanta Cristina",
+   "anio": 1997,
+   "titular": "La infanta Cristina de España se casa con Iñaki Urdangarin",
+   "dato": "Fue en la catedral de Barcelona.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-072.mp3?h=90f9f22e"
+  },
+  {
+   "id": "hechos-bodas-073",
+   "mazo": "hechos-bodas",
+   "titulo": "Los Beckham",
+   "anio": 1999,
+   "titular": "David Beckham se casa con Victoria, la «Spice» elegante",
+   "dato": "En la fiesta se sentaron en dos tronos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-073.mp3?h=78ddefdc",
+   "decir": "Déivid Békam se casa con Victoria, la «Spáis» elegante"
+  },
+  {
+   "id": "hechos-bodas-074",
+   "mazo": "hechos-bodas",
+   "titulo": "Boda de Brad y Jennifer",
+   "anio": 2000,
+   "titular": "Brad Pitt se casa con Jennifer Aniston en Malibú",
+   "dato": "Hubo fuegos artificiales y coro de góspel.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-074.mp3?h=8203556a",
+   "decir": "Brad Pit se casa con Yénifer Ániston en Malibú"
+  },
+  {
+   "id": "hechos-bodas-075",
+   "mazo": "hechos-bodas",
+   "titulo": "El casamiento de 55 horas",
+   "anio": 2004,
+   "titular": "Britney Spears se casa en Las Vegas y lo anulan a las 55 horas",
+   "dato": "Fue con un amigo de la infancia.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-075.mp3?h=00b18bdf",
+   "decir": "Brítni Spirs se casa en Las Végas y lo anulan a las 55 horas"
+  },
+  {
+   "id": "hechos-bodas-076",
+   "mazo": "hechos-bodas",
+   "titulo": "Felipe y Letizia",
+   "anio": 2004,
+   "titular": "El príncipe Felipe de España se casa con la periodista Letizia Ortiz",
+   "dato": "Ella presentaba el noticiero.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-076.mp3?h=9950cf1d"
+  },
+  {
+   "id": "hechos-bodas-077",
+   "mazo": "hechos-bodas",
+   "titulo": "Carlos y Camilla",
+   "anio": 2005,
+   "titular": "El príncipe Carlos se casa con Camilla",
+   "dato": "Se conocían desde hacía más de treinta años.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-077.mp3?h=5206595d",
+   "decir": "El príncipe Carlos se casa con Camíla"
+  },
+  {
+   "id": "hechos-bodas-078",
+   "mazo": "hechos-bodas",
+   "titulo": "Tom Cruise en el sillón",
+   "anio": 2005,
+   "titular": "Tom Cruise salta en el sillón de Oprah para mostrar que está enamorado",
+   "dato": "Era por Katie Holmes. Se casaron al año siguiente.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-078.mp3?h=791a2278",
+   "decir": "Tom Crus salta en el sillón de Ópra para mostrar que está enamorado"
+  },
+  {
+   "id": "hechos-bodas-079",
+   "mazo": "hechos-bodas",
+   "titulo": "Elton John y David",
+   "anio": 2005,
+   "titular": "Elton John se une legalmente con David Furnish",
+   "dato": "Fue el primer día en que Inglaterra permitió las uniones civiles.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-079.mp3?h=acf6a49f",
+   "decir": "Élton Yon se une legalmente con Déivid Férnish"
+  },
+  {
+   "id": "hechos-bodas-080",
+   "mazo": "hechos-bodas",
+   "titulo": "Beyoncé y Jay-Z",
+   "anio": 2008,
+   "titular": "Beyoncé se casa en secreto con Jay-Z",
+   "dato": "Se tatuaron el número cuatro en el dedo.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-080.mp3?h=9c1af785",
+   "decir": "Biyonsé se casa en secreto con Yéi Zi"
+  },
+  {
+   "id": "hechos-bodas-081",
+   "mazo": "hechos-bodas",
+   "titulo": "Shakira y Antonito",
+   "anio": 2011,
+   "titular": "Shakira anuncia que se separó de Antonio de la Rúa",
+   "dato": "Habían estado más de diez años juntos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-081.mp3?h=ea7c3bdd",
+   "decir": "Chakíra anuncia que se separó de Antonio de la Rúa"
+  },
+  {
+   "id": "hechos-bodas-082",
+   "mazo": "hechos-bodas",
+   "titulo": "Clooney se casa",
+   "anio": 2014,
+   "titular": "George Clooney se casa con Amal Alamuddin en Venecia",
+   "dato": "Ella es abogada de derechos humanos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-082.mp3?h=635ac940",
+   "decir": "Yorch Clúni se casa con Amál Alamudín en Venecia"
+  },
+  {
+   "id": "hechos-bodas-083",
+   "mazo": "hechos-bodas",
+   "titulo": "El divorcio de Bezos",
+   "anio": 2019,
+   "titular": "Jeff Bezos se divorcia en uno de los divorcios más caros de la historia",
+   "dato": "MacKenzie Scott se quedó con el 4 % de Amazon.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-083.mp3?h=45ac4f85",
+   "decir": "Yef Bésos se divorcia en uno de los divorcios más caros de la historia"
+  },
+  {
+   "id": "hechos-bodas-084",
+   "mazo": "hechos-bodas",
+   "titulo": "La boda de Bezos",
+   "anio": 2025,
+   "titular": "Jeff Bezos se casa con Lauren Sánchez y revoluciona Venecia",
+   "dato": "Hubo protestas de los vecinos.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-084.mp3?h=338c2ec9",
+   "decir": "Yef Bésos se casa con Lóren Sánchez y revoluciona Venecia"
+  },
+  {
+   "id": "hechos-bodas-085",
+   "mazo": "hechos-bodas",
+   "titulo": "Los Gates se divorcian",
+   "anio": 2021,
+   "titular": "Bill y Melinda Gates anuncian que se divorcian",
+   "dato": "Llevaban 27 años casados.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-085.mp3?h=ced89d47",
+   "decir": "Bil y Melínda Guéits anuncian que se divorcian"
+  },
+  {
+   "id": "hechos-bodas-086",
+   "mazo": "hechos-bodas",
+   "titulo": "Taylor Swift se compromete",
+   "anio": 2025,
+   "titular": "Taylor Swift anuncia su compromiso con el jugador de fútbol americano Travis Kelce",
+   "dato": "«Tu profesora de inglés y tu profesor de gimnasia se van a casar», escribieron.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-086.mp3?h=c83dc45d",
+   "decir": "Téilor Suift anuncia su compromiso con el jugador de fútbol americano Trávis Kéls"
+  },
+  {
+   "id": "hechos-bodas-087",
+   "mazo": "hechos-bodas",
+   "titulo": "Cuatro bodas y un funeral",
+   "anio": 1994,
+   "titular": "Se estrena «Cuatro bodas y un funeral»",
+   "dato": "Con Hugh Grant.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-087.mp3?h=d292d84f"
+  },
+  {
+   "id": "hechos-bodas-088",
+   "mazo": "hechos-bodas",
+   "titulo": "La boda de mi mejor amigo",
+   "anio": 1997,
+   "titular": "Julia Roberts intenta arruinar un casamiento en «La boda de mi mejor amigo»",
+   "dato": "También estaba Cameron Diaz.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-088.mp3?h=b5a5e751",
+   "decir": "Yúlia Róberts intenta arruinar un casamiento en «La boda de mi mejor amigo»"
+  },
+  {
+   "id": "hechos-bodas-089",
+   "mazo": "hechos-bodas",
+   "titulo": "Mi gran casamiento griego",
+   "anio": 2002,
+   "titular": "Se estrena «Mi gran casamiento griego», la primera",
+   "dato": "El papá de la novia curaba todo con limpiavidrios.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-089.mp3?h=ccce697b"
+  },
+  {
+   "id": "hechos-bodas-090",
+   "mazo": "hechos-bodas",
+   "titulo": "Los candados de París",
+   "anio": 2015,
+   "titular": "París saca los candados que dejaban los enamorados en un puente",
+   "dato": "Era el Pont des Arts. Pesaban 45 toneladas.",
+   "fuera": false,
+   "voz": "voz/hechos-bodas-090.mp3?h=a1a51736"
+  },
+  {
    "id": "hechos-ciencia-y-espacio-001",
    "mazo": "hechos-ciencia-y-espacio",
    "titulo": "El hombre en la Luna",
@@ -2629,8 +3582,8 @@
    "titular": "Se estrena «The Crown», sobre la reina Isabel II",
    "dato": "Es de Netflix.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-050.mp3?h=f2a249f5",
-   "decir": "Se estrena «De Cráun», sobre la reina Isabel II"
+   "voz": "voz/hechos-cine-y-series-050.mp3?h=c9a1bea6",
+   "decir": "Se estrena «De Cráun», sobre la reina Isabel segunda"
   },
   {
    "id": "hechos-cine-y-series-051",
@@ -5864,8 +6817,8 @@
    "titular": "Elton John da el último show de su gira de despedida, en Estocolmo",
    "dato": "La gira había empezado cinco años antes.",
    "fuera": false,
-   "voz": "voz/hechos-despedidas-026.mp3?h=99bd4e22",
-   "decir": "Élton Yon da el último show de su gira de despedida, en Estocolmo"
+   "voz": "voz/hechos-despedidas-026.mp3?h=b765db62",
+   "decir": "Élton Yon da el último shóu de su gira de despedida, en Estocolmo"
   },
   {
    "id": "hechos-despedidas-027",
@@ -5906,8 +6859,8 @@
    "titular": "Kiss da su último show, en Nueva York, y presenta avatares digitales para seguir",
    "dato": "Ya habían hecho otra gira de despedida en 2000.",
    "fuera": false,
-   "voz": "voz/hechos-despedidas-030.mp3?h=0de88d39",
-   "decir": "Kis da su último show, en Nueva York, y presenta avatares digitales para seguir"
+   "voz": "voz/hechos-despedidas-030.mp3?h=2e1beca2",
+   "decir": "Kis da su último shóu, en Nueva York, y presenta avatares digitales para seguir"
   },
   {
    "id": "hechos-despedidas-031",
@@ -6296,8 +7249,9 @@
    "anio": 2014,
    "titular": "Wanda Nara se casa con Mauro Icardi",
    "dato": "Había estado casada con Maxi López, amigo de Icardi.",
-   "fuera": false,
-   "voz": "voz/hechos-famosos-015.mp3?h=091dbeb2"
+   "fuera": true,
+   "voz": "voz/hechos-famosos-015.mp3?h=091dbeb2",
+   "decir": "Uánda Nára se casa con Mauro Icárdi"
   },
   {
    "id": "hechos-famosos-016",
@@ -6306,7 +7260,7 @@
    "anio": 2017,
    "titular": "Messi se casa con Antonela Roccuzzo en Rosario",
    "dato": "La llamaron «la boda del siglo».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-016.mp3?h=596e52ba"
   },
   {
@@ -6316,7 +7270,7 @@
    "anio": 2022,
    "titular": "Shakira y Piqué anuncian que se separan",
    "dato": "Después vino «Clara-mente».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-017.mp3?h=40ac2c4d",
    "decir": "Chakíra y Piqué anuncian que se separan"
   },
@@ -6411,7 +7365,7 @@
    "anio": 2005,
    "titular": "Brad Pitt y Jennifer Aniston anuncian que se separan",
    "dato": "Después de filmar «Sr. y Sra. Smith» él empezó con Angelina Jolie.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-026.mp3?h=76025f1f",
    "decir": "Brad Pit y Yénifer Ániston anuncian que se separan"
   },
@@ -6422,7 +7376,7 @@
    "anio": 2016,
    "titular": "Angelina Jolie le pide el divorcio a Brad Pitt",
    "dato": "Fin de «Brangelina».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-027.mp3?h=5b14bdb9",
    "decir": "Anyelína Yolí le pide el divorcio a Brad Pit"
   },
@@ -6570,7 +7524,7 @@
    "dato": "Travis Kelce la vino a ver.",
    "fuera": true,
    "voz": "voz/hechos-famosos-041.mp3?h=4c3cf2e0",
-   "decir": "Téilor Suift toca en River y se suspende un show por la lluvia"
+   "decir": "Téilor Suift toca en River y se suspende un shóu por la lluvia"
   },
   {
    "id": "hechos-famosos-042",
@@ -6847,7 +7801,7 @@
    "dato": "Shakira hizo un «ululeo» que se volvió meme.",
    "fuera": true,
    "voz": "voz/hechos-famosos-067.mp3?h=02677afa",
-   "decir": "Chakíra y Yénifer Lópes hacen el show del entretiempo del Súper Boul"
+   "decir": "Chakíra y Yénifer Lópes hacen el shóu del entretiempo del Súper Boul"
   },
   {
    "id": "hechos-famosos-068",
@@ -6899,8 +7853,9 @@
    "anio": 2011,
    "titular": "Se casan el príncipe Guillermo y Kate Middleton",
    "dato": "Fue en la Abadía de Westminster.",
-   "fuera": false,
-   "voz": "voz/hechos-famosos-072.mp3?h=b808a185"
+   "fuera": true,
+   "voz": "voz/hechos-famosos-072.mp3?h=b808a185",
+   "decir": "Se casan el príncipe Guillermo y Kéit Mídelton"
   },
   {
    "id": "hechos-famosos-073",
@@ -7030,8 +7985,9 @@
    "anio": 2014,
    "titular": "Se casan Kim Kardashian y Kanye West",
    "dato": "La fiesta fue en Florencia.",
-   "fuera": false,
-   "voz": "voz/hechos-famosos-085.mp3?h=a5549bca"
+   "fuera": true,
+   "voz": "voz/hechos-famosos-085.mp3?h=a5549bca",
+   "decir": "Se casan Kim Kardáshian y Kánie Güést"
   },
   {
    "id": "hechos-famosos-086",
@@ -7041,8 +7997,8 @@
    "titular": "Kanye West le saca el micrófono a Taylor Swift en plena premiación",
    "dato": "Dijo que el premio lo merecía Beyoncé.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-086.mp3?h=046c08fa",
-   "decir": "Kanye West le saca el micrófono a Téilor Suift en plena premiación"
+   "voz": "voz/hechos-famosos-086.mp3?h=878061b1",
+   "decir": "Kánie Güést le saca el micrófono a Téilor Suift en plena premiación"
   },
   {
    "id": "hechos-famosos-087",
@@ -7137,9 +8093,9 @@
    "anio": 2022,
    "titular": "Jennifer Lopez y Ben Affleck por fin se casan",
    "dato": "Habían estado comprometidos casi 20 años antes.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-095.mp3?h=4819165d",
-   "decir": "Yénifer Lópes y Ben Affleck por fin se casan"
+   "decir": "Yénifer Lópes y Ben Áflek por fin se casan"
   },
   {
    "id": "hechos-golosinas-y-juguetes-001",
@@ -11222,7 +12178,8 @@
    "titular": "Muere la reina Isabel II después de 70 años de reinado",
    "dato": "Su hijo pasó a ser el rey Carlos III.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-013.mp3?h=4906e341"
+   "voz": "voz/hechos-mundo-013.mp3?h=1bad9464",
+   "decir": "Muere la reina Isabel segunda después de 70 años de reinado"
   },
   {
    "id": "hechos-mundo-014",
@@ -11231,7 +12188,7 @@
    "anio": 2018,
    "titular": "El príncipe Harry se casa con la actriz Meghan Markle",
    "dato": "En el castillo de Windsor.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-014.mp3?h=74bf5569",
    "decir": "El príncipe Jári se casa con la actriz Mégan Márkel"
   },
@@ -11252,7 +12209,7 @@
    "anio": 1981,
    "titular": "El príncipe Carlos se casa con Diana en la catedral de San Pablo",
    "dato": "La vieron más de 700 millones de personas por televisión.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-mundo-016.mp3?h=82d7569d"
   },
   {
@@ -11323,8 +12280,8 @@
    "titular": "Asesinan al presidente John F. Kennedy en Dallas",
    "dato": "Iba en un auto descapotable.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-023.mp3?h=48d986d7",
-   "decir": "Asesinan al presidente Yon F. Quénedi en Dallas"
+   "voz": "voz/hechos-mundo-023.mp3?h=b4da50b5",
+   "decir": "Asesinan al presidente Yon Éf Kénedi en Dallas"
   },
   {
    "id": "hechos-mundo-024",
@@ -11817,8 +12774,8 @@
    "titular": "Taylor Swift toca en River y se suspende un show por la lluvia",
    "dato": "Travis Kelce la vino a ver.",
    "fuera": false,
-   "voz": "voz/hechos-musica-003.mp3?h=8ee18a91",
-   "decir": "Téilor Suift toca en River y se suspende un show por la lluvia"
+   "voz": "voz/hechos-musica-003.mp3?h=7e8a0703",
+   "decir": "Téilor Suift toca en River y se suspende un shóu por la lluvia"
   },
   {
    "id": "hechos-musica-004",
@@ -11905,8 +12862,8 @@
    "titular": "Shakira y Jennifer Lopez hacen el show del entretiempo del Super Bowl",
    "dato": "Shakira hizo un «ululeo» que se volvió meme.",
    "fuera": false,
-   "voz": "voz/hechos-musica-011.mp3?h=1d417a02",
-   "decir": "Chakíra y Yénifer Lópes hacen el show del entretiempo del Súper Boul"
+   "voz": "voz/hechos-musica-011.mp3?h=fe45b4eb",
+   "decir": "Chakíra y Yénifer Lópes hacen el shóu del entretiempo del Súper Boul"
   },
   {
    "id": "hechos-musica-012",
@@ -11967,8 +12924,8 @@
    "titular": "Los Beatles tocan por primera vez en el show de Ed Sullivan y los ve medio Estados Unidos",
    "dato": "Lo vieron unos 73 millones de personas.",
    "fuera": false,
-   "voz": "voz/hechos-musica-017.mp3?h=aafeefd2",
-   "decir": "Los Bítels tocan por primera vez en el show de Ed Sálivan y los ve medio Estados Unidos"
+   "voz": "voz/hechos-musica-017.mp3?h=c3d154d4",
+   "decir": "Los Bítels tocan por primera vez en el shóu de Ed Sálivan y los ve medio Estados Unidos"
   },
   {
    "id": "hechos-musica-018",
@@ -11978,8 +12935,8 @@
    "titular": "Elvis Presley canta por primera vez en el show de Ed Sullivan",
    "dato": "Más adelante lo filmaron solo de la cintura para arriba.",
    "fuera": false,
-   "voz": "voz/hechos-musica-018.mp3?h=66857847",
-   "decir": "Élvis Présli canta por primera vez en el show de Ed Sálivan"
+   "voz": "voz/hechos-musica-018.mp3?h=2e04c697",
+   "decir": "Élvis Présli canta por primera vez en el shóu de Ed Sálivan"
   },
   {
    "id": "hechos-musica-019",
@@ -12033,8 +12990,8 @@
    "titular": "Geri Halliwell, la Spice pelirroja, se va de las Spice Girls",
    "dato": "Era «Ginger Spice».",
    "fuera": false,
-   "voz": "voz/hechos-musica-023.mp3?h=524c3d54",
-   "decir": "Yéri Jáliuel, la Spice pelirroja, se va de las Spáis Guérls"
+   "voz": "voz/hechos-musica-023.mp3?h=a51f3e32",
+   "decir": "Yéri Jáliuel, la Spáis pelirroja, se va de las Spáis Guérls"
   },
   {
    "id": "hechos-musica-024",
@@ -12846,7 +13803,8 @@
    "titular": "Nace Wanda Nara",
    "dato": "Es la hermana mayor de Zaira.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-041.mp3?h=97b099a9"
+   "voz": "voz/hechos-nacimientos-041.mp3?h=05900157",
+   "decir": "Nace Uánda Nára"
   },
   {
    "id": "hechos-nacimientos-042",
@@ -13559,7 +14517,8 @@
    "titular": "Nace la futura reina Isabel II de Inglaterra",
    "dato": "Cuando nació, nadie pensaba que iba a ser reina.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-108.mp3?h=00159c83"
+   "voz": "voz/hechos-nacimientos-108.mp3?h=41c225d1",
+   "decir": "Nace la futura reina Isabel segunda de Inglaterra"
   },
   {
    "id": "hechos-nacimientos-109",
@@ -14978,8 +15937,8 @@
    "titular": "Se corta la luz en pleno Super Bowl, justo después del show de Beyoncé",
    "dato": "Estuvo parado 34 minutos.",
    "fuera": false,
-   "voz": "voz/hechos-papelones-046.mp3?h=2b3c9cc4",
-   "decir": "Se corta la luz en pleno Súper Boul, justo después del show de Biyonsé"
+   "voz": "voz/hechos-papelones-046.mp3?h=b489fb8a",
+   "decir": "Se corta la luz en pleno Súper Boul, justo después del shóu de Biyonsé"
   },
   {
    "id": "hechos-papelones-047",
