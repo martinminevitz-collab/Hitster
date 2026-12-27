@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261226h">
+<link rel="stylesheet" href="menu.css?v=20261227a">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -899,7 +899,7 @@ let espT;
 /* lo que pasa al dar vuelta la carta, según la especial que tocó */
 function efectoEsp(a,ok){
   const k=espActual(),r=state.result;if(!k)return;
-  if(k==="doble"&&ok){const c=draw();if(c!==null){insertSorted(a.timeline,c);r.extra=c}}
+  if(k==="doble"&&ok){const c=draw();if(c!==null){insertSorted(a.timeline,c);r.extra=c;ui.extraEspera=reduce?null:c}}
   if(k==="nada"){
     if(ok){const antes=a.tokens;a.tokens=Math.min(maxTok(),a.tokens+3);r.fichas=a.tokens-antes}
     else if(a.timeline.length>1){const c=a.timeline.splice(Math.floor(Math.random()*a.timeline.length),1)[0];state.discard.push(c);r.perdida=c}
@@ -916,11 +916,38 @@ function robarFicha(pid){
   if(r.victima!=null){P(r.victima).tokens++;a.tokens--;const igual=r.victima===pid;r.victima=null;if(igual)return}
   if(P(pid).tokens>0&&a.tokens<maxTok()){P(pid).tokens--;a.tokens++;r.victima=pid}
 }
+/* Vale doble: la carta de más sale del mazo boca abajo, se da vuelta en grande y vuela a su lugar en la línea */
+let extraT;
+function mostrarExtra(){
+  const id=ui.extraEspera,r=state&&state.result;if(id==null)return;
+  if(!r||state.phase!=="reveal"||r.extra!==id){ui.extraEspera=null;return}
+  if(document.querySelector(".cartel,.medpop")){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,400);return}
+  const s=song(id),rot=geo.seats[state.current].rot,frase=song(state.card).fr;
+  const c=document.createElement("div");c.className="cartel cesp cextra";c.style.setProperty("--pc","#C98A12");c.style.setProperty("--rot",rot+"deg");
+  c.innerHTML=`<div class="crot"><div class="cbox"><small>¡Vale doble!</small><b>También suma</b><div class="card" style="--w:min(210px,46vw,27vh)">${front(id)}<i class="espdorso"></i></div>${s.he?`<span class="cxt">${esc(s.tit)}</span>`:""}</div></div>`;
+  document.body.appendChild(c);
+  const ca=c.querySelector(".card");c.animate([{opacity:0},{opacity:1}],{duration:250});
+  const P0="perspective(900px) ";
+  ca.animate([{transform:P0+"translateY(-60%) rotate(-14deg) rotateY(180deg) scale(.25)"},{transform:P0+"rotate(3deg) rotateY(180deg) scale(1.04)",offset:.45,easing:"ease-in-out"},{transform:P0+"rotateY(-14deg) scale(1.08)",offset:.85},{transform:P0+"rotateY(0)"}],{duration:1050,easing:"ease-out"});
+  ca.querySelector(".espdorso").animate([{opacity:1},{opacity:1,offset:.645},{opacity:0,offset:.65},{opacity:0}],{duration:1050,fill:"forwards"});
+  let ido=false;const irse=()=>{
+    if(ido)return;ido=true;clearTimeout(extraT);ui.extraEspera=null;
+    const fin=()=>{c.remove();const el=document.querySelector("[data-extra]");if(el){el.classList.remove("canje-espera");el.classList.add("canje-brilla");setTimeout(()=>el.classList.remove("canje-brilla"),3400)}
+      const b=document.querySelector(".esprev");if(b&&state&&state.phase==="reveal")b.outerHTML=espRevHTML(cur());
+      if(frase&&state&&state.phase==="reveal"&&!ui.vid)playReveal()}; // el video de la frase espera a que termine esto
+    const el=document.querySelector("[data-extra]");if(!el){fin();return}
+    const row=el.closest(".row");if(row){row.scrollLeft=el.offsetLeft-row.clientWidth/2+el.offsetWidth/2;row.scrollTop=el.offsetTop-row.clientHeight/2+el.offsetHeight/2}
+    const f=ca.getBoundingClientRect(),to=el.getBoundingClientRect(),dx=to.left+to.width/2-f.left-f.width/2,dy=to.top+to.height/2-f.top-f.height/2,t=rot*Math.PI/180,k=Math.cos(t),z=Math.sin(t),lx=dx*k+dy*z,ly=-dx*z+dy*k,sc=Math.min(1,Math.min(to.width,to.height)/Math.min(f.width,f.height));
+    c.querySelectorAll("small,b,.cxt").forEach(x=>x.animate([{opacity:1},{opacity:0}],{duration:200,fill:"forwards"}));
+    c.animate([{backgroundColor:"rgba(0,0,0,.72)"},{backgroundColor:"transparent"}],{duration:600,fill:"forwards"});
+    ca.animate([{transform:"none"},{transform:`translate(${lx*.35}px,${ly*.35-30}px) scale(${(1+sc)/2}) rotate(6deg)`,offset:.45},{transform:`translate(${lx}px,${ly}px) scale(${sc})`}],{duration:750,easing:"cubic-bezier(.3,.7,.3,1)",fill:"forwards"}).onfinish=fin};
+  c.addEventListener("click",irse);extraT=setTimeout(irse,3400); // tocándola se va antes
+}
 const nomCarta=id=>{const s=song(id);return `“${esc(s.he?s.a:s.t)}” (${s.y})`};
 function espRevHTML(a){
   const k=espActual(),r=state.result;if(!k||k==="todos")return "";
   const w=t=>`<div class="esprev" style="--e:${ESP[k].c}">${espIco(k)}<div>${t}</div></div>`;
-  if(k==="doble"&&r.extra!=null)return w(`<b>¡Vale doble!</b> También suma ${nomCarta(r.extra)}.`);
+  if(k==="doble"&&r.extra!=null)return ui.extraEspera===r.extra?w(`<b>¡Vale doble!</b> Sale otra carta del mazo…`):w(`<b>¡Vale doble!</b> También suma ${nomCarta(r.extra)}.`).replace(/<\/div>$/,cardUp(r.extra,"","--w:56px")+"</div>");
   if(k==="duelo"){const b=esc(P(state.duelo.riv).name);return r.empate?w(`<b>¡Acertaron los dos!</b> La carta es de ${esc(a.name)}, que jugaba el turno, y ${b} ${state.duelo.ficha?"gana 1 ficha":"ya tenía el máximo de fichas"}.`):""}
   if(k==="nada")return r.type==="active"?w(r.fichas?`<b>¡Todo!</b> Gana ${r.fichas} ${r.fichas===1?"ficha":"fichas"}.`:`<b>¡Todo!</b> Pero ya tenía el máximo de fichas.`):w(r.perdida!=null?`<b>¡Nada!</b> Pierde ${nomCarta(r.perdida)}.`:`<b>¡Nada!</b> Se salva: tiene una sola carta.`);
   if(k==="ladron"&&r.type==="active"){
@@ -1073,7 +1100,7 @@ function place(slot){
   render();
 }
 function reveal(){
-  const a=cur(),y=song(state.card).y,tl=a.timeline.slice();
+  const a=cur(),y=song(state.card).y,tl=a.timeline.slice();ui.extraEspera=null;
   if(song(state.card).he)callar(); // al darla vuelta la voz no dice nada
   state.snap=tl;
   if(espActual()==="todos"){state.result={type:"todos",pid:null};state.phase="reveal";ui.flipDone=true;ui.stealDone=true;render();playReveal();return}
@@ -1086,7 +1113,7 @@ function reveal(){
     if(w){insertSorted(P(w.pid).timeline,state.card);anota(P(w.pid),"robos");r={type:"challenger",pid:w.pid}}
     else{state.discard.push(state.card);r={type:"none"}}
   }
-  state.result=r;efectoEsp(a,r.type==="active");state.phase="reveal";ui.flipDone=false;ui.stealDone=r.type!=="challenger";render();playReveal();
+  state.result=r;efectoEsp(a,r.type==="active");state.phase="reveal";ui.flipDone=false;ui.stealDone=r.type!=="challenger";render();if(ui.extraEspera==null)playReveal();
 }
 function nextTurn(){
   if(state.result&&state.result.type==="todos"&&state.result.pid===null)return;
@@ -1241,8 +1268,12 @@ function currentLine(fit){
   const big=fit&&fit.slim?` style="--w:${fit.big}px"`:""; // la carta que se juega siempre a tamaño legible
   const tl=rev?state.snap:a.timeline,y=song(state.card).y;
   const choosing=state.pending!==null,chooser=choosing?P(state.pending):null;
+  // la carta de más de "Vale doble", en su lugar de la línea
+  const ex=rev&&state.result.extra!=null?state.result.extra:null,exP=ex===null?-1:a.timeline.indexOf(ex),exAntes=exP<a.timeline.indexOf(state.card),exS=ex===null?-1:exP-(exAntes?0:1);
+  const exH=ex===null?"":lineCard(ex,fit,"data-extra","xoro"+(ui.extraEspera===ex?" canje-espera":""));
   let h="";
   for(let i=0;i<=tl.length;i++){
+    if(i===exS&&exAntes)h+=exH;
     const ch=state.challenges.filter(c=>c.slot===i);
     const marks=ch.map(c=>{const p=P(c.pid);let cls=c.pid===ui.dropPid?"drop":"";if(rev)cls+=state.result.type==="challenger"&&state.result.pid===c.pid?" win":" lose";return chip(p,cls)}).join("");
     if(rev){
@@ -1259,6 +1290,7 @@ function currentLine(fit){
       const pc=choosing?chooser.color:a.color;
       h+=`<button class="slot ${choosing?"hot":""}" style="--pc:${pc}" data-act="place" data-slot="${i}" ${can?"":"disabled"} aria-label="${esc(choosing?chooser.name+" lo pone acá":"Poner el tema acá")}">+</button>`;
     }
+    if(i===exS&&!exAntes)h+=exH;
     if(i<tl.length)h+=lineCard(tl[i],fit);
   }
   return h;
@@ -1338,7 +1370,7 @@ function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const riv=!on&&enDuelo(p);
   const tl=state.phase==="reveal"&&on?state.snap:state.phase==="reveal"&&riv?state.duelo.snap:p.timeline;
-  const fit=riv?fitLine(tl.length,true,seat,state.duelo.slot!==null):fitLine(tl.length,on,seat),cw=fit.cw,T=seat.T;
+  const fit=riv?fitLine(tl.length,true,seat,state.duelo.slot!==null):fitLine(tl.length+(on&&state.phase==="reveal"&&state.result&&state.result.extra!=null?1:0),on,seat),cw=fit.cw,T=seat.T;
   const stolen=state.phase==="reveal"&&state.result&&state.result.type==="challenger"&&state.result.pid===p.id?state.card:null;
   const inner=on?currentLine(fit):riv?rivalLine(p,fit):p.timeline.map(id=>id===stolen
     ?lineCard(id,fit,'data-anchor="stolen"',"tilt",`--r:${jitter(id)};${ui.stealDone?"":"visibility:hidden"}`)
@@ -2393,6 +2425,7 @@ function render(){
     ui.flipDone=true;
     // si alguien la robó: cuando termina de darse vuelta, vuela hasta la línea del que cantó Hitster
     if(state.result&&state.result.type!=="active"&&!reduce)setTimeout(errada,950);
+    if(ui.extraEspera!=null){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,1500)}
     if(!ui.stealDone){clearTimeout(ui.stealT);ui.stealT=setTimeout(steal,reduce?0:1050)}
   } else if(state.phase==="reveal"&&!ui.stealDone&&!ui.stealT){ui.stealDone=true;render()}
 }
