@@ -2240,9 +2240,9 @@ function fxNieve(){
   for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
   return p;
 }
-/* En la Luna: la Tierra de fondo, estrellas que apenas titilan, un satélite de vez en cuando y un astronauta que cada tanto pasa flotando */
+/* En la Luna: la Tierra de fondo, estrellas que apenas titilan, un satélite de vez en cuando, un astronauta que cada tanto pasa flotando y un extraterrestre que se asoma detrás de una roca o cruza en su nave */
 function luna(fx){
-  const sen=Math.sin,PI=Math.PI,R=Math.random,tierra=new Image(),astro=new Image(),parada=()=>innerWidth<innerHeight*.9,techo=()=>900-innerHeight/Math.max(innerWidth/1600,innerHeight/1200); // techo: hasta dónde se ve de la foto
+  const sen=Math.sin,PI=Math.PI,R=Math.random,tierra=new Image(),astro=new Image(),mar=new Image(),suave=(v,a=0,b=1)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)},parada=()=>innerWidth<innerHeight*.9,techo=()=>900-innerHeight/Math.max(innerWidth/1600,innerHeight/1200); // techo: hasta dónde se ve de la foto
   // las estrellas van de las lomas para arriba (en el medio el horizonte baja)
   const piso=x=>x>740&&x<960?430:x>560&&x<1060?395:360,E=[...Array(230)].map(()=>{const x=R()*1600,b=R();return{x,y:-300+R()*(piso(x)+300),r:.45+b*b*b*1.7,a:.25+b*.6,f:R()*7,v:.3+R()*1.1,c:["#FFFFFF","#FFFFFF","#CFE0FF","#FFE9CF"][Math.floor(R()*4)]}});
   let paseo=null,prox=9,turno=0,sat=null,proxS=16,ini=0;
@@ -2250,12 +2250,46 @@ function luna(fx){
   const sale=(va,t)=>{const p=parada();paseo={va,t0:t,dur:va?17:p?20:30,p,y:techo()+(p?70+R()*110:190+R()*130),f:R()*7}};
   fx.paseo=va=>{paseo=null;prox=0;turno=va};
   const astronauta=(g,t)=>{
-    if(!paseo){if(t<prox)return;sale(turno,t);turno=1-turno}
+    if(!paseo){if(t<prox||nave)return;sale(turno,t);turno=1-turno;if(paseo.va&&(fx.contesta||R()<.6))visita={modo:"saluda",t0:t+4.5,dur:8.5}} // a veces el de abajo le devuelve el saludo
     const q=paseo,u=(t-q.t0)/q.dur;if(u>=1){paseo=null;prox=t+38+R()*30;return}
     const z=q.p?.36:.6,[a,b]=q.p?[490,1110]:[-160,1760];let x,y,gira,cel;
     if(q.va){const s=v=>v*v*(3-2*v),e=s(Math.min(1,u/.38)),f=s(Math.max(0,(u-.68)/.32));cel=0;x=b-(q.p?100:400)*e+(q.p?20:90)*f;y=techo()+(q.p?170:320)-(q.p?20:40)*e+sen(t*.7+q.f)*8-f*(q.p?330:560);gira=.12-.2*e+sen(t*1.9)*.05*(e-f)+f*.5}
     else{cel=1;x=a+(b-a)*u;y=q.y+60*(1-u)-90*sen(u*PI)+sen(t*.6+q.f)*10;gira=-.22+u*.55+sen(t*.45+q.f)*.06}
     g.save();g.translate(x,y);g.rotate(gira);g.scale(z,z);g.drawImage(astro,cel*460,0,460,460,-230,-230,460,460);g.restore()};
+  // el extraterrestre. Hoja luna-marciano.webp: saluda (260x390), espía (260x390), nave (354x240), roca (308x222)
+  let visita=null,proxV=22,nave=null,proxN=62;
+  fx.marciano=modo=>{visita=null;proxV=0;fx.modo=modo};fx.nave=()=>{nave=null;paseo=null;proxN=0};
+  const roca=(g,t)=>{
+    const p=parada(),[x,y,zr,zm]=p?[1002,806,.42,.3]:[1335,840,.8,.52];
+    if(!visita&&t>proxV&&!nave)visita={modo:fx.modo||(R()<.5?"espia":"saluda"),t0:t,dur:fx.modo==="espia"||R()<.5?11:9};
+    if(visita&&t>=visita.t0){
+      const q=visita,u=(t-q.t0)/q.dur;
+      if(u>=1){visita=null;fx.modo=null;proxV=t+60+R()*45}
+      else{ // sube con las manitos juntas, mira a un lado y al otro, y se esconde; o sube y saluda
+        const sal=q.modo==="saluda",sube=suave(u,0,.13)*(1-suave(u,.88,1))-(sal?0:.62*suave(u,.42,.47)*(1-suave(u,.52,.57))),vis=sube*(p?64:112),dado=!sal&&u>.495;
+        g.save();g.beginPath();g.rect(x-200,y-400,400,400-40*zr);g.clip();g.translate(x+(dado?16:-10)*zm*2,y-vis+(p?16:34));g.rotate(sen(t*2.1)*.025);g.scale(dado?-zm:zm,zm*(1+.012*sen(t*3)));
+        if(sal){ // el antebrazo gira desde el codo
+          const w=suave(u,.14,.2)*(1-suave(u,.82,.88)),an=sen(t*7.5)*.24*w;
+          g.save();g.beginPath();g.rect(-130,-202,260,206);g.rect(-65,-384,195,182);g.clip();g.drawImage(mar,0,0,260,390,-130,-384,260,390);g.restore();
+          g.save();g.translate(-82,-200);g.rotate(an);g.drawImage(mar,0,84,65,104,-48,-100,65,104);g.restore();
+        }else g.drawImage(mar,260,0,260,390,-130,-384,260,390);
+        g.restore()}}
+    // la roca tapa lo de atrás; la sombra cae a la derecha, como en la foto
+    g.save();g.translate(x+70*zr,y-10*zr);g.scale(1,.13);const l=g.createRadialGradient(0,0,20,0,0,215*zr);l.addColorStop(0,"rgba(0,0,0,.85)");l.addColorStop(.6,"rgba(0,0,0,.6)");l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(-220*zr,-220*zr,440*zr,440*zr);g.restore();
+    g.drawImage(mar,874,0,308,222,x-154*zr,y-212*zr,308*zr,222*zr)};
+  // la nave entra por la derecha, se queda flotando un ratito con la luz prendida y se va rápido
+  const platito=(g,t)=>{
+    if(!nave){if(t<proxN||paseo||visita)return;nave={t0:t,dur:15,p:parada(),f:R()*7}}
+    const q=nave,u=(t-q.t0)/q.dur;if(u>=1){nave=null;proxN=t+95+R()*60;prox=Math.max(prox,t+8);proxV=Math.max(proxV,t+10);return}
+    const e=suave(u,0,.34),f=Math.pow(Math.max(0,(u-.72)/.28),2.4),z=(q.p?.36:.64)*(1-.35*f),x=(q.p?[1130,-125,-560]:[1760,-430,-1560]).reduce((a,v,i)=>a+v*[1,e,f][i],0),y=techo()+(q.p?150:300)-(q.p?20:60)*e-(q.p?90:170)*f+sen(t*1.5+q.f)*(q.p?3:7);
+    const luz=suave(u,.34,.42)*(1-suave(u,.64,.71))*(.85+.15*sen(t*5)),gira=.13*(1-e)*-1-.24*suave(u,.7,.78)+sen(t*1.1)*.02;
+    g.save();g.translate(x,y);g.rotate(gira);g.scale(z,z);
+    if(luz>.01){const l=g.createLinearGradient(0,95,0,420);l.addColorStop(0,`rgba(255,226,150,${(.42*luz).toFixed(3)})`);l.addColorStop(1,"rgba(255,226,150,0)");g.fillStyle=l;g.beginPath();g.moveTo(-52,96);g.lineTo(52,96);g.lineTo(150,420);g.lineTo(-150,420);g.fill()}
+    const l=g.createRadialGradient(0,40,30,0,40,250);l.addColorStop(0,"rgba(255,220,140,.2)");l.addColorStop(1,"rgba(255,220,140,0)");g.fillStyle=l;g.fillRect(-250,-210,500,500);
+    g.drawImage(mar,520,0,354,240,-177,-120,354,240);
+    // las lucecitas del borde se prenden de a una
+    g.fillStyle="#FFE9A8";[[35,176],[69,186],[118,193],[177,196],[235,193],[285,187],[320,177]].forEach(([a,b],i)=>{g.globalAlpha=Math.max(0,sen(t*4-i*.9))**3*.9;g.beginPath();g.arc(a-177,b-120,6.5,0,6.3);g.fill()});
+    g.restore()};
   const arranca=sobreFoto(fx,"",(g,t,d)=>{
     if(!ini)ini=t;t-=ini;const p=parada(),X=p?606:326,Y=techo()+(p?238:212),r=p?72:122;
     for(const s of E){if((s.x-X)**2+(s.y-Y)**2<(r+4)**2)continue;g.globalAlpha=s.a*(.72+.28*sen(t*s.v+s.f));g.fillStyle=s.c;g.beginPath();g.arc(s.x,s.y,s.r,0,6.3);g.fill()}
@@ -2265,9 +2299,9 @@ function luna(fx){
     // la Tierra, con el resplandor celeste de la atmósfera
     g.globalAlpha=1;const h=g.createRadialGradient(X,Y,r*.96,X,Y,r*1.75);h.addColorStop(0,`rgba(110,170,255,${(.34+.04*sen(t*.4)).toFixed(3)})`);h.addColorStop(.22,"rgba(90,150,255,.11)");h.addColorStop(1,"rgba(80,140,255,0)");g.fillStyle=h;g.fillRect(X-r*1.8,Y-r*1.8,r*3.6,r*3.6);
     g.save();g.translate(X,Y);g.rotate(.3);g.drawImage(tierra,-r,-r,r*2,r*2);g.restore();
-    if(!reduce)astronauta(g,t);
+    if(!reduce){platito(g,t);astronauta(g,t)}roca(g,reduce?-1:t);
   });
-  let faltan=2;tierra.onload=astro.onload=()=>{if(!--faltan)arranca()};tierra.src="fondos/luna-tierra.webp?v=1";astro.src="fondos/luna-astronauta.webp?v=1";
+  let faltan=3;tierra.onload=astro.onload=mar.onload=()=>{if(!--faltan)arranca()};tierra.src="fondos/luna-tierra.webp?v=1";astro.src="fondos/luna-astronauta.webp?v=1";mar.src="fondos/luna-marciano.webp?v=1";
 }
 /* cancha de noche: la hinchada de abajo salta, se mueven las banderas, caen papelitos, hay flashes y celulares en las tribunas y cada tanto se prende una bengala */
 function cancha(fx){
