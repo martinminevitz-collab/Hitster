@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha).
  * Se fabrican acá, no son grabaciones de nadie: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -79,6 +79,24 @@ const HACER = {
     const vaso = (f, d) => { const x = vacio(d * 5); for (const [m, a] of [[1, 1], [2.32, .5], [4.25, .25], [6.6, .1]]) for (let i = 0; i < x.length; i++) x[i] += a * Math.sin(PI2 * f * m * i / SR) * Math.exp(-i / (d * SR / Math.sqrt(m))); return x; };
     const v = pista(s); for (let t = entre(1, 4); t < s; t += entre(3, 8)) { const pan = entre(-.8, .8), f = entre(1900, 3100), n = 1 + Math.floor(R() * 2.4); for (let i = 0; i < n; i++) sumar(v, vaso(f * entre(.94, 1.07), entre(.03, .09)), t + i * entre(.09, .2), entre(.012, .035), pan); }
     sala(v, .9, .8, 4000); for (const c of ["L", "R"]) for (let i = 0; i < v[c].length; i++) p[c][i] += v[c][i];
+    return p;
+  },
+  /* hinchada: el rumor de la gente que sube y baja, un "oh oh oh" inventado (no es el canto de nadie) cantado por muchas voces, el bombo, y aplausos y silbidos sueltos */
+  cancha(s = 40) {
+    const p = pista(s), can = pista(s), T = .5; // 80 tiempos justos en la vuelta
+    for (const c of ["L", "R"]) { const o = onda([2, 3, 7]), h = onda([5, 11, 17]), a = filtro(ruido(s), "banda", 520, .8), b = filtro(ruido(s), "banda", 1150, 1), z = filtro(ruido(s), "alto", 2600); for (let i = 0; i < a.length; i++) { const u = i / a.length, v = .45 + .7 * o(u); p[c][i] = (a[i] * .55 + b[i] * .26 * (.6 + .8 * h(u)) + z[i] * .025) * v; } }
+    // melodía propia: [nota, tiempos]; null = respiran
+    const M = [[0, 1], [0, 1], [4, 1], [7, 2], [5, 1], [4, 2], [2, 1], [2, 1], [5, 1], [4, 2], [2, 1], [0, 2]], largo = M.reduce((a, x) => a + x[1], 0);
+    const nota = (st, dur, f0, vol) => { for (let k = 0; k < 9; k++) { const n = Math.round((dur + .12) * SR), x = new Float32Array(n), f = f0 * Math.pow(2, (st + entre(-.35, .35)) / 12), vib = entre(4.2, 5.8), fi = R() * 7; let fa = R(); for (let i = 0; i < n; i++) { const t = i / SR, e = Math.min(1, t / .09) * Math.min(1, (n - i) / SR / .13); fa += f * (1 + .006 * Math.sin(PI2 * vib * t + fi) - .03 * Math.exp(-t / .05)) / SR; fa -= Math.floor(fa); x[i] = ((2 * fa - 1) * .8 + (R() - .5) * .7) * e; } sumar(can, x, nota.t + entre(-.06, .07), vol * entre(.6, 1), entre(-.9, .9)); } };
+    for (const [ini, v] of [[6, .8], [22, 1], [46, .9], [62, .6]]) { let t = ini; for (const [st, d] of M) { nota.t = t * T; nota(st, d * T * .92, 147, v); nota(st, d * T * .92, 294, v * .35); t += d; } if (largo !== 16) throw new Error("la melodía tiene que durar 16 tiempos"); }
+    for (const c of ["L", "R"]) { const a = filtro(can[c], "banda", 440, 2.2), b = filtro(can[c], "banda", 830, 3), d = filtro(can[c], "banda", 2500, 3); for (let i = 0; i < a.length; i++) can[c][i] = (a[i] + b[i] * .6 + d[i] * .07) * .16; }
+    // bombo: pum … pum pum
+    const bombo = v => { const x = vacio(.5); let fa = 0; for (let i = 0; i < x.length; i++) { const t = i / SR; fa += PI2 * (62 + 70 * Math.exp(-t / .03)) / SR; x[i] = (Math.sin(fa) * Math.exp(-t / .13) + (R() - .5) * .5 * Math.exp(-t / .012)) * v * Math.min(1, i / 40); } return x; };
+    for (let b = 0; b < 80; b += 4) for (const [k, v] of [[0, 1], [2, .7], [3, .85], [3.5, .5]]) sumar(can, bombo(v * entre(.85, 1.1)), (b + k) * T + entre(-.012, .012), .34, .25);
+    // palmas sueltas y algún silbido
+    for (let t = 0; t < s; t += -Math.log(1 - R()) / 9) { const x = vacio(.03); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (.005 * SR)) * Math.min(1, i / 6); sumar(can, filtroCorto(x, entre(900, 2200), 1), t, entre(.05, .22), entre(-1, 1)); }
+    for (let t = entre(2, 6); t < s; t += entre(7, 13)) { const n = Math.round(entre(.35, .6) * SR), x = new Float32Array(n), f = entre(1700, 2300); let fa = 0; for (let i = 0; i < n; i++) { const u = i / n; fa += PI2 * f * (1 + .22 * Math.sin(PI2 * u * .5)) / SR; x[i] = Math.sin(fa) * Math.min(1, u / .1, (1 - u) / .3); } sumar(can, x, t, entre(.012, .03), entre(-1, 1)); }
+    sala(can, 1.9, 1.5, 2200); for (const c of ["L", "R"]) for (let i = 0; i < p[c].length; i++) p[c][i] += can[c][i];
     return p;
   },
   /* vagón: el ronroneo grave, las juntas de las vías (ta-tán… ta-tán) y la lluvia en la ventanilla */

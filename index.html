@@ -47,6 +47,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz-foto.jpg?v=1) center bottom/cover #0B0604}
 #mesa-fx[data-f="bar"]{background:url(fondos/bar-foto.jpg?v=1) center bottom/cover #0C0704}
+#mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center bottom/cover #04060A}
 #mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=1) center bottom/cover #0A0504}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
 #mesa-fx[data-f="guirnaldas"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
@@ -74,7 +75,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -344,6 +345,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
 .fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
+.fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center 72%/150% #04060A}
 .fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=1)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
 .fsw i[data-f="halloween"]{background-image:url(fondos/halloween-foto.jpg?v=1)}
@@ -1728,7 +1730,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["","Principal"],["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:""}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1742,7 +1744,7 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24]};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[40,.2]};
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"}catch(e){return true}};
 const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
 /* Recta final: a quién le falta una sola carta para ganar. Se mira durante el turno y al dar vuelta la carta queda igual, para no adelantar el resultado */
@@ -1782,7 +1784,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -2229,6 +2231,50 @@ function fxNieve(){
   if(reduce)return "";const R=Math.random;let p="";
   for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
   return p;
+}
+/* cancha de noche: la hinchada de abajo salta, se mueven las banderas, caen papelitos, hay flashes y celulares en las tribunas y cada tanto se prende una bengala */
+function cancha(fx){
+  const sen=Math.sin,PI=Math.PI,R=Math.random,E=1.25,im=new Image(),hoja=(w,h)=>{const c=document.createElement("canvas");c.width=w*E;c.height=h*E;return[c,c.getContext("2d")]};
+  const G={x:224,y:499,w:1160,h:80},[cg,qg]=hoja(G.w,G.h+4),B=[[208,336],[1062,336]].map(([x,w])=>({x,w,h:hoja(w,66)}));
+  const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.3,`rgba(${c},${(a*.35).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  // un lugar cualquiera de las tribunas (la de arriba se va angostando)
+  const lugar=()=>{if(R()<.6){const y=308+R()*118,k=(430-y)/130;return[232+k*105+R()*(1136-k*210),y]}return[232+R()*1140,506+R()*66]};
+  const COL=["#F2F6FA","#F2F6FA","#8FC4EA","#B9DDF5"],celus=[...Array(30)].map(()=>{const[x,y]=lugar();return{x,y,f:R()*7,v:.8+R()*.8}}),flashes=[];
+  const nuevo=(p,y)=>Object.assign(p,{x:R()*1700-50,y,vx:-16+R()*20,vy:34+R()*46,s:3+R()*6.5,c:COL[Math.floor(R()*4)],f:R()*7,g:1.4+R()*3.2});
+  const papel=[...Array(85)].map(()=>nuevo({},-300+R()*1200)),lejos=[],humo=[];let proxF=.6,proxP=4,beng=null,proxB=7;
+  const nube=(()=>{const c=document.createElement("canvas");c.width=c.height=128;const q=c.getContext("2d");halo(q,64,64,64,"210,225,240",.5);return c})();
+  const bruma=[...Array(7)].map((_,i)=>({x:i*260+R()*120,y:250+R()*150,r:230+R()*170,v:5+R()*8,f:R()*7}));
+  // un punto de luz ya dibujado, para no armar un degradé por cada celular
+  const punto=(()=>{const c=document.createElement("canvas");c.width=c.height=32;halo(c.getContext("2d"),16,16,16,"235,242,255",1);return c})();
+  const recorte=(x,y,w,h)=>{const[c,q]=hoja(w,h);q.drawImage(im,x*E,(y+300)*E,w*E,h*E,0,0,w*E,h*E);return c};let gente,telas;
+  im.onload=()=>{gente=recorte(G.x,G.y,G.w,G.h);telas=B.map(b=>recorte(b.x,441,b.w,58));arranca()};const arranca=sobreFoto(fx,"",(g,t,d)=>{
+    // la hinchada: franjas de la foto que se estiran para arriba, en ola
+    qg.clearRect(0,0,cg.width,cg.height);
+    for(let x=0;x<cg.width;x+=10){const o=x/E,dy=3.4*Math.abs(sen(t*3.1+o*.011+sen(o*.043)*1.2))*(.45+.55*sen(t*.23+o*.004)**2)*Math.min(1,o/40,(G.w-o)/40);qg.drawImage(gente,x,0,10,G.h*E,x,(4-dy)*E,10,(G.h+dy)*E)}
+    g.drawImage(cg,G.x,G.y-4,G.w,G.h+4);
+    // las banderas: cuelgan de la baranda, así que se mueve la punta de abajo; los pliegues son luces y sombras que pasan
+    B.forEach((b,i)=>{const[c,q]=b.h;q.clearRect(0,0,c.width,c.height);
+      for(let x=0;x<c.width;x+=3){const o=b.x+x/E,v=sen(o*.13-t*2.1+sen(t*.5+o*.01)*1.4),k=Math.min(1,x/16,(c.width-x)/16),dy=3.2*k*sen(o*.075-t*1.6);q.globalAlpha=1;q.drawImage(telas[i],x,0,3,58*E,x,0,3,(58+dy)*E);q.globalAlpha=Math.abs(v)*.2*k;q.globalCompositeOperation="source-atop";q.fillStyle=v>0?"#fff":"#000";if(v<0||(x/E+b.x)%33>4)q.fillRect(x,0,3,(47+dy)*E);q.globalCompositeOperation="source-over"}
+      q.globalAlpha=1;g.drawImage(c,b.x,441,b.w,66)});
+    g.globalCompositeOperation="lighter";
+    // torres de luz y la bruma que cruza por delante
+    for(const[x,y,f]of[[170,157,0],[1433,157,2]]){const a=1+.06*sen(t*.9+f)+.03*sen(t*7+f);halo(g,x,y,330,"150,190,235",.16*a);halo(g,x,y,95,"235,244,255",.2*a)}
+    for(const n of bruma){n.x+=n.v*d;if(n.x>1600+n.r)n.x=-n.r;g.globalAlpha=.1+.05*sen(t*.3+n.f);g.drawImage(nube,n.x-n.r,n.y-n.r*.35,n.r*2,n.r*.7)}g.globalAlpha=1;
+    for(const c of celus){g.globalAlpha=.42+.2*sen(t*.7+c.f*3);g.drawImage(punto,c.x+sen(t*c.v+c.f)*3-5.5,c.y-5.5,11,11)}g.globalAlpha=1;
+    if(t>proxF){proxF=t+.12+R()*R()*1.7;const[x,y]=lugar();flashes.push({x,y,v:1})}
+    for(let i=flashes.length;i--;){const f=flashes[i];f.v-=d*6;if(f.v<=0){flashes.splice(i,1);continue}halo(g,f.x,f.y,26,"225,238,255",.85*f.v);halo(g,f.x,f.y,5,"255,255,255",f.v)}
+    // bengala: se prende, chispea unos segundos y se apaga; el humo queda flotando
+    if(!beng&&t>proxB){const[x,y]=lugar();beng={x,y,t0:t,l:8+R()*4}}
+    if(beng){const u=t-beng.t0,a=Math.min(1,u*2.5,(beng.l-u)/1.5);if(a<=0&&u>1){beng=null;proxB=t+14+R()*14}else if(a>0){const p=a*(.8+.12*sen(t*23)+.08*sen(t*41)),x=beng.x+sen(t*2.2)*7,y=beng.y+sen(t*3.1)*2;halo(g,x,y,150,"255,60,40",.42*p);halo(g,x,y,34,"255,140,95",.75*p);halo(g,x,y,8,"255,250,235",p);
+      if(humo.length<60&&R()<d*9)humo.push({x,y:y-4,r:9,v:0,s:R()*7})}}
+    for(let i=humo.length;i--;){const h=humo[i];h.v+=d;h.y-=(17-h.v)*d;h.x+=(6+4*sen(h.s+t*.6))*d;h.r+=9*d;const a=Math.min(1,h.v)*(1-h.v/8);if(a<=0){humo.splice(i,1);continue}const l=beng?Math.max(0,1-h.v/4):0;g.globalAlpha=.24*a;g.drawImage(nube,h.x-h.r,h.y-h.r,h.r*2,h.r*2);if(l)halo(g,h.x,h.y,h.r,"255,70,45",.13*a*l)}g.globalAlpha=1;
+    g.globalCompositeOperation="source-over";
+    // puñados que tiran desde la tribuna, chiquitos porque están lejos
+    if(t>proxP){proxP=t+5+R()*6;const[x,y]=lugar();for(let i=0;i<55;i++)lejos.push({x:x+(R()-.5)*40,y,vx:(R()-.5)*85,vy:-(35+R()*75),s:1.2+R()*1.6,c:COL[Math.floor(R()*4)],f:R()*7,v:5+R()*2})}
+    for(let i=lejos.length;i--;){const p=lejos[i];p.v-=d;if(p.v<=0||p.y>632){lejos.splice(i,1);continue}p.vx*=1-.9*d;p.vy=Math.min(20,p.vy+75*d);p.x+=(p.vx+sen(t*2+p.f)*7)*d;p.y+=p.vy*d;g.globalAlpha=Math.min(.85,p.v)*(.45+.55*Math.abs(sen(t*5+p.f)));g.fillStyle=p.c;g.fillRect(p.x,p.y,p.s,p.s*.8)}
+    // los de adelante, que caen girando
+    for(const p of papel){p.x+=(p.vx+sen(t*1.2+p.f)*22)*d;p.y+=p.vy*d;if(p.y>915)nuevo(p,-315);const c=sen(t*p.g+p.f);g.save();g.translate(p.x,p.y);g.rotate(p.f+t*p.g*.3);g.globalAlpha=.3+.5*Math.abs(c);g.fillStyle=p.c;g.scale(1,Math.max(.12,Math.abs(c)));g.fillRect(-p.s*.5,-p.s*.75,p.s,p.s*1.5);g.restore()}g.globalAlpha=1;
+  });im.src="fondos/cancha-foto.jpg?v=1";
 }
 /* vagón antiguo de noche: por las ventanillas pasan el campo, los pueblos con luces, los postes con sus cables y un paso a nivel; llueve de costado, por la velocidad */
 function tren(fx){
