@@ -53,7 +53,7 @@ for (const f of fs.existsSync(dirFotos) ? fs.readdirSync(dirFotos) : []) {
 // videos
 const dirsV = [ORIGEN, path.join(ORIGEN, "videos")].filter(d => fs.existsSync(d));
 for (const d of dirsV) for (const f of fs.readdirSync(d)) {
-  const m = f.match(/^(.+?)[ _-](robo|festejo|canje)\.(mp4|mov|webm|m4v)$/i);
+  const m = f.match(/^(.+?)[ _-](robo|festejo|canje|nervios)\.(mp4|mov|webm|m4v)$/i);
   if (!m) continue;
   const n = m[1], tipo = m[2].toLowerCase(), sal = `${archivo(n)}-${tipo}.mp4`;
   if (!toca(n)) continue;

@@ -641,3 +641,24 @@ button.slot.yano{border:2px solid #C9405F;background:rgba(150,25,55,.45);color:#
 .m-cin p span{font-size:13px;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.07)}.m-cin p i{font-style:normal;opacity:.65}.m-cin p u{text-decoration:none;font-weight:800;margin-left:2px}
 .m-cin p .m-1{background:rgba(245,197,66,.2);color:#FFDC7A}
 @media (max-width:600px){.m-camps{padding:8px 16px 0}}
+/* duelo: cara a cara */
+.cartel.vs{overflow:hidden;background:rgba(0,0,0,.45)}
+.vsf{position:absolute;inset:-60vmax}
+.vsf i{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72),transparent 85%),var(--pa);clip-path:polygon(0 0,53% 0,47% 100%,0 100%);opacity:.9}
+.vsf i+i{background:linear-gradient(-90deg,rgba(0,0,0,.72),transparent 85%),var(--pb);clip-path:polygon(53% 0,100% 0,100% 100%,47% 100%)}
+.vsb{position:relative;display:flex;align-items:center;justify-content:center;gap:min(7vw,60px);color:#fff}
+.vsl{display:grid;justify-items:center;gap:12px;text-align:center}
+.vsl .xl{--s:min(38vw,38vh,270px)}
+.vsl b{max-width:min(40vw,320px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:.05em .1em;font-size:clamp(22px,4.6vw,46px);font-weight:900;letter-spacing:-.02em;line-height:1.1;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.vsb em{position:absolute;z-index:3;left:50%;top:44%;width:1.5em;height:1.2em;margin:-.6em 0 0 -.75em;display:grid;place-items:center;font-size:clamp(46px,10vw,104px);font-style:italic;font-weight:900;line-height:1;letter-spacing:-.06em;color:#fff;transform:rotate(-6deg);text-shadow:0 0 2px #000,0 4px 0 #1a0d05,0 10px 26px rgba(0,0,0,.7)}
+.chis{position:absolute;left:50%;top:50%;z-index:-1}.chis i{position:absolute;width:26px;height:5px;margin-top:-2px;border-radius:3px;transform-origin:0 50%;opacity:0}
+/* a una carta de ganar: nervios */
+.cartel.nervios{background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--pc) 30%,rgba(0,0,0,.84)),rgba(0,0,0,.72) 70%)}
+.gota{position:absolute;z-index:3;width:calc(var(--s)*.075);aspect-ratio:1;border-radius:2% 60% 60% 60%;background:radial-gradient(circle at 62% 68%,#fff 0 12%,transparent 14%),linear-gradient(135deg,#d8f3ff,#4db4ee);box-shadow:0 2px 5px rgba(0,30,60,.35);opacity:0;animation:gota 1.15s ease-in infinite}
+@keyframes gota{0%{opacity:0;transform:translate(0,0) rotate(45deg) scale(.2)}22%{opacity:1;transform:translate(calc(var(--x)*3px),-3px) rotate(45deg) scale(1)}70%{opacity:1}100%{opacity:0;transform:translate(calc(var(--x)*26px),calc(var(--s)*.5)) rotate(45deg) scale(.8)}}
+@media (prefers-reduced-motion:no-preference){
+.cartel.nervios .xl:not(.xlv){animation:tembleque .16s linear .4s infinite}
+.cartel.nervios .xl:not(.xlv) .xlw img,.cartel.nervios .xl:not(.xlv) img.xli{animation:palpita 1.2s ease-out infinite}
+body .rail.recta.on .tag .dot{animation:tembleque .22s linear infinite}}
+@keyframes tembleque{0%,100%{transform:translate(0,0) rotate(0)}20%{transform:translate(1.4px,-.8px) rotate(.7deg)}40%{transform:translate(-1.5px,.9px) rotate(-.8deg)}60%{transform:translate(1.1px,1px) rotate(.5deg)}80%{transform:translate(-1px,-1px) rotate(-.6deg)}}
+@keyframes palpita{0%,60%,100%{scale:1}8%{scale:1.045}22%{scale:1}32%{scale:1.03}}
