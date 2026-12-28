@@ -66,6 +66,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 .vol{display:inline-flex;align-items:center;gap:8px}.vol input{width:120px;accent-color:#4FC36A;height:28px}.vol output{min-width:42px;text-align:right;font-size:14px}.vol .btn{min-width:38px}
 .volpop .btn{background:#2c2c31;color:#fff;border-color:#ffffff33}
 .volpop{position:fixed;z-index:60;background:#1b1b1ef2;border:1px solid #ffffff26;border-radius:16px;padding:10px 14px 12px;box-shadow:0 12px 34px #000a;color:#fff}.volpop small{display:block;margin-bottom:6px;opacity:.75}
+.fondopop{width:min(436px,calc(100vw - 16px));box-sizing:border-box;max-height:calc(100dvh - 70px);overflow:auto;overscroll-behavior:contain}.fondopop .fondos{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr))}.fondopop .fsw{align-content:start;min-width:0;line-height:1.15}.fondopop .fsw i{width:100%;height:52px}
 #mesa-fx .mano{animation:fx-mano .5s ease-in-out infinite alternate}@keyframes fx-mano{from{transform:rotate(-9deg)}to{transform:rotate(11deg)}}
 @keyframes fx-pata{from{transform:rotate(13deg)}to{transform:rotate(-15deg)}}
 #mesa-fx .vuela .brinca{animation:fx-reno .3s ease-in-out infinite alternate}@keyframes fx-reno{from{transform:translateY(-14px)}to{transform:translateY(12px)}}
@@ -1827,9 +1828,13 @@ function callarAmb(){let si=!ambOn();if(si&&!volAmb())return ponerVol(.5);try{lo
 const volHTML=()=>`<span class="vol"><button type="button" class="btn small" data-vol="mudo" aria-label="${ambOn()?"Silenciar":"Activar"} el sonido de fondo">${ambOn()?"🔊":"🔇"}</button><button type="button" class="btn small" data-vol="-" aria-label="Bajar">−</button><input type="range" min="0" max="100" step="5" value="${ambOn()?Math.round(volAmb()*100):0}" aria-label="Volumen del sonido de fondo"><button type="button" class="btn small" data-vol="+" aria-label="Subir">+</button><output class="mono">${ambOn()?Math.round(volAmb()*100)+"%":"No"}</output></span>`;
 function pintarVol(){const si=ambOn(),n=si?Math.round(volAmb()*100):0;document.querySelectorAll(".vol").forEach(e=>{e.querySelector("input").value=n;e.querySelector("output").textContent=si?n+"%":"No";const m=e.querySelector('[data-vol="mudo"]');m.textContent=si?"🔊":"🔇";m.setAttribute("aria-label",(si?"Silenciar":"Activar")+" el sonido de fondo")});const b=document.querySelector(".quit.amb");if(b)b.textContent=si?"🔊":"🔇"}
 /* el cartelito del volumen va suelto en body, así no se cierra cuando se vuelve a dibujar la mesa */
-function abrirVol(b){const v=document.querySelector(".volpop");if(v){v.remove();return}const r=b.getBoundingClientRect(),d=document.createElement("div");d.className="volpop";d.innerHTML=`<small>Sonido de fondo</small>${volHTML()}`;document.body.appendChild(d);d.style.top=r.bottom+8+"px";d.style.left=Math.max(8,Math.min(r.left,innerWidth-d.offsetWidth-8))+"px"}
+function cartelito(b,clase,html){const v=document.querySelector(".volpop"),ya=v&&v.classList.contains(clase);if(v)v.remove();if(ya)return;const r=b.getBoundingClientRect(),d=document.createElement("div");d.className="volpop "+clase;d.innerHTML=html;document.body.appendChild(d);d.style.top=r.bottom+8+"px";d.style.left=Math.max(8,Math.min(r.left,innerWidth-d.offsetWidth-8))+"px"}
+function abrirVol(b){cartelito(b,"volsolo",`<small>Sonido de fondo</small>${volHTML()}`)}
+/* todos los fondos a la vista durante la partida; queda abierto para ir probando y se cierra tocando afuera */
+function abrirFondos(b){cartelito(b,"fondopop",`<small>Fondo de la mesa</small><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button type="button" class="fsw ${state.fondo===k?"sel":""}" role="radio" aria-checked="${state.fondo===k}" data-fondo="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>`)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-fondo]");if(!b||!state)return;state.fondo=b.dataset.fondo;guardarFondo(state.fondo);save();render();document.querySelectorAll("[data-fondo]").forEach(x=>{x.classList.toggle("sel",x===b);x.setAttribute("aria-checked",x===b)})});
 document.addEventListener("input",e=>{if(e.target.closest(".vol"))ponerVol(e.target.value/100)});
-document.addEventListener("click",e=>{const b=e.target.closest("[data-vol]"),k=b&&b.dataset.vol;if(k==="mudo")callarAmb();else if(k)ponerVol((ambOn()?volAmb():0)+(k==="+"?.1:-.1));else if(!e.target.closest(".volpop,.quit.amb"))document.querySelectorAll(".volpop").forEach(v=>v.remove())});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-vol]"),k=b&&b.dataset.vol;if(k==="mudo")callarAmb();else if(k)ponerVol((ambOn()?volAmb():0)+(k==="+"?.1:-.1));else if(!e.target.closest(".volpop,.quit.amb,.quit.fondo"))document.querySelectorAll(".volpop").forEach(v=>v.remove())});
 const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
 /* Recta final: a quién le falta una sola carta para ganar. Se mira durante el turno y al dar vuelta la carta queda igual, para no adelantar el resultado */
 function enRecta(){
@@ -2855,7 +2860,7 @@ document.addEventListener("click",e=>{
     case "vistaset":setVista(b.dataset.v);render();break;
     case "orient":setOrient(b.dataset.v);render();break;
     case "fondo":guardarFondo(b.dataset.v||"");render();break;
-    case "fondogame":{const L=fondosDisp().map(([k])=>k),f=L[(L.indexOf(state.fondo||"")+1)%L.length];state.fondo=f;guardarFondo(f);save();render();break}
+    case "fondogame":abrirFondos(b);break;
     case "orientgame":setOrient(orient()==="abajo"?"jugador":"abajo");ui.flipDone=true;if(!ui.stealT)ui.stealDone=true;render();break;
     case "spconnect":Spotify.login();break;
     case "spdisconnect":Spotify.logout();break;
