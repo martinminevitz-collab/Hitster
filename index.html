@@ -47,6 +47,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f]{display:block}
 #mesa-fx[data-f="jazz"]{background:url(fondos/jazz-foto.jpg?v=1) center bottom/cover #0B0604}
 #mesa-fx[data-f="bar"]{background:url(fondos/bar-foto.jpg?v=1) center bottom/cover #0C0704}
+#mesa-fx[data-f="mar"]{background:url(fondos/mar-foto.jpg?v=1) center bottom/cover #052238}
 #mesa-fx[data-f="luna"]{background:url(fondos/luna-foto.jpg?v=1) center bottom/cover #000}
 #mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center bottom/cover #04060A}
 #mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=1) center bottom/cover #0A0504}
@@ -79,7 +80,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="luna"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="luna"],[data-f="mar"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -353,6 +354,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="guirnaldas"],.fsw i[data-f="fogon"]{background-color:#111}
 .fsw i[data-f="guirnaldas"]{background-image:url(fondos/patio-foto.jpg?v=1)}.fsw i[data-f="fogon"]{background-image:url(fondos/fogon-foto.jpg?v=1)}
 .fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
+.fsw i[data-f="mar"]{background:url(fondos/mar-foto.jpg?v=1) 82% 92%/175% #052238}
 .fsw i[data-f="luna"]{background:url(fondos/luna-tierra.webp?v=1) 74% 18%/36% no-repeat,url(fondos/luna-foto.jpg?v=1) 30% 88%/190% #000}
 .fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center 72%/150% #04060A}
 .fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=1)}
@@ -1803,7 +1805,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
+const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["mar","Bajo el mar"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
 function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:FONDOS[0][0]}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1817,7 +1819,7 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[20,.2],luna:[48,.16],carnaval:[43.2,.17]};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[40,.22],tren:[40,.24],cancha:[20,.2],luna:[48,.16],mar:[48,.17],carnaval:[43.2,.17]};
 const VOL_KEY="hitster-volumen",volAmb=()=>{let v=NaN;try{v=parseFloat(localStorage.getItem(VOL_KEY))}catch(e){}return v>=0&&v<=1?v:.5}; // 1 = lo que dice AMB; arranca en la mitad
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"&&volAmb()>0}catch(e){return true}};
 function ponerVol(v){v=Math.max(0,Math.min(1,Math.round(v*20)/20));try{localStorage.setItem(VOL_KEY,v);localStorage.setItem(AMB_KEY,v?"si":"no")}catch(e){}pintarVol();ambiente()}
@@ -1869,7 +1871,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="luna")luna(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
+  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="luna")luna(fx);if(f==="mar")mar(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -2379,6 +2381,56 @@ function luna(fx){
     if(!reduce){platito(g,t);astronauta(g,t)}roca(g,reduce?-1:t);
   });
   let faltan=3;tierra.onload=astro.onload=mar.onload=()=>{if(!--faltan)arranca()};tierra.src="fondos/luna-tierra.webp?v=1";astro.src="fondos/luna-astronauta.webp?v=1";mar.src="fondos/luna-marciano.webp?v=1";
+}
+/* bajo el mar: rayos de luz, burbujas que salen del barco hundido, un cardumen, peces del coral, medusas, y cada tanto una tortuga y una ballena a lo lejos.
+   Hoja mar-animales.webp (todos miran a la derecha): ballena 640x192, sardina 150x51, mariposa 120x91, tortuga 250x139, medusa 180x172 */
+function mar(fx){
+  const sen=Math.sin,PI=Math.PI,R=Math.random,im=new Image(),parada=()=>innerWidth<innerHeight*.9,techo=()=>900-innerHeight/Math.max(innerWidth/1600,innerHeight/1200),lados=()=>{const w=innerWidth/Math.max(innerWidth/1600,innerHeight/1200)/2;return[800-w,800+w]};
+  // cada animal, teñido del azul del agua según lo lejos que está
+  const C={ballena:[0,0,640,192,.62],sardina:[0,196,150,51,.42],mariposa:[156,196,120,91,.3],tortuga:[282,196,250,139,.36],medusa:[538,196,180,172,.2]},H={};
+  const tenir=()=>{for(const n in C){const[x,y,w,h,a]=C[n],c=document.createElement("canvas"),q=c.getContext("2d");c.width=w;c.height=h;q.drawImage(im,x,y,w,h,0,0,w,h);q.globalCompositeOperation="source-atop";q.fillStyle=`rgba(6,58,88,${a})`;q.fillRect(0,0,w,h);H[n]=c}};
+  // nadar: el dibujo se parte en tiras; la cola se mueve más que la cabeza. mueve(u) → [corrimiento vertical, ancho] con u=0 en la cola y 1 en la cabeza
+  const nada=(g,n,z,tiras,mueve)=>{const c=H[n],w=c.width,h=c.height,p=w/tiras;let x=w*z/2;for(let i=tiras-1;i>=0;i--){const[dy,an]=mueve((i+.5)/tiras),a=p*z*an;x-=a;g.drawImage(c,i*p,0,p,h,x-.4,dy*z-h*z/2,a+.8,h*z)}};
+  const rayos=[...Array(7)].map((_,i)=>({x:420+i*125+R()*50,an:46+R()*80,inc:(i-3)*62+R()*40,f:R()*7,v:.1+R()*.14,a:.035+R()*.045}));
+  const lienzo=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return c.getContext("2d")},qm=lienzo(260,172),qb=lienzo(640,260); // medusa y ballena se arman aparte, así no se notan las uniones al hacerlas transparentes
+  const polvo=[...Array(60)].map(()=>({x:R()*1600,y:-300+R()*1200,r:.5+R()*1.1,a:.08+R()*.24,f:R()*7,v:2+R()*5}));
+  const burb=[];let chorro=0,proxCh=2,card=null,proxC=4,tort=null,proxT=16,bal=null,proxB=30,ini=0;
+  const corales=[[250,545,.5,0],[330,600,.42,2.1],[150,470,.38,4.4]].map(([x,y,z,f])=>({x,y,z,f}));
+  const medu=[{x:470,y:260,z:.42,f:0},{x:1180,y:150,z:.32,f:3}];
+  fx.pasa=q=>{if(q==="ballena"){bal=null;proxB=0}if(q==="tortuga"){tort=null;proxT=0}if(q==="cardumen"){card=null;proxC=0}};
+  const rayo=(g,t)=>{g.globalCompositeOperation="lighter";for(const r of rayos){const a=r.a*(.45+.55*sen(t*r.v*2+r.f)**2),x=r.x+sen(t*r.v+r.f)*34,l=g.createLinearGradient(0,-300,0,640);l.addColorStop(0,`rgba(150,225,235,${a.toFixed(3)})`);l.addColorStop(.55,`rgba(110,200,220,${(a*.45).toFixed(3)})`);l.addColorStop(1,"rgba(90,180,210,0)");g.fillStyle=l;for(const k of[1,.62,.3]){g.globalAlpha=.42;g.beginPath();g.moveTo(x-r.an*.2*k,-300);g.lineTo(x+r.an*.2*k,-300);g.lineTo(x+r.inc*2.2+r.an*k,640);g.lineTo(x+r.inc*2.2-r.an*k,640);g.fill()}}g.globalAlpha=1;g.globalCompositeOperation="source-over"};
+  const medusa=(g,m,t)=>{const p=parada(),c=H.medusa,la=sen(t*1.5+m.f),z=m.z*(p?.75:1),[a,b]=lados(),x=p?a+(m.f?.84:.13)*(b-a)+sen(t*.09+m.f)*18:m.x+sen(t*.07+m.f)*70,y=(p?techo()+(m.f?230:330):m.y)+sen(t*.11+m.f*2)*46-la*5;
+    g.save();g.translate(x,y);g.rotate(-.12+sen(t*.2+m.f)*.1);g.globalAlpha=.66;qm.clearRect(0,0,260,172);for(let i=0;i<86;i++){const u=i/86,co=Math.max(0,u-.42),an=1+.07*la*(1-co),dx=sen(t*1.5+m.f-u*4)*co*26;qm.drawImage(c,0,i*2,180,2,130-90*an+dx,i*2,180*an,2)}g.drawImage(qm.canvas,-130*z,-86*z*(1-.035*la),260*z,172*z*(1-.035*la));g.restore()};
+  const cardumen=(g,t)=>{
+    if(!card){if(t<proxC)return;const p=parada(),va=R()<.5?1:-1;card={t0:t,va,p,y:p?techo()+250+R()*180:250+R()*190,dur:p?22:34,L:[...Array(p?11:20)].map(()=>{const a=R()*2*PI,r=Math.sqrt(R());return{x:Math.cos(a)*r*(p?95:185),y:sen(a)*r*(p?48:72),z:.2+R()*.12,f:R()*7,v:.9+R()*.3}}).sort((a,b)=>a.z-b.z)}}
+    const q=card,u=(t-q.t0)/q.dur;if(u>=1){card=null;proxC=t+9+R()*12;return}
+    const[a,b]=lados(),m=q.p?130:230,X=q.va>0?a-m+(b-a+2*m)*u:b+m-(b-a+2*m)*u,Y=q.y+sen(u*PI*2.2)*46,pend=Math.cos(u*PI*2.2)*.13;
+    g.globalAlpha=.85;for(const s of q.L){const fase=t*9*s.v+s.f;g.save();g.translate(X+s.x+sen(t*.6+s.f)*11,Y+s.y+sen(t*.8+s.f*2)*8);g.scale(q.va,1);g.rotate(pend+sen(t*.8+s.f*2)*.06);nada(g,"sardina",s.z*(q.p?.85:1),8,v=>[sen(fase-v*3)*3*(1-v)**1.6,1-.16*(1-v)**2*(.5+.5*sen(fase))]);g.restore()}g.globalAlpha=1};
+  const mariposas=(g,t)=>{if(parada())return;for(const c of corales){ // dan vueltitas arriba del coral; al dar la vuelta se afinan, como si giraran
+    const k=t*.16+c.f,x=c.x+sen(k)*105,y=c.y-70+sen(k*2.3+1)*24+sen(t*.9+c.f)*4,gi=Math.max(-1,Math.min(1,Math.cos(k)*5)),fase=t*6+c.f;g.save();g.translate(x,y);g.scale(Math.abs(gi)<.12?.12*(gi<0?-1:1):gi,1);g.rotate(sen(t*.7+c.f)*.07);nada(g,"mariposa",c.z,8,v=>[0,1-.2*Math.max(0,1-v*2.4)*(.5+.5*sen(fase))]);g.restore()}};
+  const tortuga=(g,t)=>{
+    if(!tort){if(t<proxT)return;const p=parada();tort={t0:t,va:R()<.5?1:-1,p,y:p?techo()+300+R()*120:330+R()*110,dur:p?30:46}}
+    const q=tort,u=(t-q.t0)/q.dur;if(u>=1){tort=null;proxT=t+40+R()*35;return}
+    const[a,b]=lados(),m=130,z=q.p?.42:.66,X=q.va>0?a-m+(b-a+2*m)*u:b+m-(b-a+2*m)*u,al=sen(t*1.7),c=H.tortuga;
+    g.save();g.translate(X,q.y-u*70+sen(t*1.7-1)*5);g.scale(q.va*z,z);g.rotate(-.07+sen(t*.5)*.05);
+    // de la panza para abajo son las aletas: suben y bajan
+    const co=74;g.save();g.translate(0,co-70);g.transform(1,0,.1*al,.78+.32*al,0,0);g.drawImage(c,0,co,250,139-co,-125,0,250,139-co);g.restore();g.drawImage(c,0,0,250,co+1,-125,-70,250,co+1);g.restore()};
+  const ballena=(g,t)=>{
+    if(!bal){if(t<proxB)return;const p=parada();bal={t0:t,va:R()<.5?1:-1,p,y:techo()+(p?210:170+R()*40),dur:p?44:62}}
+    const q=bal,u=(t-q.t0)/q.dur;if(u>=1){bal=null;proxB=t+70+R()*50;return}
+    const[a,b]=lados(),z=q.p?.44:.74,m=330*z,X=q.va>0?a-m+(b-a+2*m)*u:b+m-(b-a+2*m)*u,fase=t*1.05;
+    g.save();g.globalAlpha=.74;g.translate(X,q.y-sen(u*PI)*34+sen(fase-.6)*4);g.scale(q.va,1);g.rotate(-.05*Math.cos(u*PI)+sen(fase)*.012);qb.clearRect(0,0,640,260);for(let i=0;i<160;i++){const v=i/160,o=sen(fase-v*2.2);qb.drawImage(H.ballena,i*4,0,4,192,i*4,34+o*(24*(1-v)**2.2+2.5),4,192)}g.drawImage(qb.canvas,-320*z,-130*z,640*z,260*z);g.restore()};
+  const burbujas=(g,t,d)=>{
+    if(t>proxCh){chorro=t+1.6+R()*1.8;proxCh=t+7+R()*8}
+    if(t<chorro&&R()<d*16)burb.push({x:895+R()*26,y:500,r:1.3+R()**2*5,f:R()*7});if(R()<d*.5)burb.push({x:R()<.5?300+R()*120:1330+R()*60,y:R()<.5?700:560,r:1+R()*2,f:R()*7});
+    for(let i=burb.length-1;i>=0;i--){const b=burb[i];b.y-=(30+b.r*11)*d;b.r+=.16*d;const x=b.x+sen(t*2.2+b.f)*(3+b.r);if(b.y<-310){burb.splice(i,1);continue}
+      const a=Math.min(1,(b.y+300)/160);g.globalAlpha=.5*a;g.strokeStyle="#BFEAF2";g.lineWidth=Math.max(.6,b.r*.2);g.beginPath();g.ellipse(x,b.y,b.r*(1+.08*sen(t*7+b.f)),b.r,0,0,6.3);g.stroke();g.globalAlpha=.1*a;g.fillStyle="#BFEAF2";g.fill();if(b.r>2){g.globalAlpha=.8*a;g.fillStyle="#F2FFFF";g.beginPath();g.arc(x-b.r*.35,b.y-b.r*.38,b.r*.2,0,6.3);g.fill()}}g.globalAlpha=1};
+  const arranca=sobreFoto(fx,"",(g,t,d)=>{
+    if(!ini)ini=t;t-=ini;rayo(g,t);if(!reduce)ballena(g,t);
+    g.fillStyle="#CFEFF5";for(const p of polvo){p.y+=p.v*d;if(p.y>900)p.y=-300;g.globalAlpha=p.a*(.6+.4*sen(t*.7+p.f));g.beginPath();g.arc(p.x+sen(t*.25+p.f)*16,p.y,p.r,0,6.3);g.fill()}g.globalAlpha=1;
+    for(const m of medu)medusa(g,m,t);if(!reduce){cardumen(g,t);burbujas(g,t,d);tortuga(g,t)}mariposas(g,t);
+  });
+  im.onload=()=>{tenir();arranca()};im.src="fondos/mar-animales.webp?v=1";
 }
 /* cancha de noche: la hinchada de abajo salta, se mueven las banderas, caen papelitos, hay flashes y celulares en las tribunas y cada tanto se prende una bengala */
 function cancha(fx){

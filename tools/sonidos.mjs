@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, carnaval).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, carnaval).
  * cancha y carnaval parten de una grabación generada (tools/sonidos-base). El resto se fabrica acá: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|carnaval …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|carnaval …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -117,6 +117,18 @@ const HACER = {
     const N = [659.26, 880, 987.77, 1108.73, 1318.51]; for (let t = entre(2, 4); t < s - 2; t += entre(3.5, 7)) campana(N[Math.floor(R() * (Math.floor(t / PASO) === 3 ? 2 : 3))], entre(.05, .1), t, entre(-.8, .8));
     for (const t of [15.5, 38]) for (const [d, f] of [[0, 1180], [.42, 1180]]) { const x = vacio(.13); for (let i = 0; i < x.length; i++) x[i] = Math.sin(PI2 * f * i / SR) * Math.min(1, i / 300, (x.length - i) / 300) * .035; sumar(lejos, x, t + d, 1, .5); }
     sala(lejos, 3.4, 1.3, 2400); for (const c of ["L", "R"]) for (let i = 0; i < n; i++) p[c][i] += lejos[c][i];
+    return p;
+  },
+  /* bajo el mar: el agua como se oye con la cabeza sumergida (sin graves que retumben), burbujas sueltas y chorritos que suben */
+  mar(s = 48) {
+    const p = pista(s);
+    for (const c of ["L", "R"]) { const o = onda([3, 5, 8]), h = onda([2, 5, 9]), g = modular(filtro(filtro(filtro(ruido(s), "banda", u => 330 + 240 * h(u), .8), "alto", 210), "bajo", 950), u => .12 + .5 * o(u) ** 1.6), a = modular(filtro(filtro(ruido(s), "banda", 1500, .6), "bajo", 2400), u => .015 + .035 * h(u)); for (let i = 0; i < g.length; i++) p[c][i] = g[i] * .6 + a[i]; }
+    // una burbuja: un "blup" cortito que sube de tono
+    const blup = f => { const d = 26 / f, x = vacio(d * 5); let fa = 0; for (let i = 0; i < x.length; i++) { const u = i / SR; fa += PI2 * f * (1 + 2.1 * u / (d * 5) * .55) / SR; x[i] = Math.sin(fa) * Math.exp(-u / d) * Math.min(1, u / .004); } return x; };
+    const b = pista(s);
+    for (let t = entre(1, 3); t < s; t += entre(3.2, 6.5)) { const pan = entre(-.6, .6), n = 6 + Math.floor(R() * 16); let k = t; for (let i = 0; i < n; i++) { const u = i / n; sumar(b, blup(entre(420, 900) * (1 + .5 * u)), k, entre(.05, .2) * (.4 + Math.sin(Math.PI * u)), pan + entre(-.2, .2)); k += entre(.035, .15); } }
+    for (let t = 0; t < s; t += -Math.log(1 - R()) / 1.6) sumar(b, blup(entre(600, 1500)), t, entre(.015, .06), entre(-.9, .9));
+    sala(b, .8, .3, 1800); for (const c of ["L", "R"]) { const z = filtro(b[c], "bajo", 2600); for (let i = 0; i < z.length; i++) p[c][i] += z[i]; }
     return p;
   },
   /* vagón: el ronroneo grave, las juntas de las vías (ta-tán… ta-tán) y la lluvia en la ventanilla */
