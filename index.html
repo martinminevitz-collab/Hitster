@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261228d">
+<link rel="stylesheet" href="menu.css?v=20261228e">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -518,7 +518,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 
 <script src="spotify.js?v=20261227e"></script>
 <script src="youtube.js"></script>
-<script src="ranking.js?v=20261228c"></script>
+<script src="ranking.js?v=20261228e"></script>
 <script src="menu.js?v=20261228c"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
@@ -1552,7 +1552,7 @@ function cartel(p,arriba,cls,dur,tipo,quien,alIrse){
   } else setTimeout(irse,dur-300);
 }
 const precargados=new Set();
-function precargarVideos(){if(!state)return;for(const n of state.players.flatMap(p=>state.equipos?p.miembros||[]:[p.name]).flatMap(n=>[n,...Ranking.acompanantes(n)]))for(const t of ["robo","festejo","canje","duelo"]){const u=Ranking.video(n,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
+function precargarVideos(){if(!state)return;for(const n of state.players.flatMap(p=>state.equipos?p.miembros||[]:[p.name]).flatMap(n=>[n,...Ranking.acompanantes(n)]))for(const t of ["robo","festejo","canje","duelo","zafo"]){const u=Ranking.video(n,t);if(u&&!precargados.has(u)){precargados.add(u);fetch(u).catch(()=>precargados.delete(u))}}}
 function railHTML(p,seat){
   const on=p.id===cur().id&&state.phase!=="win";
   const riv=!on&&enDuelo(p);
@@ -3102,6 +3102,8 @@ function render(){
     if(state.result&&state.result.type!=="active"&&!reduce)setTimeout(errada,950);
     if(ui.extraEspera!=null){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,1500)}
     if(!ui.stealDone){clearTimeout(ui.stealT);ui.stealT=setTimeout(steal,reduce?0:1050)}
+    // le cantaron Hitster, pero la había puesto bien
+    if(state.result&&state.result.type==="active"&&state.challenges.length){const c=state.card;setTimeout(()=>{if(state&&state.phase==="reveal"&&state.card===c)zafo()},reduce?0:1050)}
   } else if(state.phase==="reveal"&&!ui.stealDone&&!ui.stealT){ui.stealDone=true;render()}
 }
 function errada(){
@@ -3112,6 +3114,10 @@ function errada(){
   const f=document.createElement("div");f.className="errflash";document.body.appendChild(f);
   f.animate([{opacity:0},{opacity:1,offset:.25},{opacity:0}],{duration:900}).onfinish=()=>f.remove();
   navigator.vibrate?.(200);
+}
+function zafo(){
+  const a=cur(),q=conAcomp(state.equipos?deEquipo(a,"zafo"):a.name,"zafo"),v=q&&Ranking.video(q,"zafo");
+  cartel(a,"¡Hitster fallido! Estaba bien","zafo"+(v?" toca":""),v?2500:2000,"zafo",q!==a.name?q:null);
 }
 function steal(){
   ui.stealT=null;
