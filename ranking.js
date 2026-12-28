@@ -187,7 +187,7 @@ const Ranking = (() => {
   const foto = n => local(n) || deJuego(n) || cara(n);
   // sin fondo: la cabeza sale del círculo como un sticker (las del juego vienen todas sin fondo)
   const sticker = n => { const l = local(n); return l ? l.startsWith("data:image/png") : !!(deJuego(n) || cara(n)); };
-  const video = (n, tipo) => { const c = comp[clave(n)]; if (c) return c[tipo] ? BASE + c[tipo] + "?s=1" : null; const i = videoInv(n); return i && tipo !== "nervios" ? `${BASE}invitado-${i}-${tipo}.mp4?v=1` : null; }; // ?s=1: los videos con sonido (que no use los viejos mudos guardados)
+  const video = (n, tipo) => { const c = comp[clave(n)]; if (c) return c[tipo] ? BASE + c[tipo] + "?s=1" : null; const i = videoInv(n); return i && !/nervios|duelo/.test(tipo) ? `${BASE}invitado-${i}-${tipo}.mp4?v=1` : null; }; // ?s=1: los videos con sonido (que no use los viejos mudos guardados)
   const videoTam = (n, tipo) => { const c = comp[clave(n)], t = c && c[tipo + "Tam"]; return t ? t.split("x") : videoInv(n) ? ["360", "480"] : null; };
   // los que no juegan pero aparecen con alguien (Pipe con Marto y Sofi): "acompana" en jugadores.json
   const acompanantes = n => Object.values(comp).filter(c => (c.acompana || []).some(x => clave(x) === clave(n))).map(c => c.nombre);

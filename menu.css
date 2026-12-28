@@ -254,7 +254,6 @@ html body{background:radial-gradient(circle at 96% 0%,rgba(30,215,96,.20) 0 26vm
 body #fuegos{z-index:60}
 /* lo de texto en el centro y en la ventanita del Hitster pasa a blanco; las cartas siguen de papel */
 body .stage,body .sheet{--ink:#FFFFFF;--ink-soft:#B3B3B3;--line:#3a3a3a;--good:#1ED760;font-family:var(--m-f)}
-body .stage .front{--ink:#2B1D10;--ink-soft:#6A5540;color:#2B1D10}
 body .card{box-shadow:0 6px 16px rgba(0,0,0,.55),0 0 0 .5px rgba(255,255,255,.06)}
 body .tag{background:var(--m-s2);color:var(--m-tx);box-shadow:0 2px 8px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08);font-family:var(--m-f)}
 body .rail.on .tag{box-shadow:0 0 0 2px var(--pc),0 0 18px color-mix(in srgb,var(--pc) 60%,transparent)}
