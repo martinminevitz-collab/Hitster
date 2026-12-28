@@ -62,11 +62,11 @@ function cadena(L, cr, alto) {
   return p;
 }
 /* Efectos sueltos de las animaciones: sonidos/fx/<nombre>.mp3. [grabación, desde, dura, entrada, salida, graves que se sacan, fuerza]
- * jo jo jo (Bollenator 325180), cascabeles (soundstack 255104), ronquidos (khenshom 678573), rezongo (Belizarius 680092), pasos en la nieve (Nox_Sound 613849), susurros (Litruv 175944), risita (IENBA 652992): CC0. Puerta (Iceofdoom 427665), pisada (Vilkas_Sound 753178): CC BY 4.0 */
+ * jo jo jo (Bollenator 325180), cascabeles (soundstack 255104), ronquidos (khenshom 678573), rezongo (Belizarius 680092), pasos en la nieve (Nox_Sound 613849), susurros (Litruv 175944), risita (IENBA 652992): CC0. Gruñido (reinsamba 48406), puerta (Iceofdoom 427665), pisada (Vilkas_Sound 753178): CC BY 4.0 */
 const nv = [0, 1, 1.9, 2.65, 3.6, 4.45];
 const EFECTOS = { jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
   rezongo1: ["fx-rezongo", .15, 2.4, .02, .1, 110, .11], rezongo2: ["fx-rezongo", 4.3, 2.0, .03, .1, 110, .11], rezongo3: ["fx-rezongo", 6.2, 2.0, .03, .12, 110, .11], ...Object.fromEntries(nv.map((t, i) => ["nieve" + (i + 1), ["fx-nieve", t, .5, .01, .08, 120, .08]])),
-  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13] };
+  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13] };
 function efectos() {
   const dir = path.join(OUT, "fx"); fs.mkdirSync(dir, { recursive: true });
   for (const [id, [b, ini, dura, en, sal, alto, fza]] of Object.entries(EFECTOS)) {
@@ -88,15 +88,16 @@ const HACER = {
     for (let t = entre(0, 2); t < s; t += entre(1.2, 4)) { const pan = entre(-.5, .5), n = 1 + Math.floor(R() * 4); let k = t; for (let i = 0; i < n; i++) { sumar(p, chispa(entre(.006, .018), entre(500, 1500), 1), k, entre(.8, 1.9), pan); k += entre(.02, .13); } }
     sala(p, .5, .18); return p;
   },
-  /* viento que silba entre las ventanas y dos búhos que se contestan de lejos */
+  /* viento que silba entre las ventanas y, cada tanto, un búho de lejos */
   halloween(s = 56) {
     const p = pista(s);
     for (const [c, corr] of [["L", 0], ["R", .35]]) { const f = onda([2, 3, 5, 9]), v = onda([2, 4, 7, 11]), v2 = onda([3, 5, 8]), n1 = ruido(s), n2 = ruido(s);
       const a = modular(filtro(n1, "banda", u => 240 + 420 * f(u), 3.2), u => .1 + 1.5 * Math.pow(v(u), 2)), b = modular(filtro(n2, "banda", u => 640 + 520 * f((u + corr * .02) % 1), 9), u => .9 * Math.pow(v2(u), 3)), gr = filtro(ruido(s), "bajo", 150);
       for (let i = 0; i < a.length; i++) p[c][i] = a[i] + b[i] + gr[i] * .5; }
-    const buho = (f0, vol, pan, t) => { for (const [d, l, k] of [[0, .34, .8], [.55, .13, .6], [.76, .13, .6], [1.12, .5, 1], [1.95, .44, .85]]) { const n = Math.round(l * SR), x = new Float32Array(n + 1200); let fa = 0; for (let i = 0; i < n; i++) { const u = i / n; fa += PI2 * f0 * (1 + .035 * Math.sin(Math.PI * u) - .03 * u) / SR; const e = Math.min(1, u / .22) * Math.min(1, (1 - u) / .4); x[i] = (Math.sin(fa) + .12 * Math.sin(2 * fa) + .05 * Math.sin(3 * fa) + (R() - .5) * .06) * e * e * (3 - 2 * e) * k; } sumar(b, x, t + d, vol, pan); } };
-    const b = pista(s); buho(338, .34, -.55, 9); buho(296, .2, .6, 13.2); buho(338, .28, -.55, 37.5);
-    sala(b, 2.6, .9, 1500); for (const c of ["L", "R"]) for (let i = 0; i < b[c].length; i++) p[c][i] += b[c][i];
+    // búho real, lejano y con eco (TheKingOfGeeks360, freesound 863463, CC0): sin el ruido de alrededor, siempre desde el árbol
+    let u = base("buho").slice(0, Math.round(1.3 * SR)); u = filtro(filtro(filtroSuelto(u, 170), "bajo", 900), "bajo", 1100); let pu = 0; u.forEach((v, i) => { u[i] = v * Math.min(1, i / 900, (u.length - i) / (.45 * SR)); pu = Math.max(pu, Math.abs(u[i])); });
+    const b = pista(s), buho = (t, vol, pan) => sumar(b, u, t, vol / pu, pan); buho(8, .5, .55); buho(10.6, .36, .6); buho(29, .3, -.6); buho(44, .5, .55);
+    sala(b, 2.2, .4, 1500); for (const c of ["L", "R"]) for (let i = 0; i < b[c].length; i++) p[c][i] += b[c][i];
     return p;
   },
   /* bar: grabación real en un bar de Buenos Aires (Uchebass, freesound 735806, CC0) */

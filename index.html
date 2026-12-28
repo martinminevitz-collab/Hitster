@@ -1663,7 +1663,7 @@ function viewSetup(){
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       ${FR()||SONGS.some(s=>s.fr)?`<div class="opt"><label>Idioma de las frases</label><div class="stepper">${[["es","Solo en castellano"],["todos","Todos los idiomas"]].map(([v,t])=>`<button class="btn small ${soloEs()===(v==="es")?"sel":""}" data-act="idioma" data-v="${v}" aria-pressed="${soloEs()===(v==="es")}">${t}</button>`).join("")}</div></div>`:""}
       <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
-      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: hinchada de Belgrano, de Atilio_Sanchez; Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound; puerta, de Iceofdoom. De uso libre: bienvenido69, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius y Nox_Sound.</p></details></div>
+      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: hinchada de Belgrano, de Atilio_Sanchez; Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound, y su gruñido, de reinsamba; puerta, de Iceofdoom. De uso libre: bienvenido69, TheKingOfGeeks360, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius y Nox_Sound.</p></details></div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">${cv?`Arrancar la partida ${cv.partidas.length+1} de ${cv.total}`:setup.camp?"Arrancar el campeonato":"Arrancar partida"}</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1897,7 +1897,7 @@ function ambiente(){
   if(amb.de!==f&&(f||document.hidden===false)){ // cambió el fondo: el anterior se va apagando
     if(amb.src){const v=amb.vol,o=amb.src;v.gain.setTargetAtTime(0,x.currentTime,.25);setTimeout(()=>{try{o.stop()}catch(e){}},1500)}
     amb.src=amb.vol=null;amb.de=f;fxNivel(x,0);(FX_DE[f]||[]).forEach(cargarFx);
-    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=4").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
+    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=5").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
   }
   const b=f&&amb.bufs[f];
   if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);const de=.5+Math.random()*AMB[f][0];n.start(0,de);amb.ini=x.currentTime-de;amb.src=n;amb.vol=v;amb.meta=amb.antes=0}
@@ -1908,7 +1908,7 @@ function ambiente(){
 }
 setInterval(ambiente,200);
 /* Efectos de las animaciones (sonidos/fx): suenan junto con el fondo, con el mismo volumen, y se callan cuando hay una canción o una voz */
-const FX_DE={navidad:["jojojo","cascabeles","ronquido1","ronquido2","ronquido3","rezongo1","rezongo2","rezongo3","nieve1","nieve2","nieve3","nieve4","nieve5","nieve6","puerta"],halloween:["susurro1","susurro2","susurro3","risita","risita2","paso"]};
+const FX_DE={navidad:["jojojo","cascabeles","ronquido1","ronquido2","ronquido3","rezongo1","rezongo2","rezongo3","nieve1","nieve2","nieve3","nieve4","nieve5","nieve6","puerta"],halloween:["susurro1","susurro2","susurro3","risita","risita2","paso","grunido"]};
 function fxSalida(x){if(!amb.fxg){amb.fxg=x.createGain();amb.fxg.gain.value=0;amb.fxg.connect(x.destination)}return amb.fxg}
 function fxNivel(x,v){const g=fxSalida(x).gain;g.cancelScheduledValues(x.currentTime);g.setTargetAtTime(v,x.currentTime,v?.2:.08)}
 function cargarFx(n){const f=amb.fx||(amb.fx={}),x=amb.ctx;if(!f[n])f[n]=fetch("sonidos/fx/"+n+".mp3?v=1").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>f[n]=b).catch(()=>{setTimeout(()=>{delete f[n]},20000)})}
@@ -2074,17 +2074,17 @@ function halloween(fx){
     g.drawImage(tela,-250,-232);
     g.restore()};
   // Frankenstein (diseño propio): cuerpo, pierna cercana y pierna de atrás recortadas aparte. Da pasos duros alternando los pies: el de apoyo no resbala, el otro avanza levantado
-  const ZF=.51,LARGO=323*ZF,A=.27,ZANCADA=2*LARGO*Math.sin(A),SEG=1.05;
+  const ZF=.69,LARGO=323*ZF,A=.27,DESDE=270,ZANCADA=2*LARGO*Math.sin(A),SEG=1.2;
   const frank=(g,q)=>{
     const paso=q.u/SEG,n=Math.floor(paso),p=paso-n,apoyo=Math.asin(Math.sin(A)*(1-2*p)),va=-A+2*A*suave(p*1.05),alza=sen(PI*p)*.075,alto=LARGO*Math.cos(apoyo);
-    const x=(q.s>0?-190:1790)+q.s*ZANCADA*paso,piso=874;
-    g.save();g.translate(x,piso-2);g.scale(1,.14);const l=g.createRadialGradient(0,0,5,0,0,120);l.addColorStop(0,"rgba(0,0,0,.75)");l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(-120,-120,240,240);g.restore();
+    const x=(q.s>0?-DESDE:1600+DESDE)+q.s*ZANCADA*paso,piso=888;
+    g.save();g.translate(x,piso-2);g.scale(1,.14);const l=g.createRadialGradient(0,0,5,0,0,155);l.addColorStop(0,"rgba(0,0,0,.75)");l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(-155,-155,310,310);g.restore();
     g.save();g.translate(x,piso-alto);g.scale(q.s*ZF,ZF);
     // pierna colgada de la cadera (56,10); la bota gira en el tobillo (44,282) para apoyar plana
     const pierna=(c,ang,sube)=>{g.save();g.rotate(-ang);g.scale(1,1-sube);g.save();g.translate(-12,272);g.rotate(ang*(sube?.55:1));g.drawImage(fra,c,274,152,60,-44,-8,152,60);g.restore();g.drawImage(fra,c,0,152,290,-56,-10,152,290);g.restore()};
     const cerca=n%2===0;pierna(492,cerca?va:apoyo,cerca?alza:0);pierna(340,cerca?apoyo:va,cerca?0:alza);
     g.rotate(.035*sen(PI*paso)+.02);g.drawImage(fra,0,0,340,472,-80,-344,340,472);g.restore();
-    return q.s>0?x<1800:x>-200};
+    return q.s>0?x<1600+DESDE:x>-DESDE};
   let faltan=3;const listo=()=>{if(--faltan)return;arranca()};
   const arranca=sobreFoto(fx,"",(g,t,d)=>{
     g.globalCompositeOperation="lighter";
@@ -2102,7 +2102,7 @@ function halloween(fx){
     vis=vis.filter(q=>(q.t0??=t,t-q.t0<q.dura));for(const q of vis)fantasma(g,t,q);
     if(!proxK)proxK=t+14;
     if(t>proxK&&!paseo){proxK=t+60+R()*25;paseo={s:R()<.5?1:-1,u:0}}
-    if(paseo){const n=Math.floor(paseo.u/SEG);paseo.u+=d;const m=Math.floor(paseo.u/SEG);if(m>n)efecto("paso",.9,(paseo.s>0?-190:1790)+paseo.s*ZANCADA*m,.94+R()*.1);if(!frank(g,paseo))paseo=null}
+    if(paseo){const n=Math.floor(paseo.u/SEG);paseo.u+=d;const m=Math.floor(paseo.u/SEG);if(m>n){const x=(paseo.s>0?-DESDE:1600+DESDE)+paseo.s*ZANCADA*m;efecto("paso",.9,x,.94+R()*.1);if(m===3||m===7&&R()<.6)setTimeout(efecto,450,"grunido",.8,x,.94+R()*.1)}if(!frank(g,paseo))paseo=null}
     // niebla baja
     for(const n of niebla){n.x+=n.v*d;if(n.x>1950)n.x=-350;if(n.x<-350)n.x=1950;g.save();g.translate(n.x,n.y);g.scale(1,.3);halo(g,0,0,n.r*1.5,"125,145,180",.1+.03*sen(t*.4+n.f));g.restore()}
     // bandada de murciélagos: sale de un lado y se va por el otro, agrandándose un poco
