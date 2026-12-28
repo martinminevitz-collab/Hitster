@@ -1,0 +1,89 @@
+# nombre: Realities y concursos
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El primer Gran Hermano | 2001 | Empieza el primer Gran Hermano en Argentina | Lo ganó Marcelo Corazza.
+El primer Bailando | 2006 | Empieza el primer «Bailando por un sueño» | Era parte de «ShowMatch».
+Expedición Robinson | 2000 | Se estrena «Expedición Robinson» con Julián Weich, el reality de la isla | La isla quedaba en Panamá.
+El bar | 2001 | Se estrena «El bar», el reality donde los participantes atienden un boliche | Lo hizo la productora de CQC.
+Popstars | 2001 | Se estrena el primer «Popstars» argentino, el reality que arma una banda de chicas | Así nació Bandana.
+Operación Triunfo | 2003 | Empieza la primera «Operación Triunfo» argentina | La ganó Claudio Basso.
+Talento Argentino | 2008 | Se estrena «Talento Argentino» | Lo conducía Mariano Peluffo.
+La Voz Argentina | 2012 | Se estrena la primera «La Voz Argentina» | Los jurados eligen de espaldas.
+El primer MasterChef | 2014 | Se estrena el primer «MasterChef» argentino | Con Germán Martitegui, Donato de Santis y Christophe Krywonis de jurado.
+Vuelve Gran Hermano | 2022 | Vuelve Gran Hermano a la tele argentina después de seis años, con Santiago del Moro | Lo ganó Marcos Ginocchio.
+Masterchef Celebrity | 2020 | Todo el país mira el primer «Masterchef Celebrity» | Lo ganó Claudia Villafañe.
+Survivor, el original | 1997 | Se estrena en Suecia «Expedición Robinson», el primer reality de sobrevivir en una isla | De ahí salieron todas las demás versiones.
+Survivor | 2000 | Se estrena «Survivor» en Estados Unidos | El premio era un millón de dólares.
+El primer Gran Hermano del mundo | 1999 | Se estrena en Holanda el primer Gran Hermano del mundo | El nombre sale de la novela «1984».
+Gran Hermano España | 2000 | Se estrena el primer Gran Hermano de España | Lo conducía Mercedes Milá.
+The Real World | 1992 | MTV estrena «The Real World», siete desconocidos en un departamento | Es uno de los abuelos de los realities.
+American Idol | 2002 | Se estrena «American Idol» | La primera ganadora fue Kelly Clarkson.
+Pop Idol | 2001 | Se estrena en Inglaterra «Pop Idol», el abuelo de «American Idol» | Lo ganó Will Young.
+The X Factor | 2004 | Se estrena «The X Factor» en Inglaterra | Lo creó Simon Cowell.
+Nace One Direction | 2010 | En «The X Factor» arman One Direction con cinco chicos que se habían presentado solos | Salieron terceros.
+America's Got Talent | 2006 | Se estrena «America's Got Talent» | Es la versión en la que se basa «Talento argentino».
+The Voice | 2010 | Se estrena en Holanda el primer «La Voz», con los jurados de espaldas | El formato ya se hizo en decenas de países.
+OT España | 2001 | Se estrena «Operación Triunfo» en España | De ahí salieron David Bisbal y Chenoa.
+The Osbournes | 2002 | Se estrena el reality de la familia de Ozzy Osbourne | Fue el primer gran reality de una familia famosa.
+The Simple Life | 2003 | Paris Hilton y Nicole Richie se van a vivir al campo en un reality | No sabían ni qué era Walmart.
+Punk'd | 2003 | Ashton Kutcher estrena «Punk'd», las bromas a famosos | Justin Timberlake lloró en el primer episodio.
+America's Next Top Model | 2003 | Tyra Banks estrena «America's Next Top Model» | Sonríe con los ojos: «smize».
+Queer Eye | 2003 | Se estrena el primer «Queer Eye» | Netflix lo revivió quince años después.
+The Bachelor | 2002 | Se estrena «The Bachelor», el del soltero que reparte rosas | Quien no recibe rosa se va a su casa.
+El aprendiz | 2004 | Donald Trump estrena «The Apprentice», el de «¡Estás despedido!» | Lo condujo más de diez años.
+Shark Tank | 2009 | Se estrena «Shark Tank» en Estados Unidos | La idea viene de un programa japonés.
+Pimp My Ride | 2004 | MTV estrena «Pimp My Ride», el que tuneaba autos viejos | Lo conducía Xzibit.
+Jersey Shore | 2009 | Se estrena «Jersey Shore» | Gimnasio, bronceado y lavandería.
+Acapulco Shore | 2014 | Se estrena «Acapulco Shore» | Es la versión mexicana de «Jersey Shore».
+Project Runway | 2004 | Se estrena «Project Runway», el de los diseñadores de moda | Lo conducía Heidi Klum.
+RuPaul's Drag Race | 2009 | Se estrena «RuPaul's Drag Race» | La ganadora de la primera temporada fue BeBe Zahara Benet.
+Bailando con famosos inglés | 2004 | La BBC estrena el programa de baile con famosos que copió medio mundo | Se llama «Strictly Come Dancing».
+El MasterChef original | 1990 | La BBC estrena el primer «MasterChef» del mundo | Era mucho más tranquilo que el de ahora.
+MasterChef Australia | 2009 | Se estrena «MasterChef Australia» | Con ese cambió el formato y se hizo famoso en todo el mundo.
+Hell's Kitchen | 2005 | Gordon Ramsay estrena «Hell's Kitchen» en Estados Unidos | Se la pasa gritando.
+Bake Off | 2010 | Se estrena en Inglaterra el primer «Bake Off» | Se hace en una carpa en el medio del campo.
+Cake Boss | 2009 | Buddy Valastro estrena «Cake Boss» | La pastelería existe y queda en Nueva Jersey.
+El precio de la historia | 2009 | Se estrena «El precio de la historia», el de la casa de empeños de Las Vegas | Las mejores partes son las peleas de la familia.
+Los Cazadores de Mitos | 2003 | Se estrena «Los cazadores de mitos» | Explotaron de todo para ver si era verdad.
+A prueba de todo | 2006 | Bear Grylls estrena «A prueba de todo» | Toma y come cualquier cosa.
+Quién quiere ser millonario | 1998 | Se estrena en Inglaterra el primer «¿Quién quiere ser millonario?» | El formato se hizo en más de cien países.
+La ruleta de la fortuna | 1975 | Se estrena en Estados Unidos «La rueda de la fortuna» | Hay que comprar las vocales.
+Jeopardy! | 1964 | Se estrena «Jeopardy!», el que se contesta con preguntas | Una supercomputadora les ganó a sus campeones.
+El precio justo | 1956 | Se estrena en Estados Unidos el primer «El precio justo» | Hay que adivinar cuánto cuesta cada cosa sin pasarse.
+El castillo de Takeshi | 1986 | Se estrena en Japón «El castillo de Takeshi» | En España se hizo famoso como «Humor amarillo».
+Fort Boyard | 1990 | Se estrena en Francia el concurso del fuerte en el medio del mar | El fuerte es de verdad y tiene más de ciento cincuenta años.
+Ninja Warrior | 1997 | Se estrena en Japón el programa que después se llamó «Ninja Warrior» | Muy poca gente completó el recorrido entero.
+Love Island | 2015 | Se estrena el «Love Island» que se hizo furor en Inglaterra | Había tenido una versión con famosos diez años antes.
+Love Is Blind | 2020 | Netflix estrena «Love Is Blind», el de enamorarse sin verse | Se comprometen a través de una pared.
+Too Hot to Handle | 2020 | Netflix estrena «Jugando con fuego», donde pierden plata si se besan | El premio empieza en cien mil dólares y va bajando.
+Cuestión de peso | 2006 | Se estrena «Cuestión de peso» | Lo condujo muchos años Andrea Politti.
+La primera Miss Universo | 1952 | Eligen a la primera Miss Universo | Ganó una finlandesa, Armi Kuusela.
+La primera Miss Mundo | 1951 | Eligen a la primera Miss Mundo | Lo organizaron para promocionar un festival en Londres.
+fuera | La Miss Universo argentina | 1962 | Una argentina gana Miss Universo por primera vez | Se llamaba Norma Nolan.
+fuera | La primera Miss Mundo argentina | 1960 | Una argentina gana Miss Mundo por primera vez | Se llamaba Norma Cappagli.
+Silvana Suárez, Miss Mundo | 1978 | La cordobesa Silvana Suárez gana Miss Mundo | Fue la segunda argentina en ganarlo.
+El primer San Remo | 1951 | Se hace el primer Festival de San Remo | Todas las canciones las cantaron entre tres intérpretes.
+El primer Festival de Viña | 1960 | Se hace el primer Festival de Viña del Mar | El público es famoso por lo bravo: «el monstruo».
+La OTI | 1972 | Se hace el primer Festival OTI, el Eurovisión de Iberoamérica | Fue en Madrid y ganó Brasil.
+Feliz domingo | 1970 | Empieza «Feliz domingo», el de los colegios que peleaban por el viaje a Bariloche | Había que encontrar la llave que abría el cofre.
+Odol pregunta | 1956 | Empieza «Odol pregunta», el concurso de preguntas de la tele argentina | El nombre era por la pasta dental que lo auspiciaba.
+Mambrú | 2002 | Un reality argentino arma la banda Mambrú | Era la versión de varones de «Popstars».
+Camino a la gloria | 2002 | Se estrena «Camino a la gloria», el reality que buscaba futbolistas | El ganador viajó a probarse en el Real Madrid.
+Super M | 2002 | Se estrena «Super M», el reality que buscaba modelos | Hubo ediciones durante varios años.
+Cantando por un sueño | 2006 | Se estrena el primer «Cantando por un sueño» de Showmatch | Salió por el éxito del «Bailando».
+Patinando por un sueño | 2007 | Se estrena el primer «Patinando por un sueño» | Los famosos se la pasaban en el piso.
+Soñando por cantar | 2012 | Se estrena «Soñando por cantar» | Recorría el país buscando voces.
+Tu cara me suena | 2013 | Se estrena «Tu cara me suena» en la Argentina | Los famosos se disfrazaban de otros cantantes.
+Combate | 2014 | Se estrena «Combate», el de los equipos rojo y verde | Lo veían todos los chicos a la salida del colegio.
+El primer Bake Off argentino | 2018 | Se estrena el primer «Bake Off» argentino | Lo conducía Paula Chaves, con Betular en el jurado.
+Los 8 escalones | 2014 | Se estrena «Los 8 escalones» con Guido Kaczka | Años después volvió apostando un millón.
+¿Quién es la máscara? | 2022 | Se estrena «¿Quién es la máscara?» en la Argentina | Lo condujo Natalia Oreiro.
+El último pasajero | 2005 | Se estrena «El último pasajero», el de los colegios y el micro | Había que besar, comer y raparse para ganar el viaje de egresados.
+Marianela gana Gran Hermano | 2007 | Marianela Mirra gana Gran Hermano | Ganó con muchísimos votos y casi sin aliados en la casa.
+Cristian U. gana Gran Hermano | 2011 | Cristian U. gana Gran Hermano después de haberse ido de la casa | Volvió con el repechaje.
+Marcos gana Gran Hermano | 2023 | El salteño Marcos Ginocchio gana Gran Hermano | Le decían «el Primo».
+Furia en Gran Hermano | 2024 | Furia es la gran figura de Gran Hermano, pero se queda afuera de la final | Ganó Bautista Mascia, un uruguayo.
+High School Musical, el reality | 2007 | Un reality busca a los protagonistas argentinos de «High School Musical» | Los ganadores filmaron una película.
+El juego del calamar, el reality | 2023 | Netflix estrena el reality de «El juego del calamar» | El premio fue de 4,56 millones de dólares.
+Beast Games | 2024 | MrBeast estrena su concurso con mil participantes | El premio más grande fue de diez millones.
+Ahora caigo | 2023 | Darío Barassi estrena «Ahora caigo» | Los que pierden se caen por un pozo.

@@ -1,0 +1,71 @@
+# nombre: Llegó a la Argentina
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+McDonald's en Argentina | 1986 | Abre el primer McDonald's de Argentina | En Belgrano.
+Starbucks en Argentina | 2008 | Abre el primer Starbucks de Argentina | En el shopping Alto Palermo.
+Llega la Coca-Cola | 1942 | Empieza a venderse la Coca-Cola en Argentina | Primero llegó a Buenos Aires.
+Burger King en Argentina | 1989 | Abre el primer Burger King de Argentina | Llegó tres años después que McDonald's.
+Netflix | 2011 | Netflix llega a la Argentina | Al principio el catálogo era chiquito.
+Spotify | 2013 | Spotify llega a la Argentina | Fue uno de los primeros países de Latinoamérica.
+Uber | 2016 | Uber empieza a funcionar en Buenos Aires, con protesta de taxistas | Los taxistas cortaron la ciudad.
+Disney+ | 2020 | Disney+ llega a la Argentina | Llegó un año después que a Estados Unidos.
+HBO Max | 2021 | HBO Max llega a la Argentina | Los que se anotaron primero pagaban la mitad.
+Starlink | 2024 | Starlink, el internet por satélite, empieza a funcionar en la Argentina | Se conecta con una antenita en el techo.
+El primer tren | 1857 | Sale el primer tren de la Argentina, con la locomotora La Porteña | El recorrido era de apenas diez kilómetros.
+El cine | 1896 | Se hace la primera función de cine en la Argentina | Fue en el teatro Odeón de Buenos Aires.
+El tranvía eléctrico | 1897 | Empieza a andar el primer tranvía eléctrico de Buenos Aires | Antes los tiraban caballos.
+El primer celular | 1989 | Empieza a funcionar la telefonía celular en la Argentina | La empresa se llamaba Movicom y los teléfonos eran unos ladrillos.
+Internet para todos | 1995 | Se empieza a vender internet en la Argentina | Era con el teléfono y hacía ruidito al conectarse.
+DirecTV | 1998 | DirecTV empieza a funcionar en la Argentina | Trajo la antena parabólica chiquita.
+Carrefour | 1982 | Abre el primer Carrefour de la Argentina | Fue en San Isidro.
+Walmart | 1995 | Abre el primer Walmart de la Argentina | Se fue veinticinco años después.
+El primer Jumbo | 1982 | Abre el primer Jumbo de la Argentina | Es de una empresa chilena.
+El primer Easy | 1993 | Abre el primer Easy de la Argentina | Es de los mismos dueños que Jumbo.
+Falabella | 1993 | Falabella llega a la Argentina | Empezó por Mendoza. Se fue casi treinta años después.
+Día | 1997 | Abre el primer supermercado Día de la Argentina | Es de origen español.
+Harrods | 1914 | Abre Harrods en la calle Florida | Fue la única sucursal de Harrods fuera de Inglaterra.
+La fábrica de Ford | 1913 | Ford se instala en la Argentina | Fue la primera de Ford en Latinoamérica.
+General Motors | 1925 | General Motors se instala en la Argentina | Fabricaba los Chevrolet en Barracas.
+Volkswagen | 1980 | Volkswagen se instala en la Argentina | Compró la fábrica que hacía los Dodge.
+Toyota | 1997 | Toyota abre su fábrica de Zárate | Empezó con la Hilux.
+MTV en castellano | 1993 | Llega MTV Latinoamérica | El primer video fue de Los Prisioneros, con «We Are Sudamerican Rockers».
+Cartoon Network | 1993 | Llega Cartoon Network a Latinoamérica | Pasaba dibujitos las veinticuatro horas.
+Nickelodeon | 1996 | Llega Nickelodeon a Latinoamérica | Con Rugrats, Hey Arnold! y baba verde.
+Disney Channel | 2000 | Llega Disney Channel a Latinoamérica | Al principio había que pagarlo aparte.
+CNN en español | 1997 | Llega CNN en Español | Noticias las veinticuatro horas.
+fuera | Los castores | 1946 | Traen veinte castores canadienses a Tierra del Fuego | Hoy son más de cien mil y se comieron los bosques.
+El Malbec | 1853 | La uva Malbec llega a la Argentina | La trajo un francés, Michel Pouget, por pedido de Sarmiento.
+El fútbol | 1867 | Se juega el primer partido de fútbol de la Argentina | Fue en Palermo y jugaban con pantalones largos.
+La Fórmula 1 | 1953 | Se corre el primer Gran Premio de Fórmula 1 de la Argentina | Fue también el primero fuera de Europa y de Estados Unidos.
+El Prode | 1972 | Empieza el Prode | Había que adivinar local, empate o visitante.
+El Quini 6 | 1988 | Se hace el primer sorteo del Quini 6 | Nadie acertó: el primer ganador apareció tres semanas después.
+La tarjeta SUBE | 2009 | Empieza a funcionar la tarjeta SUBE | Se acabó juntar monedas para el colectivo.
+El IVA | 1975 | Empieza a cobrarse el IVA en la Argentina | Al principio era del trece por ciento.
+La energía nuclear | 1974 | Empieza a funcionar Atucha I | Fue la primera central nuclear de Latinoamérica.
+La primera low cost | 2018 | Hace su primer vuelo Flybondi | El primer viaje fue de Córdoba a Iguazú.
+Decathlon | 2025 | Decathlon vuelve a la Argentina | Se había ido más de veinte años antes, con la crisis.
+Los dominios .ar | 1987 | Se crea el .ar de las páginas argentinas | Al principio los daba la Cancillería, gratis.
+La Comic-Con | 2013 | Se hace la primera Argentina Comic-Con | Fue en Costa Salguero.
+El 4G | 2014 | Llega el 4G a los celulares argentinos | Mandar un video dejó de tardar una vida.
+Einstein | 1925 | Albert Einstein visita la Argentina | Se quedó un mes y dio conferencias por todos lados.
+Walt Disney | 1941 | Walt Disney visita la Argentina | De ese viaje salió Goofy vestido de gaucho.
+Saint-Exupéry | 1929 | Llega a Buenos Aires el piloto que escribiría «El principito» | Acá conoció a Consuelo, su esposa.
+Obama y el tango | 2016 | Obama visita la Argentina y baila un tango | Le enseñó a bailarlo Mora Godoy.
+Lady Di | 1995 | Lady Di visita la Argentina | Fue a Puerto Madryn a ver ballenas.
+El primer Papa de visita | 1982 | Un papa visita la Argentina por primera vez | Fue Juan Pablo II, en plena guerra de Malvinas.
+Frank Sinatra | 1981 | Frank Sinatra canta en Buenos Aires | Lo trajo Palito Ortega, que quedó endeudado por años.
+The Police | 1980 | The Police toca en la Argentina por primera vez | Andy Summers le pateó la gorra a un policía desde el escenario.
+Los falsos Beatles | 1964 | Llegan a Buenos Aires unos Beatles que no eran los Beatles | Eran «The American Beetles». La gente se dio cuenta en vivo, por la tele.
+Fidel Castro | 1959 | Fidel Castro visita Buenos Aires por primera vez | Dicen que se comió un choripán en la Costanera.
+Los galeses | 1865 | Llegan los primeros galeses a la Patagonia | Vinieron en el barco Mimosa.
+Los judíos del Wesser | 1889 | Llega el barco Wesser con más de ochocientos inmigrantes judíos | Fundaron Moisés Ville, en Santa Fe.
+El Hotel de Inmigrantes | 1911 | Abre el Hotel de Inmigrantes en el puerto de Buenos Aires | Daban cama y comida gratis por unos días.
+La luz eléctrica | 1886 | La Plata es la primera ciudad de Sudamérica con luz eléctrica en las calles | La ciudad tenía apenas cuatro años.
+La primera estampilla | 1856 | Sale la primera estampilla argentina | Fue en Corrientes y la dibujó un panadero.
+Muhammad Ali | 1971 | Muhammad Ali visita Buenos Aires por primera vez | Hizo una exhibición en la cancha de Atlanta que terminó en escándalo.
+Creamfields | 2001 | Se hace el primer Creamfields de Buenos Aires | Música electrónica hasta que salga el sol.
+El Teatro Ópera | 1872 | Abre el Teatro Ópera de Buenos Aires | El edificio de ahora es de los años treinta.
+El Rally | 1980 | El Mundial de Rally corre por primera vez en la Argentina | La primera edición fue en Tucumán.
+El MotoGP | 1961 | Se corre el primer Gran Premio de motos de la Argentina | Fue en el autódromo de Buenos Aires.
+El Abierto de Palermo | 1893 | Se juega el primer Abierto de Polo de Palermo | Es el torneo de polo más importante del mundo.
+Shell | 1914 | Shell llega a la Argentina | Se fue más de cien años después.

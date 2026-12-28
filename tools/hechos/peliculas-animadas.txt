@@ -1,0 +1,108 @@
+# nombre: Películas animadas
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Blancanieves | 1937 | Disney estrena «Blancanieves y los siete enanitos», la de dibujos animados | Fue su primer largometraje.
+Toy Story | 1995 | Se estrena la primera «Toy Story», hecha toda por computadora | Es de Pixar.
+El Rey León | 1994 | Disney estrena «El Rey León» original, el de dibujos animados | «Hakuna matata».
+Shrek | 2001 | Se estrena la primera «Shrek» | Ganó el primer Oscar a mejor película animada.
+Buscando a Nemo | 2003 | Se estrena «Buscando a Nemo» | Dory tiene memoria de pez.
+Frozen | 2013 | Disney estrena la primera «Frozen» | «Libre soy» sonaba en todas las casas con chicos.
+Pinocho | 1940 | Disney estrena «Pinocho», su segunda película animada | Pepito Grillo canta «When You Wish upon a Star».
+Dumbo | 1941 | Se estrena «Dumbo», el elefantito que vuela | Dura apenas una hora y minutos.
+Bambi | 1942 | Se estrena «Bambi» | Los dibujantes llevaron ciervitos de verdad al estudio para copiarlos.
+La Cenicienta | 1950 | Disney estrena «La Cenicienta» | Salvó al estudio de la quiebra.
+Peter Pan | 1953 | Disney estrena «Peter Pan» | Campanita no habla: suena como una campanita.
+La dama y el vagabundo | 1955 | Se estrena «La dama y el vagabundo», la de los fideos compartidos | A Walt Disney la escena de los fideos no lo convencía.
+La bella durmiente | 1959 | Disney estrena «La bella durmiente» | Aurora aparece en pantalla menos de veinte minutos.
+101 dálmatas | 1961 | Se estrena la película animada de los 101 dálmatas | Usaron fotocopiadoras para no dibujar todas las manchas a mano.
+El libro de la selva | 1967 | Disney estrena la película animada «El libro de la selva» | Fue la última que supervisó Walt Disney.
+Los Aristogatos | 1970 | Se estrena «Los Aristogatos» | Todos quieren ser gatos.
+Robin Hood | 1973 | Disney estrena la «Robin Hood» del zorro | Los personajes son todos animales.
+El zorro y el sabueso | 1981 | Se estrena «El zorro y el sabueso» | Tim Burton trabajó como dibujante.
+Fievel | 1986 | Se estrena «Un cuento americano», la del ratoncito Fievel | La produjo Steven Spielberg.
+El valle encantado | 1988 | Se estrena la primera «En busca del valle encantado», la de los dinosaurios bebés | Hicieron más de diez secuelas.
+Roger Rabbit | 1988 | Se estrena «¿Quién engañó a Roger Rabbit?» | Mickey y Bugs Bunny aparecen juntos en la misma escena.
+Akira | 1988 | Se estrena en Japón «Akira» | La escena de la moto derrapando la copiaron cientos de películas.
+Mi vecino Totoro | 1988 | Se estrena en Japón «Mi vecino Totoro» | Totoro es el logo del estudio Ghibli.
+La Sirenita | 1989 | Disney estrena «La Sirenita» | Con ella empezó la segunda época dorada de Disney.
+La Bella y la Bestia | 1991 | Disney estrena la película animada «La Bella y la Bestia» | Fue la primera animada nominada al Oscar a mejor película.
+Aladdín | 1992 | Disney estrena la película animada «Aladdín» | Robin Williams improvisó buena parte de lo que dice el Genio.
+El extraño mundo de Jack | 1993 | Se estrena «El extraño mundo de Jack» | La idea es de Tim Burton, pero la dirigió Henry Selick.
+Pocahontas | 1995 | Disney estrena «Pocahontas» | Ganó el Oscar por la canción «Colores en el viento».
+Space Jam | 1996 | Se estrena la primera «Space Jam», con Michael Jordan y Bugs Bunny | Jordan entrenaba en una cancha armada en el estudio.
+El jorobado de Notre Dame | 1996 | Disney estrena «El jorobado de Notre Dame» | Las gárgolas que hablan se llaman Víctor, Hugo y Laverne.
+Hércules | 1997 | Disney estrena «Hércules» | Danny DeVito le puso la voz a Filoctetes.
+Anastasia | 1997 | Se estrena la película animada «Anastasia» | No era de Disney, aunque todos lo creían.
+Dibu, la película | 1997 | Se estrena la primera película de Dibu, el dibujito de «Mi familia es un dibujo» | Mezclaba actores con dibujos animados.
+La princesa Mononoke | 1997 | Se estrena en Japón «La princesa Mononoke» | El director, Hayao Miyazaki, retocó miles de dibujos con sus manos.
+Mulan | 1998 | Disney estrena la película animada «Mulan» | Se basa en una leyenda china muy antigua.
+Bichos | 1998 | Pixar estrena «Bichos» | Salió casi al mismo tiempo que «Hormiguitaz», y los estudios se pelearon.
+El príncipe de Egipto | 1998 | Se estrena «El príncipe de Egipto», la historia animada de Moisés | Ganó el Oscar con una canción de Whitney Houston y Mariah Carey.
+La película de Pokémon | 1998 | Se estrena en Japón la primera película de Pokémon | La del Mewtwo, que hizo llorar a todos.
+Tarzán | 1999 | Disney estrena la película animada «Tarzán» | La música es de Phil Collins, que la cantó también en castellano.
+Toy Story 2 | 1999 | Se estrena «Toy Story 2» | Casi la pierden: alguien borró los archivos y se salvó por una copia que estaba en una casa.
+Manuelita | 1999 | Se estrena la película animada de Manuelita, la tortuga de Pehuajó | La dirigió García Ferré y la mandaron a los Oscar.
+El gigante de hierro | 1999 | Se estrena «El gigante de hierro» | Vin Diesel le puso la voz al robot.
+Pollitos en fuga | 2000 | Se estrena la primera «Pollitos en fuga» | Está hecha con muñecos de plastilina.
+Las locuras del emperador | 2000 | Disney estrena «Las locuras del emperador», la del emperador convertido en llama | Iba a ser un drama musical y terminó siendo una comedia.
+Monsters, Inc. | 2001 | Se estrena la primera «Monsters, Inc.» | Sulley tiene más de dos millones de pelos.
+El viaje de Chihiro | 2001 | Se estrena en Japón «El viaje de Chihiro» | Ganó el Oscar y durante casi veinte años fue la más vista de Japón.
+Lilo & Stitch | 2002 | Disney estrena la película animada «Lilo & Stitch» | «Ohana significa familia».
+La era de hielo | 2002 | Se estrena la primera «La era de hielo» | La ardilla Scrat iba a tener una sola escena.
+Spirit | 2002 | Se estrena «Spirit», la del caballo salvaje | Los caballos no hablan en toda la película.
+Tierra de osos | 2003 | Disney estrena «Tierra de osos» | Es la historia de un joven convertido en oso.
+Los Increíbles | 2004 | Se estrena la primera «Los Increíbles» | El director le puso la voz a Edna Moda.
+Shrek 2 | 2004 | Se estrena «Shrek 2», la que presenta al Gato con Botas | Antonio Banderas hizo la voz en inglés y en castellano.
+Patoruzito | 2004 | Se estrena la primera película animada de Patoruzito | Fue una de las películas argentinas más vistas de ese año.
+Bob Esponja, la película | 2004 | Se estrena la primera película de Bob Esponja | David Hasselhoff los lleva a pasear.
+El Expreso Polar | 2004 | Se estrena «El Expreso Polar» | Tom Hanks hace seis personajes.
+Madagascar | 2005 | Se estrena la primera «Madagascar» | «Yo quiero mover el bote».
+El cadáver de la novia | 2005 | Se estrena «El cadáver de la novia», de Tim Burton | Está hecha con muñecos, foto por foto.
+Cars | 2006 | Se estrena la primera «Cars» | El Rayo McQueen aprende a frenar.
+Happy Feet | 2006 | Se estrena la primera «Happy Feet», la del pingüino que baila | La dirigió George Miller, el de «Mad Max».
+Ratatouille | 2007 | Se estrena «Ratatouille», la de la rata cocinera | Los animadores tomaron clases de cocina.
+Los Simpson, la película | 2007 | Se estrena la película de los Simpson | Spider-Cerdo, Spider-Cerdo…
+Kung Fu Panda | 2008 | Se estrena la primera «Kung Fu Panda» | Jack Black le pone la voz a Po.
+WALL-E | 2008 | Se estrena «WALL-E», la del robot que junta basura | En la primera media hora casi no hay diálogos.
+Bolt | 2008 | Disney estrena «Bolt», la del perro actor | John Travolta le pone la voz.
+Up | 2009 | Se estrena «Up», la de la casa con globos | La primera parte hizo llorar a todo el cine.
+Coraline | 2009 | Se estrena «Coraline», la de los ojos de botones | Los pulóveres de los muñecos se tejieron a mano con agujas finitas.
+La princesa y el sapo | 2009 | Disney estrena «La princesa y el sapo» | Tiana fue la primera princesa negra de Disney.
+Lluvia de hamburguesas | 2009 | Se estrena la primera «Lluvia de hamburguesas» | Está basada en un libro infantil.
+Mi villano favorito | 2010 | Se estrena la primera «Mi villano favorito», con Gru y los Minions | Los Minions hablan una mezcla inventada de varios idiomas.
+Enredados | 2010 | Disney estrena «Enredados», la historia de Rapunzel | Fue una de las películas más caras de la historia.
+Cómo entrenar a tu dragón | 2010 | Se estrena la primera «Cómo entrenar a tu dragón» animada | Chimuelo está inspirado en gatos y perros.
+Toy Story 3 | 2010 | Se estrena «Toy Story 3», la de la despedida de Andy | Fue la primera animada en pasar los mil millones de dólares.
+Megamente | 2010 | Se estrena «Megamente», el villano de cabeza azul | En inglés, la voz es de Will Ferrell.
+Rango | 2011 | Se estrena «Rango», la del camaleón del Lejano Oeste | Johnny Depp le pone la voz.
+Río | 2011 | Se estrena la primera «Río», la del guacamayo azul | El director es brasileño.
+Valiente | 2012 | Se estrena «Valiente», la de la princesa pelirroja y arquera | Hicieron un programa especial para animarle los rulos.
+Ralph, el demoledor | 2012 | Se estrena la primera «Ralph, el demoledor» | Aparecen personajes de videojuegos de verdad, como Sonic.
+Metegol | 2013 | Se estrena «Metegol», la película animada de Campanella | Está basada en un cuento de Fontanarrosa.
+Monsters University | 2013 | Se estrena «Monsters University» | Cuenta cómo se conocieron Mike y Sulley.
+La película de Lego | 2014 | Se estrena la primera película de Lego | «Todo es increíble».
+Grandes héroes | 2014 | Disney estrena «Grandes héroes», con el robot inflable Baymax | Está basada en una historieta de Marvel.
+Intensamente | 2015 | Se estrena la primera «Intensamente» | Alegría, Tristeza, Furia, Temor y Desagrado.
+Los Minions | 2015 | Los Minions estrenan su primera película propia | Buscan un villano al que servir.
+Zootopia | 2016 | Se estrena la primera «Zootopia» | Los perezosos atienden en la oficina de tránsito.
+Moana | 2016 | Disney estrena la primera «Moana» | En Italia le cambiaron el nombre.
+Buscando a Dory | 2016 | Se estrena «Buscando a Dory» | Llegó trece años después que la primera.
+Coco | 2017 | Se estrena «Coco», la del Día de los Muertos | En México fue la película más vista hasta ese momento.
+Un jefe en pañales | 2017 | Se estrena la primera «Un jefe en pañales» | La voz del bebé, en inglés, es de Alec Baldwin.
+Spider-Verse | 2018 | Se estrena la primera «Spider-Man: Un nuevo universo» | Ganó el Oscar a mejor película animada.
+Klaus | 2019 | Netflix estrena «Klaus», su primera película animada propia | La dirigió un español.
+Toy Story 4 | 2019 | Se estrena «Toy Story 4», con el tenedor Forky | Keanu Reeves le pone la voz al motociclista.
+Encanto | 2021 | Disney estrena «Encanto», la de la familia Madrigal | No se habla de Bruno.
+Luca | 2021 | Pixar estrena «Luca», la de los monstruos marinos en Italia | Transcurre en la Riviera italiana.
+El Gato con Botas 2 | 2022 | Se estrena «El Gato con Botas: el último deseo» | El Lobo asustó hasta a los grandes.
+Super Mario, la película | 2023 | Se estrena la película animada de Super Mario | En inglés, Mario es Chris Pratt.
+Elementos | 2023 | Pixar estrena «Elementos» | Fuego y agua se enamoran.
+Intensamente 2 | 2024 | Se estrena «Intensamente 2», con Ansiedad | Fue la película más vista de ese año en el mundo.
+Flow | 2024 | Se estrena «Flow», la del gato en la inundación | Es de Letonia, no tiene diálogos y ganó el Oscar.
+Robot salvaje | 2024 | Se estrena «Robot salvaje» | Una robot cría a un gansito.
+Las guerreras K-pop | 2025 | Netflix estrena «Las guerreras k-pop» | Fue la película más vista de la historia de Netflix.
+La primera animada, argentina | 1917 | Se estrena en Buenos Aires «El apóstol», el primer largometraje animado del mundo | La hizo Quirino Cristiani. No quedó ninguna copia.
+El submarino amarillo | 1968 | Se estrena «El submarino amarillo», la película animada de los Beatles | Las voces las hicieron actores: los Beatles aparecen solo al final.
+Trapito | 1975 | Se estrena «Trapito», la película del espantapájaros de García Ferré | Es un espantapájaros triste que sale a conocer el mundo.
+Fantasía | 1940 | Disney estrena «Fantasía», la de Mickey aprendiz de brujo | Es puro dibujo animado con música clásica.
+La tumba de las luciérnagas | 1988 | Se estrena en Japón «La tumba de las luciérnagas» | En Japón la daban en función doble con «Totoro».

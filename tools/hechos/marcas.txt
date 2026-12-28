@@ -1,0 +1,93 @@
+# nombre: Marcas
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Nace Arcor | 1951 | Se funda Arcor en Arroyito, Córdoba | El nombre junta Arroyito y Córdoba.
+La primera Quilmes | 1890 | Sale la primera cerveza Quilmes | La cervecería la fundó un inmigrante alemán.
+Nace Nike | 1971 | La marca pasa a llamarse Nike y estrena su pipa | El logo costó 35 dólares.
+Nace Adidas | 1949 | Adolf Dassler funda Adidas | Su hermano fundó Puma, al otro lado del río.
+Nace Zara | 1975 | Abre la primera tienda Zara en España | En La Coruña.
+Nace IKEA | 1943 | Se funda IKEA en Suecia | El fundador tenía 17 años.
+Nace la Coca-Cola | 1886 | Un farmacéutico de Atlanta inventa la Coca-Cola | Al principio se vendía como remedio.
+Apple | 1976 | Fundan Apple en un garaje de California | El primer logo era Newton sentado abajo de un árbol.
+Microsoft | 1975 | Bill Gates y un amigo fundan Microsoft | Se conocían de la escuela.
+Samsung | 1938 | Nace Samsung en Corea | Empezó vendiendo fideos y pescado seco.
+Sony | 1946 | Nace en Tokio la empresa que después se llamó Sony | Uno de sus primeros inventos fue una olla para hacer arroz, que andaba mal.
+Panasonic | 1918 | Nace en Japón la empresa que hoy conocemos como Panasonic | Empezó haciendo enchufes para lámparas.
+Philips | 1891 | Nace Philips en Holanda | Empezó fabricando lamparitas.
+Nokia | 1865 | Nace Nokia en Finlandia | Era una fábrica de papel. También hizo botas de goma.
+Motorola | 1928 | Nace en Chicago la empresa que después se llamó Motorola | Hacía radios para autos.
+Canon | 1937 | Nace en Japón la empresa de cámaras Canon | La primera cámara se llamaba Kwanon, por una diosa budista.
+Casio | 1946 | Nace Casio en Japón | El primer éxito fue un anillo para sostener el cigarrillo.
+Hewlett-Packard | 1939 | Dos amigos fundan Hewlett-Packard en un garaje | El orden de los apellidos lo decidieron tirando una moneda.
+IBM | 1911 | Nace la empresa que después se llamó IBM | Hacía balanzas, relojes de fichar y máquinas de cortar queso.
+Intel | 1968 | Nace Intel, la de los chips | El nombre sale de «integrated electronics».
+Xiaomi | 2010 | Nace Xiaomi en China | El nombre quiere decir «mijo», el cereal.
+Huawei | 1987 | Nace Huawei en China | Empezó revendiendo centrales telefónicas.
+Ford | 1903 | Henry Ford funda su empresa de autos | Era la tercera vez que lo intentaba.
+Chevrolet | 1911 | Un corredor de autos suizo funda Chevrolet | Louis Chevrolet se fue de la empresa a los pocos años.
+Fiat | 1899 | Nace Fiat en Turín | La T de la sigla es por la ciudad de Turín.
+Renault | 1899 | Tres hermanos fundan Renault en Francia | Empezaron en un galpón de la casa de los padres.
+Citroën | 1919 | Nace Citroën en París | Llegó a usar la Torre Eiffel como cartel luminoso.
+Volkswagen | 1937 | Nace Volkswagen, «el auto del pueblo» | El primer Escarabajo lo diseñó Ferdinand Porsche.
+BMW | 1916 | Nace BMW en Baviera | Hacía motores de avión antes que autos.
+Mercedes-Benz | 1926 | Se unen dos fábricas y nace la marca Mercedes-Benz | Mercedes era el nombre de la hija de un vendedor.
+Toyota | 1937 | Nace la fábrica de autos Toyota | Venía de una empresa de telares.
+Honda | 1948 | Nace Honda en Japón | Empezó poniéndoles motores a las bicicletas.
+Hyundai | 1967 | Nace la fábrica de autos Hyundai en Corea | Quiere decir «modernidad».
+Lamborghini | 1963 | Un fabricante de tractores funda Lamborghini | Dicen que fue por una pelea con Enzo Ferrari.
+Porsche | 1931 | Ferdinand Porsche funda su propia empresa | Al principio diseñaba autos para otros.
+Harley-Davidson | 1903 | Nacen las motos Harley-Davidson | La primera se armó en un galponcito de madera.
+Tesla | 2003 | Fundan Tesla, la de los autos eléctricos | Elon Musk no estaba al principio: entró un año después.
+Michelin | 1889 | Nace Michelin, la de los neumáticos | También inventaron la guía de restaurantes, para que la gente viajara más.
+Pirelli | 1872 | Nace Pirelli en Milán | El calendario salió casi cien años después.
+Puma | 1948 | Nace Puma en Alemania | El fundador era hermano del de Adidas, y no se hablaban.
+Reebok | 1958 | Nace la marca Reebok en Inglaterra | Es el nombre de un antílope africano.
+Vans | 1966 | Nacen las zapatillas Vans en California | El primer día vendieron pares hechos a pedido.
+New Balance | 1906 | Nace New Balance en Boston | Empezó haciendo plantillas para los pies.
+Fila | 1911 | Nace Fila en Italia | Empezó haciendo ropa interior para la gente de la montaña.
+Lacoste | 1933 | Nace Lacoste, la del cocodrilo | «El Cocodrilo» era el apodo del fundador, que era tenista.
+Levi's | 1853 | Levi Strauss abre su negocio en San Francisco | Los jeans llegaron veinte años después.
+Louis Vuitton | 1854 | Louis Vuitton abre su taller de valijas en París | Las hizo planas para que se pudieran apilar.
+Gucci | 1921 | Guccio Gucci abre su primer negocio en Florencia | Antes había trabajado en un hotel de lujo, mirando valijas ajenas.
+Prada | 1913 | Nace Prada en Milán | Al principio vendía valijas y artículos de cuero.
+Hermès | 1837 | Nace Hermès en París | Hacía monturas y arneses para caballos.
+Versace | 1978 | Gianni Versace funda su marca | El logo es la cabeza de Medusa.
+Benetton | 1965 | Nace Benetton en Italia | Todo empezó con un pulóver amarillo.
+Calvin Klein | 1968 | Nace Calvin Klein en Nueva York | Empezó vendiendo tapados.
+H&M | 1947 | Abre en Suecia el primer negocio de H&M | Al principio vendía solo ropa de mujer.
+Rolex | 1905 | Nace en Londres la empresa que creó Rolex | Mudaron la sede a Suiza por los impuestos.
+Avon | 1886 | Nace la empresa de cosméticos que después se llamó Avon | El fundador vendía libros puerta a puerta y regalaba perfumes.
+L'Oréal | 1909 | Un químico francés funda L'Oréal | Empezó con una tintura para el pelo.
+Nivea | 1911 | Sale la crema Nivea | El nombre viene de «nieve», en latín.
+Colgate | 1806 | William Colgate abre su fábrica de jabones y velas | La pasta de dientes llegó casi setenta años después.
+Nestlé | 1866 | Nace Nestlé en Suiza | Uno de sus primeros productos fue una harina para bebés.
+Danone | 1919 | Nace Danone en Barcelona | El nombre es por Daniel, el hijo del fundador.
+Faber-Castell | 1761 | Nace Faber-Castell en Alemania | Es una de las fábricas de lápices más viejas del mundo.
+Disney | 1923 | Walt Disney y su hermano fundan su estudio | Mickey todavía no existía.
+Warner Bros. | 1923 | Cuatro hermanos fundan Warner Bros. | Habían empezado con un proyector prestado.
+Mattel | 1945 | Nace Mattel, la que después haría las Barbie | Empezó vendiendo marcos para fotos.
+Hasbro | 1923 | Nace Hasbro | Los hermanos Hassenfeld vendían retazos de tela.
+Netflix | 1997 | Fundan Netflix, que alquilaba películas por correo | Mandaba los DVD en un sobre rojo.
+PayPal | 1998 | Nace la empresa que después se llamó PayPal | Entre los que pasaron por ahí está Elon Musk.
+Uber | 2009 | Fundan Uber en San Francisco | La idea nació una noche en la que no conseguían taxi en París.
+Walmart | 1962 | Abre el primer Walmart | Fue en un pueblo de Arkansas.
+7-Eleven | 1927 | Nace en Texas el negocio que después se llamó 7-Eleven | Vendía hielo. El nombre es por el horario: de siete a once.
+Heineken | 1864 | Heineken compra su primera cervecería en Ámsterdam | El fundador tenía 22 años.
+Bacardi | 1862 | Nace el ron Bacardi en Cuba | El murciélago del logo es porque vivían en el techo de la destilería.
+YPF | 1922 | Se crea YPF | Fue una de las primeras petroleras estatales del mundo.
+Alpargatas | 1885 | Nace la fábrica Alpargatas en Buenos Aires | La fundaron un vasco y un escocés.
+Canale | 1875 | Nace la panadería Canale en Buenos Aires | Se hizo famosa por los bizcochos.
+Molinos | 1902 | Nace Molinos Río de la Plata | Hace fideos, aceites y harinas que están en todas las cocinas.
+Siam | 1911 | Torcuato Di Tella funda la empresa que después se llamó Siam | Empezó haciendo máquinas para amasar pan.
+Aerolíneas Argentinas | 1950 | Empieza a volar Aerolíneas Argentinas | Unió cuatro empresas que ya existían.
+Banco Nación | 1891 | Se crea el Banco Nación | Lo impulsó Carlos Pellegrini.
+Techint | 1945 | Nace Techint | La fundó un ingeniero italiano, Agostino Rocca.
+Coto | 1970 | Alfredo Coto y su esposa fundan Coto | Empezaron con una carnicería.
+Frávega | 1910 | Nace Frávega en Buenos Aires | Es más vieja que la heladera eléctrica.
+Garbarino | 1951 | Nace Garbarino | Cerró sus locales setenta años después.
+La Anónima | 1908 | Nace el supermercado La Anónima en la Patagonia | El nombre completo era Sociedad Anónima Importadora y Exportadora de la Patagonia.
+Manaos | 2004 | Nace la gaseosa Manaos | Es de La Matanza. El nombre es brasileño porque el dueño antes distribuía una gaseosa de Brasil.
+Despegar | 1999 | Nace Despegar | La fundaron cinco argentinos que estudiaban en el exterior.
+Globant | 2003 | Cuatro amigos fundan Globant en Buenos Aires | La idea la charlaron en un bar.
+Topper | 1975 | Alpargatas lanza las zapatillas Topper | Les pusieron el nombre del perro del presidente de la empresa.
+Nace Lego | 1932 | Un carpintero danés funda Lego | Empezó con juguetes de madera. Los ladrillitos llegaron muchos años después.

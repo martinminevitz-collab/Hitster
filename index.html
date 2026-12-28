@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261228e">
+<link rel="stylesheet" href="menu.css?v=20261228f">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -298,6 +298,13 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 [data-th="hip-hop-rap-y-trap"]{--motif:var(--sombra),url(fondos/dorso-hip-hop-rap-y-trap.webp?v=1) center/cover no-repeat}
 [data-th="hits-del-verano"]{--motif:var(--sombra),url(fondos/dorso-hits-del-verano.webp?v=1) center/cover no-repeat}
 [data-th="lentos-y-baladas"]{--motif:var(--sombra),url(fondos/dorso-lentos-y-baladas.webp?v=1) center/cover no-repeat}
+[data-th="hechos-personajes"]{--back:#3A1C6E;--back-line:#D9C6FF;--accent:#9B6BFF;--motif:var(--sombra),url(fondos/dorso-hechos-personajes.webp?v=1) center/cover no-repeat}
+[data-th="hechos-peliculas-animadas"]{--back:#0F4A63;--back-line:#BFEAFF;--accent:#3FB2E0;--motif:var(--sombra),url(fondos/dorso-hechos-peliculas-animadas.webp?v=1) center/cover no-repeat}
+[data-th="hechos-marcas"]{--back:#7A3A0C;--back-line:#FFE0B0;--accent:#E0862B;--motif:var(--sombra),url(fondos/dorso-hechos-marcas.webp?v=1) center/cover no-repeat}
+[data-th="hechos-llego-a-la-argentina"]{--back:#1C5C8C;--back-line:#C9ECFF;--accent:#5FB8EE;--motif:var(--sombra),url(fondos/dorso-hechos-llego-a-la-argentina.webp?v=1) center/cover no-repeat}
+[data-th="hechos-realities"]{--back:#6B1147;--back-line:#FFC4EA;--accent:#E0459B;--motif:var(--sombra),url(fondos/dorso-hechos-realities.webp?v=1) center/cover no-repeat}
+[data-th="nombre-propio"]{--back:#0E5A4A;--back-line:#B8FFE8;--accent:#27B08E;--motif:var(--sombra),url(fondos/dorso-nombre-propio.webp?v=1) center/cover no-repeat}
+[data-th="despecho"]{--back:#4A0D1C;--back-line:#FFC2CB;--accent:#E0384F;--motif:var(--sombra),url(fondos/dorso-despecho.webp?v=1) center/cover no-repeat}
 [data-th="nuevo-milenio"]{--motif:var(--sombra),url(fondos/dorso-nuevo-milenio.webp?v=1) center/cover no-repeat}
 [data-th="one-hit-wonders"]{--motif:var(--sombra),url(fondos/dorso-one-hit-wonders.webp?v=1) center/cover no-repeat}
 [data-th="pop-internacional"]{--motif:var(--sombra),url(fondos/dorso-pop-internacional.webp?v=1) center/cover no-repeat}
@@ -519,7 +526,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="spotify.js?v=20261227e"></script>
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261228e"></script>
-<script src="menu.js?v=20261228c"></script>
+<script src="menu.js?v=20261228f"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -820,7 +827,9 @@ const ESP={
   segunda:{n:"Segunda oportunidad",d:"Si le errás, probás en otro lugar antes de ver el año.",c:"#A3336B"},
   cambio:{n:"Intercambio",d:"Si acertás, podés cambiar una carta tuya por una de otro jugador.",c:"#3F43A8"},
   dos:{n:"Dos opciones",d:"Salen dos cartas y elegís cuál ubicar. La otra vuelve al mazo.",c:"#3C6460"},
-  cadena:{n:"En cadena",d:"Si acertás, podés arriesgarte con otra carta. Si le errás a la segunda, perdés las dos.",c:"#55701F"}};
+  cadena:{n:"En cadena",d:"Si acertás, podés arriesgarte con otra carta. Si le errás a la segunda, perdés las dos.",c:"#55701F"},
+  empujon:{n:"Empujón",d:"Si acertás, quien tiene menos cartas gana una ficha.",c:"#1F7F98"},
+  copiona:{n:"Copiona",d:"Podés pedirle a alguien que te diga un año. Si acertás, los dos ganan una ficha. Ojo: puede mentirte.",c:"#A13C7E"}};
 const espIco=k=>`<i class="espf" style="--n:${Object.keys(ESP).indexOf(k)}" aria-hidden="true"></i>`;
 const espActual=()=>state&&state.phase!=="win"&&state.esp&&ESP[state.esp]?state.esp:null;
 /* salen de una bolsa mezclada, así no se repite siempre la misma; en la última vuelta no salen */
@@ -916,7 +925,7 @@ function anunciarEsp(){
     espFotos(k).then(f=>{if(ca.isConnected)escenaEsp(ca,k,f,performance.now()+Math.max(0,760-(performance.now()-ini)))}).catch(()=>{})}
 }
 /* las piezas recortadas de cada carta especial: "0" es el fondo vacío */
-const ESP_PIEZAS={doble:"0a",ladron:"0mg",todos:"0abcde",nada:"0a",pista:"0a",duelo:"0ab",escudo:"0a",segunda:"0a",cambio:"0ab",dos:"0ab",cadena:"0ac"},espCache={};
+const ESP_PIEZAS={doble:"0a",ladron:"0mg",todos:"0abcde",nada:"0a",pista:"0a",duelo:"0ab",escudo:"0a",segunda:"0a",cambio:"0ab",dos:"0ab",cadena:"0ac",empujon:"0hc",copiona:"0mb"},espCache={};
 const espFotos=k=>espCache[k]||(espCache[k]=Promise.all([...ESP_PIEZAS[k],""].map(p=>new Promise((ok,mal)=>{const i=new Image();i.onload=()=>ok([p||"foto",i]);i.onerror=()=>{delete espCache[k];mal()};i.src=`fondos/esp-${k}${p?"-"+p:""}.webp?v=1`}))).then(Object.fromEntries));
 /* cada carta especial tiene su escena. Se dibuja en un lienzo más grande que la carta (220 de aire), así los objetos pueden salirse del marco */
 function escenaEsp(ca,k,f,ini){
@@ -991,6 +1000,18 @@ function escenaEsp(ca,k,f,ini){
       [[420,360,-.1,1],[182,350,-.36,0]].forEach(([x,y,r,i])=>{const l=i?1:-1,b=v[i];pon(f.a,{cx:346,cy:380,x:x-346-l*12*ju+l*z*9,y:y-380-640*(1-b)+sen(t*1.7+i)*3*(1-ju*.6),r:r+l*.9*(1-b)+l*z*.03,s:.9})});
       if(mx>0)adentro(()=>pon(f.c,{x:-640*(1-mx),y:-Math.abs(z)*16,s:1+.03*z}));
       golpe(t,.36,"a",()=>{tiembla=.4});golpe(t,.86,"b",()=>{tiembla=.4});T.forEach((c,i)=>{golpe(t,c,i,()=>{tiembla=i?.5:1;for(const x of[95,300,505])estalla(x,x===300?390:350,i?12:26,460,"225,235,255",700)});if(t>c)halo(300,370,330,"215,240,150",(i?.5:.95)*Math.exp(-(t-c)*4.5))});for(const[c,x,y]of[[2.1,165,372],[3.4,430,352],[4.8,300,402]])if(t>c&&t<c+.6)brillo(x,y,40,sen((t-c)/.6*PI))},
+    // la mano empuja la ficha escalón por escalón hasta arriba de todo
+    empujon(t){const P=[[88,412],[283,332],[498,252]],S=[1,2.35],D=.62;let i=0,u=0;for(const[j,c]of S.entries())if(t>c){i=j;u=en(t,c,c+D)}
+      const ap=rebote(en(t,.05,.5)),a=P[i],b=P[i+1],e=1-(1-u)**2,X=a[0]+(b[0]-a[0])*e,Y=a[1]+(b[1]-a[1])*e-sen(u*PI)*78-560*(1-ap),gi=(i+e)*2.2+sen(t*2)*.03;
+      golpe(t,.36,"c",()=>{tiembla=.5});S.forEach((c,j)=>golpe(t,c+D-.04,"p"+j,()=>{tiembla=j?1:.5;estalla(P[j+1][0],P[j+1][1]+80,j?64:24,j?560:360,"255,210,110",500)}));
+      if(t>2.95)halo(498,252,300,"255,215,120",.95*Math.exp(-(t-2.95)*2.6)+.2+.06*sen(t*4));pon(f.c,{x:X-300,y:Y-350,r:gi,s:.75});
+      for(const[j,c]of S.entries()){const v=sale(en(t,c-.55,c-.18))*(1-entra(en(t,c+.3,c+.75))),em=en(t,c-.12,c+.12);if(v>0)adentro(()=>pon(f.h,{x:P[j][0]-88-300-420*(1-v)-26*sen(em*PI)*(t<c?1:0)+90*em,y:P[j][1]-350+8-40*em,r:.03*sen(t*7)}))}
+      for(const[c,x,y]of[[3.3,455,205],[4,540,290],[4.7,470,300]])if(t>c&&t<c+.6)brillo(x,y,46,sen((t-c)/.6*PI))},
+    // el antifaz se asoma y va tirando años, cada vez con más dudas
+    copiona(t){const v=rebote(en(t,.05,.55)),A=["¿1985?","¿1972?","¿2003?","¿1999?"],C=[.95,1.95,2.95,3.95];let i=-1;C.forEach((c,j)=>{if(t>c)i=j});const l=i%2?-1:1,q=i<0?0:rebote(en(t,C[i],C[i]+.28));
+      pon(f.m,{y:-480*(1-v)-40+sen(t*2)*5,r:.35*(1-v)+(i<0?0:l*.07*q)+sen(t*1.6)*.015,x:i<0?0:l*14*q,cy:250});golpe(t,.42,"m",()=>{tiembla=.4});
+      if(i>=0){const s=.55+.45*q,x=300+l*10,y=425+sen(t*2.3)*4;adentro(()=>halo(x,y,300,"255,150,215",.5*Math.exp(-(t-C[i])*3)));pon(f.b,{x:x-300,y:y-350,s,r:l*.03});g.save();g.translate(x,y);g.rotate(l*.03);g.scale(s,s);g.fillStyle="#7A1F56";g.font="900 80px Arial,sans-serif";g.textAlign="center";g.textBaseline="middle";g.fillText(A[i],0,6);g.restore()}
+      C.forEach((c,j)=>golpe(t,c+.05,j,()=>estalla(300,410,18,420,"255,170,225",300)))},
     // la lupa busca, encuentra, y se prende la lamparita
     pista(t){const v=sale(en(t,.05,.8)),bu=t<1.35?1-en(t,.8,1.35):0,x=430*(1-v)+sen(t*6)*34*bu*v+sen(t*1.4)*6,y=230*(1-v)+Math.cos(t*6)*26*bu*v+sen(t*1.9)*5,on=t<1.4?0:t<1.47?.8:t<1.56?.1:t<1.63?.9:t<1.74?.25:Math.min(1,.6+(t-1.74)*3)*(.96+.04*sen(t*21));
       adentro(()=>{if(on>.3){g.save();g.globalCompositeOperation="lighter";g.translate(300+x,290+y);g.rotate(t*.22);for(let i=0;i<12;i++){g.rotate(PI/6);const l=g.createLinearGradient(0,0,0,-560);l.addColorStop(0,`rgba(255,200,110,${.16*on})`);l.addColorStop(1,"rgba(255,200,110,0)");g.fillStyle=l;g.beginPath();g.moveTo(-6,0);g.lineTo(-46,-560);g.lineTo(46,-560);g.lineTo(6,0);g.fill()}g.restore()}
@@ -1016,6 +1037,11 @@ function efectoEsp(a,ok){
   if(k==="nada"){
     if(ok){const antes=a.tokens;a.tokens=Math.min(maxTok(),a.tokens+3);r.fichas=a.tokens-antes}
     else if(a.timeline.length>1){const c=a.timeline.splice(Math.floor(Math.random()*a.timeline.length),1)[0];state.discard.push(c);r.perdida=c}
+  }
+  // Empujón: con la carta ya sumada, una ficha para quien tiene menos cartas (si empatan, para todos ellos). Copiona: una para quien juega y otra para quien le dijo el año
+  if(ok&&(k==="empujon"||k==="copiona"&&state.copia!=null)){
+    const min=Math.min(...state.players.map(p=>p.timeline.length));
+    r.premio=(k==="empujon"?state.players.filter(p=>p.timeline.length===min):[a,P(state.copia)]).map(p=>{const lugar=p.tokens<maxTok();if(lugar)p.tokens++;return{pid:p.id,lugar}});
   }
 }
 /* "Segunda oportunidad": si le erró (y ningún Hitster acertó), vuelve a ubicarla sin ver el año. seg.no = los lugares ya probados, que quedan tachados */
@@ -1105,6 +1131,11 @@ function espRevHTML(a){
     if(state.cad!=null)return r.cadena?w(`<b>¡En cadena!</b> Acertó las dos y se las queda.`):w(`<b>¡Se cortó la cadena!</b> También pierde ${nomCarta(r.perdida)}.`);
     return puedeArriesgar()?w(`<b>En cadena:</b> puede plantarse o arriesgarse con otra carta. Si le erra, pierde las dos.`):"";
   }
+  if(k==="empujon"||k==="copiona"){
+    const n=l=>l.map(x=>esc(P(x.pid).name)).join(" y "),si=(r.premio||[]).filter(x=>x.lugar),no=(r.premio||[]).filter(x=>!x.lugar);
+    if(r.premio)return w(`<b>${k==="empujon"?"¡Empujón!":"¡Copiona!"}</b> ${si.length?`${n(si)} ${si.length>1?"ganan":"gana"} 1 ficha${si.length>1?" cada uno":""}.`:""}${no.length?` ${n(no)} ya ${no.length>1?"tenían":"tenía"} el máximo de fichas.`:""}`);
+    return k==="copiona"&&state.copia!=null&&r.type!=="active"?w(`<b>Copiona:</b> el año de ${esc(P(state.copia).name)} no alcanzó.`):"";
+  }
   if(k==="dos")return w(`<b>Dos opciones:</b> la carta que no eligió volvió al mazo.`);
   if(k==="cambio"&&r.type==="active"){
     if(r.sw)return w(`<b>¡Intercambio!</b> Dio ${nomCarta(r.sw.da)} y se llevó ${nomCarta(r.sw.toma)} de ${esc(P(r.sw.pid).name)}.<div class="tools"><button class="btn small" data-act="cambiodes">Deshacer</button></div>`);
@@ -1121,10 +1152,10 @@ const cercaHTML=()=>`<div class="note"><span class="soft" style="font-size:14px"
 function espTurnoHTML(){
   const k=espActual();if(!k||k==="duelo"&&state.placement!==null)return ""; // en el duelo, después de elegir ya no hace falta la explicación
   const s=song(state.card),d=Math.floor(s.y/10)*10;
-  return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${state.cad!=null?"Segunda carta: si le errás, perdés las dos.":state.seg?"Este es el último intento: el lugar tachado ya no vale.":k==="pista"?`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`:k==="dos"&&state.dos&&state.placement!==null?`Eligió la carta ${state.dos.i+1}. La otra vuelve al mazo.`:ESP[k].d}</span>${k==="dos"&&state.dos&&state.placement===null?`<div class="tools">${[0,1].map(i=>`<button class="btn small ${state.dos.i===i?"sel":""}" data-act="dosel" data-i="${i}" aria-pressed="${state.dos.i===i}">Carta ${i+1}</button>`).join("")}</div>`:""}</div></div>`;
+  return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${state.cad!=null?"Segunda carta: si le errás, perdés las dos.":state.seg?"Este es el último intento: el lugar tachado ya no vale.":k==="pista"?`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`:k==="dos"&&state.dos&&state.placement!==null?`Eligió la carta ${state.dos.i+1}. La otra vuelve al mazo.`:k==="copiona"&&state.copia!=null?`${esc(P(state.copia).name)} te dice un año. Si acertás, ganan una ficha los dos.`:ESP[k].d}</span>${k==="copiona"&&state.placement===null?`<div class="tools">${state.players.filter(p=>p.id!==cur().id).map(p=>`<button class="btn small ${state.copia===p.id?"sel":""}" data-act="copia" data-pid="${p.id}" aria-pressed="${state.copia===p.id}">${esc(p.name)}</button>`).join("")}</div>`:""}${k==="dos"&&state.dos&&state.placement===null?`<div class="tools">${[0,1].map(i=>`<button class="btn small ${state.dos.i===i?"sel":""}" data-act="dosel" data-i="${i}" aria-pressed="${state.dos.i===i}">Carta ${i+1}</button>`).join("")}</div>`:""}</div></div>`;
 }
 function startTurn(){
-  Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null,seg:null,dos:null,cad:null});
+  Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null,seg:null,dos:null,cad:null,copia:null});
   state.esp=sortearEsp();if(state.esp==="dos"){const o=draw();if(o===null)state.esp=null;else state.dos={c:[state.card,o],i:0}}state.duelo=state.esp==="duelo"?{riv:state.players.length===2?state.players.find(p=>p.id!==cur().id).id:null,slot:null}:null;clearTimeout(espT);if(state.esp){new Image().src=`fondos/esp-${state.esp}.webp?v=1`;if(!reduce)espFotos(state.esp);espT=setTimeout(anunciarEsp,2000)}
   ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
   if(state.card===null){state.phase="win";state.winner=null;stopMusic()}
@@ -1411,7 +1442,7 @@ function layoutPantalla(tw,th,n){
 const SIN_DORSO=/^hechos-(argentinos-mundo|bodas|insolitas|juegos)$/; // mazos chicos que solo salen en las mezclas y no tienen ilustración propia
 const imCarta=s=>`--im:url(${s.foto||`fondos/dorso-${SIN_DORSO.test(s.mz)?"hechos-todos":s.mz||"todos"}.webp?v=1`})`; // los objetos llevan su foto; las demás, la ilustración de su mazo
 function front(id){const s=song(id);return `<div class="face front ${s.foto?"fobj":""} ${s.he?"ftxt":s.a.length>14?"l2":""}" style="--c:${dec(s)};${imCarta(s)}"><span class="yr">${s.y}</span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
-const TH_LABEL={"frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-nacimientos":"Nacimientos","hechos-papelones":"Papelones","hechos-modas":"Modas","hechos-despedidas":"Despedidas","hechos-records":"Récords","hechos-tele-argentina":"Tele argentina","hechos-lugares":"Lugares","hechos-libros":"Libros","hechos-comidas":"Comidas","hechos-robos":"Robos y fugas","hechos-animales":"Animales","hechos-desde-cuando":"Desde cuándo","hechos-bodas":"Bodas y romances","hechos-argentinos-mundo":"Argentinos afuera","hechos-juegos":"Juegos","hechos-insolitas":"Insólitas","hechos-objetos":"Objetos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
+const TH_LABEL={"hechos-personajes":"Personajes","hechos-peliculas-animadas":"Animadas","hechos-marcas":"Marcas","hechos-llego-a-la-argentina":"Llegó acá","hechos-realities":"Realities","nombre-propio":"Nombre propio","despecho":"Despecho","frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-nacimientos":"Nacimientos","hechos-papelones":"Papelones","hechos-modas":"Modas","hechos-despedidas":"Despedidas","hechos-records":"Récords","hechos-tele-argentina":"Tele argentina","hechos-lugares":"Lugares","hechos-libros":"Libros","hechos-comidas":"Comidas","hechos-robos":"Robos y fugas","hechos-animales":"Animales","hechos-desde-cuando":"Desde cuándo","hechos-bodas":"Bodas y romances","hechos-argentinos-mundo":"Argentinos afuera","hechos-juegos":"Juegos","hechos-insolitas":"Insólitas","hechos-objetos":"Objetos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
 const deckTh=()=>MZ()?({frases:"frases-todos",hechos:"hechos-todos",musica:"todos"})[state&&state.card!=null?tipoCarta(song(state.card)):"musica"]:esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":"todos"):MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
@@ -3210,6 +3241,7 @@ document.addEventListener("click",e=>{
     case "place":place(+b.dataset.slot);break;
     case "arriesgar":arriesgar();break;
     case "dosel":elegirDos(+b.dataset.i);break;
+    case "copia":if(espActual()==="copiona"&&state.phase==="turn"&&state.placement===null){const q=+b.dataset.pid;state.copia=state.copia===q?null:q;render()}break;
     case "duelor":elegirRival(+b.dataset.pid);break;
     case "duelop":ubicarRival(+b.dataset.slot);break;
     case "hitster":ui.modal="hitster";render();break;

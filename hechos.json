@@ -46,7 +46,7 @@
   },
   {
    "id": "hechos-golosinas-y-juguetes",
-   "nombre": "Golosinas, juguetes y marcas"
+   "nombre": "Golosinas y juguetes"
   },
   {
    "id": "hechos-insolitas",
@@ -65,8 +65,16 @@
    "nombre": "Libros e historietas"
   },
   {
+   "id": "hechos-llego-a-la-argentina",
+   "nombre": "Llegó a la Argentina"
+  },
+  {
    "id": "hechos-lugares",
    "nombre": "Lugares y edificios"
+  },
+  {
+   "id": "hechos-marcas",
+   "nombre": "Marcas"
   },
   {
    "id": "hechos-memes",
@@ -95,6 +103,18 @@
   {
    "id": "hechos-papelones",
    "nombre": "Papelones y escándalos"
+  },
+  {
+   "id": "hechos-peliculas-animadas",
+   "nombre": "Películas animadas"
+  },
+  {
+   "id": "hechos-personajes",
+   "nombre": "Personajes"
+  },
+  {
+   "id": "hechos-realities",
+   "nombre": "Realities y concursos"
   },
   {
    "id": "hechos-records",
@@ -304,7 +324,7 @@
    "anio": 1941,
    "titular": "Disney estrena la primera «Dumbo», la de dibujos animados",
    "dato": "Dumbo no dice ni una palabra en toda la película.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-018.mp3?h=ec1306d9",
    "decir": "Dísni estrena la primera «Dámbo», la de dibujos animados"
   },
@@ -315,7 +335,7 @@
    "anio": 1942,
    "titular": "Disney estrena «Bambi»",
    "dato": "Hizo llorar a todo el mundo con la mamá.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-019.mp3?h=1d0bc26b",
    "decir": "Dísni estrena «Bámbi»"
   },
@@ -326,7 +346,7 @@
    "anio": 1961,
    "titular": "Disney estrena la primera «101 dálmatas», la de dibujos animados",
    "dato": "La mala es Cruella de Vil.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-020.mp3?h=31b045d9",
    "decir": "Dísni estrena la primera «101 dálmatas», la de dibujos animados"
   },
@@ -337,7 +357,7 @@
    "anio": 1955,
    "titular": "Disney estrena la primera «La dama y el vagabundo», la de dibujos animados",
    "dato": "Walt Disney casi saca la escena de los fideos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-021.mp3?h=e305ee99",
    "decir": "Dísni estrena la primera «La dama y el vagabundo», la de dibujos animados"
   },
@@ -348,7 +368,7 @@
    "anio": 1970,
    "titular": "Disney estrena «Los aristogatos»",
    "dato": "Pasa en París.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-022.mp3?h=53ca1d32",
    "decir": "Dísni estrena «Los aristogatos»"
   },
@@ -359,7 +379,7 @@
    "anio": 2007,
    "titular": "Se estrena «Ratatouille», la de la rata cocinera",
    "dato": "La rata se llama Remy.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-023.mp3?h=b4c70c79",
    "decir": "Se estrena «Ratatúi», la de la rata cocinera"
   },
@@ -370,7 +390,7 @@
    "anio": 2005,
    "titular": "Se estrena la primera «Madagascar»",
    "dato": "Los pingüinos después tuvieron película propia.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-024.mp3?h=f26a1b62"
   },
   {
@@ -380,7 +400,7 @@
    "anio": 2008,
    "titular": "Se estrena la primera «Kung Fu Panda»",
    "dato": "El panda se llama Po.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-025.mp3?h=0334e728",
    "decir": "Se estrena la primera «Kung Fu Pánda»"
   },
@@ -391,7 +411,7 @@
    "anio": 2002,
    "titular": "Se estrena la primera «La era de hielo»",
    "dato": "Scrat, la ardilla de la bellota, no paraba nunca.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-026.mp3?h=bd16daa6"
   },
   {
@@ -412,7 +432,7 @@
    "anio": 1933,
    "titular": "Se estrena la primera «King Kong»",
    "dato": "El gorila gigante era un muñeco de menos de medio metro.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-028.mp3?h=d17605c4"
   },
   {
@@ -433,7 +453,7 @@
    "anio": 2016,
    "titular": "Se estrena la primera «Zootopia»",
    "dato": "Los perezosos atienden la oficina de tránsito.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-030.mp3?h=8018d6a6",
    "decir": "Se estrena la primera «Zutópia»"
   },
@@ -444,7 +464,7 @@
    "anio": 1928,
    "titular": "Mickey debuta en el cine con el dibujito del barco a vapor",
    "dato": "Se llama «Steamboat Willie».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-031.mp3?h=aec55da4",
    "decir": "Míqui debuta en el cine con el dibujito del barco a vapor"
   },
@@ -455,7 +475,7 @@
    "anio": 1934,
    "titular": "Aparece por primera vez el Pato Donald",
    "dato": "Fue en un corto llamado «La gallinita sabia».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-032.mp3?h=52eb1632",
    "decir": "Aparece por primera vez el Pato Dónald"
   },
@@ -466,7 +486,7 @@
    "anio": 1940,
    "titular": "Se estrena el primer corto de Tom y Jerry",
    "dato": "Al principio el gato se llamaba Jasper.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-033.mp3?h=73a5b5eb",
    "decir": "Se estrena el primer corto de Tom y Yérri"
   },
@@ -477,7 +497,7 @@
    "anio": 1963,
    "titular": "La Pantera Rosa aparece por primera vez, en los títulos de una película",
    "dato": "En la película, la Pantera Rosa era un diamante.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-034.mp3?h=dd8f3866"
   },
   {
@@ -487,7 +507,7 @@
    "anio": 1969,
    "titular": "Se estrena la primera serie de Scooby-Doo",
    "dato": "Es un gran danés.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-035.mp3?h=8d4bd97a",
    "decir": "Se estrena la primera serie de Scúbi Du"
   },
@@ -498,7 +518,7 @@
    "anio": 1991,
    "titular": "Sale el primer videojuego de Sonic, el erizo azul",
    "dato": "Era la competencia de Mario.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-036.mp3?h=eb31e8c9",
    "decir": "Sale el primer videojuego de Sónic, el erizo azul"
   },
@@ -509,7 +529,7 @@
    "anio": 2004,
    "titular": "Se estrena Peppa Pig",
    "dato": "Es inglesa y le encanta saltar en los charcos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-037.mp3?h=e8c45beb",
    "decir": "Se estrena Pépa Pig"
   },
@@ -531,7 +551,7 @@
    "anio": 1974,
    "titular": "Crean a Hello Kitty en Japón",
    "dato": "No tiene boca. Lo primero que se vendió fue un monederito.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-039.mp3?h=2698f315",
    "decir": "Crean a Jélou Kíti en Japón"
   },
@@ -542,7 +562,7 @@
    "anio": 1999,
    "titular": "Se estrena la película argentina de Manuelita, la tortuga de Pehuajó",
    "dato": "La hizo García Ferré, el de Hijitus.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-040.mp3?h=35826dff"
   },
   {
@@ -987,7 +1007,7 @@
    "anio": 1959,
    "titular": "El Topo Gigio aparece por primera vez en la tele italiana",
    "dato": "Acá lo hizo famoso Juan Carlos Mareco.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-083.mp3?h=c7a4cf43",
    "decir": "El Topo Yíyo aparece por primera vez en la tele italiana"
   },
@@ -998,7 +1018,7 @@
    "anio": 1926,
    "titular": "Sale el primer libro de Winnie the Pooh",
    "dato": "Se llamó así por una osa del zoológico de Londres.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-084.mp3?h=bcb4c479",
    "decir": "Sale el primer libro de Uíni de Pu"
   },
@@ -1009,7 +1029,7 @@
    "anio": 1940,
    "titular": "Se estrena el primer corto oficial de Bugs Bunny",
    "dato": "«¿Qué hay de nuevo, viejo?».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-animales-085.mp3?h=2e394ddc",
    "decir": "Se estrena el primer corto oficial de Bags Báni"
   },
@@ -4316,7 +4336,7 @@
    "anio": 1995,
    "titular": "Se estrena la primera «Toy Story», hecha toda por computadora",
    "dato": "Es de Pixar.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-024.mp3?h=ff228df5",
    "decir": "Se estrena la primera «Tói Estóri», hecha toda por computadora"
   },
@@ -4327,7 +4347,7 @@
    "anio": 1994,
    "titular": "Disney estrena «El Rey León» original, el de dibujos animados",
    "dato": "«Hakuna matata».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-025.mp3?h=e8d67119",
    "decir": "Dísni estrena «El Rey León» original, el de dibujos animados"
   },
@@ -4348,7 +4368,7 @@
    "anio": 2001,
    "titular": "Se estrena la primera «Shrek»",
    "dato": "Ganó el primer Oscar a mejor película animada.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-027.mp3?h=f5c6850b"
   },
   {
@@ -4368,7 +4388,7 @@
    "anio": 2003,
    "titular": "Se estrena «Buscando a Nemo»",
    "dato": "Dory tiene memoria de pez.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-029.mp3?h=65f9b1bc"
   },
   {
@@ -4378,7 +4398,7 @@
    "anio": 2013,
    "titular": "Disney estrena la primera «Frozen»",
    "dato": "«Libre soy» sonaba en todas las casas con chicos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-030.mp3?h=1448c946",
    "decir": "Dísni estrena la primera «Fróusen»"
   },
@@ -4411,7 +4431,7 @@
    "anio": 1937,
    "titular": "Disney estrena «Blancanieves y los siete enanitos», la de dibujos animados",
    "dato": "Fue su primer largometraje.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-cine-y-series-033.mp3?h=c4dc24a8",
    "decir": "Dísni estrena «Blancanieves y los siete enanitos», la de dibujos animados"
   },
@@ -4766,7 +4786,7 @@
    "anio": 1989,
    "titular": "Abre el primer Burger King de Argentina",
    "dato": "Llegó tres años después que McDonald's.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-comidas-010.mp3?h=c22ceb93",
    "decir": "Abre el primer Búrguer King de Argentina"
   },
@@ -4797,7 +4817,7 @@
    "anio": 1951,
    "titular": "Se funda Arcor en Arroyito, Córdoba",
    "dato": "El nombre junta Arroyito y Córdoba.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-comidas-013.mp3?h=25412589"
   },
   {
@@ -8342,7 +8362,7 @@
    "anio": 2001,
    "titular": "Empieza el primer Gran Hermano en Argentina",
    "dato": "Lo ganó Marcelo Corazza.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-021.mp3?h=57bdfa03"
   },
   {
@@ -8362,7 +8382,7 @@
    "anio": 2006,
    "titular": "Empieza el primer «Bailando por un sueño»",
    "dato": "Era parte de «ShowMatch».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-famosos-023.mp3?h=1cf41add"
   },
   {
@@ -9155,7 +9175,7 @@
    "anio": 1886,
    "titular": "Un farmacéutico de Atlanta inventa la Coca-Cola",
    "dato": "Al principio se vendía como remedio.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-002.mp3?h=4ab3adea"
   },
   {
@@ -9165,7 +9185,7 @@
    "anio": 1942,
    "titular": "Empieza a venderse la Coca-Cola en Argentina",
    "dato": "Primero llegó a Buenos Aires.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-003.mp3?h=3abd2917"
   },
   {
@@ -9364,7 +9384,7 @@
    "anio": 1890,
    "titular": "Sale la primera cerveza Quilmes",
    "dato": "La cervecería la fundó un inmigrante alemán.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-022.mp3?h=c330995e"
   },
   {
@@ -9406,7 +9426,7 @@
    "anio": 1986,
    "titular": "Abre el primer McDonald's de Argentina",
    "dato": "En Belgrano.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-026.mp3?h=c259b517",
    "decir": "Abre el primer Macdónals de Argentina"
   },
@@ -9439,7 +9459,7 @@
    "anio": 2008,
    "titular": "Abre el primer Starbucks de Argentina",
    "dato": "En el shopping Alto Palermo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-029.mp3?h=42b8cf18",
    "decir": "Abre el primer Stárbacs de Argentina"
   },
@@ -9450,7 +9470,7 @@
    "anio": 1959,
    "titular": "Sale la muñeca Barbie",
    "dato": "Su nombre completo es Barbara Millicent Roberts.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-030.mp3?h=3adfda96",
    "decir": "Sale la muñeca Bárbi"
   },
@@ -9717,7 +9737,7 @@
    "anio": 1971,
    "titular": "La marca pasa a llamarse Nike y estrena su pipa",
    "dato": "El logo costó 35 dólares.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-055.mp3?h=7f576638",
    "decir": "La marca pasa a llamarse Náik y estrena su pipa"
   },
@@ -9728,7 +9748,7 @@
    "anio": 1949,
    "titular": "Adolf Dassler funda Adidas",
    "dato": "Su hermano fundó Puma, al otro lado del río.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-056.mp3?h=eec49d6b"
   },
   {
@@ -9738,7 +9758,7 @@
    "anio": 1975,
    "titular": "Abre la primera tienda Zara en España",
    "dato": "En La Coruña.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-057.mp3?h=8a669411"
   },
   {
@@ -9748,9 +9768,52 @@
    "anio": 1943,
    "titular": "Se funda IKEA en Suecia",
    "dato": "El fundador tenía 17 años.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-golosinas-y-juguetes-058.mp3?h=265be4e1",
    "decir": "Se funda Iquéa en Suecia"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-059",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las pastillas PEZ",
+   "anio": 1927,
+   "titular": "Salen en Viena las pastillas PEZ",
+   "dato": "Eran de menta, para dejar de fumar. El muñequito que las larga llegó veinte años después.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-059.mp3?h=29788e1a"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-060",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los Skittles",
+   "anio": 1974,
+   "titular": "Salen los Skittles, los caramelos de colores",
+   "dato": "Primero se vendieron en Europa y recién cinco años después en Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-060.mp3?h=0dd0eac4",
+   "decir": "Salen los Skítels, los caramelos de colores"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-061",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Los G.I. Joe",
+   "anio": 1964,
+   "titular": "Salen los G.I. Joe, los soldaditos articulados",
+   "dato": "Para que los varones los quisieran, no los llamaron muñecos: inventaron el nombre «figura de acción».",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-061.mp3?h=7a118bb4",
+   "decir": "Salen los Yi Ai You, los soldaditos articulados"
+  },
+  {
+   "id": "hechos-golosinas-y-juguetes-062",
+   "mazo": "hechos-golosinas-y-juguetes",
+   "titulo": "Las Monster High",
+   "anio": 2010,
+   "titular": "Salen las Monster High, las muñecas hijas de monstruos",
+   "dato": "Son de la misma empresa que hace las Barbie.",
+   "fuera": false,
+   "voz": "voz/hechos-golosinas-y-juguetes-062.mp3?h=d9da3237",
+   "decir": "Salen las Mónster Jai, las muñecas hijas de monstruos"
   },
   {
    "id": "hechos-insolitas-001",
@@ -11645,7 +11708,7 @@
    "anio": 1996,
    "titular": "Salen en Japón los primeros juegos de Pokémon, para Game Boy",
    "dato": "Eran 151 para atrapar.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-juegos-061.mp3?h=30871169",
    "decir": "Salen en Japón los primeros juegos de Pokémon, para Guéim Boi"
   },
@@ -12293,7 +12356,7 @@
    "anio": 1964,
    "titular": "Sale la primera tira de Mafalda",
    "dato": "Quino la había pensado para una publicidad de electrodomésticos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-001.mp3?h=ca20130f"
   },
   {
@@ -12475,7 +12538,7 @@
    "anio": 1928,
    "titular": "Aparece por primera vez Patoruzú",
    "dato": "Lo creó Dante Quinterno.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-019.mp3?h=35c43635"
   },
   {
@@ -12688,7 +12751,7 @@
    "anio": 1978,
    "titular": "Sale la primera tira de Garfield",
    "dato": "Odia los lunes y ama la lasaña.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-040.mp3?h=a9d5ab7b",
    "decir": "Sale la primera tira de Gárfild"
   },
@@ -12699,7 +12762,7 @@
    "anio": 1950,
    "titular": "Sale la primera tira de Snoopy y Charlie Brown",
    "dato": "En inglés se llama «Peanuts».",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-041.mp3?h=e2a22b7d",
    "decir": "Sale la primera tira de Esnúpi y Chárli Bráun"
   },
@@ -12710,7 +12773,7 @@
    "anio": 1938,
    "titular": "Aparece Superman en una historieta por primera vez",
    "dato": "La revista costaba diez centavos.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-042.mp3?h=ded319a7",
    "decir": "Aparece Súperman en una historieta por primera vez"
   },
@@ -12721,7 +12784,7 @@
    "anio": 1939,
    "titular": "Aparece Batman en una historieta por primera vez",
    "dato": "Un año después llegó Robin.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-043.mp3?h=143e7ed0",
    "decir": "Aparece Bátman en una historieta por primera vez"
   },
@@ -12732,7 +12795,7 @@
    "anio": 1941,
    "titular": "Aparece la Mujer Maravilla en una historieta por primera vez",
    "dato": "La creó un psicólogo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-044.mp3?h=b1af460a"
   },
   {
@@ -12742,7 +12805,7 @@
    "anio": 1962,
    "titular": "Aparece el Hombre Araña en una historieta por primera vez",
    "dato": "Lo crearon Stan Lee y Steve Ditko.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-libros-045.mp3?h=30eb39a7"
   },
   {
@@ -13160,6 +13223,715 @@
    "fuera": false,
    "voz": "voz/hechos-libros-084.mp3?h=fffa01cf",
    "decir": "Róbert Kiyosáki publica «Padre rico, padre pobre»"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-001",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "McDonald's en Argentina",
+   "anio": 1986,
+   "titular": "Abre el primer McDonald's de Argentina",
+   "dato": "En Belgrano.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-001.mp3?h=c259b517",
+   "decir": "Abre el primer Macdónals de Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-002",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Starbucks en Argentina",
+   "anio": 2008,
+   "titular": "Abre el primer Starbucks de Argentina",
+   "dato": "En el shopping Alto Palermo.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-002.mp3?h=42b8cf18",
+   "decir": "Abre el primer Stárbacs de Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-003",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Llega la Coca-Cola",
+   "anio": 1942,
+   "titular": "Empieza a venderse la Coca-Cola en Argentina",
+   "dato": "Primero llegó a Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-003.mp3?h=3abd2917"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-004",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Burger King en Argentina",
+   "anio": 1989,
+   "titular": "Abre el primer Burger King de Argentina",
+   "dato": "Llegó tres años después que McDonald's.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-004.mp3?h=c22ceb93",
+   "decir": "Abre el primer Búrguer King de Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-005",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Netflix",
+   "anio": 2011,
+   "titular": "Netflix llega a la Argentina",
+   "dato": "Al principio el catálogo era chiquito.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-005.mp3?h=eadd5a08",
+   "decir": "Nétflix llega a la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-006",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Spotify",
+   "anio": 2013,
+   "titular": "Spotify llega a la Argentina",
+   "dato": "Fue uno de los primeros países de Latinoamérica.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-006.mp3?h=42ba8b0d",
+   "decir": "Spótifai llega a la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-007",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Uber",
+   "anio": 2016,
+   "titular": "Uber empieza a funcionar en Buenos Aires, con protesta de taxistas",
+   "dato": "Los taxistas cortaron la ciudad.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-007.mp3?h=bff80feb",
+   "decir": "Úber empieza a funcionar en Buenos Aires, con protesta de taxistas"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-008",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Disney+",
+   "anio": 2020,
+   "titular": "Disney+ llega a la Argentina",
+   "dato": "Llegó un año después que a Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-008.mp3?h=a319506d",
+   "decir": "Dísni Plas llega a la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-009",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "HBO Max",
+   "anio": 2021,
+   "titular": "HBO Max llega a la Argentina",
+   "dato": "Los que se anotaron primero pagaban la mitad.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-009.mp3?h=6f308dff",
+   "decir": "Eich Bi Ou Max llega a la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-010",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Starlink",
+   "anio": 2024,
+   "titular": "Starlink, el internet por satélite, empieza a funcionar en la Argentina",
+   "dato": "Se conecta con una antenita en el techo.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-010.mp3?h=13c93afe",
+   "decir": "Stárlink, el internet por satélite, empieza a funcionar en la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-011",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El primer tren",
+   "anio": 1857,
+   "titular": "Sale el primer tren de la Argentina, con la locomotora La Porteña",
+   "dato": "El recorrido era de apenas diez kilómetros.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-011.mp3?h=9db689e4"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-012",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El cine",
+   "anio": 1896,
+   "titular": "Se hace la primera función de cine en la Argentina",
+   "dato": "Fue en el teatro Odeón de Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-012.mp3?h=b36a2b0d"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-013",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El tranvía eléctrico",
+   "anio": 1897,
+   "titular": "Empieza a andar el primer tranvía eléctrico de Buenos Aires",
+   "dato": "Antes los tiraban caballos.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-013.mp3?h=d62f8735"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-014",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El primer celular",
+   "anio": 1989,
+   "titular": "Empieza a funcionar la telefonía celular en la Argentina",
+   "dato": "La empresa se llamaba Movicom y los teléfonos eran unos ladrillos.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-014.mp3?h=92a0d941"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-015",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Internet para todos",
+   "anio": 1995,
+   "titular": "Se empieza a vender internet en la Argentina",
+   "dato": "Era con el teléfono y hacía ruidito al conectarse.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-015.mp3?h=87268a01"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-016",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "DirecTV",
+   "anio": 1998,
+   "titular": "DirecTV empieza a funcionar en la Argentina",
+   "dato": "Trajo la antena parabólica chiquita.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-016.mp3?h=71e9473d",
+   "decir": "Dírec Tiví empieza a funcionar en la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-017",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Carrefour",
+   "anio": 1982,
+   "titular": "Abre el primer Carrefour de la Argentina",
+   "dato": "Fue en San Isidro.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-017.mp3?h=b1deb4bb",
+   "decir": "Abre el primer Carrefur de la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-018",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Walmart",
+   "anio": 1995,
+   "titular": "Abre el primer Walmart de la Argentina",
+   "dato": "Se fue veinticinco años después.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-018.mp3?h=06c6ba9b",
+   "decir": "Abre el primer Uólmart de la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-019",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El primer Jumbo",
+   "anio": 1982,
+   "titular": "Abre el primer Jumbo de la Argentina",
+   "dato": "Es de una empresa chilena.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-019.mp3?h=7ac6fcec",
+   "decir": "Abre el primer Yúmbo de la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-020",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El primer Easy",
+   "anio": 1993,
+   "titular": "Abre el primer Easy de la Argentina",
+   "dato": "Es de los mismos dueños que Jumbo.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-020.mp3?h=d8613216",
+   "decir": "Abre el primer Ísi de la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-021",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Falabella",
+   "anio": 1993,
+   "titular": "Falabella llega a la Argentina",
+   "dato": "Empezó por Mendoza. Se fue casi treinta años después.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-021.mp3?h=3fd727ec"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-022",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Día",
+   "anio": 1997,
+   "titular": "Abre el primer supermercado Día de la Argentina",
+   "dato": "Es de origen español.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-022.mp3?h=e31c423a"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-023",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Harrods",
+   "anio": 1914,
+   "titular": "Abre Harrods en la calle Florida",
+   "dato": "Fue la única sucursal de Harrods fuera de Inglaterra.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-023.mp3?h=17f7f1a1",
+   "decir": "Abre Járrods en la calle Florida"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-024",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La fábrica de Ford",
+   "anio": 1913,
+   "titular": "Ford se instala en la Argentina",
+   "dato": "Fue la primera de Ford en Latinoamérica.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-024.mp3?h=19c7e2cc"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-025",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "General Motors",
+   "anio": 1925,
+   "titular": "General Motors se instala en la Argentina",
+   "dato": "Fabricaba los Chevrolet en Barracas.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-025.mp3?h=9066052b"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-026",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Volkswagen",
+   "anio": 1980,
+   "titular": "Volkswagen se instala en la Argentina",
+   "dato": "Compró la fábrica que hacía los Dodge.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-026.mp3?h=db05b84d",
+   "decir": "Fólcsvaguen se instala en la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-027",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Toyota",
+   "anio": 1997,
+   "titular": "Toyota abre su fábrica de Zárate",
+   "dato": "Empezó con la Hilux.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-027.mp3?h=eaaf9038"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-028",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "MTV en castellano",
+   "anio": 1993,
+   "titular": "Llega MTV Latinoamérica",
+   "dato": "El primer video fue de Los Prisioneros, con «We Are Sudamerican Rockers».",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-028.mp3?h=07c97cdb"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-029",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Cartoon Network",
+   "anio": 1993,
+   "titular": "Llega Cartoon Network a Latinoamérica",
+   "dato": "Pasaba dibujitos las veinticuatro horas.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-029.mp3?h=ab46d27f"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-030",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Nickelodeon",
+   "anio": 1996,
+   "titular": "Llega Nickelodeon a Latinoamérica",
+   "dato": "Con Rugrats, Hey Arnold! y baba verde.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-030.mp3?h=38f75f30",
+   "decir": "Llega Nickelódion a Latinoamérica"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-031",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Disney Channel",
+   "anio": 2000,
+   "titular": "Llega Disney Channel a Latinoamérica",
+   "dato": "Al principio había que pagarlo aparte.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-031.mp3?h=a4495db8",
+   "decir": "Llega Dísni Channel a Latinoamérica"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-032",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "CNN en español",
+   "anio": 1997,
+   "titular": "Llega CNN en Español",
+   "dato": "Noticias las veinticuatro horas.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-032.mp3?h=f547286d"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-033",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Los castores",
+   "anio": 1946,
+   "titular": "Traen veinte castores canadienses a Tierra del Fuego",
+   "dato": "Hoy son más de cien mil y se comieron los bosques.",
+   "fuera": true,
+   "voz": "voz/hechos-llego-a-la-argentina-033.mp3?h=ef7ad89f"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-034",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Malbec",
+   "anio": 1853,
+   "titular": "La uva Malbec llega a la Argentina",
+   "dato": "La trajo un francés, Michel Pouget, por pedido de Sarmiento.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-034.mp3?h=9459180e"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-035",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El fútbol",
+   "anio": 1867,
+   "titular": "Se juega el primer partido de fútbol de la Argentina",
+   "dato": "Fue en Palermo y jugaban con pantalones largos.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-035.mp3?h=3884b849"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-036",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La Fórmula 1",
+   "anio": 1953,
+   "titular": "Se corre el primer Gran Premio de Fórmula 1 de la Argentina",
+   "dato": "Fue también el primero fuera de Europa y de Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-036.mp3?h=56406f5f"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-037",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Prode",
+   "anio": 1972,
+   "titular": "Empieza el Prode",
+   "dato": "Había que adivinar local, empate o visitante.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-037.mp3?h=ccb02914"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-038",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Quini 6",
+   "anio": 1988,
+   "titular": "Se hace el primer sorteo del Quini 6",
+   "dato": "Nadie acertó: el primer ganador apareció tres semanas después.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-038.mp3?h=06af3885"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-039",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La tarjeta SUBE",
+   "anio": 2009,
+   "titular": "Empieza a funcionar la tarjeta SUBE",
+   "dato": "Se acabó juntar monedas para el colectivo.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-039.mp3?h=a0995bbd"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-040",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El IVA",
+   "anio": 1975,
+   "titular": "Empieza a cobrarse el IVA en la Argentina",
+   "dato": "Al principio era del trece por ciento.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-040.mp3?h=2cec8287"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-041",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La energía nuclear",
+   "anio": 1974,
+   "titular": "Empieza a funcionar Atucha I",
+   "dato": "Fue la primera central nuclear de Latinoamérica.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-041.mp3?h=396061bd"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-042",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La primera low cost",
+   "anio": 2018,
+   "titular": "Hace su primer vuelo Flybondi",
+   "dato": "El primer viaje fue de Córdoba a Iguazú.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-042.mp3?h=dd6a5daf",
+   "decir": "Hace su primer vuelo Flaibóndi"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-043",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Decathlon",
+   "anio": 2025,
+   "titular": "Decathlon vuelve a la Argentina",
+   "dato": "Se había ido más de veinte años antes, con la crisis.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-043.mp3?h=2e0c56d7",
+   "decir": "Decatlón vuelve a la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-044",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Los dominios .ar",
+   "anio": 1987,
+   "titular": "Se crea el .ar de las páginas argentinas",
+   "dato": "Al principio los daba la Cancillería, gratis.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-044.mp3?h=9e84619e"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-045",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La Comic-Con",
+   "anio": 2013,
+   "titular": "Se hace la primera Argentina Comic-Con",
+   "dato": "Fue en Costa Salguero.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-045.mp3?h=b82236d7"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-046",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El 4G",
+   "anio": 2014,
+   "titular": "Llega el 4G a los celulares argentinos",
+   "dato": "Mandar un video dejó de tardar una vida.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-046.mp3?h=807efe89"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-047",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Einstein",
+   "anio": 1925,
+   "titular": "Albert Einstein visita la Argentina",
+   "dato": "Se quedó un mes y dio conferencias por todos lados.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-047.mp3?h=83ec5834",
+   "decir": "Álbert Áinstain visita la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-048",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Walt Disney",
+   "anio": 1941,
+   "titular": "Walt Disney visita la Argentina",
+   "dato": "De ese viaje salió Goofy vestido de gaucho.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-048.mp3?h=4d9b699e",
+   "decir": "Uólt Dísni visita la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-049",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Saint-Exupéry",
+   "anio": 1929,
+   "titular": "Llega a Buenos Aires el piloto que escribiría «El principito»",
+   "dato": "Acá conoció a Consuelo, su esposa.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-049.mp3?h=c05541ea"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-050",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Obama y el tango",
+   "anio": 2016,
+   "titular": "Obama visita la Argentina y baila un tango",
+   "dato": "Le enseñó a bailarlo Mora Godoy.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-050.mp3?h=9c5791b5"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-051",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Lady Di",
+   "anio": 1995,
+   "titular": "Lady Di visita la Argentina",
+   "dato": "Fue a Puerto Madryn a ver ballenas.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-051.mp3?h=e9561095",
+   "decir": "Léidi Dai visita la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-052",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El primer Papa de visita",
+   "anio": 1982,
+   "titular": "Un papa visita la Argentina por primera vez",
+   "dato": "Fue Juan Pablo II, en plena guerra de Malvinas.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-052.mp3?h=839e1730"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-053",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Frank Sinatra",
+   "anio": 1981,
+   "titular": "Frank Sinatra canta en Buenos Aires",
+   "dato": "Lo trajo Palito Ortega, que quedó endeudado por años.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-053.mp3?h=b1ade832"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-054",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "The Police",
+   "anio": 1980,
+   "titular": "The Police toca en la Argentina por primera vez",
+   "dato": "Andy Summers le pateó la gorra a un policía desde el escenario.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-054.mp3?h=62696866",
+   "decir": "De Polís toca en la Argentina por primera vez"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-055",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Los falsos Beatles",
+   "anio": 1964,
+   "titular": "Llegan a Buenos Aires unos Beatles que no eran los Beatles",
+   "dato": "Eran «The American Beetles». La gente se dio cuenta en vivo, por la tele.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-055.mp3?h=b4607bc6",
+   "decir": "Llegan a Buenos Aires unos Bítels que no eran los Bítels"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-056",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Fidel Castro",
+   "anio": 1959,
+   "titular": "Fidel Castro visita Buenos Aires por primera vez",
+   "dato": "Dicen que se comió un choripán en la Costanera.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-056.mp3?h=760ecee8"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-057",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Los galeses",
+   "anio": 1865,
+   "titular": "Llegan los primeros galeses a la Patagonia",
+   "dato": "Vinieron en el barco Mimosa.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-057.mp3?h=5e52c87e"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-058",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Los judíos del Wesser",
+   "anio": 1889,
+   "titular": "Llega el barco Wesser con más de ochocientos inmigrantes judíos",
+   "dato": "Fundaron Moisés Ville, en Santa Fe.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-058.mp3?h=06b1ea20",
+   "decir": "Llega el barco Véser con más de ochocientos inmigrantes judíos"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-059",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Hotel de Inmigrantes",
+   "anio": 1911,
+   "titular": "Abre el Hotel de Inmigrantes en el puerto de Buenos Aires",
+   "dato": "Daban cama y comida gratis por unos días.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-059.mp3?h=fdafd55d"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-060",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La luz eléctrica",
+   "anio": 1886,
+   "titular": "La Plata es la primera ciudad de Sudamérica con luz eléctrica en las calles",
+   "dato": "La ciudad tenía apenas cuatro años.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-060.mp3?h=2798cc17"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-061",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "La primera estampilla",
+   "anio": 1856,
+   "titular": "Sale la primera estampilla argentina",
+   "dato": "Fue en Corrientes y la dibujó un panadero.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-061.mp3?h=41636a3c"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-062",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Muhammad Ali",
+   "anio": 1971,
+   "titular": "Muhammad Ali visita Buenos Aires por primera vez",
+   "dato": "Hizo una exhibición en la cancha de Atlanta que terminó en escándalo.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-062.mp3?h=2b29503c",
+   "decir": "Mujámad Alí visita Buenos Aires por primera vez"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-063",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Creamfields",
+   "anio": 2001,
+   "titular": "Se hace el primer Creamfields de Buenos Aires",
+   "dato": "Música electrónica hasta que salga el sol.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-063.mp3?h=8ac844c2",
+   "decir": "Se hace el primer Crímfilds de Buenos Aires"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-064",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Teatro Ópera",
+   "anio": 1872,
+   "titular": "Abre el Teatro Ópera de Buenos Aires",
+   "dato": "El edificio de ahora es de los años treinta.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-064.mp3?h=4b2dc333"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-065",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Rally",
+   "anio": 1980,
+   "titular": "El Mundial de Rally corre por primera vez en la Argentina",
+   "dato": "La primera edición fue en Tucumán.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-065.mp3?h=b15b38fa",
+   "decir": "El Mundial de Ráli corre por primera vez en la Argentina"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-066",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El MotoGP",
+   "anio": 1961,
+   "titular": "Se corre el primer Gran Premio de motos de la Argentina",
+   "dato": "Fue en el autódromo de Buenos Aires.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-066.mp3?h=14c5ab47"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-067",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "El Abierto de Palermo",
+   "anio": 1893,
+   "titular": "Se juega el primer Abierto de Polo de Palermo",
+   "dato": "Es el torneo de polo más importante del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-067.mp3?h=6c4aaf49"
+  },
+  {
+   "id": "hechos-llego-a-la-argentina-068",
+   "mazo": "hechos-llego-a-la-argentina",
+   "titulo": "Shell",
+   "anio": 1914,
+   "titular": "Shell llega a la Argentina",
+   "dato": "Se fue más de cien años después.",
+   "fuera": false,
+   "voz": "voz/hechos-llego-a-la-argentina-068.mp3?h=96d139e9"
   },
   {
    "id": "hechos-lugares-001",
@@ -13954,6 +14726,946 @@
    "decir": "Abre en Singapur el Marina Bei Sands, el hotel de tres torres con un barco arriba"
   },
   {
+   "id": "hechos-marcas-001",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace Arcor",
+   "anio": 1951,
+   "titular": "Se funda Arcor en Arroyito, Córdoba",
+   "dato": "El nombre junta Arroyito y Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-001.mp3?h=25412589"
+  },
+  {
+   "id": "hechos-marcas-002",
+   "mazo": "hechos-marcas",
+   "titulo": "La primera Quilmes",
+   "anio": 1890,
+   "titular": "Sale la primera cerveza Quilmes",
+   "dato": "La cervecería la fundó un inmigrante alemán.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-002.mp3?h=c330995e"
+  },
+  {
+   "id": "hechos-marcas-003",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace Nike",
+   "anio": 1971,
+   "titular": "La marca pasa a llamarse Nike y estrena su pipa",
+   "dato": "El logo costó 35 dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-003.mp3?h=7f576638",
+   "decir": "La marca pasa a llamarse Náik y estrena su pipa"
+  },
+  {
+   "id": "hechos-marcas-004",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace Adidas",
+   "anio": 1949,
+   "titular": "Adolf Dassler funda Adidas",
+   "dato": "Su hermano fundó Puma, al otro lado del río.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-004.mp3?h=eec49d6b"
+  },
+  {
+   "id": "hechos-marcas-005",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace Zara",
+   "anio": 1975,
+   "titular": "Abre la primera tienda Zara en España",
+   "dato": "En La Coruña.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-005.mp3?h=8a669411"
+  },
+  {
+   "id": "hechos-marcas-006",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace IKEA",
+   "anio": 1943,
+   "titular": "Se funda IKEA en Suecia",
+   "dato": "El fundador tenía 17 años.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-006.mp3?h=265be4e1",
+   "decir": "Se funda Iquéa en Suecia"
+  },
+  {
+   "id": "hechos-marcas-007",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace la Coca-Cola",
+   "anio": 1886,
+   "titular": "Un farmacéutico de Atlanta inventa la Coca-Cola",
+   "dato": "Al principio se vendía como remedio.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-007.mp3?h=4ab3adea"
+  },
+  {
+   "id": "hechos-marcas-008",
+   "mazo": "hechos-marcas",
+   "titulo": "Apple",
+   "anio": 1976,
+   "titular": "Fundan Apple en un garaje de California",
+   "dato": "El primer logo era Newton sentado abajo de un árbol.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-008.mp3?h=ba8e0ba7",
+   "decir": "Fundan Ápol en un garaje de California"
+  },
+  {
+   "id": "hechos-marcas-009",
+   "mazo": "hechos-marcas",
+   "titulo": "Microsoft",
+   "anio": 1975,
+   "titular": "Bill Gates y un amigo fundan Microsoft",
+   "dato": "Se conocían de la escuela.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-009.mp3?h=8b7ab511",
+   "decir": "Bil Guéits y un amigo fundan Máicrosoft"
+  },
+  {
+   "id": "hechos-marcas-010",
+   "mazo": "hechos-marcas",
+   "titulo": "Samsung",
+   "anio": 1938,
+   "titular": "Nace Samsung en Corea",
+   "dato": "Empezó vendiendo fideos y pescado seco.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-010.mp3?h=4096d652"
+  },
+  {
+   "id": "hechos-marcas-011",
+   "mazo": "hechos-marcas",
+   "titulo": "Sony",
+   "anio": 1946,
+   "titular": "Nace en Tokio la empresa que después se llamó Sony",
+   "dato": "Uno de sus primeros inventos fue una olla para hacer arroz, que andaba mal.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-011.mp3?h=21df7045",
+   "decir": "Nace en Tokio la empresa que después se llamó Sóni"
+  },
+  {
+   "id": "hechos-marcas-012",
+   "mazo": "hechos-marcas",
+   "titulo": "Panasonic",
+   "anio": 1918,
+   "titular": "Nace en Japón la empresa que hoy conocemos como Panasonic",
+   "dato": "Empezó haciendo enchufes para lámparas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-012.mp3?h=511b8970"
+  },
+  {
+   "id": "hechos-marcas-013",
+   "mazo": "hechos-marcas",
+   "titulo": "Philips",
+   "anio": 1891,
+   "titular": "Nace Philips en Holanda",
+   "dato": "Empezó fabricando lamparitas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-013.mp3?h=a1903374",
+   "decir": "Nace Fílips en Holanda"
+  },
+  {
+   "id": "hechos-marcas-014",
+   "mazo": "hechos-marcas",
+   "titulo": "Nokia",
+   "anio": 1865,
+   "titular": "Nace Nokia en Finlandia",
+   "dato": "Era una fábrica de papel. También hizo botas de goma.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-014.mp3?h=3d3f5a76"
+  },
+  {
+   "id": "hechos-marcas-015",
+   "mazo": "hechos-marcas",
+   "titulo": "Motorola",
+   "anio": 1928,
+   "titular": "Nace en Chicago la empresa que después se llamó Motorola",
+   "dato": "Hacía radios para autos.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-015.mp3?h=5071f048",
+   "decir": "Nace en Chicágo la empresa que después se llamó Motoróla"
+  },
+  {
+   "id": "hechos-marcas-016",
+   "mazo": "hechos-marcas",
+   "titulo": "Canon",
+   "anio": 1937,
+   "titular": "Nace en Japón la empresa de cámaras Canon",
+   "dato": "La primera cámara se llamaba Kwanon, por una diosa budista.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-016.mp3?h=d7f39f09",
+   "decir": "Nace en Japón la empresa de cámaras Cánon"
+  },
+  {
+   "id": "hechos-marcas-017",
+   "mazo": "hechos-marcas",
+   "titulo": "Casio",
+   "anio": 1946,
+   "titular": "Nace Casio en Japón",
+   "dato": "El primer éxito fue un anillo para sostener el cigarrillo.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-017.mp3?h=2ca4d3fe",
+   "decir": "Nace Cásio en Japón"
+  },
+  {
+   "id": "hechos-marcas-018",
+   "mazo": "hechos-marcas",
+   "titulo": "Hewlett-Packard",
+   "anio": 1939,
+   "titular": "Dos amigos fundan Hewlett-Packard en un garaje",
+   "dato": "El orden de los apellidos lo decidieron tirando una moneda.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-018.mp3?h=ac7b4b6a",
+   "decir": "Dos amigos fundan Jiúlet Pácard en un garaje"
+  },
+  {
+   "id": "hechos-marcas-019",
+   "mazo": "hechos-marcas",
+   "titulo": "IBM",
+   "anio": 1911,
+   "titular": "Nace la empresa que después se llamó IBM",
+   "dato": "Hacía balanzas, relojes de fichar y máquinas de cortar queso.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-019.mp3?h=bb20d024"
+  },
+  {
+   "id": "hechos-marcas-020",
+   "mazo": "hechos-marcas",
+   "titulo": "Intel",
+   "anio": 1968,
+   "titular": "Nace Intel, la de los chips",
+   "dato": "El nombre sale de «integrated electronics».",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-020.mp3?h=e2bed304"
+  },
+  {
+   "id": "hechos-marcas-021",
+   "mazo": "hechos-marcas",
+   "titulo": "Xiaomi",
+   "anio": 2010,
+   "titular": "Nace Xiaomi en China",
+   "dato": "El nombre quiere decir «mijo», el cereal.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-021.mp3?h=ecb5c7bb",
+   "decir": "Nace Shiaómi en China"
+  },
+  {
+   "id": "hechos-marcas-022",
+   "mazo": "hechos-marcas",
+   "titulo": "Huawei",
+   "anio": 1987,
+   "titular": "Nace Huawei en China",
+   "dato": "Empezó revendiendo centrales telefónicas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-022.mp3?h=0e5227fd",
+   "decir": "Nace Juáuei en China"
+  },
+  {
+   "id": "hechos-marcas-023",
+   "mazo": "hechos-marcas",
+   "titulo": "Ford",
+   "anio": 1903,
+   "titular": "Henry Ford funda su empresa de autos",
+   "dato": "Era la tercera vez que lo intentaba.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-023.mp3?h=811e0818",
+   "decir": "Jénri Ford funda su empresa de autos"
+  },
+  {
+   "id": "hechos-marcas-024",
+   "mazo": "hechos-marcas",
+   "titulo": "Chevrolet",
+   "anio": 1911,
+   "titular": "Un corredor de autos suizo funda Chevrolet",
+   "dato": "Louis Chevrolet se fue de la empresa a los pocos años.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-024.mp3?h=f0a8df4e"
+  },
+  {
+   "id": "hechos-marcas-025",
+   "mazo": "hechos-marcas",
+   "titulo": "Fiat",
+   "anio": 1899,
+   "titular": "Nace Fiat en Turín",
+   "dato": "La T de la sigla es por la ciudad de Turín.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-025.mp3?h=94cf4e41"
+  },
+  {
+   "id": "hechos-marcas-026",
+   "mazo": "hechos-marcas",
+   "titulo": "Renault",
+   "anio": 1899,
+   "titular": "Tres hermanos fundan Renault en Francia",
+   "dato": "Empezaron en un galpón de la casa de los padres.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-026.mp3?h=b9968984"
+  },
+  {
+   "id": "hechos-marcas-027",
+   "mazo": "hechos-marcas",
+   "titulo": "Citroën",
+   "anio": 1919,
+   "titular": "Nace Citroën en París",
+   "dato": "Llegó a usar la Torre Eiffel como cartel luminoso.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-027.mp3?h=2bb10441"
+  },
+  {
+   "id": "hechos-marcas-028",
+   "mazo": "hechos-marcas",
+   "titulo": "Volkswagen",
+   "anio": 1937,
+   "titular": "Nace Volkswagen, «el auto del pueblo»",
+   "dato": "El primer Escarabajo lo diseñó Ferdinand Porsche.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-028.mp3?h=ad204bba",
+   "decir": "Nace Fólcsvaguen, «el auto del pueblo»"
+  },
+  {
+   "id": "hechos-marcas-029",
+   "mazo": "hechos-marcas",
+   "titulo": "BMW",
+   "anio": 1916,
+   "titular": "Nace BMW en Baviera",
+   "dato": "Hacía motores de avión antes que autos.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-029.mp3?h=56b410ee"
+  },
+  {
+   "id": "hechos-marcas-030",
+   "mazo": "hechos-marcas",
+   "titulo": "Mercedes-Benz",
+   "anio": 1926,
+   "titular": "Se unen dos fábricas y nace la marca Mercedes-Benz",
+   "dato": "Mercedes era el nombre de la hija de un vendedor.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-030.mp3?h=a462acfc"
+  },
+  {
+   "id": "hechos-marcas-031",
+   "mazo": "hechos-marcas",
+   "titulo": "Toyota",
+   "anio": 1937,
+   "titular": "Nace la fábrica de autos Toyota",
+   "dato": "Venía de una empresa de telares.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-031.mp3?h=2ecb2675"
+  },
+  {
+   "id": "hechos-marcas-032",
+   "mazo": "hechos-marcas",
+   "titulo": "Honda",
+   "anio": 1948,
+   "titular": "Nace Honda en Japón",
+   "dato": "Empezó poniéndoles motores a las bicicletas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-032.mp3?h=8ec3de3d"
+  },
+  {
+   "id": "hechos-marcas-033",
+   "mazo": "hechos-marcas",
+   "titulo": "Hyundai",
+   "anio": 1967,
+   "titular": "Nace la fábrica de autos Hyundai en Corea",
+   "dato": "Quiere decir «modernidad».",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-033.mp3?h=7af7424c",
+   "decir": "Nace la fábrica de autos Yundái en Corea"
+  },
+  {
+   "id": "hechos-marcas-034",
+   "mazo": "hechos-marcas",
+   "titulo": "Lamborghini",
+   "anio": 1963,
+   "titular": "Un fabricante de tractores funda Lamborghini",
+   "dato": "Dicen que fue por una pelea con Enzo Ferrari.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-034.mp3?h=97244b4c"
+  },
+  {
+   "id": "hechos-marcas-035",
+   "mazo": "hechos-marcas",
+   "titulo": "Porsche",
+   "anio": 1931,
+   "titular": "Ferdinand Porsche funda su propia empresa",
+   "dato": "Al principio diseñaba autos para otros.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-035.mp3?h=92d1e9bf",
+   "decir": "Férdinand Pórshe funda su propia empresa"
+  },
+  {
+   "id": "hechos-marcas-036",
+   "mazo": "hechos-marcas",
+   "titulo": "Harley-Davidson",
+   "anio": 1903,
+   "titular": "Nacen las motos Harley-Davidson",
+   "dato": "La primera se armó en un galponcito de madera.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-036.mp3?h=0a1981ae",
+   "decir": "Nacen las motos Járli Déividson"
+  },
+  {
+   "id": "hechos-marcas-037",
+   "mazo": "hechos-marcas",
+   "titulo": "Tesla",
+   "anio": 2003,
+   "titular": "Fundan Tesla, la de los autos eléctricos",
+   "dato": "Elon Musk no estaba al principio: entró un año después.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-037.mp3?h=37a224df"
+  },
+  {
+   "id": "hechos-marcas-038",
+   "mazo": "hechos-marcas",
+   "titulo": "Michelin",
+   "anio": 1889,
+   "titular": "Nace Michelin, la de los neumáticos",
+   "dato": "También inventaron la guía de restaurantes, para que la gente viajara más.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-038.mp3?h=c66ccb4c",
+   "decir": "Nace Míchelin, la de los neumáticos"
+  },
+  {
+   "id": "hechos-marcas-039",
+   "mazo": "hechos-marcas",
+   "titulo": "Pirelli",
+   "anio": 1872,
+   "titular": "Nace Pirelli en Milán",
+   "dato": "El calendario salió casi cien años después.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-039.mp3?h=7e7c2c41"
+  },
+  {
+   "id": "hechos-marcas-040",
+   "mazo": "hechos-marcas",
+   "titulo": "Puma",
+   "anio": 1948,
+   "titular": "Nace Puma en Alemania",
+   "dato": "El fundador era hermano del de Adidas, y no se hablaban.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-040.mp3?h=675d6543"
+  },
+  {
+   "id": "hechos-marcas-041",
+   "mazo": "hechos-marcas",
+   "titulo": "Reebok",
+   "anio": 1958,
+   "titular": "Nace la marca Reebok en Inglaterra",
+   "dato": "Es el nombre de un antílope africano.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-041.mp3?h=3f47d7ea",
+   "decir": "Nace la marca Ríbok en Inglaterra"
+  },
+  {
+   "id": "hechos-marcas-042",
+   "mazo": "hechos-marcas",
+   "titulo": "Vans",
+   "anio": 1966,
+   "titular": "Nacen las zapatillas Vans en California",
+   "dato": "El primer día vendieron pares hechos a pedido.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-042.mp3?h=44b82f9d"
+  },
+  {
+   "id": "hechos-marcas-043",
+   "mazo": "hechos-marcas",
+   "titulo": "New Balance",
+   "anio": 1906,
+   "titular": "Nace New Balance en Boston",
+   "dato": "Empezó haciendo plantillas para los pies.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-043.mp3?h=2dc5886d",
+   "decir": "Nace Niu Bálans en Boston"
+  },
+  {
+   "id": "hechos-marcas-044",
+   "mazo": "hechos-marcas",
+   "titulo": "Fila",
+   "anio": 1911,
+   "titular": "Nace Fila en Italia",
+   "dato": "Empezó haciendo ropa interior para la gente de la montaña.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-044.mp3?h=2599a758"
+  },
+  {
+   "id": "hechos-marcas-045",
+   "mazo": "hechos-marcas",
+   "titulo": "Lacoste",
+   "anio": 1933,
+   "titular": "Nace Lacoste, la del cocodrilo",
+   "dato": "«El Cocodrilo» era el apodo del fundador, que era tenista.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-045.mp3?h=c235f2c6"
+  },
+  {
+   "id": "hechos-marcas-046",
+   "mazo": "hechos-marcas",
+   "titulo": "Levi's",
+   "anio": 1853,
+   "titular": "Levi Strauss abre su negocio en San Francisco",
+   "dato": "Los jeans llegaron veinte años después.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-046.mp3?h=feda3c1b",
+   "decir": "Lívai Stráus abre su negocio en San Francisco"
+  },
+  {
+   "id": "hechos-marcas-047",
+   "mazo": "hechos-marcas",
+   "titulo": "Louis Vuitton",
+   "anio": 1854,
+   "titular": "Louis Vuitton abre su taller de valijas en París",
+   "dato": "Las hizo planas para que se pudieran apilar.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-047.mp3?h=83291617",
+   "decir": "Luí Vuitón abre su taller de valijas en París"
+  },
+  {
+   "id": "hechos-marcas-048",
+   "mazo": "hechos-marcas",
+   "titulo": "Gucci",
+   "anio": 1921,
+   "titular": "Guccio Gucci abre su primer negocio en Florencia",
+   "dato": "Antes había trabajado en un hotel de lujo, mirando valijas ajenas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-048.mp3?h=a9d58e52",
+   "decir": "Gúcho Gúchi abre su primer negocio en Florencia"
+  },
+  {
+   "id": "hechos-marcas-049",
+   "mazo": "hechos-marcas",
+   "titulo": "Prada",
+   "anio": 1913,
+   "titular": "Nace Prada en Milán",
+   "dato": "Al principio vendía valijas y artículos de cuero.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-049.mp3?h=cbd4eb5f"
+  },
+  {
+   "id": "hechos-marcas-050",
+   "mazo": "hechos-marcas",
+   "titulo": "Hermès",
+   "anio": 1837,
+   "titular": "Nace Hermès en París",
+   "dato": "Hacía monturas y arneses para caballos.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-050.mp3?h=fdfb23c3",
+   "decir": "Nace Ermés en París"
+  },
+  {
+   "id": "hechos-marcas-051",
+   "mazo": "hechos-marcas",
+   "titulo": "Versace",
+   "anio": 1978,
+   "titular": "Gianni Versace funda su marca",
+   "dato": "El logo es la cabeza de Medusa.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-051.mp3?h=8f09979e",
+   "decir": "Yáni Versáche funda su marca"
+  },
+  {
+   "id": "hechos-marcas-052",
+   "mazo": "hechos-marcas",
+   "titulo": "Benetton",
+   "anio": 1965,
+   "titular": "Nace Benetton en Italia",
+   "dato": "Todo empezó con un pulóver amarillo.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-052.mp3?h=07d5ce1c"
+  },
+  {
+   "id": "hechos-marcas-053",
+   "mazo": "hechos-marcas",
+   "titulo": "Calvin Klein",
+   "anio": 1968,
+   "titular": "Nace Calvin Klein en Nueva York",
+   "dato": "Empezó vendiendo tapados.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-053.mp3?h=7935bc2b",
+   "decir": "Nace Cálvin Klain en Nueva York"
+  },
+  {
+   "id": "hechos-marcas-054",
+   "mazo": "hechos-marcas",
+   "titulo": "H&M",
+   "anio": 1947,
+   "titular": "Abre en Suecia el primer negocio de H&M",
+   "dato": "Al principio vendía solo ropa de mujer.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-054.mp3?h=188a5e88",
+   "decir": "Abre en Suecia el primer negocio de Eich an Em"
+  },
+  {
+   "id": "hechos-marcas-055",
+   "mazo": "hechos-marcas",
+   "titulo": "Rolex",
+   "anio": 1905,
+   "titular": "Nace en Londres la empresa que creó Rolex",
+   "dato": "Mudaron la sede a Suiza por los impuestos.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-055.mp3?h=109137ee",
+   "decir": "Nace en Londres la empresa que creó Rólex"
+  },
+  {
+   "id": "hechos-marcas-056",
+   "mazo": "hechos-marcas",
+   "titulo": "Avon",
+   "anio": 1886,
+   "titular": "Nace la empresa de cosméticos que después se llamó Avon",
+   "dato": "El fundador vendía libros puerta a puerta y regalaba perfumes.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-056.mp3?h=07582920"
+  },
+  {
+   "id": "hechos-marcas-057",
+   "mazo": "hechos-marcas",
+   "titulo": "L'Oréal",
+   "anio": 1909,
+   "titular": "Un químico francés funda L'Oréal",
+   "dato": "Empezó con una tintura para el pelo.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-057.mp3?h=a6ff0e51",
+   "decir": "Un químico francés funda Loreál"
+  },
+  {
+   "id": "hechos-marcas-058",
+   "mazo": "hechos-marcas",
+   "titulo": "Nivea",
+   "anio": 1911,
+   "titular": "Sale la crema Nivea",
+   "dato": "El nombre viene de «nieve», en latín.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-058.mp3?h=3dac3ffa"
+  },
+  {
+   "id": "hechos-marcas-059",
+   "mazo": "hechos-marcas",
+   "titulo": "Colgate",
+   "anio": 1806,
+   "titular": "William Colgate abre su fábrica de jabones y velas",
+   "dato": "La pasta de dientes llegó casi setenta años después.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-059.mp3?h=41f99c9e",
+   "decir": "Uíliam Cólgueit abre su fábrica de jabones y velas"
+  },
+  {
+   "id": "hechos-marcas-060",
+   "mazo": "hechos-marcas",
+   "titulo": "Nestlé",
+   "anio": 1866,
+   "titular": "Nace Nestlé en Suiza",
+   "dato": "Uno de sus primeros productos fue una harina para bebés.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-060.mp3?h=a83b0e60"
+  },
+  {
+   "id": "hechos-marcas-061",
+   "mazo": "hechos-marcas",
+   "titulo": "Danone",
+   "anio": 1919,
+   "titular": "Nace Danone en Barcelona",
+   "dato": "El nombre es por Daniel, el hijo del fundador.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-061.mp3?h=13020067"
+  },
+  {
+   "id": "hechos-marcas-062",
+   "mazo": "hechos-marcas",
+   "titulo": "Faber-Castell",
+   "anio": 1761,
+   "titular": "Nace Faber-Castell en Alemania",
+   "dato": "Es una de las fábricas de lápices más viejas del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-062.mp3?h=443b986c"
+  },
+  {
+   "id": "hechos-marcas-063",
+   "mazo": "hechos-marcas",
+   "titulo": "Disney",
+   "anio": 1923,
+   "titular": "Walt Disney y su hermano fundan su estudio",
+   "dato": "Mickey todavía no existía.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-063.mp3?h=706a8b6b",
+   "decir": "Uólt Dísni y su hermano fundan su estudio"
+  },
+  {
+   "id": "hechos-marcas-064",
+   "mazo": "hechos-marcas",
+   "titulo": "Warner Bros.",
+   "anio": 1923,
+   "titular": "Cuatro hermanos fundan Warner Bros.",
+   "dato": "Habían empezado con un proyector prestado.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-064.mp3?h=ed41ac0a",
+   "decir": "Cuatro hermanos fundan Uórner Bráders"
+  },
+  {
+   "id": "hechos-marcas-065",
+   "mazo": "hechos-marcas",
+   "titulo": "Mattel",
+   "anio": 1945,
+   "titular": "Nace Mattel, la que después haría las Barbie",
+   "dato": "Empezó vendiendo marcos para fotos.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-065.mp3?h=221cfec7",
+   "decir": "Nace Mattel, la que después haría las Bárbi"
+  },
+  {
+   "id": "hechos-marcas-066",
+   "mazo": "hechos-marcas",
+   "titulo": "Hasbro",
+   "anio": 1923,
+   "titular": "Nace Hasbro",
+   "dato": "Los hermanos Hassenfeld vendían retazos de tela.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-066.mp3?h=fb238852",
+   "decir": "Nace Jásbro"
+  },
+  {
+   "id": "hechos-marcas-067",
+   "mazo": "hechos-marcas",
+   "titulo": "Netflix",
+   "anio": 1997,
+   "titular": "Fundan Netflix, que alquilaba películas por correo",
+   "dato": "Mandaba los DVD en un sobre rojo.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-067.mp3?h=b378c8b6",
+   "decir": "Fundan Nétflix, que alquilaba películas por correo"
+  },
+  {
+   "id": "hechos-marcas-068",
+   "mazo": "hechos-marcas",
+   "titulo": "PayPal",
+   "anio": 1998,
+   "titular": "Nace la empresa que después se llamó PayPal",
+   "dato": "Entre los que pasaron por ahí está Elon Musk.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-068.mp3?h=561cb93e",
+   "decir": "Nace la empresa que después se llamó Péi Pal"
+  },
+  {
+   "id": "hechos-marcas-069",
+   "mazo": "hechos-marcas",
+   "titulo": "Uber",
+   "anio": 2009,
+   "titular": "Fundan Uber en San Francisco",
+   "dato": "La idea nació una noche en la que no conseguían taxi en París.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-069.mp3?h=39862175",
+   "decir": "Fundan Úber en San Francisco"
+  },
+  {
+   "id": "hechos-marcas-070",
+   "mazo": "hechos-marcas",
+   "titulo": "Walmart",
+   "anio": 1962,
+   "titular": "Abre el primer Walmart",
+   "dato": "Fue en un pueblo de Arkansas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-070.mp3?h=ebdf039e",
+   "decir": "Abre el primer Uólmart"
+  },
+  {
+   "id": "hechos-marcas-071",
+   "mazo": "hechos-marcas",
+   "titulo": "7-Eleven",
+   "anio": 1927,
+   "titular": "Nace en Texas el negocio que después se llamó 7-Eleven",
+   "dato": "Vendía hielo. El nombre es por el horario: de siete a once.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-071.mp3?h=b095ebf5",
+   "decir": "Nace en Tejas el negocio que después se llamó 7-Eleven"
+  },
+  {
+   "id": "hechos-marcas-072",
+   "mazo": "hechos-marcas",
+   "titulo": "Heineken",
+   "anio": 1864,
+   "titular": "Heineken compra su primera cervecería en Ámsterdam",
+   "dato": "El fundador tenía 22 años.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-072.mp3?h=574ce7bd",
+   "decir": "Jáineken compra su primera cervecería en Ámsterdam"
+  },
+  {
+   "id": "hechos-marcas-073",
+   "mazo": "hechos-marcas",
+   "titulo": "Bacardi",
+   "anio": 1862,
+   "titular": "Nace el ron Bacardi en Cuba",
+   "dato": "El murciélago del logo es porque vivían en el techo de la destilería.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-073.mp3?h=d1186ebb"
+  },
+  {
+   "id": "hechos-marcas-074",
+   "mazo": "hechos-marcas",
+   "titulo": "YPF",
+   "anio": 1922,
+   "titular": "Se crea YPF",
+   "dato": "Fue una de las primeras petroleras estatales del mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-074.mp3?h=6ce12141"
+  },
+  {
+   "id": "hechos-marcas-075",
+   "mazo": "hechos-marcas",
+   "titulo": "Alpargatas",
+   "anio": 1885,
+   "titular": "Nace la fábrica Alpargatas en Buenos Aires",
+   "dato": "La fundaron un vasco y un escocés.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-075.mp3?h=a3276534"
+  },
+  {
+   "id": "hechos-marcas-076",
+   "mazo": "hechos-marcas",
+   "titulo": "Canale",
+   "anio": 1875,
+   "titular": "Nace la panadería Canale en Buenos Aires",
+   "dato": "Se hizo famosa por los bizcochos.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-076.mp3?h=d7323283"
+  },
+  {
+   "id": "hechos-marcas-077",
+   "mazo": "hechos-marcas",
+   "titulo": "Molinos",
+   "anio": 1902,
+   "titular": "Nace Molinos Río de la Plata",
+   "dato": "Hace fideos, aceites y harinas que están en todas las cocinas.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-077.mp3?h=6daa0a0b"
+  },
+  {
+   "id": "hechos-marcas-078",
+   "mazo": "hechos-marcas",
+   "titulo": "Siam",
+   "anio": 1911,
+   "titular": "Torcuato Di Tella funda la empresa que después se llamó Siam",
+   "dato": "Empezó haciendo máquinas para amasar pan.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-078.mp3?h=8e475049"
+  },
+  {
+   "id": "hechos-marcas-079",
+   "mazo": "hechos-marcas",
+   "titulo": "Aerolíneas Argentinas",
+   "anio": 1950,
+   "titular": "Empieza a volar Aerolíneas Argentinas",
+   "dato": "Unió cuatro empresas que ya existían.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-079.mp3?h=df63cd98"
+  },
+  {
+   "id": "hechos-marcas-080",
+   "mazo": "hechos-marcas",
+   "titulo": "Banco Nación",
+   "anio": 1891,
+   "titular": "Se crea el Banco Nación",
+   "dato": "Lo impulsó Carlos Pellegrini.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-080.mp3?h=e5b13805"
+  },
+  {
+   "id": "hechos-marcas-081",
+   "mazo": "hechos-marcas",
+   "titulo": "Techint",
+   "anio": 1945,
+   "titular": "Nace Techint",
+   "dato": "La fundó un ingeniero italiano, Agostino Rocca.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-081.mp3?h=189aba4b"
+  },
+  {
+   "id": "hechos-marcas-082",
+   "mazo": "hechos-marcas",
+   "titulo": "Coto",
+   "anio": 1970,
+   "titular": "Alfredo Coto y su esposa fundan Coto",
+   "dato": "Empezaron con una carnicería.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-082.mp3?h=d7e3332f"
+  },
+  {
+   "id": "hechos-marcas-083",
+   "mazo": "hechos-marcas",
+   "titulo": "Frávega",
+   "anio": 1910,
+   "titular": "Nace Frávega en Buenos Aires",
+   "dato": "Es más vieja que la heladera eléctrica.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-083.mp3?h=e958d13e"
+  },
+  {
+   "id": "hechos-marcas-084",
+   "mazo": "hechos-marcas",
+   "titulo": "Garbarino",
+   "anio": 1951,
+   "titular": "Nace Garbarino",
+   "dato": "Cerró sus locales setenta años después.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-084.mp3?h=703f7f88"
+  },
+  {
+   "id": "hechos-marcas-085",
+   "mazo": "hechos-marcas",
+   "titulo": "La Anónima",
+   "anio": 1908,
+   "titular": "Nace el supermercado La Anónima en la Patagonia",
+   "dato": "El nombre completo era Sociedad Anónima Importadora y Exportadora de la Patagonia.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-085.mp3?h=c7e475eb"
+  },
+  {
+   "id": "hechos-marcas-086",
+   "mazo": "hechos-marcas",
+   "titulo": "Manaos",
+   "anio": 2004,
+   "titular": "Nace la gaseosa Manaos",
+   "dato": "Es de La Matanza. El nombre es brasileño porque el dueño antes distribuía una gaseosa de Brasil.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-086.mp3?h=0997f07b"
+  },
+  {
+   "id": "hechos-marcas-087",
+   "mazo": "hechos-marcas",
+   "titulo": "Despegar",
+   "anio": 1999,
+   "titular": "Nace Despegar",
+   "dato": "La fundaron cinco argentinos que estudiaban en el exterior.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-087.mp3?h=30fcb328"
+  },
+  {
+   "id": "hechos-marcas-088",
+   "mazo": "hechos-marcas",
+   "titulo": "Globant",
+   "anio": 2003,
+   "titular": "Cuatro amigos fundan Globant en Buenos Aires",
+   "dato": "La idea la charlaron en un bar.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-088.mp3?h=ff203e8b"
+  },
+  {
+   "id": "hechos-marcas-089",
+   "mazo": "hechos-marcas",
+   "titulo": "Topper",
+   "anio": 1975,
+   "titular": "Alpargatas lanza las zapatillas Topper",
+   "dato": "Les pusieron el nombre del perro del presidente de la empresa.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-089.mp3?h=d0c0f9ef"
+  },
+  {
+   "id": "hechos-marcas-090",
+   "mazo": "hechos-marcas",
+   "titulo": "Nace Lego",
+   "anio": 1932,
+   "titular": "Un carpintero danés funda Lego",
+   "dato": "Empezó con juguetes de madera. Los ladrillitos llegaron muchos años después.",
+   "fuera": false,
+   "voz": "voz/hechos-marcas-090.mp3?h=b439c568"
+  },
+  {
    "id": "hechos-memes-001",
    "mazo": "hechos-memes",
    "titulo": "El vestido",
@@ -14412,7 +16124,7 @@
    "anio": 2020,
    "titular": "Todo el país mira el primer «Masterchef Celebrity»",
    "dato": "Lo ganó Claudia Villafañe.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-memes-044.mp3?h=dfa0e5f5",
    "decir": "Todo el país mira el primer «Mástershef Selébriti»"
   },
@@ -19647,6 +21359,3141 @@
    "voz": "voz/hechos-papelones-050.mp3?h=6ff345ac"
   },
   {
+   "id": "hechos-peliculas-animadas-001",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Blancanieves",
+   "anio": 1937,
+   "titular": "Disney estrena «Blancanieves y los siete enanitos», la de dibujos animados",
+   "dato": "Fue su primer largometraje.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-001.mp3?h=c4dc24a8",
+   "decir": "Dísni estrena «Blancanieves y los siete enanitos», la de dibujos animados"
+  },
+  {
+   "id": "hechos-peliculas-animadas-002",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Toy Story",
+   "anio": 1995,
+   "titular": "Se estrena la primera «Toy Story», hecha toda por computadora",
+   "dato": "Es de Pixar.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-002.mp3?h=ff228df5",
+   "decir": "Se estrena la primera «Tói Estóri», hecha toda por computadora"
+  },
+  {
+   "id": "hechos-peliculas-animadas-003",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El Rey León",
+   "anio": 1994,
+   "titular": "Disney estrena «El Rey León» original, el de dibujos animados",
+   "dato": "«Hakuna matata».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-003.mp3?h=e8d67119",
+   "decir": "Dísni estrena «El Rey León» original, el de dibujos animados"
+  },
+  {
+   "id": "hechos-peliculas-animadas-004",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Shrek",
+   "anio": 2001,
+   "titular": "Se estrena la primera «Shrek»",
+   "dato": "Ganó el primer Oscar a mejor película animada.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-004.mp3?h=f5c6850b"
+  },
+  {
+   "id": "hechos-peliculas-animadas-005",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Buscando a Nemo",
+   "anio": 2003,
+   "titular": "Se estrena «Buscando a Nemo»",
+   "dato": "Dory tiene memoria de pez.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-005.mp3?h=65f9b1bc"
+  },
+  {
+   "id": "hechos-peliculas-animadas-006",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Frozen",
+   "anio": 2013,
+   "titular": "Disney estrena la primera «Frozen»",
+   "dato": "«Libre soy» sonaba en todas las casas con chicos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-006.mp3?h=1448c946",
+   "decir": "Dísni estrena la primera «Fróusen»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-007",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Pinocho",
+   "anio": 1940,
+   "titular": "Disney estrena «Pinocho», su segunda película animada",
+   "dato": "Pepito Grillo canta «When You Wish upon a Star».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-007.mp3?h=0fb1c04a",
+   "decir": "Dísni estrena «Pinocho», su segunda película animada"
+  },
+  {
+   "id": "hechos-peliculas-animadas-008",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Dumbo",
+   "anio": 1941,
+   "titular": "Se estrena «Dumbo», el elefantito que vuela",
+   "dato": "Dura apenas una hora y minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-008.mp3?h=3293afa2",
+   "decir": "Se estrena «Dámbo», el elefantito que vuela"
+  },
+  {
+   "id": "hechos-peliculas-animadas-009",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Bambi",
+   "anio": 1942,
+   "titular": "Se estrena «Bambi»",
+   "dato": "Los dibujantes llevaron ciervitos de verdad al estudio para copiarlos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-009.mp3?h=3bc0d063",
+   "decir": "Se estrena «Bámbi»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-010",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La Cenicienta",
+   "anio": 1950,
+   "titular": "Disney estrena «La Cenicienta»",
+   "dato": "Salvó al estudio de la quiebra.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-010.mp3?h=b37b63d5",
+   "decir": "Dísni estrena «La Cenicienta»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-011",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Peter Pan",
+   "anio": 1953,
+   "titular": "Disney estrena «Peter Pan»",
+   "dato": "Campanita no habla: suena como una campanita.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-011.mp3?h=483a8c79",
+   "decir": "Dísni estrena «Píter Pan»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-012",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La dama y el vagabundo",
+   "anio": 1955,
+   "titular": "Se estrena «La dama y el vagabundo», la de los fideos compartidos",
+   "dato": "A Walt Disney la escena de los fideos no lo convencía.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-012.mp3?h=fbd980e0"
+  },
+  {
+   "id": "hechos-peliculas-animadas-013",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La bella durmiente",
+   "anio": 1959,
+   "titular": "Disney estrena «La bella durmiente»",
+   "dato": "Aurora aparece en pantalla menos de veinte minutos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-013.mp3?h=1937081f",
+   "decir": "Dísni estrena «La bella durmiente»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-014",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "101 dálmatas",
+   "anio": 1961,
+   "titular": "Se estrena la película animada de los 101 dálmatas",
+   "dato": "Usaron fotocopiadoras para no dibujar todas las manchas a mano.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-014.mp3?h=52a7936c"
+  },
+  {
+   "id": "hechos-peliculas-animadas-015",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El libro de la selva",
+   "anio": 1967,
+   "titular": "Disney estrena la película animada «El libro de la selva»",
+   "dato": "Fue la última que supervisó Walt Disney.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-015.mp3?h=98b1b682",
+   "decir": "Dísni estrena la película animada «El libro de la selva»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-016",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Los Aristogatos",
+   "anio": 1970,
+   "titular": "Se estrena «Los Aristogatos»",
+   "dato": "Todos quieren ser gatos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-016.mp3?h=a5d67da5"
+  },
+  {
+   "id": "hechos-peliculas-animadas-017",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Robin Hood",
+   "anio": 1973,
+   "titular": "Disney estrena la «Robin Hood» del zorro",
+   "dato": "Los personajes son todos animales.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-017.mp3?h=f33fda2b",
+   "decir": "Dísni estrena la «Robin Hood» del zorro"
+  },
+  {
+   "id": "hechos-peliculas-animadas-018",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El zorro y el sabueso",
+   "anio": 1981,
+   "titular": "Se estrena «El zorro y el sabueso»",
+   "dato": "Tim Burton trabajó como dibujante.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-018.mp3?h=7cc07a97"
+  },
+  {
+   "id": "hechos-peliculas-animadas-019",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Fievel",
+   "anio": 1986,
+   "titular": "Se estrena «Un cuento americano», la del ratoncito Fievel",
+   "dato": "La produjo Steven Spielberg.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-019.mp3?h=cdd6f43a",
+   "decir": "Se estrena «Un cuento americano», la del ratoncito Fáivel"
+  },
+  {
+   "id": "hechos-peliculas-animadas-020",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El valle encantado",
+   "anio": 1988,
+   "titular": "Se estrena la primera «En busca del valle encantado», la de los dinosaurios bebés",
+   "dato": "Hicieron más de diez secuelas.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-020.mp3?h=a53cdf72"
+  },
+  {
+   "id": "hechos-peliculas-animadas-021",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Roger Rabbit",
+   "anio": 1988,
+   "titular": "Se estrena «¿Quién engañó a Roger Rabbit?»",
+   "dato": "Mickey y Bugs Bunny aparecen juntos en la misma escena.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-021.mp3?h=d5aa3676",
+   "decir": "Se estrena «¿Quién engañó a Róyer Rábit?»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-022",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Akira",
+   "anio": 1988,
+   "titular": "Se estrena en Japón «Akira»",
+   "dato": "La escena de la moto derrapando la copiaron cientos de películas.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-022.mp3?h=245afaa5",
+   "decir": "Se estrena en Japón «Akíra»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-023",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Mi vecino Totoro",
+   "anio": 1988,
+   "titular": "Se estrena en Japón «Mi vecino Totoro»",
+   "dato": "Totoro es el logo del estudio Ghibli.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-023.mp3?h=0f9faf3f",
+   "decir": "Se estrena en Japón «Mi vecino Tótoro»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-024",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La Sirenita",
+   "anio": 1989,
+   "titular": "Disney estrena «La Sirenita»",
+   "dato": "Con ella empezó la segunda época dorada de Disney.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-024.mp3?h=7d801e93",
+   "decir": "Dísni estrena «La Sirenita»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-025",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La Bella y la Bestia",
+   "anio": 1991,
+   "titular": "Disney estrena la película animada «La Bella y la Bestia»",
+   "dato": "Fue la primera animada nominada al Oscar a mejor película.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-025.mp3?h=b4628a15",
+   "decir": "Dísni estrena la película animada «La Bella y la Bestia»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-026",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Aladdín",
+   "anio": 1992,
+   "titular": "Disney estrena la película animada «Aladdín»",
+   "dato": "Robin Williams improvisó buena parte de lo que dice el Genio.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-026.mp3?h=b4b6bd03",
+   "decir": "Dísni estrena la película animada «Aladín»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-027",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El extraño mundo de Jack",
+   "anio": 1993,
+   "titular": "Se estrena «El extraño mundo de Jack»",
+   "dato": "La idea es de Tim Burton, pero la dirigió Henry Selick.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-027.mp3?h=4e033af6"
+  },
+  {
+   "id": "hechos-peliculas-animadas-028",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Pocahontas",
+   "anio": 1995,
+   "titular": "Disney estrena «Pocahontas»",
+   "dato": "Ganó el Oscar por la canción «Colores en el viento».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-028.mp3?h=710a7da8",
+   "decir": "Dísni estrena «Pocahontas»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-029",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Space Jam",
+   "anio": 1996,
+   "titular": "Se estrena la primera «Space Jam», con Michael Jordan y Bugs Bunny",
+   "dato": "Jordan entrenaba en una cancha armada en el estudio.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-029.mp3?h=036b6ed3",
+   "decir": "Se estrena la primera «Spéis Yam», con Máicol Yórdan y Bags Báni"
+  },
+  {
+   "id": "hechos-peliculas-animadas-030",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El jorobado de Notre Dame",
+   "anio": 1996,
+   "titular": "Disney estrena «El jorobado de Notre Dame»",
+   "dato": "Las gárgolas que hablan se llaman Víctor, Hugo y Laverne.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-030.mp3?h=817a954b",
+   "decir": "Dísni estrena «El jorobado de Nótre Dam»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-031",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Hércules",
+   "anio": 1997,
+   "titular": "Disney estrena «Hércules»",
+   "dato": "Danny DeVito le puso la voz a Filoctetes.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-031.mp3?h=2cfe9444",
+   "decir": "Dísni estrena «Hércules»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-032",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Anastasia",
+   "anio": 1997,
+   "titular": "Se estrena la película animada «Anastasia»",
+   "dato": "No era de Disney, aunque todos lo creían.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-032.mp3?h=f4395611"
+  },
+  {
+   "id": "hechos-peliculas-animadas-033",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Dibu, la película",
+   "anio": 1997,
+   "titular": "Se estrena la primera película de Dibu, el dibujito de «Mi familia es un dibujo»",
+   "dato": "Mezclaba actores con dibujos animados.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-033.mp3?h=be351bbf"
+  },
+  {
+   "id": "hechos-peliculas-animadas-034",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La princesa Mononoke",
+   "anio": 1997,
+   "titular": "Se estrena en Japón «La princesa Mononoke»",
+   "dato": "El director, Hayao Miyazaki, retocó miles de dibujos con sus manos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-034.mp3?h=afadd270"
+  },
+  {
+   "id": "hechos-peliculas-animadas-035",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Mulan",
+   "anio": 1998,
+   "titular": "Disney estrena la película animada «Mulan»",
+   "dato": "Se basa en una leyenda china muy antigua.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-035.mp3?h=c22aef08",
+   "decir": "Dísni estrena la película animada «Mulan»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-036",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Bichos",
+   "anio": 1998,
+   "titular": "Pixar estrena «Bichos»",
+   "dato": "Salió casi al mismo tiempo que «Hormiguitaz», y los estudios se pelearon.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-036.mp3?h=d9ceeb47"
+  },
+  {
+   "id": "hechos-peliculas-animadas-037",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El príncipe de Egipto",
+   "anio": 1998,
+   "titular": "Se estrena «El príncipe de Egipto», la historia animada de Moisés",
+   "dato": "Ganó el Oscar con una canción de Whitney Houston y Mariah Carey.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-037.mp3?h=578f151c"
+  },
+  {
+   "id": "hechos-peliculas-animadas-038",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La película de Pokémon",
+   "anio": 1998,
+   "titular": "Se estrena en Japón la primera película de Pokémon",
+   "dato": "La del Mewtwo, que hizo llorar a todos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-038.mp3?h=94ee2907"
+  },
+  {
+   "id": "hechos-peliculas-animadas-039",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Tarzán",
+   "anio": 1999,
+   "titular": "Disney estrena la película animada «Tarzán»",
+   "dato": "La música es de Phil Collins, que la cantó también en castellano.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-039.mp3?h=cd3617b6",
+   "decir": "Dísni estrena la película animada «Tarsán»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-040",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Toy Story 2",
+   "anio": 1999,
+   "titular": "Se estrena «Toy Story 2»",
+   "dato": "Casi la pierden: alguien borró los archivos y se salvó por una copia que estaba en una casa.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-040.mp3?h=7e856c7f",
+   "decir": "Se estrena «Tói Estóri 2»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-041",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Manuelita",
+   "anio": 1999,
+   "titular": "Se estrena la película animada de Manuelita, la tortuga de Pehuajó",
+   "dato": "La dirigió García Ferré y la mandaron a los Oscar.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-041.mp3?h=561af4c4"
+  },
+  {
+   "id": "hechos-peliculas-animadas-042",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El gigante de hierro",
+   "anio": 1999,
+   "titular": "Se estrena «El gigante de hierro»",
+   "dato": "Vin Diesel le puso la voz al robot.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-042.mp3?h=4cd57fc7"
+  },
+  {
+   "id": "hechos-peliculas-animadas-043",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Pollitos en fuga",
+   "anio": 2000,
+   "titular": "Se estrena la primera «Pollitos en fuga»",
+   "dato": "Está hecha con muñecos de plastilina.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-043.mp3?h=3685b4f5"
+  },
+  {
+   "id": "hechos-peliculas-animadas-044",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Las locuras del emperador",
+   "anio": 2000,
+   "titular": "Disney estrena «Las locuras del emperador», la del emperador convertido en llama",
+   "dato": "Iba a ser un drama musical y terminó siendo una comedia.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-044.mp3?h=05df3557",
+   "decir": "Dísni estrena «Las locuras del emperador», la del emperador convertido en llama"
+  },
+  {
+   "id": "hechos-peliculas-animadas-045",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Monsters, Inc.",
+   "anio": 2001,
+   "titular": "Se estrena la primera «Monsters, Inc.»",
+   "dato": "Sulley tiene más de dos millones de pelos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-045.mp3?h=18f2d1cc",
+   "decir": "Se estrena la primera «Mónsters Ink»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-046",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El viaje de Chihiro",
+   "anio": 2001,
+   "titular": "Se estrena en Japón «El viaje de Chihiro»",
+   "dato": "Ganó el Oscar y durante casi veinte años fue la más vista de Japón.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-046.mp3?h=175389b4"
+  },
+  {
+   "id": "hechos-peliculas-animadas-047",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Lilo & Stitch",
+   "anio": 2002,
+   "titular": "Disney estrena la película animada «Lilo & Stitch»",
+   "dato": "«Ohana significa familia».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-047.mp3?h=5141f2f1",
+   "decir": "Dísni estrena la película animada «Lílo y Stich»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-048",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La era de hielo",
+   "anio": 2002,
+   "titular": "Se estrena la primera «La era de hielo»",
+   "dato": "La ardilla Scrat iba a tener una sola escena.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-048.mp3?h=bd16daa6"
+  },
+  {
+   "id": "hechos-peliculas-animadas-049",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Spirit",
+   "anio": 2002,
+   "titular": "Se estrena «Spirit», la del caballo salvaje",
+   "dato": "Los caballos no hablan en toda la película.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-049.mp3?h=ed05779e",
+   "decir": "Se estrena «Spírit», la del caballo salvaje"
+  },
+  {
+   "id": "hechos-peliculas-animadas-050",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Tierra de osos",
+   "anio": 2003,
+   "titular": "Disney estrena «Tierra de osos»",
+   "dato": "Es la historia de un joven convertido en oso.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-050.mp3?h=24db2b24",
+   "decir": "Dísni estrena «Tierra de osos»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-051",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Los Increíbles",
+   "anio": 2004,
+   "titular": "Se estrena la primera «Los Increíbles»",
+   "dato": "El director le puso la voz a Edna Moda.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-051.mp3?h=018bca3f"
+  },
+  {
+   "id": "hechos-peliculas-animadas-052",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Shrek 2",
+   "anio": 2004,
+   "titular": "Se estrena «Shrek 2», la que presenta al Gato con Botas",
+   "dato": "Antonio Banderas hizo la voz en inglés y en castellano.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-052.mp3?h=0d6f589d"
+  },
+  {
+   "id": "hechos-peliculas-animadas-053",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Patoruzito",
+   "anio": 2004,
+   "titular": "Se estrena la primera película animada de Patoruzito",
+   "dato": "Fue una de las películas argentinas más vistas de ese año.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-053.mp3?h=f020b89b"
+  },
+  {
+   "id": "hechos-peliculas-animadas-054",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Bob Esponja, la película",
+   "anio": 2004,
+   "titular": "Se estrena la primera película de Bob Esponja",
+   "dato": "David Hasselhoff los lleva a pasear.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-054.mp3?h=a4033ed9"
+  },
+  {
+   "id": "hechos-peliculas-animadas-055",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El Expreso Polar",
+   "anio": 2004,
+   "titular": "Se estrena «El Expreso Polar»",
+   "dato": "Tom Hanks hace seis personajes.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-055.mp3?h=db5117fb"
+  },
+  {
+   "id": "hechos-peliculas-animadas-056",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Madagascar",
+   "anio": 2005,
+   "titular": "Se estrena la primera «Madagascar»",
+   "dato": "«Yo quiero mover el bote».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-056.mp3?h=f26a1b62"
+  },
+  {
+   "id": "hechos-peliculas-animadas-057",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El cadáver de la novia",
+   "anio": 2005,
+   "titular": "Se estrena «El cadáver de la novia», de Tim Burton",
+   "dato": "Está hecha con muñecos, foto por foto.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-057.mp3?h=1ac891b1"
+  },
+  {
+   "id": "hechos-peliculas-animadas-058",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Cars",
+   "anio": 2006,
+   "titular": "Se estrena la primera «Cars»",
+   "dato": "El Rayo McQueen aprende a frenar.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-058.mp3?h=adac93c8"
+  },
+  {
+   "id": "hechos-peliculas-animadas-059",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Happy Feet",
+   "anio": 2006,
+   "titular": "Se estrena la primera «Happy Feet», la del pingüino que baila",
+   "dato": "La dirigió George Miller, el de «Mad Max».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-059.mp3?h=36d151b1",
+   "decir": "Se estrena la primera «Jápi Fit», la del pingüino que baila"
+  },
+  {
+   "id": "hechos-peliculas-animadas-060",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Ratatouille",
+   "anio": 2007,
+   "titular": "Se estrena «Ratatouille», la de la rata cocinera",
+   "dato": "Los animadores tomaron clases de cocina.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-060.mp3?h=b4c70c79",
+   "decir": "Se estrena «Ratatúi», la de la rata cocinera"
+  },
+  {
+   "id": "hechos-peliculas-animadas-061",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Los Simpson, la película",
+   "anio": 2007,
+   "titular": "Se estrena la película de los Simpson",
+   "dato": "Spider-Cerdo, Spider-Cerdo…",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-061.mp3?h=ccd187fa"
+  },
+  {
+   "id": "hechos-peliculas-animadas-062",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Kung Fu Panda",
+   "anio": 2008,
+   "titular": "Se estrena la primera «Kung Fu Panda»",
+   "dato": "Jack Black le pone la voz a Po.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-062.mp3?h=0334e728",
+   "decir": "Se estrena la primera «Kung Fu Pánda»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-063",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "WALL-E",
+   "anio": 2008,
+   "titular": "Se estrena «WALL-E», la del robot que junta basura",
+   "dato": "En la primera media hora casi no hay diálogos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-063.mp3?h=829a5ed5",
+   "decir": "Se estrena «Uáli», la del robot que junta basura"
+  },
+  {
+   "id": "hechos-peliculas-animadas-064",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Bolt",
+   "anio": 2008,
+   "titular": "Disney estrena «Bolt», la del perro actor",
+   "dato": "John Travolta le pone la voz.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-064.mp3?h=0274a47d",
+   "decir": "Dísni estrena «Bolt», la del perro actor"
+  },
+  {
+   "id": "hechos-peliculas-animadas-065",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Up",
+   "anio": 2009,
+   "titular": "Se estrena «Up», la de la casa con globos",
+   "dato": "La primera parte hizo llorar a todo el cine.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-065.mp3?h=d879018d",
+   "decir": "Se estrena «Ap», la de la casa con globos"
+  },
+  {
+   "id": "hechos-peliculas-animadas-066",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Coraline",
+   "anio": 2009,
+   "titular": "Se estrena «Coraline», la de los ojos de botones",
+   "dato": "Los pulóveres de los muñecos se tejieron a mano con agujas finitas.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-066.mp3?h=0e994a50",
+   "decir": "Se estrena «Córalain», la de los ojos de botones"
+  },
+  {
+   "id": "hechos-peliculas-animadas-067",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La princesa y el sapo",
+   "anio": 2009,
+   "titular": "Disney estrena «La princesa y el sapo»",
+   "dato": "Tiana fue la primera princesa negra de Disney.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-067.mp3?h=8072d6ee",
+   "decir": "Dísni estrena «La princesa y el sapo»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-068",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Lluvia de hamburguesas",
+   "anio": 2009,
+   "titular": "Se estrena la primera «Lluvia de hamburguesas»",
+   "dato": "Está basada en un libro infantil.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-068.mp3?h=815ec388"
+  },
+  {
+   "id": "hechos-peliculas-animadas-069",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Mi villano favorito",
+   "anio": 2010,
+   "titular": "Se estrena la primera «Mi villano favorito», con Gru y los Minions",
+   "dato": "Los Minions hablan una mezcla inventada de varios idiomas.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-069.mp3?h=78191619"
+  },
+  {
+   "id": "hechos-peliculas-animadas-070",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Enredados",
+   "anio": 2010,
+   "titular": "Disney estrena «Enredados», la historia de Rapunzel",
+   "dato": "Fue una de las películas más caras de la historia.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-070.mp3?h=276e330b",
+   "decir": "Dísni estrena «Enredados», la historia de Rapunzel"
+  },
+  {
+   "id": "hechos-peliculas-animadas-071",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Cómo entrenar a tu dragón",
+   "anio": 2010,
+   "titular": "Se estrena la primera «Cómo entrenar a tu dragón» animada",
+   "dato": "Chimuelo está inspirado en gatos y perros.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-071.mp3?h=df5d840e"
+  },
+  {
+   "id": "hechos-peliculas-animadas-072",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Toy Story 3",
+   "anio": 2010,
+   "titular": "Se estrena «Toy Story 3», la de la despedida de Andy",
+   "dato": "Fue la primera animada en pasar los mil millones de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-072.mp3?h=7e94b041",
+   "decir": "Se estrena «Tói Estóri 3», la de la despedida de Andy"
+  },
+  {
+   "id": "hechos-peliculas-animadas-073",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Megamente",
+   "anio": 2010,
+   "titular": "Se estrena «Megamente», el villano de cabeza azul",
+   "dato": "En inglés, la voz es de Will Ferrell.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-073.mp3?h=2c51f891"
+  },
+  {
+   "id": "hechos-peliculas-animadas-074",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Rango",
+   "anio": 2011,
+   "titular": "Se estrena «Rango», la del camaleón del Lejano Oeste",
+   "dato": "Johnny Depp le pone la voz.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-074.mp3?h=67d7c9bd"
+  },
+  {
+   "id": "hechos-peliculas-animadas-075",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Río",
+   "anio": 2011,
+   "titular": "Se estrena la primera «Río», la del guacamayo azul",
+   "dato": "El director es brasileño.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-075.mp3?h=87ebcded"
+  },
+  {
+   "id": "hechos-peliculas-animadas-076",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Valiente",
+   "anio": 2012,
+   "titular": "Se estrena «Valiente», la de la princesa pelirroja y arquera",
+   "dato": "Hicieron un programa especial para animarle los rulos.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-076.mp3?h=10cb1364"
+  },
+  {
+   "id": "hechos-peliculas-animadas-077",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Ralph, el demoledor",
+   "anio": 2012,
+   "titular": "Se estrena la primera «Ralph, el demoledor»",
+   "dato": "Aparecen personajes de videojuegos de verdad, como Sonic.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-077.mp3?h=58ad52ef",
+   "decir": "Se estrena la primera «Ralf, el demoledor»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-078",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Metegol",
+   "anio": 2013,
+   "titular": "Se estrena «Metegol», la película animada de Campanella",
+   "dato": "Está basada en un cuento de Fontanarrosa.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-078.mp3?h=1965a095"
+  },
+  {
+   "id": "hechos-peliculas-animadas-079",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Monsters University",
+   "anio": 2013,
+   "titular": "Se estrena «Monsters University»",
+   "dato": "Cuenta cómo se conocieron Mike y Sulley.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-079.mp3?h=22315e43",
+   "decir": "Se estrena «Mónsters Iunivérsiti»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-080",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La película de Lego",
+   "anio": 2014,
+   "titular": "Se estrena la primera película de Lego",
+   "dato": "«Todo es increíble».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-080.mp3?h=934a8bb1"
+  },
+  {
+   "id": "hechos-peliculas-animadas-081",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Grandes héroes",
+   "anio": 2014,
+   "titular": "Disney estrena «Grandes héroes», con el robot inflable Baymax",
+   "dato": "Está basada en una historieta de Marvel.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-081.mp3?h=c448894f",
+   "decir": "Dísni estrena «Grandes héroes», con el robot inflable Béimax"
+  },
+  {
+   "id": "hechos-peliculas-animadas-082",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Intensamente",
+   "anio": 2015,
+   "titular": "Se estrena la primera «Intensamente»",
+   "dato": "Alegría, Tristeza, Furia, Temor y Desagrado.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-082.mp3?h=6bad9818"
+  },
+  {
+   "id": "hechos-peliculas-animadas-083",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Los Minions",
+   "anio": 2015,
+   "titular": "Los Minions estrenan su primera película propia",
+   "dato": "Buscan un villano al que servir.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-083.mp3?h=48b06b9a"
+  },
+  {
+   "id": "hechos-peliculas-animadas-084",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Zootopia",
+   "anio": 2016,
+   "titular": "Se estrena la primera «Zootopia»",
+   "dato": "Los perezosos atienden en la oficina de tránsito.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-084.mp3?h=8018d6a6",
+   "decir": "Se estrena la primera «Zutópia»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-085",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Moana",
+   "anio": 2016,
+   "titular": "Disney estrena la primera «Moana»",
+   "dato": "En Italia le cambiaron el nombre.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-085.mp3?h=0704236f",
+   "decir": "Dísni estrena la primera «Moana»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-086",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Buscando a Dory",
+   "anio": 2016,
+   "titular": "Se estrena «Buscando a Dory»",
+   "dato": "Llegó trece años después que la primera.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-086.mp3?h=b2ad4523"
+  },
+  {
+   "id": "hechos-peliculas-animadas-087",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Coco",
+   "anio": 2017,
+   "titular": "Se estrena «Coco», la del Día de los Muertos",
+   "dato": "En México fue la película más vista hasta ese momento.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-087.mp3?h=8e2944d6"
+  },
+  {
+   "id": "hechos-peliculas-animadas-088",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Un jefe en pañales",
+   "anio": 2017,
+   "titular": "Se estrena la primera «Un jefe en pañales»",
+   "dato": "La voz del bebé, en inglés, es de Alec Baldwin.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-088.mp3?h=1ff27c00"
+  },
+  {
+   "id": "hechos-peliculas-animadas-089",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Spider-Verse",
+   "anio": 2018,
+   "titular": "Se estrena la primera «Spider-Man: Un nuevo universo»",
+   "dato": "Ganó el Oscar a mejor película animada.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-089.mp3?h=592764af",
+   "decir": "Se estrena la primera «Espáiderman: Un nuevo universo»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-090",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Klaus",
+   "anio": 2019,
+   "titular": "Netflix estrena «Klaus», su primera película animada propia",
+   "dato": "La dirigió un español.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-090.mp3?h=2b52404f",
+   "decir": "Nétflix estrena «Klaus», su primera película animada propia"
+  },
+  {
+   "id": "hechos-peliculas-animadas-091",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Toy Story 4",
+   "anio": 2019,
+   "titular": "Se estrena «Toy Story 4», con el tenedor Forky",
+   "dato": "Keanu Reeves le pone la voz al motociclista.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-091.mp3?h=99f90037",
+   "decir": "Se estrena «Tói Estóri 4», con el tenedor Fórki"
+  },
+  {
+   "id": "hechos-peliculas-animadas-092",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Encanto",
+   "anio": 2021,
+   "titular": "Disney estrena «Encanto», la de la familia Madrigal",
+   "dato": "No se habla de Bruno.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-092.mp3?h=1c0d71bb",
+   "decir": "Dísni estrena «Encanto», la de la familia Madrigal"
+  },
+  {
+   "id": "hechos-peliculas-animadas-093",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Luca",
+   "anio": 2021,
+   "titular": "Pixar estrena «Luca», la de los monstruos marinos en Italia",
+   "dato": "Transcurre en la Riviera italiana.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-093.mp3?h=a6387e3b"
+  },
+  {
+   "id": "hechos-peliculas-animadas-094",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El Gato con Botas 2",
+   "anio": 2022,
+   "titular": "Se estrena «El Gato con Botas: el último deseo»",
+   "dato": "El Lobo asustó hasta a los grandes.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-094.mp3?h=a80ed523"
+  },
+  {
+   "id": "hechos-peliculas-animadas-095",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Super Mario, la película",
+   "anio": 2023,
+   "titular": "Se estrena la película animada de Super Mario",
+   "dato": "En inglés, Mario es Chris Pratt.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-095.mp3?h=7115fdac"
+  },
+  {
+   "id": "hechos-peliculas-animadas-096",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Elementos",
+   "anio": 2023,
+   "titular": "Pixar estrena «Elementos»",
+   "dato": "Fuego y agua se enamoran.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-096.mp3?h=818e9150"
+  },
+  {
+   "id": "hechos-peliculas-animadas-097",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Intensamente 2",
+   "anio": 2024,
+   "titular": "Se estrena «Intensamente 2», con Ansiedad",
+   "dato": "Fue la película más vista de ese año en el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-097.mp3?h=1f49bbcf"
+  },
+  {
+   "id": "hechos-peliculas-animadas-098",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Flow",
+   "anio": 2024,
+   "titular": "Se estrena «Flow», la del gato en la inundación",
+   "dato": "Es de Letonia, no tiene diálogos y ganó el Oscar.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-098.mp3?h=440961fd"
+  },
+  {
+   "id": "hechos-peliculas-animadas-099",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Robot salvaje",
+   "anio": 2024,
+   "titular": "Se estrena «Robot salvaje»",
+   "dato": "Una robot cría a un gansito.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-099.mp3?h=90b4df7f"
+  },
+  {
+   "id": "hechos-peliculas-animadas-100",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Las guerreras K-pop",
+   "anio": 2025,
+   "titular": "Netflix estrena «Las guerreras k-pop»",
+   "dato": "Fue la película más vista de la historia de Netflix.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-100.mp3?h=7a645bba",
+   "decir": "Nétflix estrena «Las guerreras kéi pop»"
+  },
+  {
+   "id": "hechos-peliculas-animadas-101",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La primera animada, argentina",
+   "anio": 1917,
+   "titular": "Se estrena en Buenos Aires «El apóstol», el primer largometraje animado del mundo",
+   "dato": "La hizo Quirino Cristiani. No quedó ninguna copia.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-101.mp3?h=5d28f319"
+  },
+  {
+   "id": "hechos-peliculas-animadas-102",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "El submarino amarillo",
+   "anio": 1968,
+   "titular": "Se estrena «El submarino amarillo», la película animada de los Beatles",
+   "dato": "Las voces las hicieron actores: los Beatles aparecen solo al final.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-102.mp3?h=5c79018b",
+   "decir": "Se estrena «El submarino amarillo», la película animada de los Bítels"
+  },
+  {
+   "id": "hechos-peliculas-animadas-103",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Trapito",
+   "anio": 1975,
+   "titular": "Se estrena «Trapito», la película del espantapájaros de García Ferré",
+   "dato": "Es un espantapájaros triste que sale a conocer el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-103.mp3?h=46350389"
+  },
+  {
+   "id": "hechos-peliculas-animadas-104",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "Fantasía",
+   "anio": 1940,
+   "titular": "Disney estrena «Fantasía», la de Mickey aprendiz de brujo",
+   "dato": "Es puro dibujo animado con música clásica.",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-104.mp3?h=db51f217",
+   "decir": "Dísni estrena «Fantasía», la de Míqui aprendiz de brujo"
+  },
+  {
+   "id": "hechos-peliculas-animadas-105",
+   "mazo": "hechos-peliculas-animadas",
+   "titulo": "La tumba de las luciérnagas",
+   "anio": 1988,
+   "titular": "Se estrena en Japón «La tumba de las luciérnagas»",
+   "dato": "En Japón la daban en función doble con «Totoro».",
+   "fuera": false,
+   "voz": "voz/hechos-peliculas-animadas-105.mp3?h=f52553f4"
+  },
+  {
+   "id": "hechos-personajes-001",
+   "mazo": "hechos-personajes",
+   "titulo": "Mafalda",
+   "anio": 1964,
+   "titular": "Sale la primera tira de Mafalda",
+   "dato": "Quino la había pensado para una publicidad de electrodomésticos.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-001.mp3?h=ca20130f"
+  },
+  {
+   "id": "hechos-personajes-002",
+   "mazo": "hechos-personajes",
+   "titulo": "Patoruzú",
+   "anio": 1928,
+   "titular": "Aparece por primera vez Patoruzú",
+   "dato": "Lo creó Dante Quinterno.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-002.mp3?h=35c43635"
+  },
+  {
+   "id": "hechos-personajes-003",
+   "mazo": "hechos-personajes",
+   "titulo": "Snoopy",
+   "anio": 1950,
+   "titular": "Sale la primera tira de Snoopy y Charlie Brown",
+   "dato": "En inglés se llama «Peanuts».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-003.mp3?h=e2a22b7d",
+   "decir": "Sale la primera tira de Esnúpi y Chárli Bráun"
+  },
+  {
+   "id": "hechos-personajes-004",
+   "mazo": "hechos-personajes",
+   "titulo": "Garfield",
+   "anio": 1978,
+   "titular": "Sale la primera tira de Garfield",
+   "dato": "Odia los lunes y ama la lasaña.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-004.mp3?h=a9d5ab7b",
+   "decir": "Sale la primera tira de Gárfild"
+  },
+  {
+   "id": "hechos-personajes-005",
+   "mazo": "hechos-personajes",
+   "titulo": "Superman",
+   "anio": 1938,
+   "titular": "Aparece Superman en una historieta por primera vez",
+   "dato": "La revista costaba diez centavos.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-005.mp3?h=ded319a7",
+   "decir": "Aparece Súperman en una historieta por primera vez"
+  },
+  {
+   "id": "hechos-personajes-006",
+   "mazo": "hechos-personajes",
+   "titulo": "Batman",
+   "anio": 1939,
+   "titular": "Aparece Batman en una historieta por primera vez",
+   "dato": "Un año después llegó Robin.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-006.mp3?h=143e7ed0",
+   "decir": "Aparece Bátman en una historieta por primera vez"
+  },
+  {
+   "id": "hechos-personajes-007",
+   "mazo": "hechos-personajes",
+   "titulo": "La Mujer Maravilla",
+   "anio": 1941,
+   "titular": "Aparece la Mujer Maravilla en una historieta por primera vez",
+   "dato": "La creó un psicólogo.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-007.mp3?h=b1af460a"
+  },
+  {
+   "id": "hechos-personajes-008",
+   "mazo": "hechos-personajes",
+   "titulo": "El Hombre Araña",
+   "anio": 1962,
+   "titular": "Aparece el Hombre Araña en una historieta por primera vez",
+   "dato": "Lo crearon Stan Lee y Steve Ditko.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-008.mp3?h=30eb39a7"
+  },
+  {
+   "id": "hechos-personajes-009",
+   "mazo": "hechos-personajes",
+   "titulo": "Nace Barbie",
+   "anio": 1959,
+   "titular": "Sale la muñeca Barbie",
+   "dato": "Su nombre completo es Barbara Millicent Roberts.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-009.mp3?h=3adfda96",
+   "decir": "Sale la muñeca Bárbi"
+  },
+  {
+   "id": "hechos-personajes-010",
+   "mazo": "hechos-personajes",
+   "titulo": "Mickey Mouse",
+   "anio": 1928,
+   "titular": "Mickey debuta en el cine silbando al timón de un barco a vapor",
+   "dato": "El corto se llamaba «Steamboat Willie». Walt Disney le hacía la voz.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-010.mp3?h=c6e75346",
+   "decir": "Míqui debuta en el cine silbando al timón de un barco a vapor"
+  },
+  {
+   "id": "hechos-personajes-011",
+   "mazo": "hechos-personajes",
+   "titulo": "Tribilín",
+   "anio": 1932,
+   "titular": "Aparece Tribilín, el perro torpe amigo de Mickey",
+   "dato": "En el primer corto era un viejo con barba que comía maníes en el público.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-011.mp3?h=9193e2fc",
+   "decir": "Aparece Tribilín, el perro torpe amigo de Míqui"
+  },
+  {
+   "id": "hechos-personajes-012",
+   "mazo": "hechos-personajes",
+   "titulo": "El Pato Donald",
+   "anio": 1934,
+   "titular": "Aparece el Pato Donald, con su traje de marinero y su mal humor",
+   "dato": "Debutó en «La gallinita sabia».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-012.mp3?h=14a6a76b",
+   "decir": "Aparece el Pato Dónald, con su traje de marinero y su mal humor"
+  },
+  {
+   "id": "hechos-personajes-013",
+   "mazo": "hechos-personajes",
+   "titulo": "Pluto",
+   "anio": 1930,
+   "titular": "Aparece por primera vez el perro de Mickey, que después se llamó Pluto",
+   "dato": "Al principio era un sabueso sin nombre.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-013.mp3?h=75202775",
+   "decir": "Aparece por primera vez el perro de Míqui, que después se llamó Pluto"
+  },
+  {
+   "id": "hechos-personajes-014",
+   "mazo": "hechos-personajes",
+   "titulo": "Rico McPato",
+   "anio": 1947,
+   "titular": "Aparece Rico McPato, el tío millonario del Pato Donald",
+   "dato": "Nada en una pileta llena de monedas.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-014.mp3?h=45800546",
+   "decir": "Aparece Rico McPato, el tío millonario del Pato Dónald"
+  },
+  {
+   "id": "hechos-personajes-015",
+   "mazo": "hechos-personajes",
+   "titulo": "Chip y Dale",
+   "anio": 1943,
+   "titular": "Aparecen las ardillas Chip y Dale",
+   "dato": "El nombre es un juego de palabras con los muebles Chippendale.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-015.mp3?h=af193c0d"
+  },
+  {
+   "id": "hechos-personajes-016",
+   "mazo": "hechos-personajes",
+   "titulo": "Popeye",
+   "anio": 1929,
+   "titular": "Aparece Popeye, el marinero que se hace fuerte comiendo espinaca",
+   "dato": "Empezó como personaje secundario de una historieta que ya llevaba diez años.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-016.mp3?h=aa820df6",
+   "decir": "Aparece Popéie, el marinero que se hace fuerte comiendo espinaca"
+  },
+  {
+   "id": "hechos-personajes-017",
+   "mazo": "hechos-personajes",
+   "titulo": "Betty Boop",
+   "anio": 1930,
+   "titular": "Aparece Betty Boop, la primera estrella de los dibujos con minifalda",
+   "dato": "Al principio tenía orejas de perro.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-017.mp3?h=134b152d",
+   "decir": "Aparece Béti Bup, la primera estrella de los dibujos con minifalda"
+  },
+  {
+   "id": "hechos-personajes-018",
+   "mazo": "hechos-personajes",
+   "titulo": "El Gato Félix",
+   "anio": 1919,
+   "titular": "Debuta el Gato Félix en el cine mudo",
+   "dato": "Fue la primera gran estrella de los dibujos animados.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-018.mp3?h=3d974d8e"
+  },
+  {
+   "id": "hechos-personajes-019",
+   "mazo": "hechos-personajes",
+   "titulo": "El cerdito Porky",
+   "anio": 1935,
+   "titular": "Aparece Porky, el cerdito tartamudo que dice «¡Eso es todo, amigos!»",
+   "dato": "Es el más antiguo de los Looney Tunes famosos.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-019.mp3?h=c8b49d8f",
+   "decir": "Aparece Pórki, el cerdito tartamudo que dice «¡Eso es todo, amigos!»"
+  },
+  {
+   "id": "hechos-personajes-020",
+   "mazo": "hechos-personajes",
+   "titulo": "El Pato Lucas",
+   "anio": 1937,
+   "titular": "Aparece el Pato Lucas, el pato negro más loco de los Looney Tunes",
+   "dato": "Debutó en un corto de Porky.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-020.mp3?h=6887e74e",
+   "decir": "Aparece el Pato Lucas, el pato negro más loco de los Lúni Tiuns"
+  },
+  {
+   "id": "hechos-personajes-021",
+   "mazo": "hechos-personajes",
+   "titulo": "Bugs Bunny",
+   "anio": 1940,
+   "titular": "Bugs Bunny debuta con la frase «¿Qué hay de nuevo, viejo?»",
+   "dato": "Tiene su estrella en el Paseo de la Fama de Hollywood.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-021.mp3?h=bea5fbd1",
+   "decir": "Bags Báni debuta con la frase «¿Qué hay de nuevo, viejo?»"
+  },
+  {
+   "id": "hechos-personajes-022",
+   "mazo": "hechos-personajes",
+   "titulo": "Piolín",
+   "anio": 1942,
+   "titular": "Aparece Piolín, el canarito que creyó ver un lindo gatito",
+   "dato": "En el primer corto era rosado y sin plumas.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-022.mp3?h=437c005c"
+  },
+  {
+   "id": "hechos-personajes-023",
+   "mazo": "hechos-personajes",
+   "titulo": "El Coyote y el Correcaminos",
+   "anio": 1949,
+   "titular": "El Coyote persigue por primera vez al Correcaminos",
+   "dato": "Las trampas marca ACME nunca le funcionan.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-023.mp3?h=8780576f"
+  },
+  {
+   "id": "hechos-personajes-024",
+   "mazo": "hechos-personajes",
+   "titulo": "Speedy González",
+   "anio": 1953,
+   "titular": "Aparece Speedy González, el ratón más veloz de todo México",
+   "dato": "¡Ándale, ándale! ¡Arriba, arriba!",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-024.mp3?h=2718daad"
+  },
+  {
+   "id": "hechos-personajes-025",
+   "mazo": "hechos-personajes",
+   "titulo": "El Demonio de Tasmania",
+   "anio": 1954,
+   "titular": "Aparece el Demonio de Tasmania, que gira como un tornado",
+   "dato": "En los años cincuenta salió en muy pocos cortos: se hizo famoso muchos años después.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-025.mp3?h=1749fa64"
+  },
+  {
+   "id": "hechos-personajes-026",
+   "mazo": "hechos-personajes",
+   "titulo": "Tom y Jerry",
+   "anio": 1940,
+   "titular": "Tom persigue por primera vez a Jerry",
+   "dato": "En ese primer corto el gato se llamaba Jasper.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-026.mp3?h=1349b5c4",
+   "decir": "Tom persigue por primera vez a Yérri"
+  },
+  {
+   "id": "hechos-personajes-027",
+   "mazo": "hechos-personajes",
+   "titulo": "El Pájaro Loco",
+   "anio": 1940,
+   "titular": "Aparece el Pájaro Loco con su risa inconfundible",
+   "dato": "En inglés se llama Woody Woodpecker.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-027.mp3?h=97adb3d4"
+  },
+  {
+   "id": "hechos-personajes-028",
+   "mazo": "hechos-personajes",
+   "titulo": "Droopy",
+   "anio": 1943,
+   "titular": "Aparece Droopy, el perro más tranquilo y triste de los dibujos",
+   "dato": "Lo creó Tex Avery.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-028.mp3?h=e74d7603",
+   "decir": "Aparece Drúpi, el perro más tranquilo y triste de los dibujos"
+  },
+  {
+   "id": "hechos-personajes-029",
+   "mazo": "hechos-personajes",
+   "titulo": "Gasparín",
+   "anio": 1945,
+   "titular": "Debuta en el cine Gasparín, el fantasma amigable",
+   "dato": "Quiere hacer amigos, pero todos salen corriendo.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-029.mp3?h=fdbb5e6a"
+  },
+  {
+   "id": "hechos-personajes-030",
+   "mazo": "hechos-personajes",
+   "titulo": "La Pantera Rosa",
+   "anio": 1963,
+   "titular": "La Pantera Rosa aparece en los títulos de una película con Peter Sellers",
+   "dato": "Gustó tanto que le hicieron su propia serie. En la película, la Pantera Rosa es un diamante.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-030.mp3?h=d4476824",
+   "decir": "La Pantera Rosa aparece en los títulos de una película con Píter Sélers"
+  },
+  {
+   "id": "hechos-personajes-031",
+   "mazo": "hechos-personajes",
+   "titulo": "El Oso Yogi",
+   "anio": 1958,
+   "titular": "Aparece el Oso Yogi, ladrón de canastas de pícnic",
+   "dato": "Vive en el parque Jellystone.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-031.mp3?h=efc02e62"
+  },
+  {
+   "id": "hechos-personajes-032",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Picapiedra",
+   "anio": 1960,
+   "titular": "Se estrena «Los Picapiedra», la familia de la Edad de Piedra",
+   "dato": "En inglés son los Flintstones.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-032.mp3?h=5e01c62b"
+  },
+  {
+   "id": "hechos-personajes-033",
+   "mazo": "hechos-personajes",
+   "titulo": "Don Gato",
+   "anio": 1961,
+   "titular": "Se estrena «Don Gato y su pandilla»",
+   "dato": "El doblaje mexicano lo hizo mucho más famoso en Latinoamérica que en su país.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-033.mp3?h=320874ab"
+  },
+  {
+   "id": "hechos-personajes-034",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Supersónicos",
+   "anio": 1962,
+   "titular": "Se estrena «Los Supersónicos», la familia del futuro",
+   "dato": "La historia transcurría cien años más adelante.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-034.mp3?h=749fbecd"
+  },
+  {
+   "id": "hechos-personajes-035",
+   "mazo": "hechos-personajes",
+   "titulo": "Scooby-Doo",
+   "anio": 1969,
+   "titular": "Se estrena la primera serie de Scooby-Doo, el gran danés miedoso",
+   "dato": "El nombre salió de una canción de Frank Sinatra.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-035.mp3?h=b3a12eaf",
+   "decir": "Se estrena la primera serie de Scúbi Du, el gran danés miedoso"
+  },
+  {
+   "id": "hechos-personajes-036",
+   "mazo": "hechos-personajes",
+   "titulo": "Hello Kitty",
+   "anio": 1974,
+   "titular": "Una empresa japonesa crea a Hello Kitty",
+   "dato": "Lo primero que se vendió fue un monederito.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-036.mp3?h=bdf317e9",
+   "decir": "Una empresa japonesa crea a Jélou Kíti"
+  },
+  {
+   "id": "hechos-personajes-037",
+   "mazo": "hechos-personajes",
+   "titulo": "Sonic",
+   "anio": 1991,
+   "titular": "Aparece Sonic, el erizo azul más veloz de los videojuegos",
+   "dato": "Sega lo creó para competirle a Mario.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-037.mp3?h=3b588f1c",
+   "decir": "Aparece Sónic, el erizo azul más veloz de los videojuegos"
+  },
+  {
+   "id": "hechos-personajes-038",
+   "mazo": "hechos-personajes",
+   "titulo": "Kirby",
+   "anio": 1992,
+   "titular": "Aparece Kirby, la bolita rosa que se traga a sus enemigos",
+   "dato": "En la tapa del primer juego de Estados Unidos salió blanco.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-038.mp3?h=65ec7375",
+   "decir": "Aparece Kérbi, la bolita rosa que se traga a sus enemigos"
+  },
+  {
+   "id": "hechos-personajes-039",
+   "mazo": "hechos-personajes",
+   "titulo": "La Rana René",
+   "anio": 1955,
+   "titular": "Aparece la Rana René, que años después sería la estrella de los Muppets",
+   "dato": "Jim Henson hizo el primer muñeco con un tapado viejo de su mamá.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-039.mp3?h=0b1187c6",
+   "decir": "Aparece la Rana René, que años después sería la estrella de los Mápets"
+  },
+  {
+   "id": "hechos-personajes-040",
+   "mazo": "hechos-personajes",
+   "titulo": "Plaza Sésamo",
+   "anio": 1969,
+   "titular": "Se estrena en Estados Unidos el programa de Big Bird y el Monstruo de las Galletas",
+   "dato": "En Latinoamérica lo conocimos como «Plaza Sésamo».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-040.mp3?h=b9b362f8",
+   "decir": "Se estrena en Estados Unidos el programa de Big Berd y el Monstruo de las Galletas"
+  },
+  {
+   "id": "hechos-personajes-041",
+   "mazo": "hechos-personajes",
+   "titulo": "Topo Gigio",
+   "anio": 1959,
+   "titular": "Aparece Topo Gigio, el ratoncito italiano de orejas enormes",
+   "dato": "Es el mismo del festejo de Riquelme.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-041.mp3?h=2294807d",
+   "decir": "Aparece Topo Yíyo, el ratoncito italiano de orejas enormes"
+  },
+  {
+   "id": "hechos-personajes-042",
+   "mazo": "hechos-personajes",
+   "titulo": "Clemente",
+   "anio": 1973,
+   "titular": "Aparece Clemente en la contratapa de Clarín",
+   "dato": "Lo creó Caloi. No tiene alas y ama las aceitunas.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-042.mp3?h=53d89a19"
+  },
+  {
+   "id": "hechos-personajes-043",
+   "mazo": "hechos-personajes",
+   "titulo": "El Zorro",
+   "anio": 1919,
+   "titular": "Aparece el Zorro, el enmascarado que marca una zeta con la espada",
+   "dato": "Nació en una novela publicada en una revista.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-043.mp3?h=5bf4c7f6"
+  },
+  {
+   "id": "hechos-personajes-044",
+   "mazo": "hechos-personajes",
+   "titulo": "Tarzán",
+   "anio": 1912,
+   "titular": "Aparece Tarzán, el hombre criado por los monos",
+   "dato": "Lo creó Edgar Rice Burroughs, que nunca había pisado África.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-044.mp3?h=02731b18",
+   "decir": "Aparece Tarsán, el hombre criado por los monos"
+  },
+  {
+   "id": "hechos-personajes-045",
+   "mazo": "hechos-personajes",
+   "titulo": "Winnie Pooh",
+   "anio": 1926,
+   "titular": "Se publica el primer libro de Winnie Pooh",
+   "dato": "El osito existía: era el peluche del hijo del autor.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-045.mp3?h=b6114267",
+   "decir": "Se publica el primer libro de Uíni Pu"
+  },
+  {
+   "id": "hechos-personajes-046",
+   "mazo": "hechos-personajes",
+   "titulo": "El oso Paddington",
+   "anio": 1958,
+   "titular": "Se publica el primer libro del oso Paddington",
+   "dato": "Viene del Perú y lo encuentran en una estación de tren de Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-046.mp3?h=ff00a0ad"
+  },
+  {
+   "id": "hechos-personajes-047",
+   "mazo": "hechos-personajes",
+   "titulo": "Pippi Calzaslargas",
+   "anio": 1945,
+   "titular": "Se publica el primer libro de Pippi Calzaslargas",
+   "dato": "La autora inventó la historia para su hija enferma.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-047.mp3?h=b5f5e597"
+  },
+  {
+   "id": "hechos-personajes-048",
+   "mazo": "hechos-personajes",
+   "titulo": "El Grinch",
+   "anio": 1957,
+   "titular": "Se publica el cuento del Grinch, el que odia la Navidad",
+   "dato": "Lo escribió el Dr. Seuss.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-048.mp3?h=a247ce07"
+  },
+  {
+   "id": "hechos-personajes-049",
+   "mazo": "hechos-personajes",
+   "titulo": "Mary Poppins",
+   "anio": 1934,
+   "titular": "Se publica el primer libro de Mary Poppins",
+   "dato": "A la autora no le gustó nada la película de Disney.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-049.mp3?h=068ac86f",
+   "decir": "Se publica el primer libro de Méri Pópins"
+  },
+  {
+   "id": "hechos-personajes-050",
+   "mazo": "hechos-personajes",
+   "titulo": "James Bond",
+   "anio": 1953,
+   "titular": "Se publica la primera novela de James Bond",
+   "dato": "El autor, Ian Fleming, le puso el nombre de un especialista en pájaros.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-050.mp3?h=f33a6b9d",
+   "decir": "Se publica la primera novela de Yéims Bond"
+  },
+  {
+   "id": "hechos-personajes-051",
+   "mazo": "hechos-personajes",
+   "titulo": "Willy Wonka",
+   "anio": 1964,
+   "titular": "Se publica «Charlie y la fábrica de chocolate», con Willy Wonka",
+   "dato": "De chico, a Roald Dahl una marca de chocolates le mandaba muestras para probar.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-051.mp3?h=cc757cf6",
+   "decir": "Se publica «Chárli y la fábrica de chocolate», con Uíli Uónka"
+  },
+  {
+   "id": "hechos-personajes-052",
+   "mazo": "hechos-personajes",
+   "titulo": "Matilda",
+   "anio": 1988,
+   "titular": "Se publica «Matilda», la nena que mueve cosas con la mente",
+   "dato": "Es otra historia de Roald Dahl.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-052.mp3?h=f8a04488"
+  },
+  {
+   "id": "hechos-personajes-053",
+   "mazo": "hechos-personajes",
+   "titulo": "Rodolfo, el reno",
+   "anio": 1939,
+   "titular": "Aparece Rodolfo, el reno de la nariz roja",
+   "dato": "Lo inventó una cadena de tiendas para un librito que regalaba en Navidad.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-053.mp3?h=7c92e060"
+  },
+  {
+   "id": "hechos-personajes-054",
+   "mazo": "hechos-personajes",
+   "titulo": "Flash Gordon",
+   "anio": 1934,
+   "titular": "Aparece la historieta de Flash Gordon",
+   "dato": "Freddie Mercury y Queen hicieron la música de la película.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-054.mp3?h=2e2759b6",
+   "decir": "Aparece la historieta de Flash Górdon"
+  },
+  {
+   "id": "hechos-personajes-055",
+   "mazo": "hechos-personajes",
+   "titulo": "Robin",
+   "anio": 1940,
+   "titular": "Aparece Robin, el compañero de Batman",
+   "dato": "Desde que apareció, las ventas de la historieta se duplicaron.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-055.mp3?h=c1876a1e",
+   "decir": "Aparece Robin, el compañero de Bátman"
+  },
+  {
+   "id": "hechos-personajes-056",
+   "mazo": "hechos-personajes",
+   "titulo": "El Guasón",
+   "anio": 1940,
+   "titular": "Aparece el Guasón, el archienemigo de Batman",
+   "dato": "En ese primer número casi lo matan.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-056.mp3?h=7eab1749",
+   "decir": "Aparece el Guasón, el archienemigo de Bátman"
+  },
+  {
+   "id": "hechos-personajes-057",
+   "mazo": "hechos-personajes",
+   "titulo": "Aquaman",
+   "anio": 1941,
+   "titular": "Aparece Aquaman, el rey de los mares",
+   "dato": "Muchos años después lo hizo Jason Momoa.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-057.mp3?h=aa13e9eb"
+  },
+  {
+   "id": "hechos-personajes-058",
+   "mazo": "hechos-personajes",
+   "titulo": "Los 4 Fantásticos",
+   "anio": 1961,
+   "titular": "Aparecen los 4 Fantásticos",
+   "dato": "Con ellos empezó la época dorada de Marvel.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-058.mp3?h=0137eaab"
+  },
+  {
+   "id": "hechos-personajes-059",
+   "mazo": "hechos-personajes",
+   "titulo": "Hulk",
+   "anio": 1962,
+   "titular": "Aparece Hulk, el gigante verde",
+   "dato": "En el primer número era gris.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-059.mp3?h=0f54763b",
+   "decir": "Aparece Jalk, el gigante verde"
+  },
+  {
+   "id": "hechos-personajes-060",
+   "mazo": "hechos-personajes",
+   "titulo": "Iron Man",
+   "anio": 1963,
+   "titular": "Aparece Iron Man, el millonario de la armadura",
+   "dato": "La primera armadura era gris.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-060.mp3?h=9adfeed3",
+   "decir": "Aparece Áiron Man, el millonario de la armadura"
+  },
+  {
+   "id": "hechos-personajes-061",
+   "mazo": "hechos-personajes",
+   "titulo": "Pantera Negra",
+   "anio": 1966,
+   "titular": "Aparece Pantera Negra, el rey de Wakanda",
+   "dato": "Fue el primer superhéroe negro de una gran editorial de Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-061.mp3?h=4555e099",
+   "decir": "Aparece Pantera Negra, el rey de Uakánda"
+  },
+  {
+   "id": "hechos-personajes-062",
+   "mazo": "hechos-personajes",
+   "titulo": "Wolverine",
+   "anio": 1974,
+   "titular": "Aparece Wolverine, el mutante de las garras",
+   "dato": "Debutó peleando contra Hulk.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-062.mp3?h=52b6b2c5",
+   "decir": "Aparece Vúlverin, el mutante de las garras"
+  },
+  {
+   "id": "hechos-personajes-063",
+   "mazo": "hechos-personajes",
+   "titulo": "Harley Quinn",
+   "anio": 1992,
+   "titular": "Aparece Harley Quinn, la novia del Guasón",
+   "dato": "No nació en una historieta: la inventaron para la serie animada de Batman.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-063.mp3?h=f05d0e7a",
+   "decir": "Aparece Járli Cuín, la novia del Guasón"
+  },
+  {
+   "id": "hechos-personajes-064",
+   "mazo": "hechos-personajes",
+   "titulo": "Deadpool",
+   "anio": 1991,
+   "titular": "Aparece Deadpool, el mercenario que habla con los lectores",
+   "dato": "Empezó como villano.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-064.mp3?h=5cf188a0",
+   "decir": "Aparece Dédpul, el mercenario que habla con los lectores"
+  },
+  {
+   "id": "hechos-personajes-065",
+   "mazo": "hechos-personajes",
+   "titulo": "Miles Morales",
+   "anio": 2011,
+   "titular": "Aparece Miles Morales, el nuevo Hombre Araña de Brooklyn",
+   "dato": "Es hijo de un afroamericano y una puertorriqueña.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-065.mp3?h=3b1debe6",
+   "decir": "Aparece Máils Morales, el nuevo Hombre Araña de Brúklin"
+  },
+  {
+   "id": "hechos-personajes-066",
+   "mazo": "hechos-personajes",
+   "titulo": "King Kong",
+   "anio": 1933,
+   "titular": "King Kong trepa por primera vez al Empire State",
+   "dato": "El edificio tenía apenas dos años.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-066.mp3?h=9b6c3440",
+   "decir": "King Kong trepa por primera vez al Émpair Stéit"
+  },
+  {
+   "id": "hechos-personajes-067",
+   "mazo": "hechos-personajes",
+   "titulo": "Godzilla",
+   "anio": 1954,
+   "titular": "Se estrena en Japón la primera película de Godzilla",
+   "dato": "Era un actor adentro de un traje de goma pesadísimo.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-067.mp3?h=401a7801"
+  },
+  {
+   "id": "hechos-personajes-068",
+   "mazo": "hechos-personajes",
+   "titulo": "Freddy Krueger",
+   "anio": 1984,
+   "titular": "Aparece Freddy Krueger, el de los guantes con cuchillas",
+   "dato": "En esa película debutó Johnny Depp.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-068.mp3?h=5acbf64f",
+   "decir": "Aparece Frédi Krúguer, el de los guantes con cuchillas"
+  },
+  {
+   "id": "hechos-personajes-069",
+   "mazo": "hechos-personajes",
+   "titulo": "Chucky",
+   "anio": 1988,
+   "titular": "Aparece Chucky, el muñeco maldito",
+   "dato": "La película se llamaba «Child's Play».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-069.mp3?h=1d81777e",
+   "decir": "Aparece Cháki, el muñeco maldito"
+  },
+  {
+   "id": "hechos-personajes-070",
+   "mazo": "hechos-personajes",
+   "titulo": "Terminator",
+   "anio": 1984,
+   "titular": "Se estrena la primera película de Terminator",
+   "dato": "Schwarzenegger dice muy pocas frases en toda la película.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-070.mp3?h=983fc8d1"
+  },
+  {
+   "id": "hechos-personajes-071",
+   "mazo": "hechos-personajes",
+   "titulo": "Indiana Jones",
+   "anio": 1981,
+   "titular": "Se estrena la primera película de Indiana Jones",
+   "dato": "El sombrero y el látigo se hicieron tan famosos como él.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-071.mp3?h=e6548b52"
+  },
+  {
+   "id": "hechos-personajes-072",
+   "mazo": "hechos-personajes",
+   "titulo": "Yoda",
+   "anio": 1980,
+   "titular": "Aparece Yoda, el maestro Jedi que habla al revés",
+   "dato": "Era un muñeco manejado por la misma persona que hacía a Miss Piggy.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-072.mp3?h=2fc802c6"
+  },
+  {
+   "id": "hechos-personajes-073",
+   "mazo": "hechos-personajes",
+   "titulo": "Baby Yoda",
+   "anio": 2019,
+   "titular": "Aparece Baby Yoda y todo el mundo se enamora",
+   "dato": "En realidad se llama Grogu.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-073.mp3?h=5166b2e4",
+   "decir": "Aparece Béibi Yoda y todo el mundo se enamora"
+  },
+  {
+   "id": "hechos-personajes-074",
+   "mazo": "hechos-personajes",
+   "titulo": "Mr. Bean",
+   "anio": 1990,
+   "titular": "Se emite el primer episodio de Mr. Bean",
+   "dato": "Hicieron solo quince episodios.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-074.mp3?h=073041e0",
+   "decir": "Se emite el primer episodio de Míster Bin"
+  },
+  {
+   "id": "hechos-personajes-075",
+   "mazo": "hechos-personajes",
+   "titulo": "Alf",
+   "anio": 1986,
+   "titular": "Se estrena la serie de Alf, el extraterrestre que quiere comer gatos",
+   "dato": "Venía del planeta Melmac.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-075.mp3?h=603e2042"
+  },
+  {
+   "id": "hechos-personajes-076",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Simpson, en cortitos",
+   "anio": 1987,
+   "titular": "Los Simpson aparecen por primera vez, en unos cortitos dentro de otro programa",
+   "dato": "Era el programa de Tracey Ullman. La serie propia llegó después.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-076.mp3?h=1ec73ac5",
+   "decir": "Los Símpson aparecen por primera vez, en unos cortitos dentro de otro programa"
+  },
+  {
+   "id": "hechos-personajes-077",
+   "mazo": "hechos-personajes",
+   "titulo": "Las Tortugas Ninja",
+   "anio": 1984,
+   "titular": "Sale la primera historieta de las Tortugas Ninja",
+   "dato": "Nació como un chiste entre dos dibujantes.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-077.mp3?h=5a68917e"
+  },
+  {
+   "id": "hechos-personajes-078",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Cazafantasmas",
+   "anio": 1984,
+   "titular": "Se estrena la primera película de los Cazafantasmas",
+   "dato": "¿A quién vas a llamar?",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-078.mp3?h=d736e145"
+  },
+  {
+   "id": "hechos-personajes-079",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Power Rangers",
+   "anio": 1993,
+   "titular": "Se estrena la primera serie de los Power Rangers",
+   "dato": "Las peleas eran recicladas de una serie japonesa.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-079.mp3?h=bba72115",
+   "decir": "Se estrena la primera serie de los Páuer Réinyers"
+  },
+  {
+   "id": "hechos-personajes-080",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Thundercats",
+   "anio": 1985,
+   "titular": "Se estrena la serie de los Thundercats",
+   "dato": "«Espada del Augurio, quiero ver más allá de lo evidente».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-080.mp3?h=de3b98bd",
+   "decir": "Se estrena la serie de los Tándercats"
+  },
+  {
+   "id": "hechos-personajes-081",
+   "mazo": "hechos-personajes",
+   "titulo": "Mazinger Z",
+   "anio": 1972,
+   "titular": "Aparece Mazinger Z, el robot gigante japonés",
+   "dato": "Fue el primer robot de los dibujos manejado por alguien sentado adentro.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-081.mp3?h=288a3c87"
+  },
+  {
+   "id": "hechos-personajes-082",
+   "mazo": "hechos-personajes",
+   "titulo": "Doraemon",
+   "anio": 1969,
+   "titular": "Aparece Doraemon, el gato cósmico",
+   "dato": "Es azul y no tiene orejas porque se las comió un ratón.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-082.mp3?h=debe348c"
+  },
+  {
+   "id": "hechos-personajes-083",
+   "mazo": "hechos-personajes",
+   "titulo": "Astroboy",
+   "anio": 1952,
+   "titular": "Aparece Astroboy, el nene robot japonés",
+   "dato": "Lo creó Osamu Tezuka, «el dios del manga».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-083.mp3?h=9320d461"
+  },
+  {
+   "id": "hechos-personajes-084",
+   "mazo": "hechos-personajes",
+   "titulo": "Sailor Moon",
+   "anio": 1991,
+   "titular": "Sale el primer capítulo del manga de Sailor Moon",
+   "dato": "En el nombre del amor y la justicia, te castigaré.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-084.mp3?h=d64699db",
+   "decir": "Sale el primer capítulo del manga de Séilor Mun"
+  },
+  {
+   "id": "hechos-personajes-085",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Rugrats",
+   "anio": 1991,
+   "titular": "Se estrena «Rugrats», la serie de los bebés aventureros",
+   "dato": "Se llamaban Tommy, Carlitos, Fili y Lili.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-085.mp3?h=fec94a6e",
+   "decir": "Se estrena «Rágrats», la serie de los bebés aventureros"
+  },
+  {
+   "id": "hechos-personajes-086",
+   "mazo": "hechos-personajes",
+   "titulo": "Beavis y Butt-Head",
+   "anio": 1993,
+   "titular": "Se estrena en MTV «Beavis y Butt-Head»",
+   "dato": "Se la pasaban criticando videoclips.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-086.mp3?h=0a7005ec",
+   "decir": "Se estrena en MTV «Bívis y Bátjed»"
+  },
+  {
+   "id": "hechos-personajes-087",
+   "mazo": "hechos-personajes",
+   "titulo": "Hey Arnold!",
+   "anio": 1996,
+   "titular": "Se estrena «¡Oye, Arnold!», el nene con cabeza de pelota de rugby",
+   "dato": "Helga lo amaba en secreto.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-087.mp3?h=cc8a1464",
+   "decir": "Se estrena «¡Oye, Árnold!», el nene con cabeza de pelota de rágbi"
+  },
+  {
+   "id": "hechos-personajes-088",
+   "mazo": "hechos-personajes",
+   "titulo": "El laboratorio de Dexter",
+   "anio": 1996,
+   "titular": "Se estrena la serie «El laboratorio de Dexter»",
+   "dato": "¡Dee Dee, salí de mi laboratorio!",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-088.mp3?h=cc7505fc"
+  },
+  {
+   "id": "hechos-personajes-089",
+   "mazo": "hechos-personajes",
+   "titulo": "Johnny Bravo",
+   "anio": 1997,
+   "titular": "Se estrena la serie de Johnny Bravo",
+   "dato": "Musculoso, con jopo y sin ninguna suerte en el amor.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-089.mp3?h=57e5994f"
+  },
+  {
+   "id": "hechos-personajes-090",
+   "mazo": "hechos-personajes",
+   "titulo": "South Park",
+   "anio": 1997,
+   "titular": "Se estrena «South Park»",
+   "dato": "El primer episodio lo hicieron con cartulinas recortadas.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-090.mp3?h=fb976328",
+   "decir": "Se estrena «Saut Park»"
+  },
+  {
+   "id": "hechos-personajes-091",
+   "mazo": "hechos-personajes",
+   "titulo": "Las Chicas Superpoderosas",
+   "anio": 1998,
+   "titular": "Se estrena la serie de las Chicas Superpoderosas",
+   "dato": "Azúcar, flores y muchos colores. Y la sustancia X.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-091.mp3?h=31057ae5"
+  },
+  {
+   "id": "hechos-personajes-092",
+   "mazo": "hechos-personajes",
+   "titulo": "Bob Esponja",
+   "anio": 1999,
+   "titular": "Se estrena «Bob Esponja»",
+   "dato": "El creador era biólogo marino.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-092.mp3?h=c951d08a"
+  },
+  {
+   "id": "hechos-personajes-093",
+   "mazo": "hechos-personajes",
+   "titulo": "Dora, la exploradora",
+   "anio": 2000,
+   "titular": "Se estrena la serie de Dora, la exploradora",
+   "dato": "¡Zorro, no te lo lleves!",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-093.mp3?h=f0bf343f"
+  },
+  {
+   "id": "hechos-personajes-094",
+   "mazo": "hechos-personajes",
+   "titulo": "Los Teletubbies",
+   "anio": 1997,
+   "titular": "Se estrenan los Teletubbies en Inglaterra",
+   "dato": "Los trajes eran enormes: el más alto medía como tres metros.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-094.mp3?h=9ed805f5"
+  },
+  {
+   "id": "hechos-personajes-095",
+   "mazo": "hechos-personajes",
+   "titulo": "Peppa Pig",
+   "anio": 2004,
+   "titular": "Se estrena «Peppa Pig»",
+   "dato": "Todos los capítulos terminan con risas en el piso.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-095.mp3?h=e8c45beb",
+   "decir": "Se estrena «Pépa Pig»"
+  },
+  {
+   "id": "hechos-personajes-096",
+   "mazo": "hechos-personajes",
+   "titulo": "Pocoyó",
+   "anio": 2005,
+   "titular": "Se estrena «Pocoyó», el nene español de gorro azul",
+   "dato": "El nombre salió de la hija de uno de los creadores, que rezaba «eres niño como yo».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-096.mp3?h=699cd5dd"
+  },
+  {
+   "id": "hechos-personajes-097",
+   "mazo": "hechos-personajes",
+   "titulo": "Ben 10",
+   "anio": 2005,
+   "titular": "Se estrena «Ben 10», el nene que se transforma en extraterrestre",
+   "dato": "Todo gracias a un reloj.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-097.mp3?h=5a031e86"
+  },
+  {
+   "id": "hechos-personajes-098",
+   "mazo": "hechos-personajes",
+   "titulo": "Shin-chan",
+   "anio": 1990,
+   "titular": "Aparece la historieta japonesa de Shin-chan",
+   "dato": "En Japón, al principio era para adultos.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-098.mp3?h=31d051b0",
+   "decir": "Aparece la historieta japonesa de Shin chan"
+  },
+  {
+   "id": "hechos-personajes-099",
+   "mazo": "hechos-personajes",
+   "titulo": "Ronald McDonald",
+   "anio": 1963,
+   "titular": "Aparece el payaso de McDonald's",
+   "dato": "En el primer aviso usaba una bandeja de comida como sombrero.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-099.mp3?h=a5fcef25",
+   "decir": "Aparece el payaso de Macdónals"
+  },
+  {
+   "id": "hechos-personajes-100",
+   "mazo": "hechos-personajes",
+   "titulo": "El muñeco Michelin",
+   "anio": 1898,
+   "titular": "Aparece el muñeco de Michelin, hecho de neumáticos",
+   "dato": "Se llama Bibendum.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-100.mp3?h=2db1a095",
+   "decir": "Aparece el muñeco de Míchelin, hecho de neumáticos"
+  },
+  {
+   "id": "hechos-personajes-101",
+   "mazo": "hechos-personajes",
+   "titulo": "El tigre de los Zucaritas",
+   "anio": 1952,
+   "titular": "Aparece el tigre Tony en las cajas de cereal",
+   "dato": "Le ganó el puesto a un canguro y a un elefante.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-101.mp3?h=b5363450"
+  },
+  {
+   "id": "hechos-personajes-102",
+   "mazo": "hechos-personajes",
+   "titulo": "Michael Myers",
+   "anio": 1978,
+   "titular": "Se estrena la primera «Halloween», con el asesino Michael Myers",
+   "dato": "La máscara era del capitán Kirk, pintada de blanco.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-102.mp3?h=014d22f6",
+   "decir": "Se estrena la primera «Halloween», con el asesino Máikol Máiers"
+  },
+  {
+   "id": "hechos-personajes-103",
+   "mazo": "hechos-personajes",
+   "titulo": "Ghostface",
+   "anio": 1996,
+   "titular": "Se estrena la primera «Scream», con el asesino de la máscara de fantasma",
+   "dato": "«¿Cuál es tu película de terror favorita?»",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-103.mp3?h=bf016eb6",
+   "decir": "Se estrena la primera «Scrim», con el asesino de la máscara de fantasma"
+  },
+  {
+   "id": "hechos-personajes-104",
+   "mazo": "hechos-personajes",
+   "titulo": "Spider-Gwen",
+   "anio": 2014,
+   "titular": "Aparece Spider-Gwen, la Gwen Stacy que sí tiene poderes",
+   "dato": "Pasó de las historietas al cine en «Spider-Verse».",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-104.mp3?h=acd5bca3",
+   "decir": "Aparece Espáider Güen, la Güen Stéisi que sí tiene poderes"
+  },
+  {
+   "id": "hechos-personajes-105",
+   "mazo": "hechos-personajes",
+   "titulo": "Bluey",
+   "anio": 2018,
+   "titular": "Se estrena en Australia la serie de la perrita Bluey",
+   "dato": "El papá, Bandit, es ídolo de todas las familias.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-105.mp3?h=cf467e9b",
+   "decir": "Se estrena en Australia la serie de la perrita Blúi"
+  },
+  {
+   "id": "hechos-personajes-106",
+   "mazo": "hechos-personajes",
+   "titulo": "Pikachu",
+   "anio": 1996,
+   "titular": "Aparece Pikachu, en los primeros juegos de Pokémon",
+   "dato": "El nombre mezcla el ruido de una chispa y el de un ratón, en japonés.",
+   "fuera": false,
+   "voz": "voz/hechos-personajes-106.mp3?h=df0b9c4d",
+   "decir": "Aparece Pikáchu, en los primeros juegos de Pokémon"
+  },
+  {
+   "id": "hechos-realities-001",
+   "mazo": "hechos-realities",
+   "titulo": "El primer Gran Hermano",
+   "anio": 2001,
+   "titular": "Empieza el primer Gran Hermano en Argentina",
+   "dato": "Lo ganó Marcelo Corazza.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-001.mp3?h=57bdfa03"
+  },
+  {
+   "id": "hechos-realities-002",
+   "mazo": "hechos-realities",
+   "titulo": "El primer Bailando",
+   "anio": 2006,
+   "titular": "Empieza el primer «Bailando por un sueño»",
+   "dato": "Era parte de «ShowMatch».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-002.mp3?h=1cf41add"
+  },
+  {
+   "id": "hechos-realities-003",
+   "mazo": "hechos-realities",
+   "titulo": "Expedición Robinson",
+   "anio": 2000,
+   "titular": "Se estrena «Expedición Robinson» con Julián Weich, el reality de la isla",
+   "dato": "La isla quedaba en Panamá.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-003.mp3?h=5298dbc4",
+   "decir": "Se estrena «Expedición Robinson» con Julián Weich, el riáliti de la isla"
+  },
+  {
+   "id": "hechos-realities-004",
+   "mazo": "hechos-realities",
+   "titulo": "El bar",
+   "anio": 2001,
+   "titular": "Se estrena «El bar», el reality donde los participantes atienden un boliche",
+   "dato": "Lo hizo la productora de CQC.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-004.mp3?h=a4ef2e65",
+   "decir": "Se estrena «El bar», el riáliti donde los participantes atienden un boliche"
+  },
+  {
+   "id": "hechos-realities-005",
+   "mazo": "hechos-realities",
+   "titulo": "Popstars",
+   "anio": 2001,
+   "titular": "Se estrena el primer «Popstars» argentino, el reality que arma una banda de chicas",
+   "dato": "Así nació Bandana.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-005.mp3?h=6355528b",
+   "decir": "Se estrena el primer «Pópstars» argentino, el riáliti que arma una banda de chicas"
+  },
+  {
+   "id": "hechos-realities-006",
+   "mazo": "hechos-realities",
+   "titulo": "Operación Triunfo",
+   "anio": 2003,
+   "titular": "Empieza la primera «Operación Triunfo» argentina",
+   "dato": "La ganó Claudio Basso.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-006.mp3?h=d4c5f5bd"
+  },
+  {
+   "id": "hechos-realities-007",
+   "mazo": "hechos-realities",
+   "titulo": "Talento Argentino",
+   "anio": 2008,
+   "titular": "Se estrena «Talento Argentino»",
+   "dato": "Lo conducía Mariano Peluffo.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-007.mp3?h=415500a9"
+  },
+  {
+   "id": "hechos-realities-008",
+   "mazo": "hechos-realities",
+   "titulo": "La Voz Argentina",
+   "anio": 2012,
+   "titular": "Se estrena la primera «La Voz Argentina»",
+   "dato": "Los jurados eligen de espaldas.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-008.mp3?h=23e45ffd"
+  },
+  {
+   "id": "hechos-realities-009",
+   "mazo": "hechos-realities",
+   "titulo": "El primer MasterChef",
+   "anio": 2014,
+   "titular": "Se estrena el primer «MasterChef» argentino",
+   "dato": "Con Germán Martitegui, Donato de Santis y Christophe Krywonis de jurado.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-009.mp3?h=5f460067",
+   "decir": "Se estrena el primer «Másterchef» argentino"
+  },
+  {
+   "id": "hechos-realities-010",
+   "mazo": "hechos-realities",
+   "titulo": "Vuelve Gran Hermano",
+   "anio": 2022,
+   "titular": "Vuelve Gran Hermano a la tele argentina después de seis años, con Santiago del Moro",
+   "dato": "Lo ganó Marcos Ginocchio.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-010.mp3?h=b11e7e20"
+  },
+  {
+   "id": "hechos-realities-011",
+   "mazo": "hechos-realities",
+   "titulo": "Masterchef Celebrity",
+   "anio": 2020,
+   "titular": "Todo el país mira el primer «Masterchef Celebrity»",
+   "dato": "Lo ganó Claudia Villafañe.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-011.mp3?h=dfa0e5f5",
+   "decir": "Todo el país mira el primer «Mástershef Selébriti»"
+  },
+  {
+   "id": "hechos-realities-012",
+   "mazo": "hechos-realities",
+   "titulo": "Survivor, el original",
+   "anio": 1997,
+   "titular": "Se estrena en Suecia «Expedición Robinson», el primer reality de sobrevivir en una isla",
+   "dato": "De ahí salieron todas las demás versiones.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-012.mp3?h=6fdf7038",
+   "decir": "Se estrena en Suecia «Expedición Robinson», el primer riáliti de sobrevivir en una isla"
+  },
+  {
+   "id": "hechos-realities-013",
+   "mazo": "hechos-realities",
+   "titulo": "Survivor",
+   "anio": 2000,
+   "titular": "Se estrena «Survivor» en Estados Unidos",
+   "dato": "El premio era un millón de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-013.mp3?h=49065965",
+   "decir": "Se estrena «Serváivor» en Estados Unidos"
+  },
+  {
+   "id": "hechos-realities-014",
+   "mazo": "hechos-realities",
+   "titulo": "El primer Gran Hermano del mundo",
+   "anio": 1999,
+   "titular": "Se estrena en Holanda el primer Gran Hermano del mundo",
+   "dato": "El nombre sale de la novela «1984».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-014.mp3?h=d2d99392"
+  },
+  {
+   "id": "hechos-realities-015",
+   "mazo": "hechos-realities",
+   "titulo": "Gran Hermano España",
+   "anio": 2000,
+   "titular": "Se estrena el primer Gran Hermano de España",
+   "dato": "Lo conducía Mercedes Milá.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-015.mp3?h=72bdbf5a"
+  },
+  {
+   "id": "hechos-realities-016",
+   "mazo": "hechos-realities",
+   "titulo": "The Real World",
+   "anio": 1992,
+   "titular": "MTV estrena «The Real World», siete desconocidos en un departamento",
+   "dato": "Es uno de los abuelos de los realities.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-016.mp3?h=0df090ae",
+   "decir": "MTV estrena «De Ríal Uorld», siete desconocidos en un departamento"
+  },
+  {
+   "id": "hechos-realities-017",
+   "mazo": "hechos-realities",
+   "titulo": "American Idol",
+   "anio": 2002,
+   "titular": "Se estrena «American Idol»",
+   "dato": "La primera ganadora fue Kelly Clarkson.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-017.mp3?h=9c8b766e",
+   "decir": "Se estrena «Américan Áidol»"
+  },
+  {
+   "id": "hechos-realities-018",
+   "mazo": "hechos-realities",
+   "titulo": "Pop Idol",
+   "anio": 2001,
+   "titular": "Se estrena en Inglaterra «Pop Idol», el abuelo de «American Idol»",
+   "dato": "Lo ganó Will Young.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-018.mp3?h=c9633c46",
+   "decir": "Se estrena en Inglaterra «Pop Áidol», el abuelo de «Américan Áidol»"
+  },
+  {
+   "id": "hechos-realities-019",
+   "mazo": "hechos-realities",
+   "titulo": "The X Factor",
+   "anio": 2004,
+   "titular": "Se estrena «The X Factor» en Inglaterra",
+   "dato": "Lo creó Simon Cowell.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-019.mp3?h=07caf6c7",
+   "decir": "Se estrena «De Ex Fáctor» en Inglaterra"
+  },
+  {
+   "id": "hechos-realities-020",
+   "mazo": "hechos-realities",
+   "titulo": "Nace One Direction",
+   "anio": 2010,
+   "titular": "En «The X Factor» arman One Direction con cinco chicos que se habían presentado solos",
+   "dato": "Salieron terceros.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-020.mp3?h=db7e8725",
+   "decir": "En «De Ex Fáctor» arman Uán Dairécshon con cinco chicos que se habían presentado solos"
+  },
+  {
+   "id": "hechos-realities-021",
+   "mazo": "hechos-realities",
+   "titulo": "America's Got Talent",
+   "anio": 2006,
+   "titular": "Se estrena «America's Got Talent»",
+   "dato": "Es la versión en la que se basa «Talento argentino».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-021.mp3?h=79cacc1c",
+   "decir": "Se estrena «Américas Got Tálent»"
+  },
+  {
+   "id": "hechos-realities-022",
+   "mazo": "hechos-realities",
+   "titulo": "The Voice",
+   "anio": 2010,
+   "titular": "Se estrena en Holanda el primer «La Voz», con los jurados de espaldas",
+   "dato": "El formato ya se hizo en decenas de países.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-022.mp3?h=371ddaeb"
+  },
+  {
+   "id": "hechos-realities-023",
+   "mazo": "hechos-realities",
+   "titulo": "OT España",
+   "anio": 2001,
+   "titular": "Se estrena «Operación Triunfo» en España",
+   "dato": "De ahí salieron David Bisbal y Chenoa.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-023.mp3?h=5747ea64"
+  },
+  {
+   "id": "hechos-realities-024",
+   "mazo": "hechos-realities",
+   "titulo": "The Osbournes",
+   "anio": 2002,
+   "titular": "Se estrena el reality de la familia de Ozzy Osbourne",
+   "dato": "Fue el primer gran reality de una familia famosa.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-024.mp3?h=fe77559a",
+   "decir": "Se estrena el riáliti de la familia de Ózi Ósborn"
+  },
+  {
+   "id": "hechos-realities-025",
+   "mazo": "hechos-realities",
+   "titulo": "The Simple Life",
+   "anio": 2003,
+   "titular": "Paris Hilton y Nicole Richie se van a vivir al campo en un reality",
+   "dato": "No sabían ni qué era Walmart.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-025.mp3?h=2235566f",
+   "decir": "Páris Jílton y Nicól Ríchi se van a vivir al campo en un riáliti"
+  },
+  {
+   "id": "hechos-realities-026",
+   "mazo": "hechos-realities",
+   "titulo": "Punk'd",
+   "anio": 2003,
+   "titular": "Ashton Kutcher estrena «Punk'd», las bromas a famosos",
+   "dato": "Justin Timberlake lloró en el primer episodio.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-026.mp3?h=38943a14",
+   "decir": "Áshton Kúcher estrena «Pankt», las bromas a famosos"
+  },
+  {
+   "id": "hechos-realities-027",
+   "mazo": "hechos-realities",
+   "titulo": "America's Next Top Model",
+   "anio": 2003,
+   "titular": "Tyra Banks estrena «America's Next Top Model»",
+   "dato": "Sonríe con los ojos: «smize».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-027.mp3?h=4b896088",
+   "decir": "Táira Banks estrena «Américas Next Top Módel»"
+  },
+  {
+   "id": "hechos-realities-028",
+   "mazo": "hechos-realities",
+   "titulo": "Queer Eye",
+   "anio": 2003,
+   "titular": "Se estrena el primer «Queer Eye»",
+   "dato": "Netflix lo revivió quince años después.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-028.mp3?h=7dda1bbd",
+   "decir": "Se estrena el primer «Cuír Ai»"
+  },
+  {
+   "id": "hechos-realities-029",
+   "mazo": "hechos-realities",
+   "titulo": "The Bachelor",
+   "anio": 2002,
+   "titular": "Se estrena «The Bachelor», el del soltero que reparte rosas",
+   "dato": "Quien no recibe rosa se va a su casa.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-029.mp3?h=99af3f84",
+   "decir": "Se estrena «De Bátchelor», el del soltero que reparte rosas"
+  },
+  {
+   "id": "hechos-realities-030",
+   "mazo": "hechos-realities",
+   "titulo": "El aprendiz",
+   "anio": 2004,
+   "titular": "Donald Trump estrena «The Apprentice», el de «¡Estás despedido!»",
+   "dato": "Lo condujo más de diez años.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-030.mp3?h=cc1d1a43",
+   "decir": "Dónald Tramp estrena «De Apréntis», el de «¡Estás despedido!»"
+  },
+  {
+   "id": "hechos-realities-031",
+   "mazo": "hechos-realities",
+   "titulo": "Shark Tank",
+   "anio": 2009,
+   "titular": "Se estrena «Shark Tank» en Estados Unidos",
+   "dato": "La idea viene de un programa japonés.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-031.mp3?h=275d610e"
+  },
+  {
+   "id": "hechos-realities-032",
+   "mazo": "hechos-realities",
+   "titulo": "Pimp My Ride",
+   "anio": 2004,
+   "titular": "MTV estrena «Pimp My Ride», el que tuneaba autos viejos",
+   "dato": "Lo conducía Xzibit.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-032.mp3?h=fd5b9b14",
+   "decir": "MTV estrena «Pimp Mai Raid», el que tuneaba autos viejos"
+  },
+  {
+   "id": "hechos-realities-033",
+   "mazo": "hechos-realities",
+   "titulo": "Jersey Shore",
+   "anio": 2009,
+   "titular": "Se estrena «Jersey Shore»",
+   "dato": "Gimnasio, bronceado y lavandería.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-033.mp3?h=612263ac",
+   "decir": "Se estrena «Yérsi Shor»"
+  },
+  {
+   "id": "hechos-realities-034",
+   "mazo": "hechos-realities",
+   "titulo": "Acapulco Shore",
+   "anio": 2014,
+   "titular": "Se estrena «Acapulco Shore»",
+   "dato": "Es la versión mexicana de «Jersey Shore».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-034.mp3?h=b5bca1fc",
+   "decir": "Se estrena «Acapulco Shor»"
+  },
+  {
+   "id": "hechos-realities-035",
+   "mazo": "hechos-realities",
+   "titulo": "Project Runway",
+   "anio": 2004,
+   "titular": "Se estrena «Project Runway», el de los diseñadores de moda",
+   "dato": "Lo conducía Heidi Klum.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-035.mp3?h=64e7ea6c",
+   "decir": "Se estrena «Próyect Ránuei», el de los diseñadores de moda"
+  },
+  {
+   "id": "hechos-realities-036",
+   "mazo": "hechos-realities",
+   "titulo": "RuPaul's Drag Race",
+   "anio": 2009,
+   "titular": "Se estrena «RuPaul's Drag Race»",
+   "dato": "La ganadora de la primera temporada fue BeBe Zahara Benet.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-036.mp3?h=e2b4aa91",
+   "decir": "Se estrena «Ru Pols Drag Réis»"
+  },
+  {
+   "id": "hechos-realities-037",
+   "mazo": "hechos-realities",
+   "titulo": "Bailando con famosos inglés",
+   "anio": 2004,
+   "titular": "La BBC estrena el programa de baile con famosos que copió medio mundo",
+   "dato": "Se llama «Strictly Come Dancing».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-037.mp3?h=0e275f18"
+  },
+  {
+   "id": "hechos-realities-038",
+   "mazo": "hechos-realities",
+   "titulo": "El MasterChef original",
+   "anio": 1990,
+   "titular": "La BBC estrena el primer «MasterChef» del mundo",
+   "dato": "Era mucho más tranquilo que el de ahora.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-038.mp3?h=fecdbc9b",
+   "decir": "La BBC estrena el primer «Másterchef» del mundo"
+  },
+  {
+   "id": "hechos-realities-039",
+   "mazo": "hechos-realities",
+   "titulo": "MasterChef Australia",
+   "anio": 2009,
+   "titular": "Se estrena «MasterChef Australia»",
+   "dato": "Con ese cambió el formato y se hizo famoso en todo el mundo.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-039.mp3?h=3b19c3a0",
+   "decir": "Se estrena «Másterchef Australia»"
+  },
+  {
+   "id": "hechos-realities-040",
+   "mazo": "hechos-realities",
+   "titulo": "Hell's Kitchen",
+   "anio": 2005,
+   "titular": "Gordon Ramsay estrena «Hell's Kitchen» en Estados Unidos",
+   "dato": "Se la pasa gritando.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-040.mp3?h=44a503f9",
+   "decir": "Górdon Rámsi estrena «Jels Kítchen» en Estados Unidos"
+  },
+  {
+   "id": "hechos-realities-041",
+   "mazo": "hechos-realities",
+   "titulo": "Bake Off",
+   "anio": 2010,
+   "titular": "Se estrena en Inglaterra el primer «Bake Off»",
+   "dato": "Se hace en una carpa en el medio del campo.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-041.mp3?h=61f6a0b5",
+   "decir": "Se estrena en Inglaterra el primer «Béik Of»"
+  },
+  {
+   "id": "hechos-realities-042",
+   "mazo": "hechos-realities",
+   "titulo": "Cake Boss",
+   "anio": 2009,
+   "titular": "Buddy Valastro estrena «Cake Boss»",
+   "dato": "La pastelería existe y queda en Nueva Jersey.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-042.mp3?h=c7a09d46",
+   "decir": "Bádi Valástro estrena «Kéik Bos»"
+  },
+  {
+   "id": "hechos-realities-043",
+   "mazo": "hechos-realities",
+   "titulo": "El precio de la historia",
+   "anio": 2009,
+   "titular": "Se estrena «El precio de la historia», el de la casa de empeños de Las Vegas",
+   "dato": "Las mejores partes son las peleas de la familia.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-043.mp3?h=70edb8cc",
+   "decir": "Se estrena «El precio de la historia», el de la casa de empeños de Las Végas"
+  },
+  {
+   "id": "hechos-realities-044",
+   "mazo": "hechos-realities",
+   "titulo": "Los Cazadores de Mitos",
+   "anio": 2003,
+   "titular": "Se estrena «Los cazadores de mitos»",
+   "dato": "Explotaron de todo para ver si era verdad.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-044.mp3?h=0e703742"
+  },
+  {
+   "id": "hechos-realities-045",
+   "mazo": "hechos-realities",
+   "titulo": "A prueba de todo",
+   "anio": 2006,
+   "titular": "Bear Grylls estrena «A prueba de todo»",
+   "dato": "Toma y come cualquier cosa.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-045.mp3?h=c82ab26d",
+   "decir": "Ber Grils estrena «A prueba de todo»"
+  },
+  {
+   "id": "hechos-realities-046",
+   "mazo": "hechos-realities",
+   "titulo": "Quién quiere ser millonario",
+   "anio": 1998,
+   "titular": "Se estrena en Inglaterra el primer «¿Quién quiere ser millonario?»",
+   "dato": "El formato se hizo en más de cien países.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-046.mp3?h=11b7f939"
+  },
+  {
+   "id": "hechos-realities-047",
+   "mazo": "hechos-realities",
+   "titulo": "La ruleta de la fortuna",
+   "anio": 1975,
+   "titular": "Se estrena en Estados Unidos «La rueda de la fortuna»",
+   "dato": "Hay que comprar las vocales.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-047.mp3?h=6690d9a1"
+  },
+  {
+   "id": "hechos-realities-048",
+   "mazo": "hechos-realities",
+   "titulo": "Jeopardy!",
+   "anio": 1964,
+   "titular": "Se estrena «Jeopardy!», el que se contesta con preguntas",
+   "dato": "Una supercomputadora les ganó a sus campeones.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-048.mp3?h=3f6f9fc6",
+   "decir": "Se estrena «Yépardi», el que se contesta con preguntas"
+  },
+  {
+   "id": "hechos-realities-049",
+   "mazo": "hechos-realities",
+   "titulo": "El precio justo",
+   "anio": 1956,
+   "titular": "Se estrena en Estados Unidos el primer «El precio justo»",
+   "dato": "Hay que adivinar cuánto cuesta cada cosa sin pasarse.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-049.mp3?h=84d5d0d0"
+  },
+  {
+   "id": "hechos-realities-050",
+   "mazo": "hechos-realities",
+   "titulo": "El castillo de Takeshi",
+   "anio": 1986,
+   "titular": "Se estrena en Japón «El castillo de Takeshi»",
+   "dato": "En España se hizo famoso como «Humor amarillo».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-050.mp3?h=8871fa02"
+  },
+  {
+   "id": "hechos-realities-051",
+   "mazo": "hechos-realities",
+   "titulo": "Fort Boyard",
+   "anio": 1990,
+   "titular": "Se estrena en Francia el concurso del fuerte en el medio del mar",
+   "dato": "El fuerte es de verdad y tiene más de ciento cincuenta años.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-051.mp3?h=7348c6fe"
+  },
+  {
+   "id": "hechos-realities-052",
+   "mazo": "hechos-realities",
+   "titulo": "Ninja Warrior",
+   "anio": 1997,
+   "titular": "Se estrena en Japón el programa que después se llamó «Ninja Warrior»",
+   "dato": "Muy poca gente completó el recorrido entero.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-052.mp3?h=d59216e3",
+   "decir": "Se estrena en Japón el programa que después se llamó «Nínya Uórrior»"
+  },
+  {
+   "id": "hechos-realities-053",
+   "mazo": "hechos-realities",
+   "titulo": "Love Island",
+   "anio": 2015,
+   "titular": "Se estrena el «Love Island» que se hizo furor en Inglaterra",
+   "dato": "Había tenido una versión con famosos diez años antes.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-053.mp3?h=439c8553",
+   "decir": "Se estrena el «Lav Áiland» que se hizo furor en Inglaterra"
+  },
+  {
+   "id": "hechos-realities-054",
+   "mazo": "hechos-realities",
+   "titulo": "Love Is Blind",
+   "anio": 2020,
+   "titular": "Netflix estrena «Love Is Blind», el de enamorarse sin verse",
+   "dato": "Se comprometen a través de una pared.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-054.mp3?h=8e6dc4c8",
+   "decir": "Nétflix estrena «Lav is Blaind», el de enamorarse sin verse"
+  },
+  {
+   "id": "hechos-realities-055",
+   "mazo": "hechos-realities",
+   "titulo": "Too Hot to Handle",
+   "anio": 2020,
+   "titular": "Netflix estrena «Jugando con fuego», donde pierden plata si se besan",
+   "dato": "El premio empieza en cien mil dólares y va bajando.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-055.mp3?h=81567b63",
+   "decir": "Nétflix estrena «Jugando con fuego», donde pierden plata si se besan"
+  },
+  {
+   "id": "hechos-realities-056",
+   "mazo": "hechos-realities",
+   "titulo": "Cuestión de peso",
+   "anio": 2006,
+   "titular": "Se estrena «Cuestión de peso»",
+   "dato": "Lo condujo muchos años Andrea Politti.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-056.mp3?h=fcf6283e"
+  },
+  {
+   "id": "hechos-realities-057",
+   "mazo": "hechos-realities",
+   "titulo": "La primera Miss Universo",
+   "anio": 1952,
+   "titular": "Eligen a la primera Miss Universo",
+   "dato": "Ganó una finlandesa, Armi Kuusela.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-057.mp3?h=b5b2ee59",
+   "decir": "Eligen a la primera Mis Universo"
+  },
+  {
+   "id": "hechos-realities-058",
+   "mazo": "hechos-realities",
+   "titulo": "La primera Miss Mundo",
+   "anio": 1951,
+   "titular": "Eligen a la primera Miss Mundo",
+   "dato": "Lo organizaron para promocionar un festival en Londres.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-058.mp3?h=311939cf",
+   "decir": "Eligen a la primera Mis Mundo"
+  },
+  {
+   "id": "hechos-realities-059",
+   "mazo": "hechos-realities",
+   "titulo": "La Miss Universo argentina",
+   "anio": 1962,
+   "titular": "Una argentina gana Miss Universo por primera vez",
+   "dato": "Se llamaba Norma Nolan.",
+   "fuera": true,
+   "voz": "voz/hechos-realities-059.mp3?h=328fe6e7",
+   "decir": "Una argentina gana Mis Universo por primera vez"
+  },
+  {
+   "id": "hechos-realities-060",
+   "mazo": "hechos-realities",
+   "titulo": "La primera Miss Mundo argentina",
+   "anio": 1960,
+   "titular": "Una argentina gana Miss Mundo por primera vez",
+   "dato": "Se llamaba Norma Cappagli.",
+   "fuera": true,
+   "voz": "voz/hechos-realities-060.mp3?h=e09241a1",
+   "decir": "Una argentina gana Mis Mundo por primera vez"
+  },
+  {
+   "id": "hechos-realities-061",
+   "mazo": "hechos-realities",
+   "titulo": "Silvana Suárez, Miss Mundo",
+   "anio": 1978,
+   "titular": "La cordobesa Silvana Suárez gana Miss Mundo",
+   "dato": "Fue la segunda argentina en ganarlo.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-061.mp3?h=ed0166dc",
+   "decir": "La cordobesa Silvana Suárez gana Mis Mundo"
+  },
+  {
+   "id": "hechos-realities-062",
+   "mazo": "hechos-realities",
+   "titulo": "El primer San Remo",
+   "anio": 1951,
+   "titular": "Se hace el primer Festival de San Remo",
+   "dato": "Todas las canciones las cantaron entre tres intérpretes.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-062.mp3?h=0ba7d86e"
+  },
+  {
+   "id": "hechos-realities-063",
+   "mazo": "hechos-realities",
+   "titulo": "El primer Festival de Viña",
+   "anio": 1960,
+   "titular": "Se hace el primer Festival de Viña del Mar",
+   "dato": "El público es famoso por lo bravo: «el monstruo».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-063.mp3?h=0fd65dd7"
+  },
+  {
+   "id": "hechos-realities-064",
+   "mazo": "hechos-realities",
+   "titulo": "La OTI",
+   "anio": 1972,
+   "titular": "Se hace el primer Festival OTI, el Eurovisión de Iberoamérica",
+   "dato": "Fue en Madrid y ganó Brasil.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-064.mp3?h=cf99e463"
+  },
+  {
+   "id": "hechos-realities-065",
+   "mazo": "hechos-realities",
+   "titulo": "Feliz domingo",
+   "anio": 1970,
+   "titular": "Empieza «Feliz domingo», el de los colegios que peleaban por el viaje a Bariloche",
+   "dato": "Había que encontrar la llave que abría el cofre.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-065.mp3?h=01ed5fa4"
+  },
+  {
+   "id": "hechos-realities-066",
+   "mazo": "hechos-realities",
+   "titulo": "Odol pregunta",
+   "anio": 1956,
+   "titular": "Empieza «Odol pregunta», el concurso de preguntas de la tele argentina",
+   "dato": "El nombre era por la pasta dental que lo auspiciaba.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-066.mp3?h=d52b4f2b"
+  },
+  {
+   "id": "hechos-realities-067",
+   "mazo": "hechos-realities",
+   "titulo": "Mambrú",
+   "anio": 2002,
+   "titular": "Un reality argentino arma la banda Mambrú",
+   "dato": "Era la versión de varones de «Popstars».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-067.mp3?h=23998daa",
+   "decir": "Un riáliti argentino arma la banda Mambrú"
+  },
+  {
+   "id": "hechos-realities-068",
+   "mazo": "hechos-realities",
+   "titulo": "Camino a la gloria",
+   "anio": 2002,
+   "titular": "Se estrena «Camino a la gloria», el reality que buscaba futbolistas",
+   "dato": "El ganador viajó a probarse en el Real Madrid.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-068.mp3?h=6f4d3009",
+   "decir": "Se estrena «Camino a la gloria», el riáliti que buscaba futbolistas"
+  },
+  {
+   "id": "hechos-realities-069",
+   "mazo": "hechos-realities",
+   "titulo": "Super M",
+   "anio": 2002,
+   "titular": "Se estrena «Super M», el reality que buscaba modelos",
+   "dato": "Hubo ediciones durante varios años.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-069.mp3?h=e5757e3e",
+   "decir": "Se estrena «Super M», el riáliti que buscaba modelos"
+  },
+  {
+   "id": "hechos-realities-070",
+   "mazo": "hechos-realities",
+   "titulo": "Cantando por un sueño",
+   "anio": 2006,
+   "titular": "Se estrena el primer «Cantando por un sueño» de Showmatch",
+   "dato": "Salió por el éxito del «Bailando».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-070.mp3?h=acaeb08d",
+   "decir": "Se estrena el primer «Cantando por un sueño» de Shóumatch"
+  },
+  {
+   "id": "hechos-realities-071",
+   "mazo": "hechos-realities",
+   "titulo": "Patinando por un sueño",
+   "anio": 2007,
+   "titular": "Se estrena el primer «Patinando por un sueño»",
+   "dato": "Los famosos se la pasaban en el piso.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-071.mp3?h=468d8485"
+  },
+  {
+   "id": "hechos-realities-072",
+   "mazo": "hechos-realities",
+   "titulo": "Soñando por cantar",
+   "anio": 2012,
+   "titular": "Se estrena «Soñando por cantar»",
+   "dato": "Recorría el país buscando voces.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-072.mp3?h=b98ed605"
+  },
+  {
+   "id": "hechos-realities-073",
+   "mazo": "hechos-realities",
+   "titulo": "Tu cara me suena",
+   "anio": 2013,
+   "titular": "Se estrena «Tu cara me suena» en la Argentina",
+   "dato": "Los famosos se disfrazaban de otros cantantes.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-073.mp3?h=efc56bff"
+  },
+  {
+   "id": "hechos-realities-074",
+   "mazo": "hechos-realities",
+   "titulo": "Combate",
+   "anio": 2014,
+   "titular": "Se estrena «Combate», el de los equipos rojo y verde",
+   "dato": "Lo veían todos los chicos a la salida del colegio.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-074.mp3?h=49c86ea7"
+  },
+  {
+   "id": "hechos-realities-075",
+   "mazo": "hechos-realities",
+   "titulo": "El primer Bake Off argentino",
+   "anio": 2018,
+   "titular": "Se estrena el primer «Bake Off» argentino",
+   "dato": "Lo conducía Paula Chaves, con Betular en el jurado.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-075.mp3?h=b764370b",
+   "decir": "Se estrena el primer «Béik Of» argentino"
+  },
+  {
+   "id": "hechos-realities-076",
+   "mazo": "hechos-realities",
+   "titulo": "Los 8 escalones",
+   "anio": 2014,
+   "titular": "Se estrena «Los 8 escalones» con Guido Kaczka",
+   "dato": "Años después volvió apostando un millón.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-076.mp3?h=a8484d4d"
+  },
+  {
+   "id": "hechos-realities-077",
+   "mazo": "hechos-realities",
+   "titulo": "¿Quién es la máscara?",
+   "anio": 2022,
+   "titular": "Se estrena «¿Quién es la máscara?» en la Argentina",
+   "dato": "Lo condujo Natalia Oreiro.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-077.mp3?h=eef742e8"
+  },
+  {
+   "id": "hechos-realities-078",
+   "mazo": "hechos-realities",
+   "titulo": "El último pasajero",
+   "anio": 2005,
+   "titular": "Se estrena «El último pasajero», el de los colegios y el micro",
+   "dato": "Había que besar, comer y raparse para ganar el viaje de egresados.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-078.mp3?h=83699c23"
+  },
+  {
+   "id": "hechos-realities-079",
+   "mazo": "hechos-realities",
+   "titulo": "Marianela gana Gran Hermano",
+   "anio": 2007,
+   "titular": "Marianela Mirra gana Gran Hermano",
+   "dato": "Ganó con muchísimos votos y casi sin aliados en la casa.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-079.mp3?h=45a6c0c2"
+  },
+  {
+   "id": "hechos-realities-080",
+   "mazo": "hechos-realities",
+   "titulo": "Cristian U. gana Gran Hermano",
+   "anio": 2011,
+   "titular": "Cristian U. gana Gran Hermano después de haberse ido de la casa",
+   "dato": "Volvió con el repechaje.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-080.mp3?h=c2b919fa"
+  },
+  {
+   "id": "hechos-realities-081",
+   "mazo": "hechos-realities",
+   "titulo": "Marcos gana Gran Hermano",
+   "anio": 2023,
+   "titular": "El salteño Marcos Ginocchio gana Gran Hermano",
+   "dato": "Le decían «el Primo».",
+   "fuera": false,
+   "voz": "voz/hechos-realities-081.mp3?h=75f54a15"
+  },
+  {
+   "id": "hechos-realities-082",
+   "mazo": "hechos-realities",
+   "titulo": "Furia en Gran Hermano",
+   "anio": 2024,
+   "titular": "Furia es la gran figura de Gran Hermano, pero se queda afuera de la final",
+   "dato": "Ganó Bautista Mascia, un uruguayo.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-082.mp3?h=d24639d1"
+  },
+  {
+   "id": "hechos-realities-083",
+   "mazo": "hechos-realities",
+   "titulo": "High School Musical, el reality",
+   "anio": 2007,
+   "titular": "Un reality busca a los protagonistas argentinos de «High School Musical»",
+   "dato": "Los ganadores filmaron una película.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-083.mp3?h=1ee8190e",
+   "decir": "Un riáliti busca a los protagonistas argentinos de «Jai Scul Miúsical»"
+  },
+  {
+   "id": "hechos-realities-084",
+   "mazo": "hechos-realities",
+   "titulo": "El juego del calamar, el reality",
+   "anio": 2023,
+   "titular": "Netflix estrena el reality de «El juego del calamar»",
+   "dato": "El premio fue de 4,56 millones de dólares.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-084.mp3?h=832ad3ed",
+   "decir": "Nétflix estrena el riáliti de «El juego del calamar»"
+  },
+  {
+   "id": "hechos-realities-085",
+   "mazo": "hechos-realities",
+   "titulo": "Beast Games",
+   "anio": 2024,
+   "titular": "MrBeast estrena su concurso con mil participantes",
+   "dato": "El premio más grande fue de diez millones.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-085.mp3?h=c6023e04",
+   "decir": "Míster Bist estrena su concurso con mil participantes"
+  },
+  {
+   "id": "hechos-realities-086",
+   "mazo": "hechos-realities",
+   "titulo": "Ahora caigo",
+   "anio": 2023,
+   "titular": "Darío Barassi estrena «Ahora caigo»",
+   "dato": "Los que pierden se caen por un pozo.",
+   "fuera": false,
+   "voz": "voz/hechos-realities-086.mp3?h=7e42fe11"
+  },
+  {
    "id": "hechos-records-001",
    "mazo": "hechos-records",
    "titulo": "Cien metros en menos de 10",
@@ -21959,7 +26806,7 @@
    "anio": 2000,
    "titular": "Se estrena «Expedición Robinson» con Julián Weich, el reality de la isla",
    "dato": "La isla quedaba en Panamá.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-030.mp3?h=5298dbc4",
    "decir": "Se estrena «Expedición Robinson» con Julián Weich, el riáliti de la isla"
   },
@@ -21970,7 +26817,7 @@
    "anio": 2001,
    "titular": "Se estrena «El bar», el reality donde los participantes atienden un boliche",
    "dato": "Lo hizo la productora de CQC.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-031.mp3?h=a4ef2e65",
    "decir": "Se estrena «El bar», el riáliti donde los participantes atienden un boliche"
   },
@@ -21981,7 +26828,7 @@
    "anio": 2001,
    "titular": "Se estrena el primer «Popstars» argentino, el reality que arma una banda de chicas",
    "dato": "Así nació Bandana.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-032.mp3?h=6355528b",
    "decir": "Se estrena el primer «Pópstars» argentino, el riáliti que arma una banda de chicas"
   },
@@ -22042,7 +26889,7 @@
    "anio": 2003,
    "titular": "Empieza la primera «Operación Triunfo» argentina",
    "dato": "La ganó Claudio Basso.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-038.mp3?h=d4c5f5bd"
   },
   {
@@ -22133,7 +26980,7 @@
    "anio": 2008,
    "titular": "Se estrena «Talento Argentino»",
    "dato": "Lo conducía Mariano Peluffo.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-047.mp3?h=415500a9"
   },
   {
@@ -22183,7 +27030,7 @@
    "anio": 2012,
    "titular": "Se estrena la primera «La Voz Argentina»",
    "dato": "Los jurados eligen de espaldas.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-052.mp3?h=23e45ffd"
   },
   {
@@ -22203,7 +27050,7 @@
    "anio": 2014,
    "titular": "Se estrena el primer «MasterChef» argentino",
    "dato": "Con Germán Martitegui, Donato de Santis y Christophe Krywonis de jurado.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-054.mp3?h=5f460067",
    "decir": "Se estrena el primer «Másterchef» argentino"
   },
@@ -22254,7 +27101,7 @@
    "anio": 2022,
    "titular": "Vuelve Gran Hermano a la tele argentina después de seis años, con Santiago del Moro",
    "dato": "Lo ganó Marcos Ginocchio.",
-   "fuera": false,
+   "fuera": true,
    "voz": "voz/hechos-tele-argentina-059.mp3?h=b11e7e20"
   },
   {

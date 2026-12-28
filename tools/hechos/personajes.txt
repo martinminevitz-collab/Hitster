@@ -1,0 +1,109 @@
+# nombre: Personajes
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Mafalda | 1964 | Sale la primera tira de Mafalda | Quino la había pensado para una publicidad de electrodomésticos.
+Patoruzú | 1928 | Aparece por primera vez Patoruzú | Lo creó Dante Quinterno.
+Snoopy | 1950 | Sale la primera tira de Snoopy y Charlie Brown | En inglés se llama «Peanuts».
+Garfield | 1978 | Sale la primera tira de Garfield | Odia los lunes y ama la lasaña.
+Superman | 1938 | Aparece Superman en una historieta por primera vez | La revista costaba diez centavos.
+Batman | 1939 | Aparece Batman en una historieta por primera vez | Un año después llegó Robin.
+La Mujer Maravilla | 1941 | Aparece la Mujer Maravilla en una historieta por primera vez | La creó un psicólogo.
+El Hombre Araña | 1962 | Aparece el Hombre Araña en una historieta por primera vez | Lo crearon Stan Lee y Steve Ditko.
+Nace Barbie | 1959 | Sale la muñeca Barbie | Su nombre completo es Barbara Millicent Roberts.
+Mickey Mouse | 1928 | Mickey debuta en el cine silbando al timón de un barco a vapor | El corto se llamaba «Steamboat Willie». Walt Disney le hacía la voz.
+Tribilín | 1932 | Aparece Tribilín, el perro torpe amigo de Mickey | En el primer corto era un viejo con barba que comía maníes en el público.
+El Pato Donald | 1934 | Aparece el Pato Donald, con su traje de marinero y su mal humor | Debutó en «La gallinita sabia».
+Pluto | 1930 | Aparece por primera vez el perro de Mickey, que después se llamó Pluto | Al principio era un sabueso sin nombre.
+Rico McPato | 1947 | Aparece Rico McPato, el tío millonario del Pato Donald | Nada en una pileta llena de monedas.
+Chip y Dale | 1943 | Aparecen las ardillas Chip y Dale | El nombre es un juego de palabras con los muebles Chippendale.
+Popeye | 1929 | Aparece Popeye, el marinero que se hace fuerte comiendo espinaca | Empezó como personaje secundario de una historieta que ya llevaba diez años.
+Betty Boop | 1930 | Aparece Betty Boop, la primera estrella de los dibujos con minifalda | Al principio tenía orejas de perro.
+El Gato Félix | 1919 | Debuta el Gato Félix en el cine mudo | Fue la primera gran estrella de los dibujos animados.
+El cerdito Porky | 1935 | Aparece Porky, el cerdito tartamudo que dice «¡Eso es todo, amigos!» | Es el más antiguo de los Looney Tunes famosos.
+El Pato Lucas | 1937 | Aparece el Pato Lucas, el pato negro más loco de los Looney Tunes | Debutó en un corto de Porky.
+Bugs Bunny | 1940 | Bugs Bunny debuta con la frase «¿Qué hay de nuevo, viejo?» | Tiene su estrella en el Paseo de la Fama de Hollywood.
+Piolín | 1942 | Aparece Piolín, el canarito que creyó ver un lindo gatito | En el primer corto era rosado y sin plumas.
+El Coyote y el Correcaminos | 1949 | El Coyote persigue por primera vez al Correcaminos | Las trampas marca ACME nunca le funcionan.
+Speedy González | 1953 | Aparece Speedy González, el ratón más veloz de todo México | ¡Ándale, ándale! ¡Arriba, arriba!
+El Demonio de Tasmania | 1954 | Aparece el Demonio de Tasmania, que gira como un tornado | En los años cincuenta salió en muy pocos cortos: se hizo famoso muchos años después.
+Tom y Jerry | 1940 | Tom persigue por primera vez a Jerry | En ese primer corto el gato se llamaba Jasper.
+El Pájaro Loco | 1940 | Aparece el Pájaro Loco con su risa inconfundible | En inglés se llama Woody Woodpecker.
+Droopy | 1943 | Aparece Droopy, el perro más tranquilo y triste de los dibujos | Lo creó Tex Avery.
+Gasparín | 1945 | Debuta en el cine Gasparín, el fantasma amigable | Quiere hacer amigos, pero todos salen corriendo.
+La Pantera Rosa | 1963 | La Pantera Rosa aparece en los títulos de una película con Peter Sellers | Gustó tanto que le hicieron su propia serie. En la película, la Pantera Rosa es un diamante.
+El Oso Yogi | 1958 | Aparece el Oso Yogi, ladrón de canastas de pícnic | Vive en el parque Jellystone.
+Los Picapiedra | 1960 | Se estrena «Los Picapiedra», la familia de la Edad de Piedra | En inglés son los Flintstones.
+Don Gato | 1961 | Se estrena «Don Gato y su pandilla» | El doblaje mexicano lo hizo mucho más famoso en Latinoamérica que en su país.
+Los Supersónicos | 1962 | Se estrena «Los Supersónicos», la familia del futuro | La historia transcurría cien años más adelante.
+Scooby-Doo | 1969 | Se estrena la primera serie de Scooby-Doo, el gran danés miedoso | El nombre salió de una canción de Frank Sinatra.
+Hello Kitty | 1974 | Una empresa japonesa crea a Hello Kitty | Lo primero que se vendió fue un monederito.
+Sonic | 1991 | Aparece Sonic, el erizo azul más veloz de los videojuegos | Sega lo creó para competirle a Mario.
+Kirby | 1992 | Aparece Kirby, la bolita rosa que se traga a sus enemigos | En la tapa del primer juego de Estados Unidos salió blanco.
+La Rana René | 1955 | Aparece la Rana René, que años después sería la estrella de los Muppets | Jim Henson hizo el primer muñeco con un tapado viejo de su mamá.
+Plaza Sésamo | 1969 | Se estrena en Estados Unidos el programa de Big Bird y el Monstruo de las Galletas | En Latinoamérica lo conocimos como «Plaza Sésamo».
+Topo Gigio | 1959 | Aparece Topo Gigio, el ratoncito italiano de orejas enormes | Es el mismo del festejo de Riquelme.
+Clemente | 1973 | Aparece Clemente en la contratapa de Clarín | Lo creó Caloi. No tiene alas y ama las aceitunas.
+El Zorro | 1919 | Aparece el Zorro, el enmascarado que marca una zeta con la espada | Nació en una novela publicada en una revista.
+Tarzán | 1912 | Aparece Tarzán, el hombre criado por los monos | Lo creó Edgar Rice Burroughs, que nunca había pisado África.
+Winnie Pooh | 1926 | Se publica el primer libro de Winnie Pooh | El osito existía: era el peluche del hijo del autor.
+El oso Paddington | 1958 | Se publica el primer libro del oso Paddington | Viene del Perú y lo encuentran en una estación de tren de Londres.
+Pippi Calzaslargas | 1945 | Se publica el primer libro de Pippi Calzaslargas | La autora inventó la historia para su hija enferma.
+El Grinch | 1957 | Se publica el cuento del Grinch, el que odia la Navidad | Lo escribió el Dr. Seuss.
+Mary Poppins | 1934 | Se publica el primer libro de Mary Poppins | A la autora no le gustó nada la película de Disney.
+James Bond | 1953 | Se publica la primera novela de James Bond | El autor, Ian Fleming, le puso el nombre de un especialista en pájaros.
+Willy Wonka | 1964 | Se publica «Charlie y la fábrica de chocolate», con Willy Wonka | De chico, a Roald Dahl una marca de chocolates le mandaba muestras para probar.
+Matilda | 1988 | Se publica «Matilda», la nena que mueve cosas con la mente | Es otra historia de Roald Dahl.
+Rodolfo, el reno | 1939 | Aparece Rodolfo, el reno de la nariz roja | Lo inventó una cadena de tiendas para un librito que regalaba en Navidad.
+Flash Gordon | 1934 | Aparece la historieta de Flash Gordon | Freddie Mercury y Queen hicieron la música de la película.
+Robin | 1940 | Aparece Robin, el compañero de Batman | Desde que apareció, las ventas de la historieta se duplicaron.
+El Guasón | 1940 | Aparece el Guasón, el archienemigo de Batman | En ese primer número casi lo matan.
+Aquaman | 1941 | Aparece Aquaman, el rey de los mares | Muchos años después lo hizo Jason Momoa.
+Los 4 Fantásticos | 1961 | Aparecen los 4 Fantásticos | Con ellos empezó la época dorada de Marvel.
+Hulk | 1962 | Aparece Hulk, el gigante verde | En el primer número era gris.
+Iron Man | 1963 | Aparece Iron Man, el millonario de la armadura | La primera armadura era gris.
+Pantera Negra | 1966 | Aparece Pantera Negra, el rey de Wakanda | Fue el primer superhéroe negro de una gran editorial de Estados Unidos.
+Wolverine | 1974 | Aparece Wolverine, el mutante de las garras | Debutó peleando contra Hulk.
+Harley Quinn | 1992 | Aparece Harley Quinn, la novia del Guasón | No nació en una historieta: la inventaron para la serie animada de Batman.
+Deadpool | 1991 | Aparece Deadpool, el mercenario que habla con los lectores | Empezó como villano.
+Miles Morales | 2011 | Aparece Miles Morales, el nuevo Hombre Araña de Brooklyn | Es hijo de un afroamericano y una puertorriqueña.
+King Kong | 1933 | King Kong trepa por primera vez al Empire State | El edificio tenía apenas dos años.
+Godzilla | 1954 | Se estrena en Japón la primera película de Godzilla | Era un actor adentro de un traje de goma pesadísimo.
+Freddy Krueger | 1984 | Aparece Freddy Krueger, el de los guantes con cuchillas | En esa película debutó Johnny Depp.
+Chucky | 1988 | Aparece Chucky, el muñeco maldito | La película se llamaba «Child's Play».
+Terminator | 1984 | Se estrena la primera película de Terminator | Schwarzenegger dice muy pocas frases en toda la película.
+Indiana Jones | 1981 | Se estrena la primera película de Indiana Jones | El sombrero y el látigo se hicieron tan famosos como él.
+Yoda | 1980 | Aparece Yoda, el maestro Jedi que habla al revés | Era un muñeco manejado por la misma persona que hacía a Miss Piggy.
+Baby Yoda | 2019 | Aparece Baby Yoda y todo el mundo se enamora | En realidad se llama Grogu.
+Mr. Bean | 1990 | Se emite el primer episodio de Mr. Bean | Hicieron solo quince episodios.
+Alf | 1986 | Se estrena la serie de Alf, el extraterrestre que quiere comer gatos | Venía del planeta Melmac.
+Los Simpson, en cortitos | 1987 | Los Simpson aparecen por primera vez, en unos cortitos dentro de otro programa | Era el programa de Tracey Ullman. La serie propia llegó después.
+Las Tortugas Ninja | 1984 | Sale la primera historieta de las Tortugas Ninja | Nació como un chiste entre dos dibujantes.
+Los Cazafantasmas | 1984 | Se estrena la primera película de los Cazafantasmas | ¿A quién vas a llamar?
+Los Power Rangers | 1993 | Se estrena la primera serie de los Power Rangers | Las peleas eran recicladas de una serie japonesa.
+Los Thundercats | 1985 | Se estrena la serie de los Thundercats | «Espada del Augurio, quiero ver más allá de lo evidente».
+Mazinger Z | 1972 | Aparece Mazinger Z, el robot gigante japonés | Fue el primer robot de los dibujos manejado por alguien sentado adentro.
+Doraemon | 1969 | Aparece Doraemon, el gato cósmico | Es azul y no tiene orejas porque se las comió un ratón.
+Astroboy | 1952 | Aparece Astroboy, el nene robot japonés | Lo creó Osamu Tezuka, «el dios del manga».
+Sailor Moon | 1991 | Sale el primer capítulo del manga de Sailor Moon | En el nombre del amor y la justicia, te castigaré.
+Los Rugrats | 1991 | Se estrena «Rugrats», la serie de los bebés aventureros | Se llamaban Tommy, Carlitos, Fili y Lili.
+Beavis y Butt-Head | 1993 | Se estrena en MTV «Beavis y Butt-Head» | Se la pasaban criticando videoclips.
+Hey Arnold! | 1996 | Se estrena «¡Oye, Arnold!», el nene con cabeza de pelota de rugby | Helga lo amaba en secreto.
+El laboratorio de Dexter | 1996 | Se estrena la serie «El laboratorio de Dexter» | ¡Dee Dee, salí de mi laboratorio!
+Johnny Bravo | 1997 | Se estrena la serie de Johnny Bravo | Musculoso, con jopo y sin ninguna suerte en el amor.
+South Park | 1997 | Se estrena «South Park» | El primer episodio lo hicieron con cartulinas recortadas.
+Las Chicas Superpoderosas | 1998 | Se estrena la serie de las Chicas Superpoderosas | Azúcar, flores y muchos colores. Y la sustancia X.
+Bob Esponja | 1999 | Se estrena «Bob Esponja» | El creador era biólogo marino.
+Dora, la exploradora | 2000 | Se estrena la serie de Dora, la exploradora | ¡Zorro, no te lo lleves!
+Los Teletubbies | 1997 | Se estrenan los Teletubbies en Inglaterra | Los trajes eran enormes: el más alto medía como tres metros.
+Peppa Pig | 2004 | Se estrena «Peppa Pig» | Todos los capítulos terminan con risas en el piso.
+Pocoyó | 2005 | Se estrena «Pocoyó», el nene español de gorro azul | El nombre salió de la hija de uno de los creadores, que rezaba «eres niño como yo».
+Ben 10 | 2005 | Se estrena «Ben 10», el nene que se transforma en extraterrestre | Todo gracias a un reloj.
+Shin-chan | 1990 | Aparece la historieta japonesa de Shin-chan | En Japón, al principio era para adultos.
+Ronald McDonald | 1963 | Aparece el payaso de McDonald's | En el primer aviso usaba una bandeja de comida como sombrero.
+El muñeco Michelin | 1898 | Aparece el muñeco de Michelin, hecho de neumáticos | Se llama Bibendum.
+El tigre de los Zucaritas | 1952 | Aparece el tigre Tony en las cajas de cereal | Le ganó el puesto a un canguro y a un elefante.
+Michael Myers | 1978 | Se estrena la primera «Halloween», con el asesino Michael Myers | La máscara era del capitán Kirk, pintada de blanco.
+Ghostface | 1996 | Se estrena la primera «Scream», con el asesino de la máscara de fantasma | «¿Cuál es tu película de terror favorita?»
+Spider-Gwen | 2014 | Aparece Spider-Gwen, la Gwen Stacy que sí tiene poderes | Pasó de las historietas al cine en «Spider-Verse».
+Bluey | 2018 | Se estrena en Australia la serie de la perrita Bluey | El papá, Bandit, es ídolo de todas las familias.
+Pikachu | 1996 | Aparece Pikachu, en los primeros juegos de Pokémon | El nombre mezcla el ruido de una chispa y el de un ratón, en japonés.
