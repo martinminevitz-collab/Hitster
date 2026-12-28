@@ -139,7 +139,8 @@
    "titular": "El pulpo Paul acierta los resultados de Alemania en el Mundial",
    "dato": "Elegía entre dos cajas con comida y la bandera de cada equipo.",
    "fuera": false,
-   "voz": "voz/hechos-animales-003.mp3?h=8a401188"
+   "voz": "voz/hechos-animales-003.mp3?h=0e3b2663",
+   "decir": "El pulpo Pol acierta los resultados de Alemania en el Mundial"
   },
   {
    "id": "hechos-animales-004",
@@ -680,7 +681,8 @@
    "titular": "Muere Martha, la última paloma migratoria del mundo",
    "dato": "Habían sido miles de millones.",
    "fuera": false,
-   "voz": "voz/hechos-animales-054.mp3?h=1189a780"
+   "voz": "voz/hechos-animales-054.mp3?h=cf92b359",
+   "decir": "Muere Márta, la última paloma migratoria del mundo"
   },
   {
    "id": "hechos-animales-055",
@@ -865,8 +867,8 @@
    "titular": "Nace Knut, el osito polar del zoológico de Berlín que enamoró al mundo",
    "dato": "Lo crió un cuidador porque la mamá lo abandonó.",
    "fuera": false,
-   "voz": "voz/hechos-animales-072.mp3?h=b889b071",
-   "decir": "Nace Cnut, el osito polar del zoológico de Berlín que enamoró al mundo"
+   "voz": "voz/hechos-animales-072.mp3?h=569922cd",
+   "decir": "Nace Kenút, el osito polar del zoológico de Berlín que enamoró al mundo"
   },
   {
    "id": "hechos-animales-073",
@@ -898,7 +900,8 @@
    "titular": "Se hace viral una rata que baja una porción de pizza por la escalera del subte",
    "dato": "Fue en Nueva York.",
    "fuera": false,
-   "voz": "voz/hechos-animales-075.mp3?h=c2b56ee1"
+   "voz": "voz/hechos-animales-075.mp3?h=ddee9772",
+   "decir": "Se hace viral una rata que baja una porción de pítsa por la escalera del subte"
   },
   {
    "id": "hechos-animales-076",
@@ -2002,7 +2005,8 @@
    "titular": "Julio Bocca gana la medalla de oro en el concurso de ballet de Moscú",
    "dato": "Tenía 18 años.",
    "fuera": false,
-   "voz": "voz/hechos-argentinos-mundo-033.mp3?h=67e04c09"
+   "voz": "voz/hechos-argentinos-mundo-033.mp3?h=1cd243fc",
+   "decir": "Julio Bocca gana la medalla de oro en el concurso de balé de Moscú"
   },
   {
    "id": "hechos-argentinos-mundo-034",
@@ -2045,8 +2049,8 @@
    "titular": "Los Fabulosos Cadillacs ganan el primer Grammy al mejor disco de rock latino",
    "dato": "Fue por «Fabulosos Calavera».",
    "fuera": false,
-   "voz": "voz/hechos-argentinos-mundo-037.mp3?h=f13245a2",
-   "decir": "Los Fabulosos Cadillacs ganan el primer Grámi al mejor disco de rock latino"
+   "voz": "voz/hechos-argentinos-mundo-037.mp3?h=bb9949e0",
+   "decir": "Los Fabulosos Cádilacs ganan el primer Grámi al mejor disco de rock latino"
   },
   {
    "id": "hechos-argentinos-mundo-038",
@@ -2309,7 +2313,8 @@
    "titular": "Diego Milito hace los dos goles de la final de la Champions que gana el Inter",
    "dato": "El capitán era Javier Zanetti.",
    "fuera": false,
-   "voz": "voz/hechos-argentinos-mundo-062.mp3?h=306a42c6"
+   "voz": "voz/hechos-argentinos-mundo-062.mp3?h=4104d457",
+   "decir": "Diego Milito hace los dos goles de la final de la Chámpions que gana el Inter"
   },
   {
    "id": "hechos-argentinos-mundo-063",
@@ -2371,7 +2376,8 @@
    "titular": "Eligen a Lucha Aymar mejor jugadora de hockey del mundo por octava vez",
    "dato": "Nadie la ganó tantas veces.",
    "fuera": false,
-   "voz": "voz/hechos-argentinos-mundo-068.mp3?h=b62a8194"
+   "voz": "voz/hechos-argentinos-mundo-068.mp3?h=6b326b4f",
+   "decir": "Eligen a Lucha Aymar mejor jugadora de jóki del mundo por octava vez"
   },
   {
    "id": "hechos-argentinos-mundo-069",
@@ -2414,7 +2420,8 @@
    "titular": "Un argentino gana el Rally Dakar por primera vez",
    "dato": "Era Marcos Patronelli, en cuatriciclo. Al año siguiente ganó su hermano Alejandro.",
    "fuera": false,
-   "voz": "voz/hechos-argentinos-mundo-072.mp3?h=065fae2e"
+   "voz": "voz/hechos-argentinos-mundo-072.mp3?h=68f37a15",
+   "decir": "Un argentino gana el Ráli Dakar por primera vez"
   },
   {
    "id": "hechos-argentinos-mundo-073",
@@ -2507,7 +2514,8 @@
    "titular": "Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia",
    "dato": "Por sus estudios sobre la hipófisis.",
    "fuera": false,
-   "voz": "voz/hechos-argentinos-mundo-081.mp3?h=435b40fa"
+   "voz": "voz/hechos-argentinos-mundo-081.mp3?h=393df2a8",
+   "decir": "Bernardo Usái es el primer latinoamericano en ganar un Nobel de ciencia"
   },
   {
    "id": "hechos-argentinos-mundo-082",
@@ -2800,7 +2808,8 @@
    "titular": "Camila O'Gorman se escapa con el cura Ladislao Gutiérrez",
    "dato": "Los encontraron en Corrientes y los fusilaron por orden de Rosas.",
    "fuera": false,
-   "voz": "voz/hechos-bodas-016.mp3?h=d5455ed8"
+   "voz": "voz/hechos-bodas-016.mp3?h=4ec5e928",
+   "decir": "Camila Ogórman se escapa con el cura Ladislao Gutiérrez"
   },
   {
    "id": "hechos-bodas-017",
@@ -2922,7 +2931,8 @@
    "titular": "Borges se casa con María Kodama",
    "dato": "Fue pocas semanas antes de que él muriera.",
    "fuera": false,
-   "voz": "voz/hechos-bodas-028.mp3?h=c64d3f3c"
+   "voz": "voz/hechos-bodas-028.mp3?h=66cc0086",
+   "decir": "Borges se casa con María Kodáma"
   },
   {
    "id": "hechos-bodas-029",
@@ -2932,7 +2942,8 @@
    "titular": "Fito Páez se casa con Cecilia Roth",
    "dato": "Ella le había inspirado «Un vestido y un amor».",
    "fuera": false,
-   "voz": "voz/hechos-bodas-029.mp3?h=1a160b7e"
+   "voz": "voz/hechos-bodas-029.mp3?h=285d8f91",
+   "decir": "Fito Páez se casa con Cecilia Rot"
   },
   {
    "id": "hechos-bodas-030",
@@ -2942,7 +2953,8 @@
    "titular": "Dos hombres se casan en Ushuaia: es el primer matrimonio gay de América Latina",
    "dato": "Eran Alex Freyre y José María Di Bello. La ley argentina llegó al año siguiente.",
    "fuera": false,
-   "voz": "voz/hechos-bodas-030.mp3?h=90a9a154"
+   "voz": "voz/hechos-bodas-030.mp3?h=a837ce06",
+   "decir": "Dos hombres se casan en Ushuaia: es el primer matrimonio guéi de América Latina"
   },
   {
    "id": "hechos-bodas-031",
@@ -2973,7 +2985,8 @@
    "titular": "Paulo Dybala se casa con Oriana Sabatini",
    "dato": "Ella es hija de Catherine Fulop y Osvaldo Sabatini.",
    "fuera": false,
-   "voz": "voz/hechos-bodas-033.mp3?h=cada3fe2"
+   "voz": "voz/hechos-bodas-033.mp3?h=c48fa565",
+   "decir": "Paulo Dibála se casa con Oriana Sabatini"
   },
   {
    "id": "hechos-bodas-034",
@@ -3163,7 +3176,8 @@
    "titular": "Frida Kahlo se casa con Diego Rivera",
    "dato": "Los padres de ella decían que eran «un elefante y una paloma».",
    "fuera": false,
-   "voz": "voz/hechos-bodas-051.mp3?h=f31c4079"
+   "voz": "voz/hechos-bodas-051.mp3?h=010eecdc",
+   "decir": "Frida Kálo se casa con Diego Rivera"
   },
   {
    "id": "hechos-bodas-052",
@@ -3173,7 +3187,8 @@
    "titular": "Frida Kahlo y Diego Rivera se vuelven a casar, un año después de divorciarse",
    "dato": "Fue en San Francisco, el día del cumpleaños de él.",
    "fuera": false,
-   "voz": "voz/hechos-bodas-052.mp3?h=2fb7ae92"
+   "voz": "voz/hechos-bodas-052.mp3?h=14abaa80",
+   "decir": "Frida Kálo y Diego Rivera se vuelven a casar, un año después de divorciarse"
   },
   {
    "id": "hechos-bodas-053",
@@ -3698,7 +3713,8 @@
    "titular": "Alexander Fleming descubre la penicilina por accidente",
    "dato": "Por un hongo que creció en una placa olvidada.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-011.mp3?h=61c65d3e"
+   "voz": "voz/hechos-ciencia-y-espacio-011.mp3?h=2aca0d17",
+   "decir": "Alexánder Fleming descubre la penicilina por accidente"
   },
   {
    "id": "hechos-ciencia-y-espacio-012",
@@ -3960,7 +3976,8 @@
    "titular": "Röntgen descubre los rayos X",
    "dato": "La primera radiografía fue la mano de su esposa.",
    "fuera": false,
-   "voz": "voz/hechos-ciencia-y-espacio-036.mp3?h=dfd8182a"
+   "voz": "voz/hechos-ciencia-y-espacio-036.mp3?h=5aaeaeb7",
+   "decir": "Réntguen descubre los rayos X"
   },
   {
    "id": "hechos-ciencia-y-espacio-037",
@@ -3992,7 +4009,8 @@
    "titular": "Bernardo Houssay es el primer latinoamericano en ganar un Nobel de ciencia",
    "dato": "Por sus estudios sobre la hipófisis.",
    "fuera": true,
-   "voz": "voz/hechos-ciencia-y-espacio-039.mp3?h=435b40fa"
+   "voz": "voz/hechos-ciencia-y-espacio-039.mp3?h=435b40fa",
+   "decir": "Bernardo Usái es el primer latinoamericano en ganar un Nobel de ciencia"
   },
   {
    "id": "hechos-ciencia-y-espacio-040",
@@ -4188,7 +4206,8 @@
    "titular": "Se estrena «Los Simpson» como serie propia",
    "dato": "Es la serie animada más larga de la historia.",
    "fuera": false,
-   "voz": "voz/hechos-cine-y-series-014.mp3?h=b196be7e"
+   "voz": "voz/hechos-cine-y-series-014.mp3?h=3cbaf189",
+   "decir": "Se estrena «Los Símpson» como serie propia"
   },
   {
    "id": "hechos-cine-y-series-015",
@@ -4650,8 +4669,8 @@
    "titular": "Abre la pizzería Güerrin en la avenida Corrientes",
    "dato": "Un clásico para comer una porción de parado.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-001.mp3?h=7ea25d9b",
-   "decir": "Abre la pizzería Güerrín en la avenida Corrientes"
+   "voz": "voz/hechos-comidas-001.mp3?h=d3effdb6",
+   "decir": "Abre la pitsería Güerrín en la avenida Corrientes"
   },
   {
    "id": "hechos-comidas-002",
@@ -4661,7 +4680,8 @@
    "titular": "Abre la pizzería El Cuartito en Buenos Aires",
    "dato": "Las paredes están llenas de fotos de deportistas.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-002.mp3?h=d18b762c"
+   "voz": "voz/hechos-comidas-002.mp3?h=9c48f710",
+   "decir": "Abre la pitsería El Cuartito en Buenos Aires"
   },
   {
    "id": "hechos-comidas-003",
@@ -4671,7 +4691,8 @@
    "titular": "Abre la pizzería Banchero en La Boca",
    "dato": "Dicen que ahí nació la fugazza con queso.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-003.mp3?h=bfce5b5f"
+   "voz": "voz/hechos-comidas-003.mp3?h=c1cb4080",
+   "decir": "Abre la pitsería Banchero en La Boca"
   },
   {
    "id": "hechos-comidas-004",
@@ -4711,7 +4732,8 @@
    "titular": "Abre la primera heladería Freddo",
    "dato": "Fue en Buenos Aires.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-007.mp3?h=333325ca"
+   "voz": "voz/hechos-comidas-007.mp3?h=8f9fbae7",
+   "decir": "Abre la primera heladería Frédo"
   },
   {
    "id": "hechos-comidas-008",
@@ -4884,7 +4906,8 @@
    "titular": "Empieza el canal de cocina El Gourmet",
    "dato": "Tuvo a Narda Lepes y a Francis Mallmann.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-024.mp3?h=c0ac8e38"
+   "voz": "voz/hechos-comidas-024.mp3?h=eb17841a",
+   "decir": "Empieza el canal de cocina El Gurmé"
   },
   {
    "id": "hechos-comidas-025",
@@ -4894,7 +4917,8 @@
    "titular": "Según la leyenda, le hacen una pizza a la reina de Italia y le ponen su nombre: Margarita",
    "dato": "Con tomate, muzzarella y albahaca, los colores de la bandera.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-025.mp3?h=9a2b804e"
+   "voz": "voz/hechos-comidas-025.mp3?h=3302cc00",
+   "decir": "Según la leyenda, le hacen una pítsa a la reina de Italia y le ponen su nombre: Margarita"
   },
   {
    "id": "hechos-comidas-026",
@@ -4965,7 +4989,8 @@
    "titular": "Los hermanos McDonald abren su primer restaurante, en California",
    "dato": "Al principio vendían sobre todo carne a la parrilla.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-032.mp3?h=333dc7f4"
+   "voz": "voz/hechos-comidas-032.mp3?h=416bd296",
+   "decir": "Los hermanos Macdónal abren su primer restaurante, en California"
   },
   {
    "id": "hechos-comidas-033",
@@ -5019,8 +5044,8 @@
    "titular": "Dos hermanos compran una pizzería y nace Domino's Pizza",
    "dato": "Uno le vendió su mitad al otro por un auto.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-037.mp3?h=b31f1a1e",
-   "decir": "Dos hermanos compran una pizzería y nace Dóminos Pítsa"
+   "voz": "voz/hechos-comidas-037.mp3?h=1aec9ac0",
+   "decir": "Dos hermanos compran una pitsería y nace Dóminos Pítsa"
   },
   {
    "id": "hechos-comidas-038",
@@ -5345,7 +5370,8 @@
    "titular": "Nace Rappi en Colombia",
    "dato": "Al principio repartían donas gratis para hacerse conocer.",
    "fuera": false,
-   "voz": "voz/hechos-comidas-068.mp3?h=caacb5a0"
+   "voz": "voz/hechos-comidas-068.mp3?h=b771f071",
+   "decir": "Nace Rápi en Colombia"
   },
   {
    "id": "hechos-comidas-069",
@@ -5540,7 +5566,8 @@
    "titular": "Los Pumas terminan terceros en el Mundial de rugby",
    "dato": "Le ganaron dos veces al local, Francia.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-018.mp3?h=3142a4d3"
+   "voz": "voz/hechos-deportes-018.mp3?h=5f647f56",
+   "decir": "Los Pumas terminan terceros en el Mundial de rágbi"
   },
   {
    "id": "hechos-deportes-019",
@@ -5550,7 +5577,8 @@
    "titular": "Las Leonas ganan su primer Mundial de hockey",
    "dato": "En Perth, Australia.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-019.mp3?h=a8b85dd0"
+   "voz": "voz/hechos-deportes-019.mp3?h=710da706",
+   "decir": "Las Leonas ganan su primer Mundial de jóki"
   },
   {
    "id": "hechos-deportes-020",
@@ -5697,7 +5725,8 @@
    "titular": "Racing sale campeón después de 35 años",
    "dato": "Lo dirigía Reinaldo «Mostaza» Merlo: «paso a paso».",
    "fuera": false,
-   "voz": "voz/hechos-deportes-033.mp3?h=325a08a1"
+   "voz": "voz/hechos-deportes-033.mp3?h=4f4fb8f1",
+   "decir": "Rásing sale campeón después de 35 años"
   },
   {
    "id": "hechos-deportes-034",
@@ -5870,7 +5899,8 @@
    "titular": "Messi hace 91 goles en un año y rompe un récord de Gerd Müller",
    "dato": "El récord anterior era de 85.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-050.mp3?h=7d076891"
+   "voz": "voz/hechos-deportes-050.mp3?h=98e19017",
+   "decir": "Messi hace 91 goles en un año y rompe un récord de Gerd Múler"
   },
   {
    "id": "hechos-deportes-051",
@@ -6202,7 +6232,8 @@
    "titular": "La Selección femenina de hockey juega por primera vez como «Las Leonas» y gana la medalla de plata olímpica",
    "dato": "En Sídney.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-082.mp3?h=6d91aae3"
+   "voz": "voz/hechos-deportes-082.mp3?h=051c363e",
+   "decir": "La Selección femenina de jóki juega por primera vez como «Las Leonas» y gana la medalla de plata olímpica"
   },
   {
    "id": "hechos-deportes-083",
@@ -6212,7 +6243,8 @@
    "titular": "Los Leones ganan el oro olímpico en hockey masculino",
    "dato": "En Río; le ganaron la final a Bélgica.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-083.mp3?h=d77fe16c"
+   "voz": "voz/hechos-deportes-083.mp3?h=b949fc8a",
+   "decir": "Los Leones ganan el oro olímpico en jóki masculino"
   },
   {
    "id": "hechos-deportes-084",
@@ -6351,7 +6383,8 @@
    "titular": "El Rally Dakar se corre por primera vez en Sudamérica, con largada en Buenos Aires",
    "dato": "Se mudó de África por amenazas terroristas.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-096.mp3?h=e1bcb24e"
+   "voz": "voz/hechos-deportes-096.mp3?h=9c08e549",
+   "decir": "El Ráli Dakar se corre por primera vez en Sudamérica, con largada en Buenos Aires"
   },
   {
    "id": "hechos-deportes-097",
@@ -6402,7 +6435,8 @@
    "titular": "Se corre el primer Tour de Francia",
    "dato": "Lo organizó un diario para vender más ejemplares.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-101.mp3?h=4cf9757d"
+   "voz": "voz/hechos-deportes-101.mp3?h=7d903874",
+   "decir": "Se corre el primer Tur de Francia"
   },
   {
    "id": "hechos-deportes-102",
@@ -6412,8 +6446,8 @@
    "titular": "Le sacan a Lance Armstrong sus siete Tours de Francia por doping",
    "dato": "Después lo confesó en una entrevista con Oprah.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-102.mp3?h=ce55b4d6",
-   "decir": "Le sacan a Lans Ármstrong sus siete Tours de Francia por doping"
+   "voz": "voz/hechos-deportes-102.mp3?h=8b0ed045",
+   "decir": "Le sacan a Lans Ármstrong sus siete Turs de Francia por doping"
   },
   {
    "id": "hechos-deportes-103",
@@ -6487,8 +6521,8 @@
    "titular": "Edmund Hillary y Tenzing Norgay son los primeros en llegar a la cima del Everest",
    "dato": "El 29 de mayo.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-109.mp3?h=569d4f22",
-   "decir": "Édmund Jílari y Tenzing Norgay son los primeros en llegar a la cima del Everest"
+   "voz": "voz/hechos-deportes-109.mp3?h=2851c05e",
+   "decir": "Édmund Jílari y Tenzing Norguéi son los primeros en llegar a la cima del Everest"
   },
   {
    "id": "hechos-deportes-110",
@@ -6640,8 +6674,8 @@
    "titular": "Bobby Fischer le gana a Boris Spassky y es campeón mundial de ajedrez",
    "dato": "En Islandia, en plena Guerra Fría.",
    "fuera": false,
-   "voz": "voz/hechos-deportes-123.mp3?h=13ccdee6",
-   "decir": "Bóbi Físher le gana a Boris Spassky y es campeón mundial de ajedrez"
+   "voz": "voz/hechos-deportes-123.mp3?h=aa9fd237",
+   "decir": "Bóbi Físher le gana a Boris Spáski y es campeón mundial de ajedrez"
   },
   {
    "id": "hechos-deportes-124",
@@ -6651,7 +6685,8 @@
    "titular": "Sudáfrica gana su primer Mundial de rugby y Mandela le entrega la copa al capitán",
    "dato": "Lo cuenta la película «Invictus».",
    "fuera": false,
-   "voz": "voz/hechos-deportes-124.mp3?h=59d58503"
+   "voz": "voz/hechos-deportes-124.mp3?h=84e05c59",
+   "decir": "Sudáfrica gana su primer Mundial de rágbi y Mandela le entrega la copa al capitán"
   },
   {
    "id": "hechos-desde-cuando-001",
@@ -7838,7 +7873,8 @@
    "titular": "Joan Manuel Serrat da el último concierto de su vida, en Barcelona",
    "dato": "La gira se llamó «El vicio de cantar».",
    "fuera": false,
-   "voz": "voz/hechos-despedidas-029.mp3?h=23628ab5"
+   "voz": "voz/hechos-despedidas-029.mp3?h=5e868bc4",
+   "decir": "Yoán Manuel Serrat da el último concierto de su vida, en Barcelona"
   },
   {
    "id": "hechos-despedidas-030",
@@ -8620,8 +8656,8 @@
    "titular": "Muere Prince en su casa de Minnesota",
    "dato": "Tenía 57 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-051.mp3?h=d645603d",
-   "decir": "Muere Prins en su casa de Minnesota"
+   "voz": "voz/hechos-famosos-051.mp3?h=0e09ca89",
+   "decir": "Muere Prins en su casa de Minesóta"
   },
   {
    "id": "hechos-famosos-052",
@@ -8758,7 +8794,8 @@
    "titular": "Se estrena «Los Simpson» como serie propia",
    "dato": "Es la serie animada más larga de la historia.",
    "fuera": true,
-   "voz": "voz/hechos-famosos-064.mp3?h=6687484a"
+   "voz": "voz/hechos-famosos-064.mp3?h=6687484a",
+   "decir": "Se estrena «Los Símpson» como serie propia"
   },
   {
    "id": "hechos-famosos-065",
@@ -8855,7 +8892,8 @@
    "titular": "Muere Robin Williams",
    "dato": "Actuó en «Papá por siempre» y «Jumanji».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-073.mp3?h=7c83f0ec"
+   "voz": "voz/hechos-famosos-073.mp3?h=f5e4e29e",
+   "decir": "Muere Róbin Uíliams"
   },
   {
    "id": "hechos-famosos-074",
@@ -8865,7 +8903,8 @@
    "titular": "Muere Heath Ledger",
    "dato": "Ganó el Oscar por el Guasón después de morir.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-074.mp3?h=52723022"
+   "voz": "voz/hechos-famosos-074.mp3?h=a28c6094",
+   "decir": "Muere Jiz Lédyer"
   },
   {
    "id": "hechos-famosos-075",
@@ -8875,7 +8914,8 @@
    "titular": "Muere Paul Walker en un choque",
    "dato": "Era una de las estrellas de «Rápido y furioso».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-075.mp3?h=bc0ab29a"
+   "voz": "voz/hechos-famosos-075.mp3?h=d9eb5d45",
+   "decir": "Muere Pol Uóker en un choque"
   },
   {
    "id": "hechos-famosos-076",
@@ -8885,8 +8925,8 @@
    "titular": "Muere Liam Payne al caer de un balcón en un hotel de Palermo",
    "dato": "Había sido parte de One Direction.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-076.mp3?h=68eebab7",
-   "decir": "Muere Líam Payne al caer de un balcón en un hotel de Palermo"
+   "voz": "voz/hechos-famosos-076.mp3?h=0b0c36a6",
+   "decir": "Muere Líam Péin al caer de un balcón en un hotel de Palermo"
   },
   {
    "id": "hechos-famosos-077",
@@ -8896,7 +8936,8 @@
    "titular": "Muere el DJ Avicii",
    "dato": "Tenía 28 años. Su mayor éxito fue «Wake Me Up».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-077.mp3?h=37a09e7d"
+   "voz": "voz/hechos-famosos-077.mp3?h=ecdf9f53",
+   "decir": "Muere el DJ Avíchi"
   },
   {
    "id": "hechos-famosos-078",
@@ -8906,7 +8947,8 @@
    "titular": "Muere Tina Turner",
    "dato": "Vivía en Suiza y tenía 83 años.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-078.mp3?h=5f710bec"
+   "voz": "voz/hechos-famosos-078.mp3?h=6f57c777",
+   "decir": "Muere Tina Térner"
   },
   {
    "id": "hechos-famosos-079",
@@ -8956,7 +8998,8 @@
    "titular": "Muere María Elena Walsh",
    "dato": "Escribió «Manuelita» y «El reino del revés».",
    "fuera": false,
-   "voz": "voz/hechos-famosos-083.mp3?h=45925511"
+   "voz": "voz/hechos-famosos-083.mp3?h=856ad8ce",
+   "decir": "Muere María Elena Uólsh"
   },
   {
    "id": "hechos-famosos-084",
@@ -8966,7 +9009,8 @@
    "titular": "Empieza «Keeping Up with the Kardashians»",
    "dato": "Duró 20 temporadas.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-084.mp3?h=94e8ac02"
+   "voz": "voz/hechos-famosos-084.mp3?h=c75a4e3d",
+   "decir": "Empieza «Kíping Ap uíd de Kardáshians»"
   },
   {
    "id": "hechos-famosos-085",
@@ -9020,8 +9064,8 @@
    "titular": "Britney Spears y Justin Timberlake van vestidos de jean de pies a cabeza a una premiación",
    "dato": "Fue en los American Music Awards.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-089.mp3?h=37acbf50",
-   "decir": "Brítni Spirs y Justin Timberlake van vestidos de yin de pies a cabeza a una premiación"
+   "voz": "voz/hechos-famosos-089.mp3?h=ad70e093",
+   "decir": "Brítni Spirs y Yástin Tímberleik van vestidos de yin de pies a cabeza a una premiación"
   },
   {
    "id": "hechos-famosos-090",
@@ -9042,8 +9086,8 @@
    "titular": "Justin Timberlake le deja un pecho al aire a Janet Jackson en el Super Bowl",
    "dato": "Fue una de las ideas detrás de YouTube: no se encontraba el video.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-091.mp3?h=862db1f5",
-   "decir": "Justin Timberlake le deja un pecho al aire a Janet Yákson en el Súper Boul"
+   "voz": "voz/hechos-famosos-091.mp3?h=cdb26bf4",
+   "decir": "Yástin Tímberleik le deja un pecho al aire a Yánet Yákson en el Súper Boul"
   },
   {
    "id": "hechos-famosos-092",
@@ -9053,8 +9097,8 @@
    "titular": "Johnny Depp le gana el juicio por difamación a Amber Heard",
    "dato": "Se transmitió en vivo durante semanas.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-092.mp3?h=91efca09",
-   "decir": "Yóni Dep le gana el juicio por difamación a Amber Heard"
+   "voz": "voz/hechos-famosos-092.mp3?h=c825d752",
+   "decir": "Yóni Dep le gana el juicio por difamación a Ámber Jerd"
   },
   {
    "id": "hechos-famosos-093",
@@ -9064,7 +9108,8 @@
    "titular": "Declaran no culpable a O. J. Simpson",
    "dato": "El veredicto lo miraron más de 100 millones de personas.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-093.mp3?h=418923d9"
+   "voz": "voz/hechos-famosos-093.mp3?h=28d2eec3",
+   "decir": "Declaran no culpable a O Yei Símpson"
   },
   {
    "id": "hechos-famosos-094",
@@ -9074,7 +9119,8 @@
    "titular": "Detienen a Winona Ryder por robar ropa en una tienda de lujo",
    "dato": "Fue en Beverly Hills.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-094.mp3?h=be0f2497"
+   "voz": "voz/hechos-famosos-094.mp3?h=7661c46a",
+   "decir": "Detienen a Uinóna Ráider por robar ropa en una tienda de lujo"
   },
   {
    "id": "hechos-famosos-095",
@@ -9145,7 +9191,8 @@
    "titular": "Nace Havanna en Mar del Plata",
    "dato": "Empezó como confitería frente al mar.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-006.mp3?h=4ec00d46"
+   "voz": "voz/hechos-golosinas-y-juguetes-006.mp3?h=dc9f1d8f",
+   "decir": "Nace Avána en Mar del Plata"
   },
   {
    "id": "hechos-golosinas-y-juguetes-007",
@@ -9165,7 +9212,8 @@
    "titular": "Sale el huevo Kinder Sorpresa",
    "dato": "Con un juguete adentro.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-008.mp3?h=b814d4d2"
+   "voz": "voz/hechos-golosinas-y-juguetes-008.mp3?h=5c3377ed",
+   "decir": "Sale el huevo Kínder Sorpresa"
   },
   {
    "id": "hechos-golosinas-y-juguetes-009",
@@ -9185,7 +9233,8 @@
    "titular": "Salen los M&M's",
    "dato": "Se hicieron para que los soldados llevaran chocolate que no se derritiera.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-010.mp3?h=9867d756"
+   "voz": "voz/hechos-golosinas-y-juguetes-010.mp3?h=86ad26a5",
+   "decir": "Salen los émanems"
   },
   {
    "id": "hechos-golosinas-y-juguetes-011",
@@ -9225,7 +9274,8 @@
    "titular": "Sale el Ferrero Rocher",
    "dato": "Viene en papelito dorado.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-014.mp3?h=6e65ca1a"
+   "voz": "voz/hechos-golosinas-y-juguetes-014.mp3?h=a00a7c93",
+   "decir": "Sale el Ferrero Roshér"
   },
   {
    "id": "hechos-golosinas-y-juguetes-015",
@@ -9609,7 +9659,8 @@
    "titular": "Sale el Simon, el juego de luces y sonidos",
    "dato": "Había que repetir la secuencia de colores.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-050.mp3?h=33ba2ba7"
+   "voz": "voz/hechos-golosinas-y-juguetes-050.mp3?h=890afe70",
+   "decir": "Sale el Sáimon, el juego de luces y sonidos"
   },
   {
    "id": "hechos-golosinas-y-juguetes-051",
@@ -9640,7 +9691,8 @@
    "titular": "Salen las ojotas Havaianas en Brasil",
    "dato": "Se inspiraron en las sandalias japonesas.",
    "fuera": false,
-   "voz": "voz/hechos-golosinas-y-juguetes-053.mp3?h=23240c9c"
+   "voz": "voz/hechos-golosinas-y-juguetes-053.mp3?h=686985a3",
+   "decir": "Salen las ojotas Avaiánas en Brasil"
   },
   {
    "id": "hechos-golosinas-y-juguetes-054",
@@ -9920,7 +9972,8 @@
    "titular": "Los hermanos Lumière hacen la primera función de cine",
    "dato": "En París.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-022.mp3?h=7ea6d83d"
+   "voz": "voz/hechos-inventos-022.mp3?h=8ac6ca3f",
+   "decir": "Los hermanos Lumiér hacen la primera función de cine"
   },
   {
    "id": "hechos-inventos-023",
@@ -10045,7 +10098,8 @@
    "titular": "Un empleado de Johnson & Johnson inventa las curitas",
    "dato": "Las hizo para su esposa, que se cortaba siempre cocinando.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-034.mp3?h=d0859989"
+   "voz": "voz/hechos-inventos-034.mp3?h=03554d9a",
+   "decir": "Un empleado de Yónson y Yónson inventa las curitas"
   },
   {
    "id": "hechos-inventos-035",
@@ -10116,7 +10170,8 @@
    "titular": "Nestlé lanza Nespresso, el café en cápsulas",
    "dato": "Al principio se vendía sobre todo a oficinas.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-041.mp3?h=86c83ff1"
+   "voz": "voz/hechos-inventos-041.mp3?h=d2e33324",
+   "decir": "Nestlé lanza Nespréso, el café en cápsulas"
   },
   {
    "id": "hechos-inventos-042",
@@ -10136,7 +10191,8 @@
    "titular": "Gillette pide la patente de la maquinita de afeitar con hojas descartables",
    "dato": "Antes se afeitaban con navaja.",
    "fuera": false,
-   "voz": "voz/hechos-inventos-043.mp3?h=8dcd63a3"
+   "voz": "voz/hechos-inventos-043.mp3?h=2af2bc32",
+   "decir": "Yilét pide la patente de la maquinita de afeitar con hojas descartables"
   },
   {
    "id": "hechos-inventos-044",
@@ -10408,7 +10464,8 @@
    "titular": "Sale el primer flipper con paletas para pegarle a la bola",
    "dato": "Se llamaba Humpty Dumpty y tenía seis.",
    "fuera": false,
-   "voz": "voz/hechos-juegos-024.mp3?h=86dc97b2"
+   "voz": "voz/hechos-juegos-024.mp3?h=3a9b6476",
+   "decir": "Sale el primer flíper con paletas para pegarle a la bola"
   },
   {
    "id": "hechos-juegos-025",
@@ -11586,7 +11643,8 @@
    "titular": "Rodolfo Walsh publica «Operación masacre»",
    "dato": "Cuenta los fusilamientos de José León Suárez.",
    "fuera": false,
-   "voz": "voz/hechos-libros-014.mp3?h=34aac336"
+   "voz": "voz/hechos-libros-014.mp3?h=2bd6d302",
+   "decir": "Rodolfo Uólsh publica «Operación masacre»"
   },
   {
    "id": "hechos-libros-015",
@@ -11616,8 +11674,8 @@
    "titular": "María Elena Walsh publica «Dailan Kifki»",
    "dato": "Una familia que recibe un elefante en la puerta.",
    "fuera": false,
-   "voz": "voz/hechos-libros-017.mp3?h=f15631c4",
-   "decir": "María Elena Walsh publica «Dáilan Kífki»"
+   "voz": "voz/hechos-libros-017.mp3?h=21b508f7",
+   "decir": "María Elena Uólsh publica «Dáilan Kífki»"
   },
   {
    "id": "hechos-libros-018",
@@ -12097,8 +12155,8 @@
    "titular": "Tolkien publica «El hobbit»",
    "dato": "Se lo había contado antes a sus hijos.",
    "fuera": false,
-   "voz": "voz/hechos-libros-063.mp3?h=1511071f",
-   "decir": "Tólkin publica «El hobbit»"
+   "voz": "voz/hechos-libros-063.mp3?h=0397ded9",
+   "decir": "Tólkin publica «El jóbit»"
   },
   {
    "id": "hechos-libros-064",
@@ -12511,7 +12569,8 @@
    "titular": "Abre el shopping Alto Palermo",
    "dato": "Está sobre la avenida Santa Fe.",
    "fuera": false,
-   "voz": "voz/hechos-lugares-019.mp3?h=dfda39e3"
+   "voz": "voz/hechos-lugares-019.mp3?h=3dbaf8ab",
+   "decir": "Abre el shópin Alto Palermo"
   },
   {
    "id": "hechos-lugares-020",
@@ -12521,8 +12580,8 @@
    "titular": "Un viejo local de remates se convierte en el shopping Patio Bullrich",
    "dato": "Antes ahí se remataba ganado.",
    "fuera": false,
-   "voz": "voz/hechos-lugares-020.mp3?h=456f1b54",
-   "decir": "Un viejo local de remates se convierte en el shopping Patio Búlrich"
+   "voz": "voz/hechos-lugares-020.mp3?h=142f10ef",
+   "decir": "Un viejo local de remates se convierte en el shópin Patio Búlrich"
   },
   {
    "id": "hechos-lugares-021",
@@ -12703,7 +12762,8 @@
    "titular": "Empieza a funcionar la represa de Yacyretá",
    "dato": "Es de Argentina y Paraguay.",
    "fuera": false,
-   "voz": "voz/hechos-lugares-038.mp3?h=a24332b9"
+   "voz": "voz/hechos-lugares-038.mp3?h=8e0c4fd1",
+   "decir": "Empieza a funcionar la represa de Yasiretá"
   },
   {
    "id": "hechos-lugares-039",
@@ -13612,7 +13672,8 @@
    "titular": "«¡Ya, wey!»: Edgar se cae al arroyo",
    "dato": "Es uno de los primeros virales de México.",
    "fuera": false,
-   "voz": "voz/hechos-memes-048.mp3?h=55190371"
+   "voz": "voz/hechos-memes-048.mp3?h=0badb82b",
+   "decir": "«¡Ya, güey!»: Edgar se cae al arroyo"
   },
   {
    "id": "hechos-memes-049",
@@ -13622,7 +13683,8 @@
    "titular": "Susan Boyle sorprende a todos cantando en «Britain's Got Talent»",
    "dato": "Cantó «I Dreamed a Dream».",
    "fuera": false,
-   "voz": "voz/hechos-memes-049.mp3?h=1d3b2b13"
+   "voz": "voz/hechos-memes-049.mp3?h=11865345",
+   "decir": "Susan Bóil sorprende a todos cantando en «Brítens Got Tálent»"
   },
   {
    "id": "hechos-memes-050",
@@ -13664,8 +13726,8 @@
    "titular": "Un tiburón baila cualquier cosa al lado de Katy Perry en el Super Bowl",
    "dato": "Lo bautizaron «Left Shark».",
    "fuera": false,
-   "voz": "voz/hechos-memes-053.mp3?h=eb6bf682",
-   "decir": "Un tiburón baila cualquier cosa al lado de Katy Perry en el Súper Boul"
+   "voz": "voz/hechos-memes-053.mp3?h=f54c6c65",
+   "decir": "Un tiburón baila cualquier cosa al lado de Kéiti Péri en el Súper Boul"
   },
   {
    "id": "hechos-memes-054",
@@ -13705,8 +13767,8 @@
    "titular": "Cabezas que salen de inodoros invaden YouTube: aparece «Skibidi Toilet»",
    "dato": "Lo hizo un animador georgiano.",
    "fuera": false,
-   "voz": "voz/hechos-memes-057.mp3?h=ac8de114",
-   "decir": "Cabezas que salen de inodoros invaden Iutiúb: aparece «Skibidi Toilet»"
+   "voz": "voz/hechos-memes-057.mp3?h=0ac70c4c",
+   "decir": "Cabezas que salen de inodoros invaden Iutiúb: aparece «Skíbidi Tóilet»"
   },
   {
    "id": "hechos-memes-058",
@@ -13736,7 +13798,8 @@
    "titular": "Una profesora australiana baila breakdance en los Juegos Olímpicos y saca cero puntos",
    "dato": "La conocen como Raygun.",
    "fuera": false,
-   "voz": "voz/hechos-memes-060.mp3?h=118c99fe"
+   "voz": "voz/hechos-memes-060.mp3?h=7e9a4548",
+   "decir": "Una profesora australiana baila bréikdans en los Juegos Olímpicos y saca cero puntos"
   },
   {
    "id": "hechos-memes-061",
@@ -13995,8 +14058,8 @@
    "titular": "Abre el shopping Unicenter, en Martínez",
    "dato": "Es uno de los más grandes del país.",
    "fuera": false,
-   "voz": "voz/hechos-modas-020.mp3?h=e3701535",
-   "decir": "Abre el shopping Unicénter, en Martínez"
+   "voz": "voz/hechos-modas-020.mp3?h=6f64c61d",
+   "decir": "Abre el shópin Unicénter, en Martínez"
   },
   {
    "id": "hechos-modas-021",
@@ -14006,7 +14069,8 @@
    "titular": "El viejo mercado del Abasto reabre convertido en shopping",
    "dato": "Había cerrado como mercado en 1984.",
    "fuera": false,
-   "voz": "voz/hechos-modas-021.mp3?h=1cd5c9c1"
+   "voz": "voz/hechos-modas-021.mp3?h=733fa690",
+   "decir": "El viejo mercado del Abasto reabre convertido en shópin"
   },
   {
    "id": "hechos-modas-022",
@@ -14057,8 +14121,8 @@
    "titular": "La gente se pelea en las jugueterías de Estados Unidos por los muñecos Cabbage Patch, los Repollitos",
    "dato": "Hubo empujones y heridos en Navidad.",
    "fuera": false,
-   "voz": "voz/hechos-modas-026.mp3?h=48bc2c48",
-   "decir": "La gente se pelea en las jugueterías de Estados Unidos por los muñecos Cábich Patch, los Repollitos"
+   "voz": "voz/hechos-modas-026.mp3?h=4db6829c",
+   "decir": "La gente se pelea en las jugueterías de Estados Unidos por los muñecos Cábich Pach, los Repollitos"
   },
   {
    "id": "hechos-modas-027",
@@ -14560,8 +14624,8 @@
    "titular": "Asesinan al presidente John F. Kennedy en Dallas",
    "dato": "Iba en un auto descapotable.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-023.mp3?h=b4da50b5",
-   "decir": "Asesinan al presidente Yon Éf Kénedi en Dallas"
+   "voz": "voz/hechos-mundo-023.mp3?h=2aea471c",
+   "decir": "Asesinan al presidente Yon Éf Kénedi en Dálas"
   },
   {
    "id": "hechos-mundo-024",
@@ -14767,7 +14831,8 @@
    "titular": "Asesinan a Mahatma Gandhi",
    "dato": "Pocos meses después de la independencia de la India.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-043.mp3?h=4833dcb2"
+   "voz": "voz/hechos-mundo-043.mp3?h=8a392adb",
+   "decir": "Asesinan a Mahatma Gándi"
   },
   {
    "id": "hechos-mundo-044",
@@ -15431,7 +15496,8 @@
    "titular": "U2 toca por primera vez en Argentina, con la gira «PopMart»",
    "dato": "Tenían un limón gigante en el escenario.",
    "fuera": false,
-   "voz": "voz/hechos-musica-038.mp3?h=1857d220"
+   "voz": "voz/hechos-musica-038.mp3?h=497e7545",
+   "decir": "Iú Tu toca por primera vez en Argentina, con la gira «PopMart»"
   },
   {
    "id": "hechos-musica-039",
@@ -15474,7 +15540,8 @@
    "titular": "Bob Dylan gana el Premio Nobel de Literatura",
    "dato": "No fue a la ceremonia: cantó Patti Smith.",
    "fuera": false,
-   "voz": "voz/hechos-musica-042.mp3?h=6846caa8"
+   "voz": "voz/hechos-musica-042.mp3?h=8afdabe7",
+   "decir": "Bob Dílan gana el Premio Nobel de Literatura"
   },
   {
    "id": "hechos-musica-043",
@@ -15494,7 +15561,8 @@
    "titular": "ABBA gana Eurovisión con «Waterloo»",
    "dato": "Fue el primer triunfo de Suecia.",
    "fuera": false,
-   "voz": "voz/hechos-musica-044.mp3?h=cf04b99e"
+   "voz": "voz/hechos-musica-044.mp3?h=31543e82",
+   "decir": "ABBA gana Eurovisión con «Uáterlu»"
   },
   {
    "id": "hechos-musica-045",
@@ -15514,7 +15582,8 @@
    "titular": "Bob Dylan toca con guitarra eléctrica y parte del público lo abuchea",
    "dato": "Fue en el Festival de Newport.",
    "fuera": false,
-   "voz": "voz/hechos-musica-046.mp3?h=c8fa6bc9"
+   "voz": "voz/hechos-musica-046.mp3?h=cca736e6",
+   "decir": "Bob Dílan toca con guitarra eléctrica y parte del público lo abuchea"
   },
   {
    "id": "hechos-musica-047",
@@ -15524,7 +15593,8 @@
    "titular": "Se hace el primer festival de Glastonbury",
    "dato": "La entrada costaba una libra e incluía leche gratis.",
    "fuera": false,
-   "voz": "voz/hechos-musica-047.mp3?h=de33c73a"
+   "voz": "voz/hechos-musica-047.mp3?h=5c43b7db",
+   "decir": "Se hace el primer festival de Glástonberi"
   },
   {
    "id": "hechos-musica-048",
@@ -15534,7 +15604,8 @@
    "titular": "Se hace el primer festival de Coachella",
    "dato": "Tocaron Beck, Tool y Rage Against the Machine.",
    "fuera": false,
-   "voz": "voz/hechos-musica-048.mp3?h=c8c4d0c0"
+   "voz": "voz/hechos-musica-048.mp3?h=b42aa552",
+   "decir": "Se hace el primer festival de Coachéla"
   },
   {
    "id": "hechos-musica-049",
@@ -15544,7 +15615,8 @@
    "titular": "Se hace el primer Tomorrowland",
    "dato": "Es en Boom, un pueblo de Bélgica.",
    "fuera": false,
-   "voz": "voz/hechos-musica-049.mp3?h=b8ac2210"
+   "voz": "voz/hechos-musica-049.mp3?h=7252fcd8",
+   "decir": "Se hace el primer Tumórouland"
   },
   {
    "id": "hechos-musica-050",
@@ -15564,7 +15636,8 @@
    "titular": "Nirvana graba su «MTV Unplugged» en Nueva York",
    "dato": "El disco salió después de la muerte de Kurt Cobain.",
    "fuera": false,
-   "voz": "voz/hechos-musica-051.mp3?h=ba357f48"
+   "voz": "voz/hechos-musica-051.mp3?h=4616e70d",
+   "decir": "Nirvana graba su «MTV Anplágd» en Nueva York"
   },
   {
    "id": "hechos-musica-052",
@@ -15584,7 +15657,8 @@
    "titular": "Sting, Bruce Springsteen y Peter Gabriel tocan en River por los derechos humanos",
    "dato": "Era la gira de Amnesty; también tocaron Charly García y León Gieco.",
    "fuera": false,
-   "voz": "voz/hechos-musica-053.mp3?h=4432ce4e"
+   "voz": "voz/hechos-musica-053.mp3?h=fe56fccc",
+   "decir": "Sting, Bruce Sprínstin y Píter Guéibriel tocan en River por los derechos humanos"
   },
   {
    "id": "hechos-musica-054",
@@ -15594,8 +15668,8 @@
    "titular": "Roger Waters llena nueve veces River con «The Wall»",
    "dato": "Era el récord hasta que llegó Coldplay.",
    "fuera": false,
-   "voz": "voz/hechos-musica-054.mp3?h=6fbd71f9",
-   "decir": "Róyer Waters llena nueve veces River con «The Wall»"
+   "voz": "voz/hechos-musica-054.mp3?h=863dc895",
+   "decir": "Róyer Uóters llena nueve veces River con «De Uól»"
   },
   {
    "id": "hechos-musica-055",
@@ -15616,8 +15690,8 @@
    "titular": "Beyoncé es la primera mujer negra en encabezar Coachella",
    "dato": "El show quedó en el documental «Homecoming».",
    "fuera": false,
-   "voz": "voz/hechos-musica-056.mp3?h=84b2b89f",
-   "decir": "Biyonsé es la primera mujer negra en encabezar Coachella"
+   "voz": "voz/hechos-musica-056.mp3?h=c7035b72",
+   "decir": "Biyonsé es la primera mujer negra en encabezar Coachéla"
   },
   {
    "id": "hechos-musica-057",
@@ -15659,7 +15733,8 @@
    "titular": "Ozzy Osbourne se despide con Black Sabbath en Birmingham",
    "dato": "Murió 17 días después.",
    "fuera": false,
-   "voz": "voz/hechos-musica-060.mp3?h=e8572e8e"
+   "voz": "voz/hechos-musica-060.mp3?h=cfcdcc35",
+   "decir": "Ózi Ósborn se despide con Blak Sábat en Bérmingam"
   },
   {
    "id": "hechos-musica-061",
@@ -15669,8 +15744,8 @@
    "titular": "Los Rolling Stones tocan gratis en Altamont y matan a un espectador",
    "dato": "La seguridad estaba a cargo de los Hells Angels.",
    "fuera": false,
-   "voz": "voz/hechos-musica-061.mp3?h=1e78cf20",
-   "decir": "Los Rólin Estóuns tocan gratis en Altamont y matan a un espectador"
+   "voz": "voz/hechos-musica-061.mp3?h=779b6a57",
+   "decir": "Los Rólin Estóuns tocan gratis en Áltamont y matan a un espectador"
   },
   {
    "id": "hechos-nacimientos-001",
@@ -16196,7 +16271,8 @@
    "titular": "Nace María Elena Walsh",
    "dato": "Escribió «Manuelita la tortuga».",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-052.mp3?h=0c77a7d2"
+   "voz": "voz/hechos-nacimientos-052.mp3?h=82a147ff",
+   "decir": "Nace María Elena Uólsh"
   },
   {
    "id": "hechos-nacimientos-053",
@@ -16915,7 +16991,8 @@
    "titular": "Nace Frida Kahlo en Coyoacán",
    "dato": "Ella decía que había nacido con la Revolución, tres años después.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-119.mp3?h=c68e070d"
+   "voz": "voz/hechos-nacimientos-119.mp3?h=0fcd8dd0",
+   "decir": "Nace Frida Kálo en Coyoacán"
   },
   {
    "id": "hechos-nacimientos-120",
@@ -16925,7 +17002,8 @@
    "titular": "Nace Mahatma Gandhi en la India",
    "dato": "Se casó a los 13.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-120.mp3?h=a9f2b824"
+   "voz": "voz/hechos-nacimientos-120.mp3?h=300266dd",
+   "decir": "Nace Mahatma Gándi en la India"
   },
   {
    "id": "hechos-nacimientos-121",
@@ -18481,7 +18559,8 @@
    "titular": "Inauguran la Torre Eiffel, la construcción más alta del mundo",
    "dato": "La iban a desarmar a los 20 años.",
    "fuera": false,
-   "voz": "voz/hechos-records-021.mp3?h=b7479cbe"
+   "voz": "voz/hechos-records-021.mp3?h=0b892abb",
+   "decir": "Inauguran la Torre Éifel, la construcción más alta del mundo"
   },
   {
    "id": "hechos-records-022",
@@ -18984,7 +19063,8 @@
    "titular": "Un estafador vende la Torre Eiffel como chatarra",
    "dato": "Era Victor Lustig. Le salió tan bien que lo intentó de nuevo.",
    "fuera": false,
-   "voz": "voz/hechos-robos-019.mp3?h=41a8a6b4"
+   "voz": "voz/hechos-robos-019.mp3?h=3bbacfb0",
+   "decir": "Un estafador vende la Torre Éifel como chatarra"
   },
   {
    "id": "hechos-robos-020",
@@ -19372,8 +19452,8 @@
    "titular": "Los Pink Panthers entran con dos autos a un shopping de Dubái y roban una joyería",
    "dato": "El golpe duró menos de tres minutos.",
    "fuera": false,
-   "voz": "voz/hechos-robos-056.mp3?h=dd0a9521",
-   "decir": "Los Pinc Pánzers entran con dos autos a un shopping de Dubái y roban una joyería"
+   "voz": "voz/hechos-robos-056.mp3?h=27417c37",
+   "decir": "Los Pinc Pánzers entran con dos autos a un shópin de Dubái y roban una joyería"
   },
   {
    "id": "hechos-robos-057",
@@ -19736,7 +19816,8 @@
    "titular": "Se lanza Wikipedia, la enciclopedia que escribe cualquiera",
    "dato": "Hoy tiene más de 60 millones de artículos.",
    "fuera": false,
-   "voz": "voz/hechos-tecnologia-013.mp3?h=52068978"
+   "voz": "voz/hechos-tecnologia-013.mp3?h=90fcf47c",
+   "decir": "Se lanza Uikipédia, la enciclopedia que escribe cualquiera"
   },
   {
    "id": "hechos-tecnologia-014",
@@ -20110,7 +20191,8 @@
    "titular": "Alexander Fleming descubre la penicilina por accidente",
    "dato": "Por un hongo que creció en una placa olvidada.",
    "fuera": true,
-   "voz": "voz/hechos-tecnologia-048.mp3?h=d4ac16b9"
+   "voz": "voz/hechos-tecnologia-048.mp3?h=d4ac16b9",
+   "decir": "Alexánder Fleming descubre la penicilina por accidente"
   },
   {
    "id": "hechos-tecnologia-049",
@@ -20441,7 +20523,8 @@
    "titular": "Xuxa estrena en Telefe su primer programa en castellano",
    "dato": "Bajaba de una nave espacial.",
    "fuera": false,
-   "voz": "voz/hechos-tele-argentina-017.mp3?h=672de298"
+   "voz": "voz/hechos-tele-argentina-017.mp3?h=1d90d9d8",
+   "decir": "Shúsha estrena en Telefe su primer programa en castellano"
   },
   {
    "id": "hechos-tele-argentina-018",
@@ -20572,7 +20655,8 @@
    "titular": "Se estrena «Expedición Robinson» con Julián Weich, el reality de la isla",
    "dato": "La isla quedaba en Panamá.",
    "fuera": false,
-   "voz": "voz/hechos-tele-argentina-030.mp3?h=85db06fb"
+   "voz": "voz/hechos-tele-argentina-030.mp3?h=5298dbc4",
+   "decir": "Se estrena «Expedición Robinson» con Julián Weich, el riáliti de la isla"
   },
   {
    "id": "hechos-tele-argentina-031",
@@ -20582,7 +20666,8 @@
    "titular": "Se estrena «El bar», el reality donde los participantes atienden un boliche",
    "dato": "Lo hizo la productora de CQC.",
    "fuera": false,
-   "voz": "voz/hechos-tele-argentina-031.mp3?h=efd6a465"
+   "voz": "voz/hechos-tele-argentina-031.mp3?h=a4ef2e65",
+   "decir": "Se estrena «El bar», el riáliti donde los participantes atienden un boliche"
   },
   {
    "id": "hechos-tele-argentina-032",
@@ -20592,8 +20677,8 @@
    "titular": "Se estrena el primer «Popstars» argentino, el reality que arma una banda de chicas",
    "dato": "Así nació Bandana.",
    "fuera": false,
-   "voz": "voz/hechos-tele-argentina-032.mp3?h=0f14db27",
-   "decir": "Se estrena el primer «Pópstars» argentino, el reality que arma una banda de chicas"
+   "voz": "voz/hechos-tele-argentina-032.mp3?h=6355528b",
+   "decir": "Se estrena el primer «Pópstars» argentino, el riáliti que arma una banda de chicas"
   },
   {
    "id": "hechos-tele-argentina-033",
@@ -20733,7 +20818,8 @@
    "titular": "Se estrena «Lalola», con Carla Peterson como un hombre que se despierta mujer",
    "dato": "La versión se hizo en muchos países.",
    "fuera": false,
-   "voz": "voz/hechos-tele-argentina-046.mp3?h=99e64ad6"
+   "voz": "voz/hechos-tele-argentina-046.mp3?h=795e9218",
+   "decir": "Se estrena «Lalola», con Carla Péterson como un hombre que se despierta mujer"
   },
   {
    "id": "hechos-tele-argentina-047",
