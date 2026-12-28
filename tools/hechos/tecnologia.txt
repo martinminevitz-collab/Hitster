@@ -34,9 +34,9 @@ Google Maps | 2005 | Se lanza Google Maps | Ese mismo año salió Google Earth.
 fuera | La oveja Dolly | 1996 | Nace la oveja Dolly, el primer mamífero clonado | Se llamó así por la cantante Dolly Parton.
 fuera | Telescopio James Webb | 2021 | Lanzan el telescopio espacial James Webb | Despegó el 25 de diciembre.
 fuera | El primer bebé de probeta | 1978 | Nace Louise Brown, la primera bebé de probeta | En Inglaterra.
-Fortnite | 2017 | Sale Fortnite | Su modo «battle royale» explotó en pocos meses.
-El Tetris | 1984 | Un programador ruso inventa el Tetris | Se llamaba Alekséi Pázhitnov.
-El Pong | 1972 | Atari lanza el Pong, uno de los primeros videojuegos | Era un ping-pong con dos rayitas.
+fuera | Fortnite | 2017 | Sale Fortnite | Su modo «battle royale» explotó en pocos meses.
+fuera | El Tetris | 1984 | Un programador ruso inventa el Tetris | Se llamaba Alekséi Pázhitnov.
+fuera | El Pong | 1972 | Atari lanza el Pong, uno de los primeros videojuegos | Era un ping-pong con dos rayitas.
 MSN Messenger | 1999 | Microsoft lanza el MSN Messenger | Tenía zumbidos y emoticones.
 fuera | El Tamagotchi | 1996 | Sale el Tamagotchi, la mascota virtual | Si no le dabas de comer, se moría.
 fuera | El cohete que aterriza | 2015 | Un cohete de SpaceX despega y vuelve a aterrizar parado | Fue la primera vez que un cohete así volvía entero.
@@ -44,7 +44,7 @@ Twitter pasa a ser X | 2023 | Elon Musk le cambia el nombre a Twitter: ahora se 
 fuera | El Sputnik | 1957 | La Unión Soviética lanza el Sputnik, el primer satélite artificial | Empezó la carrera espacial.
 fuera | El genoma humano | 2003 | Se termina de descifrar el genoma humano | Llevó 13 años.
 Nace Gmail | 2004 | Google lanza Gmail con un giga de espacio | Lo anunció el 1.º de abril y muchos creyeron que era una broma.
-Super Mario Bros. | 1985 | Sale el Super Mario Bros. para la Nintendo | Es uno de los juegos más vendidos de la historia.
+fuera | Super Mario Bros. | 1985 | Sale el Super Mario Bros. para la Nintendo | Es uno de los juegos más vendidos de la historia.
 fuera | El teléfono | 1876 | Graham Bell patenta el teléfono | La primera frase fue para su ayudante: «Señor Watson, venga, quiero verlo».
 fuera | La lamparita | 1879 | Edison presenta una lamparita eléctrica que dura muchas horas | Su filamento era de carbón.
 Los locos de la azotea | 1920 | Desde la terraza del Teatro Coliseo se hace la primera transmisión de radio en Argentina | Transmitieron la ópera «Parsifal».

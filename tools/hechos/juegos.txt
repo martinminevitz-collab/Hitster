@@ -1,0 +1,123 @@
+# nombre: Juegos y videojuegos
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El TEG | 1976 | Sale el TEG, el juego argentino de conquistar países con dados | Quiere decir «Plan Táctico y Estratégico de la Guerra». Ahí aprendimos dónde queda Kamchatka.
+El Estanciero | 1937 | Sale el Estanciero, el juego argentino de comprar provincias | Es la versión criolla del Monopoly.
+El Memotest | 1976 | Sale el Memotest argentino, el juego de encontrar las parejas dadas vuelta | Lo hizo la empresa de los hermanos Ruibal.
+Carrera de Mente | 1985 | Sale el Carrera de Mente, el juego argentino de preguntas y respuestas | Lo hicieron acá porque la licencia del Trivial tardaba demasiado.
+El Scrabble | 1948 | Sale el Scrabble, el juego de armar palabras con letras | Lo había inventado un arquitecto diez años antes, con otro nombre.
+El Clue | 1949 | Sale el Clue, el juego de descubrir quién fue el asesino | Lo creó un inglés durante la Segunda Guerra Mundial.
+El Risk | 1957 | Sale en Francia el Risk, el juego que inspiró al TEG | Lo inventó un director de cine.
+Operando | 1965 | Sale «Operando», el juego de sacarle los huesitos al paciente sin tocar los bordes | Si tocabas, sonaba la chicharra y se le prendía la nariz.
+La Batalla Naval | 1967 | La Batalla Naval, que se jugaba con papel y lápiz, sale con tableros y barquitos de plástico | En papel se jugaba desde hacía décadas.
+El Cuatro en Línea | 1974 | Sale el Cuatro en Línea, el de dejar caer fichas en un tablero parado | En inglés se llama Connect Four.
+¿Quién es quién? | 1979 | Sale el «¿Quién es quién?», el de adivinar la cara del otro con preguntas de sí o no | Salió primero en holandés.
+Los hipopótamos comilones | 1978 | Sale el juego de los hipopótamos que comen bolitas | Se jugaba golpeando la palanca lo más rápido posible.
+El Pictionary | 1985 | Sale el Pictionary, el juego de adivinar dibujos | Lo creó un mozo de Seattle.
+El Juego de la Vida | 1960 | Sale el Juego de la Vida moderno, con ruleta, autitos y familia de palitos | El original tenía exactamente cien años.
+Calabozos y dragones | 1974 | Sale el primer juego de rol de «Calabozos y Dragones» | Se juega con un dado de veinte caras.
+El Magic | 1993 | Sale «Magic», el juego de cartas de magos y criaturas | Lo inventó un matemático, Richard Garfield.
+El Catan | 1995 | Sale en Alemania el Catan, el juego de cambiar ovejas por madera | Vendió más de 30 millones de cajas.
+El Carcassonne | 2000 | Sale el Carcassonne, el juego de armar un mapa con fichas de castillos y caminos | Lleva el nombre de una ciudad amurallada de Francia.
+El Dixit | 2008 | Sale el Dixit, el juego de cartas con dibujos de sueños | Dos años después ganó el premio al juego del año en Alemania.
+El Dobble | 2009 | Sale en Francia el Dobble, el de encontrar el dibujo repetido entre dos cartas redondas | Dos cartas cualquiera tienen siempre un solo dibujo en común.
+Código Secreto | 2015 | Sale «Código Secreto», el juego de espías en el que una sola palabra une a varias | En inglés se llama Codenames.
+Exploding Kittens | 2015 | Sale «Exploding Kittens», el juego de cartas de los gatitos que explotan | Juntó más de 8 millones de dólares por internet antes de salir.
+El primer crucigrama | 1913 | Un diario de Nueva York publica el primer crucigrama moderno | Tenía forma de rombo.
+El flipper con paletas | 1947 | Sale el primer flipper con paletas para pegarle a la bola | Se llamaba Humpty Dumpty y tenía seis.
+Nace Nintendo | 1889 | Se funda Nintendo, que en ese momento hacía barajas japonesas a mano | Faltaba casi un siglo para el Super Mario.
+Spacewar! | 1962 | Unos estudiantes hacen en una computadora de la universidad «Spacewar!», un juego de dos naves que se disparan | Fue en el MIT, en Estados Unidos.
+Space Invaders | 1978 | Sale «Space Invaders», el de los marcianitos que bajan en fila | Es de Japón.
+Asteroids | 1979 | Sale «Asteroids», el de la navecita que rompe piedras en el espacio | Era de Atari.
+Donkey Kong | 1981 | Sale «Donkey Kong», el del gorila que tira barriles | Ahí apareció Mario por primera vez, pero le decían «Jumpman».
+Frogger | 1981 | Sale «Frogger», el de la ranita que cruza la avenida | También tenía que cruzar un río saltando troncos.
+El juego de E.T. | 1982 | Atari saca el juego de E.T., uno de los peores de la historia | Lo hicieron en cinco semanas para llegar a Navidad.
+El entierro de Atari | 1983 | Atari entierra en un basural del desierto miles de juegos que no pudo vender | En 2014 los desenterraron.
+Duck Hunt | 1984 | Sale «Duck Hunt», el de dispararles a los patos con una pistola de plástico | Si errabas, el perro se te reía.
+Carmen Sandiego | 1985 | Sale el primer juego de Carmen Sandiego, la ladrona que recorre el mundo | Enseñaba geografía.
+Out Run | 1986 | Sale «Out Run», el fichín del auto rojo descapotable | Se podía elegir la música antes de arrancar.
+Bubble Bobble | 1986 | Sale «Bubble Bobble», el de los dinosaurios que tiran burbujas | Se llamaban Bub y Bob.
+El primer Zelda | 1986 | Sale en Japón el primer «Zelda» | El protagonista no es Zelda: se llama Link.
+Final Fantasy | 1987 | Sale en Japón el primer «Final Fantasy» | Se llamaba «final», pero después salieron más de quince.
+Mega Man | 1987 | Sale el primer «Mega Man», el robotito azul | Se quedaba con el arma de cada jefe que vencía.
+La Sega Mega Drive | 1988 | Sale en Japón la Sega Mega Drive, la rival de Nintendo | En Estados Unidos la llamaron Genesis.
+Prince of Persia | 1989 | Sale el primer «Prince of Persia», el del príncipe que salta entre pinches y trampas | Para los movimientos, el creador filmó a su hermano.
+SimCity | 1989 | Sale el primer «SimCity», el de construir tu propia ciudad | Lo hizo Will Wright, el mismo de «Los Sims».
+El Solitario de Windows | 1990 | Windows empieza a venir con el Solitario | Lo programó un pasante.
+Monkey Island | 1990 | Sale el primer «Monkey Island», el del aprendiz de pirata | Los duelos de espada se ganaban con insultos.
+La Super Nintendo | 1990 | Sale en Japón la Super Nintendo | Venía a reemplazar a la Family.
+Super Mario World | 1990 | Sale «Super Mario World», en el que aparece Yoshi | Yoshi es el dinosaurio que come todo con la lengua.
+Street Fighter II | 1991 | Sale «Street Fighter dos», el de Ryu, Ken y Chun-Li | El primero había pasado casi sin que nadie lo notara.
+Los Lemmings | 1991 | Sale el primer «Lemmings», el de los bichitos de pelo verde que caminan hacia el precipicio | Había que darle un trabajo a cada uno para salvarlos.
+Civilization | 1991 | Sale el primer «Civilization», el de llevar un pueblo desde la prehistoria hasta el espacio | Lo creó Sid Meier.
+Mortal Kombat | 1992 | Sale el primer «Mortal Kombat» | Los luchadores eran actores filmados de verdad.
+Mario Kart | 1992 | Sale el primer «Mario Kart» | Ya se tiraban cáscaras de banana.
+El Buscaminas | 1992 | El Buscaminas empieza a venir de regalo con Windows | Le sacó el lugar a otro juego, el Reversi.
+El PC Fútbol | 1992 | Sale en España el primer «PC Fútbol», el de ser el técnico de tu equipo | En la tapa estaba el periodista Michael Robinson.
+Doom | 1993 | Sale el primer «Doom», el de disparar demonios en primera persona | Lo repartían gratis por internet: se pagaba para seguir.
+El primer FIFA | 1993 | Sale el primer «FIFA» para jugar al fútbol en la consola | La cancha se veía en diagonal.
+Need for Speed | 1994 | Sale el primer «Need for Speed» | Ya se escapaba de la policía.
+Tomb Raider | 1996 | Sale el primer «Tomb Raider», el de Lara Croft | Después la hizo Angelina Jolie en el cine.
+Resident Evil | 1996 | Sale el primer «Resident Evil», el de los zombis en una mansión | En Japón se llama «Biohazard».
+Crash Bandicoot | 1996 | Sale el primer «Crash Bandicoot» | Un bandicut es un animalito de Australia.
+Super Mario 64 | 1996 | Sale el primer Super Mario en tres dimensiones | Era para la Nintendo 64.
+Los primeros Pokémon | 1996 | Salen en Japón los primeros juegos de Pokémon, para Game Boy | Eran 151 para atrapar.
+Age of Empires | 1997 | Sale el primer «Age of Empires» | Un cura podía convertir a tus soldados al grito de «wololo».
+El primer GTA | 1997 | Sale el primer «GTA», que se veía desde arriba | Lo hizo una empresa de Escocia.
+Gran Turismo | 1997 | Sale en Japón el primer «Gran Turismo» | Tenía más de cien autos de verdad.
+Half-Life | 1998 | Sale el primer «Half-Life» | Unos aficionados lo modificaron y nació el Counter-Strike.
+Metal Gear Solid | 1998 | Sale «Metal Gear Solid», el de Snake que se esconde en una caja de cartón | Lo creó Hideo Kojima.
+La máquina de baile | 1998 | Sale en Japón la primera máquina de baile de pisar flechitas | Se llama Dance Dance Revolution.
+La Dreamcast | 1998 | Sale en Japón la Dreamcast, la última consola de Sega | Se dejó de fabricar a los tres años.
+Smash Bros. | 1999 | Sale el primer «Smash Bros.», el que pone a pelear a Mario con Pikachu | Era para la Nintendo 64.
+Tony Hawk | 1999 | Sale el primer juego de skate de Tony Hawk | Muchos conocieron el punk por su música.
+Argentum Online | 1999 | Sale el «Argentum Online», el juego argentino de rol por internet | Se jugaba gratis y pasó de ciber en ciber.
+Malvinas 2032 | 1999 | Sale «Malvinas 2032», un videojuego argentino de estrategia para recuperar las islas | Pasa a 50 años de la guerra.
+Counter-Strike | 2000 | Sale la versión oficial del Counter-Strike, el rey de los ciber | Había nacido como una modificación gratuita del «Half-Life».
+El Habbo | 2000 | Nace el Habbo, el hotel virtual con muñequitos cuadrados | Es de Finlandia.
+Call of Duty | 2003 | Sale el primer «Call of Duty» | Era sobre la Segunda Guerra Mundial.
+Nace Steam | 2003 | Se lanza Steam, la tienda de juegos para la compu | La hizo Valve, la empresa del «Half-Life».
+World of Warcraft | 2004 | Sale el «World of Warcraft» | Llegó a tener más de 12 millones de jugadores pagando todos los meses.
+La Nintendo DS | 2004 | Sale la Nintendo DS, la de dos pantallas | La de abajo se tocaba con un lapicito.
+God of War | 2005 | Sale el primer «God of War», el de Kratos | Transcurre en la Grecia de los dioses.
+La Xbox 360 | 2005 | Microsoft lanza la Xbox 360 | Muchas se rompían con un círculo de luces rojas.
+Club Penguin | 2005 | Nace Club Penguin, el juego de los pingüinos con iglú | Cerró en 2017.
+El PES 6 | 2006 | Sale el «PES 6», el juego de fútbol de Konami que muchos no quisieron cambiar nunca | En la tapa estaba Adriano, del Inter.
+La PlayStation 3 | 2006 | Sony lanza la PlayStation 3 | También leía películas en Blu-ray.
+Assassin's Creed | 2007 | Sale el primer «Assassin's Creed» | Transcurre en la época de las Cruzadas.
+Just Dance | 2009 | Sale el primer «Just Dance», el de copiar los pasos de la pantalla | Se jugaba con el control de la Wii.
+Plantas contra zombis | 2009 | Sale el primer «Plantas contra Zombis» | Los girasoles daban sol para comprar más plantas.
+League of Legends | 2009 | Sale el «League of Legends», el LoL | Su mundial llena estadios.
+Kinect | 2010 | Microsoft lanza el Kinect, la cámara para jugar sin control | Se jugaba moviendo el cuerpo.
+Fruit Ninja | 2010 | Sale «Fruit Ninja», el de cortar frutas con el dedo | Si cortabas una bomba, perdías.
+Temple Run | 2011 | Sale «Temple Run», el de escaparse corriendo de un templo | Lo hizo un matrimonio con un amigo.
+Subway Surfers | 2012 | Sale «Subway Surfers», el de escaparse por las vías del tren | Es de Dinamarca.
+Clash of Clans | 2012 | Sale el «Clash of Clans», el de defender tu aldea | Es de Finlandia.
+Preguntados | 2013 | Sale Preguntados, el juego argentino para celular con la ruleta de categorías | Lo creó Máximo Cavazzani.
+GTA V | 2013 | Sale el «GTA cinco» | En tres días juntó mil millones de dólares.
+La PlayStation 4 | 2013 | Sony lanza la PlayStation 4 | Vendió más de 100 millones.
+Rocket League | 2015 | Sale «Rocket League», el fútbol con autos | Los autos tienen turbo y vuelan.
+Clash Royale | 2016 | Sale en todo el mundo el «Clash Royale» | Usa los personajes del Clash of Clans.
+Red Dead Redemption 2 | 2018 | Sale el «Red Dead Redemption dos», el de los vaqueros | Lo hicieron los mismos del GTA.
+El argentino del Fortnite | 2019 | Un argentino de 13 años sale quinto en el primer Mundial de Fortnite | Es Thiago Lapp, «King». Ganó 900 mil dólares.
+Fall Guys | 2020 | Sale «Fall Guys», el de los muñequitos que se caen en una carrera de obstáculos | Empiezan 60 y queda uno.
+La PlayStation 5 | 2020 | Sony lanza la PlayStation 5 | Costó muchísimo conseguirla: faltaban chips.
+Elden Ring | 2022 | Sale el «Elden Ring» | En la historia trabajó George R. R. Martin, el de «Juego de tronos».
+Le ganan al Tetris | 2023 | Un chico de 13 años es el primero en llegar al final del Tetris: lo jugó hasta trabarlo | Llegó al nivel 157.
+Hogwarts Legacy | 2023 | Sale «Hogwarts Legacy», el juego para ser alumno del colegio de Harry Potter | Pasa cien años antes de los libros.
+La Nintendo Switch 2 | 2025 | Nintendo lanza la Switch 2 | Los controles se pegan con imanes.
+Fortnite | 2017 | Sale Fortnite | Su modo «battle royale» explotó en pocos meses.
+El Tetris | 1984 | Un programador ruso inventa el Tetris | Se llamaba Alekséi Pázhitnov.
+El Pong | 1972 | Atari lanza el Pong, uno de los primeros videojuegos | Era un ping-pong con dos rayitas.
+Super Mario Bros. | 1985 | Sale el Super Mario Bros. para la Nintendo | Es uno de los juegos más vendidos de la historia.
+Chau Flappy Bird | 2014 | El creador de «Flappy Bird» borra el juego en pleno éxito | Decía que era demasiado adictivo.
+Guitar Hero | 2005 | Sale el primer «Guitar Hero», con la guitarrita de plástico | Los botones eran cinco colores.
+Los Sims | 2000 | Sale el primer juego de «Los Sims» | Lo creó Will Wright.
+Minecraft | 2011 | Sale la versión completa de «Minecraft», el juego de los cubitos | Es el videojuego más vendido de la historia.
+GTA San Andreas | 2004 | Sale el «GTA: San Andreas» | El protagonista se llama CJ.
+El Pac-Man | 1980 | Sale el Pac-Man en los fichines | Los fantasmas se llaman Blinky, Pinky, Inky y Clyde.
+El Monopoly | 1935 | Sale el Monopoly | Había que comprar calles y cobrar alquiler.
+El Uno | 1971 | Sale el juego de cartas Uno | Lo inventó un peluquero de Ohio.
+El Jenga | 1983 | Sale el Jenga | La palabra quiere decir «construir» en suajili.
+El Twister | 1966 | Sale el Twister | Mano derecha, círculo rojo.
+El Trivial | 1981 | Sale el Trivial Pursuit | Lo inventaron en Canadá.
