@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, carnaval, recital, boliche, jazz, guirnaldas).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, carnaval, recital, boliche, jazz, guirnaldas).
  * cancha y carnaval parten de una grabación generada (tools/sonidos-base). El resto se fabrica acá: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|carnaval|recital|boliche|jazz|guirnaldas …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|carnaval|recital|boliche|jazz|guirnaldas …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -137,6 +137,20 @@ const HACER = {
     for (let t = entre(1, 3); t < s; t += entre(3.2, 6.5)) { const pan = entre(-.6, .6), n = 6 + Math.floor(R() * 16); let k = t; for (let i = 0; i < n; i++) { const u = i / n; sumar(b, blup(entre(420, 900) * (1 + .5 * u)), k, entre(.05, .2) * (.4 + Math.sin(Math.PI * u)), pan + entre(-.2, .2)); k += entre(.035, .15); } }
     for (let t = 0; t < s; t += -Math.log(1 - R()) / 1.6) sumar(b, blup(entre(600, 1500)), t, entre(.015, .06), entre(-.9, .9));
     sala(b, .8, .3, 1800); for (const c of ["L", "R"]) { const z = filtro(b[c], "bajo", 2600); for (let i = 0; i < z.length; i++) p[c][i] += z[i]; }
+    return p;
+  },
+  /* autocine: música de película vieja (Higgsfield), 20 compases justos de vals a 90, como si saliera de los parlantitos de los autos; alrededor, grillos */
+  autocine() {
+    const s = 40, m = enBucle("autocine", { ini: .84, dura: s, cruce: .1, alto: 210, empareja: .6 }), p = pista(s), n = p.L.length;
+    // parlante chico: casi en el centro, sin graves ni brillo
+    for (const [c, o] of [["L", "R"], ["R", "L"]]) { const x = new Float32Array(n); for (let i = 0; i < n; i++) x[i] = m[c][i] * .68 + m[o][i] * .32; p[c] = filtro(filtro(x, "bajo", 3600, .6), "alto", 190); }
+    let e = 0; for (let i = 0; i < n; i++) e += p.L[i] ** 2; const nivel = Math.sqrt(e / n);
+    // cada grillo canta en grupitos: "cri-cri-cri", con su tono, su ritmo y su lugar; de a ratos se calla
+    const cri = (f, pulsos) => { const paso = Math.round(.034 * SR), l = Math.round(.021 * SR), x = new Float32Array(paso * pulsos); for (let k = 0; k < pulsos; k++) for (let i = 0; i < l; i++) { const u = i / l; x[k * paso + i] = Math.sin(PI2 * f * i / SR) * Math.sin(Math.PI * u) ** 1.4 * (.65 + .35 * (k + 1) / pulsos); } return x; };
+    const g = pista(s);
+    for (const [f, cada, vol, pan, pulsos, ciclo] of [[3950, 58, .5, -.75, 3, 3], [4260, 47, .34, .7, 4, 2], [3720, 66, .2, .25, 3, 5], [4480, 53, .15, -.3, 3, 4]]) { const calla = onda([ciclo, ciclo + 3]); for (let k = 0; k < cada; k++) { const t = k * s / cada, q = Math.min(1, Math.max(0, (calla(t / s) - .3) * 5)); if (q > .02) sumar(g, cri(f * entre(.996, 1.004), pulsos), t + entre(-.02, .02), vol * q * entre(.8, 1), pan); } }
+    sala(g, .7, .25, 5000);
+    for (const c of ["L", "R"]) for (let i = 0; i < n; i++) p[c][i] += g[c][i] * nivel * 2;
     return p;
   },
   /* recital: la gente antes de que arranque el show, generado con Higgsfield (tools/sonidos-base/recital.mp3) */
