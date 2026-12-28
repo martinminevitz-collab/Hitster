@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261228c">
+<link rel="stylesheet" href="menu.css?v=20261228d">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -830,7 +830,8 @@ function sortearEsp(){
   const azar=()=>1+Math.floor(Math.random()*8);
   state.espEn=(state.espEn==null?1+azar():state.espEn)-1;
   if(state.espEn>0||(cur().esps||0)>Math.min(...state.players.map(p=>p.esps||0)))return null;
-  if(!(state.espBolsa||[]).length)state.espBolsa=shuffle(Object.keys(ESP));
+  if(!(state.espBolsa||[]).length){ // el duelo va dos veces en la bolsa: una seguro entre las primeras cinco y la otra más atrás
+    const b=shuffle(Object.keys(ESP).filter(k=>k!=="duelo"));b.splice(7+Math.floor(Math.random()*4),0,"duelo");b.splice(Math.floor(Math.random()*5),0,"duelo");state.espBolsa=b}
   const sirve=k=>k==="segunda"?cur().timeline.length>1:k!=="ladron"||state.players.some(p=>p.id!==cur().id&&p.tokens>0); // si nadie tiene fichas no hay a quién robarle; y con una sola carta la segunda oportunidad sería acierto seguro
   const i=state.espBolsa.findIndex(sirve);if(i<0)return null;
   state.espEn=azar();cur().esps=(cur().esps||0)+1;return state.espBolsa.splice(i,1)[0];
@@ -869,22 +870,30 @@ function caraACara(){
   document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const a=cur(),b=P(d.riv),c=document.createElement("div"),rail=document.querySelector(`.rail[data-pid="${a.id}"]`);c.className="cartel toca vs";
   c.style.setProperty("--pa",a.color);c.style.setProperty("--pb",b.color);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg");
-  const lado=p=>`<div class="vsl"><div class="vsm">${fotoXL(p,"","duelo")}</div><b>${esc(p.name)}</b></div>`;
-  c.innerHTML=`<div class="crot vsf" aria-hidden="true"><i></i><i></i></div><div class="crot"><div class="vsb">${lado(a)}<em>VS<span class="chis" aria-hidden="true"></span></em>${lado(b)}</div></div>`;
+  // quién hace la animación: en equipos alguien del equipo, y a veces quien acompaña (pero no la misma de los dos lados)
+  const quien=p=>{const q=state.equipos?deEquipo(p,"duelo"):p.name;return[q,conAcomp(q,"duelo")]},[,qa]=quien(a),[pb,qb0]=quien(b),qb=qb0===qa?pb:qb0;
+  const lado=(p,q)=>`<div class="vsl"><div class="vsm">${fotoXL(p,"","duelo",q)}</div><b>${esc(q&&!state.equipos?q:p.name)}</b>${q&&q!==p.name?`<em class="ceq">${esc(state.equipos?q:p.name)}</em>`:""}</div>`;
+  c.innerHTML=`<div class="crot vsf" aria-hidden="true"><i></i><i></i></div><div class="crot"><div class="vsb">${lado(a,qa)}<em class="vsx">VS<span class="chis" aria-hidden="true"></span></em>${lado(b,qb)}</div></div>`;
   document.body.appendChild(c);
-  let ido=false;const irse=()=>{if(ido)return;ido=true;if(reduce){c.remove();return}c.animate([{opacity:1},{opacity:0}],{duration:300,fill:"forwards"}).onfinish=()=>c.remove()};
-  c.addEventListener("click",irse);setTimeout(irse,3200);if(reduce)return;
+  const vids=[...c.querySelectorAll("video")];let seguir=()=>{};
+  let ido=false;const irse=()=>{if(ido)return;ido=true;seguir();if(reduce){c.remove();return}c.animate([{opacity:1},{opacity:0}],{duration:300,fill:"forwards"}).onfinish=()=>c.remove()};
+  c.addEventListener("click",irse);
+  if(vids.length){ // los videos arrancan juntos al chocar, con sonido y una sola vez; la música espera
+    seguir=pausarAudio();callar();vids.forEach(v=>{v.loop=false;v.autoplay=false;v.pause()});
+    setTimeout(()=>{if(!ido)vids.forEach(v=>{v.currentTime=0;conSonido(v)})},reduce?0:380);setTimeout(irse,reduce?3300:3700);
+  }else setTimeout(irse,3200);
+  if(reduce)return;
   const q=s=>c.querySelector(s),[la,lb]=c.querySelectorAll(".vsl"),[fa,fb]=c.querySelectorAll(".vsf i"),G=430; // G = cuándo chocan
   c.animate([{opacity:0},{opacity:1}],{duration:160});
   [[fa,-1],[fb,1]].forEach(([f,s])=>f.animate([{transform:`translateX(${s*100}%)`},{transform:"none"}],{duration:G,easing:"cubic-bezier(.5,0,.9,.6)"}));
   [[la,1],[lb,-1]].forEach(([l,s])=>{
     l.animate([{transform:`translateX(${-s*85}vw) rotate(${-s*14}deg)`,easing:"cubic-bezier(.5,0,.9,.6)"},{transform:`translateX(${s*14}%) rotate(${s*7}deg)`,offset:.5,easing:"ease-out"},{transform:`translateX(${-s*9}%) rotate(${-s*4}deg)`,offset:.74,easing:"ease-in-out"},{transform:"none"}],{duration:G*2,fill:"backwards"});
     // después se arriman de a poco, sin sacarse los ojos de encima, y tiemblan apenas de la bronca
-    const m=l.querySelector(".vsm");m.animate([{transform:"none"},{transform:`translateX(${s*8}%) rotate(${s*10}deg)`}],{duration:1500,delay:G*2,easing:"ease-in-out",fill:"forwards"});
+    const m=l.querySelector(".vsm");m.animate([{transform:"none"},{transform:`translateX(${s*(vids.length?5:8)}%) rotate(${s*(vids.length?3:10)}deg)`}],{duration:1500,delay:G*2,easing:"ease-in-out",fill:"forwards"});
     m.querySelector(".xl").animate([...Array(9)].map((_,i)=>({transform:`translate(${i%8?(i%2?1:-1)*1.6:0}px,${i%8?(i%3-1)*1.2:0}px)`})),{duration:360,delay:1500+(s<0?90:0),iterations:5});
   });
   q(".vsb").animate([0,-9,8,-5,3,0].map((y,i)=>({transform:`translate(${i%2?y*.6:-y*.6}px,${y}px)`})),{duration:340,delay:G});
-  q("em").animate([{opacity:0,transform:"scale(3.4) rotate(-22deg)"},{opacity:1,transform:"scale(.86) rotate(3deg)",offset:.6},{opacity:1,transform:"scale(1) rotate(-6deg)"}],{duration:330,delay:G-60,easing:"ease-in",fill:"backwards"});
+  q(".vsx").animate([{opacity:0,transform:"scale(3.4) rotate(-22deg)"},{opacity:1,transform:"scale(.86) rotate(3deg)",offset:.6},{opacity:1,transform:"scale(1) rotate(-6deg)"}],{duration:330,delay:G-60,easing:"ease-in",fill:"backwards"});
   for(let i=0;i<20;i++){const x=document.createElement("i"),an=Math.random()*6.283,r=70+Math.random()*150,g=`rotate(${an}rad)`;x.style.background=["#fff","#FFD54A",a.color,b.color][i%4];q(".chis").append(x);
     x.animate([{opacity:1,transform:`${g} translateX(18px) scaleX(1)`},{opacity:1,transform:`${g} translateX(${r*.8}px) scaleX(1.5)`,offset:.5},{opacity:0,transform:`${g} translateX(${r}px) scaleX(.2)`}],{duration:420+Math.random()*320,delay:G,easing:"cubic-bezier(.1,.7,.4,1)",fill:"both"})}
 }

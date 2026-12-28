@@ -37,7 +37,9 @@
   "festejo": "eve-festejo.mp4",
   "festejoTam": "360x480",
   "robo": "eve-robo.mp4",
-  "roboTam": "360x480"
+  "roboTam": "360x480",
+  "duelo": "eve-duelo.mp4",
+  "dueloTam": "360x480"
  },
  "fede": {
   "nombre": "Fede",
@@ -47,7 +49,9 @@
   "canje": "fede-canje.mp4",
   "roboTam": "360x450",
   "festejoTam": "360x450",
-  "canjeTam": "360x450"
+  "canjeTam": "360x450",
+  "duelo": "fede-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "fer": {
   "nombre": "Fer",
@@ -67,7 +71,9 @@
   "canje": "fran-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "fran-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "frida": {
   "nombre": "Frida",
@@ -100,7 +106,9 @@
   "festejo": "gerto-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "gerto-robo.mp4",
-  "roboTam": "360x450"
+  "roboTam": "360x450",
+  "duelo": "gerto-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "giuly": {
   "nombre": "Giuly",
@@ -110,7 +118,9 @@
   "canje": "giuly-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "giuly-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "gla": {
   "nombre": "Gla",
@@ -120,7 +130,9 @@
   "robo": "gla-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "gla-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "huevo": {
   "nombre": "Huevo",
@@ -130,7 +142,9 @@
   "robo": "huevo-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x452",
-  "canjeTam": "360x452"
+  "canjeTam": "360x452",
+  "duelo": "huevo-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "judith": {
   "nombre": "Judith",
@@ -140,7 +154,9 @@
   "robo": "judith-robo.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "judith-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "juli": {
   "nombre": "Juli",
@@ -160,7 +176,9 @@
   "canje": "maggie-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "maggie-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "majo": {
   "nombre": "Majo",
@@ -170,7 +188,9 @@
   "festejo": "majo-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "majo-robo.mp4",
-  "roboTam": "360x450"
+  "roboTam": "360x450",
+  "duelo": "majo-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "marcos": {
   "nombre": "Marcos",
@@ -180,7 +200,9 @@
   "robo": "marcos-robo.mp4",
   "roboTam": "360x476",
   "festejoTam": "360x476",
-  "canjeTam": "360x476"
+  "canjeTam": "360x476",
+  "duelo": "marcos-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "marto": {
   "nombre": "Marto",
@@ -190,7 +212,9 @@
   "canje": "marto-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "marto-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "mati": {
   "nombre": "Mati",
@@ -220,7 +244,9 @@
   "canje": "nahue-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "nahue-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "pipe": {
   "nombre": "Pipe",
@@ -233,7 +259,9 @@
   "acompana": [
    "Marto",
    "Sofi"
-  ]
+  ],
+  "duelo": "pipe-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "raquel": {
   "nombre": "Raquel",
@@ -275,7 +303,9 @@
   "canje": "sofi-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "sofi-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "tano": {
   "nombre": "Tano",
@@ -285,7 +315,9 @@
   "canje": "tano-canje.mp4",
   "roboTam": "360x454",
   "festejoTam": "360x454",
-  "canjeTam": "360x454"
+  "canjeTam": "360x454",
+  "duelo": "tano-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "tomi": {
   "nombre": "Tomi",
@@ -295,7 +327,9 @@
   "festejo": "tomi-festejo.mp4",
   "festejoTam": "360x450",
   "robo": "tomi-robo.mp4",
-  "roboTam": "360x450"
+  "roboTam": "360x450",
+  "duelo": "tomi-duelo.mp4",
+  "dueloTam": "360x450"
  },
  "vane": {
   "nombre": "Vane",

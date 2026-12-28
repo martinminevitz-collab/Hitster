@@ -649,5 +649,8 @@ button.slot.yano{border:2px solid #C9405F;background:rgba(150,25,55,.45);color:#
 .vsl{display:grid;justify-items:center;gap:12px;text-align:center}
 .vsl .xl{--s:min(38vw,38vh,270px)}
 .vsl b{max-width:min(40vw,320px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:.05em .1em;font-size:clamp(22px,4.6vw,46px);font-weight:900;letter-spacing:-.02em;line-height:1.1;text-shadow:0 3px 14px rgba(0,0,0,.6)}
-.vsb em{position:absolute;z-index:3;left:50%;top:44%;width:1.5em;height:1.2em;margin:-.6em 0 0 -.75em;display:grid;place-items:center;font-size:clamp(46px,10vw,104px);font-style:italic;font-weight:900;line-height:1;letter-spacing:-.06em;color:#fff;transform:rotate(-6deg);text-shadow:0 0 2px #000,0 4px 0 #1a0d05,0 10px 26px rgba(0,0,0,.7)}
+.vsl em.ceq{margin-top:-8px;font-style:normal;font-size:15px;font-weight:700;opacity:.85}
+.vsl .xl.xlv{--s:min(44vw,46vh,360px)}
+.vsb:has(.xlv){gap:min(9vw,104px)}
+.vsb em.vsx{position:absolute;z-index:3;left:50%;top:44%;width:1.5em;height:1.2em;margin:-.6em 0 0 -.75em;display:grid;place-items:center;font-size:clamp(46px,10vw,104px);font-style:italic;font-weight:900;line-height:1;letter-spacing:-.06em;color:#fff;transform:rotate(-6deg);text-shadow:0 0 2px #000,0 4px 0 #1a0d05,0 10px 26px rgba(0,0,0,.7)}
 .chis{position:absolute;left:50%;top:50%;z-index:-1}.chis i{position:absolute;width:26px;height:5px;margin-top:-2px;border-radius:3px;transform-origin:0 50%;opacity:0}
