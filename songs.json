@@ -8284,6 +8284,158 @@
       "youtube": null
     },
     {
+      "id": "canciones-de-peliculas-125",
+      "mazo": "canciones-de-peliculas",
+      "artista": "Cynthia Erivo",
+      "titulo": "Defying Gravity",
+      "anio": 2024,
+      "pelicula": "Wicked",
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5QMrH5nszZZR3nefIj6Mar",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5QMrH5nszZZR3nefIj6Mar",
+      "duracion_ms": 459766,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5QMrH5nszZZR3nefIj6Mar",
+          "nombre": "Defying Gravity",
+          "artistas": "Cynthia Erivo, Ariana Grande",
+          "disco": "Wicked: The Soundtrack",
+          "tipo": "album",
+          "fecha": "2024-11-22",
+          "isrc": "USUG12407084"
+        },
+        "musicbrainz": {
+          "fecha": "2024-11-22",
+          "grabacion": "e294608f-2e85-46d1-b078-013996f1ac02",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "canciones-de-peliculas-126",
+      "mazo": "canciones-de-peliculas",
+      "artista": "HUNTR/X",
+      "titulo": "Golden",
+      "anio": 2025,
+      "pelicula": "Las guerreras k-pop",
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5Cp75TUMrHF6c8xbhdligS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5Cp75TUMrHF6c8xbhdligS",
+      "duracion_ms": 194607,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5Cp75TUMrHF6c8xbhdligS",
+          "nombre": "Golden",
+          "artistas": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+          "disco": "Golden (from the Netflix film KPop Demon Hunters)",
+          "tipo": "single",
+          "fecha": "2025-06-19",
+          "isrc": "QZ8BZ2513510"
+        },
+        "musicbrainz": {
+          "fecha": "2025-06-19",
+          "grabacion": "61f7da88-b161-445b-bc48-8ac574b48dc3",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "canciones-de-peliculas-127",
+      "mazo": "canciones-de-peliculas",
+      "artista": "Saja Boys",
+      "titulo": "Soda Pop",
+      "anio": 2025,
+      "pelicula": "Las guerreras k-pop",
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "02sy7FAs8dkDNYsHp4Ul3f",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "02sy7FAs8dkDNYsHp4Ul3f",
+      "duracion_ms": 150686,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "02sy7FAs8dkDNYsHp4Ul3f",
+          "nombre": "Soda Pop",
+          "artistas": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee, KPop Demon Hunters Cast",
+          "disco": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+          "tipo": "album",
+          "fecha": "2025-06-20",
+          "isrc": "QZ8BZ2513509"
+        }
+      }
+    },
+    {
+      "id": "canciones-de-peliculas-128",
+      "mazo": "canciones-de-peliculas",
+      "artista": "Taylor Swift",
+      "titulo": "I Knew It, I Knew You",
+      "anio": 2026,
+      "pelicula": "Toy Story 5",
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5uPaqMMt59KGrdKIitDRqa",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5uPaqMMt59KGrdKIitDRqa",
+      "duracion_ms": 178186,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5uPaqMMt59KGrdKIitDRqa",
+          "nombre": "I Knew It, I Knew You - From \"Toy Story 5\"",
+          "artistas": "Taylor Swift",
+          "disco": "I Knew It, I Knew You (From \"Toy Story 5\")",
+          "tipo": "single",
+          "fecha": "2026-06-05",
+          "isrc": "USWD12641055"
+        }
+      }
+    },
+    {
       "id": "cumbia-y-cuarteto-001",
       "mazo": "cumbia-y-cuarteto",
       "artista": "Los Mirlos",
@@ -12920,6 +13072,562 @@
         "anio_mb": 2021
       },
       "youtube": null
+    },
+    {
+      "id": "cumbia-y-cuarteto-119",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Luck Ra",
+      "titulo": "La Morocha",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7aPsseax6rNFyipHn9A5CR",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7aPsseax6rNFyipHn9A5CR",
+      "duracion_ms": 134144,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7aPsseax6rNFyipHn9A5CR",
+          "nombre": "La Morocha",
+          "artistas": "Luck Ra, BM",
+          "disco": "La Morocha",
+          "tipo": "single",
+          "fecha": "2023-07-07",
+          "isrc": "CLPP22300045"
+        },
+        "musicbrainz": {
+          "fecha": "2023-07-07",
+          "grabacion": "94208d17-8dc9-4352-bc95-20656b818605",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-120",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Luck Ra",
+      "titulo": "HOLA PERDIDA",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "10eRgZUM59q2G5ogpztSeL",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "10eRgZUM59q2G5ogpztSeL",
+      "duracion_ms": 166536,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "10eRgZUM59q2G5ogpztSeL",
+          "nombre": "HOLA PERDIDA",
+          "artistas": "Luck Ra, KHEA",
+          "disco": "HOLA PERDIDA",
+          "tipo": "single",
+          "fecha": "2024-01-05",
+          "isrc": "CLPP22300118"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-121",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Los Ángeles Azules",
+      "titulo": "Perdonarte, ¿Para Qué?",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4dLLdfiniBhDP9dlJQIOi4",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4dLLdfiniBhDP9dlJQIOi4",
+      "duracion_ms": 193933,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4dLLdfiniBhDP9dlJQIOi4",
+          "nombre": "Perdonarte, ¿Para Qué?",
+          "artistas": "Los Ángeles Azules, Emilia",
+          "disco": "Perdonarte, ¿Para Qué?",
+          "tipo": "single",
+          "fecha": "2024-05-23",
+          "isrc": "MX1722401778"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-122",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Valentino Merlo",
+      "titulo": "Hoy",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0SoBfYjQHvL6cuWHtPUYnq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0SoBfYjQHvL6cuWHtPUYnq",
+      "duracion_ms": 198495,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "0SoBfYjQHvL6cuWHtPUYnq",
+          "nombre": "Hoy",
+          "artistas": "Valentino Merlo, The La Planta",
+          "disco": "Hoy",
+          "tipo": "single",
+          "fecha": "2024-05-22",
+          "isrc": "BK4DA2414210"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-123",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "La T y La M",
+      "titulo": "Amor de Vago",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5MKbWaXeSQSmzmo7gPQha1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5MKbWaXeSQSmzmo7gPQha1",
+      "duracion_ms": 188423,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5MKbWaXeSQSmzmo7gPQha1",
+          "nombre": "Amor de Vago",
+          "artistas": "La T y La M, Malandro",
+          "disco": "Amor de Vago",
+          "tipo": "single",
+          "fecha": "2024-08-23",
+          "isrc": "AR8BH2400033"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-124",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Kapo",
+      "titulo": "UWAIE",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5QjmUqgpPQgXgg4606DqZF",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5QjmUqgpPQgXgg4606DqZF",
+      "duracion_ms": 172427,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5QjmUqgpPQgXgg4606DqZF",
+          "nombre": "UWAIE",
+          "artistas": "Kapo",
+          "disco": "UWAIE",
+          "tipo": "single",
+          "fecha": "2024-08-15",
+          "isrc": "QZDYA1800389"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-125",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Jombriel",
+      "titulo": "Parte & Choke",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0STW8nw4lNN4TEQ8KmNer6",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0STW8nw4lNN4TEQ8KmNer6",
+      "duracion_ms": 205264,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "0STW8nw4lNN4TEQ8KmNer6",
+          "nombre": "Parte & Choke",
+          "artistas": "Jombriel, Alex Krack, Jøtta",
+          "disco": "Parte & Choke",
+          "tipo": "single",
+          "fecha": "2024-11-05",
+          "isrc": "QZW9K2470856"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-126",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Alleh",
+      "titulo": "capaz (merengueton)",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1OBzWTOoPH3T5I0OFC3OCj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1OBzWTOoPH3T5I0OFC3OCj",
+      "duracion_ms": 173858,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "1OBzWTOoPH3T5I0OFC3OCj",
+          "nombre": "capaz (merengueton)",
+          "artistas": "Alleh, Yorghaki",
+          "disco": "capaz (merengueton)",
+          "tipo": "single",
+          "fecha": "2024-11-20",
+          "isrc": "USLD91766968"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-127",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "W Sound",
+      "titulo": "La Plena",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6iOndD4OFo7GkaDypWQIou",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6iOndD4OFo7GkaDypWQIou",
+      "duracion_ms": 150001,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6iOndD4OFo7GkaDypWQIou",
+          "nombre": "La Plena - W Sound 05",
+          "artistas": "W Sound, Beéle, Ovy On The Drums",
+          "disco": "La Plena (W Sound 05)",
+          "tipo": "single",
+          "fecha": "2025-02-19",
+          "isrc": "USWL12500595"
+        },
+        "musicbrainz": {
+          "fecha": "2025-02-19",
+          "grabacion": "8cd9eb2a-d573-4cc7-a2ae-af8f95eac5f3",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-128",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Emilia",
+      "titulo": "bunda",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3UEIObvIQMJzF09RWRcqcP",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3UEIObvIQMJzF09RWRcqcP",
+      "duracion_ms": 223855,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "3UEIObvIQMJzF09RWRcqcP",
+          "nombre": "bunda 🍑",
+          "artistas": "Emilia, Luísa Sonza",
+          "disco": "bunda 🍑",
+          "tipo": "single",
+          "fecha": "2025-02-20",
+          "isrc": "USSD12500053"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-129",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Roze Oficial",
+      "titulo": "Tu jardín con enanitos",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6X8DTIJEgHUjZynuds0E2f",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6X8DTIJEgHUjZynuds0E2f",
+      "duracion_ms": 175059,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6X8DTIJEgHUjZynuds0E2f",
+          "nombre": "Tu jardín con enanitos",
+          "artistas": "Roze Oficial, Max Carra, Valen, RAMKY EN LOS CONTROLES",
+          "disco": "Tu jardín con enanitos",
+          "tipo": "single",
+          "fecha": "2025-05-22",
+          "isrc": "UYY112500053"
+        },
+        "musicbrainz": {
+          "fecha": "2025-05-22",
+          "grabacion": "4316f21d-810b-47aa-9dab-aa1d63327374",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-130",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Ryan Castro",
+      "titulo": "LA VILLA",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6YkGw5op7PeyP2gmMMMrfJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6YkGw5op7PeyP2gmMMMrfJ",
+      "duracion_ms": 192111,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "6YkGw5op7PeyP2gmMMMrfJ",
+          "nombre": "LA VILLA",
+          "artistas": "Ryan Castro, Kapo, Gangsta",
+          "disco": "LA VILLA",
+          "tipo": "single",
+          "fecha": "2025-10-22",
+          "isrc": "QMFMF2513037"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-131",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Lauta",
+      "titulo": "Puñaladas",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4AL4EamHEBKPpdcFRkYdXN",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4AL4EamHEBKPpdcFRkYdXN",
+      "duracion_ms": 139578,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4AL4EamHEBKPpdcFRkYdXN",
+          "nombre": "Puñaladas",
+          "artistas": "Lauta, Amigo de Artistas, Tote",
+          "disco": "Puñaladas",
+          "tipo": "single",
+          "fecha": "2025-11-20",
+          "isrc": "QMFMG2560651"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-132",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "La T y La M",
+      "titulo": "Soy Favela",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3TfRpsYPQSXqqramSoWlNg",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3TfRpsYPQSXqqramSoWlNg",
+      "duracion_ms": 166000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "3TfRpsYPQSXqqramSoWlNg",
+          "nombre": "Soy Favela",
+          "artistas": "La T y La M",
+          "disco": "Soy Favela",
+          "tipo": "single",
+          "fecha": "2025-12-04",
+          "isrc": "AR8BH2500061"
+        }
+      }
+    },
+    {
+      "id": "cumbia-y-cuarteto-133",
+      "mazo": "cumbia-y-cuarteto",
+      "artista": "Omar Courtz",
+      "titulo": "POR SI MAÑANA NO ESTOY",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5FIvygEAeCSTFO6lY3Cda0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5FIvygEAeCSTFO6lY3Cda0",
+      "duracion_ms": 264946,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5FIvygEAeCSTFO6lY3Cda0",
+          "nombre": "POR SI MAÑANA NO ESTOY",
+          "artistas": "Omar Courtz",
+          "disco": "POR SI MAÑANA NO ESTOY",
+          "tipo": "single",
+          "fecha": "2026-02-18",
+          "isrc": "QM4TW2642328"
+        },
+        "musicbrainz": {
+          "fecha": "2026-02-19",
+          "grabacion": "2984af89-34c4-4291-b1a5-011e8b1d5853",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
     },
     {
       "id": "dibujitos-e-infantiles-001",
@@ -20755,6 +21463,118 @@
           "via": "búsqueda"
         },
         "anio_mb": 2026
+      }
+    },
+    {
+      "id": "electronica-087",
+      "mazo": "electronica",
+      "artista": "Artemas",
+      "titulo": "i like the way you kiss me",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2GxrNKugF82CnoRFbQfzPf",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2GxrNKugF82CnoRFbQfzPf",
+      "duracion_ms": 142514,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2GxrNKugF82CnoRFbQfzPf",
+          "nombre": "i like the way you kiss me",
+          "artistas": "Artemas",
+          "disco": "i like the way you kiss me",
+          "tipo": "single",
+          "fecha": "2024-03-19",
+          "isrc": "QZJ842400387"
+        }
+      }
+    },
+    {
+      "id": "electronica-088",
+      "mazo": "electronica",
+      "artista": "Disco Lines",
+      "titulo": "No Broke Boys",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3cZajhyr8LmtPfHZ9296tj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3cZajhyr8LmtPfHZ9296tj",
+      "duracion_ms": 163994,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "3cZajhyr8LmtPfHZ9296tj",
+          "nombre": "No Broke Boys",
+          "artistas": "Disco Lines, Tinashe",
+          "disco": "No Broke Boys",
+          "tipo": "single",
+          "fecha": "2025-06-06",
+          "isrc": "USAT22504362"
+        }
+      }
+    },
+    {
+      "id": "electronica-089",
+      "mazo": "electronica",
+      "artista": "PinkPantheress",
+      "titulo": "Stateside",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7Fr2Q6q3rAxFUcMkuvVrXO",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7Fr2Q6q3rAxFUcMkuvVrXO",
+      "duracion_ms": 168040,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7Fr2Q6q3rAxFUcMkuvVrXO",
+          "nombre": "Stateside",
+          "artistas": "PinkPantheress",
+          "disco": "Stateside",
+          "tipo": "single",
+          "fecha": "2025-04-25",
+          "isrc": "GBAYE2500037"
+        },
+        "musicbrainz": {
+          "fecha": "2025-04-25",
+          "grabacion": "056c50da-f7dd-45b0-9474-c51b75fd7961",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
       }
     },
     {
@@ -37726,6 +38546,422 @@
       "youtube": null
     },
     {
+      "id": "hip-hop-rap-y-trap-118",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Mesita",
+      "titulo": "Una Foto Remix",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1kqH58eGh2ZTOHwqBIB2tM",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1kqH58eGh2ZTOHwqBIB2tM",
+      "duracion_ms": 243898,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "1kqH58eGh2ZTOHwqBIB2tM",
+          "nombre": "Una Foto Remix (feat. Emilia)",
+          "artistas": "Mesita, Nicki Nicole, Tiago PZK, Emilia",
+          "disco": "Una Foto Remix (feat. Emilia)",
+          "tipo": "single",
+          "fecha": "2024-01-05",
+          "isrc": "UYS642300003"
+        }
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-119",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Eminem",
+      "titulo": "Houdini",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6vw2M02LT3otGUoK4ZqHwx",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6vw2M02LT3otGUoK4ZqHwx",
+      "duracion_ms": 227239,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6vw2M02LT3otGUoK4ZqHwx",
+          "nombre": "Houdini",
+          "artistas": "Eminem",
+          "disco": "Houdini",
+          "tipo": "single",
+          "fecha": "2024-05-30",
+          "isrc": "USUG12403399"
+        },
+        "musicbrainz": {
+          "fecha": "2024-05-30",
+          "grabacion": "2eb9e071-4c55-45a8-8aea-e3e55bedb26c",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-120",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Trueno",
+      "titulo": "REAL GANGSTA LOVE",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1pymWRCuZfCd0zdiBJo0Hj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1pymWRCuZfCd0zdiBJo0Hj",
+      "duracion_ms": 145342,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "1pymWRCuZfCd0zdiBJo0Hj",
+          "nombre": "REAL GANGSTA LOVE",
+          "artistas": "Trueno",
+          "disco": "EL ÚLTIMO BAILE",
+          "tipo": "album",
+          "fecha": "2024-05-23",
+          "isrc": "US66W2401066"
+        }
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-121",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Kendrick Lamar",
+      "titulo": "luther",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "45J4avUb9Ni0bnETYaYFVJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "45J4avUb9Ni0bnETYaYFVJ",
+      "duracion_ms": 177598,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "45J4avUb9Ni0bnETYaYFVJ",
+          "nombre": "luther (with sza)",
+          "artistas": "Kendrick Lamar, SZA",
+          "disco": "GNX",
+          "tipo": "album",
+          "fecha": "2024-11-22",
+          "isrc": "USUG12408496"
+        },
+        "musicbrainz": {
+          "fecha": "2024-11-22",
+          "grabacion": "ac19684f-febb-47ae-8d5f-72a4c4c1aa3d",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-122",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "CA7RIEL & Paco Amoroso",
+      "titulo": "DUMBAI",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0W8v6pvZhuMZJFWihE0usa",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0W8v6pvZhuMZJFWihE0usa",
+      "duracion_ms": 148253,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "0W8v6pvZhuMZJFWihE0usa",
+          "nombre": "DUMBAI",
+          "artistas": "CA7RIEL & Paco Amoroso",
+          "disco": "DUMBAI",
+          "tipo": "single",
+          "fecha": "2024-04-16",
+          "isrc": "US5022400030"
+        }
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-123",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "CA7RIEL & Paco Amoroso",
+      "titulo": "EL ÚNICO",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2wuZ3kg5ChBjRKqBYfJ9H7",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2wuZ3kg5ChBjRKqBYfJ9H7",
+      "duracion_ms": 152022,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2wuZ3kg5ChBjRKqBYfJ9H7",
+          "nombre": "EL ÚNICO",
+          "artistas": "CA7RIEL & Paco Amoroso",
+          "disco": "BAÑO MARÍA",
+          "tipo": "album",
+          "fecha": "2024-04-17",
+          "isrc": "US5022400035"
+        },
+        "musicbrainz": {
+          "fecha": "2024-04-17",
+          "grabacion": "51e7ccb9-c928-4676-a79b-3108eec2ee1f",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-124",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "CA7RIEL & Paco Amoroso",
+      "titulo": "#TETAS",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1wgjAYlp6GHSX6ex8pRJd9",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1wgjAYlp6GHSX6ex8pRJd9",
+      "duracion_ms": 149394,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "1wgjAYlp6GHSX6ex8pRJd9",
+          "nombre": "#TETAS",
+          "artistas": "CA7RIEL & Paco Amoroso",
+          "disco": "#TETAS",
+          "tipo": "single",
+          "fecha": "2025-02-27",
+          "isrc": "US5022500033"
+        }
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-125",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Doechii",
+      "titulo": "Anxiety",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2RMeldjCXW6xnd1ZeLycv7",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2RMeldjCXW6xnd1ZeLycv7",
+      "duracion_ms": 249302,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2RMeldjCXW6xnd1ZeLycv7",
+          "nombre": "Anxiety",
+          "artistas": "Doechii",
+          "disco": "Anxiety",
+          "tipo": "single",
+          "fecha": "2025-03-04",
+          "isrc": "USUG12500652"
+        },
+        "musicbrainz": {
+          "fecha": "2025-03-04",
+          "grabacion": "06c2a535-3686-47b8-8f4a-b92e1b9de484",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-126",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Drake",
+      "titulo": "NOKIA",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "60gXcKYw48lMKCA5mChzK9",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "60gXcKYw48lMKCA5mChzK9",
+      "duracion_ms": 241023,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "60gXcKYw48lMKCA5mChzK9",
+          "nombre": "NOKIA",
+          "artistas": "Drake",
+          "disco": "$ome $exy $ongs 4 U",
+          "tipo": "album",
+          "fecha": "2025-02-13",
+          "isrc": "USLD91772053"
+        }
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-127",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "Bizarrap",
+      "titulo": "Daddy Yankee: Bzrp Music Sessions, Vol. 0",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2uPMsTEKx79gJ8rB3AcT0v",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2uPMsTEKx79gJ8rB3AcT0v",
+      "duracion_ms": 151805,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2uPMsTEKx79gJ8rB3AcT0v",
+          "nombre": "Daddy Yankee: Bzrp Music Sessions, Vol. 0/66",
+          "artistas": "Bizarrap, Daddy Yankee",
+          "disco": "Daddy Yankee: Bzrp Music Sessions, Vol. 0/66",
+          "tipo": "single",
+          "fecha": "2025-11-05",
+          "isrc": "UYB282546130"
+        },
+        "musicbrainz": {
+          "fecha": "2025-11-05",
+          "grabacion": "139230b9-cc24-4a91-a68a-b123746daf69",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "hip-hop-rap-y-trap-128",
+      "mazo": "hip-hop-rap-y-trap",
+      "artista": "CA7RIEL & Paco Amoroso",
+      "titulo": "Goo Goo Ga Ga",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1OshrLJk7kar0EoabLbEOo",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1OshrLJk7kar0EoabLbEOo",
+      "duracion_ms": 191765,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "1OshrLJk7kar0EoabLbEOo",
+          "nombre": "Goo Goo Ga Ga",
+          "artistas": "CA7RIEL & Paco Amoroso, Jack Black",
+          "disco": "Goo Goo Ga Ga",
+          "tipo": "single",
+          "fecha": "2026-03-12",
+          "isrc": "US5022600014"
+        }
+      }
+    },
+    {
       "id": "hits-del-verano-001",
       "mazo": "hits-del-verano",
       "artista": "Kaoma",
@@ -40882,6 +42118,118 @@
           "via": "búsqueda"
         },
         "anio_mb": 2005
+      }
+    },
+    {
+      "id": "hits-del-verano-079",
+      "mazo": "hits-del-verano",
+      "artista": "La T y La M",
+      "titulo": "Amor de Vago",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5MKbWaXeSQSmzmo7gPQha1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5MKbWaXeSQSmzmo7gPQha1",
+      "duracion_ms": 188423,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5MKbWaXeSQSmzmo7gPQha1",
+          "nombre": "Amor de Vago",
+          "artistas": "La T y La M, Malandro",
+          "disco": "Amor de Vago",
+          "tipo": "single",
+          "fecha": "2024-08-23",
+          "isrc": "AR8BH2400033"
+        }
+      }
+    },
+    {
+      "id": "hits-del-verano-080",
+      "mazo": "hits-del-verano",
+      "artista": "W Sound",
+      "titulo": "La Plena",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6iOndD4OFo7GkaDypWQIou",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6iOndD4OFo7GkaDypWQIou",
+      "duracion_ms": 150001,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6iOndD4OFo7GkaDypWQIou",
+          "nombre": "La Plena - W Sound 05",
+          "artistas": "W Sound, Beéle, Ovy On The Drums",
+          "disco": "La Plena (W Sound 05)",
+          "tipo": "single",
+          "fecha": "2025-02-19",
+          "isrc": "USWL12500595"
+        },
+        "musicbrainz": {
+          "fecha": "2025-02-19",
+          "grabacion": "8cd9eb2a-d573-4cc7-a2ae-af8f95eac5f3",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "hits-del-verano-081",
+      "mazo": "hits-del-verano",
+      "artista": "Lauta",
+      "titulo": "Puñaladas",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4AL4EamHEBKPpdcFRkYdXN",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4AL4EamHEBKPpdcFRkYdXN",
+      "duracion_ms": 139578,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4AL4EamHEBKPpdcFRkYdXN",
+          "nombre": "Puñaladas",
+          "artistas": "Lauta, Amigo de Artistas, Tote",
+          "disco": "Puñaladas",
+          "tipo": "single",
+          "fecha": "2025-11-20",
+          "isrc": "QMFMG2560651"
+        }
       }
     },
     {
@@ -48936,6 +50284,430 @@
           "via": "isrc"
         },
         "anio_mb": 2024
+      }
+    },
+    {
+      "id": "nuevo-milenio-118",
+      "mazo": "nuevo-milenio",
+      "artista": "HUNTR/X",
+      "titulo": "Golden",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5Cp75TUMrHF6c8xbhdligS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5Cp75TUMrHF6c8xbhdligS",
+      "duracion_ms": 194607,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5Cp75TUMrHF6c8xbhdligS",
+          "nombre": "Golden",
+          "artistas": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast",
+          "disco": "Golden (from the Netflix film KPop Demon Hunters)",
+          "tipo": "single",
+          "fecha": "2025-06-19",
+          "isrc": "QZ8BZ2513510"
+        },
+        "musicbrainz": {
+          "fecha": "2025-06-19",
+          "grabacion": "61f7da88-b161-445b-bc48-8ac574b48dc3",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "nuevo-milenio-119",
+      "mazo": "nuevo-milenio",
+      "artista": "Taylor Swift",
+      "titulo": "The Fate of Ophelia",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "53iuhJlwXhSER5J2IYYv1W",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "53iuhJlwXhSER5J2IYYv1W",
+      "duracion_ms": 226073,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "53iuhJlwXhSER5J2IYYv1W",
+          "nombre": "The Fate of Ophelia",
+          "artistas": "Taylor Swift",
+          "disco": "The Life of a Showgirl",
+          "tipo": "album",
+          "fecha": "2025-10-03",
+          "isrc": "USUG12506436"
+        },
+        "musicbrainz": {
+          "fecha": "2025-10-03",
+          "grabacion": "8670a098-6ab7-4e18-8ac0-0ec7259151f8",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "nuevo-milenio-120",
+      "mazo": "nuevo-milenio",
+      "artista": "Valentino Merlo",
+      "titulo": "Hoy",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0SoBfYjQHvL6cuWHtPUYnq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0SoBfYjQHvL6cuWHtPUYnq",
+      "duracion_ms": 198495,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "0SoBfYjQHvL6cuWHtPUYnq",
+          "nombre": "Hoy",
+          "artistas": "Valentino Merlo, The La Planta",
+          "disco": "Hoy",
+          "tipo": "single",
+          "fecha": "2024-05-22",
+          "isrc": "BK4DA2414210"
+        }
+      }
+    },
+    {
+      "id": "nuevo-milenio-121",
+      "mazo": "nuevo-milenio",
+      "artista": "Bad Bunny",
+      "titulo": "BAILE INoLVIDABLE",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2lTm559tuIvatlT1u0JYG2",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2lTm559tuIvatlT1u0JYG2",
+      "duracion_ms": 367725,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2lTm559tuIvatlT1u0JYG2",
+          "nombre": "BAILE INoLVIDABLE",
+          "artistas": "Bad Bunny",
+          "disco": "DeBÍ TiRAR MáS FOToS",
+          "tipo": "album",
+          "fecha": "2025-01-05",
+          "isrc": "QMFMF2447057"
+        }
+      }
+    },
+    {
+      "id": "nuevo-milenio-122",
+      "mazo": "nuevo-milenio",
+      "artista": "W Sound",
+      "titulo": "La Plena",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6iOndD4OFo7GkaDypWQIou",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6iOndD4OFo7GkaDypWQIou",
+      "duracion_ms": 150001,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6iOndD4OFo7GkaDypWQIou",
+          "nombre": "La Plena - W Sound 05",
+          "artistas": "W Sound, Beéle, Ovy On The Drums",
+          "disco": "La Plena (W Sound 05)",
+          "tipo": "single",
+          "fecha": "2025-02-19",
+          "isrc": "USWL12500595"
+        },
+        "musicbrainz": {
+          "fecha": "2025-02-19",
+          "grabacion": "8cd9eb2a-d573-4cc7-a2ae-af8f95eac5f3",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "nuevo-milenio-123",
+      "mazo": "nuevo-milenio",
+      "artista": "Cazzu",
+      "titulo": "Con otra",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "38EGs4h8GqgrS1HT344SCQ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "38EGs4h8GqgrS1HT344SCQ",
+      "duracion_ms": 231016,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "38EGs4h8GqgrS1HT344SCQ",
+          "nombre": "Con otra",
+          "artistas": "Cazzu",
+          "disco": "Con otra",
+          "tipo": "single",
+          "fecha": "2025-03-19",
+          "isrc": "UYB282522077"
+        },
+        "musicbrainz": {
+          "fecha": "2025-03-19",
+          "grabacion": "56da2c46-5d81-4517-8675-fcbac6dd364e",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "nuevo-milenio-124",
+      "mazo": "nuevo-milenio",
+      "artista": "Lali",
+      "titulo": "FANÁTICO",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "32fRErxI6gKskZXSbEAAAn",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "32fRErxI6gKskZXSbEAAAn",
+      "duracion_ms": 162139,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "32fRErxI6gKskZXSbEAAAn",
+          "nombre": "FANÁTICO",
+          "artistas": "Lali",
+          "disco": "FANÁTICO",
+          "tipo": "single",
+          "fecha": "2024-09-27",
+          "isrc": "ARF102400228"
+        }
+      }
+    },
+    {
+      "id": "nuevo-milenio-125",
+      "mazo": "nuevo-milenio",
+      "artista": "Bruno Mars",
+      "titulo": "I Just Might",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "12bYYQaLqHliSXvRIYlq8G",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "12bYYQaLqHliSXvRIYlq8G",
+      "duracion_ms": 212973,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "12bYYQaLqHliSXvRIYlq8G",
+          "nombre": "I Just Might",
+          "artistas": "Bruno Mars",
+          "disco": "I Just Might",
+          "tipo": "single",
+          "fecha": "2026-01-09",
+          "isrc": "USAT22509144"
+        },
+        "musicbrainz": {
+          "fecha": "2026-01-09",
+          "grabacion": "781018b7-f4f0-4fae-9b41-f45ecbe34024",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
+    },
+    {
+      "id": "nuevo-milenio-126",
+      "mazo": "nuevo-milenio",
+      "artista": "Shakira",
+      "titulo": "Dai Dai",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0kosUz0jePvjiz4ctmR6wL",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0kosUz0jePvjiz4ctmR6wL",
+      "duracion_ms": 223448,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0kosUz0jePvjiz4ctmR6wL",
+          "nombre": "Dai Dai",
+          "artistas": "Shakira, Burna Boy",
+          "disco": "Dai Dai",
+          "tipo": "single",
+          "fecha": "2026-05-14",
+          "isrc": "USQX92602558"
+        },
+        "musicbrainz": {
+          "fecha": "2026-05-14",
+          "grabacion": "b0c85223-6931-405c-bc0e-87ad2332b837",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
+    },
+    {
+      "id": "nuevo-milenio-127",
+      "mazo": "nuevo-milenio",
+      "artista": "Olivia Rodrigo",
+      "titulo": "drop dead",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6gkbtMtioHgtyGjrMel6ei",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6gkbtMtioHgtyGjrMel6ei",
+      "duracion_ms": 224998,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "6gkbtMtioHgtyGjrMel6ei",
+          "nombre": "drop dead",
+          "artistas": "Olivia Rodrigo",
+          "disco": "drop dead",
+          "tipo": "single",
+          "fecha": "2026-04-17",
+          "isrc": "USUG12601721"
+        }
+      }
+    },
+    {
+      "id": "nuevo-milenio-128",
+      "mazo": "nuevo-milenio",
+      "artista": "KAROL G",
+      "titulo": "BbY WOW",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "11vsbIlxLB1ojx2sNqhU0Q",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "11vsbIlxLB1ojx2sNqhU0Q",
+      "duracion_ms": 225834,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "11vsbIlxLB1ojx2sNqhU0Q",
+          "nombre": "BbY WOW",
+          "artistas": "KAROL G, Judeline, rusowsky",
+          "disco": "BbY WOW",
+          "tipo": "single",
+          "fecha": "2026-08-05",
+          "isrc": "USUG12607940"
+        },
+        "musicbrainz": {
+          "fecha": "2026-08-05",
+          "grabacion": "083ef898-e858-452b-b292-497ce07646b0",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
       }
     },
     {
@@ -59866,6 +61638,958 @@
       "youtube": null
     },
     {
+      "id": "pop-internacional-163",
+      "mazo": "pop-internacional",
+      "artista": "Billie Eilish",
+      "titulo": "BIRDS OF A FEATHER",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6dOtVTDdiauQNBQEDOtlAB",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6dOtVTDdiauQNBQEDOtlAB",
+      "duracion_ms": 210373,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "6dOtVTDdiauQNBQEDOtlAB",
+          "nombre": "BIRDS OF A FEATHER",
+          "artistas": "Billie Eilish",
+          "disco": "HIT ME HARD AND SOFT",
+          "tipo": "album",
+          "fecha": "2024-05-17",
+          "isrc": "USUM72401994"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-164",
+      "mazo": "pop-internacional",
+      "artista": "Lady Gaga",
+      "titulo": "Die With A Smile",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2plbrEY59IikOBgBGLjaoe",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2plbrEY59IikOBgBGLjaoe",
+      "duracion_ms": 251667,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2plbrEY59IikOBgBGLjaoe",
+          "nombre": "Die With A Smile",
+          "artistas": "Lady Gaga, Bruno Mars",
+          "disco": "Die With A Smile",
+          "tipo": "single",
+          "fecha": "2024-08-16",
+          "isrc": "USUM72409273"
+        },
+        "musicbrainz": {
+          "fecha": "2024-08-16",
+          "grabacion": "098ed81a-fa33-4212-ac6d-2cc19dde5fef",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "pop-internacional-165",
+      "mazo": "pop-internacional",
+      "artista": "ROSÉ",
+      "titulo": "APT.",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5vNRhkKd0yEAg8suGBpjeY",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5vNRhkKd0yEAg8suGBpjeY",
+      "duracion_ms": 169917,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5vNRhkKd0yEAg8suGBpjeY",
+          "nombre": "APT.",
+          "artistas": "ROSÉ, Bruno Mars",
+          "disco": "APT.",
+          "tipo": "single",
+          "fecha": "2024-10-18",
+          "isrc": "USAT22409172"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-166",
+      "mazo": "pop-internacional",
+      "artista": "Lady Gaga",
+      "titulo": "Abracadabra",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5ZLUm9eab8y3tqQ1OhQSHI",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5ZLUm9eab8y3tqQ1OhQSHI",
+      "duracion_ms": 223398,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5ZLUm9eab8y3tqQ1OhQSHI",
+          "nombre": "Abracadabra",
+          "artistas": "Lady Gaga",
+          "disco": "Abracadabra",
+          "tipo": "single",
+          "fecha": "2025-02-03",
+          "isrc": "USUM72412581"
+        },
+        "musicbrainz": {
+          "fecha": "2025-02-03",
+          "grabacion": "4e0e2ac4-1f5a-48a2-ba7e-6ee24f83a844",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-internacional-167",
+      "mazo": "pop-internacional",
+      "artista": "Alex Warren",
+      "titulo": "Ordinary",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2RkZ5LkEzeHGRsmDqKwmaJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2RkZ5LkEzeHGRsmDqKwmaJ",
+      "duracion_ms": 186964,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2RkZ5LkEzeHGRsmDqKwmaJ",
+          "nombre": "Ordinary",
+          "artistas": "Alex Warren",
+          "disco": "You'll Be Alright, Kid (Chapter 1)",
+          "tipo": "album",
+          "fecha": "2024-09-26",
+          "isrc": "USAT22500463"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-168",
+      "mazo": "pop-internacional",
+      "artista": "Hozier",
+      "titulo": "Too Sweet",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3HMY0r2BAdpasXMY8rseR0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3HMY0r2BAdpasXMY8rseR0",
+      "duracion_ms": 251424,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3HMY0r2BAdpasXMY8rseR0",
+          "nombre": "Too Sweet",
+          "artistas": "Hozier",
+          "disco": "Unheard",
+          "tipo": "single",
+          "fecha": "2024-03-22",
+          "isrc": "IEACJ2300335"
+        },
+        "musicbrainz": {
+          "fecha": "2024-03-22",
+          "grabacion": "272be1e2-9599-4b8d-b872-5e879881d103",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "pop-internacional-169",
+      "mazo": "pop-internacional",
+      "artista": "Sabrina Carpenter",
+      "titulo": "Please Please Please",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5N3hjp1WNayUPZrA8kJmJP",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5N3hjp1WNayUPZrA8kJmJP",
+      "duracion_ms": 186365,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5N3hjp1WNayUPZrA8kJmJP",
+          "nombre": "Please Please Please",
+          "artistas": "Sabrina Carpenter",
+          "disco": "Please Please Please",
+          "tipo": "single",
+          "fecha": "2024-06-06",
+          "isrc": "USUM72404101"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-170",
+      "mazo": "pop-internacional",
+      "artista": "Lola Young",
+      "titulo": "Messy",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3SKH53SPQbEnZR4cJPVaz2",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3SKH53SPQbEnZR4cJPVaz2",
+      "duracion_ms": 284068,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3SKH53SPQbEnZR4cJPVaz2",
+          "nombre": "Messy",
+          "artistas": "Lola Young",
+          "disco": "Messy",
+          "tipo": "single",
+          "fecha": "2024-05-30",
+          "isrc": "GBUM72401610"
+        },
+        "musicbrainz": {
+          "fecha": "2024-06-18",
+          "grabacion": "0ae5ee0e-084e-458b-87ba-76cef24cfff3",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "pop-internacional-171",
+      "mazo": "pop-internacional",
+      "artista": "Gracie Abrams",
+      "titulo": "That's So True",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7ne4VBA60CxGM75vw0EYad",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7ne4VBA60CxGM75vw0EYad",
+      "duracion_ms": 166300,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "7ne4VBA60CxGM75vw0EYad",
+          "nombre": "That’s So True",
+          "artistas": "Gracie Abrams",
+          "disco": "The Secret of Us (Deluxe)",
+          "tipo": "album",
+          "fecha": "2024-10-18",
+          "isrc": "USUG12406903"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-172",
+      "mazo": "pop-internacional",
+      "artista": "sombr",
+      "titulo": "back to friends",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0FTmksd2dxiE5e3rWyJXs6",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0FTmksd2dxiE5e3rWyJXs6",
+      "duracion_ms": 199032,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0FTmksd2dxiE5e3rWyJXs6",
+          "nombre": "back to friends",
+          "artistas": "sombr",
+          "disco": "back to friends",
+          "tipo": "single",
+          "fecha": "2024-12-27",
+          "isrc": "USWB12405502"
+        },
+        "musicbrainz": {
+          "fecha": "2024-12-27",
+          "grabacion": "e374d8c3-da4b-42ce-84dd-26f7236907c3",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "pop-internacional-173",
+      "mazo": "pop-internacional",
+      "artista": "Beyoncé",
+      "titulo": "TEXAS HOLD 'EM",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0Z7nGFVCLfixWctgePsRk9",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0Z7nGFVCLfixWctgePsRk9",
+      "duracion_ms": 233456,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "0Z7nGFVCLfixWctgePsRk9",
+          "nombre": "TEXAS HOLD 'EM",
+          "artistas": "Beyoncé",
+          "disco": "TEXAS HOLD 'EM",
+          "tipo": "single",
+          "fecha": "2024-02-11",
+          "isrc": "USSM12401302"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-174",
+      "mazo": "pop-internacional",
+      "artista": "Shaboozey",
+      "titulo": "A Bar Song (Tipsy)",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2FQrifJ1N335Ljm3TjTVVf",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2FQrifJ1N335Ljm3TjTVVf",
+      "duracion_ms": 171291,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2FQrifJ1N335Ljm3TjTVVf",
+          "nombre": "A Bar Song (Tipsy)",
+          "artistas": "Shaboozey",
+          "disco": "A Bar Song (Tipsy)",
+          "tipo": "single",
+          "fecha": "2024-04-12",
+          "isrc": "USUYG1541249"
+        },
+        "musicbrainz": {
+          "fecha": "2024-04-12",
+          "grabacion": "a40b893c-553a-4198-8ca2-d27fc23692c6",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "pop-internacional-175",
+      "mazo": "pop-internacional",
+      "artista": "Taylor Swift",
+      "titulo": "The Fate of Ophelia",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "53iuhJlwXhSER5J2IYYv1W",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "53iuhJlwXhSER5J2IYYv1W",
+      "duracion_ms": 226073,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "53iuhJlwXhSER5J2IYYv1W",
+          "nombre": "The Fate of Ophelia",
+          "artistas": "Taylor Swift",
+          "disco": "The Life of a Showgirl",
+          "tipo": "album",
+          "fecha": "2025-10-03",
+          "isrc": "USUG12506436"
+        },
+        "musicbrainz": {
+          "fecha": "2025-10-03",
+          "grabacion": "8670a098-6ab7-4e18-8ac0-0ec7259151f8",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-internacional-176",
+      "mazo": "pop-internacional",
+      "artista": "Sabrina Carpenter",
+      "titulo": "Manchild",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "42UBPzRMh5yyz0EDPr6fr1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "42UBPzRMh5yyz0EDPr6fr1",
+      "duracion_ms": 213645,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "42UBPzRMh5yyz0EDPr6fr1",
+          "nombre": "Manchild",
+          "artistas": "Sabrina Carpenter",
+          "disco": "Manchild",
+          "tipo": "single",
+          "fecha": "2025-06-05",
+          "isrc": "USUM72504354"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-177",
+      "mazo": "pop-internacional",
+      "artista": "Olivia Dean",
+      "titulo": "Man I Need",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1qbmS6ep2hbBRaEZFpn7BX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1qbmS6ep2hbBRaEZFpn7BX",
+      "duracion_ms": 184000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1qbmS6ep2hbBRaEZFpn7BX",
+          "nombre": "Man I Need",
+          "artistas": "Olivia Dean",
+          "disco": "Man I Need",
+          "tipo": "single",
+          "fecha": "2025-08-15",
+          "isrc": "GBUM72503089"
+        },
+        "musicbrainz": {
+          "fecha": "2025-08-15",
+          "grabacion": "cba278b0-f241-41ee-bf7c-6c20c3e69571",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-internacional-178",
+      "mazo": "pop-internacional",
+      "artista": "Justin Bieber",
+      "titulo": "DAISIES",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5BZsQlgw21vDOAjoqkNgKb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5BZsQlgw21vDOAjoqkNgKb",
+      "duracion_ms": 176453,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5BZsQlgw21vDOAjoqkNgKb",
+          "nombre": "DAISIES",
+          "artistas": "Justin Bieber",
+          "disco": "SWAG",
+          "tipo": "album",
+          "fecha": "2025-07-11",
+          "isrc": "USUG12504304"
+        },
+        "musicbrainz": {
+          "fecha": "2025-07-11",
+          "grabacion": "6be45a90-ae92-42ac-bc56-925e4454ba60",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-internacional-179",
+      "mazo": "pop-internacional",
+      "artista": "Ed Sheeran",
+      "titulo": "Sapphire",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4Q0qVhFQa7j6jRKzo3HDmP",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4Q0qVhFQa7j6jRKzo3HDmP",
+      "duracion_ms": 179082,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4Q0qVhFQa7j6jRKzo3HDmP",
+          "nombre": "Sapphire",
+          "artistas": "Ed Sheeran",
+          "disco": "Sapphire",
+          "tipo": "single",
+          "fecha": "2025-06-05",
+          "isrc": "GBAHS2500262"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-180",
+      "mazo": "pop-internacional",
+      "artista": "RAYE",
+      "titulo": "WHERE IS MY HUSBAND!",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "55lijDD6OAjLFFUHU9tcDm",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "55lijDD6OAjLFFUHU9tcDm",
+      "duracion_ms": 197142,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "55lijDD6OAjLFFUHU9tcDm",
+          "nombre": "WHERE IS MY HUSBAND!",
+          "artistas": "RAYE",
+          "disco": "WHERE IS MY HUSBAND!",
+          "tipo": "single",
+          "fecha": "2025-09-19",
+          "isrc": "QMFME2535037"
+        },
+        "musicbrainz": {
+          "fecha": "2025-09-19",
+          "grabacion": "8493b88b-faf1-4735-b329-2366ad52b955",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-internacional-181",
+      "mazo": "pop-internacional",
+      "artista": "Tame Impala",
+      "titulo": "Dracula",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "709ZIqPHyFOpx2QdjmeWAM",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "709ZIqPHyFOpx2QdjmeWAM",
+      "duracion_ms": 205308,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "709ZIqPHyFOpx2QdjmeWAM",
+          "nombre": "Dracula",
+          "artistas": "Tame Impala",
+          "disco": "Dracula",
+          "tipo": "single",
+          "fecha": "2025-09-26",
+          "isrc": "USQX92504223"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-182",
+      "mazo": "pop-internacional",
+      "artista": "Bruno Mars",
+      "titulo": "I Just Might",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "12bYYQaLqHliSXvRIYlq8G",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "12bYYQaLqHliSXvRIYlq8G",
+      "duracion_ms": 212973,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "12bYYQaLqHliSXvRIYlq8G",
+          "nombre": "I Just Might",
+          "artistas": "Bruno Mars",
+          "disco": "I Just Might",
+          "tipo": "single",
+          "fecha": "2026-01-09",
+          "isrc": "USAT22509144"
+        },
+        "musicbrainz": {
+          "fecha": "2026-01-09",
+          "grabacion": "781018b7-f4f0-4fae-9b41-f45ecbe34024",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
+    },
+    {
+      "id": "pop-internacional-183",
+      "mazo": "pop-internacional",
+      "artista": "Harry Styles",
+      "titulo": "Aperture",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "45Z3m6yazmAi4jZuW0tzW0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "45Z3m6yazmAi4jZuW0tzW0",
+      "duracion_ms": 311733,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "45Z3m6yazmAi4jZuW0tzW0",
+          "nombre": "Aperture",
+          "artistas": "Harry Styles",
+          "disco": "Aperture",
+          "tipo": "single",
+          "fecha": "2026-01-22",
+          "isrc": "USSM12600096"
+        },
+        "musicbrainz": {
+          "fecha": "2026-01-23",
+          "grabacion": "2b1c66e1-4023-4294-813a-9d7d921bffbc",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
+    },
+    {
+      "id": "pop-internacional-184",
+      "mazo": "pop-internacional",
+      "artista": "Olivia Rodrigo",
+      "titulo": "drop dead",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6gkbtMtioHgtyGjrMel6ei",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6gkbtMtioHgtyGjrMel6ei",
+      "duracion_ms": 224998,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "6gkbtMtioHgtyGjrMel6ei",
+          "nombre": "drop dead",
+          "artistas": "Olivia Rodrigo",
+          "disco": "drop dead",
+          "tipo": "single",
+          "fecha": "2026-04-17",
+          "isrc": "USUG12601721"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-185",
+      "mazo": "pop-internacional",
+      "artista": "BTS",
+      "titulo": "SWIM",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4g5eopb54XIaV2ciooY3St",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4g5eopb54XIaV2ciooY3St",
+      "duracion_ms": 159007,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4g5eopb54XIaV2ciooY3St",
+          "nombre": "SWIM",
+          "artistas": "BTS",
+          "disco": "ARIRANG",
+          "tipo": "album",
+          "fecha": "2026-03-20",
+          "isrc": "USA2P2600449"
+        }
+      }
+    },
+    {
+      "id": "pop-internacional-186",
+      "mazo": "pop-internacional",
+      "artista": "Ariana Grande",
+      "titulo": "hate that i made you love me",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "20jbSiX29FDX4oQxBXyUEi",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "20jbSiX29FDX4oQxBXyUEi",
+      "duracion_ms": 197949,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "20jbSiX29FDX4oQxBXyUEi",
+          "nombre": "hate that i made you love me",
+          "artistas": "Ariana Grande",
+          "disco": "hate that i made you love me",
+          "tipo": "single",
+          "fecha": "2026-05-29",
+          "isrc": "USUM72601821"
+        },
+        "musicbrainz": {
+          "fecha": "2026-05-29",
+          "grabacion": "ac849ae0-384b-4f6d-bbd1-cc1fdf42f6e7",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
+    },
+    {
+      "id": "pop-internacional-187",
+      "mazo": "pop-internacional",
+      "artista": "Bruno Mars",
+      "titulo": "Risk It All",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5y2ijHECwFYWqcAHKTZgzD",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5y2ijHECwFYWqcAHKTZgzD",
+      "duracion_ms": 204068,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "5y2ijHECwFYWqcAHKTZgzD",
+          "nombre": "Risk It All",
+          "artistas": "Bruno Mars",
+          "disco": "The Romantic",
+          "tipo": "album",
+          "fecha": "2026-02-27",
+          "isrc": "USAT22509142"
+        }
+      }
+    },
+    {
       "id": "pop-y-rock-latino-001",
       "mazo": "pop-y-rock-latino",
       "artista": "Ritchie Valens",
@@ -65777,6 +68501,540 @@
         "anio_mb": 2023
       },
       "youtube": null
+    },
+    {
+      "id": "pop-y-rock-latino-149",
+      "mazo": "pop-y-rock-latino",
+      "artista": "TINI",
+      "titulo": "pa",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "28ZVFl4CQhyRmBFpJXOpUY",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "28ZVFl4CQhyRmBFpJXOpUY",
+      "duracion_ms": 190649,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "28ZVFl4CQhyRmBFpJXOpUY",
+          "nombre": "pa",
+          "artistas": "TINI",
+          "disco": "pa",
+          "tipo": "single",
+          "fecha": "2024-04-01",
+          "isrc": "USHR12347039"
+        },
+        "musicbrainz": {
+          "fecha": "2024-04-11",
+          "grabacion": "07397a7c-27dc-4188-bb40-1cf27f608fbb",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-150",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Shakira",
+      "titulo": "Soltera",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3OJDtCdYs8QJnui708tEU3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3OJDtCdYs8QJnui708tEU3",
+      "duracion_ms": 214642,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "3OJDtCdYs8QJnui708tEU3",
+          "nombre": "Soltera",
+          "artistas": "Shakira",
+          "disco": "Soltera",
+          "tipo": "single",
+          "fecha": "2024-09-25",
+          "isrc": "USQX92405080"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-151",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Lali",
+      "titulo": "FANÁTICO",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "32fRErxI6gKskZXSbEAAAn",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "32fRErxI6gKskZXSbEAAAn",
+      "duracion_ms": 162139,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "32fRErxI6gKskZXSbEAAAn",
+          "nombre": "FANÁTICO",
+          "artistas": "Lali",
+          "disco": "FANÁTICO",
+          "tipo": "single",
+          "fecha": "2024-09-27",
+          "isrc": "ARF102400228"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-152",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Lali",
+      "titulo": "NO ME IMPORTA",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7gTIqYWwORtQhWcCVakfnD",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7gTIqYWwORtQhWcCVakfnD",
+      "duracion_ms": 153815,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "7gTIqYWwORtQhWcCVakfnD",
+          "nombre": "NO ME IMPORTA",
+          "artistas": "Lali",
+          "disco": "NO ME IMPORTA",
+          "tipo": "single",
+          "fecha": "2024-11-26",
+          "isrc": "ARF102400329"
+        },
+        "musicbrainz": {
+          "fecha": "2025-04-29",
+          "grabacion": "9c3a3653-cd86-4f7a-953f-25078a2738dc",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-153",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Lali",
+      "titulo": "MEJOR QUE VOS",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2flrBZ6lxgk68ghaWBAfnt",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2flrBZ6lxgk68ghaWBAfnt",
+      "duracion_ms": 166794,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2flrBZ6lxgk68ghaWBAfnt",
+          "nombre": "MEJOR QUE VOS",
+          "artistas": "Lali, Miranda!",
+          "disco": "MEJOR QUE VOS",
+          "tipo": "single",
+          "fecha": "2025-02-07",
+          "isrc": "ARF102500053"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-154",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Cazzu",
+      "titulo": "Con otra",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "38EGs4h8GqgrS1HT344SCQ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "38EGs4h8GqgrS1HT344SCQ",
+      "duracion_ms": 231016,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "38EGs4h8GqgrS1HT344SCQ",
+          "nombre": "Con otra",
+          "artistas": "Cazzu",
+          "disco": "Con otra",
+          "tipo": "single",
+          "fecha": "2025-03-19",
+          "isrc": "UYB282522077"
+        },
+        "musicbrainz": {
+          "fecha": "2025-03-19",
+          "grabacion": "56da2c46-5d81-4517-8675-fcbac6dd364e",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-155",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Bad Bunny",
+      "titulo": "DtMF",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3sK8wGT43QFpWrvNQsrQya",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3sK8wGT43QFpWrvNQsrQya",
+      "duracion_ms": 237117,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3sK8wGT43QFpWrvNQsrQya",
+          "nombre": "DtMF",
+          "artistas": "Bad Bunny",
+          "disco": "DeBÍ TiRAR MáS FOToS",
+          "tipo": "album",
+          "fecha": "2025-01-05",
+          "isrc": "QMFMF2447070"
+        },
+        "musicbrainz": {
+          "fecha": "2025-01-05",
+          "grabacion": "5098d5cd-7f48-4cd7-8928-43e4f84cae0f",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-156",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Bad Bunny",
+      "titulo": "BAILE INoLVIDABLE",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2lTm559tuIvatlT1u0JYG2",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2lTm559tuIvatlT1u0JYG2",
+      "duracion_ms": 367725,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2lTm559tuIvatlT1u0JYG2",
+          "nombre": "BAILE INoLVIDABLE",
+          "artistas": "Bad Bunny",
+          "disco": "DeBÍ TiRAR MáS FOToS",
+          "tipo": "album",
+          "fecha": "2025-01-05",
+          "isrc": "QMFMF2447057"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-157",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Aitana",
+      "titulo": "SUPERESTRELLA",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2HoHY2N3uh6NVmSnqAEXF6",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2HoHY2N3uh6NVmSnqAEXF6",
+      "duracion_ms": 183529,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "2HoHY2N3uh6NVmSnqAEXF6",
+          "nombre": "SUPERESTRELLA",
+          "artistas": "Aitana",
+          "disco": "SUPERESTRELLA",
+          "tipo": "single",
+          "fecha": "2025-05-28",
+          "isrc": "ESUM72500492"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-158",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Milo j",
+      "titulo": "Niño",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1KuXdmqLm7Kxu2Smom9Lsi",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1KuXdmqLm7Kxu2Smom9Lsi",
+      "duracion_ms": 210533,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "1KuXdmqLm7Kxu2Smom9Lsi",
+          "nombre": "Niño",
+          "artistas": "Milo j",
+          "disco": "Niño",
+          "tipo": "single",
+          "fecha": "2025-09-24",
+          "isrc": "ARZA12500012"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-159",
+      "mazo": "pop-y-rock-latino",
+      "artista": "ROSALÍA",
+      "titulo": "Berghain",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6V4ntlX6608rd3Ec5SpVhj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6V4ntlX6608rd3Ec5SpVhj",
+      "duracion_ms": 178853,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "6V4ntlX6608rd3Ec5SpVhj",
+          "nombre": "Berghain",
+          "artistas": "ROSALÍA, Björk, Yves Tumor",
+          "disco": "Berghain",
+          "tipo": "single",
+          "fecha": "2025-10-27",
+          "isrc": "USSM12504034"
+        }
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-160",
+      "mazo": "pop-y-rock-latino",
+      "artista": "ROSALÍA",
+      "titulo": "La Perla",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4oVO4fGNRRvEn0CRuFO4qv",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4oVO4fGNRRvEn0CRuFO4qv",
+      "duracion_ms": 195546,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4oVO4fGNRRvEn0CRuFO4qv",
+          "nombre": "La Perla",
+          "artistas": "ROSALÍA, Yahritza Y Su Esencia",
+          "disco": "LUX",
+          "tipo": "album",
+          "fecha": "2025-11-07",
+          "isrc": "USSM12504035"
+        },
+        "musicbrainz": {
+          "fecha": "2025-11-07",
+          "grabacion": "060bdc2b-197b-4053-a9e9-53082982ad49",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-161",
+      "mazo": "pop-y-rock-latino",
+      "artista": "Shakira",
+      "titulo": "Dai Dai",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0kosUz0jePvjiz4ctmR6wL",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0kosUz0jePvjiz4ctmR6wL",
+      "duracion_ms": 223448,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0kosUz0jePvjiz4ctmR6wL",
+          "nombre": "Dai Dai",
+          "artistas": "Shakira, Burna Boy",
+          "disco": "Dai Dai",
+          "tipo": "single",
+          "fecha": "2026-05-14",
+          "isrc": "USQX92602558"
+        },
+        "musicbrainz": {
+          "fecha": "2026-05-14",
+          "grabacion": "b0c85223-6931-405c-bc0e-87ad2332b837",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
+    },
+    {
+      "id": "pop-y-rock-latino-162",
+      "mazo": "pop-y-rock-latino",
+      "artista": "KAROL G",
+      "titulo": "BbY WOW",
+      "anio": 2026,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "11vsbIlxLB1ojx2sNqhU0Q",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "11vsbIlxLB1ojx2sNqhU0Q",
+      "duracion_ms": 225834,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "11vsbIlxLB1ojx2sNqhU0Q",
+          "nombre": "BbY WOW",
+          "artistas": "KAROL G, Judeline, rusowsky",
+          "disco": "BbY WOW",
+          "tipo": "single",
+          "fecha": "2026-08-05",
+          "isrc": "USUG12607940"
+        },
+        "musicbrainz": {
+          "fecha": "2026-08-05",
+          "grabacion": "083ef898-e858-452b-b292-497ce07646b0",
+          "via": "isrc"
+        },
+        "anio_mb": 2026
+      }
     },
     {
       "id": "rock-en-ingles-001",
@@ -72833,6 +76091,46 @@
         "anio_mb": 2017
       },
       "youtube": null
+    },
+    {
+      "id": "rock-en-ingles-175",
+      "mazo": "rock-en-ingles",
+      "artista": "Linkin Park",
+      "titulo": "The Emptiness Machine",
+      "anio": 2024,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2PnlsTsOTLE5jnBnNe2K0A",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2PnlsTsOTLE5jnBnNe2K0A",
+      "duracion_ms": 190427,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2PnlsTsOTLE5jnBnNe2K0A",
+          "nombre": "The Emptiness Machine",
+          "artistas": "Linkin Park",
+          "disco": "The Emptiness Machine",
+          "tipo": "single",
+          "fecha": "2024-09-05",
+          "isrc": "USWB12403464"
+        },
+        "musicbrainz": {
+          "fecha": "2024-09-05",
+          "grabacion": "0815f294-becd-4544-bad0-5d43b7426cce",
+          "via": "isrc"
+        },
+        "anio_mb": 2024
+      }
     },
     {
       "id": "rock-nacional-001",

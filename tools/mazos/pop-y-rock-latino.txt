@@ -149,3 +149,17 @@ Camilo | Vida de rico | 2020 | spotify:73nAK3HgQK8dak83Y2WQ8F
 Bad Bunny | Me porto bonito | 2022 | spotify:6Sq7ltF9Qa7SNFBsV5Cogx
 Karol G | Provenza | 2022 | spotify:7dSZ6zGTQx66c2GF91xCrb
 Eslabon Armado | Ella baila sola | 2023 | spotify:3dnP0JxCgygwQH9Gm7q7nb
+TINI | pa | 2024 | spotify:28ZVFl4CQhyRmBFpJXOpUY, ok-año, ok-versión
+Shakira | Soltera | 2024 | spotify:3OJDtCdYs8QJnui708tEU3, ok-año, ok-versión
+Lali | FANÁTICO | 2024 | spotify:32fRErxI6gKskZXSbEAAAn, ok-año, ok-versión
+Lali | NO ME IMPORTA | 2024 | spotify:7gTIqYWwORtQhWcCVakfnD, ok-año, ok-versión
+Lali | MEJOR QUE VOS | 2025 | spotify:2flrBZ6lxgk68ghaWBAfnt, ok-año, ok-versión
+Cazzu | Con otra | 2025 | spotify:38EGs4h8GqgrS1HT344SCQ, ok-año, ok-versión
+Bad Bunny | DtMF | 2025 | spotify:3sK8wGT43QFpWrvNQsrQya, ok-año, ok-versión
+Bad Bunny | BAILE INoLVIDABLE | 2025 | spotify:2lTm559tuIvatlT1u0JYG2, ok-año, ok-versión
+Aitana | SUPERESTRELLA | 2025 | spotify:2HoHY2N3uh6NVmSnqAEXF6, ok-año, ok-versión
+Milo j | Niño | 2025 | spotify:1KuXdmqLm7Kxu2Smom9Lsi, ok-año, ok-versión
+ROSALÍA | Berghain | 2025 | spotify:6V4ntlX6608rd3Ec5SpVhj, ok-año, ok-versión
+ROSALÍA | La Perla | 2025 | spotify:4oVO4fGNRRvEn0CRuFO4qv, ok-año, ok-versión
+Shakira | Dai Dai | 2026 | spotify:0kosUz0jePvjiz4ctmR6wL, ok-año, ok-versión
+KAROL G | BbY WOW | 2026 | spotify:11vsbIlxLB1ojx2sNqhU0Q, ok-año, ok-versión

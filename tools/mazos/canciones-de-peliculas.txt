@@ -126,3 +126,7 @@ Harold Faltermeyer | Axel F | 1984 | spotify:3pgTnWleIriTapci1F71Fz | Un detecti
 Prince | Purple Rain | 1984 | spotify:1uvyZBs4IZYRebHIB1747m | Purple Rain
 Klaus Badelt | He's a Pirate | 2003 | fuera, spotify:2lDWq3rUnYGLjr2CymZluh | Piratas del Caribe / Pirates of the Caribbean
 A. R. Rahman | Jai Ho | 2008 | spotify:4L9GjflAckf3yTNKRkgELa | ¿Quién quiere ser millonario? / Slumdog Millionaire
+Cynthia Erivo | Defying Gravity | 2024 | spotify:5QMrH5nszZZR3nefIj6Mar, ok-año, ok-versión | Wicked
+HUNTR/X | Golden | 2025 | spotify:5Cp75TUMrHF6c8xbhdligS, ok-año, ok-versión | Las guerreras k-pop
+Saja Boys | Soda Pop | 2025 | spotify:02sy7FAs8dkDNYsHp4Ul3f, ok-año, ok-versión | Las guerreras k-pop
+Taylor Swift | I Knew It, I Knew You | 2026 | spotify:5uPaqMMt59KGrdKIitDRqa, ok-año, ok-versión | Toy Story 5

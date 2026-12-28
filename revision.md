@@ -1,8 +1,8 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-22 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-28 por `node tools/biblioteca.mjs`.
 
-**2344 temas** en 21 mazo(s) · **2049 listos para jugar** · 146 para revisar · 0 sin procesar · 113 fuera del mazo · 35 en reserva.
+**2431 temas** en 21 mazo(s) · **2136 listos para jugar** · 146 para revisar · 0 sin procesar · 113 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
