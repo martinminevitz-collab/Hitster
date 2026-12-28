@@ -2038,7 +2038,7 @@ function patio(fx){
     // las brasas de la parrilla
     g.globalCompositeOperation="lighter";g.globalAlpha=.3+.14*sen(t*1.3)+.07*sen(t*3.7);g.drawImage(luz,1195,458,190,112);
     for(const T of tiras){
-      const viento=sen(t*.5+T.f)*.6+sen(t*.83+T.f*2)*.4,en=u=>{const w=4*u*(1-u);return[T.a[0]+(T.b[0]-T.a[0])*u+w*viento*7*T.k,T.a[1]+(T.b[1]-T.a[1])*u+w*(T.c+sen(t*.62+T.f+u*5)*6*T.k)+(eq&&T===tiras[0]?10*Math.exp(-(((T.a[0]+(T.b[0]-T.a[0])*u-eq.x)/150)**2)):0)]}; // el cable cede donde pisa el gato
+      const viento=sen(t*.5+T.f)*.6+sen(t*.83+T.f*2)*.4,en=u=>{const w=4*u*(1-u);return[T.a[0]+(T.b[0]-T.a[0])*u+w*viento*7*T.k,T.a[1]+(T.b[1]-T.a[1])*u+w*(T.c+sen(t*.62+T.f+u*5)*6*T.k)+(eq&&T===tiras[0]?Math.min(1,w*2)*(46+2.5*sen(t*9))*Math.exp((26-Math.hypot(T.a[0]+(T.b[0]-T.a[0])*u-eq.x,26))/260):0)]}; // el cable cede donde pisa el gato
       g.globalCompositeOperation="source-over";g.globalAlpha=1;g.strokeStyle="#0B0908";g.lineWidth=3.4*T.k;g.beginPath();for(let i=0;i<=40;i++){const[x,y]=en(i/40);i?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();
       if(eq&&T===tiras[0]){const u=(eq.x+40)/1680,[x,y]=en(u),[x2,y2]=en(u+.022),[x1,y1]=en(u-.022);let F=T.focos[0];for(const f of T.focos)if(Math.abs(f.u-u)<Math.abs(F.u-u))F=f;const cerca=Math.max(0,1-Math.abs(F.u-u)*T.focos.length*2);
         g.save();g.translate(x,y+1);g.rotate(Math.atan2(y2-y1,x2-x1));gato.dibuja(g,eq.n,0,0,.6,eq.s,q=>{caida(q,-75,0,"#6E6878","#A48C80");foco(q,0,18,110,"255,190,120",.35);foco(q,0,18,110,COL[F.col][0],.6*cerca)});g.restore()}
@@ -2081,9 +2081,9 @@ function carnaval(fx){
   const nuevo=(p={})=>Object.assign(p,{x:R()*1700-50,y:-320-R()*150,vx:-12+R()*24,vy:42+R()*48,s:4+R()*6,c:PAPEL[Math.floor(R()*7)],f:R()*7,g:1.5+R()*3.5,vida:1e9});
   const papel=[...Array(95)].map(()=>{const p=nuevo();p.y=-300+R()*1200;return p}),punados=[],serp=[];let prox=2.5,lado=0;
   // murgueros filmados: fila de la hoja, x, piso, tamaño y desfase en cuadros
-  const murga=figura("fondos/carnaval-murga2.webp?v=2",240,370,11,120,357),M=[{k:0,x:118,y:890,z:1.4,d:0},{k:1,x:1190,y:876,z:1.32,d:2},{k:2,x:1482,y:892,z:1.4,d:1}],MC=[{k:1,x:612,y:826,z:.84,d:2},{k:2,x:988,y:830,z:.86,d:1}];
+  const chico=innerWidth<innerHeight*.9,murga=chico?figura("fondos/carnaval-murga2.webp?v=2",240,370,11,120,357):figura("fondos/carnaval-murga-g.webp?v=1",300,462,11,150,446),M=[{k:1,x:1232,y:878,z:1.95,d:2},{k:0,x:112,y:896,z:2.15,d:0},{k:2,x:1496,y:898,z:2.15,d:1}],MC=[{k:1,x:580,y:832,z:1.1,d:2},{k:2,x:1020,y:836,z:1.1,d:1}];
   const murguero=(g,t,q)=>{sombraPiso(g,q.x,q.y-4,96*q.z,15*q.z,.7);
-    murga.dibuja(g,q.k*44+(Math.floor(t*24)+44-q.d)%44,q.x,q.y,q.z,1,l=>{caida(l,q.y-480,q.y,"#B09A94","#A08880","#5E4A46");foco(l,q.x+(q.x<800?-90:90),q.y-330,330,"255,176,90",.45+.05*sen(t*1.7+q.k))})};
+    murga.dibuja(g,q.k*44+(Math.floor(t*24)+44-q.d)%44,q.x,q.y,q.z*(chico?1:.8),1,l=>{caida(l,q.y-345*q.z,q.y,"#B09A94","#A08880","#5E4A46");foco(l,q.x+(q.x<800?-70:70)*q.z,q.y-245*q.z,240*q.z,"255,176,90",.45+.05*sen(t*1.7+q.k))})};
   murga.lista.then(sobreFoto(fx,"",(g,t,d)=>{
     g.globalCompositeOperation="lighter";
     for(const b of L){const o=sen(t*b.v+b.f),a=.5+.5*o;halo(g,b.x,b.y,46*b.r,b.c,.12+.4*a);halo(g,b.x,b.y,11*b.r,"255,250,235",.15+.6*a);g.save();g.translate(b.x*.7+240,760);g.scale(1,.35);halo(g,0,0,120,b.c,.05*a);g.restore()}
@@ -2764,7 +2764,7 @@ function cancha(fx){
 }
 /* quien atiende en el tren: fondos/tren-pasos.webp son 42 cuadros (7x6) de una caminata filmada, dos pasos que se repiten. En cada cuadro el pie apoyado retrocede AV: moviendo la figura justo eso, y solo al cambiar de cuadro, no patina */
 function mozo(){
-  const N=42,CPS=29,W=286,H=640,ESC=1.17,AV=8*W/335*ESC,PISO=852,LAMP=[66,432,799,1166,1533],fig=figura("fondos/tren-pasos.webp?v=1",W,H,7,137,622),va=cruce(N,CPS,AV,-270,1870,10,38);
+  const N=42,CPS=29,W=286,H=640,ESC=1.17,AV=8*W/335*ESC,PISO=884,LAMP=[66,432,799,1166,1533],fig=figura("fondos/tren-pasos.webp?v=1",W,H,7,137,622),va=cruce(N,CPS,AV,-270,1870,10,38);
   // golpe = sacudón del tren; oscuro = cuánto se apagó el vagón en el túnel: ahí solo lo alumbran las lámparas de la pared
   return{pasa:(d,golpe,g,oscuro=0)=>{const c=va.pasa(d);if(!c)return;const k=1-.62*oscuro,gris=(...v)=>`rgb(${v.map(x=>x*k|0)})`;
       sombraPiso(g,c.x,PISO-4,150,17,.62);
@@ -2789,7 +2789,11 @@ function tren(fx){
   const lluvia=[...Array(120)].map(()=>({x:R()*1600,y:160+R()*300,v:900+R()*500,l:26+R()*40,a:.04+R()*.09}));
   const gotas=[...Array(380)].map(()=>{const[x,y]=donde();return[x,y,.5+R()*1.2,.05+R()*.15]});
   const corre=[...Array(20)].map(()=>({p:donde(),s:R()*6,d:2.6+R()*4,l:40+R()*80}));
-  let salto=R()*30,sacudon=0;const mz=mozo();
+  let salto=R()*30,sacudon=0;const mz=mozo(),pas=figura("fondos/tren-pasajeros.webp?v=1",400,296,10,200,292);
+  // dos pasajeros toman el té; el velador de su mesa sigue prendido aun en el túnel
+  const pasajeros=(g,t,golpe,oscuro)=>{const cel=innerWidth<innerHeight*.9,[X,Y,z]=cel?[800,846,1.02]:[1325,862,1.5],k=1-.42*oscuro,gris=(...v)=>`rgb(${v.map(x=>x*k|0)})`,vy=Y-221*z,late=1+.04*sen(t*5.3)+.03*sen(t*11);
+    sombraPiso(g,X,Y-9*z,205*z,14*z,.7);pas.dibuja(g,Math.floor(t*24)%118,X+golpe*.6,Y,z,1,q=>{caida(q,Y-290*z,Y,gris(112,96,86),gris(98,82,74),gris(66,56,52));foco(q,X,vy,215*z,"255,176,100",.5*late);for(const x of[1166,1533])foco(q,x,215,400,"255,170,95",.3-.15*oscuro)});
+    g.globalCompositeOperation="lighter";halo(g,X+2,vy,120*z,"255,180,100",.17*late);halo(g,X+2,vy,30*z,"255,220,160",.3*late);g.globalCompositeOperation="source-over"};
   // de vez en cuando se cruza otro tren o entran en un túnel; se turnan y nunca van juntos
   let cruce=null,faltaCruce=24,turno=0;const TUN=6.4,OTRO=3.9,coche=1500;
   // el otro tren: vagones con las ventanas prendidas y pasajeros a contraluz, ya corridos por la velocidad
@@ -2862,9 +2866,33 @@ function tren(fx){
     // adentro: las lámparas tiemblan apenas con las juntas de la vía (mismo ritmo que el sonido) y la luz de afuera barre las mesas
     [66,432,799,1166,1533].forEach((x,i)=>{const k=1+.05*sen(t*1.3+i*2)+.03*sen(t*7.1+i)-.14*sacudon*(.5+.5*sen(i*3+Math.floor(t/1.4815)))+.25*oscuro;halo(g,x,212,150,"255,170,85",.2*k);halo(g,x,210,34,"255,215,150",.26*k)});
     if(barrido){g.save();g.translate(bx,520);g.scale(1,.3);halo(g,0,0,300,"255,215,150",Math.min(.1,barrido)*Math.min(1,bx/200,(1600-bx)/200));g.restore()}
-    g.globalCompositeOperation="source-over";mz.pasa(d,sacudon*sen(t*31),g,oscuro);
+    g.globalCompositeOperation="source-over";pasajeros(g,t,sacudon*sen(t*31),oscuro);mz.pasa(d,sacudon*sen(t*31),g,oscuro);
   });
   fx.mozo=mz.ya;fx.cruce=(tunel,u=0)=>{cruce={tunel,u}};fx.salto=n=>{salto+=n};fx.faltaPaso=()=>43-(performance.now()/1000+salto)%43;arranca();
+}
+/* bar porteño: una pareja charla en una mesa. Cada tanto entra el mozo por atrás de las mesas de la izquierda, se frena, les deja un café y sigue */
+function clientesBar(){
+  const PX=.3927,AV=16.8*PX,N=38,par=figura("fondos/bar-clientes.webp?v=1",340,340,8,169.6,335.3),anda=figura("fondos/bar-mozo.webp?v=1",210,425,10,79.5,412),sirve=figura("fondos/bar-mozo-sirve.webp?v=1",210,425,11,79.5,412);
+  // la escena mide siempre lo mismo; en el celular se achica entera alrededor de la mesa
+  const C=1395,PISO=896,MOZO=890,TAZA=C+18,LAMP=[386,799,1367];
+  const luz=q=>{caida(q,300,PISO,"#8E7C6C","#7A685A","#54463C");for(const x of LAMP)foco(q,x,230,430,"255,190,120",.42)};
+  // mesas y sillas de la foto que quedan adelante del mozo cuando entra
+  const delante=new Path2D();for(const p of[[0,628,220,628,220,650,206,690,206,760,120,800,130,900,0,900],[148,560,184,560,184,640,148,640],[204,650,356,648,362,668,350,745,380,765,364,900,212,900],[220,628,428,628,428,650,424,760,436,800,424,850,380,850]]){delante.moveTo(p[0],p[1]);for(let i=2;i<p.length;i+=2)delante.lineTo(p[i],p[i+1]);delante.closePath()}
+  const taza=(g,x,a)=>{g.save();g.globalAlpha=a;g.translate(x,MOZO-278);
+    g.fillStyle="rgba(0,0,0,.3)";g.beginPath();g.ellipse(2,1,23,4.6,0,0,7);g.fill();let l=g.createLinearGradient(-21,0,21,0);l.addColorStop(0,"#786654");l.addColorStop(.6,"#B69F83");l.addColorStop(1,"#816D58");g.fillStyle=l;g.beginPath();g.ellipse(0,-2.5,21,4.2,0,0,7);g.fill();
+    g.strokeStyle="#96816A";g.lineWidth=2.4;g.beginPath();g.arc(13,-14,5,-1.5,1.6);g.stroke();l=g.createLinearGradient(-13,0,13,0);l.addColorStop(0,"#836F5B");l.addColorStop(.55,"#C1AA8D");l.addColorStop(1,"#8D7861");g.fillStyle=l;g.beginPath();g.moveTo(-13,-23);g.bezierCurveTo(-13,-9,-9,-3.5,-6,-3);g.lineTo(6,-3);g.bezierCurveTo(9,-3.5,13,-9,13,-23);g.fill();
+    g.fillStyle="#A99278";g.beginPath();g.ellipse(0,-23,13,2.8,0,0,7);g.fill();g.fillStyle="#2A160C";g.beginPath();g.ellipse(0,-22.6,11,2,0,0,7);g.fill();g.restore()};
+  let falta=5,x=null,modo=0,n=0,resto=0;let cafe=0; // modo 0 llega, 1 sirve, 2 se va; cafe: segundos que hace que está servido
+  const entra=()=>{x=TAZA-7*N*AV;modo=0;n=0;resto=0};
+  return{ya(px){entra();if(px!=null)x=TAZA-Math.round((TAZA-px)/(N*AV))*N*AV},dibuja(g,t,d){
+    g.save();if(innerWidth<innerHeight*.9){g.translate(640,846);g.scale(.57,.57);g.translate(-C,-PISO)}
+    if(x===null&&(falta-=d)<0)entra();
+    if(x!==null){for(resto+=d*24;resto>=1;resto--){if(modo===1){if(++n>=121){modo=2;n=0}else if(n===70)cafe=.001}else{n++;x+=AV;if(modo===0&&x>=TAZA-.01){x=TAZA;modo=1;n=0}else n%=N}}
+      if(x>1850){x=null;falta=34+Math.random()*22}else{sombraPiso(g,x+22,MOZO-4,92,13,.6);(modo===1?sirve:anda).dibuja(g,n,x,MOZO,1.477,1,luz,x<470?q=>q.fill(delante):null)}}
+    sombraPiso(g,C-10,PISO-8,270,22,.62);par.dibuja(g,Math.floor(t*12)%59,C,PISO,1.539,1,luz);
+    if(cafe){const c=cafe+=d,a=Math.min(1,c/.5,(46-c)/3);if(a<=0||(modo===1&&x!==null&&n<70&&c>9))cafe=0;else{taza(g,TAZA,a);
+      g.globalCompositeOperation="lighter";for(let i=0;i<5;i++){const u=(t*.2+i/5)%1,r=4+u*13,X=TAZA+Math.sin(t*.8+i*2+u*4)*(2+u*8),Y=MOZO-302-u*62,k=.13*a*Math.sin(u*Math.PI)*Math.max(.25,1-c/40),l=g.createRadialGradient(X,Y,0,X,Y,r);l.addColorStop(0,`rgba(235,225,215,${k})`);l.addColorStop(1,"rgba(235,225,215,0)");g.fillStyle=l;g.fillRect(X-r,Y-r,r*2,r*2)}g.globalCompositeOperation="source-over"}}
+    g.restore()}};
 }
 function bar(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,V=[];
@@ -2890,6 +2918,7 @@ function bar(fx){
     for(const x of[44,172]){q.fillStyle="#020203";q.beginPath();q.arc(x,58,16.5,0,7);q.fill();q.fillStyle="#0E0F12";q.beginPath();q.arc(x,60,14,0,7);q.fill();q.fillStyle="#555A62";q.beginPath();q.arc(x,60,8,0,7);q.fill();q.fillStyle="#22252A";q.beginPath();q.arc(x,60,4,0,7);q.fill()}return c};
   const autos=[{t0:3,dir:-1,im:auto(false)},{t0:12,dir:1,im:auto(true)}];
   const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.35,`rgba(${c},${(a*.32).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  const gente=clientesBar();fx.mozo=gente.ya;
   sobreFoto(fx,"",(g,t,d)=>{
     g.save();g.clip(vid);g.clip(todo,"evenodd");
     // autos que pasan por la calle y dejan el reflejo en el empedrado
@@ -2915,7 +2944,7 @@ function bar(fx){
     lam.forEach(([x,y],i)=>{const b=.93+.05*sen(t*.9+i*2)+.02*sen(t*7.3+i*5);halo(g,x,y+4,190,"255,190,110",.27*b);halo(g,x,y+4,52,"255,232,196",.5*b);g.save();g.translate(x,790);g.scale(1,.3);halo(g,0,0,230,"255,180,100",.12*b);g.restore()});
     // el vapor del cafecito y el de la máquina
     for(const[x0,y0,k,a]of[[104,620,1,.13],[1352,402,1.5,.08]])for(const h of humo){const u=(t*.13+h.f)%1,x=x0+sen(t*.7+h.s+u*4)*(3+u*11)*k,r=(5+u*17)*k;halo(g,x,y0-u*72*k,r,"235,225,215",a*sen(u*PI))}
-    g.globalCompositeOperation="source-over";
+    g.globalCompositeOperation="source-over";gente.dibuja(g,t,d);
   })();
 }
 function boliche(fx){
@@ -2932,7 +2961,7 @@ function boliche(fx){
   // las pintitas de luz que tira la bola por el piso, las paredes y el techo
   const motas=[];for(let k=0;k<110;k++)motas.push([azar(k)*2*PI,(azar(k+300)-.62)*1.9,azar(k+600)]);
   // una pareja baila en la pista: las luces de color les van pasando por arriba y se reflejan en el piso
-  const par=figura("fondos/boliche-pareja.webp?v=2",272,352,12,132,333),cel=()=>innerWidth<innerHeight*.9;
+  const cel=()=>innerWidth<innerHeight*.9,chico=cel(),par=chico?figura("fondos/boliche-pareja.webp?v=2",272,352,12,132,333):figura("fondos/boliche-pareja-g.webp?v=1",336,435,12,163,411.5);
   Promise.all([carga("fondos/boliche-foto.jpg?v=1"),carga("fondos/boliche-bola.webp?v=1"),par.lista]).then(([foto,bola])=>{
     const[,m]=lienzo(160,160);m.drawImage(bola,0,0);const px=m.getImageData(0,0,160,160).data;
     sobreFoto(fx,"",(g,t)=>{
@@ -2951,8 +2980,8 @@ function boliche(fx){
         for(const w of[.035,.05,.065,.08,.095,.11,.125,.14]){g.beginPath();g.moveTo(-5,0);g.lineTo(5,0);g.lineTo(5+la*w,la);g.lineTo(-5-la*w,la);g.fill()}
         const h=g.createRadialGradient(0,0,0,0,0,26);h.addColorStop(0,`rgba(255,255,255,${(.85*a).toFixed(3)})`);h.addColorStop(.2,`rgba(${c},${(.6*a).toFixed(3)})`);h.addColorStop(1,`rgba(${c},0)`);g.fillStyle=h;g.fillRect(-26,-26,52,52);g.restore()});
       g.globalCompositeOperation="source-over";
-      {const[PX,PY,PZ]=cel()?[640,826,.8]:[1330,888,1.5],n120=Math.floor(t*24)%120,i=Math.floor(t/2.4),m=Math.min(1,(t/2.4-i)*3),mix=k=>{const a=C[(i+k)%5],b=C[(i+k+1)%5];return a.map((v,j)=>v+(b[j]-v)*m|0).join()},luz=q=>{velo(q,"#4A4258");foco(q,PX-240,PY-400,520,mix(0),.95);foco(q,PX+250,PY-370,520,mix(2),.95);foco(q,PX,PY+40,260,mix(1),.7)};
-        sombraPiso(g,PX,PY-4,125*PZ,16*PZ,.6);par.dibuja(g,n120,PX,PY,PZ,1,luz);g.save();g.globalAlpha=.2;g.translate(0,PY*2-6);g.scale(1,-1);par.otra(g,PX,PY,PZ,1);g.restore()}
+      {const[PX,PY,PZ]=cel()?[628,834,1]:[1336,892,2.3],n120=Math.floor(t*24)%120,i=Math.floor(t/2.4),m=Math.min(1,(t/2.4-i)*3),mix=k=>{const a=C[(i+k)%5],b=C[(i+k+1)%5];return a.map((v,j)=>v+(b[j]-v)*m|0).join()},luz=q=>{velo(q,"#4A4258");foco(q,PX-160*PZ,PY-265*PZ,345*PZ,mix(0),.95);foco(q,PX+165*PZ,PY-245*PZ,345*PZ,mix(2),.95);foco(q,PX,PY+40,175*PZ,mix(1),.7)};
+        sombraPiso(g,PX,PY-4,125*PZ,16*PZ,.6);par.dibuja(g,n120,PX,PY,PZ*(chico?1:272/336),1,luz);g.save();g.globalAlpha=.2;g.translate(0,PY*2-6);g.scale(1,-1);par.otra(g,PX,PY,PZ*(chico?1:272/336),1);g.restore()}
       g.globalCompositeOperation="lighter";
       const gira=t*.32;
       for(const[an,el,z]of motas){
