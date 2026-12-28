@@ -93,7 +93,6 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 .cuenta10{position:fixed;inset:0;background:radial-gradient(closest-side,rgba(5,6,20,.82),rgba(5,6,20,.55) 60%,transparent);z-index:60;display:grid;place-items:center;pointer-events:none;text-align:center;font-weight:900;color:#FFE9B8;text-shadow:0 0 40px rgba(255,190,80,.9),0 6px 30px #000}
 .cuenta10 b{font-size:min(48vh,48vw);line-height:1;animation:cuenta-pum 1s ease-out both}.cuenta10.fin b{font-size:min(17vh,13vw);animation:cuenta-pum 1.2s ease-out both}
 @keyframes cuenta-pum{from{transform:scale(1.7);opacity:0}25%{opacity:1}to{transform:scale(1)}}
-#mesa-fx[data-f="diario"]{background:url(fondos/diario.svg) center/cover #1E1A14}
 #mesa-fx[data-f="recital"]{background:url(fondos/recital-foto.jpg?v=1) center bottom/cover #060812}
 #mesa-fx[data-f="carnaval"]{background:url(fondos/carnaval-foto.jpg?v=1) center bottom/cover #0A070C}
 #mesa-fx[data-f="halloween"]{background:url(fondos/halloween-foto.jpg?v=1) center bottom/cover #07090F}
@@ -368,7 +367,6 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz-foto.jpg?v=1);background-color:#1A0F0C}
 .fsw i[data-f="anio-nuevo"]{background-image:url(fondos/anio-foto.jpg?v=1);background-color:#0A0A20}
 .fsw i[data-f="navidad"]{background-image:url(fondos/navidad-foto.jpg?v=1);background-position:50% 100%;background-color:#071226}
-.fsw i[data-f="diario"]{background-image:url(fondos/diario.svg);background-color:#1E1A14}
 .rail{position:absolute;transform:rotate(var(--rot));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;padding:4px 6px}
 .rail.on::before{content:"";position:absolute;pointer-events:none}
 .row{position:relative;display:flex;align-items:stretch;gap:5px;max-width:100%;overflow-x:auto;padding:4px 2px;scrollbar-width:none}
@@ -1843,10 +1841,10 @@ function viewWin(){
 
 /* ---------- render + animaciones ---------- */
 /* ---------- fondo de la mesa ---------- */
-// el fondo lo elige la gente (se guarda en el dispositivo); el del diario solo en ¿Cuándo pasó?
+// el fondo lo elige la gente (se guarda en el dispositivo)
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["mar","Bajo el mar"],["autocine","Autocine"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"],["diario","Diario"]];
-function fondosDisp(){return FONDOS.filter(([k])=>k!=="diario"||HE())}
+const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["mar","Bajo el mar"],["autocine","Autocine"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"]];
+function fondosDisp(){return FONDOS}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:FONDOS[0][0]}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
 function entrarCentro(){
