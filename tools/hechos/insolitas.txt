@@ -1,0 +1,80 @@
+# nombre: Noticias insólitas argentinas
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+El exorcismo de Racing | 1998 | Racing hace una misa en su cancha para sacarse la mala suerte | Un cura tiró agua bendita. La leyenda decía que había siete gatos enterrados.
+Los ratones y la marihuana | 2018 | Policías de Pilar dicen que los ratones se comieron 540 kilos de marihuana | Los peritos dijeron que era imposible: tendrían que haber aparecido ratones muertos.
+El Obelisco sin punta | 2015 | El Obelisco amanece sin la punta | Era una obra de Leandro Erlich: la punta «apareció» en el Malba.
+El preservativo gigante | 2005 | Le ponen un preservativo rosa gigante al Obelisco | Medía 67 metros. Fue por el Día Mundial de la Lucha contra el Sida.
+Los números con fibrón | 1984 | Boca sale a jugar con los números pintados con fibrón | Fue contra Atlanta: con la transpiración se les borraron. Encima perdió 2 a 1.
+El diputrucho | 1992 | Un hombre que no era diputado se sienta en una banca y vota una ley | Le dijeron «diputrucho». Se votaba la privatización de Gas del Estado.
+El submarino misterioso | 1960 | La Armada persigue durante semanas a un submarino misterioso en el golfo Nuevo | Nunca se supo de quién era.
+El plesiosaurio | 1922 | Sale una expedición a la Patagonia a buscar un plesiosaurio vivo | La mandó Clemente Onelli, el director del zoológico. No encontraron nada.
+Los Vidal | 1968 | Los diarios cuentan que un matrimonio se durmió en Chascomús y apareció en México | Muchos años después se supo que era un invento para promocionar una película.
+La huella del Pajarillo | 1986 | Aparece una huella enorme y quemada en un cerro de Capilla del Monte | Dijeron que era de un plato volador, y el pueblo se llenó de turistas.
+Las vacas mutiladas | 2002 | Aparecen vacas mutiladas en el campo y muchos culpan al chupacabras | El Senasa dijo que era un ratón: el hocicudo rojizo.
+La ola gigante | 1954 | Una ola gigante sorprende a los turistas en las playas de Mar del Plata | Fue un día de sol y casi sin viento. Hubo más de cien heridos.
+Lluvia de cenizas | 1932 | Llueven cenizas de un volcán sobre Buenos Aires | Eran del Quizapú, que está en Chile, a más de mil kilómetros.
+Menem en la Selección | 1989 | Menem juega un partido con la Selección, al lado de Maradona | Fue a beneficio, en la cancha de Vélez, a los pocos días de asumir.
+El Riachuelo en mil días | 1993 | Una funcionaria promete limpiar el Riachuelo en mil días | Era María Julia Alsogaray. Sigue contaminado.
+A Japón por la estratosfera | 1996 | Menem anuncia vuelos por la estratosfera para llegar a Japón en una hora y media | Lo dijo en una escuela de Tartagal, Salta.
+El Operativo Cóndor | 1966 | Un grupo de jóvenes desvía un avión y aterriza en las Malvinas con banderas argentinas | Eran 18. El avión iba a Río Gallegos.
+El gliptodonte de Navidad | 2015 | Un hombre encuentra en Navidad un caparazón enorme al lado de un arroyo | Era de un gliptodonte, un pariente gigante de las mulitas. Fue en Carlos Spegazzini.
+Las palometas de Rosario | 2013 | Las palometas muerden a más de sesenta bañistas en Rosario el día de Navidad | Son parientes de las pirañas. Hacía muchísimo calor.
+El granizo de Carlos Paz | 2018 | Caen en Villa Carlos Paz piedras de granizo de las más grandes del mundo | Los científicos las estudiaron: una habría medido más de 20 centímetros.
+La estatua de Messi | 2017 | La estatua de Messi en Buenos Aires aparece partida por la mitad | La arreglaron, y a fin de año la volvieron a romper.
+Los Hombres Araña | 2023 | Más de mil personas disfrazadas del Hombre Araña se juntan en el Obelisco | Los convocó un influencer para batir un récord.
+El perro que salvó un gol | 2018 | Un perro entra a la cancha y evita un gol sobre la línea | Fue en Defensores de Villa Ramallo contra Juventud Unida.
+Solo a las Malvinas | 1964 | Un piloto aterriza solo en las Malvinas, deja una bandera argentina y se va | Era Miguel Fitzgerald, en un Cessna, el día de su cumpleaños.
+El duende de Salta | 2008 | Se hace famoso el video de un duende en General Güemes, Salta | Lo filmaron unos chicos con el celular.
+El dueño de Google | 2021 | Un argentino compra la dirección de Google en Argentina por 270 pesos | Era Nicolás Kuroña. Le duró apenas un rato.
+El cuadro en el aviso | 2025 | Encuentran en el aviso de venta de una casa un cuadro robado por los nazis | Estaba colgado en un living de Mar del Plata.
+El superhéroe de Lanús | 2010 | Un superhéroe con traje y escudo empieza a patrullar las calles de Lanús | Es Menganno. Antes había sido policía.
+Prohibido llamarse Messi | 2014 | Rosario prohíbe ponerles Messi de nombre a los bebés | En Río Negro, un papá sí había conseguido el permiso.
+El Obelisco de pan dulce | 1979 | Arman en Buenos Aires un obelisco hecho con diez mil panes dulces | Lo hizo Marta Minujín, y después los repartieron entre la gente.
+La torre de Babel | 2011 | Levantan en la plaza San Martín una torre de Babel hecha con 30 mil libros | Otra obra de Marta Minujín. Medía 25 metros.
+El Partenón de Buenos Aires | 1983 | Construyen en la 9 de Julio un Partenón con libros que habían estado prohibidos | Marta Minujín celebraba la vuelta de la democracia.
+La Ferrari de Menem | 1991 | Menem maneja una Ferrari a 200 por hora hasta Pinamar | «Es mía, mía», decía. A fin de año la remataron.
+El Tiburón del Quillá | 1939 | Un santafesino nada cien horas seguidas por el río | Era Pedro Candioti, el Tiburón del Quillá. Fue récord mundial.
+Los paneles del otro lado | 2024 | Argentina instala por error unos paneles solares del lado chileno de la frontera | Se pasaron tres metros. El presidente de Chile se enojó y los sacaron.
+El arroyo rojo | 2025 | Un arroyo de Avellaneda amanece rojo como la sangre | Fue el arroyo Sarandí, por un pigmento industrial.
+La laguna rosa | 2021 | Una laguna de Chubut se pone rosa chicle | Era por los desechos de las pesqueras, cerca de Trelew.
+La nube tóxica | 2012 | Una nube tóxica con olor horrible tapa el centro de Buenos Aires | Se había prendido fuego un contenedor con pesticida en el puerto.
+Pampa, la ternera | 2002 | Nace la primera ternera clonada de la Argentina | Le pusieron Pampa.
+La vaca Rosita | 2011 | Nace en la Argentina una vaca clonada con genes humanos | Se llamaba Rosita ISA y la idea era que diera leche parecida a la materna.
+El mono Juan | 1969 | Argentina manda a un mono al espacio, y vuelve vivo | Se llamaba Juan. Después vivió en el zoológico de Córdoba.
+La rata Belisario | 1967 | Argentina lanza en un cohete a una rata llamada Belisario | Despegó en Córdoba y volvió en paracaídas.
+Las monedas de Popper | 1889 | Un explorador fabrica sus propias monedas de oro en Tierra del Fuego | Era el rumano Julio Popper. También tenía sus estampillas.
+El Titanic argentino | 1930 | Se hunde un crucero frente a Ushuaia y los pasajeros son más que los vecinos del pueblo | Era el Monte Cervantes. Los fueguinos los alojaron en sus casas.
+El Zeppelin en Buenos Aires | 1934 | Un dirigible alemán gigante vuela sobre Buenos Aires | Era el Graf Zeppelin. Aterrizó en Campo de Mayo.
+La gallina de River | 1966 | Tiran a la cancha una gallina con una banda roja pintada para burlarse de River | Fueron los hinchas de Banfield. De ahí viene el apodo.
+Nieva en Buenos Aires | 2007 | Nieva en Buenos Aires después de 89 años | Fue un 9 de julio, y la gente salió a hacer muñecos de nieve.
+El billete de un millón | 1981 | Sale en la Argentina el billete de un millón de pesos | Fue el de número más alto de la historia argentina.
+La ballena de Puerto Madero | 2015 | Aparece una ballena entre los yates de Puerto Madero | Al otro día la guiaron hasta la salida.
+Una feta de salame | 2001 | Muchos votan a Clemente o meten una feta de salame en el sobre | Fue el «voto bronca» de octubre. En diciembre cayó el gobierno.
+El cuerpo de Aramburu | 1974 | Roban de la Recoleta el cuerpo del general Aramburu para que devuelvan el de Evita | Fueron los Montoneros. Un mes después, Evita volvió al país.
+Medias para Angola | 2012 | Una comitiva del gobierno lleva a Angola medias que dicen «Clarín miente» | La foto de los chicos angoleños con las medias dio la vuelta al país.
+La Fragata retenida | 2012 | Retienen a la Fragata Libertad en Ghana por una deuda argentina | La pedía un fondo buitre. La soltaron en diciembre.
+La capital a Viedma | 1986 | Alfonsín anuncia que va a mudar la capital del país a Viedma | Hasta se votó la ley, pero nunca se hizo.
+La isla Huemul | 1951 | Perón anuncia que Argentina logró dominar la energía de las estrellas en una isla de Bariloche | El científico era Ronald Richter, y era todo mentira.
+38 a 38 | 2015 | Votan 75 dirigentes para elegir presidente de la AFA y el resultado es 38 a 38 | Los candidatos eran Segura y Tinelli. Había dos boletas pegadas.
+Milei sortea su sueldo | 2022 | Milei sortea por primera vez su sueldo de diputado | Fue en Mar del Plata y se anotó más de un millón de personas.
+Queremos flan | 2018 | Alfredo Casero grita «queremos flan» en un programa de tele | Fue con Fantino. A los pocos días, la gente lo cantaba en una marcha.
+Los vagones de madera | 2013 | El subte A jubila sus vagones de madera, que tenían casi cien años | Eran belgas y viajaban ahí desde la inauguración.
+La Iglesia Maradoniana | 1998 | Fundan en Rosario una iglesia para adorar a Maradona | Festejan la Navidad el 30 de octubre, el cumpleaños de Diego.
+El secuestro de Di Stéfano | 1963 | Secuestran a Alfredo Di Stéfano en un hotel de Caracas | Fue la guerrilla venezolana, para hacerse conocer. Lo soltaron a los dos días.
+El tesoro nazi de Béccar | 2017 | La policía encuentra objetos nazis detrás de una biblioteca en Béccar | Había una habitación secreta con unas 75 piezas.
+Las cajas de la Corte | 2025 | Aparecen cajas con propaganda nazi en el sótano de la Corte Suprema | Estaban ahí desde 1941. Las encontraron en una mudanza.
+La estrella culona | 2025 | Una estrella de mar «culona» se vuelve famosa en una transmisión del Conicet | La compararon con Patricio, el amigo de Bob Esponja.
+Racing dejó de existir | 1999 | Una síndica anuncia que Racing Club «ha dejado de existir» | Tres días después, los hinchas llenaron la cancha igual.
+La ciudad con humo | 2008 | El humo de los campos quemados tapa Buenos Aires durante días | Venía de las islas del Delta. Hubo que cortar rutas.
+Villa Epecuén | 1985 | Un pueblo entero de la provincia de Buenos Aires queda debajo del agua | Era Villa Epecuén. Volvió a aparecer más de veinte años después.
+La balsa Atlantis | 1984 | Cinco argentinos cruzan el Atlántico en una balsa de troncos sin timón | Tardaron 52 días. «Que el hombre sepa que el hombre puede».
+Los Andes en globo | 1916 | Dos argentinos cruzan la cordillera de los Andes en globo | Eran Bradley y Zuloaga. Tardaron tres horas y media.
+El rey de la Patagonia | 1860 | Un abogado francés se proclama rey de la Araucanía y la Patagonia | Era Orélie Antoine de Tounens. Dos años después lo metieron preso en Chile.
+Buscaban agua | 1907 | Buscan agua en Comodoro Rivadavia y encuentran petróleo | Fue un 13 de diciembre, hoy Día del Petróleo.
+Un submarino en Mar del Plata | 1945 | Un submarino alemán aparece de sorpresa en Mar del Plata para rendirse | Era el U-530, dos meses después de terminada la guerra en Europa. Al mes siguiente llegó otro.
+El emoji del mate | 2019 | El mate consigue su propio emoji | Lo pidió un grupo de argentinos con una propuesta formal.
+El globo Pampero | 1908 | Desaparece para siempre el globo Pampero con dos tripulantes | Uno era Eduardo Newbery, el hermano de Jorge.
+Presidente por doce horas | 2015 | Un senador es presidente de la Argentina durante doce horas | Era Federico Pinedo, entre Cristina y Macri.
+El avión misterioso | 2022 | Queda varado en Ezeiza un avión venezolano con tripulantes iraníes | Estuvo casi dos años. Terminó en Estados Unidos.
+Desarman a Colón | 2013 | Bajan la estatua de Colón que estaba detrás de la Casa Rosada | En su lugar pusieron a Juana Azurduy. Colón terminó en la Costanera.

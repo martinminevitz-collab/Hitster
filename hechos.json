@@ -49,6 +49,10 @@
    "nombre": "Golosinas, juguetes y marcas"
   },
   {
+   "id": "hechos-insolitas",
+   "nombre": "Noticias insólitas argentinas"
+  },
+  {
    "id": "hechos-inventos",
    "nombre": "Inventos y objetos"
   },
@@ -9748,6 +9752,782 @@
    "decir": "Se funda Iquéa en Suecia"
   },
   {
+   "id": "hechos-insolitas-001",
+   "mazo": "hechos-insolitas",
+   "titulo": "El exorcismo de Racing",
+   "anio": 1998,
+   "titular": "Racing hace una misa en su cancha para sacarse la mala suerte",
+   "dato": "Un cura tiró agua bendita. La leyenda decía que había siete gatos enterrados.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-001.mp3?h=c6abe86e",
+   "decir": "Rásing hace una misa en su cancha para sacarse la mala suerte"
+  },
+  {
+   "id": "hechos-insolitas-002",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los ratones y la marihuana",
+   "anio": 2018,
+   "titular": "Policías de Pilar dicen que los ratones se comieron 540 kilos de marihuana",
+   "dato": "Los peritos dijeron que era imposible: tendrían que haber aparecido ratones muertos.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-002.mp3?h=86fec65f"
+  },
+  {
+   "id": "hechos-insolitas-003",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Obelisco sin punta",
+   "anio": 2015,
+   "titular": "El Obelisco amanece sin la punta",
+   "dato": "Era una obra de Leandro Erlich: la punta «apareció» en el Malba.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-003.mp3?h=f0a43a23"
+  },
+  {
+   "id": "hechos-insolitas-004",
+   "mazo": "hechos-insolitas",
+   "titulo": "El preservativo gigante",
+   "anio": 2005,
+   "titular": "Le ponen un preservativo rosa gigante al Obelisco",
+   "dato": "Medía 67 metros. Fue por el Día Mundial de la Lucha contra el Sida.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-004.mp3?h=af4f9fef"
+  },
+  {
+   "id": "hechos-insolitas-005",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los números con fibrón",
+   "anio": 1984,
+   "titular": "Boca sale a jugar con los números pintados con fibrón",
+   "dato": "Fue contra Atlanta: con la transpiración se les borraron. Encima perdió 2 a 1.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-005.mp3?h=e07c7330"
+  },
+  {
+   "id": "hechos-insolitas-006",
+   "mazo": "hechos-insolitas",
+   "titulo": "El diputrucho",
+   "anio": 1992,
+   "titular": "Un hombre que no era diputado se sienta en una banca y vota una ley",
+   "dato": "Le dijeron «diputrucho». Se votaba la privatización de Gas del Estado.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-006.mp3?h=98c607f8"
+  },
+  {
+   "id": "hechos-insolitas-007",
+   "mazo": "hechos-insolitas",
+   "titulo": "El submarino misterioso",
+   "anio": 1960,
+   "titular": "La Armada persigue durante semanas a un submarino misterioso en el golfo Nuevo",
+   "dato": "Nunca se supo de quién era.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-007.mp3?h=eeebdcee"
+  },
+  {
+   "id": "hechos-insolitas-008",
+   "mazo": "hechos-insolitas",
+   "titulo": "El plesiosaurio",
+   "anio": 1922,
+   "titular": "Sale una expedición a la Patagonia a buscar un plesiosaurio vivo",
+   "dato": "La mandó Clemente Onelli, el director del zoológico. No encontraron nada.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-008.mp3?h=c1b50179"
+  },
+  {
+   "id": "hechos-insolitas-009",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los Vidal",
+   "anio": 1968,
+   "titular": "Los diarios cuentan que un matrimonio se durmió en Chascomús y apareció en México",
+   "dato": "Muchos años después se supo que era un invento para promocionar una película.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-009.mp3?h=ebb2ed25"
+  },
+  {
+   "id": "hechos-insolitas-010",
+   "mazo": "hechos-insolitas",
+   "titulo": "La huella del Pajarillo",
+   "anio": 1986,
+   "titular": "Aparece una huella enorme y quemada en un cerro de Capilla del Monte",
+   "dato": "Dijeron que era de un plato volador, y el pueblo se llenó de turistas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-010.mp3?h=32f111e3"
+  },
+  {
+   "id": "hechos-insolitas-011",
+   "mazo": "hechos-insolitas",
+   "titulo": "Las vacas mutiladas",
+   "anio": 2002,
+   "titular": "Aparecen vacas mutiladas en el campo y muchos culpan al chupacabras",
+   "dato": "El Senasa dijo que era un ratón: el hocicudo rojizo.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-011.mp3?h=7e3d6f75"
+  },
+  {
+   "id": "hechos-insolitas-012",
+   "mazo": "hechos-insolitas",
+   "titulo": "La ola gigante",
+   "anio": 1954,
+   "titular": "Una ola gigante sorprende a los turistas en las playas de Mar del Plata",
+   "dato": "Fue un día de sol y casi sin viento. Hubo más de cien heridos.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-012.mp3?h=a386ad76"
+  },
+  {
+   "id": "hechos-insolitas-013",
+   "mazo": "hechos-insolitas",
+   "titulo": "Lluvia de cenizas",
+   "anio": 1932,
+   "titular": "Llueven cenizas de un volcán sobre Buenos Aires",
+   "dato": "Eran del Quizapú, que está en Chile, a más de mil kilómetros.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-013.mp3?h=e7491b0f"
+  },
+  {
+   "id": "hechos-insolitas-014",
+   "mazo": "hechos-insolitas",
+   "titulo": "Menem en la Selección",
+   "anio": 1989,
+   "titular": "Menem juega un partido con la Selección, al lado de Maradona",
+   "dato": "Fue a beneficio, en la cancha de Vélez, a los pocos días de asumir.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-014.mp3?h=b7b15289"
+  },
+  {
+   "id": "hechos-insolitas-015",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Riachuelo en mil días",
+   "anio": 1993,
+   "titular": "Una funcionaria promete limpiar el Riachuelo en mil días",
+   "dato": "Era María Julia Alsogaray. Sigue contaminado.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-015.mp3?h=b912f133"
+  },
+  {
+   "id": "hechos-insolitas-016",
+   "mazo": "hechos-insolitas",
+   "titulo": "A Japón por la estratosfera",
+   "anio": 1996,
+   "titular": "Menem anuncia vuelos por la estratosfera para llegar a Japón en una hora y media",
+   "dato": "Lo dijo en una escuela de Tartagal, Salta.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-016.mp3?h=8fdd5cd4"
+  },
+  {
+   "id": "hechos-insolitas-017",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Operativo Cóndor",
+   "anio": 1966,
+   "titular": "Un grupo de jóvenes desvía un avión y aterriza en las Malvinas con banderas argentinas",
+   "dato": "Eran 18. El avión iba a Río Gallegos.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-017.mp3?h=ea2b20cc"
+  },
+  {
+   "id": "hechos-insolitas-018",
+   "mazo": "hechos-insolitas",
+   "titulo": "El gliptodonte de Navidad",
+   "anio": 2015,
+   "titular": "Un hombre encuentra en Navidad un caparazón enorme al lado de un arroyo",
+   "dato": "Era de un gliptodonte, un pariente gigante de las mulitas. Fue en Carlos Spegazzini.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-018.mp3?h=36bc793f"
+  },
+  {
+   "id": "hechos-insolitas-019",
+   "mazo": "hechos-insolitas",
+   "titulo": "Las palometas de Rosario",
+   "anio": 2013,
+   "titular": "Las palometas muerden a más de sesenta bañistas en Rosario el día de Navidad",
+   "dato": "Son parientes de las pirañas. Hacía muchísimo calor.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-019.mp3?h=ea9d38d8"
+  },
+  {
+   "id": "hechos-insolitas-020",
+   "mazo": "hechos-insolitas",
+   "titulo": "El granizo de Carlos Paz",
+   "anio": 2018,
+   "titular": "Caen en Villa Carlos Paz piedras de granizo de las más grandes del mundo",
+   "dato": "Los científicos las estudiaron: una habría medido más de 20 centímetros.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-020.mp3?h=0424fb0e"
+  },
+  {
+   "id": "hechos-insolitas-021",
+   "mazo": "hechos-insolitas",
+   "titulo": "La estatua de Messi",
+   "anio": 2017,
+   "titular": "La estatua de Messi en Buenos Aires aparece partida por la mitad",
+   "dato": "La arreglaron, y a fin de año la volvieron a romper.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-021.mp3?h=6a4872da"
+  },
+  {
+   "id": "hechos-insolitas-022",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los Hombres Araña",
+   "anio": 2023,
+   "titular": "Más de mil personas disfrazadas del Hombre Araña se juntan en el Obelisco",
+   "dato": "Los convocó un influencer para batir un récord.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-022.mp3?h=c4865de1"
+  },
+  {
+   "id": "hechos-insolitas-023",
+   "mazo": "hechos-insolitas",
+   "titulo": "El perro que salvó un gol",
+   "anio": 2018,
+   "titular": "Un perro entra a la cancha y evita un gol sobre la línea",
+   "dato": "Fue en Defensores de Villa Ramallo contra Juventud Unida.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-023.mp3?h=a0d700e9"
+  },
+  {
+   "id": "hechos-insolitas-024",
+   "mazo": "hechos-insolitas",
+   "titulo": "Solo a las Malvinas",
+   "anio": 1964,
+   "titular": "Un piloto aterriza solo en las Malvinas, deja una bandera argentina y se va",
+   "dato": "Era Miguel Fitzgerald, en un Cessna, el día de su cumpleaños.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-024.mp3?h=f98c7bf2"
+  },
+  {
+   "id": "hechos-insolitas-025",
+   "mazo": "hechos-insolitas",
+   "titulo": "El duende de Salta",
+   "anio": 2008,
+   "titular": "Se hace famoso el video de un duende en General Güemes, Salta",
+   "dato": "Lo filmaron unos chicos con el celular.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-025.mp3?h=913a86ba"
+  },
+  {
+   "id": "hechos-insolitas-026",
+   "mazo": "hechos-insolitas",
+   "titulo": "El dueño de Google",
+   "anio": 2021,
+   "titular": "Un argentino compra la dirección de Google en Argentina por 270 pesos",
+   "dato": "Era Nicolás Kuroña. Le duró apenas un rato.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-026.mp3?h=9c8cbeeb",
+   "decir": "Un argentino compra la dirección de Gúgol en Argentina por 270 pesos"
+  },
+  {
+   "id": "hechos-insolitas-027",
+   "mazo": "hechos-insolitas",
+   "titulo": "El cuadro en el aviso",
+   "anio": 2025,
+   "titular": "Encuentran en el aviso de venta de una casa un cuadro robado por los nazis",
+   "dato": "Estaba colgado en un living de Mar del Plata.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-027.mp3?h=f2f98bd1"
+  },
+  {
+   "id": "hechos-insolitas-028",
+   "mazo": "hechos-insolitas",
+   "titulo": "El superhéroe de Lanús",
+   "anio": 2010,
+   "titular": "Un superhéroe con traje y escudo empieza a patrullar las calles de Lanús",
+   "dato": "Es Menganno. Antes había sido policía.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-028.mp3?h=bcea0dfa"
+  },
+  {
+   "id": "hechos-insolitas-029",
+   "mazo": "hechos-insolitas",
+   "titulo": "Prohibido llamarse Messi",
+   "anio": 2014,
+   "titular": "Rosario prohíbe ponerles Messi de nombre a los bebés",
+   "dato": "En Río Negro, un papá sí había conseguido el permiso.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-029.mp3?h=4ed250d7"
+  },
+  {
+   "id": "hechos-insolitas-030",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Obelisco de pan dulce",
+   "anio": 1979,
+   "titular": "Arman en Buenos Aires un obelisco hecho con diez mil panes dulces",
+   "dato": "Lo hizo Marta Minujín, y después los repartieron entre la gente.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-030.mp3?h=8473f2c5"
+  },
+  {
+   "id": "hechos-insolitas-031",
+   "mazo": "hechos-insolitas",
+   "titulo": "La torre de Babel",
+   "anio": 2011,
+   "titular": "Levantan en la plaza San Martín una torre de Babel hecha con 30 mil libros",
+   "dato": "Otra obra de Marta Minujín. Medía 25 metros.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-031.mp3?h=b8f7bccf"
+  },
+  {
+   "id": "hechos-insolitas-032",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Partenón de Buenos Aires",
+   "anio": 1983,
+   "titular": "Construyen en la 9 de Julio un Partenón con libros que habían estado prohibidos",
+   "dato": "Marta Minujín celebraba la vuelta de la democracia.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-032.mp3?h=8bdf30d6"
+  },
+  {
+   "id": "hechos-insolitas-033",
+   "mazo": "hechos-insolitas",
+   "titulo": "La Ferrari de Menem",
+   "anio": 1991,
+   "titular": "Menem maneja una Ferrari a 200 por hora hasta Pinamar",
+   "dato": "«Es mía, mía», decía. A fin de año la remataron.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-033.mp3?h=9d30f742",
+   "decir": "Menem maneja una Ferrári a 200 por hora hasta Pinamar"
+  },
+  {
+   "id": "hechos-insolitas-034",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Tiburón del Quillá",
+   "anio": 1939,
+   "titular": "Un santafesino nada cien horas seguidas por el río",
+   "dato": "Era Pedro Candioti, el Tiburón del Quillá. Fue récord mundial.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-034.mp3?h=d52a496f"
+  },
+  {
+   "id": "hechos-insolitas-035",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los paneles del otro lado",
+   "anio": 2024,
+   "titular": "Argentina instala por error unos paneles solares del lado chileno de la frontera",
+   "dato": "Se pasaron tres metros. El presidente de Chile se enojó y los sacaron.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-035.mp3?h=b82166b5"
+  },
+  {
+   "id": "hechos-insolitas-036",
+   "mazo": "hechos-insolitas",
+   "titulo": "El arroyo rojo",
+   "anio": 2025,
+   "titular": "Un arroyo de Avellaneda amanece rojo como la sangre",
+   "dato": "Fue el arroyo Sarandí, por un pigmento industrial.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-036.mp3?h=7404a81f"
+  },
+  {
+   "id": "hechos-insolitas-037",
+   "mazo": "hechos-insolitas",
+   "titulo": "La laguna rosa",
+   "anio": 2021,
+   "titular": "Una laguna de Chubut se pone rosa chicle",
+   "dato": "Era por los desechos de las pesqueras, cerca de Trelew.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-037.mp3?h=cea7e317"
+  },
+  {
+   "id": "hechos-insolitas-038",
+   "mazo": "hechos-insolitas",
+   "titulo": "La nube tóxica",
+   "anio": 2012,
+   "titular": "Una nube tóxica con olor horrible tapa el centro de Buenos Aires",
+   "dato": "Se había prendido fuego un contenedor con pesticida en el puerto.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-038.mp3?h=7a291fa8"
+  },
+  {
+   "id": "hechos-insolitas-039",
+   "mazo": "hechos-insolitas",
+   "titulo": "Pampa, la ternera",
+   "anio": 2002,
+   "titular": "Nace la primera ternera clonada de la Argentina",
+   "dato": "Le pusieron Pampa.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-039.mp3?h=0d6f5843"
+  },
+  {
+   "id": "hechos-insolitas-040",
+   "mazo": "hechos-insolitas",
+   "titulo": "La vaca Rosita",
+   "anio": 2011,
+   "titular": "Nace en la Argentina una vaca clonada con genes humanos",
+   "dato": "Se llamaba Rosita ISA y la idea era que diera leche parecida a la materna.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-040.mp3?h=be56dd50"
+  },
+  {
+   "id": "hechos-insolitas-041",
+   "mazo": "hechos-insolitas",
+   "titulo": "El mono Juan",
+   "anio": 1969,
+   "titular": "Argentina manda a un mono al espacio, y vuelve vivo",
+   "dato": "Se llamaba Juan. Después vivió en el zoológico de Córdoba.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-041.mp3?h=1cb9928c"
+  },
+  {
+   "id": "hechos-insolitas-042",
+   "mazo": "hechos-insolitas",
+   "titulo": "La rata Belisario",
+   "anio": 1967,
+   "titular": "Argentina lanza en un cohete a una rata llamada Belisario",
+   "dato": "Despegó en Córdoba y volvió en paracaídas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-042.mp3?h=9082d3ee"
+  },
+  {
+   "id": "hechos-insolitas-043",
+   "mazo": "hechos-insolitas",
+   "titulo": "Las monedas de Popper",
+   "anio": 1889,
+   "titular": "Un explorador fabrica sus propias monedas de oro en Tierra del Fuego",
+   "dato": "Era el rumano Julio Popper. También tenía sus estampillas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-043.mp3?h=643d73ad"
+  },
+  {
+   "id": "hechos-insolitas-044",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Titanic argentino",
+   "anio": 1930,
+   "titular": "Se hunde un crucero frente a Ushuaia y los pasajeros son más que los vecinos del pueblo",
+   "dato": "Era el Monte Cervantes. Los fueguinos los alojaron en sus casas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-044.mp3?h=dfecf311"
+  },
+  {
+   "id": "hechos-insolitas-045",
+   "mazo": "hechos-insolitas",
+   "titulo": "El Zeppelin en Buenos Aires",
+   "anio": 1934,
+   "titular": "Un dirigible alemán gigante vuela sobre Buenos Aires",
+   "dato": "Era el Graf Zeppelin. Aterrizó en Campo de Mayo.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-045.mp3?h=651dd7b2"
+  },
+  {
+   "id": "hechos-insolitas-046",
+   "mazo": "hechos-insolitas",
+   "titulo": "La gallina de River",
+   "anio": 1966,
+   "titular": "Tiran a la cancha una gallina con una banda roja pintada para burlarse de River",
+   "dato": "Fueron los hinchas de Banfield. De ahí viene el apodo.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-046.mp3?h=6b9c7232"
+  },
+  {
+   "id": "hechos-insolitas-047",
+   "mazo": "hechos-insolitas",
+   "titulo": "Nieva en Buenos Aires",
+   "anio": 2007,
+   "titular": "Nieva en Buenos Aires después de 89 años",
+   "dato": "Fue un 9 de julio, y la gente salió a hacer muñecos de nieve.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-047.mp3?h=fa69f4c4"
+  },
+  {
+   "id": "hechos-insolitas-048",
+   "mazo": "hechos-insolitas",
+   "titulo": "El billete de un millón",
+   "anio": 1981,
+   "titular": "Sale en la Argentina el billete de un millón de pesos",
+   "dato": "Fue el de número más alto de la historia argentina.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-048.mp3?h=929de65a"
+  },
+  {
+   "id": "hechos-insolitas-049",
+   "mazo": "hechos-insolitas",
+   "titulo": "La ballena de Puerto Madero",
+   "anio": 2015,
+   "titular": "Aparece una ballena entre los yates de Puerto Madero",
+   "dato": "Al otro día la guiaron hasta la salida.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-049.mp3?h=87f4012f"
+  },
+  {
+   "id": "hechos-insolitas-050",
+   "mazo": "hechos-insolitas",
+   "titulo": "Una feta de salame",
+   "anio": 2001,
+   "titular": "Muchos votan a Clemente o meten una feta de salame en el sobre",
+   "dato": "Fue el «voto bronca» de octubre. En diciembre cayó el gobierno.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-050.mp3?h=a9e132f4"
+  },
+  {
+   "id": "hechos-insolitas-051",
+   "mazo": "hechos-insolitas",
+   "titulo": "El cuerpo de Aramburu",
+   "anio": 1974,
+   "titular": "Roban de la Recoleta el cuerpo del general Aramburu para que devuelvan el de Evita",
+   "dato": "Fueron los Montoneros. Un mes después, Evita volvió al país.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-051.mp3?h=1df9f9cf"
+  },
+  {
+   "id": "hechos-insolitas-052",
+   "mazo": "hechos-insolitas",
+   "titulo": "Medias para Angola",
+   "anio": 2012,
+   "titular": "Una comitiva del gobierno lleva a Angola medias que dicen «Clarín miente»",
+   "dato": "La foto de los chicos angoleños con las medias dio la vuelta al país.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-052.mp3?h=974a83b7"
+  },
+  {
+   "id": "hechos-insolitas-053",
+   "mazo": "hechos-insolitas",
+   "titulo": "La Fragata retenida",
+   "anio": 2012,
+   "titular": "Retienen a la Fragata Libertad en Ghana por una deuda argentina",
+   "dato": "La pedía un fondo buitre. La soltaron en diciembre.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-053.mp3?h=e4749ebc",
+   "decir": "Retienen a la Fragata Libertad en Gana por una deuda argentina"
+  },
+  {
+   "id": "hechos-insolitas-054",
+   "mazo": "hechos-insolitas",
+   "titulo": "La capital a Viedma",
+   "anio": 1986,
+   "titular": "Alfonsín anuncia que va a mudar la capital del país a Viedma",
+   "dato": "Hasta se votó la ley, pero nunca se hizo.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-054.mp3?h=7d52f902"
+  },
+  {
+   "id": "hechos-insolitas-055",
+   "mazo": "hechos-insolitas",
+   "titulo": "La isla Huemul",
+   "anio": 1951,
+   "titular": "Perón anuncia que Argentina logró dominar la energía de las estrellas en una isla de Bariloche",
+   "dato": "El científico era Ronald Richter, y era todo mentira.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-055.mp3?h=35bf9f37"
+  },
+  {
+   "id": "hechos-insolitas-056",
+   "mazo": "hechos-insolitas",
+   "titulo": "38 a 38",
+   "anio": 2015,
+   "titular": "Votan 75 dirigentes para elegir presidente de la AFA y el resultado es 38 a 38",
+   "dato": "Los candidatos eran Segura y Tinelli. Había dos boletas pegadas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-056.mp3?h=deda5a02",
+   "decir": "Votan 75 dirigentes para elegir presidente de la Afa y el resultado es 38 a 38"
+  },
+  {
+   "id": "hechos-insolitas-057",
+   "mazo": "hechos-insolitas",
+   "titulo": "Milei sortea su sueldo",
+   "anio": 2022,
+   "titular": "Milei sortea por primera vez su sueldo de diputado",
+   "dato": "Fue en Mar del Plata y se anotó más de un millón de personas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-057.mp3?h=0b76cfa7"
+  },
+  {
+   "id": "hechos-insolitas-058",
+   "mazo": "hechos-insolitas",
+   "titulo": "Queremos flan",
+   "anio": 2018,
+   "titular": "Alfredo Casero grita «queremos flan» en un programa de tele",
+   "dato": "Fue con Fantino. A los pocos días, la gente lo cantaba en una marcha.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-058.mp3?h=00eb4406"
+  },
+  {
+   "id": "hechos-insolitas-059",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los vagones de madera",
+   "anio": 2013,
+   "titular": "El subte A jubila sus vagones de madera, que tenían casi cien años",
+   "dato": "Eran belgas y viajaban ahí desde la inauguración.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-059.mp3?h=cc475ffb"
+  },
+  {
+   "id": "hechos-insolitas-060",
+   "mazo": "hechos-insolitas",
+   "titulo": "La Iglesia Maradoniana",
+   "anio": 1998,
+   "titular": "Fundan en Rosario una iglesia para adorar a Maradona",
+   "dato": "Festejan la Navidad el 30 de octubre, el cumpleaños de Diego.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-060.mp3?h=531fc5f7"
+  },
+  {
+   "id": "hechos-insolitas-061",
+   "mazo": "hechos-insolitas",
+   "titulo": "El secuestro de Di Stéfano",
+   "anio": 1963,
+   "titular": "Secuestran a Alfredo Di Stéfano en un hotel de Caracas",
+   "dato": "Fue la guerrilla venezolana, para hacerse conocer. Lo soltaron a los dos días.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-061.mp3?h=fa53af94"
+  },
+  {
+   "id": "hechos-insolitas-062",
+   "mazo": "hechos-insolitas",
+   "titulo": "El tesoro nazi de Béccar",
+   "anio": 2017,
+   "titular": "La policía encuentra objetos nazis detrás de una biblioteca en Béccar",
+   "dato": "Había una habitación secreta con unas 75 piezas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-062.mp3?h=ab9c8b2a"
+  },
+  {
+   "id": "hechos-insolitas-063",
+   "mazo": "hechos-insolitas",
+   "titulo": "Las cajas de la Corte",
+   "anio": 2025,
+   "titular": "Aparecen cajas con propaganda nazi en el sótano de la Corte Suprema",
+   "dato": "Estaban ahí desde 1941. Las encontraron en una mudanza.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-063.mp3?h=08df4ec7"
+  },
+  {
+   "id": "hechos-insolitas-064",
+   "mazo": "hechos-insolitas",
+   "titulo": "La estrella culona",
+   "anio": 2025,
+   "titular": "Una estrella de mar «culona» se vuelve famosa en una transmisión del Conicet",
+   "dato": "La compararon con Patricio, el amigo de Bob Esponja.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-064.mp3?h=ab6d6799"
+  },
+  {
+   "id": "hechos-insolitas-065",
+   "mazo": "hechos-insolitas",
+   "titulo": "Racing dejó de existir",
+   "anio": 1999,
+   "titular": "Una síndica anuncia que Racing Club «ha dejado de existir»",
+   "dato": "Tres días después, los hinchas llenaron la cancha igual.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-065.mp3?h=28710628",
+   "decir": "Una síndica anuncia que Rásing Club «ha dejado de existir»"
+  },
+  {
+   "id": "hechos-insolitas-066",
+   "mazo": "hechos-insolitas",
+   "titulo": "La ciudad con humo",
+   "anio": 2008,
+   "titular": "El humo de los campos quemados tapa Buenos Aires durante días",
+   "dato": "Venía de las islas del Delta. Hubo que cortar rutas.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-066.mp3?h=9b047911"
+  },
+  {
+   "id": "hechos-insolitas-067",
+   "mazo": "hechos-insolitas",
+   "titulo": "Villa Epecuén",
+   "anio": 1985,
+   "titular": "Un pueblo entero de la provincia de Buenos Aires queda debajo del agua",
+   "dato": "Era Villa Epecuén. Volvió a aparecer más de veinte años después.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-067.mp3?h=1c32d34b"
+  },
+  {
+   "id": "hechos-insolitas-068",
+   "mazo": "hechos-insolitas",
+   "titulo": "La balsa Atlantis",
+   "anio": 1984,
+   "titular": "Cinco argentinos cruzan el Atlántico en una balsa de troncos sin timón",
+   "dato": "Tardaron 52 días. «Que el hombre sepa que el hombre puede».",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-068.mp3?h=475b0374"
+  },
+  {
+   "id": "hechos-insolitas-069",
+   "mazo": "hechos-insolitas",
+   "titulo": "Los Andes en globo",
+   "anio": 1916,
+   "titular": "Dos argentinos cruzan la cordillera de los Andes en globo",
+   "dato": "Eran Bradley y Zuloaga. Tardaron tres horas y media.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-069.mp3?h=32998745"
+  },
+  {
+   "id": "hechos-insolitas-070",
+   "mazo": "hechos-insolitas",
+   "titulo": "El rey de la Patagonia",
+   "anio": 1860,
+   "titular": "Un abogado francés se proclama rey de la Araucanía y la Patagonia",
+   "dato": "Era Orélie Antoine de Tounens. Dos años después lo metieron preso en Chile.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-070.mp3?h=87b29461"
+  },
+  {
+   "id": "hechos-insolitas-071",
+   "mazo": "hechos-insolitas",
+   "titulo": "Buscaban agua",
+   "anio": 1907,
+   "titular": "Buscan agua en Comodoro Rivadavia y encuentran petróleo",
+   "dato": "Fue un 13 de diciembre, hoy Día del Petróleo.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-071.mp3?h=124e08ed"
+  },
+  {
+   "id": "hechos-insolitas-072",
+   "mazo": "hechos-insolitas",
+   "titulo": "Un submarino en Mar del Plata",
+   "anio": 1945,
+   "titular": "Un submarino alemán aparece de sorpresa en Mar del Plata para rendirse",
+   "dato": "Era el U-530, dos meses después de terminada la guerra en Europa. Al mes siguiente llegó otro.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-072.mp3?h=09c777ad"
+  },
+  {
+   "id": "hechos-insolitas-073",
+   "mazo": "hechos-insolitas",
+   "titulo": "El emoji del mate",
+   "anio": 2019,
+   "titular": "El mate consigue su propio emoji",
+   "dato": "Lo pidió un grupo de argentinos con una propuesta formal.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-073.mp3?h=bda586da"
+  },
+  {
+   "id": "hechos-insolitas-074",
+   "mazo": "hechos-insolitas",
+   "titulo": "El globo Pampero",
+   "anio": 1908,
+   "titular": "Desaparece para siempre el globo Pampero con dos tripulantes",
+   "dato": "Uno era Eduardo Newbery, el hermano de Jorge.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-074.mp3?h=e0e067f6"
+  },
+  {
+   "id": "hechos-insolitas-075",
+   "mazo": "hechos-insolitas",
+   "titulo": "Presidente por doce horas",
+   "anio": 2015,
+   "titular": "Un senador es presidente de la Argentina durante doce horas",
+   "dato": "Era Federico Pinedo, entre Cristina y Macri.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-075.mp3?h=8f27ed34"
+  },
+  {
+   "id": "hechos-insolitas-076",
+   "mazo": "hechos-insolitas",
+   "titulo": "El avión misterioso",
+   "anio": 2022,
+   "titular": "Queda varado en Ezeiza un avión venezolano con tripulantes iraníes",
+   "dato": "Estuvo casi dos años. Terminó en Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-076.mp3?h=da66f1a4"
+  },
+  {
+   "id": "hechos-insolitas-077",
+   "mazo": "hechos-insolitas",
+   "titulo": "Desarman a Colón",
+   "anio": 2013,
+   "titular": "Bajan la estatua de Colón que estaba detrás de la Casa Rosada",
+   "dato": "En su lugar pusieron a Juana Azurduy. Colón terminó en la Costanera.",
+   "fuera": false,
+   "voz": "voz/hechos-insolitas-077.mp3?h=177b0dc1"
+  },
+  {
    "id": "hechos-inventos-001",
    "mazo": "hechos-inventos",
    "titulo": "La birome",
@@ -13337,7 +14117,8 @@
    "titular": "Unos portadores de ataúdes de Ghana bailando se vuelven un meme en todo el mundo",
    "dato": "Con la canción «Astronomia».",
    "fuera": false,
-   "voz": "voz/hechos-memes-016.mp3?h=3d7ca7b3"
+   "voz": "voz/hechos-memes-016.mp3?h=c853345e",
+   "decir": "Unos portadores de ataúdes de Gana bailando se vuelven un meme en todo el mundo"
   },
   {
    "id": "hechos-memes-017",
