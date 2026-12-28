@@ -46,6 +46,8 @@
 .m-chip{height:34px;padding:0 16px!important;border-radius:999px;background:var(--m-s2)!important;font-size:14px;font-weight:600;transition:background .2s,color .2s;flex:none;white-space:nowrap}
 .m-chip:hover{background:var(--m-s3)!important}
 .m-chip[aria-pressed="true"]{background:var(--m-g)!important;color:var(--m-gi)!important}
+.m-idioma{display:flex;gap:8px;margin:10px 22px 2px}
+.pocas{display:block;margin-top:4px;font-size:12.5px;line-height:1.3;color:#FFD54A}
 .m-chip.m-sm{height:30px;padding:0 13px!important;font-size:13px}
 .m-main{flex:1;overflow-y:auto;overflow-x:hidden;padding:8px 0 120px}
 .m-h2{font-size:22px;font-weight:800;letter-spacing:-.01em;margin:22px 22px 4px;line-height:1.15}
@@ -201,7 +203,7 @@
   .m-head,.m-chips{padding-left:14px;padding-right:14px}
   .m-head{gap:10px}
   .m-rkbtn span{display:none}.m-rkbtn{padding:0 12px!important}
-  .m-h2{margin-left:14px;font-size:20px}.m-sub{margin-left:14px;margin-right:14px}
+  .m-idioma{margin-left:14px;margin-right:14px}.m-h2{margin-left:14px;font-size:20px}.m-sub{margin-left:14px;margin-right:14px}
   .m-sec{margin:18px 14px 4px}.m-sec .m-h2{font-size:19px}
   .m-grid{grid-template-columns:repeat(3,1fr);gap:10px 6px;padding:0 10px}
   .m-pick{padding:4px}.m-pick b{font-size:12.5px}.m-pick small{font-size:11.5px}.m-cv .m-t{font-size:min(12.5px,11cqi)}

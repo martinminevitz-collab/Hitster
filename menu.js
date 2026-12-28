@@ -96,7 +96,8 @@ const Menu = (() => {
     const medias = saved && !RK.abierto ? `<div class="m-medias"><b>Hay una partida a medias</b><button class="m-si" data-act="resume">Seguir partida</button><button class="m-no" data-act="discard">Descartarla</button></div>` : "";
     if (!L.length) return medias + `<h2 class="m-h2">Nada por acá</h2><p class="m-sub">Probá con otra palabra.</p>`;
     const pick = z => `<div class="m-pick ${elegidos.includes(z.id) ? "m-on" : ""}" style="animation-delay:${conIntro ? 1.9 + Math.min(.03 * i, .5) : Math.min(.03 * i, .5)}s" data-m="pick" data-id="${esc(z.id)}" role="checkbox" tabindex="0" aria-checked="${elegidos.includes(z.id)}" aria-label="${esc(nombre(z))}, ${z.n} ${unidad(z)}">${(i++, "")}<span class="m-cvw">${cover(z)}<span class="m-check" aria-hidden="true">${IC.check}</span><button class="m-ver" data-m="ver" data-id="${esc(z.id)}" aria-label="Ver ${esc(nombre(z))}">${IC.info}</button></span><b>${esc(nombre(z))}</b><small>${z.n} ${unidad(z)}</small></div>`;
-    const sec = (t, s, zs, j) => zs.length ? `<div class="m-sec"><h2 class="m-h2">${t}</h2><button class="m-all" data-m="todos" data-v="${j}">${zs.every(z => elegidos.includes(z.id)) ? "Sacar todos" : "Elegir todos"}</button></div><p class="m-sub">${s}</p><div class="m-grid">${zs.map(pick).join("")}</div>` : "";
+    const idioma = `<div class="m-idioma" role="group" aria-label="Idioma de las frases">${[["es", "Solo en castellano"], ["todos", "Todos los idiomas"]].map(([v, n]) => `<button class="m-chip m-sm" data-m="idioma" data-v="${v}" aria-pressed="${soloEs() === (v === "es")}">${n}</button>`).join("")}</div>`;
+    const sec = (t, s, zs, j) => zs.length ? `<div class="m-sec"><h2 class="m-h2">${t}</h2><button class="m-all" data-m="todos" data-v="${j}">${zs.every(z => elegidos.includes(z.id)) ? "Sacar todos" : "Elegir todos"}</button></div><p class="m-sub">${s}</p>${j === "frases" ? idioma : ""}<div class="m-grid">${zs.map(pick).join("")}</div>` : "";
     return medias + `<h2 class="m-h2" style="margin-top:14px">¿Qué jugamos?</h2><p class="m-sub">Tocá los mazos que quieras: podés elegir uno o varios, y hasta mezclar canciones con frases y hechos.</p>` +
       (filtro === "todo" && !q ? `<button class="m-mezcla" data-m="mezcla" aria-pressed="${todoMezclado()}"><span class="m-mz3" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Todo mezclado</b><small>Canciones, frases y hechos en la misma partida</small></span><em>${todoMezclado() ? "✓ Elegido" : "Elegir"}</em></button>` : "") +
       sec("Música", "Adiviná el año de cada canción", L.filter(z => z.j === "musica"), "musica") +
@@ -311,6 +312,7 @@ const Menu = (() => {
       case "filtro": filtro = v; document.querySelectorAll('.m-chips .m-chip').forEach(c => c.setAttribute("aria-pressed", c === t)); repintar(); break;
       case "pick": elegir([id], !elegidos.includes(id)); break;
       case "ver": e.stopPropagation(); verMazo(id, t.closest(".m-pick").querySelector(".m-cv")); break;
+      case "idioma": ponerIdioma(v); cargar(); elegidos = elegidos.filter(id => MAZOS.some(z => z.id === id)); repintar(); barra(); break;
       case "todos": { const ids = lista().filter(z => z.j === v).map(z => z.id); elegir(ids, !ids.every(x => elegidos.includes(x))); break; }
       case "mezcla": { const s = todoMezclado(); elegir(MAZOS.map(z => z.id), !s); break; }
       case "vaciar": elegir([...elegidos], false); break;

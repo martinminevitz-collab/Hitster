@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261227g">
+<link rel="stylesheet" href="menu.css?v=20261227h">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -510,7 +510,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="spotify.js?v=20261227e"></script>
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261227d"></script>
-<script src="menu.js?v=20261227d"></script>
+<script src="menu.js?v=20261227h"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -541,6 +541,10 @@ function feats(t){ // "(feat. X)" con los artistas que Spotify lista y no están
   const x=sp.artistas.split(", ").filter(n=>n&&!/^disney$/i.test(n)&&k(n)&&!a.includes(k(n))&&!k(n).includes(a));
   return x.length&&x.length<=3?` (feat. ${x.join(", ")})`:"";
 }
+/* Frases: de entrada solo las que se dicen en castellano (las que tienen traducción están en otro idioma). Se cambia en el menú o al armar la partida */
+const IDIOMA_KEY="hitster-frases-idioma";
+const soloEs=()=>{try{return localStorage.getItem(IDIOMA_KEY)!=="todos"}catch(e){return true}};
+const ponerIdioma=v=>{try{localStorage.setItem(IDIOMA_KEY,v)}catch(e){}};
 function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron (para rescatar partidas guardadas)
   if(juegoDe(id)==="mezcla"){
     const partes=id===TODOS_X?[TODOS,TODOS_F,TODOS_H]:["musica","frases","hechos"].map(j=>mixIds(id).filter(x=>tipoMazo(x)===j)).filter(l=>l.length).map(mixId);
@@ -549,7 +553,7 @@ function buildDeck(id,conFuera){ // conFuera: también las cartas que se sacaron
   const en=esMix(id)?new Set(mixIds(id)):null;
   if(esHechos(id))return LIBS.hechos.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera))
     .map((t,i)=>({id:i,key:t.id,he:true,t:catNombre(t.mazo),a:t.titulo,y:t.anio,tit:t.titular,decir:t.decir||null,dato:t.dato,voz:t.voz||null,foto:t.foto||null,sk:"h:"+t.id,mz:t.mazo}));
-  if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera)&&!t.pendiente&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
+  if(esFrases(id))return LIBS.frases.temas.filter(t=>(esTodos(id)||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera&&!(soloEs()&&t.traduccion))&&!t.pendiente&&t.youtube&&t.corta!=null&&!(t.verificacion&&t.verificacion.ok===false))
     .map((t,i)=>({id:i,key:t.id,fr:true,t:t.frase,a:t.quien,y:t.anio,yt:t.youtube,desde:t.desde||0,corta:t.corta,hasta:t.hasta,sk:"f:"+t.id,mz:t.mazo,ctx:t.contexto,tr:t.traduccion,q2:t.pregunta||"quién lo dijo"}));
   const deck=LIBS.musica.temas.filter(t=>(id===TODOS||(en?en.has(t.mazo):t.mazo===id))&&(conFuera||!t.fuera)&&(t.spotify||t.youtube));
   const vistos=new Set(); // en "todos" un mismo tema puede estar en dos mazos
@@ -1609,12 +1613,13 @@ function viewSetup(){
     ${EQ()?`<div class="opt"><label>Quiénes juegan (tocá para sumar o sacar; tocá a alguien en su equipo para pasarlo al otro)</label>${grilla("eqj",u=>{const t=enEquipo(u);return t<0?null:{color:PCOLORS[t],badge:esc((setup.names[t]||"").trim().replace(/^Equipo /,"")[0]||t+1)}},"eqotro")}</div><div><button class="btn small" data-act="eqarmar">Armar equipos parejos</button> <span class="soft" style="font-size:13px">según el ranking; los que no tienen partidas, al azar</span></div>`:""}
     ${setup.names.length<8?`<div><button class="btn small" data-act="add">+ Sumar ${EQ()?"equipo":"jugador"}</button></div>`:""}
     `}
-    <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span></div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
+    <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span>${(n=>SONGS.length<n*setup.target?`<span class="pocas">Son pocas cartas para ${n} ${EQ()?"equipos":"jugadores"}: se pueden repetir. Sumá otro mazo.</span>`:"")(Math.max(2,setup.names.length))}</div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
     <div class="opts">
       ${cv?"":`<div class="opt"><label>Campeonato</label><div class="stepper" role="radiogroup" aria-label="Campeonato">${[[0,"No"],[3,"3 partidas"],[5,"5"],[7,"7"]].map(([n,t])=>`<button class="btn small ${(setup.camp||0)===n?"sel":""}" role="radio" aria-checked="${(setup.camp||0)===n}" data-act="campn" data-v="${n}">${t}</button>`).join("")}</div><small class="soft" style="font-size:12px;max-width:300px">${setup.camp?"3 puntos al que gana, 2 al segundo, 1 al tercero y nada al último. Al final, el campeón.":"Varias partidas seguidas, con tabla de puntos y campeón"}</small></div>`}
       <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
+      ${FR()||SONGS.some(s=>s.fr)?`<div class="opt"><label>Idioma de las frases</label><div class="stepper">${[["es","Solo en castellano"],["todos","Todos los idiomas"]].map(([v,t])=>`<button class="btn small ${soloEs()===(v==="es")?"sel":""}" data-act="idioma" data-v="${v}" aria-pressed="${soloEs()===(v==="es")}">${t}</button>`).join("")}</div></div>`:""}
       <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
       <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}</div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
@@ -2815,6 +2820,7 @@ document.addEventListener("click",e=>{
     case "leer":if(state&&state.card!=null)leerHecho(song(state.card),true);break;
     case "ambgame":abrirVol(b);break
     case "voz":try{localStorage.setItem(VOZ_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}if(b.dataset.v!=="1")callar();render();break;
+    case "idioma":ponerIdioma(b.dataset.v);useMazo(MAZO);render();break;
     case "espon":try{localStorage.setItem(ESP_KEY,b.dataset.v==="1"?"si":"no")}catch(e){}render();break;
     case "cerca":darCarta(+b.dataset.pid);render();break;
     case "cambio":abrirCambio();break;
