@@ -53,7 +53,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 @media (max-aspect-ratio:9/10){#mesa-fx[data-f="autocine"]{background-image:url(fondos/autocine-alto.jpg?v=1)}}
 #mesa-fx[data-f="luna"]{background:url(fondos/luna-foto.jpg?v=1) center bottom/cover #000}
 #mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center bottom/cover #04060A}
-#mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=1) center bottom/cover #0A0504}
+#mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=2) center bottom/cover #0A0504}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
 #mesa-fx[data-f="guirnaldas"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx[data-f="fogon"]{background:url(fondos/fogon-foto.jpg?v=1) center bottom/cover #03070F}
@@ -364,7 +364,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="autocine"]{background:url(fondos/autocine-mini.webp?v=1) center/cover #04070E}
 .fsw i[data-f="luna"]{background:url(fondos/luna-tierra.webp?v=1) 74% 18%/36% no-repeat,url(fondos/luna-foto.jpg?v=1) 30% 88%/190% #000}
 .fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center 72%/150% #04060A}
-.fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=1)}
+.fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=2)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
 .fsw i[data-f="halloween"]{background-image:url(fondos/halloween-foto.jpg?v=1)}
 .fsw i[data-f="jazz"]{background-image:url(fondos/jazz-foto.jpg?v=1);background-color:#1A0F0C}
@@ -2789,11 +2789,7 @@ function tren(fx){
   const lluvia=[...Array(120)].map(()=>({x:R()*1600,y:160+R()*300,v:900+R()*500,l:26+R()*40,a:.04+R()*.09}));
   const gotas=[...Array(380)].map(()=>{const[x,y]=donde();return[x,y,.5+R()*1.2,.05+R()*.15]});
   const corre=[...Array(20)].map(()=>({p:donde(),s:R()*6,d:2.6+R()*4,l:40+R()*80}));
-  let salto=R()*30,sacudon=0;const mz=mozo(),pas=figura("fondos/tren-pasajeros.webp?v=1",400,296,10,200,292);
-  // dos pasajeros toman el té; el velador de su mesa sigue prendido aun en el túnel
-  const pasajeros=(g,t,golpe,oscuro)=>{const cel=innerWidth<innerHeight*.9,[X,Y,z]=cel?[800,846,1.02]:[1325,862,1.5],k=1-.42*oscuro,gris=(...v)=>`rgb(${v.map(x=>x*k|0)})`,vy=Y-221*z,late=1+.04*sen(t*5.3)+.03*sen(t*11);
-    sombraPiso(g,X,Y-9*z,205*z,14*z,.7);pas.dibuja(g,Math.floor(t*24)%118,X+golpe*.6,Y,z,1,q=>{caida(q,Y-290*z,Y,gris(112,96,86),gris(98,82,74),gris(66,56,52));foco(q,X,vy,215*z,"255,176,100",.5*late);for(const x of[1166,1533])foco(q,x,215,400,"255,170,95",.3-.15*oscuro)});
-    g.globalCompositeOperation="lighter";halo(g,X+2,vy,120*z,"255,180,100",.17*late);halo(g,X+2,vy,30*z,"255,220,160",.3*late);g.globalCompositeOperation="source-over"};
+  let salto=R()*30,sacudon=0;const mz=mozo();
   // de vez en cuando se cruza otro tren o entran en un túnel; se turnan y nunca van juntos
   let cruce=null,faltaCruce=24,turno=0;const TUN=6.4,OTRO=3.9,coche=1500;
   // el otro tren: vagones con las ventanas prendidas y pasajeros a contraluz, ya corridos por la velocidad
@@ -2866,7 +2862,7 @@ function tren(fx){
     // adentro: las lámparas tiemblan apenas con las juntas de la vía (mismo ritmo que el sonido) y la luz de afuera barre las mesas
     [66,432,799,1166,1533].forEach((x,i)=>{const k=1+.05*sen(t*1.3+i*2)+.03*sen(t*7.1+i)-.14*sacudon*(.5+.5*sen(i*3+Math.floor(t/1.4815)))+.25*oscuro;halo(g,x,212,150,"255,170,85",.2*k);halo(g,x,210,34,"255,215,150",.26*k)});
     if(barrido){g.save();g.translate(bx,520);g.scale(1,.3);halo(g,0,0,300,"255,215,150",Math.min(.1,barrido)*Math.min(1,bx/200,(1600-bx)/200));g.restore()}
-    g.globalCompositeOperation="source-over";pasajeros(g,t,sacudon*sen(t*31),oscuro);mz.pasa(d,sacudon*sen(t*31),g,oscuro);
+    g.globalCompositeOperation="source-over";mz.pasa(d,sacudon*sen(t*31),g,oscuro);
   });
   fx.mozo=mz.ya;fx.cruce=(tunel,u=0)=>{cruce={tunel,u}};fx.salto=n=>{salto+=n};fx.faltaPaso=()=>43-(performance.now()/1000+salto)%43;arranca();
 }
