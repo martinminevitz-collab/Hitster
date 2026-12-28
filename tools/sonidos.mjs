@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, carnaval, recital, boliche, guirnaldas).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, carnaval, recital, boliche, jazz, guirnaldas).
  * cancha y carnaval parten de una grabación generada (tools/sonidos-base). El resto se fabrica acá: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|carnaval|recital|boliche|guirnaldas …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|carnaval|recital|boliche|jazz|guirnaldas …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -143,6 +143,8 @@ const HACER = {
   recital() { return enBucle("recital", { ini: .1, dura: 19.4, cruce: 2, alto: 160, empareja: .6 }); },
   /* boliche: música electrónica suave (Higgsfield), 20 compases justos a 120. Se le saca el grave, que retumba */
   boliche() { return enBucle("boliche", { ini: 1.68, dura: 39.95, cruce: .02, alto: 190, veces: 2 }); },
+  /* club de jazz: piano, contrabajo y batería (Higgsfield), 12 compases justos a 90 */
+  jazz() { return enBucle("jazz", { ini: 10.08, dura: 32.036, cruce: .05, alto: 140, empareja: .35 }); },
   /* guirnaldas: guitarra de patio (Higgsfield), 10 compases justos a 80 */
   guirnaldas() { return enBucle("guirnaldas", { ini: 3.68, dura: 29.963, cruce: .09, alto: 100, empareja: .45 }); },
   /* vagón: el ronroneo grave, las juntas de las vías (ta-tán… ta-tán) y la lluvia en la ventanilla */
