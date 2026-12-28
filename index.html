@@ -58,10 +58,9 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f="fogon"]{background:url(fondos/fogon-foto.jpg?v=1) center bottom/cover #03070F}
 #mesa-fx[data-f="navidad"]{background:url(fondos/navidad-foto.jpg?v=1) center bottom/cover #071226}
 #mesa-fx[data-f="navidad"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
-#mesa-fx .copo{position:absolute;top:-3%;border-radius:50%;background:#fff;animation:fx-nieva var(--t) linear var(--d) infinite;will-change:transform}
-@keyframes fx-nieva{0%{transform:translate(0,0)}25%{transform:translate(calc(var(--x)*1px),27vh)}50%{transform:translate(0,54vh)}75%{transform:translate(calc(var(--x)*-1px),81vh)}100%{transform:translate(0,108vh)}}
 /* Papá Noel cruza el cielo y Mamá Noel sale de la casita a dejar un regalo (medidas de fondos/navidad-foto.jpg: 1600 de ancho, con el 0 de alto donde empieza la foto; arriba hay 300 más de cielo para pantallas cuadradas) */
-#mesa-fx .noel{position:absolute;inset:0;width:100%;height:100%}
+#mesa-fx .noel{position:absolute;inset:0;overflow:hidden}#mesa-fx .pz{position:absolute;left:0;top:0;width:0;height:0}#mesa-fx svg.pz{width:1px;height:1px;overflow:visible}
+#mesa-fx .noel :is(.trineo,.mama,.duende,.dormilon,.rezongo,.trabado,.tiznado){display:none}#mesa-fx .noel[data-q="trineo"] .trineo,#mesa-fx .noel[data-q="mama"] .mama,#mesa-fx .noel[data-q="duende"] .duende,#mesa-fx .noel[data-q="dormilon"] .dormilon,#mesa-fx .noel[data-q="rezongo"] .rezongo,#mesa-fx .noel[data-q="chimenea"] :is(.trabado,.tiznado){display:block}
 #mesa-fx .noel *{transform-box:view-box;transform-origin:0 0}
 #mesa-fx .trineo,#mesa-fx .mama,#mesa-fx .adentro,#mesa-fx .cosa{opacity:0}
 #mesa-fx .vuela .tranco{animation:fx-atras .3s ease-in-out infinite alternate}#mesa-fx .vuela .tranco.adel{animation-name:fx-adel}@keyframes fx-atras{to{transform:rotate(-42deg)}}@keyframes fx-adel{to{transform:rotate(40deg)}}
@@ -73,15 +72,15 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 @keyframes fx-pata{from{transform:rotate(13deg)}to{transform:rotate(-15deg)}}
 #mesa-fx .vuela .brinca{animation:fx-reno .3s ease-in-out infinite alternate}@keyframes fx-reno{from{transform:translateY(-14px)}to{transform:translateY(12px)}}
 #mesa-fx .chispa{animation:fx-chispa 1.1s ease-in-out infinite alternate}@keyframes fx-chispa{from{opacity:.1}to{opacity:1}}
-#mesa-fx .hoja{transform-box:fill-box!important}
+#mesa-fx .hoja{transform-origin:338.8px 0!important}
 #mesa-fx .anda .pie.tras{animation-name:fx-ptras}#mesa-fx .anda .pie.del{animation-name:fx-pdel}@keyframes fx-ptras{0%,100%{transform:rotate(0)}25%{transform:rotate(calc(var(--g)/2))}50%{transform:rotate(calc(var(--g) - var(--f)))}}@keyframes fx-pdel{0%,100%{transform:rotate(0)}25%{transform:rotate(calc(var(--f) - var(--g)/2))}50%{transform:rotate(calc(var(--f) - var(--g)))}75%{transform:rotate(calc(var(--f) - var(--g)/2))}}
 #mesa-fx .rezongo.furioso .paso{animation:fx-furia .16s ease-in-out infinite alternate}@keyframes fx-furia{from{transform:translateY(0) rotate(-1.2deg)}to{transform:translateY(-4px) rotate(1.2deg)}}
 /* caminata: --pt es lo que dura un paso (lo calcula pasoDe según la distancia). Cada pierna cruza a la otra: una apoya y va para atrás mientras la otra se levanta y pasa adelante */
 #mesa-fx .anda .paso{animation:fx-sube calc(var(--pt,.5s)/2) ease-out infinite alternate}@keyframes fx-sube{to{transform:translateY(-2.8px)}}#mesa-fx .anda .tras{animation:fx-tras calc(var(--pt,.5s)*2) linear infinite}#mesa-fx .anda .del{animation:fx-del calc(var(--pt,.5s)*2) linear infinite}
 @keyframes fx-tras{0%,100%{transform:rotate(0)}25%{transform:translateY(-26px) rotate(calc(var(--g,42deg)/-2))}50%{transform:translateY(var(--h,0px)) rotate(calc(var(--g,42deg)*-1))}}@keyframes fx-del{0%,100%{transform:rotate(0)}25%{transform:translateY(-10px) rotate(calc(var(--g,42deg)/2))}50%{transform:translateY(-14px) rotate(var(--g,42deg))}75%{transform:translateY(-26px) rotate(calc(var(--g,42deg)/2))}}#mesa-fx .tiznado{--g:32deg}
 #mesa-fx .mama.arma .paso{animation:fx-trote .4s ease-in-out infinite alternate}@keyframes fx-trote{from{transform:translateY(0) rotate(1deg)}to{transform:translateY(-2.5px) rotate(-1.5deg)}}#mesa-fx .anda .fp{animation:fx-fp calc(var(--pt,.5s)*2) ease-in-out infinite}#mesa-fx .anda .fp.b{animation-delay:calc(var(--pt,.5s)*-1)}@keyframes fx-fp{0%,50%,100%{transform:none}25%{transform:translateY(-22px)}}#mesa-fx .anda .vaiven{animation:fx-vaiven var(--pt,.5s) ease-in-out infinite alternate}@keyframes fx-vaiven{from{transform:rotate(-1.3deg)}to{transform:rotate(1.3deg)}}
-#mesa-fx .noel .brazo{display:none}#mesa-fx [data-b="frente"] .frente,#mesa-fx [data-b="tira"] .tira{display:inline}#mesa-fx [data-b="lleva"] .lleva,#mesa-fx [data-b="shh"] .shh,#mesa-fx [data-b="baja"] .baja,#mesa-fx [data-b="chau"] .chau{display:inline}
-#mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:inline}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
+#mesa-fx .noel .brazo{display:none}#mesa-fx [data-b="frente"] .frente,#mesa-fx [data-b="espalda"] .espalda,#mesa-fx [data-b="tira"] .tira{display:block}#mesa-fx .enlamano{display:none}#mesa-fx .conregalo .enlamano{display:block}#mesa-fx [data-b="lleva"] .lleva,#mesa-fx [data-b="shh"] .shh,#mesa-fx [data-b="baja"] .baja,#mesa-fx [data-b="chau"] .chau{display:block}
+#mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:block}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
 #mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="luna"],[data-f="mar"],[data-f="autocine"],[data-f="carnaval"],[data-f="halloween"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
@@ -1908,7 +1907,7 @@ function ambiente(){
 }
 setInterval(ambiente,200);
 /* Efectos de las animaciones (sonidos/fx): suenan junto con el fondo, con el mismo volumen, y se callan cuando hay una canción o una voz */
-const FX_DE={navidad:["jojojo","cascabeles","ronquido1","ronquido2","ronquido3","rezongo1","rezongo2","rezongo3","nieve1","nieve2","nieve3","nieve4","nieve5","nieve6","puerta"],halloween:["susurro1","susurro2","susurro3","risita","risita2","paso","grunido"]};
+const FX_DE={navidad:["jojojo","cascabeles","ronquido1","ronquido2","ronquido3","rezongo1","rezongo2","rezongo3","nieve1","nieve2","nieve3","nieve4","nieve5","nieve6","puerta"],"anio-nuevo":["chin"],halloween:["susurro1","susurro2","susurro3","risita","risita2","paso","grunido"]};
 function fxSalida(x){if(!amb.fxg){amb.fxg=x.createGain();amb.fxg.gain.value=0;amb.fxg.connect(x.destination)}return amb.fxg}
 function fxNivel(x,v){const g=fxSalida(x).gain;g.cancelScheduledValues(x.currentTime);g.setTargetAtTime(v,x.currentTime,v?.2:.08)}
 function cargarFx(n){const f=amb.fx||(amb.fx={}),x=amb.ctx;if(!f[n])f[n]=fetch("sonidos/fx/"+n+".mp3?v=1").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>f[n]=b).catch(()=>{setTimeout(()=>{delete f[n]},20000)})}
@@ -1926,7 +1925,7 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML=f==="navidad"?fxNoel()+fxNieve():"";if(f==="navidad")noelVivo(fx.querySelector(".noel"));if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="luna")luna(fx);if(f==="mar")mar(fx);if(f==="autocine")autocine(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
+  fx.dataset.f=f;fx.innerHTML="";if(f==="navidad"&&!reduce){const n=armarNoel(fxNoel());fx.append(n);nieva(fx);noelVivo(n)}if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="luna")luna(fx);if(f==="mar")mar(fx);if(f==="autocine")autocine(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 function sobreFoto(fx,abajo,dibuja){
@@ -2155,10 +2154,11 @@ function fxNoel(){
   const trineo=`<g class="trineo"><g transform="scale(.88)">${chispas}<path d="M2-46Q80-6 203 8L548 11M2-44Q66 8 203 15" stroke="#3a2417" stroke-width="1.8" fill="none"/>${[0,1,2,3].map(n=>galopa(92+n*115,(n*.17).toFixed(2))).join("")}<g transform="translate(-150 -110) scale(.23) translate(-300 -70)">${T(0,[[301,70],[540,70],[540,250],[590,268],[631,250],[628,165],[640,112],[640,70],[1239,70],[1239,870],[301,870]])}${mueve("mano",592,258,T(0,mano))}</g></g></g>`;
   const casa=`<g class="adentro"><path d="M339 496H382V604L339 606z" fill="url(#noel-luz)"/></g><g class="hoja"><image href="fondos/navidad-puerta.jpg?v=1" x="338.8" y="495.9" width="44.1" height="110" preserveAspectRatio="none"/></g>`;
   // --- Mamá Noel ---
+  const E=hoja("espalda",384,768,0,[0,384]),pie=(b,f)=>`<g class="fp${b}">${f}</g>`;
   const M=hoja("mama",400,745,85,[90,575,1060]);
   const anda=(cel,dx)=>{const p=L=>L.map(([a,b])=>[a+dx,b]);return piernas(295+dx,590,"#1a0e0a",[p([[205,745],[250,745],[300,600],[270,600]]),M(cel,p([[186,727],[225,731],[262,738],[266,830],[130,830],[130,760],[180,745]]))],[p([[333,745],[380,745],[320,600],[290,600]]),M(cel,p([[322,742],[388,737],[402,775],[470,800],[470,830],[315,830],[322,770]]))])+M(cel,p([[91,86],[485,86],[485,700],[446,720],[410,728],[385,732],[330,738],[255,734],[190,722],[150,714],[125,700],[91,700]]))};
   const Mf=()=>`<g class="fp">${M(2,[[1191,713],[1265,713],[1265,829],[1191,829]])}</g><g class="fp b">${M(2,[[1273,713],[1342,713],[1342,829],[1273,829]])}</g>`,Mc=()=>M(2,[[1151,86],[1367,86],[1459,428],[1459,553],[1417,553],[1431,649],[1439,656],[1439,706],[1403,725],[1331,733],[1203,733],[1131,729],[1094,708],[1094,649],[1178,399],[1174,335],[1196,299],[1200,251],[1167,236]]),Ma=()=>M(2,[[1340,255],[1367,264],[1396,321],[1459,442],[1459,553],[1417,549],[1383,499],[1377,442],[1354,385],[1344,321]]); // el brazo bajo de un lado, espejado, sirve para el otro
-  const mama=`<g class="mama">${sombra(26)}<g class="paso">${pose("baja",.15,290,818,anda(0,0))}${pose("lleva",.15,755,818,anda(1,465))}${pose("frente",.15,1267,820,Mf()+mueve("vaiven",1267,734,Mc()+`<g transform="translate(2536 0) scale(-1 1)">${Ma()}</g>`))}${pose("tira",.15,1267,820,Mf()+Mc()+mueve("lanza",1196,268,M(2,[[1061,86],[1151,86],[1151,165],[1167,236],[1183,239],[1200,248],[1210,264],[1209,282],[1199,302],[1183,331],[1173,335],[1131,324],[1061,267]])+`<circle class="enmano" cx="1104" cy="120" r="34" fill="#F4F8FF" opacity="0"/>`))}${pose("chau",.15,1267,820,M(2,[[1147,86],[1459,86],[1459,829],[1061,829],[1061,242],[1100,232],[1146,236]])+mueve("mano",1105,232,M(2,[[1061,86],[1147,86],[1146,236],[1100,244],[1061,242]])))}</g></g>`;
+  const mama=`<g class="mama">${sombra(26)}<g class="paso">${pose("baja",.15,290,818,anda(0,0))}${pose("lleva",.15,755,818,anda(1,465))}${pose("frente",.15,1267,820,Mf()+mueve("vaiven",1267,734,Mc()+`<g transform="translate(2536 0) scale(-1 1)">${Ma()}</g><g class="enlamano"><image href="fondos/nav-regalo.webp?v=1" x="1362" y="524" width="136" height="162"/></g>`))}${pose("espalda",.15,193,754,pie("",E(0,[[110,655],[186,655],[186,768],[110,768]]))+pie(" b",E(0,[[186,655],[275,655],[275,768],[186,768]]))+mueve("vaiven",193,669,E(0,[[1,0],[383,0],[383,669],[1,669]])))}${pose("tira",.15,1267,820,Mf()+Mc()+mueve("lanza",1196,268,M(2,[[1061,86],[1151,86],[1151,165],[1167,236],[1183,239],[1200,248],[1210,264],[1209,282],[1199,302],[1183,331],[1173,335],[1131,324],[1061,267]])+`<circle class="enmano" style="opacity:0" cx="1104" cy="120" r="34" fill="#F4F8FF"/>`))}${pose("chau",.15,1267,820,M(2,[[1147,86],[1459,86],[1459,829],[1061,829],[1061,242],[1100,232],[1146,236]])+mueve("mano",1105,232,M(2,[[1061,86],[1147,86],[1146,236],[1100,244],[1061,242]])))}</g></g>`;
   const regalo=`<image href="fondos/nav-regalo.webp?v=1" x="-13" y="-30" width="26" height="31"/>`;
   // --- muñeco de nieve, en tres partes ---
   const N=hoja("muneco",895,1150,225,[345]),muneco=`<g class="cosa muneco">${sombra(30)}${[["m1",[[346,940],[1239,940],[1239,1375],[346,1375]]],["m2",[[346,500],[600,500],[600,690],[965,690],[985,500],[1239,500],[1239,800],[1030,850],[1000,965],[590,965],[560,850],[346,800]]],["m3",[[570,225],[960,225],[975,700],[740,705],[596,712],[596,600],[570,500]]]].map(([c,p])=>`<g class="${c}"><g transform="scale(.09) translate(-800 -1362)">${N(0,p)}</g></g>`).join("")}</g>`;
@@ -2177,9 +2177,33 @@ function fxNoel(){
   // --- Papá Noel suelto: trabado en la chimenea y todo tiznado ---
   const P=hoja("papa",410,700,120,[115,610,1130]);
   const trabado=`<g class="cosa trabado"><g transform="scale(.165) translate(-318 -405)">${P(0,[[215,121],[430,121],[438,262],[480,272],[524,262],[524,819],[116,819],[116,272],[165,276],[214,262]])}${mueve("mano",165,262,P(0,[[116,121],[213,121],[213,262],[165,276],[116,272]]))}${mueve("mano",480,258,P(0,[[431,121],[524,121],[524,262],[480,272],[438,262]]),"animation-delay:-.35s")}</g></g>`;
-  const tiznado=`<g class="cosa tiznado">${sombra(26)}<g class="paso">${pose("baja",.145,1290,812,piernas(1296,530,"#33060c",[[[1198,562],[1290,664],[1340,574],[1340,490],[1215,490]],P(2,[[1190,560],[1337,574],[1290,664],[1270,819],[1131,819],[1131,640]])],[[[1290,664],[1340,650],[1386,580],[1375,490],[1240,490],[1258,600]],P(2,[[1337,577],[1376,577],[1394,600],[1400,660],[1470,740],[1470,819],[1270,819],[1290,664]])])+P(2,[[1131,121],[1539,121],[1539,560],[1412,571],[1390,573],[1330,575],[1290,570],[1220,560],[1155,546],[1131,548]]))}${pose("chau",.145,812,812,P(1,[[735,121],[1019,121],[1019,819],[611,819],[611,285],[665,288],[710,268],[735,180]])+mueve("mano",670,275,P(1,[[611,121],[735,121],[735,180],[710,268],[665,288],[611,285]])))}</g></g>`;
+  const tiznado=`<g class="cosa tiznado">${sombra(26)}<g class="paso">${pose("baja",.145,1290,812,piernas(1296,530,"#33060c",[[[1198,562],[1290,664],[1340,574],[1340,490],[1215,490]],P(2,[[1190,560],[1337,574],[1290,664],[1270,819],[1131,819],[1131,640]])],[[[1290,664],[1340,650],[1386,580],[1375,490],[1240,490],[1258,600]],P(2,[[1337,577],[1376,577],[1394,600],[1400,660],[1470,740],[1470,819],[1270,819],[1290,664]])])+P(2,[[1131,121],[1539,121],[1539,560],[1412,571],[1390,573],[1330,575],[1290,570],[1220,560],[1155,546],[1131,548]]))}${pose("chau",.145,812,812,P(1,[[735,121],[1019,121],[1019,819],[611,819],[611,285],[665,288],[710,268],[735,180]])+mueve("mano",670,275,P(1,[[611,121],[735,121],[735,180],[710,268],[665,288],[611,285]])))}${pose("frente",.145,812,812,pie("",P(1,[[611,540],[808,540],[808,819],[611,819]]))+pie(" b",P(1,[[808,540],[1019,540],[1019,819],[808,819]]))+mueve("vaiven",812,560,P(1,[[735,121],[1019,121],[1019,540],[950,562],[830,573],[790,573],[670,560],[611,540],[611,285],[665,288],[710,268],[735,180]])+mueve("mano",670,275,P(1,[[611,121],[735,121],[735,180],[710,268],[665,288],[611,285]]))))}${pose("espalda",.137,578,751,pie("",E(1,[[450,470],[578,470],[578,768],[450,768]]))+pie(" b",E(1,[[578,470],[706,470],[706,768],[578,768]]))+mueve("vaiven",578,480,E(1,[[385,0],[767,0],[767,486],[385,486]])))}</g></g>`;
   const humo=[[-9,0,11],[8,-3,12],[0,-12,14],[-14,-15,9],[14,-17,9]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r*1.5}" fill="url(#noel-humo)"/>`).join("");
   return `<svg class="noel" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><defs><clipPath id="noel-techo"><path d="M0-300H1600V349H356Q336 356 316 349H0z"/></clipPath><radialGradient id="noel-humo"><stop offset="0" stop-color="#8F92A8" stop-opacity=".75"/><stop offset=".5" stop-color="#8F92A8" stop-opacity=".4"/><stop offset="1" stop-color="#8F92A8" stop-opacity="0"/></radialGradient><linearGradient id="noel-luz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9812F"/><stop offset=".55" stop-color="#FFCB74"/><stop offset="1" stop-color="#D98E3C"/></linearGradient>${recortes}</defs><g transform="translate(0 300)"><g class="huellas"></g>${trineo}<g clip-path="url(#noel-techo)">${trabado}</g><g class="cosa borde">${[[318.5,350,2.6,1.7],[324,351.6,4.6,1.7],[332,352.6,6,1.5],[341,352.4,6,1.6],[349,351.4,4.4,1.8],[354,349.8,2.6,1.7]].map(([x,y,a,b])=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="#8A97AC"/>`).join("")}</g><g class="cosa humo">${humo}</g>${arbolito}${casa}${tiznado}${dormilon}${duende}${rezongo}${globo}<g class="cosa regalito">${sombra(15)}${regalo}</g>${muneco}${mama}<circle class="cosa bola" r="8" fill="#F4F8FF"/><g class="cosa plaf">${[[0,0,30],[-26,10,17],[24,14,19],[8,-24,17],[-18,-20,14],[34,-12,11],[-40,-8,8],[4,34,13],[-14,30,9],[46,24,7],[-34,34,6],[26,-36,7]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#EDF3FF"/>`).join("")}</g><g class="cosa polvo">${[[-14,0,6],[0,-6,8],[14,0,6],[-6,-14,4],[9,-15,4],[-22,-7,3],[23,-8,3]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#EDF3FF"/>`).join("")}</g></g></svg>`;
+}
+/* Pasa el dibujo de arriba a piezas sueltas: cada recorte queda ya pintado en su propio lienzo chico y la placa de video solo lo mueve.
+   Con todo en un SVG el navegador volvía a recortar las fotos en cada cuadro y se trababa, sobre todo con el duende. */
+function armarNoel(txt){
+  const t=document.createElement("div");t.innerHTML=txt;const svg=t.firstChild,raiz=svg.querySelector(":scope>g"),fotos={},NS="http://www.w3.org/2000/svg";
+  const vista=Math.max(innerWidth/1600,innerHeight/1200)*Math.min(2,devicePixelRatio||1),CERCA=/trineo|trabado|hoja|robado|apagado/;
+  const foto=u=>fotos[u]||(fotos[u]=(async()=>{const im=new Image();im.src=u;await im.decode();return im})());
+  const viste=(d,e)=>{d.setAttribute("class",("pz "+(e.getAttribute("class")||"")).trim());if(e.getAttribute("style"))d.style.cssText=e.getAttribute("style");return d};
+  const pasa=(e,k)=>{
+    if(e.tagName==="image"){const c=viste(document.createElement("canvas"),e),n=a=>+e.getAttribute(a),X=n("x"),Y=n("y"),W=n("width"),H=n("height"),id=(e.getAttribute("clip-path")||"").match(/#(\w+)/);
+      const P=id?svg.querySelector("#"+id[1]+" polygon").getAttribute("points").split(" ").map(p=>p.split(",").map(Number)):[[X,Y],[X+W,Y],[X+W,Y+H],[X,Y+H]];
+      const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x=Math.max(X,Math.min(...xs)),y=Math.max(Y,Math.min(...ys)),w=Math.min(X+W,Math.max(...xs))-x,h=Math.min(Y+H,Math.max(...ys))-y;
+      c.width=c.height=1;Object.assign(c.style,{left:x+"px",top:y+"px",width:w+"px",height:h+"px"});
+      foto(e.getAttribute("href")).then(im=>{const q=Math.min(im.naturalWidth/W,k*vista*1.15);c.width=Math.max(1,Math.ceil(w*q));c.height=Math.max(1,Math.ceil(h*q));const g=c.getContext("2d");g.imageSmoothingQuality="high";g.scale(c.width/w,c.height/h);g.translate(-x,-y);g.beginPath();P.forEach(p=>g.lineTo(...p));g.closePath();g.clip();g.drawImage(im,X,Y,W,H)}).catch(()=>{});
+      return c}
+    if(!e.querySelector("image")){const v=viste(document.createElementNS(NS,"svg"),e),n=e.cloneNode(true);n.removeAttribute("class");n.removeAttribute("style");v.append(n);return v}
+    const d=viste(document.createElement("div"),e),m=e.transform.baseVal.consolidate(),rec=(e.getAttribute("clip-path")||"").match(/#([\w-]+)/);
+    if(m){const a=m.matrix;d.style.transform=`matrix(${a.a},${a.b},${a.c},${a.d},${a.e},${a.f})`;k*=Math.sqrt(Math.abs(a.a*a.d-a.b*a.c))}
+    if(rec)d.style.clipPath=`path("${svg.querySelector("#"+rec[1]+" path").getAttribute("d")}")`;
+    for(const h of e.children)d.append(pasa(h,k));return d};
+  const caja=document.createElement("div"),esc=document.createElement("div"),def=document.createElementNS(NS,"svg");caja.className="noel";esc.className="pz";def.setAttribute("class","pz");def.append(...svg.querySelectorAll("radialGradient,linearGradient"));esc.append(def);
+  for(const h of raiz.children)esc.append(pasa(h,CERCA.test(h.getAttribute("class")||h.innerHTML.slice(0,40))?1:2.35));caja.append(esc);
+  const mide=()=>{const W=caja.clientWidth||innerWidth,H=caja.clientHeight||innerHeight,k=Math.max(W/1600,H/1200);esc.style.transform=`translate(${(W-1600*k)/2}px,${H-900*k}px) scale(${k})`};mide();new ResizeObserver(mide).observe(caja);
+  caja.lista=Promise.allSettled(Object.values(fotos));return caja;
 }
 /* Papá Noel: recorridos posibles. k = tamaño, s = segundos, p = curva (4 puntos, en las medidas del fondo); si va para la izquierda se da vuelta solo */
 const RUTAS={
@@ -2202,7 +2226,7 @@ function volar(svg,cual){
   }
   let ant=null;const K=P.map((p,i)=>{const h=P[Math.max(0,i-1)],n=P[Math.min(N,i+1)];let an=Math.atan2(s*(n[1]-h[1]),s*(n[0]-h[0]))*180/Math.PI;
     if(ant!==null){while(an-ant>180)an-=360;while(an-ant<-180)an+=360}ant=an;return{transform:`translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px) rotate(${an.toFixed(1)}deg) scale(${s*R.k},${R.k})`,opacity:1}});
-  const tr=svg.querySelector(".trineo"),v=tr.animate(K,{duration:R.s*1000});tr.classList.add("vuela");v.addEventListener("finish",()=>tr.classList.remove("vuela"));const lejos=R.k<.6?.45:1;efecto("cascabeles",.8*lejos,800);setTimeout(()=>{if(svg.isConnected)efecto("jojojo",.8*lejos,800)},R.s*(R.rulo?560:420));return v; // al terminar vuelve a quedar oculto
+  svg.dataset.q="trineo";const tr=svg.querySelector(".trineo"),v=tr.animate(K,{duration:R.s*1000});tr.classList.add("vuela");v.addEventListener("finish",()=>tr.classList.remove("vuela"));const lejos=R.k<.6?.45:1;efecto("cascabeles",.8*lejos,800);setTimeout(()=>{if(svg.isConnected)efecto("jojojo",.8*lejos,800)},R.s*(R.rulo?560:420));return v; // al terminar vuelve a quedar oculto
 }
 /* Don Rezongo, el vecino cascarrabias: cada vez hace una cosa distinta */
 const REZONGO=["roba","luces","suyo"];
@@ -2222,9 +2246,10 @@ function huellas(svg,a,b,ms,pt,vivo,reno){
     for(const m of reno?[-26,24]:[0]){const la=(i%2?1:-1)*(reno?5:4.4)*k,L=(reno?3.6:8)*k,A=(reno?2.8:3.5)*k,e=document.createElementNS("http://www.w3.org/2000/svg","g");
       e.setAttribute("transform",`matrix(${ux*L} ${uy*L*.38} ${-uy*A} ${ux*A*.38} ${x-uy*la+ux*m*k} ${y+(ux*la+uy*m*k)*.38})`);
       e.innerHTML=reno?'<ellipse rx="1.15" ry="1.2" fill="#C3D0EA" opacity=".4"/><ellipse rx=".85" ry=".85" fill="#1B2A4C" opacity=".72"/>':'<ellipse rx="1.12" ry="1.3" fill="#C3D0EA" opacity=".38"/><ellipse cx=".3" rx=".66" ry=".95" fill="#1B2A4C" opacity=".7"/><ellipse cx="-.62" rx=".32" ry=".74" fill="#1B2A4C" opacity=".7"/>';
-      capa.append(e);const v=e.animate([{opacity:0},{opacity:1,offset:.004},{opacity:.9,offset:.6},{opacity:0}],45000);v.onfinish=()=>e.remove()}
+      capa.append(e);for(let j=1;j<=6;j++)setTimeout(()=>j<6?e.style.opacity=1-j/6:e.remove(),24000+j*3000)}
   },(i+.5)*pt)}
 async function sorpresa(svg,que,vivo,cosa){
+  svg.dataset.q=que;
   const $=c=>svg.querySelector(c),T=([x,y,k,s=1])=>`translate(${x}px,${y}px) scale(${k*s},${k})`,espera=ms=>new Promise((ok,no)=>setTimeout(()=>vivo()?ok():no(new Error("fin")),ms));
   const anima=(c,K,ms,easing="linear")=>$(c).animate(K,{duration:ms,easing,fill:"forwards"}),ver=(c,a,ms=1)=>anima(c,[{opacity:a},{opacity:a}],ms);
   // caminata: s=-1 mira para la izquierda
@@ -2250,7 +2275,7 @@ async function sorpresa(svg,que,vivo,cosa){
     anima(".trabado",[{opacity:1,transform:arriba(350)},{opacity:1,transform:arriba(340)},{opacity:1,transform:arriba(412)}],650,"ease-in");await espera(560);
     anima(".humo",[{opacity:.9,transform:`translate(${x}px,349px) scale(.5)`},{opacity:0,transform:`translate(${x+26}px,268px) scale(2.1)`}],2200,"ease-out");ver(".trabado",0);ver(".borde",0);await espera(1700);
     ver(".adentro",1);efecto("puerta",.7,361);anima(".hoja",[{transform:"scaleX(1)"},{transform:"scaleX(.16)"}],700);await espera(700);           // y sale por la puerta, todo tiznado
-    const tz=$(".tiznado");tz.dataset.b="baja";await ir(".tiznado",[361,604,.95],[400,880,2.35],4200);tz.dataset.b="chau";efecto("jojojo",.8,400);await espera(4500);tz.dataset.b="baja";await ir(".tiznado",[400,880,2.35,-1],[361,604,.95,-1],4200);
+    const tz=$(".tiznado");tz.dataset.b="frente";await ir(".tiznado",[361,604,.95],[400,880,2.35],4200);tz.dataset.b="chau";efecto("jojojo",.8,400);await espera(4500);tz.dataset.b="espalda";await ir(".tiznado",[400,880,2.35],[361,604,.95],4200);
     ver(".tiznado",0);anima(".hoja",[{transform:"scaleX(.16)"},{transform:"scaleX(1)"}],700);await espera(700);ver(".adentro",0);
   }
 }
@@ -2277,11 +2302,12 @@ async function rezonga($,{T,espera,anima,ver,ir},cosa){
   await espera(2500);cambia(".robado",0,1600);await espera(1600); // y vuelven a aparecer regalos en el arbolito
 }
 async function mamaHace(svg,que,vivo){
+  svg.dataset.q="mama";
   const $=c=>svg.querySelector(c),m=$(".mama"),puerta=[361,604,.8],T=([x,y,k],s=1)=>`translate(${x}px,${y}px) scale(${k*s},${k})`;let pos=puerta;
   const espera=ms=>new Promise((ok,no)=>setTimeout(()=>vivo()?ok():no(new Error("fin")),ms));
   const anima=(e,k,ms,easing="ease-in-out")=>{e.animate(k,{duration:ms,easing,fill:"forwards"})};
   const brazo=b=>{m.dataset.b=b};
-  const ir=async(a,ms)=>{const s=a[0]<pos[0]?-1:1;const de=m.dataset.b,fr=de==="baja"&&a[1]>pos[1]&&Math.abs(a[0]-pos[0])<a[1]-pos[1];if(fr)brazo("frente");huellas(svg,pos,a,ms,pasoDe(m,LARGO.mama,pos,a,ms),vivo);m.classList.add("anda");anima(m,[{transform:T(pos,fr?1:s),opacity:1},{transform:T(a,fr?1:s),opacity:1}],ms,"linear");pos=a;await espera(ms);m.classList.remove("anda")};
+  const ir=async(a,ms)=>{const s=a[0]<pos[0]?-1:1;const de=m.dataset.b,fr=(de==="baja"||de==="lleva")&&Math.abs(a[0]-pos[0])<Math.abs(a[1]-pos[1]);if(fr){m.classList.toggle("conregalo",de==="lleva");brazo(a[1]>pos[1]?"frente":"espalda")}huellas(svg,pos,a,ms,pasoDe(m,LARGO.mama,pos,a,ms),vivo);m.classList.add("anda");anima(m,[{transform:T(pos,fr?1:s),opacity:1},{transform:T(a,fr?1:s),opacity:1}],ms,"linear");pos=a;await espera(ms);m.classList.remove("anda");if(de==="lleva")brazo(de)};
   const hoja=(de,a)=>(efecto("puerta",.7,361),0)||anima($(".hoja"),[{transform:`scaleX(${de})`},{transform:`scaleX(${a})`}],700);
   const pone=(c,x,y,k=1)=>anima($(c),[{opacity:0,transform:T([x,y-26,k])},{opacity:1,transform:T([x,y,k])}],450,"ease-in");
   const saca=c=>anima($(c),[{opacity:getComputedStyle($(c)).opacity},{opacity:0}],1500);
@@ -2299,8 +2325,8 @@ async function mamaHace(svg,que,vivo){
     }
     if(que==="nieve"){const P=$(".mama .tira .lanza"),mano=$(".enmano"),gira=(L,ms,e)=>P.animate(L.map(g=>({transform:`rotate(${g}deg)`})),{duration:ms,easing:e,fill:"forwards"}),ag=(de,a,ms)=>anima($(".mama>.paso"),[{transform:`scaleY(${de})`},{transform:`scaleY(${a})`}],ms);
       for(const[tx,ty,z,cerca]of[[700,850,1.5],[120,868,1.4],[1130,190,7,1]]){
-        brazo("tira");gira([0,-118],420,"ease-in-out");ag(1,.86,420);await espera(430);efecto("nieve"+alAzar(1,3,5),.6,360,.8);mano.setAttribute("opacity",1);await espera(420); // se agacha y junta nieve
-        ag(.86,1,380);gira([-118,22],560,"ease-in-out");await espera(760);gira([22,-92],230,"ease-in");await espera(120);mano.setAttribute("opacity",0); // arma el brazo y tira
+        brazo("tira");gira([0,-118],420,"ease-in-out");ag(1,.86,420);await espera(430);efecto("nieve"+alAzar(1,3,5),.6,360,.8);mano.style.opacity=1;await espera(420); // se agacha y junta nieve
+        ag(.86,1,380);gira([-118,22],560,"ease-in-out");await espera(760);gira([22,-92],230,"ease-in");await espera(120);mano.style.opacity=0; // arma el brazo y tira
         const x0=322,y0=672,al=cerca?70:190,K=[];for(let j=0;j<=16;j++){const t=j/16;K.push({opacity:1,transform:`translate(${x0+(tx-x0)*t}px,${y0+(ty-y0)*t-al*4*t*(1-t)}px) scale(${1+(z-1)*t*t})`})}
         const ms=cerca?620:880;$(".bola").animate(K,{duration:ms});await espera(ms);efecto("nieve"+alAzar(2,4,6),cerca?1:.6,tx,cerca?.6:.8);
         if(cerca)$(".plaf").animate([{opacity:1,transform:`translate(${tx}px,${ty}px) scale(.5)`},{opacity:1,transform:`translate(${tx}px,${ty}px) scale(1.5)`,offset:.04},{opacity:1,transform:`translate(${tx}px,${ty+14}px) scale(1.5)`,offset:.45},{opacity:0,transform:`translate(${tx}px,${ty+120}px) scale(1.42,1.7)`}],{duration:3600}); // pega en la "pantalla" y se escurre
@@ -2320,12 +2346,13 @@ const mezclar=L=>{L=L.slice();for(let i=L.length-1;i>0;i--){const j=Math.floor(M
 const bolsa=(L,choca=(a,b)=>a===b)=>{let b=[],u=null;return()=>{if(!b.length)do b=mezclar(L);while([u,...b].some((x,i,t)=>i&&choca(t[i-1],x)));return u=b.shift()}};
 const esPapa=q=>q==="trineo"||q==="chimenea";
 const turnoNavidad=bolsa(["trineo","mama",...SORPRESAS],(a,b)=>a===b||esPapa(a)&&esPapa(b)),rutaTrineo=bolsa(Object.keys(RUTAS)),cosaMama=bolsa(MAMA),cosaRezongo=bolsa(REZONGO);
+function derrite(svg){for(const c of[".muneco",".regalito"]){const e=svg.querySelector(c),v=getComputedStyle(e);if(+v.opacity)e.animate([{opacity:1,transform:v.transform},{opacity:1,transform:v.transform+(c===".muneco"?" scale(1.12,.45)":""),offset:.7},{opacity:0,transform:v.transform+(c===".muneco"?" scale(1.25,.12)":"")}],{duration:2200,easing:"ease-in",fill:"forwards"})}}
 async function noelVivo(svg){
   if(!svg)return;const vivo=()=>svg.isConnected,espera=s=>new Promise(ok=>setTimeout(ok,s*1000));
-  await espera(5);
+  await svg.lista;await espera(5);
   while(vivo()){
-    const q=turnoNavidad();
-    try{await(q==="trineo"?volar(svg,rutaTrineo()).finished:q==="mama"?mamaHace(svg,cosaMama(),vivo):sorpresa(svg,q,vivo))}catch(e){return} // cambió el fondo
+    const q=turnoNavidad();if(q!=="mama"){derrite(svg);await espera(2.4)} // nadie se topa con el muñeco ni con el regalo de la vuelta anterior
+    try{await(q==="trineo"?volar(svg,rutaTrineo()).finished:q==="mama"?mamaHace(svg,cosaMama(),vivo):sorpresa(svg,q,vivo))}catch(e){return}svg.dataset.q=""; // cambió el fondo
     await espera(8+Math.random()*8);
   }
 }
@@ -2345,15 +2372,18 @@ function fxAnio(){
   // en las medidas de la foto (1600 de ancho, 900 de alto + 300 de cielo arriba); las copas y el cartel se apoyan en la barra
   const copa=(c,x)=>{let u="";for(let i=0;i<7;i++)u+=`<circle class="burb" cx="${x-12+i*4}" cy="${985-(i%3)*8}" r="${.9+i%3*.4}" fill="#FFF3CF" style="--t:${(1.7+i%4*.45).toFixed(2)}s;--d:-${(i*.53).toFixed(2)}s"/>`;
     return `<ellipse cx="${x}" cy="1101" rx="40" ry="6" fill="#000" opacity=".5"/><g class="copa ${c}"><path d="M${x-29} 881q-4 62 14 94 8 13 15 13t15-13q18-32 14-94z" fill="url(#an-ch)" opacity=".42"/>${u}<image href="fondos/anio-copa.webp?v=1" x="${x-41}" y="839" width="82" height="269.4"/></g>`};
-  return `<canvas class="fuegos"></canvas><svg class="brindis" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="an-ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF74"/><stop offset="1" stop-color="#B9781C"/></linearGradient><linearGradient id="an-mar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D48A"/><stop offset=".45" stop-color="#9A6B25"/><stop offset=".6" stop-color="#E6BE6C"/><stop offset="1" stop-color="#7A5018"/></linearGradient><linearGradient id="an-piz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D1B22"/><stop offset="1" stop-color="#0D0C11"/></linearGradient><radialGradient id="an-luz"><stop offset="0" stop-color="#FFF3CC" stop-opacity=".9"/><stop offset=".35" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFC45C" stop-opacity="0"/></radialGradient><clipPath id="an-ob"><path d="M1208 591L1226 620L1241 1016H1179L1191 620Z"/></clipPath></defs>
+  return `<canvas class="fuegos"></canvas><svg class="brindis" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><defs><linearGradient id="an-ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF74"/><stop offset="1" stop-color="#B9781C"/></linearGradient><linearGradient id="an-mar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D48A"/><stop offset=".45" stop-color="#9A6B25"/><stop offset=".6" stop-color="#E6BE6C"/><stop offset="1" stop-color="#7A5018"/></linearGradient><linearGradient id="an-piz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D1B22"/><stop offset="1" stop-color="#0D0C11"/></linearGradient><radialGradient id="an-luz"><stop offset="0" stop-color="#FFF3CC" stop-opacity=".9"/><stop offset=".35" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFC45C" stop-opacity="0"/></radialGradient><radialGradient id="an-som"><stop offset="0" stop-color="#000" stop-opacity=".85"/><stop offset=".6" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient><linearGradient id="an-mad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5230"/><stop offset="1" stop-color="#3A1D0E"/></linearGradient><clipPath id="an-ref"><rect x="1240" y="1098" width="250" height="24"/></clipPath><clipPath id="an-ob"><path d="M1208 591L1226 620L1241 1016H1179L1191 620Z"/></clipPath></defs>
 <image href="fondos/anio-foto.jpg?v=1" width="1600" height="1200" clip-path="url(#an-ob)"/>
 ${copa("a",212)}${copa("b",348)}<g class="chin"><circle cx="280" cy="864" r="46" fill="url(#an-luz)"/><path d="M280 826L281.3 862.7L312 864L281.3 865.3L280 902L278.7 865.3L248 864L278.7 862.7Z" fill="#FFF8E2" opacity=".9"/></g>
-<g class="carteln" text-anchor="middle" font-family="inherit" font-weight="800"><ellipse cx="1365" cy="1099" rx="112" ry="7" fill="#000" opacity=".55"/><rect x="1264" y="962" width="202" height="137" rx="7" fill="url(#an-mar)"/><rect x="1273" y="971" width="184" height="119" rx="3" fill="url(#an-piz)" stroke="#000" stroke-opacity=".6" stroke-width="2"/><text x="1365" y="1001" font-size="20" fill="#F3E3C0"></text><text x="1365" y="1046" font-size="42" fill="#FFD777"></text><text x="1365" y="1076" font-size="20" fill="#F3E3C0"></text></g></svg>`;
+<g class="carteln" text-anchor="middle" font-family="inherit" font-weight="800"><ellipse cx="1372" cy="1096" rx="150" ry="13" fill="url(#an-som)"/><g opacity=".2" clip-path="url(#an-ref)"><path d="M1262 1101L1470 1115V1200L1262 1186z" fill="url(#an-mar)"/><path d="M1272 1104L1460 1117V1200L1272 1186z" fill="#131117"/></g>
+<path d="M1246 1083L1262 1073L1490 1088L1486 1100z" fill="#7A4524"/><path d="M1246 1083L1486 1100V1116L1246 1099z" fill="url(#an-mad)"/><path d="M1246 1083L1486 1100" stroke="#C98B55" stroke-opacity=".55" stroke-width="1.2"/><path d="M1258 1084L1474 1099" stroke="#150904" stroke-width="5" opacity=".75"/>
+<path d="M1264 943L1270 938L1474 952L1468 957z" fill="#F7E2A6"/><path d="M1468 957L1474 952L1476 1091L1470 1098z" fill="#5E3C12"/>
+<g transform="matrix(1 .0686 .012 1 -14 -94)"><rect x="1264" y="950" width="204" height="142" rx="4" fill="url(#an-mar)"/><rect x="1273" y="959" width="186" height="124" rx="2" fill="url(#an-piz)" stroke="#000" stroke-opacity=".7" stroke-width="2"/><path d="M1274 960H1370L1300 1082H1274z" fill="#fff" opacity=".035"/><text x="1366" y="989" font-size="20" fill="#E9D9B6"></text><text x="1366" y="1034" font-size="42" fill="#F6CB6C"></text><text x="1366" y="1065" font-size="20" fill="#E9D9B6"></text></g></g></svg>`;
 }
 function anioNuevo(fx){
   fx.innerHTML=fxAnio();
   const cv=fx.querySelector(".fuegos"),t=[...fx.querySelectorAll(".carteln text")],vivo=()=>cv.isConnected;
-  let ultimo=null,fiesta=0;
+  let ultimo=null,fiesta=0,brindis=0;const copa=fx.querySelector(".copa");
   const grande=(x,fin)=>{document.querySelectorAll(".cuenta10").forEach(e=>e.remove());const d=document.createElement("div");d.className="cuenta10"+(fin?" fin":"");d.setAttribute("aria-hidden","true");d.innerHTML=`<b>${x}</b>`;document.body.append(d);setTimeout(()=>d.remove(),fin?9000:990)};
   const tic=()=>{
     if(!vivo())return;
@@ -2361,6 +2391,8 @@ function anioNuevo(fx){
     t[1].setAttribute("font-size",t[1].textContent.length>7?34:42);
     const s=Math.ceil(f.ms/1000);
     if(ultimo!==null&&s!==ultimo){if(s>0&&s<=10)grande(s);if(s===0&&ultimo>0&&ultimo<=10){grande("¡Feliz<br>"+f.anio+"!",true);fiesta=performance.now()+45000}}
+    // el "chin" suena justo cuando se tocan las copas
+    {const a=copa.getAnimations()[0],q=a?11580-a.currentTime%14000:-1;if(q>0&&q<=230&&performance.now()-brindis>3000){brindis=performance.now();setTimeout(()=>vivo()&&efecto("chin",.9,280,.97+Math.random()*.06),Math.max(0,q-((amb.ctx&&(amb.ctx.outputLatency||amb.ctx.baseLatency))||0)*1000))}}
     ultimo=s;setTimeout(tic,200);
   };tic();
   if(!reduce)fuegos(cv,vivo,()=>performance.now()<fiesta);
@@ -2395,10 +2427,12 @@ function fuegos(cv,vivo,deFiesta){
       const br=p.v<.35&&R()<.4?.25:1;const al=Math.min(1,p.v*1.3)*br,n=h.length;for(const[de,a,w]of[[0,.35,.7],[Math.max(0,n-6),.9,1]]){g.strokeStyle=`rgba(${p.c},${(al*a).toFixed(2)})`;g.lineWidth=(p.sube?2.4:1.2+p.v*1.4)*w;g.beginPath();g.moveTo(h[de],h[de+1]);for(let i=de+2;i<n;i+=2)g.lineTo(h[i],h[i+1]);g.lineTo(p.x,p.y);g.stroke()}return true});P=quedan.concat(P);
   };requestAnimationFrame(paso);
 }
-function fxNieve(){
-  if(reduce)return "";const R=Math.random;let p="";
-  for(let i=0;i<55;i++){const g=R(),t=11+(1-g)*13;p+=`<i class="copo" style="left:${(R()*102-1).toFixed(1)}%;width:${(2+g*5).toFixed(1)}px;height:${(2+g*5).toFixed(1)}px;opacity:${(.25+g*.5).toFixed(2)};--x:${(8+R()*26).toFixed(0)};--t:${t.toFixed(1)}s;--d:-${(R()*t).toFixed(1)}s"></i>`}
-  return p;
+// los copos van todos en un solo lienzo: uno por uno pesaban más que los personajes
+function nieva(fx){
+  const cv=document.createElement("canvas"),g=cv.getContext("2d"),R=Math.random;cv.className="foto-fx";fx.append(cv);let antes=0;
+  const L=[...Array(55)].map(()=>{const k=R();return{x:R(),y:R(),r:1+k*2.5,a:.25+k*.5,v:1/(11+(1-k)*13),d:8+R()*26,f:R()*6.3}});
+  const paso=ms=>{if(!cv.isConnected)return;requestAnimationFrame(paso);if(ms-antes<30)return;const d=Math.min(.1,(ms-antes)/1000);antes=ms;const e=Math.min(1,1280/innerWidth),W=Math.round(innerWidth*e),H=Math.round(innerHeight*e);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+    g.clearRect(0,0,W,H);g.fillStyle="#fff";for(const c of L){c.y+=c.v*d;if(c.y>1.03){c.y=-.03;c.x=R()}g.globalAlpha=c.a;g.beginPath();g.arc(c.x*W+Math.sin(c.y*7+c.f)*c.d*e,c.y*H,c.r*e,0,6.3);g.fill()}};requestAnimationFrame(paso);
 }
 /* En la Luna: la Tierra de fondo, estrellas que apenas titilan, un satélite de vez en cuando, un astronauta que cada tanto pasa flotando y un extraterrestre que se asoma detrás de una roca o cruza en su nave */
 function luna(fx){
@@ -2582,7 +2616,8 @@ function cancha(fx){
   const nube=(()=>{const c=document.createElement("canvas");c.width=c.height=128;const q=c.getContext("2d");halo(q,64,64,64,"210,225,240",.5);return c})();
   const bruma=[...Array(7)].map((_,i)=>({x:i*260+R()*120,y:250+R()*150,r:230+R()*170,v:5+R()*8,f:R()*7}));
   // el trapo grande de la hinchada y dos banderas de palo: se pintan una vez y después flamean
-  const tela=(w,h,pinta)=>{const c=document.createElement("canvas");c.width=w*2;c.height=h*2;const q=c.getContext("2d");q.scale(2,2);pinta(q,w,h);const l=q.createLinearGradient(0,0,0,h);l.addColorStop(0,"rgba(6,10,20,.12)");l.addColorStop(1,"rgba(6,10,20,.36)");q.fillStyle=l;q.fillRect(0,0,w,h);
+  const tela=(w,h,pinta)=>{const c=document.createElement("canvas");c.width=w*2;c.height=h*2;const q=c.getContext("2d");q.scale(2,2);pinta(q,w,h);for(let i=0;i<w*h/26;i++){q.fillStyle=R()<.6?`rgba(10,14,24,${R()*.1})`:`rgba(255,255,255,${R()*.07})`;q.fillRect(R()*w,R()*h,.6+R()*3,.5+R()*.8)}for(let i=0;i<9;i++)halo(q,R()*w,R()*h,14+R()*30,"30,32,36",.12);
+    q.strokeStyle="rgba(8,12,22,.35)";q.lineWidth=.7;q.strokeRect(1.4,1.4,w-2.8,h-2.8);const l=q.createLinearGradient(0,0,0,h);l.addColorStop(0,"rgba(8,13,26,.3)");l.addColorStop(1,"rgba(8,13,26,.56)");q.fillStyle=l;q.fillRect(0,0,w,h);
     const o=document.createElement("canvas");o.width=(w+24)*2;o.height=(h+70)*2;return{c,w,h,o,q:o.getContext("2d"),z:document.createElement("canvas")}};
   // dibuja la tela como una red de N x M pedacitos y le pasa por encima las luces y sombras, difuminadas. pos(u,v) da [x, y, luz de -1 a 1]; alto(u) = cuánto está desenrollado (1 = toda)
   const red=(g,b,N,M,pos,X=0,Y=0,alto=()=>1)=>{const P=[],F=M+1,{q,o,z}=b;for(let i=0;i<=N;i++){const a=alto(i/N);for(let j=0;j<=M;j++)P.push(pos(i/N,j/M*a))}
@@ -2598,10 +2633,15 @@ function cancha(fx){
     for(let j=0;j<=M;j++){const v=j/M;let x=0,y=v*b.h;const l=[];for(let i=0;i<=N;i++){const u=i/N,s=u*b.w,k=Math.min(1,u*3.2)*(.55+.6*u)*V,A=k*(1.05*sen(s*.088-t*4.3+f-v*1.25)+.42*sen(s*.171-t*6.9+f*1.7+v*.9)+.2*sen(s*.05-t*2.1+v*2.4));
       l.push([x,y,-.12*u+.72*sen(A)-.22*(1-Math.cos(A))]);x+=ds*(.22+.78*Math.cos(A*.95));y+=ds*(.3*sen(A)+.12+.42*(1-V)*u)}fil.push(l)}
     red(g,b,N,M,(u,v)=>fil[Math.round(v*M)][Math.round(u*N)])};
-  // trapo atado de las dos puntas: se infla y se hunde con el viento, apenas. k = cuánto está desenrollado; eco = lo que todavía se sacude recién abierto
-  const cuelga=(g,t,b,x,y,f,k=1,eco=0)=>{const N=Math.round(b.w/13),abre=u=>Math.max(0,Math.min(1,k+(k<1?.05*sen(k*PI)*sen(u*3.3+f+k*5):0))),V=1+.35*sen(t*.5+f);
-    const pos=(u,v)=>{const s=u*b.w,m=Math.min(1,sen(u*PI)*1.6),lib=.35+.65*v,a=s*.034-t*1.55+f+v*.9,c=s*.071+t*1.05+f*2-v*1.3,z=m*lib*V*(sen(a)+.5*sen(c))+eco*m*v*1.5*sen(t*9-v*4+u*5);
-      return[x+s+1.1*m*lib*Math.cos(a)*V,y+v*b.h+1.7*m*sen(u*PI)*(1-v*.4)+1.5*z*v+.9*m*sen(a*.8),.34*m*lib*(Math.cos(a)+.6*Math.cos(c))+eco*.3*v*Math.cos(t*9-v*4)]};
+  // trapo atado al alambrado por arriba: entre nudo y nudo la tela cae y arma pliegues; abajo queda suelta y el viento la mueve apenas. k = cuánto está desenrollado; eco = lo que todavía se sacude recién abierto
+  const cuelga=(g,t,b,x,y,f,k=1,eco=0)=>{const N=Math.round(b.w/5),nu=Math.max(3,Math.round(b.w/52)),abre=u=>Math.max(0,Math.min(1,k+(k<1?.05*sen(k*PI)*sen(u*3.3+f+k*5):0))),V=1+.35*sen(t*.5+f);
+    const pos=(u,v)=>{const s=u*b.w,q=u*nu,c=Math.floor(q),r=q-c,vano=sen(r*PI),dis=.75+.5*Math.abs(sen(c*5.3+f*3)),lib=.15+.85*v,a=s*.05-t*1.3+f+v*.8,z=lib*V*(.6*sen(a)+.35*sen(s*.11+t*.9+f*2-v*1.3))+eco*v*1.5*sen(t*9-v*4+u*5);
+      // pliegues que salen de cada nudo y se abren hacia abajo
+      const pl=Math.cos((r<.5?r:1-r)*2*PI*(1.55+.5*sen(c*2.7+f)))*Math.exp(-v*.55)*(.55+.45*dis);
+      return[x+s+.9*z*v+(r-.5)*-1.6*v,y+v*b.h*(1-.018*vano)+vano*3.6*dis*(1-v*.55)+.9*z*v,.3*pl-.16*vano*(1-v)+.2*z*lib+eco*.3*v*Math.cos(t*9-v*4)]};
+    // sombra sobre el alambrado y los nudos de soga
+    if(k>.5){g.save();g.globalAlpha=(k-.5)*1.1;const l=g.createLinearGradient(0,y+b.h-6,0,y+b.h+11);l.addColorStop(0,"rgba(0,0,0,.75)");l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(x+3,y+b.h-6,b.w-2,17);g.restore()}
+    g.strokeStyle="rgba(196,190,176,.6)";g.lineWidth=.9;g.beginPath();for(let i=0;i<=nu;i++){const X=x+b.w*i/nu+(i?i===nu?-1.5:0:1.5);g.moveTo(X-1.6,y-5);g.lineTo(X,y+1.5);g.lineTo(X+1.8,y-5)}g.stroke();
     red(g,b,N,3,pos,x,y,abre);
     if(k<.995){ // el rollo: cuanto más tela falta, más gordo
       const r=1.3+4.4*Math.sqrt(1-k),L=[];for(let i=0;i<=16;i++){const u=i/16,p=pos(u,abre(u));L.push([p[0],p[1]+r*.75])}
@@ -2610,15 +2650,15 @@ function cancha(fx){
       for(const[a,b]of[L[0],L[16]]){g.fillStyle="#3c5f88";g.beginPath();g.ellipse(a,b,r*.42,r,0,0,7);g.fill();g.strokeStyle="#0d1a2e";g.lineWidth=.6;g.beginPath();g.ellipse(a,b,r*.2,r*.5,0,0,7);g.stroke()}g.restore()}};
   const franjas=(q,w,h)=>{q.fillStyle="#6FAEDB";q.fillRect(0,0,w,h);q.fillStyle="#E9EEF2";q.fillRect(0,h/3,w,h/3)};
   const trapo=(texto,w,h,[pa,fr,le]=["#E9EEF2","#6FAEDB","#10223F"])=>tela(w,h,q=>{q.fillStyle=pa;q.fillRect(0,0,w,h);q.fillStyle=fr;q.fillRect(0,0,w,h*.13);q.fillRect(0,h*.87,w,h*.13);q.fillStyle=le;q.textAlign="center";q.textBaseline="middle";
-    const f=n=>q.font=`900 ${n}px Figtree,"Arial Black",sans-serif`,al=h*.74/texto.length;let n=al*1.08;f(n);while(n>8&&texto.some(r=>q.measureText(r).width>w*.92))f(--n);texto.forEach((r,i)=>q.fillText(r,w/2,h*.13+al*(i+.54)))});
+    const f=n=>q.font=`900 ${n}px Figtree,"Arial Black",sans-serif`,al=h*.74/texto.length;let n=al*1.08;f(n);while(n>8&&texto.some(r=>q.measureText(r).width>w*.92))f(--n);q.textAlign="left";texto.forEach((r,i)=>{let x=w/2-q.measureText(r).width/2;for(const c of r){const a=q.measureText(c).width;q.save();q.translate(x+a/2,h*.13+al*(i+.54)+(R()-.5)*n*.06);q.rotate((R()-.5)*.05);q.scale(1,.97+R()*.07);q.globalAlpha=.9+R()*.1;q.fillText(c,-a/2,0);q.restore();x+=a}})});
   const palos=[{x:78,y:580,l:84,f:0,t:tela(92,54,(q,w,h)=>{franjas(q,w,h);q.fillStyle="#E8B64A";q.beginPath();q.arc(w/2,h/2,6.5,0,7);q.fill()})},{x:1448,y:578,l:70,f:2.4,t:tela(74,44,franjas)}];
   // el otro trapo alienta al que juega: al cambiar el turno se enrolla para arriba y vuelve a desenrollarse con el nombre nuevo
   let aliento=null,vuelta=0,antes=0;
   const alentar=(g,t)=>{const a=state&&state.players&&cur(),f=innerWidth<innerHeight*.9,d=Math.min(.3,t-antes);antes=t;if(!a)return;const id=a.id+a.name+f;if(!aliento)aliento={id:"",k:0};
-    if(aliento.id!==id){aliento.k-=aliento.t?d/1.15:9;if(aliento.k<=0){aliento={id,k:0,eco:0,f,t:trapo([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")],f?150:210,f?56:60,["#10223F","#6FAEDB","#F2F6FA"])}}}else{const a=aliento.k;aliento.k=Math.min(1,a+d/1.7);if(a<1&&aliento.k===1)aliento.eco=1;else aliento.eco=(aliento.eco||0)*Math.exp(-d*1.9)}
-    if(!aliento.t)return;const b=aliento.t,q=aliento.k,k=q*q*(3-2*q),x=aliento.f?920:226,y=(aliento.f?566:510)-1.8*Math.abs(sen(t*3.1+1.3));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,b.h+14);g.fillRect(x+b.w-.6,y-7,2.6,b.h+14);
+    if(aliento.id!==id){aliento.k-=aliento.t?d/1.15:9;if(aliento.k<=0){aliento={id,k:0,eco:0,f,t:trapo((p=>f?p:[p.join(" ")])([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")]),f?150:300,f?56:46,["#10223F","#6FAEDB","#F2F6FA"])}}}else{const a=aliento.k;aliento.k=Math.min(1,a+d/1.7);if(a<1&&aliento.k===1)aliento.eco=1;else aliento.eco=(aliento.eco||0)*Math.exp(-d*1.9)}
+    if(!aliento.t)return;const b=aliento.t,q=aliento.k,k=q*q*(3-2*q),x=aliento.f?920:232,y=590;
     cuelga(g,t,b,x,y,2,k,aliento.eco)};
-  let marto=null;const pintarMarto=()=>{const f=innerWidth<innerHeight*.9;marto=Object.assign(f?trapo(["LA BANDA","DEL MARTO"],150,56):trapo(["LA BANDA DEL MARTO"],316,54),{f})};
+  let marto=null;const pintarMarto=()=>{const f=innerWidth<innerHeight*.9;marto=Object.assign(f?trapo(["LA BANDA","DEL MARTO"],150,56):trapo(["LA BANDA DEL MARTO"],330,46),{f})};
 
   // un punto de luz ya dibujado, para no armar un degradé por cada celular
   const punto=(()=>{const c=document.createElement("canvas");c.width=c.height=32;halo(c.getContext("2d"),16,16,16,"235,242,255",1);return c})();
@@ -2634,7 +2674,7 @@ function cancha(fx){
       q.globalAlpha=1;g.drawImage(c,b.x,441,b.w,66)});
     for(const b of palos){const an=.2*sen(t*.8+b.f)+.05*sen(t*2.1+b.f);g.save();g.translate(b.x,b.y);g.rotate(an);g.fillStyle="#4A4238";g.fillRect(-1.2,-b.l,2.4,b.l);g.translate(1,-b.l);ondea(g,t,b.t,b.f);g.restore()}
     if(!marto||marto.f!==innerWidth<innerHeight*.9)pintarMarto();
-    {const x=marto.f?530:1064,y=(marto.f?566:512)-1.8*Math.abs(sen(t*3.1));g.fillStyle="#4A4238";g.fillRect(x-2,y-7,2.6,marto.h+14);g.fillRect(x+marto.w-.6,y-7,2.6,marto.h+14);cuelga(g,t,marto,x,y,0)}
+    {const x=marto.f?530:1064,y=590;cuelga(g,t,marto,x,y,0)}
     if(!reduce)alentar(g,t);
     g.globalCompositeOperation="lighter";
     // torres de luz y la bruma que cruza por delante
@@ -2739,13 +2779,30 @@ function bar(fx){
   const cae=[...Array(150)].map(()=>({x:300+R()*1100,y:R()*600,v:620+R()*420,l:14+R()*22,a:.05+R()*.13})).concat([...Array(26)].map(()=>({x:60+R()*190,y:R()*600,v:700+R()*400,l:18+R()*24,a:.06+R()*.13})));
   const gotas=[...Array(330)].map(()=>{const[x,y]=donde();return[x,y,.5+R()*1.25,.1+R()*.25]});
   const corre=[...Array(22)].map(()=>({p:donde(),s:R()*9,d:5+R()*8,l:50+R()*90}));
-  const humo=[...Array(7)].map((_,i)=>({f:i/7,s:R()*6})),autos=[{t0:3,dir:-1,c:"255,226,180"},{t0:12,dir:1,c:"255,70,45"}];
+  const humo=[...Array(7)].map((_,i)=>({f:i/7,s:R()*6}));
+  // los autos, vistos de costado y apenas movidos: uno oscuro y un taxi porteño (negro y amarillo). Miran para la derecha
+  const auto=taxi=>{const c=document.createElement("canvas");c.width=520;c.height=200;const q=c.getContext("2d");q.filter="blur(1.6px)";q.scale(2,2);q.translate(22,12);
+    const CU=new Path2D("M4 52Q1 40 8 35Q24 30 50 28Q66 11 84 8Q112 4 138 9Q156 14 172 29Q200 32 211 39Q217 46 214 56Q212 61 204 61H12Q5 60 4 52Z"),l=q.createLinearGradient(0,6,0,62);for(const[p,x]of taxi?[[0,"#C79A1E"],[.36,"#A87D12"],[.4,"#1C1D22"],[.62,"#0D0E12"],[1,"#050507"]]:[[0,"#4B5058"],[.4,"#2A2E36"],[.6,"#15181E"],[1,"#07080B"]])l.addColorStop(p,x);q.fillStyle=l;q.fill(CU);
+    for(const v of["M58 28Q72 14 86 12L106 11V28Z","M111 11Q128 11 137 13Q152 18 163 29L111 28Z"]){const p=new Path2D(v),z=q.createLinearGradient(50,10,150,30);z.addColorStop(0,"#1B2530");z.addColorStop(.5,"#6B5A3C");z.addColorStop(1,"#141B24");q.fillStyle=z;q.fill(p)}
+    q.strokeStyle="rgba(255,214,150,.55)";q.lineWidth=1.3;q.stroke(new Path2D("M52 27Q68 11 84 8.4Q112 4.6 138 9.4"));q.strokeStyle="rgba(255,205,140,.3)";q.lineWidth=1.6;q.stroke(new Path2D("M10 38Q60 33 208 40"));q.strokeStyle="rgba(0,0,0,.6)";q.lineWidth=.9;q.stroke(new Path2D("M108 11V58M64 30Q62 46 68 58"));
+    if(taxi){q.fillStyle="#FFE9A8";q.fillRect(98,0,20,6);q.fillStyle="#C79A1E";q.fillRect(66,40,30,6)}
+    q.fillStyle="#FFF6DC";q.beginPath();q.ellipse(209,43,5,3.6,.3,0,7);q.fill();q.fillStyle="#FF3B26";q.fillRect(4,37,7,7);
+    for(const x of[44,172]){q.fillStyle="#020203";q.beginPath();q.arc(x,58,16.5,0,7);q.fill();q.fillStyle="#0E0F12";q.beginPath();q.arc(x,60,14,0,7);q.fill();q.fillStyle="#555A62";q.beginPath();q.arc(x,60,8,0,7);q.fill();q.fillStyle="#22252A";q.beginPath();q.arc(x,60,4,0,7);q.fill()}return c};
+  const autos=[{t0:3,dir:-1,im:auto(false)},{t0:12,dir:1,im:auto(true)}];
   const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.35,`rgba(${c},${(a*.32).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
   sobreFoto(fx,"",(g,t,d)=>{
-    g.save();g.clip(vid);g.clip(todo,"evenodd");g.globalCompositeOperation="lighter";
+    g.save();g.clip(vid);g.clip(todo,"evenodd");
     // autos que pasan por la calle y dejan el reflejo en el empedrado
-    for(const A of autos){const u=((t+A.t0)%18)/6.5;if(u>1)continue;const x=A.dir<0?1450-u*1500:-50+u*1500,b=Math.min(1,u*6,(1-u)*6);for(const k of[0,34]){halo(g,x+k,474,70,A.c,.5*b);halo(g,x+k,474,13,"255,250,240",.6*b)}
-      g.save();g.translate(x+17,530);g.scale(1,.32);halo(g,0,0,150,A.c,.26*b);g.restore()}
+    // van por la calle de enfrente, así que no se ven por las ventanas del costado
+    g.save();g.beginPath();g.rect(300,0,1110,620);g.clip();
+    for(const A of autos){const u=((t+A.t0)%18)/6.5;if(u>1)continue;const s=A.dir,x=s<0?1560-u*1420:140+u*1420,y=512+.5*sen(t*9)*sen(t*2.3),W=205;
+      g.globalCompositeOperation="source-over";g.save();g.translate(x,517);g.scale(1,.07);halo(g,0,0,120,"0,0,0",1);halo(g,0,0,110,"0,0,0",.9);g.restore();
+      // reflejo en el empedrado mojado, el auto y sus luces
+      g.save();g.translate(x,y);g.scale(s,1);g.globalAlpha=.13;g.save();g.scale(1,-.5);g.drawImage(A.im,-W/2,-W*.3,W,W*.385);g.restore();g.globalAlpha=1;g.drawImage(A.im,-W/2,-W*.3,W,W*.385);
+      g.globalCompositeOperation="lighter";const F=W*.39,Y=-W*.3+W*.211;halo(g,F,Y,52,"255,232,190",.5);halo(g,F,Y,11,"255,250,236",.75);halo(g,-W*.405,Y,34,"255,50,30",.5);
+      const h=g.createLinearGradient(F,0,F+150,0);h.addColorStop(0,"rgba(255,232,190,.17)");h.addColorStop(1,"rgba(255,232,190,0)");g.fillStyle=h;g.beginPath();g.moveTo(F,Y-2);g.lineTo(F+150,Y-14);g.lineTo(F+150,Y+44);g.lineTo(F,Y+3);g.fill();
+      g.save();g.translate(F+62,10);g.scale(1,.2);halo(g,0,0,90,"255,226,180",.4);g.restore();g.save();g.translate(-W*.42,12);g.scale(1,.3);halo(g,0,0,46,"255,60,40",.3);g.restore();g.restore()}
+    g.restore();g.globalCompositeOperation="lighter";
     // la lluvia de afuera
     g.lineWidth=1;g.strokeStyle="rgb(200,215,235)";for(const L of cae){L.y+=L.v*d;L.x-=L.v*d*.07;if(L.y>600){L.y=100-R()*60;L.x=L.x<300?60+R()*200:300+R()*1130}g.globalAlpha=L.a;g.beginPath();g.moveTo(L.x,L.y);g.lineTo(L.x+L.l*.07,L.y-L.l);g.stroke()}
     // las gotitas pegadas al vidrio y las que se escurren

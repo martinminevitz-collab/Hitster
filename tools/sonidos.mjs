@@ -64,17 +64,25 @@ function cadena(L, cr, alto) {
 /* Efectos sueltos de las animaciones: sonidos/fx/<nombre>.mp3. [grabación, desde, dura, entrada, salida, graves que se sacan, fuerza]
  * jo jo jo (Bollenator 325180), cascabeles (soundstack 255104), ronquidos (khenshom 678573), rezongo (Belizarius 680092), pasos en la nieve (Nox_Sound 613849), susurros (Litruv 175944), risita (IENBA 652992): CC0. Gruñido (reinsamba 48406), puerta (Iceofdoom 427665), pisada (Vilkas_Sound 753178): CC BY 4.0 */
 const nv = [0, 1, 1.9, 2.65, 3.6, 4.45];
-const EFECTOS = { jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
+const EFECTOS = { chin: [chin, 0, 1.9, .0005, .3, 300, .07],  jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
   rezongo1: ["fx-rezongo", .15, 2.4, .02, .1, 110, .11], rezongo2: ["fx-rezongo", 4.3, 2.0, .03, .1, 110, .11], rezongo3: ["fx-rezongo", 6.2, 2.0, .03, .12, 110, .11], ...Object.fromEntries(nv.map((t, i) => ["nieve" + (i + 1), ["fx-nieve", t, .5, .01, .08, 120, .08]])),
   puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13] };
 function efectos() {
   const dir = path.join(OUT, "fx"); fs.mkdirSync(dir, { recursive: true });
   for (const [id, [b, ini, dura, en, sal, alto, fza]] of Object.entries(EFECTOS)) {
-    const x = base(b), n = Math.round(dura * SR), o = Math.round(ini * SR), y = filtroSuelto(x.slice(o, o + n), alto), m = y.length; let act = 0, e = 0, pico = 0;
+    const x = typeof b === "function" ? b() : base(b), n = Math.round(dura * SR), o = Math.round(ini * SR), y = filtroSuelto(x.slice(o, o + n), alto), m = y.length; let act = 0, e = 0, pico = 0;
     for (let i = 0; i < m; i++) y[i] *= Math.min(1, i / (en * SR), (m - 1 - i) / (sal * SR)); for (const v of y) pico = Math.max(pico, Math.abs(v)); for (const v of y) if (Math.abs(v) > pico * .05) { e += v * v; act++; }
     const k = fza / Math.sqrt(e / act), z = y.map(v => Math.tanh(v * k));
     const f = path.join(dir, id + ".mp3"), r = spawnSync(FF, ["-v", "error", "-y", "-f", "f32le", "-ar", String(SR), "-ac", "1", "-i", "-", "-c:a", "libmp3lame", "-b:a", "64k", f], { input: Buffer.from(z.buffer) }); if (r.status) throw new Error(String(r.stderr));
     console.log(`fx/${id}: ${(m / SR).toFixed(2)} s, pico ${Math.min(1, pico * k).toFixed(2)}, ${(fs.statSync(f).size / 1024).toFixed(0)} KB`); }
+}
+/* dos copas que se chocan: cada una vibra con los tonos de una copa de verdad (el borde se dobla en 2, 3, 4... partes) y se apaga de a poco */
+function chin() {
+  const n = Math.round(1.9 * SR), y = new Float32Array(n);
+  for (const [f0, t0, v] of [[1490, 0, 1], [1712, .0016, .85], [1490, .052, .16], [1712, .054, .12]]) for (const [r, a, d] of [[1, .5, .62], [1.006, .32, .55], [2.32, .62, .36], [2.335, .3, .3], [4.05, .5, .2], [6.1, .34, .11], [8.4, .2, .06]]) {
+    const f = f0 * r, o = Math.round(t0 * SR), ph = R() * 6.28; if (f > SR * .45) continue; for (let i = 0; i + o < n; i++) y[i + o] += v * a * Math.sin(PI2 * f * i / SR + ph) * Math.exp(-i / SR / d * 2.6) * Math.min(1, i / 20); }
+  for (let i = 0; i < 260; i++) y[i] += (R() * 2 - 1) * Math.exp(-i / 45) * 1.1;
+  for (let i = 0; i < n; i++) y[i] *= Math.min(1, (n - 1 - i) / (.3 * SR)); return y;
 }
 const MURGA = { ini: .3, dura: 43.2, pito: [[12.88, 14.6], [41.68, 43.45]] };
 
