@@ -1,0 +1,84 @@
+# nombre: Canciones con nombre propio
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+The Police | Roxanne | 1978 | ok-año, ok-versión, spotify:3EYOJ48Et32uATr9ZmLnAo
+Michael Jackson | Billie Jean | 1982 | ok-año, ok-versión, spotify:7J1uxwnxfQLu4APicE5Rnj
+The Beatles | Michelle | 1965
+The Beatles | Eleanor Rigby | 1966 | ok-año, ok-versión, spotify:5GjPQ0eI7AgmOnADn1EO6Q
+The Beatles | Hey Jude | 1968 | ok-año, ok-versión, spotify:0aym2LBJBk9DAYuHHutrIl
+Buddy Holly | Peggy Sue | 1957 | ok-año, ok-versión, spotify:2OARIMw1hpehr86Iwmv04c
+Chuck Berry | Johnny B. Goode | 1958 | ok-año, ok-versión, spotify:2QfiRTz5Yc8DdShCxG1tB2
+Neil Sedaka | Oh! Carol | 1959
+Paul Anka | Diana | 1957 | ok-año, ok-versión, spotify:2k6qpHJsrKCCyvsHv2cPqR
+Ritchie Valens | Donna | 1958 | ok-año, ok-versión
+Little Richard | Lucille | 1957 | ok-año, ok-versión, spotify:4YXKKnIZuk7UtXH5oC0ffa
+Little Richard | Long Tall Sally | 1956 | ok-año, ok-versión, spotify:507IFqPuG8mBQoKebfGG9t
+The Everly Brothers | Wake Up Little Susie | 1957
+The Four Seasons | Sherry | 1962 | ok-año, ok-versión, spotify:7sqK6f8dHVx3Q1GjFrVyGl
+Them | Gloria | 1964 | ok-año, ok-versión, spotify:5DQLc34ePTRW6hG5RYVmOV
+The Beach Boys | Barbara Ann | 1965
+Jimi Hendrix | Hey Joe | 1966
+Leonard Cohen | Suzanne | 1967
+Simon & Garfunkel | Mrs. Robinson | 1968 | ok-año, ok-versión, spotify:6i5vGqXmUxwyQyiEkVVo6G
+Simon & Garfunkel | Cecilia | 1970
+Creedence Clearwater Revival | Suzie Q | 1968
+The Kinks | Lola | 1970 | ok-año, ok-versión
+Derek & The Dominos | Layla | 1970
+Rod Stewart | Maggie May | 1971
+Elton John | Daniel | 1973
+Elton John | Nikita | 1985
+The Rolling Stones | Angie | 1973
+Dolly Parton | Jolene | 1973
+Barry Manilow | Mandy | 1974
+Fleetwood Mac | Rhiannon | 1975
+ABBA | Fernando | 1976
+Stevie Wonder | Sir Duke | 1976 | ok-año, ok-versión, spotify:5C4Rolkoq8kqcsUibowcOu
+Elvis Costello | Alison | 1977
+Boney M. | Rasputin | 1978 | ok-año, ok-versión, spotify:5jkFvD4UJrmdoezzT1FRoP
+The Knack | My Sharona | 1979 | ok-año, ok-versión, spotify:1HOMkjp0nHMaTnfAkslCQj
+Umberto Tozzi | Gloria | 1979
+Kim Carnes | Bette Davis Eyes | 1981
+Tommy Tutone | 867-5309/Jenny | 1981
+Laura Branigan | Gloria | 1982 | ok-año, ok-versión, spotify:1mskmld5ZKEhRaNvYVPoqZ
+Toto | Rosanna | 1982
+Dexys Midnight Runners | Come On Eileen | 1982 | ok-año, ok-versión, spotify:3MrWxJaD2AT0W9DjWF64Vm
+Falco | Rock Me Amadeus | 1985 | ok-año, ok-versión, spotify:0DfG1ltJnZyq4Tx3ZLL7ZU
+Starship | Sara | 1985
+Suzanne Vega | Luka | 1987
+Aerosmith | Janie's Got a Gun | 1989 | ok-año, ok-versión
+Pearl Jam | Jeremy | 1991
+Weezer | Buddy Holly | 1994 | ok-año, ok-versión, spotify:3mwvKOyMmG77zZRunnxp9E
+Aqua | Barbie Girl | 1997 | ok-año, ok-versión, spotify:5ZrDlcxIDZyjOzHdYW1ydr
+Blondie | Maria | 1999 | ok-año, ok-versión
+Santana | Maria Maria | 1999 | ok-año, ok-versión
+OutKast | Ms. Jackson | 2000 | ok-año, ok-versión, spotify:0I3q5fE6wg7LIfHGngUTnV
+Gorillaz | Clint Eastwood | 2001 | ok-año, ok-versión, spotify:1RKUoGiLEbcXN4GY4spQDx
+Plain White T's | Hey There Delilah | 2005 | ok-año, ok-versión, spotify:52mdL9k7mOCbKfL54Bw8Tq
+Mark Ronson | Valerie | 2007 | ok-año, ok-versión, spotify:6kopmMZiyLmw7h66uXcXR7
+Lady Gaga | Alejandro | 2009
+María Elena Walsh | Manuelita | 1964 | ok-año, ok-versión, spotify:7JdnkfmvN18HCKt0erf4ji
+Joan Manuel Serrat | Penélope | 1969 | ok-año, ok-versión, spotify:099StFOYvyeMEYQU6jxuyr
+Víctor Jara | Te Recuerdo Amanda | 1969
+Mercedes Sosa | Alfonsina y el mar | 1969 | ok-año, ok-versión, spotify:7aQUylpLZdnsSBDNFPXPyY
+Sandro | Rosa, Rosa | 1969 | ok-año, ok-versión, spotify:52OXCFEd6u9SU1drzsLYOX
+Almendra | Ana no duerme | 1969 | ok-año, ok-versión, spotify:2P2tl8JT698TJJ55ScKyku
+Almendra | Laura va | 1969 | ok-año, ok-versión, spotify:5P5oru5iaMtaBdWzyPwb88
+Nino Bravo | Noelia | 1972 | ok-año, ok-versión, spotify:3q7Gst5l3AQ4ek1I59uI5g
+Fórmula V | Eva María | 1973 | ok-año, ok-versión
+Camilo Sesto | Melina | 1975
+Julio Iglesias | Manuela | 1974 | ok-año, ok-versión
+Rubén Blades | Pedro Navaja | 1978 | ok-año, ok-versión, spotify:7aKs8kWKKau0SDgaeyZMAX
+Pablo Milanés | Yolanda | 1982 | ok-año, ok-versión
+Spinetta Jade | Maribel Se Durmió | 1983
+Hombres G | Marta Tiene un Marcapasos | 1986
+Mecano | Laika | 1988
+Caifanes | La negra Tomasa | 1988 | ok-año, ok-versión, spotify:6cVHu0HmKo4oEOSOqooTa3
+Los Fabulosos Cadillacs | Manuel Santillán, el León | 1992 | ok-año, ok-versión, spotify:3n8btBStluwMXd2T20m6Mu
+Ricky Martin | María | 1995 | ok-año, ok-versión, spotify:0QQHPRbgLJJ5XNzJV1l9BW
+Los Piojos | Maradó | 1996 | ok-año, ok-versión
+Andrés Calamaro | Paloma | 1999
+M-Clan | Carolina | 1999 | fuera
+Rodrigo | La mano de Dios | 2000 | ok-año, ok-versión, spotify:6bQkinbnTaWeLtMObzIxf0
+Paulo Londra | Adán y Eva | 2018 | ok-año, ok-versión, spotify:6FyRXC8tJUh863JCkyWqtk
+Bad Bunny | Andrea | 2022
+Leo Dan | Celia | 1963
+Kapanga | Ramón | 1998

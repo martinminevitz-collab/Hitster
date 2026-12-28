@@ -13,6 +13,10 @@
       "nombre": "Cumbia, cuarteto y reggaetón"
     },
     {
+      "id": "despecho",
+      "nombre": "Despecho"
+    },
+    {
       "id": "dibujitos-e-infantiles",
       "nombre": "Dibujitos e infantiles"
     },
@@ -43,6 +47,10 @@
     {
       "id": "lentos-y-baladas",
       "nombre": "Lentos y baladas"
+    },
+    {
+      "id": "nombre-propio",
+      "nombre": "Canciones con nombre propio"
     },
     {
       "id": "nuevo-milenio",
@@ -13627,6 +13635,3471 @@
           "via": "isrc"
         },
         "anio_mb": 2026
+      }
+    },
+    {
+      "id": "despecho-001",
+      "mazo": "despecho",
+      "artista": "Paquita la del Barrio",
+      "titulo": "Rata de Dos Patas",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2okIVxq5V9JDpATsGA3t36",
+      "duracion_ms": 218197,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2okIVxq5V9JDpATsGA3t36",
+          "nombre": "Rata De Dos Patas",
+          "artistas": "Paquita La Del Barrio",
+          "disco": "Taco Placero",
+          "tipo": "album",
+          "fecha": "2004-02-20",
+          "isrc": "MXF360135258"
+        },
+        "musicbrainz": {
+          "fecha": "2004-11-05",
+          "grabacion": "33fd1344-1ea2-4163-8dd8-19d43aed5ae5",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "despecho-002",
+      "mazo": "despecho",
+      "artista": "Bizarrap",
+      "titulo": "Shakira: Bzrp Music Sessions, Vol. 53",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3MhdQkxCOkM41Q7oPFIABJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3MhdQkxCOkM41Q7oPFIABJ",
+      "duracion_ms": 217133,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3MhdQkxCOkM41Q7oPFIABJ",
+          "nombre": "Shakira: Bzrp Music Sessions, Vol. 53",
+          "artistas": "Bizarrap, Shakira",
+          "disco": "Las Mujeres Ya No Lloran",
+          "tipo": "album",
+          "fecha": "2024-03-22",
+          "isrc": "UYB282301031"
+        },
+        "musicbrainz": {
+          "fecha": "2023-01-27",
+          "grabacion": "ed5abecd-e8dc-4e82-8d87-f19c86d27dbc",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "despecho-003",
+      "mazo": "despecho",
+      "artista": "KAROL G",
+      "titulo": "TQG",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2oMjKuKUEJFuLiVmTq7Vjx",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2oMjKuKUEJFuLiVmTq7Vjx",
+      "duracion_ms": 198360,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2oMjKuKUEJFuLiVmTq7Vjx",
+          "nombre": "TQG",
+          "artistas": "KAROL G, Shakira",
+          "disco": "TQG",
+          "tipo": "single",
+          "fecha": "2023-02-23",
+          "isrc": "USUM72222541"
+        },
+        "musicbrainz": {
+          "fecha": "2023-02-23",
+          "grabacion": "31586003-9935-439d-bbe9-41029504a60b",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "despecho-004",
+      "mazo": "despecho",
+      "artista": "Shakira",
+      "titulo": "Te Felicito",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2rurDawMfoKP4uHyb2kJBt",
+      "duracion_ms": 172235,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2rurDawMfoKP4uHyb2kJBt",
+          "nombre": "Te Felicito",
+          "artistas": "Shakira, Rauw Alejandro",
+          "disco": "Te Felicito",
+          "tipo": "single",
+          "fecha": "2022-04-21",
+          "isrc": "USQX92201764"
+        },
+        "musicbrainz": {
+          "fecha": "2022-04-11",
+          "grabacion": "b7491b23-e74f-47f2-8fde-e29dbc6f8dc2",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "despecho-005",
+      "mazo": "despecho",
+      "artista": "Shakira",
+      "titulo": "Monotonía",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6G12ZafqofSq7YtrMqUm76",
+      "duracion_ms": 158804,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6G12ZafqofSq7YtrMqUm76",
+          "nombre": "Monotonía",
+          "artistas": "Shakira, Ozuna",
+          "disco": "Monotonía",
+          "tipo": "single",
+          "fecha": "2022-10-19",
+          "isrc": "USQX92204791"
+        },
+        "musicbrainz": {
+          "fecha": "2022-10-19",
+          "grabacion": "e619ea6d-e632-43a5-b3d8-6cc13d3e8bd4",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "despecho-006",
+      "mazo": "despecho",
+      "artista": "Shakira",
+      "titulo": "Si Te Vas",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7Apo6o7oxgFyXaSmdx6NHN",
+      "duracion_ms": 210266,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7Apo6o7oxgFyXaSmdx6NHN",
+          "nombre": "Si Te Vas",
+          "artistas": "Shakira",
+          "disco": "Donde Estan Los Ladrones",
+          "tipo": "album",
+          "fecha": "1998-09-29",
+          "isrc": "COS019800786"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09-29",
+          "grabacion": "569bc9d3-6f87-4537-b3d3-dcdea3c9d179",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "despecho-007",
+      "mazo": "despecho",
+      "artista": "Gloria Gaynor",
+      "titulo": "I Will Survive",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7rIovIsXE6kMn629b7kDig",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7rIovIsXE6kMn629b7kDig",
+      "duracion_ms": 296106,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7rIovIsXE6kMn629b7kDig",
+          "nombre": "I Will Survive",
+          "artistas": "Gloria Gaynor",
+          "disco": "Love Tracks",
+          "tipo": "album",
+          "fecha": "1978-11-27",
+          "isrc": "USUR10200634"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "e7327ec7-d544-49da-ad93-03d240bd32ad",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "despecho-008",
+      "mazo": "despecho",
+      "artista": "Alanis Morissette",
+      "titulo": "You Oughta Know",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3jS7bB0oXVOwGFZn3aE5NV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3jS7bB0oXVOwGFZn3aE5NV",
+      "duracion_ms": 249493,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3jS7bB0oXVOwGFZn3aE5NV",
+          "nombre": "You Oughta Know - 2015 Remaster",
+          "artistas": "Alanis Morissette",
+          "disco": "Jagged Little Pill (2015 Remaster)",
+          "tipo": "album",
+          "fecha": "1995",
+          "isrc": "USMV21500002"
+        },
+        "musicbrainz": {
+          "fecha": "1995",
+          "grabacion": "91288318-baac-4a35-ad14-a76606e1212f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "despecho-009",
+      "mazo": "despecho",
+      "artista": "Adele",
+      "titulo": "Rolling in the Deep",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3GkqnS8Lt8LDZV565ITUwh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3GkqnS8Lt8LDZV565ITUwh",
+      "duracion_ms": 228093,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3GkqnS8Lt8LDZV565ITUwh",
+          "nombre": "Rolling in the Deep",
+          "artistas": "Adele",
+          "disco": "Rolling in the Deep",
+          "tipo": "single",
+          "fecha": "2011-01-17",
+          "isrc": "GBBKS1000335"
+        },
+        "musicbrainz": {
+          "fecha": "2010-10-21",
+          "grabacion": "1a13c710-4b7e-4701-8968-cd61f2e58110",
+          "via": "isrc"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "despecho-010",
+      "mazo": "despecho",
+      "artista": "Adele",
+      "titulo": "Someone Like You",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1zwMYTA5nlNjZxYrvBB2pV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1zwMYTA5nlNjZxYrvBB2pV",
+      "duracion_ms": 285240,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1zwMYTA5nlNjZxYrvBB2pV",
+          "nombre": "Someone Like You",
+          "artistas": "Adele",
+          "disco": "21",
+          "tipo": "album",
+          "fecha": "2011-01-24",
+          "isrc": "GBBKS1000351"
+        },
+        "musicbrainz": {
+          "fecha": "2010-10-21",
+          "grabacion": "671e9ba3-4022-4140-bc09-3d242f2e7a7d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "despecho-011",
+      "mazo": "despecho",
+      "artista": "Miley Cyrus",
+      "titulo": "Flowers",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7DSAEUvxU8FajXtRloy8M0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7DSAEUvxU8FajXtRloy8M0",
+      "duracion_ms": 200600,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7DSAEUvxU8FajXtRloy8M0",
+          "nombre": "Flowers",
+          "artistas": "Miley Cyrus",
+          "disco": "Endless Summer Vacation",
+          "tipo": "album",
+          "fecha": "2023-08-18",
+          "isrc": "USSM12209777"
+        },
+        "musicbrainz": {
+          "fecha": "2023-01-13",
+          "grabacion": "4ddebe69-6db5-4338-97d3-299cfdc72fb2",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "despecho-012",
+      "mazo": "despecho",
+      "artista": "Taylor Swift",
+      "titulo": "We Are Never Ever Getting Back Together",
+      "anio": 2012,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6kISMRfweKSvgHR0urMQFG",
+      "duracion_ms": 193146,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6kISMRfweKSvgHR0urMQFG",
+          "nombre": "We Are Never Ever Getting Back Together",
+          "artistas": "Taylor Swift",
+          "disco": "Red (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "2012-10-22",
+          "isrc": "USCJY1231018"
+        },
+        "musicbrainz": {
+          "fecha": "2012-08-10",
+          "grabacion": "44b6ea5d-33dc-4374-bc4a-bb3309db2e5a",
+          "via": "isrc"
+        },
+        "anio_mb": 2012
+      }
+    },
+    {
+      "id": "despecho-013",
+      "mazo": "despecho",
+      "artista": "Kelly Clarkson",
+      "titulo": "Since U Been Gone",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6JY1IdkZGeIcPegKxjSKeb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6JY1IdkZGeIcPegKxjSKeb",
+      "duracion_ms": 188960,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6JY1IdkZGeIcPegKxjSKeb",
+          "nombre": "Since U Been Gone",
+          "artistas": "Kelly Clarkson",
+          "disco": "Breakaway",
+          "tipo": "album",
+          "fecha": "2004",
+          "isrc": "GBCTA0400231"
+        },
+        "musicbrainz": {
+          "fecha": "2003",
+          "grabacion": "1675df7d-f337-4b4a-8ee6-70122723cbcc",
+          "via": "isrc"
+        },
+        "anio_mb": 2003
+      }
+    },
+    {
+      "id": "despecho-014",
+      "mazo": "despecho",
+      "artista": "Beyoncé",
+      "titulo": "Irreplaceable",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1G7DcLzPnopdZjLkev0K4e",
+      "duracion_ms": 227666,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1G7DcLzPnopdZjLkev0K4e",
+          "nombre": "Irreplaceable",
+          "artistas": "Beyoncé",
+          "disco": "B'Day",
+          "tipo": "album",
+          "fecha": "2006-09-04",
+          "isrc": "USSM10603620"
+        },
+        "musicbrainz": {
+          "fecha": "2006-09-04",
+          "grabacion": "0a65e058-83c4-4982-9a5e-d2495fc4565c",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-015",
+      "mazo": "despecho",
+      "artista": "Beyoncé",
+      "titulo": "Single Ladies (Put a Ring on It)",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5mMjkxGijQB4JZallYrkOW",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5mMjkxGijQB4JZallYrkOW",
+      "duracion_ms": 193213,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5mMjkxGijQB4JZallYrkOW",
+          "nombre": "Single Ladies (Put a Ring on It)",
+          "artistas": "Beyoncé",
+          "disco": "I AM...SASHA FIERCE",
+          "tipo": "album",
+          "fecha": "2008-11-12",
+          "isrc": "USSM10803760"
+        },
+        "musicbrainz": {
+          "fecha": "2008-10-08",
+          "grabacion": "67dc066b-d84e-444c-b250-82917db7281e",
+          "via": "isrc"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "despecho-016",
+      "mazo": "despecho",
+      "artista": "Justin Timberlake",
+      "titulo": "Cry Me a River",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7Lf7oSEVdzZqTA0kEDSlS5",
+      "duracion_ms": 288333,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7Lf7oSEVdzZqTA0kEDSlS5",
+          "nombre": "Cry Me a River",
+          "artistas": "Justin Timberlake",
+          "disco": "Justified",
+          "tipo": "album",
+          "fecha": "2002-11-04",
+          "isrc": "USJI10200366"
+        },
+        "musicbrainz": {
+          "fecha": "2002-11",
+          "grabacion": "0020f4f0-7c20-4ab9-91ac-62248f54fc89",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "despecho-017",
+      "mazo": "despecho",
+      "artista": "Carly Simon",
+      "titulo": "You're So Vain",
+      "anio": 1972,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2DnJjbjNTV9Nd5NOa1KGba",
+      "duracion_ms": 258411,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2DnJjbjNTV9Nd5NOa1KGba",
+          "nombre": "You're So Vain",
+          "artistas": "Carly Simon",
+          "disco": "No Secrets",
+          "tipo": "album",
+          "fecha": "1972",
+          "isrc": "USEE19900883"
+        },
+        "musicbrainz": {
+          "fecha": "1972-11-25",
+          "grabacion": "27089139-92c0-499c-9597-c66c9b11bdfd",
+          "via": "isrc"
+        },
+        "anio_mb": 1972
+      }
+    },
+    {
+      "id": "despecho-018",
+      "mazo": "despecho",
+      "artista": "Nancy Sinatra",
+      "titulo": "These Boots Are Made for Walkin'",
+      "anio": 1966,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2PneNdtypG6XcgmWmGd9FI",
+      "duracion_ms": 167786,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2PneNdtypG6XcgmWmGd9FI",
+          "nombre": "These Boots Are Made for Walkin'",
+          "artistas": "Nancy Sinatra",
+          "disco": "Boots",
+          "tipo": "album",
+          "fecha": "1966-03-15",
+          "isrc": "USASE0500005"
+        },
+        "musicbrainz": {
+          "fecha": "1966",
+          "grabacion": "ccba168d-bcfe-4564-a9e1-8cacc3307545",
+          "via": "isrc"
+        },
+        "anio_mb": 1966
+      }
+    },
+    {
+      "id": "despecho-019",
+      "mazo": "despecho",
+      "artista": "Fleetwood Mac",
+      "titulo": "Go Your Own Way",
+      "anio": 1976,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "07GvNcU1WdyZJq3XxP0kZa",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "07GvNcU1WdyZJq3XxP0kZa",
+      "duracion_ms": 223613,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "07GvNcU1WdyZJq3XxP0kZa",
+          "nombre": "Go Your Own Way - 2004 Remaster",
+          "artistas": "Fleetwood Mac",
+          "disco": "Rumours",
+          "tipo": "album",
+          "fecha": "1977-02-04",
+          "isrc": "USWB10400050"
+        },
+        "musicbrainz": {
+          "fecha": "1976-12-20",
+          "grabacion": "66908b7f-050f-4e8d-82b0-a768a3d80c63",
+          "via": "isrc"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "despecho-020",
+      "mazo": "despecho",
+      "artista": "Fleetwood Mac",
+      "titulo": "Dreams",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0ofHAoxe9vBkTCp2UQIavz",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0ofHAoxe9vBkTCp2UQIavz",
+      "duracion_ms": 257800,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0ofHAoxe9vBkTCp2UQIavz",
+          "nombre": "Dreams - 2004 Remaster",
+          "artistas": "Fleetwood Mac",
+          "disco": "Rumours (Super Deluxe)",
+          "tipo": "album",
+          "fecha": "1977-02-04",
+          "isrc": "USWB11301111"
+        },
+        "musicbrainz": {
+          "fecha": "1977",
+          "grabacion": "60a91596-6ace-4de5-be41-30db028e4196",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1977
+      }
+    },
+    {
+      "id": "despecho-021",
+      "mazo": "despecho",
+      "artista": "Bon Jovi",
+      "titulo": "You Give Love a Bad Name",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2TofEeQobQ9YoK7EFds698",
+      "duracion_ms": 222317,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2TofEeQobQ9YoK7EFds698",
+          "nombre": "You Give Love A Bad Name",
+          "artistas": "Bon Jovi",
+          "disco": "Slippery When Wet (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "USPR39402224"
+        },
+        "musicbrainz": {
+          "fecha": "1986-08-10",
+          "grabacion": "c7d9ec69-c397-4084-8f0c-2d9777fbfa11",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "despecho-022",
+      "mazo": "despecho",
+      "artista": "Toni Braxton",
+      "titulo": "Un-Break My Heart",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5Ihd9HrPvOADyVoonH9ZjB",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5Ihd9HrPvOADyVoonH9ZjB",
+      "duracion_ms": 270333,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5Ihd9HrPvOADyVoonH9ZjB",
+          "nombre": "Un-Break My Heart",
+          "artistas": "Toni Braxton",
+          "disco": "Secrets",
+          "tipo": "album",
+          "fecha": "1996-06-18",
+          "isrc": "USLF29600015"
+        },
+        "musicbrainz": {
+          "fecha": "1996-06-18",
+          "grabacion": "987d19ec-f526-4c88-b61c-fdd549a31519",
+          "via": "isrc"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "despecho-023",
+      "mazo": "despecho",
+      "artista": "Sinéad O'Connor",
+      "titulo": "Nothing Compares 2 U",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1F8cCNOchnil7feYXXD2In",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1F8cCNOchnil7feYXXD2In",
+      "duracion_ms": 280040,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1F8cCNOchnil7feYXXD2In",
+          "nombre": "Nothing Compares 2 U",
+          "artistas": "Sinéad O'Connor",
+          "disco": "Nothing Compares 2 U",
+          "tipo": "single",
+          "fecha": "1990-01-01",
+          "isrc": "GBAYK9000017"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "cfa03e25-2700-490c-b087-9bc8feec5cb5",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "despecho-024",
+      "mazo": "despecho",
+      "artista": "CeeLo Green",
+      "titulo": "Forget You",
+      "anio": 2010,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7AqISujIaWcY3h5zrOqt5v",
+      "duracion_ms": 222733,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7AqISujIaWcY3h5zrOqt5v",
+          "nombre": "Forget You",
+          "artistas": "CeeLo Green",
+          "disco": "The Lady Killer",
+          "tipo": "album",
+          "fecha": "2010-11-09",
+          "isrc": "USAT21001778"
+        },
+        "musicbrainz": {
+          "fecha": "2010-01-01",
+          "grabacion": "1faf9ef5-47cb-4e27-9511-c736009ef150",
+          "via": "isrc"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "despecho-025",
+      "mazo": "despecho",
+      "artista": "Gotye",
+      "titulo": "Somebody That I Used to Know",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1qDrWA6lyx8cLECdZE7TV7",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1qDrWA6lyx8cLECdZE7TV7",
+      "duracion_ms": 244884,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1qDrWA6lyx8cLECdZE7TV7",
+          "nombre": "Somebody That I Used To Know",
+          "artistas": "Gotye, Kimbra",
+          "disco": "Making Mirrors",
+          "tipo": "album",
+          "fecha": "2011-01-01",
+          "isrc": "AUZS21100040"
+        },
+        "musicbrainz": {
+          "fecha": "2011-07-05",
+          "grabacion": "5b6ad1ba-9e08-4570-bcef-e3343519070a",
+          "via": "isrc"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "despecho-026",
+      "mazo": "despecho",
+      "artista": "Olivia Rodrigo",
+      "titulo": "good 4 u",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4ZtFanR9U6ndgddUvNcjcG",
+      "duracion_ms": 178146,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4ZtFanR9U6ndgddUvNcjcG",
+          "nombre": "good 4 u",
+          "artistas": "Olivia Rodrigo",
+          "disco": "SOUR",
+          "tipo": "album",
+          "fecha": "2021-05-21",
+          "isrc": "USUG12101245"
+        },
+        "musicbrainz": {
+          "fecha": "2021",
+          "grabacion": "3f871dc2-ce65-46c0-a9e4-4cb83d1359a3",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "despecho-027",
+      "mazo": "despecho",
+      "artista": "Olivia Rodrigo",
+      "titulo": "drivers license",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7lPN2DXiMsVn7XUKtOW1CS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7lPN2DXiMsVn7XUKtOW1CS",
+      "duracion_ms": 242013,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7lPN2DXiMsVn7XUKtOW1CS",
+          "nombre": "drivers license",
+          "artistas": "Olivia Rodrigo",
+          "disco": "drivers license",
+          "tipo": "single",
+          "fecha": "2021-01-08",
+          "isrc": "USUG12004749"
+        },
+        "musicbrainz": {
+          "fecha": "2021",
+          "grabacion": "af5caa6d-86db-492a-81f7-453a3638ce2f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "despecho-028",
+      "mazo": "despecho",
+      "artista": "Dua Lipa",
+      "titulo": "New Rules",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5fVcK4ibJpRsjvG5aIYTb7",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fVcK4ibJpRsjvG5aIYTb7",
+      "duracion_ms": 212000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5fVcK4ibJpRsjvG5aIYTb7",
+          "nombre": "New Rules",
+          "artistas": "Dua Lipa",
+          "disco": "Dua Lipa (Deluxe)",
+          "tipo": "album",
+          "fecha": "2015",
+          "isrc": "GBAHT1600327"
+        },
+        "musicbrainz": {
+          "fecha": "2017-05-05",
+          "grabacion": "76ac63ee-9b00-4f70-b443-1c0c3bd1e445",
+          "via": "isrc"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "despecho-029",
+      "mazo": "despecho",
+      "artista": "Dua Lipa",
+      "titulo": "IDGAF",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0QUM7hk4Koc6oyUGKmtik9",
+      "duracion_ms": 218173,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0QUM7hk4Koc6oyUGKmtik9",
+          "nombre": "IDGAF",
+          "artistas": "Dua Lipa",
+          "disco": "Dua Lipa (Deluxe)",
+          "tipo": "album",
+          "fecha": "2015",
+          "isrc": "GBAHT1600317"
+        },
+        "musicbrainz": {
+          "fecha": "2017-06-02",
+          "grabacion": "ea73c102-9fa9-4f6e-a262-a9b347aca4cf",
+          "via": "isrc"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "despecho-030",
+      "mazo": "despecho",
+      "artista": "P!nk",
+      "titulo": "So What",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0JiY190vktuhSGN6aqJdrt",
+      "duracion_ms": 215160,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0JiY190vktuhSGN6aqJdrt",
+          "nombre": "So What",
+          "artistas": "P!nk",
+          "disco": "Funhouse (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "2008-10-24",
+          "isrc": "USLF20800067"
+        },
+        "musicbrainz": {
+          "fecha": "2008",
+          "grabacion": "f6c9637a-70ac-41a0-bbf5-f4ed31256aca",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "despecho-031",
+      "mazo": "despecho",
+      "artista": "Rihanna",
+      "titulo": "Take a Bow",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7FUcx0tY9P4RjQ0T6EyNgS",
+      "duracion_ms": 229666,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7FUcx0tY9P4RjQ0T6EyNgS",
+          "nombre": "Take A Bow",
+          "artistas": "Rihanna",
+          "disco": "Take A Bow",
+          "tipo": "single",
+          "fecha": "2008-04-15",
+          "isrc": "USUM70809004"
+        },
+        "musicbrainz": {
+          "fecha": "2008-04-15",
+          "grabacion": "fa515490-6b24-4e54-9387-aed958600304",
+          "via": "isrc"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "despecho-032",
+      "mazo": "despecho",
+      "artista": "Amy Winehouse",
+      "titulo": "Back to Black",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "30FURVTCpbKyykjSEQzGkH",
+      "duracion_ms": 240440,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "30FURVTCpbKyykjSEQzGkH",
+          "nombre": "Back To Black",
+          "artistas": "Amy Winehouse",
+          "disco": "Back To Black",
+          "tipo": "album",
+          "fecha": "2006-10-27",
+          "isrc": "GBUM70604698"
+        },
+        "musicbrainz": {
+          "fecha": "2006-10-30",
+          "grabacion": "b0adc7a8-0a90-4e09-8839-a66f315234a2",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-033",
+      "mazo": "despecho",
+      "artista": "Cher",
+      "titulo": "Believe",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2goLsvvODILDzeeiT4dAoR",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2goLsvvODILDzeeiT4dAoR",
+      "duracion_ms": 239026,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2goLsvvODILDzeeiT4dAoR",
+          "nombre": "Believe",
+          "artistas": "Cher",
+          "disco": "Believe",
+          "tipo": "album",
+          "fecha": "1998",
+          "isrc": "GBAHT9803002"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "f536d1aa-0f29-401f-a856-3aaa7db33fc4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "despecho-034",
+      "mazo": "despecho",
+      "artista": "Lily Allen",
+      "titulo": "Smile",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "79z9QkhHePTFsSeVw9uyj0",
+      "duracion_ms": 196893,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "79z9QkhHePTFsSeVw9uyj0",
+          "nombre": "Smile",
+          "artistas": "Lily Allen",
+          "disco": "Alright, Still (Deluxe)",
+          "tipo": "album",
+          "fecha": "2006-07-14",
+          "isrc": "GBAYE0600634"
+        },
+        "musicbrainz": {
+          "fecha": "2006",
+          "grabacion": "7cbc5780-716c-4edb-b776-db539edb159c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-035",
+      "mazo": "despecho",
+      "artista": "No Doubt",
+      "titulo": "Don't Speak",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6urCAbunOQI4bLhmGpX7iS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6urCAbunOQI4bLhmGpX7iS",
+      "duracion_ms": 263560,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6urCAbunOQI4bLhmGpX7iS",
+          "nombre": "Don't Speak",
+          "artistas": "No Doubt",
+          "disco": "Tragic Kingdom",
+          "tipo": "album",
+          "fecha": "1995-10-10",
+          "isrc": "USIR19500279"
+        },
+        "musicbrainz": {
+          "fecha": "1995-10-10",
+          "grabacion": "75f82744-5d4d-417c-b276-37dc4c17a98d",
+          "via": "isrc"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "despecho-036",
+      "mazo": "despecho",
+      "artista": "Ariana Grande",
+      "titulo": "thank u, next",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3e9HZxeyfWwjeyPAMmWSSQ",
+      "duracion_ms": 207320,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3e9HZxeyfWwjeyPAMmWSSQ",
+          "nombre": "thank u, next",
+          "artistas": "Ariana Grande",
+          "disco": "thank u, next",
+          "tipo": "album",
+          "fecha": "2019-02-08",
+          "isrc": "USUM71819361"
+        },
+        "musicbrainz": {
+          "fecha": "2018-11-03",
+          "grabacion": "274b3a7b-64bd-4af3-9af9-dd41277ddc17",
+          "via": "isrc"
+        },
+        "anio_mb": 2018
+      }
+    },
+    {
+      "id": "despecho-037",
+      "mazo": "despecho",
+      "artista": "Christina Aguilera",
+      "titulo": "Fighter",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7nXq1vaZiz7PdbfojpPjW5",
+      "duracion_ms": 245960,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7nXq1vaZiz7PdbfojpPjW5",
+          "nombre": "Fighter",
+          "artistas": "Christina Aguilera",
+          "disco": "Stripped",
+          "tipo": "album",
+          "fecha": "2002-07-19",
+          "isrc": "USRC10201072"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "a3cd17bd-6131-4c19-8601-64bd9f7807ea",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "despecho-038",
+      "mazo": "despecho",
+      "artista": "TLC",
+      "titulo": "No Scrubs",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5qWbj4FZBCzFvSeVKXFb2l",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5qWbj4FZBCzFvSeVKXFb2l",
+      "duracion_ms": 216400,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5qWbj4FZBCzFvSeVKXFb2l",
+          "nombre": "No Scrubs",
+          "artistas": "TLC",
+          "disco": "No Scrubs",
+          "tipo": "single",
+          "fecha": "1999-02-02",
+          "isrc": "USLF29900479"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "41e18e2a-7c0f-4b34-abaf-44d4d59ee3e2",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "despecho-039",
+      "mazo": "despecho",
+      "artista": "Soft Cell",
+      "titulo": "Tainted Love",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7iN2AiwBr3FKuloMzDjIQO",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7iN2AiwBr3FKuloMzDjIQO",
+      "duracion_ms": 154733,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7iN2AiwBr3FKuloMzDjIQO",
+          "nombre": "Tainted Love - Remastered 2023",
+          "artistas": "Soft Cell",
+          "disco": "Non-Stop Erotic Cabaret",
+          "tipo": "album",
+          "fecha": "1981-11-27",
+          "isrc": "GBUM72304240"
+        },
+        "musicbrainz": {
+          "fecha": "1981-07",
+          "grabacion": "ef4c6855-949e-4e22-b41e-8e0a2d372d5f",
+          "via": "isrc"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "despecho-040",
+      "mazo": "despecho",
+      "artista": "Patsy Cline",
+      "titulo": "Crazy",
+      "anio": 1961,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "772ZNyApxuitkyiLh6XTv3",
+      "duracion_ms": 156932,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "772ZNyApxuitkyiLh6XTv3",
+          "nombre": "Crazy - Remastered",
+          "artistas": "Patsy Cline",
+          "disco": "Crazy (Remastered)",
+          "tipo": "album",
+          "fecha": "2019-12-12",
+          "isrc": "ES58A1900663"
+        },
+        "musicbrainz": {
+          "fecha": "1961",
+          "grabacion": "1b945edd-7e49-4f7e-935a-531241170025",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1961
+      }
+    },
+    {
+      "id": "despecho-041",
+      "mazo": "despecho",
+      "artista": "Bonnie Tyler",
+      "titulo": "Total Eclipse of the Heart",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1VrfLrBviw9A6JzRoo3t2C",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1VrfLrBviw9A6JzRoo3t2C",
+      "duracion_ms": 418000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1VrfLrBviw9A6JzRoo3t2C",
+          "nombre": "Total Eclipse of the Heart",
+          "artistas": "Bonnie Tyler",
+          "disco": "Faster Than the Speed of Night",
+          "tipo": "album",
+          "fecha": "1983-04-11",
+          "isrc": "GBBBN8302012"
+        },
+        "musicbrainz": {
+          "fecha": "1983-02-11",
+          "grabacion": "282e6dc3-9953-422a-9f5a-7e3b3d43671e",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "despecho-042",
+      "mazo": "despecho",
+      "artista": "Rocío Jurado",
+      "titulo": "Ese Hombre",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "47WTpJKUjZ4hxNECGMAVhS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "47WTpJKUjZ4hxNECGMAVhS",
+      "duracion_ms": 269560,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "47WTpJKUjZ4hxNECGMAVhS",
+          "nombre": "Ese Hombre",
+          "artistas": "Rocío Jurado",
+          "disco": "Señora",
+          "tipo": "album",
+          "fecha": "1979",
+          "isrc": "ES5027900066"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "ab0a0149-ea6b-4bad-a769-7e5c84650a8e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "despecho-043",
+      "mazo": "despecho",
+      "artista": "Rocío Jurado",
+      "titulo": "Se Nos Rompió el Amor",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5V8MiatwmSYw80Teq4d3li",
+      "duracion_ms": 271693,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "5V8MiatwmSYw80Teq4d3li",
+          "nombre": "Se nos rompió el amor",
+          "artistas": "Rocío Jurado",
+          "disco": "Tan Solo Una Mujer",
+          "tipo": "album",
+          "fecha": "1998",
+          "isrc": "ES5088500348"
+        },
+        "musicbrainz": {
+          "fecha": "1985",
+          "grabacion": "e88a9329-270a-4201-aa55-945334ce700e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "despecho-044",
+      "mazo": "despecho",
+      "artista": "Pimpinela",
+      "titulo": "Olvídame y Pega la Vuelta",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4FdwRmlzP5KGM7OewGBYiu",
+      "duracion_ms": 185800,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4FdwRmlzP5KGM7OewGBYiu",
+          "nombre": "Olvídame y Pega la Vuelta",
+          "artistas": "Pimpinela",
+          "disco": "Pimpinela",
+          "tipo": "album",
+          "fecha": "1982-07-15",
+          "isrc": "ARF109700617"
+        },
+        "musicbrainz": {
+          "fecha": "1982-07-15",
+          "grabacion": "e6ec11c7-0e64-4de8-bcce-b4a5d6da3581",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "despecho-045",
+      "mazo": "despecho",
+      "artista": "Pimpinela",
+      "titulo": "A Esa",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7IJuVH1YPmWEKemtZigmHK",
+      "duracion_ms": 187400,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7IJuVH1YPmWEKemtZigmHK",
+          "nombre": "A Esa",
+          "artistas": "Pimpinela",
+          "disco": "Hermanos",
+          "tipo": "album",
+          "fecha": "1983",
+          "isrc": "ARF109700621"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "bc3937fc-e7bd-4a50-b4e1-3797b0767cc1",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "despecho-046",
+      "mazo": "despecho",
+      "artista": "Amanda Miguel",
+      "titulo": "Él Me Mintió",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6lZ2Qk3WcmrG4iDmaEqpvH",
+      "duracion_ms": 221626,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6lZ2Qk3WcmrG4iDmaEqpvH",
+          "nombre": "Él Me Mintió",
+          "artistas": "Amanda Miguel",
+          "disco": "El Sonido Vol. 1",
+          "tipo": "album",
+          "fecha": "1981-01-01",
+          "isrc": "USTC90968838"
+        },
+        "musicbrainz": {
+          "fecha": "1981",
+          "grabacion": "69702ceb-64d1-4699-8c16-364722c8a4bc",
+          "via": "isrc"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "despecho-047",
+      "mazo": "despecho",
+      "artista": "Lupita D'Alessio",
+      "titulo": "Mudanzas",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6Cqt46xtI1tqW2YMK7Lfhh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6Cqt46xtI1tqW2YMK7Lfhh",
+      "duracion_ms": 231967,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6Cqt46xtI1tqW2YMK7Lfhh",
+          "nombre": "Mudanzas",
+          "artistas": "Lupita D'Alessio",
+          "disco": "Mudanzas",
+          "tipo": "album",
+          "fecha": "1981-04-07",
+          "isrc": "MXF331111495"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "eccb124a-0bc7-4489-80b6-54e1befcb468",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "despecho-048",
+      "mazo": "despecho",
+      "artista": "Yuri",
+      "titulo": "Maldita Primavera",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1Dedzd661rPBtmYv7ITM8l",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Dedzd661rPBtmYv7ITM8l",
+      "duracion_ms": 231400,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "1Dedzd661rPBtmYv7ITM8l",
+          "nombre": "Maldita Primavera",
+          "artistas": "Yuri",
+          "disco": "Singles",
+          "tipo": "compilation",
+          "fecha": "2016-11-11",
+          "isrc": "MXF068000071"
+        },
+        "musicbrainz": {
+          "fecha": "1981",
+          "grabacion": "0caa21d1-80f8-4df3-aabe-ee1dc2ba9d20",
+          "via": "isrc"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "despecho-049",
+      "mazo": "despecho",
+      "artista": "Ana Gabriel",
+      "titulo": "Quién Como Tú",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4hfiDzgfMqtcOiUQpZidBQ",
+      "duracion_ms": 211733,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "4hfiDzgfMqtcOiUQpZidBQ",
+          "nombre": "Quién Como Tú",
+          "artistas": "Ana Gabriel",
+          "disco": "Quién Como tú",
+          "tipo": "album",
+          "fecha": "1990",
+          "isrc": "MXF148900303"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "010805b1-46bf-4501-bf97-ddcd07b71db8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "despecho-050",
+      "mazo": "despecho",
+      "artista": "José José",
+      "titulo": "El triste",
+      "anio": 1970,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0aTMBEfPCCkKkneU6gLmDD",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0aTMBEfPCCkKkneU6gLmDD",
+      "duracion_ms": 253000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0aTMBEfPCCkKkneU6gLmDD",
+          "nombre": "El Triste",
+          "artistas": "José José",
+          "disco": "José José (El Triste)",
+          "tipo": "album",
+          "fecha": "1970",
+          "isrc": "MXF019000700"
+        },
+        "musicbrainz": {
+          "fecha": "1970",
+          "grabacion": "15c50564-b764-4fb8-b981-f7056498cd55",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1970
+      }
+    },
+    {
+      "id": "despecho-051",
+      "mazo": "despecho",
+      "artista": "Vicente Fernández",
+      "titulo": "Por Tu Maldito Amor",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4pFrn7MBtpwXlsyO5CbCj2",
+      "duracion_ms": 238000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4pFrn7MBtpwXlsyO5CbCj2",
+          "nombre": "Por Tu Maldito Amor",
+          "artistas": "Vicente Fernández",
+          "disco": "Por Tu Maldito Amor",
+          "tipo": "album",
+          "fecha": "1990-04-17",
+          "isrc": "MXF148900101"
+        }
+      }
+    },
+    {
+      "id": "despecho-052",
+      "mazo": "despecho",
+      "artista": "Gloria Trevi",
+      "titulo": "El Recuento de los Daños",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "65e7BhKBuKYl6UfCzYVRGT",
+      "duracion_ms": 235200,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "65e7BhKBuKYl6UfCzYVRGT",
+          "nombre": "El Recuento de los Daños",
+          "artistas": "Gloria Trevi",
+          "disco": "Mas Turbada Que Nunca",
+          "tipo": "album",
+          "fecha": "1994-02-01",
+          "isrc": "MXF019400156"
+        },
+        "musicbrainz": {
+          "fecha": "1994-01-27",
+          "grabacion": "3f796aff-a885-4f33-bd2e-a81414ba6f4d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "despecho-053",
+      "mazo": "despecho",
+      "artista": "Gloria Trevi",
+      "titulo": "Todos me miran",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4pmRDyDRRiZ5Pq7hm4WTpb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4pmRDyDRRiZ5Pq7hm4WTpb",
+      "duracion_ms": 204906,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4pmRDyDRRiZ5Pq7hm4WTpb",
+          "nombre": "Todos Me Miran",
+          "artistas": "Gloria Trevi",
+          "disco": "La Trayectoria",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "USUM50611874"
+        },
+        "musicbrainz": {
+          "fecha": "2006-06-06",
+          "grabacion": "ace67b0b-6b83-4011-8f70-a1dfdd359c54",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-054",
+      "mazo": "despecho",
+      "artista": "Paulina Rubio",
+      "titulo": "Te Quise Tanto",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1jhiZdK5oeY97rc3nu2YRO",
+      "duracion_ms": 245706,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1jhiZdK5oeY97rc3nu2YRO",
+          "nombre": "Te Quise Tanto",
+          "artistas": "Paulina Rubio",
+          "disco": "Pau-Latina",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "MXF110400020"
+        },
+        "musicbrainz": {
+          "fecha": "2004",
+          "grabacion": "bdc40e0c-c38b-486d-b633-ade56a749c05",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "despecho-055",
+      "mazo": "despecho",
+      "artista": "Paulina Rubio",
+      "titulo": "Ni una sola palabra",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1JLB67iNVIOs6NCiMAB1Fo",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1JLB67iNVIOs6NCiMAB1Fo",
+      "duracion_ms": 224786,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1JLB67iNVIOs6NCiMAB1Fo",
+          "nombre": "Ni Una Sola Palabra",
+          "artistas": "Paulina Rubio",
+          "disco": "Ananda",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "MXUM70600579"
+        },
+        "musicbrainz": {
+          "fecha": "2006-07-23",
+          "grabacion": "c0dc29e5-90e5-41dd-b0a5-6524b8db9f83",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-056",
+      "mazo": "despecho",
+      "artista": "Thalía",
+      "titulo": "No Me Enseñaste",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0AhtxBg5OU06Lh086URR5c",
+      "duracion_ms": 267080,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0AhtxBg5OU06Lh086URR5c",
+          "nombre": "No Me Enseñaste",
+          "artistas": "Thalia",
+          "disco": "Thalia",
+          "tipo": "album",
+          "fecha": "2002",
+          "isrc": "MXF060200328"
+        },
+        "musicbrainz": {
+          "fecha": "2002-05-21",
+          "grabacion": "0c9de38d-01e5-429d-b02b-70137cc19f2a",
+          "via": "isrc"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "despecho-057",
+      "mazo": "despecho",
+      "artista": "Julieta Venegas",
+      "titulo": "Me voy",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3J3WssiGK0qkpr5PuJpbjq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3J3WssiGK0qkpr5PuJpbjq",
+      "duracion_ms": 188920,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3J3WssiGK0qkpr5PuJpbjq",
+          "nombre": "Me Voy",
+          "artistas": "Julieta Venegas",
+          "disco": "Me Voy",
+          "tipo": "single",
+          "fecha": "2006-05-19",
+          "isrc": "MXF010600165"
+        },
+        "musicbrainz": {
+          "fecha": "2006",
+          "grabacion": "22d50b96-00c8-4b22-8fc4-5abb0caf8cf4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-058",
+      "mazo": "despecho",
+      "artista": "Jesse & Joy",
+      "titulo": "¡Corre!",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "06PyO62DjLz4A0DJeiLdIM",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "06PyO62DjLz4A0DJeiLdIM",
+      "duracion_ms": 288893,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "06PyO62DjLz4A0DJeiLdIM",
+          "nombre": "¡Corre!",
+          "artistas": "Jesse & Joy",
+          "disco": "¿Con Quién Se Queda El Perro? (Deluxe)",
+          "tipo": "album",
+          "fecha": "2011-12-06",
+          "isrc": "MXF151100224"
+        },
+        "musicbrainz": {
+          "fecha": "2011-12-06",
+          "grabacion": "c38a5547-2174-4a0e-8498-55338b2be925",
+          "via": "isrc"
+        },
+        "anio_mb": 2011
+      }
+    },
+    {
+      "id": "despecho-059",
+      "mazo": "despecho",
+      "artista": "Alejandro Sanz",
+      "titulo": "Corazón partío",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0wQCKR9OFjYu5Kzrk7WivJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0wQCKR9OFjYu5Kzrk7WivJ",
+      "duracion_ms": 343413,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0wQCKR9OFjYu5Kzrk7WivJ",
+          "nombre": "Corazón partío",
+          "artistas": "Alejandro Sanz",
+          "disco": "Más",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "ES5159706045"
+        },
+        "musicbrainz": {
+          "fecha": "1997-09-09",
+          "grabacion": "2afa4247-ceb9-442e-9ed4-4adbd3719082",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "despecho-060",
+      "mazo": "despecho",
+      "artista": "La Quinta Estación",
+      "titulo": "El sol no regresa",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2awKQgW88iq9jFM54VaCAp",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2awKQgW88iq9jFM54VaCAp",
+      "duracion_ms": 228560,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2awKQgW88iq9jFM54VaCAp",
+          "nombre": "El Sol No Regresa",
+          "artistas": "La Quinta Estacion",
+          "disco": "Flores De Alquiler",
+          "tipo": "album",
+          "fecha": "2004-03-02",
+          "isrc": "MXF010400019"
+        },
+        "musicbrainz": {
+          "fecha": "2004-03-02",
+          "grabacion": "fd5e94de-3584-473e-bb14-beab2305baac",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "despecho-061",
+      "mazo": "despecho",
+      "artista": "Maná",
+      "titulo": "Rayando el sol",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4Ofg5uuH7qqDIXpAJMpXZV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4Ofg5uuH7qqDIXpAJMpXZV",
+      "duracion_ms": 250106,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4Ofg5uuH7qqDIXpAJMpXZV",
+          "nombre": "Rayando el Sol",
+          "artistas": "Maná",
+          "disco": "Falta Amor",
+          "tipo": "album",
+          "fecha": "1990-07-02",
+          "isrc": "MXF159100047"
+        },
+        "musicbrainz": {
+          "fecha": "1990-07-02",
+          "grabacion": "bcd7cb6f-65e7-458e-9b68-b1377948d015",
+          "via": "isrc"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "despecho-062",
+      "mazo": "despecho",
+      "artista": "Maná",
+      "titulo": "Labios Compartidos",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4C2zOFgrXxfNGNpYQWIcaH",
+      "duracion_ms": 317626,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4C2zOFgrXxfNGNpYQWIcaH",
+          "nombre": "Labios Compartidos",
+          "artistas": "Maná",
+          "disco": "Amar Es Combatir",
+          "tipo": "album",
+          "fecha": "2006-08-18",
+          "isrc": "MXF150600448"
+        },
+        "musicbrainz": {
+          "fecha": "2006-05-09",
+          "grabacion": "b0269f44-ec05-4873-9df9-7816ab44ae27",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-063",
+      "mazo": "despecho",
+      "artista": "Karol G",
+      "titulo": "Tusa",
+      "anio": 2019,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7k4t7uLgtOxPwTpFmtJNTY",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7k4t7uLgtOxPwTpFmtJNTY",
+      "duracion_ms": 200960,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7k4t7uLgtOxPwTpFmtJNTY",
+          "nombre": "Tusa",
+          "artistas": "KAROL G, Nicki Minaj",
+          "disco": "Tusa",
+          "tipo": "single",
+          "fecha": "2019-11-07",
+          "isrc": "USUM71921183"
+        },
+        "musicbrainz": {
+          "fecha": "2019-11-07",
+          "grabacion": "5032af34-43ea-4c49-a906-f0b69b5805e2",
+          "via": "isrc"
+        },
+        "anio_mb": 2019
+      }
+    },
+    {
+      "id": "despecho-064",
+      "mazo": "despecho",
+      "artista": "Becky G",
+      "titulo": "MAMIII",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1ri9ZUkBJVFUdgwzCnfcYs",
+      "duracion_ms": 226088,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1ri9ZUkBJVFUdgwzCnfcYs",
+          "nombre": "MAMIII",
+          "artistas": "Becky G, KAROL G",
+          "disco": "MAMIII",
+          "tipo": "single",
+          "fecha": "2022-02-10",
+          "isrc": "USRC12200425"
+        },
+        "musicbrainz": {
+          "fecha": "2022-02-11",
+          "grabacion": "a6b42ba3-4e60-452c-a458-99d96369cf17",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "despecho-065",
+      "mazo": "despecho",
+      "artista": "Maluma",
+      "titulo": "Felices los 4",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1RouRzlg8OKFeqc6LvdxmB",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1RouRzlg8OKFeqc6LvdxmB",
+      "duracion_ms": 229848,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1RouRzlg8OKFeqc6LvdxmB",
+          "nombre": "Felices los 4",
+          "artistas": "Maluma",
+          "disco": "F.A.M.E.",
+          "tipo": "album",
+          "fecha": "2018-05-18",
+          "isrc": "USSD11700134"
+        },
+        "musicbrainz": {
+          "fecha": "2017",
+          "grabacion": "869f0682-7573-4cf8-8ec8-59b97b341114",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "despecho-066",
+      "mazo": "despecho",
+      "artista": "Maluma",
+      "titulo": "Hawái",
+      "anio": 2020,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4uoR6qeWeuL4Qeu2qJzkuG",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4uoR6qeWeuL4Qeu2qJzkuG",
+      "duracion_ms": 200197,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4uoR6qeWeuL4Qeu2qJzkuG",
+          "nombre": "Hawái",
+          "artistas": "Maluma",
+          "disco": "Hawái",
+          "tipo": "single",
+          "fecha": "2020-07-29",
+          "isrc": "USSD12000190"
+        },
+        "musicbrainz": {
+          "fecha": "2020-07-29",
+          "grabacion": "8b4f7e85-af3d-402b-aa7b-eb1f5460bab6",
+          "via": "isrc"
+        },
+        "anio_mb": 2020
+      }
+    },
+    {
+      "id": "despecho-067",
+      "mazo": "despecho",
+      "artista": "Sebastián Yatra",
+      "titulo": "Traicionera",
+      "anio": 2016,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "69fS55qcflEAsSDmnIkgYd",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "69fS55qcflEAsSDmnIkgYd",
+      "duracion_ms": 230280,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "69fS55qcflEAsSDmnIkgYd",
+          "nombre": "Traicionera",
+          "artistas": "Sebastian Yatra",
+          "disco": "Extended Play Yatra",
+          "tipo": "single",
+          "fecha": "2017-05-26",
+          "isrc": "USUM71605331"
+        },
+        "musicbrainz": {
+          "fecha": "2016-06-24",
+          "grabacion": "e4912349-786e-462d-ab37-8b7a0eee90a8",
+          "via": "isrc"
+        },
+        "anio_mb": 2016
+      }
+    },
+    {
+      "id": "despecho-068",
+      "mazo": "despecho",
+      "artista": "Camila",
+      "titulo": "Mientes",
+      "anio": 2009,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5EhzE6HJaCcLFrf5rPqvpk",
+      "duracion_ms": 205160,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5EhzE6HJaCcLFrf5rPqvpk",
+          "nombre": "Mientes",
+          "artistas": "Camila",
+          "disco": "Dejarte De Amar",
+          "tipo": "album",
+          "fecha": "2010-02-09",
+          "isrc": "MXF010900828"
+        },
+        "musicbrainz": {
+          "fecha": "2009-11-16",
+          "grabacion": "8d9a196a-8b6c-43b7-8c9a-323463fec5cd",
+          "via": "isrc"
+        },
+        "anio_mb": 2009
+      }
+    },
+    {
+      "id": "despecho-069",
+      "mazo": "despecho",
+      "artista": "Reik",
+      "titulo": "Noviembre Sin Ti",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2vCHDrXVN0k1GPTjSIZ69E",
+      "duracion_ms": 203226,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2vCHDrXVN0k1GPTjSIZ69E",
+          "nombre": "Noviembre Sin Ti",
+          "artistas": "Reik",
+          "disco": "Reik",
+          "tipo": "album",
+          "fecha": "2005-05-24",
+          "isrc": "MXF140400190"
+        },
+        "musicbrainz": {
+          "fecha": "2005-05-24",
+          "grabacion": "37d07d02-0a75-4e54-b5b8-d495a0e60ede",
+          "via": "isrc"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "despecho-070",
+      "mazo": "despecho",
+      "artista": "Christian Nodal",
+      "titulo": "Adiós Amor",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3OQXAp3uGQvkPi4DAMaM5p",
+      "duracion_ms": 202480,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3OQXAp3uGQvkPi4DAMaM5p",
+          "nombre": "Adiós Amor",
+          "artistas": "Christian Nodal",
+          "disco": "Adiós Amor",
+          "tipo": "single",
+          "fecha": "2017-01-13",
+          "isrc": "MXUM71602667"
+        },
+        "musicbrainz": {
+          "fecha": "2017-01-13",
+          "grabacion": "35d143c9-897f-46c1-95e7-9bc30c499250",
+          "via": "isrc"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "despecho-071",
+      "mazo": "despecho",
+      "artista": "Jenni Rivera",
+      "titulo": "La Gran Señora",
+      "anio": 2009,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3Q9Q9rYI2hwYZNl0Mmc2FB",
+      "duracion_ms": 252440,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3Q9Q9rYI2hwYZNl0Mmc2FB",
+          "nombre": "La Gran Señora",
+          "artistas": "Jenni Rivera",
+          "disco": "La Gran Señora",
+          "tipo": "album",
+          "fecha": "2009-12-01",
+          "isrc": "USUG10912419"
+        },
+        "musicbrainz": {
+          "fecha": "2009-12-01",
+          "grabacion": "7c419da0-63f6-482c-98d5-6396429a32af",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2009
+      }
+    },
+    {
+      "id": "despecho-072",
+      "mazo": "despecho",
+      "artista": "Gilda",
+      "titulo": "Fuiste",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4fLd1pIpGwV4IEbQNyQMLh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4fLd1pIpGwV4IEbQNyQMLh",
+      "duracion_ms": 184893,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4fLd1pIpGwV4IEbQNyQMLh",
+          "nombre": "Fuiste",
+          "artistas": "Gilda",
+          "disco": "Corazón Valiente",
+          "tipo": "album",
+          "fecha": "1996",
+          "isrc": "ARF060600645"
+        },
+        "musicbrainz": {
+          "fecha": "1995",
+          "grabacion": "5a55e2bf-ddd1-4024-bfc3-5c75e70ba868",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "despecho-073",
+      "mazo": "despecho",
+      "artista": "Gustavo Cerati",
+      "titulo": "Crimen",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3oqWr0jDWNXxWufNogGREp",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3oqWr0jDWNXxWufNogGREp",
+      "duracion_ms": 232026,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3oqWr0jDWNXxWufNogGREp",
+          "nombre": "Crimen",
+          "artistas": "Gustavo Cerati",
+          "disco": "Ahí Vamos",
+          "tipo": "album",
+          "fecha": "2006-04-04",
+          "isrc": "ARF030600057"
+        },
+        "musicbrainz": {
+          "fecha": "2006-04-04",
+          "grabacion": "6cb3cc94-0233-40d5-9e40-ca1699563aab",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "despecho-074",
+      "mazo": "despecho",
+      "artista": "Andrés Calamaro",
+      "titulo": "Crímenes perfectos",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6guoJhM9n5Fm7npXJ1rfsM",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6guoJhM9n5Fm7npXJ1rfsM",
+      "duracion_ms": 264840,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6guoJhM9n5Fm7npXJ1rfsM",
+          "nombre": "Crímenes perfectos",
+          "artistas": "Andrés Calamaro",
+          "disco": "Alta Suciedad",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "ES5019753011"
+        },
+        "musicbrainz": {
+          "fecha": "1997-09-07",
+          "grabacion": "fa14834b-c315-425c-97d6-2df42d0d2e9c",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "despecho-075",
+      "mazo": "despecho",
+      "artista": "Miranda!",
+      "titulo": "Don",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4q7gVEuLB1FtIaxGYccUFy",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4q7gVEuLB1FtIaxGYccUFy",
+      "duracion_ms": 183333,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4q7gVEuLB1FtIaxGYccUFy",
+          "nombre": "Don",
+          "artistas": "Miranda!",
+          "disco": "Sin Restricciones",
+          "tipo": "album",
+          "fecha": "2004-12-16",
+          "isrc": "ARF840400173"
+        },
+        "musicbrainz": {
+          "fecha": "2004-09-21",
+          "grabacion": "e52d214a-6d0b-484b-8370-6e8916e88234",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "despecho-076",
+      "mazo": "despecho",
+      "artista": "María Becerra",
+      "titulo": "Corazón vacío",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3oNnzH6hmqIGIhJ1NcHlrh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3oNnzH6hmqIGIhJ1NcHlrh",
+      "duracion_ms": 160535,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3oNnzH6hmqIGIhJ1NcHlrh",
+          "nombre": "CORAZÓN VACÍO",
+          "artistas": "Maria Becerra",
+          "disco": "CORAZÓN VACÍO",
+          "tipo": "single",
+          "fecha": "2023-06-22",
+          "isrc": "USWL12301086"
+        },
+        "musicbrainz": {
+          "fecha": "2025-11-20",
+          "grabacion": "fae78b3c-cc4b-45c3-b513-bf774ad38592",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "despecho-077",
+      "mazo": "despecho",
+      "artista": "Tini",
+      "titulo": "Miénteme",
+      "anio": 2021,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0cOa970mzTWAxKtltpkpLc",
+      "duracion_ms": 165275,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0cOa970mzTWAxKtltpkpLc",
+          "nombre": "Miénteme",
+          "artistas": "TINI, Maria Becerra",
+          "disco": "Miénteme",
+          "tipo": "single",
+          "fecha": "2021-04-29",
+          "isrc": "USHR12141512"
+        },
+        "musicbrainz": {
+          "fecha": "2021-04-29",
+          "grabacion": "de0f090c-b236-4695-ad81-cf8bb67672e6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2021
+      }
+    },
+    {
+      "id": "despecho-078",
+      "mazo": "despecho",
+      "artista": "Tini",
+      "titulo": "La Triple T",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7kYbxvrGXv8cmKjkqgqhrw",
+      "duracion_ms": 167674,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "7kYbxvrGXv8cmKjkqgqhrw",
+          "nombre": "La Triple T",
+          "artistas": "TINI",
+          "disco": "La Triple T",
+          "tipo": "single",
+          "fecha": "2022-05-05",
+          "isrc": "USHR12243202"
+        },
+        "musicbrainz": {
+          "fecha": "2023-02-16",
+          "grabacion": "4f24d273-d07d-4599-876e-190a98308b53",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "despecho-079",
+      "mazo": "despecho",
+      "artista": "Rosalía",
+      "titulo": "Despechá",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5ildQOEKmJuWGl2vRkFdYc",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5ildQOEKmJuWGl2vRkFdYc",
+      "duracion_ms": 157017,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5ildQOEKmJuWGl2vRkFdYc",
+          "nombre": "DESPECHÁ",
+          "artistas": "ROSALÍA",
+          "disco": "DESPECHÁ",
+          "tipo": "single",
+          "fecha": "2022-07-28",
+          "isrc": "USSM12207207"
+        },
+        "musicbrainz": {
+          "fecha": "2022-07-28",
+          "grabacion": "e853141a-5724-44f8-8a51-0d6a8db16ca6",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "despecho-080",
+      "mazo": "despecho",
+      "artista": "Cazzu",
+      "titulo": "Con otra",
+      "anio": 2025,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "38EGs4h8GqgrS1HT344SCQ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "38EGs4h8GqgrS1HT344SCQ",
+      "duracion_ms": 231016,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "38EGs4h8GqgrS1HT344SCQ",
+          "nombre": "Con otra",
+          "artistas": "Cazzu",
+          "disco": "Con otra",
+          "tipo": "single",
+          "fecha": "2025-03-19",
+          "isrc": "UYB282522077"
+        },
+        "musicbrainz": {
+          "fecha": "2025-03-19",
+          "grabacion": "56da2c46-5d81-4517-8675-fcbac6dd364e",
+          "via": "isrc"
+        },
+        "anio_mb": 2025
+      }
+    },
+    {
+      "id": "despecho-081",
+      "mazo": "despecho",
+      "artista": "Carlos Gardel",
+      "titulo": "Mi Noche Triste",
+      "anio": 1917,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1nqLUAlrA6HO7H9OTxOGLj",
+      "duracion_ms": 197653,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1nqLUAlrA6HO7H9OTxOGLj",
+          "nombre": "Mi Noche Triste",
+          "artistas": "Carlos Gardel",
+          "disco": "Madreselva",
+          "tipo": "album",
+          "fecha": "1996-01-01",
+          "isrc": "ARF049500011"
+        },
+        "musicbrainz": {
+          "fecha": "1987-12-31",
+          "grabacion": "90d4da40-8155-458e-82f9-2b324c027a4b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "despecho-082",
+      "mazo": "despecho",
+      "artista": "Ricky Martin",
+      "titulo": "Te Extraño, Te Olvido, Te Amo",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4S1bYWrLOC8smuy8kJzxKQ",
+      "duracion_ms": 279000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4S1bYWrLOC8smuy8kJzxKQ",
+          "nombre": "Te Extraño, Te Olvido, Te Amo",
+          "artistas": "Ricky Martin",
+          "disco": "A Medio Vivir",
+          "tipo": "album",
+          "fecha": "1995-09-12",
+          "isrc": "MXF149500004"
+        },
+        "musicbrainz": {
+          "fecha": "1995-07-13",
+          "grabacion": "d8818463-c058-4daa-91a0-397d1fc54032",
+          "via": "isrc"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "despecho-083",
+      "mazo": "despecho",
+      "artista": "Luis Miguel",
+      "titulo": "La incondicional",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6F9yAYUaNbUhdlQyt5uZ3b",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6F9yAYUaNbUhdlQyt5uZ3b",
+      "duracion_ms": 257026,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6F9yAYUaNbUhdlQyt5uZ3b",
+          "nombre": "La Incondicional",
+          "artistas": "Luis Miguel",
+          "disco": "Busca Una Mujer",
+          "tipo": "album",
+          "fecha": "1988-11-25",
+          "isrc": "USWI18800036"
+        },
+        "musicbrainz": {
+          "fecha": "1988-11-25",
+          "grabacion": "8fc4d174-fe8d-41f3-a58a-0137c1438ee8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "despecho-084",
+      "mazo": "despecho",
+      "artista": "Natalia Lafourcade",
+      "titulo": "Hasta la raíz",
+      "anio": 2015,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3lGMtkONrZdJ8kTCg6KIFf",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3lGMtkONrZdJ8kTCg6KIFf",
+      "duracion_ms": 221800,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3lGMtkONrZdJ8kTCg6KIFf",
+          "nombre": "Hasta la Raíz",
+          "artistas": "Natalia Lafourcade",
+          "disco": "Hasta la Raíz (Edición Especial)",
+          "tipo": "album",
+          "fecha": "2015-11-13",
+          "isrc": "MXF011400582"
+        },
+        "musicbrainz": {
+          "fecha": "2015-01-06",
+          "grabacion": "b80de6af-6fd2-40eb-8018-b65061c44dc1",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "despecho-085",
+      "mazo": "despecho",
+      "artista": "Laura Pausini",
+      "titulo": "Se Fue",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6LU8uRM2fPgaHKD18I0Azk",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6LU8uRM2fPgaHKD18I0Azk",
+      "duracion_ms": 280666,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "6LU8uRM2fPgaHKD18I0Azk",
+          "nombre": "Se fué",
+          "artistas": "Laura Pausini",
+          "disco": "Laura Pausini: 25 Aniversario (Spanish Version)",
+          "tipo": "compilation",
+          "fecha": "2019-11-08",
+          "isrc": "ITR009401391"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "21dc11a6-c1aa-42db-a210-49b89279c7bf",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "despecho-086",
+      "mazo": "despecho",
+      "artista": "Kudai",
+      "titulo": "Sin Despertar",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Cafs1zrIyOzF8XPmkSI4p",
+      "duracion_ms": 195666,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1Cafs1zrIyOzF8XPmkSI4p",
+          "nombre": "Sin Despertar",
+          "artistas": "Kudai",
+          "disco": "Vuelo",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "CLBB20400465"
+        },
+        "musicbrainz": {
+          "fecha": "2003-07-10",
+          "grabacion": "7fe89fb7-3871-4da9-a6e9-bede83ded8a1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2003
       }
     },
     {
@@ -45553,6 +49026,3319 @@
         "anio_mb": 1990
       },
       "youtube": null
+    },
+    {
+      "id": "nombre-propio-001",
+      "mazo": "nombre-propio",
+      "artista": "The Police",
+      "titulo": "Roxanne",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3EYOJ48Et32uATr9ZmLnAo",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3EYOJ48Et32uATr9ZmLnAo",
+      "duracion_ms": 191946,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3EYOJ48Et32uATr9ZmLnAo",
+          "nombre": "Roxanne",
+          "artistas": "The Police",
+          "disco": "Outlandos D'Amour (Remastered 2003)",
+          "tipo": "album",
+          "fecha": "1978-11-02",
+          "isrc": "GBAAM0201086"
+        },
+        "musicbrainz": {
+          "fecha": "1978-11-02",
+          "grabacion": "68aaa830-20c5-4e4a-bc5c-3bfcecc43fde",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "nombre-propio-002",
+      "mazo": "nombre-propio",
+      "artista": "Michael Jackson",
+      "titulo": "Billie Jean",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7J1uxwnxfQLu4APicE5Rnj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7J1uxwnxfQLu4APicE5Rnj",
+      "duracion_ms": 293802,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7J1uxwnxfQLu4APicE5Rnj",
+          "nombre": "Billie Jean",
+          "artistas": "Michael Jackson",
+          "disco": "Thriller",
+          "tipo": "album",
+          "fecha": "1982-11-30",
+          "isrc": "USSM19902991"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "eca2877f-8423-4639-8fe2-fa8c0060aa2f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "nombre-propio-003",
+      "mazo": "nombre-propio",
+      "artista": "The Beatles",
+      "titulo": "Michelle",
+      "anio": 1965,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5By7Pzgl6TMuVJG168VWzS",
+      "duracion_ms": 162373,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "5By7Pzgl6TMuVJG168VWzS",
+          "nombre": "Michelle - Remastered 2009",
+          "artistas": "The Beatles",
+          "disco": "Rubber Soul (Remastered 2009)",
+          "tipo": "album",
+          "fecha": "1965-12-03",
+          "isrc": "GBAYE0601485"
+        },
+        "musicbrainz": {
+          "fecha": "1965-12-03",
+          "grabacion": "a62fac57-e56d-4ec2-9e68-9111c2bab300",
+          "via": "isrc"
+        },
+        "anio_mb": 1965
+      }
+    },
+    {
+      "id": "nombre-propio-004",
+      "mazo": "nombre-propio",
+      "artista": "The Beatles",
+      "titulo": "Eleanor Rigby",
+      "anio": 1966,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5GjPQ0eI7AgmOnADn1EO6Q",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5GjPQ0eI7AgmOnADn1EO6Q",
+      "duracion_ms": 126533,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5GjPQ0eI7AgmOnADn1EO6Q",
+          "nombre": "Eleanor Rigby - Remastered 2009",
+          "artistas": "The Beatles",
+          "disco": "Revolver (Remastered 2009)",
+          "tipo": "album",
+          "fecha": "1966-08-05",
+          "isrc": "GBAYE0601494"
+        },
+        "musicbrainz": {
+          "fecha": "1966-08-05",
+          "grabacion": "424c10aa-a857-4dc6-872e-2a8fb0b707f3",
+          "via": "isrc"
+        },
+        "anio_mb": 1966
+      }
+    },
+    {
+      "id": "nombre-propio-005",
+      "mazo": "nombre-propio",
+      "artista": "The Beatles",
+      "titulo": "Hey Jude",
+      "anio": 1968,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0aym2LBJBk9DAYuHHutrIl",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0aym2LBJBk9DAYuHHutrIl",
+      "duracion_ms": 425653,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0aym2LBJBk9DAYuHHutrIl",
+          "nombre": "Hey Jude - Remastered 2015",
+          "artistas": "The Beatles",
+          "disco": "1 (Remastered 2015)",
+          "tipo": "compilation",
+          "fecha": "2000-11-13",
+          "isrc": "GBUM71505902"
+        },
+        "musicbrainz": {
+          "fecha": "2015-11-06",
+          "grabacion": "5561d5e8-386e-4ea2-ae72-1f7ecf3cae3e",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "nombre-propio-006",
+      "mazo": "nombre-propio",
+      "artista": "Buddy Holly",
+      "titulo": "Peggy Sue",
+      "anio": 1957,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2OARIMw1hpehr86Iwmv04c",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2OARIMw1hpehr86Iwmv04c",
+      "duracion_ms": 150960,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2OARIMw1hpehr86Iwmv04c",
+          "nombre": "Peggy Sue",
+          "artistas": "Buddy Holly, The Crickets",
+          "disco": "Buddy Holly",
+          "tipo": "compilation",
+          "fecha": "1958",
+          "isrc": "USMC15703180"
+        },
+        "musicbrainz": {
+          "fecha": "1957-09-20",
+          "grabacion": "a0e93806-1dea-4d57-bc5f-f6c459d14a09",
+          "via": "isrc"
+        },
+        "anio_mb": 1957
+      }
+    },
+    {
+      "id": "nombre-propio-007",
+      "mazo": "nombre-propio",
+      "artista": "Chuck Berry",
+      "titulo": "Johnny B. Goode",
+      "anio": 1958,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2QfiRTz5Yc8DdShCxG1tB2",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2QfiRTz5Yc8DdShCxG1tB2",
+      "duracion_ms": 161560,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2QfiRTz5Yc8DdShCxG1tB2",
+          "nombre": "Johnny B. Goode",
+          "artistas": "Chuck Berry",
+          "disco": "Berry Is On Top",
+          "tipo": "album",
+          "fecha": "1959-07-01",
+          "isrc": "USMC15719963"
+        },
+        "musicbrainz": {
+          "fecha": "1958-03",
+          "grabacion": "21cc39ba-11a1-4cb3-a00b-ab9048fa6cd3",
+          "via": "isrc"
+        },
+        "anio_mb": 1958
+      }
+    },
+    {
+      "id": "nombre-propio-008",
+      "mazo": "nombre-propio",
+      "artista": "Neil Sedaka",
+      "titulo": "Oh! Carol",
+      "anio": 1959,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5zvOXJrzzUlvXwyuwZ0toZ",
+      "duracion_ms": 135466,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5zvOXJrzzUlvXwyuwZ0toZ",
+          "nombre": "Oh! Carol",
+          "artistas": "Neil Sedaka",
+          "disco": "Rock with Sedaka (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1959-06-12",
+          "isrc": "USRC19900798"
+        },
+        "musicbrainz": {
+          "fecha": "1959",
+          "grabacion": "3aeb68dc-acf4-4266-9e4d-52ce2048923d",
+          "via": "isrc"
+        },
+        "anio_mb": 1959
+      }
+    },
+    {
+      "id": "nombre-propio-009",
+      "mazo": "nombre-propio",
+      "artista": "Paul Anka",
+      "titulo": "Diana",
+      "anio": 1957,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2k6qpHJsrKCCyvsHv2cPqR",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2k6qpHJsrKCCyvsHv2cPqR",
+      "duracion_ms": 140527,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2k6qpHJsrKCCyvsHv2cPqR",
+          "nombre": "Diana",
+          "artistas": "Paul Anka",
+          "disco": "Sings His Favorites",
+          "tipo": "album",
+          "fecha": "1966",
+          "isrc": "USRC11602669"
+        },
+        "musicbrainz": {
+          "fecha": "1963",
+          "grabacion": "1cef6ec1-05d9-46dd-b1ef-67d1e3e69bff",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1963
+      }
+    },
+    {
+      "id": "nombre-propio-010",
+      "mazo": "nombre-propio",
+      "artista": "Ritchie Valens",
+      "titulo": "Donna",
+      "anio": 1958,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4ZsxleY0I12HXybDd6rkBI",
+      "duracion_ms": 141215,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "4ZsxleY0I12HXybDd6rkBI",
+          "nombre": "Donna - Remastered",
+          "artistas": "Ritchie Valens",
+          "disco": "Donna & La Bamba (Remastered)",
+          "tipo": "single",
+          "fecha": "1958-03-01",
+          "isrc": "ES58A1700324"
+        },
+        "musicbrainz": {
+          "fecha": "1959",
+          "grabacion": "da374077-05a3-45f0-a5c5-04c8a5b4f75a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1959
+      }
+    },
+    {
+      "id": "nombre-propio-011",
+      "mazo": "nombre-propio",
+      "artista": "Little Richard",
+      "titulo": "Lucille",
+      "anio": 1957,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4YXKKnIZuk7UtXH5oC0ffa",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4YXKKnIZuk7UtXH5oC0ffa",
+      "duracion_ms": 143826,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "4YXKKnIZuk7UtXH5oC0ffa",
+          "nombre": "Lucille",
+          "artistas": "Little Richard",
+          "disco": "Good Golly!",
+          "tipo": "compilation",
+          "fecha": "1969-01-01",
+          "isrc": "USSPI5700005"
+        },
+        "musicbrainz": {
+          "fecha": "1957-02",
+          "grabacion": "4a0fe8f2-a00b-4abf-852b-abcea193e454",
+          "via": "isrc"
+        },
+        "anio_mb": 1957
+      }
+    },
+    {
+      "id": "nombre-propio-012",
+      "mazo": "nombre-propio",
+      "artista": "Little Richard",
+      "titulo": "Long Tall Sally",
+      "anio": 1956,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "507IFqPuG8mBQoKebfGG9t",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "507IFqPuG8mBQoKebfGG9t",
+      "duracion_ms": 127426,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "507IFqPuG8mBQoKebfGG9t",
+          "nombre": "Long Tall Sally (The Thing)",
+          "artistas": "Little Richard",
+          "disco": "Here's Little Richard (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "1957-03",
+          "isrc": "USC4R1100484"
+        },
+        "musicbrainz": {
+          "fecha": "1956-03",
+          "grabacion": "71b3309a-2d2b-4716-b35c-2fe03fe2b302",
+          "via": "isrc"
+        },
+        "anio_mb": 1956
+      }
+    },
+    {
+      "id": "nombre-propio-013",
+      "mazo": "nombre-propio",
+      "artista": "The Everly Brothers",
+      "titulo": "Wake Up Little Susie",
+      "anio": 1957,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4KCGIpsKHrLfQdBXxfFOax",
+      "duracion_ms": 126640,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4KCGIpsKHrLfQdBXxfFOax",
+          "nombre": "Wake Up Little Susie",
+          "artistas": "The Everly Brothers",
+          "disco": "The Everly Brothers",
+          "tipo": "album",
+          "fecha": "1958-01-01",
+          "isrc": "USZZM0710108"
+        },
+        "musicbrainz": {
+          "fecha": "1957-09-02",
+          "grabacion": "ffdb6e39-1584-4085-9691-796856caf086",
+          "via": "isrc"
+        },
+        "anio_mb": 1957
+      }
+    },
+    {
+      "id": "nombre-propio-014",
+      "mazo": "nombre-propio",
+      "artista": "The Four Seasons",
+      "titulo": "Sherry",
+      "anio": 1962,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7sqK6f8dHVx3Q1GjFrVyGl",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7sqK6f8dHVx3Q1GjFrVyGl",
+      "duracion_ms": 152160,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7sqK6f8dHVx3Q1GjFrVyGl",
+          "nombre": "Sherry",
+          "artistas": "Frankie Valli & The Four Seasons",
+          "disco": "Sherry and 11 Other Hits",
+          "tipo": "compilation",
+          "fecha": "1962-10-01",
+          "isrc": "USRH10175197"
+        },
+        "musicbrainz": {
+          "fecha": "1962",
+          "grabacion": "c9d7aaa9-1620-4f60-a7b7-3ba9284dc582",
+          "via": "isrc"
+        },
+        "anio_mb": 1962
+      }
+    },
+    {
+      "id": "nombre-propio-015",
+      "mazo": "nombre-propio",
+      "artista": "Them",
+      "titulo": "Gloria",
+      "anio": 1964,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5DQLc34ePTRW6hG5RYVmOV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5DQLc34ePTRW6hG5RYVmOV",
+      "duracion_ms": 162052,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5DQLc34ePTRW6hG5RYVmOV",
+          "nombre": "Gloria (Mono Version)",
+          "artistas": "Them, Van Morrison",
+          "disco": "The \"Angry\" Young Them!",
+          "tipo": "album",
+          "fecha": "1965-06-11",
+          "isrc": "USQX91501412"
+        },
+        "musicbrainz": {
+          "fecha": "1964-11-06",
+          "grabacion": "ee8bb35f-f32c-4f65-861c-095b7045c413",
+          "via": "isrc"
+        },
+        "anio_mb": 1964
+      }
+    },
+    {
+      "id": "nombre-propio-016",
+      "mazo": "nombre-propio",
+      "artista": "The Beach Boys",
+      "titulo": "Barbara Ann",
+      "anio": 1965,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3s4ItdSB3kHUwY1nlJudsC",
+      "duracion_ms": 188573,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "3s4ItdSB3kHUwY1nlJudsC",
+          "nombre": "Barbara Ann - Master Take Without Party Overdubs / Remastered 2001",
+          "artistas": "The Beach Boys",
+          "disco": "Hawthorne, CA",
+          "tipo": "album",
+          "fecha": "2001-05-22",
+          "isrc": "USCA20100551"
+        },
+        "musicbrainz": {
+          "fecha": "1965-11-08",
+          "grabacion": "d014bcd7-2fd5-408f-bb7b-8f0e6f9a6dbe",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1965
+      }
+    },
+    {
+      "id": "nombre-propio-017",
+      "mazo": "nombre-propio",
+      "artista": "Jimi Hendrix",
+      "titulo": "Hey Joe",
+      "anio": 1966,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0NWPxcsf5vdjdiFUI8NgkP",
+      "duracion_ms": 210160,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0NWPxcsf5vdjdiFUI8NgkP",
+          "nombre": "Hey Joe",
+          "artistas": "Jimi Hendrix",
+          "disco": "Are You Experienced",
+          "tipo": "album",
+          "fecha": "1967-05-12",
+          "isrc": "USQX90900767"
+        },
+        "musicbrainz": {
+          "fecha": "1966-12-16",
+          "grabacion": "93895667-4bc5-4a28-aa93-e9f664dddde9",
+          "via": "isrc"
+        },
+        "anio_mb": 1966
+      }
+    },
+    {
+      "id": "nombre-propio-018",
+      "mazo": "nombre-propio",
+      "artista": "Leonard Cohen",
+      "titulo": "Suzanne",
+      "anio": 1967,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4jiM2fAXVOxl4DAx3wraFx",
+      "duracion_ms": 230284,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4jiM2fAXVOxl4DAx3wraFx",
+          "nombre": "Suzanne",
+          "artistas": "Leonard Cohen",
+          "disco": "Songs Of Leonard Cohen",
+          "tipo": "album",
+          "fecha": "1967-12-27",
+          "isrc": "USSM16701039"
+        },
+        "musicbrainz": {
+          "fecha": "1967-12-27",
+          "grabacion": "dabf85e1-ce84-467b-a267-1e6a36b600ed",
+          "via": "isrc"
+        },
+        "anio_mb": 1967
+      }
+    },
+    {
+      "id": "nombre-propio-019",
+      "mazo": "nombre-propio",
+      "artista": "Simon & Garfunkel",
+      "titulo": "Mrs. Robinson",
+      "anio": 1968,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6i5vGqXmUxwyQyiEkVVo6G",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6i5vGqXmUxwyQyiEkVVo6G",
+      "duracion_ms": 187385,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "6i5vGqXmUxwyQyiEkVVo6G",
+          "nombre": "Mrs. Robinson",
+          "artistas": "Simon & Garfunkel Revival Band",
+          "disco": "feelin' groovy",
+          "tipo": "album",
+          "fecha": "1993-01-01",
+          "isrc": "DEC959400310"
+        },
+        "musicbrainz": {
+          "fecha": "1968",
+          "grabacion": "6b12d4b5-9e67-4152-af20-8bf1ef3e003a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1968
+      }
+    },
+    {
+      "id": "nombre-propio-020",
+      "mazo": "nombre-propio",
+      "artista": "Simon & Garfunkel",
+      "titulo": "Cecilia",
+      "anio": 1970,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6QhXQOpyYvbpdbyjgAqKdY",
+      "duracion_ms": 174717,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6QhXQOpyYvbpdbyjgAqKdY",
+          "nombre": "Cecilia",
+          "artistas": "Simon & Garfunkel",
+          "disco": "Bridge Over Troubled Water",
+          "tipo": "album",
+          "fecha": "1970-01-26",
+          "isrc": "USSM16900181"
+        },
+        "musicbrainz": {
+          "fecha": "1970-01-26",
+          "grabacion": "f2fbbc03-7dbd-4bca-8019-500b8d954eb6",
+          "via": "isrc"
+        },
+        "anio_mb": 1970
+      }
+    },
+    {
+      "id": "nombre-propio-021",
+      "mazo": "nombre-propio",
+      "artista": "Creedence Clearwater Revival",
+      "titulo": "Suzie Q",
+      "anio": 1968,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6Jp0GuFxAYbTdre1uUPgaB",
+      "duracion_ms": 517159,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6Jp0GuFxAYbTdre1uUPgaB",
+          "nombre": "Suzie Q",
+          "artistas": "Creedence Clearwater Revival",
+          "disco": "Creedence Clearwater Revival (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1968-07-05",
+          "isrc": "USC4R0817579"
+        },
+        "musicbrainz": {
+          "fecha": "1968-07-05",
+          "grabacion": "b32a0d8c-f370-4e52-a12d-f5d81dcccc42",
+          "via": "isrc"
+        },
+        "anio_mb": 1968
+      }
+    },
+    {
+      "id": "nombre-propio-022",
+      "mazo": "nombre-propio",
+      "artista": "The Kinks",
+      "titulo": "Lola",
+      "anio": 1970,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4Tjs8b6jL1s18sjURJtswp",
+      "duracion_ms": 241991,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "4Tjs8b6jL1s18sjURJtswp",
+          "nombre": "Lola (2020 Stereo Remaster)",
+          "artistas": "The Kinks",
+          "disco": "Lola Versus Powerman and the Moneygoround, Pt. 1",
+          "tipo": "album",
+          "fecha": "1970-11-27",
+          "isrc": "GB5KW2001995"
+        },
+        "musicbrainz": {
+          "fecha": "2023-11-17",
+          "grabacion": "c0bc0fb5-7d0f-4b46-b7ed-386635f9b43d",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "nombre-propio-023",
+      "mazo": "nombre-propio",
+      "artista": "Derek & The Dominos",
+      "titulo": "Layla",
+      "anio": 1970,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4FzVgf3e1KGwRbFRWPI05W",
+      "duracion_ms": 426560,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4FzVgf3e1KGwRbFRWPI05W",
+          "nombre": "Layla",
+          "artistas": "Derek & The Dominos",
+          "disco": "Layla And Other Assorted Love Songs (50th Anniversary Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "1970-11-09",
+          "isrc": "GBUM71504691"
+        },
+        "musicbrainz": {
+          "fecha": "1970-12-01",
+          "grabacion": "85df04a0-75b5-4a1a-ac2e-0b9cb65a448e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1970
+      }
+    },
+    {
+      "id": "nombre-propio-024",
+      "mazo": "nombre-propio",
+      "artista": "Rod Stewart",
+      "titulo": "Maggie May",
+      "anio": 1971,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6rovOdp3HgK1DeAMYDzoA7",
+      "duracion_ms": 350266,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6rovOdp3HgK1DeAMYDzoA7",
+          "nombre": "Maggie May",
+          "artistas": "Rod Stewart",
+          "disco": "Every Picture Tells A Story",
+          "tipo": "album",
+          "fecha": "1971-05-18",
+          "isrc": "USPR37102613"
+        },
+        "musicbrainz": {
+          "fecha": "1971-05-18",
+          "grabacion": "ac212fcb-375d-49e9-8a01-e9f064425517",
+          "via": "isrc"
+        },
+        "anio_mb": 1971
+      }
+    },
+    {
+      "id": "nombre-propio-025",
+      "mazo": "nombre-propio",
+      "artista": "Elton John",
+      "titulo": "Daniel",
+      "anio": 1973,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1BvJmtaXsqtH438BcDPeBb",
+      "duracion_ms": 234666,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1BvJmtaXsqtH438BcDPeBb",
+          "nombre": "Daniel",
+          "artistas": "Elton John",
+          "disco": "Don't Shoot Me I'm Only The Piano Player",
+          "tipo": "album",
+          "fecha": "1973-01-22",
+          "isrc": "GBAMB9500001"
+        },
+        "musicbrainz": {
+          "fecha": "1973-01-26",
+          "grabacion": "d373ce6a-d746-4516-9950-7ed3835982f1",
+          "via": "isrc"
+        },
+        "anio_mb": 1973
+      }
+    },
+    {
+      "id": "nombre-propio-026",
+      "mazo": "nombre-propio",
+      "artista": "Elton John",
+      "titulo": "Nikita",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3G0ENKW9vzV0SuYKaWFflI",
+      "duracion_ms": 343240,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3G0ENKW9vzV0SuYKaWFflI",
+          "nombre": "Nikita",
+          "artistas": "Elton John",
+          "disco": "Ice On Fire",
+          "tipo": "album",
+          "fecha": "1985-11-07",
+          "isrc": "GBAMS8500203"
+        },
+        "musicbrainz": {
+          "fecha": "1985-11-04",
+          "grabacion": "ad6aa0fa-5d1e-462e-bdaf-5f946751248b",
+          "via": "isrc"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "nombre-propio-027",
+      "mazo": "nombre-propio",
+      "artista": "The Rolling Stones",
+      "titulo": "Angie",
+      "anio": 1973,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1GcVa4jFySlun4jLSuMhiq",
+      "duracion_ms": 272000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "1GcVa4jFySlun4jLSuMhiq",
+          "nombre": "Angie - Remastered 2009",
+          "artistas": "The Rolling Stones",
+          "disco": "Goats Head Soup (Remastered 2009)",
+          "tipo": "album",
+          "fecha": "1973-08-31",
+          "isrc": "GBUM70909413"
+        },
+        "musicbrainz": {
+          "fecha": "1973-08-17",
+          "grabacion": "51d64ed0-0dd0-471d-9b07-786d715a17da",
+          "via": "isrc"
+        },
+        "anio_mb": 1973
+      }
+    },
+    {
+      "id": "nombre-propio-028",
+      "mazo": "nombre-propio",
+      "artista": "Dolly Parton",
+      "titulo": "Jolene",
+      "anio": 1973,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fdhThPDe6jQQDqCyWrdAn",
+      "duracion_ms": 161533,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5fdhThPDe6jQQDqCyWrdAn",
+          "nombre": "Jolene",
+          "artistas": "Dolly Parton",
+          "disco": "Jolene (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1974",
+          "isrc": "USRN19600096"
+        },
+        "musicbrainz": {
+          "fecha": "1973-10-15",
+          "grabacion": "c546d32b-03d9-4cc9-b7a0-bd039404d669",
+          "via": "isrc"
+        },
+        "anio_mb": 1973
+      }
+    },
+    {
+      "id": "nombre-propio-029",
+      "mazo": "nombre-propio",
+      "artista": "Barry Manilow",
+      "titulo": "Mandy",
+      "anio": 1974,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6iXQrhhgBisdfvS34EMTZ3",
+      "duracion_ms": 213333,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6iXQrhhgBisdfvS34EMTZ3",
+          "nombre": "Mandy",
+          "artistas": "Barry Manilow",
+          "disco": "Barry Manilow II",
+          "tipo": "album",
+          "fecha": "1974",
+          "isrc": "USAR17400164"
+        },
+        "musicbrainz": {
+          "fecha": "1974-10-01",
+          "grabacion": "d7c3e239-bc80-48c7-b410-b4e7955fc531",
+          "via": "isrc"
+        },
+        "anio_mb": 1974
+      }
+    },
+    {
+      "id": "nombre-propio-030",
+      "mazo": "nombre-propio",
+      "artista": "Fleetwood Mac",
+      "titulo": "Rhiannon",
+      "anio": 1975,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "05oETzWbd4SI33qK2gbJfR",
+      "duracion_ms": 252773,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "05oETzWbd4SI33qK2gbJfR",
+          "nombre": "Rhiannon",
+          "artistas": "Fleetwood Mac",
+          "disco": "Fleetwood Mac",
+          "tipo": "album",
+          "fecha": "1975-07-11",
+          "isrc": "USWB19900188"
+        },
+        "musicbrainz": {
+          "fecha": "1975-07-11",
+          "grabacion": "8d99aab3-a64c-4bfa-9bdf-1dc72a9e9fb1",
+          "via": "isrc"
+        },
+        "anio_mb": 1975
+      }
+    },
+    {
+      "id": "nombre-propio-031",
+      "mazo": "nombre-propio",
+      "artista": "ABBA",
+      "titulo": "Fernando",
+      "anio": 1976,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4BM8yJ0PzBi2ZewpMTOxtx",
+      "duracion_ms": 252960,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4BM8yJ0PzBi2ZewpMTOxtx",
+          "nombre": "Fernando",
+          "artistas": "ABBA",
+          "disco": "Arrival",
+          "tipo": "album",
+          "fecha": "1976",
+          "isrc": "SEAYD7602070"
+        },
+        "musicbrainz": {
+          "fecha": "1976-03-16",
+          "grabacion": "f9a74bed-c572-43da-8eb5-babc4aee8ffa",
+          "via": "isrc"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "nombre-propio-032",
+      "mazo": "nombre-propio",
+      "artista": "Stevie Wonder",
+      "titulo": "Sir Duke",
+      "anio": 1976,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5C4Rolkoq8kqcsUibowcOu",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5C4Rolkoq8kqcsUibowcOu",
+      "duracion_ms": 233605,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5C4Rolkoq8kqcsUibowcOu",
+          "nombre": "Sir Duke",
+          "artistas": "Stevie Wonder",
+          "disco": "Songs In The Key Of Life",
+          "tipo": "album",
+          "fecha": "1976-09-28",
+          "isrc": "USMO17600526"
+        },
+        "musicbrainz": {
+          "fecha": "1976-09-28",
+          "grabacion": "05b6bdda-3219-4756-af17-d0d9cdcdb104",
+          "via": "isrc"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "nombre-propio-033",
+      "mazo": "nombre-propio",
+      "artista": "Elvis Costello",
+      "titulo": "Alison",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1v98rfd0an913AzHvMNG8a",
+      "duracion_ms": 204533,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1v98rfd0an913AzHvMNG8a",
+          "nombre": "Alison",
+          "artistas": "Elvis Costello",
+          "disco": "My Aim Is True",
+          "tipo": "album",
+          "fecha": "1977-07-22",
+          "isrc": "GBASQ7700005"
+        },
+        "musicbrainz": {
+          "fecha": "1977",
+          "grabacion": "11a3027a-95e7-404b-a5f2-85db7644848f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1977
+      }
+    },
+    {
+      "id": "nombre-propio-034",
+      "mazo": "nombre-propio",
+      "artista": "Boney M.",
+      "titulo": "Rasputin",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5jkFvD4UJrmdoezzT1FRoP",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5jkFvD4UJrmdoezzT1FRoP",
+      "duracion_ms": 351573,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5jkFvD4UJrmdoezzT1FRoP",
+          "nombre": "Rasputin",
+          "artistas": "Boney M.",
+          "disco": "Nightflight to Venus",
+          "tipo": "album",
+          "fecha": "1978",
+          "isrc": "DED167800008"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "a49de2ac-de78-4c0f-a759-1130c03e8196",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "nombre-propio-035",
+      "mazo": "nombre-propio",
+      "artista": "The Knack",
+      "titulo": "My Sharona",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1HOMkjp0nHMaTnfAkslCQj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1HOMkjp0nHMaTnfAkslCQj",
+      "duracion_ms": 295400,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1HOMkjp0nHMaTnfAkslCQj",
+          "nombre": "My Sharona",
+          "artistas": "The Knack",
+          "disco": "Get The Knack",
+          "tipo": "album",
+          "fecha": "1979-01-01",
+          "isrc": "USCA28900153"
+        },
+        "musicbrainz": {
+          "fecha": "1979-06",
+          "grabacion": "72c46f16-da4f-4b7f-8549-ce7bd5ddb2cd",
+          "via": "isrc"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "nombre-propio-036",
+      "mazo": "nombre-propio",
+      "artista": "Umberto Tozzi",
+      "titulo": "Gloria",
+      "anio": 1979,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "35tzxthMBglBMjmZ7Fn1hj",
+      "duracion_ms": 264674,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "35tzxthMBglBMjmZ7Fn1hj",
+          "nombre": "Gloria",
+          "artistas": "Umberto Tozzi",
+          "disco": "Gloria",
+          "tipo": "album",
+          "fecha": "1979-01-01",
+          "isrc": "ITR007900051"
+        },
+        "musicbrainz": {
+          "fecha": "1979",
+          "grabacion": "4b64b7c8-1cc6-49ac-957f-0cf52a0ab0ec",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "nombre-propio-037",
+      "mazo": "nombre-propio",
+      "artista": "Kim Carnes",
+      "titulo": "Bette Davis Eyes",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0odIT9B9BvOCnXfS0e4lB5",
+      "duracion_ms": 228000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0odIT9B9BvOCnXfS0e4lB5",
+          "nombre": "Bette Davis Eyes",
+          "artistas": "Kim Carnes",
+          "disco": "Mistaken Identity",
+          "tipo": "album",
+          "fecha": "1981-01-01",
+          "isrc": "USCA28100081"
+        },
+        "musicbrainz": {
+          "fecha": "1981",
+          "grabacion": "2957cddf-12cb-4b51-9331-b9afc737c6b6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "nombre-propio-038",
+      "mazo": "nombre-propio",
+      "artista": "Tommy Tutone",
+      "titulo": "867-5309/Jenny",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6iX1f3r7oUJnMbGgQ2gx1j",
+      "duracion_ms": 226200,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6iX1f3r7oUJnMbGgQ2gx1j",
+          "nombre": "867-5309 / Jenny",
+          "artistas": "Tommy Tutone",
+          "disco": "Tommy Tutone - 2",
+          "tipo": "album",
+          "fecha": "1981-12-04",
+          "isrc": "USSM18100804"
+        },
+        "musicbrainz": {
+          "fecha": "1981-11-16",
+          "grabacion": "04888d33-8325-46b4-9702-4d443a8d3ba7",
+          "via": "isrc"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "nombre-propio-039",
+      "mazo": "nombre-propio",
+      "artista": "Laura Branigan",
+      "titulo": "Gloria",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1mskmld5ZKEhRaNvYVPoqZ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1mskmld5ZKEhRaNvYVPoqZ",
+      "duracion_ms": 289853,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1mskmld5ZKEhRaNvYVPoqZ",
+          "nombre": "Gloria",
+          "artistas": "Laura Branigan",
+          "disco": "Branigan",
+          "tipo": "album",
+          "fecha": "1982",
+          "isrc": "USAT28400033"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "f5466411-2456-4ceb-a6b1-aa357eb39140",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "nombre-propio-040",
+      "mazo": "nombre-propio",
+      "artista": "Toto",
+      "titulo": "Rosanna",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "37BTh5g05cxBIRYMbw8g2T",
+      "duracion_ms": 330943,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "37BTh5g05cxBIRYMbw8g2T",
+          "nombre": "Rosanna",
+          "artistas": "TOTO",
+          "disco": "Toto IV",
+          "tipo": "album",
+          "fecha": "1982-04-08",
+          "isrc": "USSM18200245"
+        },
+        "musicbrainz": {
+          "fecha": "1982-04",
+          "grabacion": "9a302c0e-9f35-4d7a-b0a2-e48dba1e4ee2",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "nombre-propio-041",
+      "mazo": "nombre-propio",
+      "artista": "Dexys Midnight Runners",
+      "titulo": "Come On Eileen",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3MrWxJaD2AT0W9DjWF64Vm",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3MrWxJaD2AT0W9DjWF64Vm",
+      "duracion_ms": 287306,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3MrWxJaD2AT0W9DjWF64Vm",
+          "nombre": "Come On Eileen",
+          "artistas": "Dexys Midnight Runners",
+          "disco": "Too Rye Ay",
+          "tipo": "album",
+          "fecha": "1982-07-22",
+          "isrc": "GBF088200006"
+        },
+        "musicbrainz": {
+          "fecha": "1982-07",
+          "grabacion": "8e3077e4-786c-4697-858d-7da41d23cdf2",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "nombre-propio-042",
+      "mazo": "nombre-propio",
+      "artista": "Falco",
+      "titulo": "Rock Me Amadeus",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0DfG1ltJnZyq4Tx3ZLL7ZU",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0DfG1ltJnZyq4Tx3ZLL7ZU",
+      "duracion_ms": 202236,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0DfG1ltJnZyq4Tx3ZLL7ZU",
+          "nombre": "Rock Me Amadeus",
+          "artistas": "Falco",
+          "disco": "Falco 3",
+          "tipo": "album",
+          "fecha": "1985-02-19",
+          "isrc": "ATB158500018"
+        },
+        "musicbrainz": {
+          "fecha": "1985",
+          "grabacion": "afc8c3b4-e303-44d2-a0b3-ecb5434d65ee",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "nombre-propio-043",
+      "mazo": "nombre-propio",
+      "artista": "Starship",
+      "titulo": "Sara",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0HzjKCZmFhwcO2vnnHpj9q",
+      "duracion_ms": 292800,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0HzjKCZmFhwcO2vnnHpj9q",
+          "nombre": "Sara",
+          "artistas": "Starship",
+          "disco": "Knee Deep In The Hoopla",
+          "tipo": "album",
+          "fecha": "1985-09-10",
+          "isrc": "USRC18507727"
+        },
+        "musicbrainz": {
+          "fecha": "1985-09",
+          "grabacion": "64cfcf2b-9a7f-49e5-bb7c-0dcfc1a1ebf1",
+          "via": "isrc"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "nombre-propio-044",
+      "mazo": "nombre-propio",
+      "artista": "Suzanne Vega",
+      "titulo": "Luka",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5yMXAaSvxo12QkYU75Ixv0",
+      "duracion_ms": 231933,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5yMXAaSvxo12QkYU75Ixv0",
+          "nombre": "Luka",
+          "artistas": "Suzanne Vega",
+          "disco": "Solitude Standing",
+          "tipo": "album",
+          "fecha": "1987-01-01",
+          "isrc": "USAM18704255"
+        },
+        "musicbrainz": {
+          "fecha": "1987",
+          "grabacion": "484a6ce8-2499-4721-a4d1-7153472a6700",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "nombre-propio-045",
+      "mazo": "nombre-propio",
+      "artista": "Aerosmith",
+      "titulo": "Janie's Got a Gun",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fMwvrqujbQjUxcNPcYrUF",
+      "duracion_ms": 330533,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado"
+        ],
+        "spotify": {
+          "id": "5fMwvrqujbQjUxcNPcYrUF",
+          "nombre": "Janie's Got A Gun",
+          "artistas": "Aerosmith",
+          "disco": "Big Ones",
+          "tipo": "compilation",
+          "fecha": "1994-01-01",
+          "isrc": "USGF19925407"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "3b394375-8836-4f73-b9ff-6a65631dab27",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "nombre-propio-046",
+      "mazo": "nombre-propio",
+      "artista": "Pearl Jam",
+      "titulo": "Jeremy",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "62nQ8UZVqR2RMvkJHkcO2o",
+      "duracion_ms": 318226,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "62nQ8UZVqR2RMvkJHkcO2o",
+          "nombre": "Jeremy",
+          "artistas": "Pearl Jam",
+          "disco": "Ten",
+          "tipo": "album",
+          "fecha": "1991-08-27",
+          "isrc": "USSM19100674"
+        },
+        "musicbrainz": {
+          "fecha": "1991",
+          "grabacion": "5e41c3b2-9e04-42ea-86c4-685422c0ed93",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "nombre-propio-047",
+      "mazo": "nombre-propio",
+      "artista": "Weezer",
+      "titulo": "Buddy Holly",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3mwvKOyMmG77zZRunnxp9E",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3mwvKOyMmG77zZRunnxp9E",
+      "duracion_ms": 159226,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3mwvKOyMmG77zZRunnxp9E",
+          "nombre": "Buddy Holly",
+          "artistas": "Weezer",
+          "disco": "Weezer",
+          "tipo": "album",
+          "fecha": "1994-05-10",
+          "isrc": "USGF19562907"
+        },
+        "musicbrainz": {
+          "fecha": "1994-05-10",
+          "grabacion": "d615590b-1546-441d-9703-b3cf88487cbd",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "nombre-propio-048",
+      "mazo": "nombre-propio",
+      "artista": "Aqua",
+      "titulo": "Barbie Girl",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5ZrDlcxIDZyjOzHdYW1ydr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5ZrDlcxIDZyjOzHdYW1ydr",
+      "duracion_ms": 197960,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5ZrDlcxIDZyjOzHdYW1ydr",
+          "nombre": "Barbie Girl",
+          "artistas": "Aqua",
+          "disco": "Aquarium (Special Edition)",
+          "tipo": "album",
+          "fecha": "1997-01-01",
+          "isrc": "DKBKA9700403"
+        },
+        "musicbrainz": {
+          "fecha": "1997",
+          "grabacion": "fb5e879f-7ae5-41fb-9db1-f19ad23cabf0",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "nombre-propio-049",
+      "mazo": "nombre-propio",
+      "artista": "Blondie",
+      "titulo": "Maria",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "43117dpRPkEXz7euANdYDV",
+      "duracion_ms": 291200,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "43117dpRPkEXz7euANdYDV",
+          "nombre": "Maria",
+          "artistas": "Blondie",
+          "disco": "No Exit",
+          "tipo": "album",
+          "fecha": "1999-02-15",
+          "isrc": "USBY29800019"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "1f04d857-4147-4ccd-b1d8-c67fb2fb73c8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "nombre-propio-050",
+      "mazo": "nombre-propio",
+      "artista": "Santana",
+      "titulo": "Maria Maria",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "567UAkWoLBqZ709s3Qcbze",
+      "duracion_ms": 261973,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: con invitado, título con agregado"
+        ],
+        "spotify": {
+          "id": "567UAkWoLBqZ709s3Qcbze",
+          "nombre": "Maria Maria (feat. The Product G&B)",
+          "artistas": "Santana, The Product G&B",
+          "disco": "Supernatural (Legacy Edition)",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "USAR19900035"
+        },
+        "musicbrainz": {
+          "fecha": "1999-06-15",
+          "grabacion": "221be129-ea4c-47c9-aebd-9e8e478d5dc7",
+          "via": "isrc"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "nombre-propio-051",
+      "mazo": "nombre-propio",
+      "artista": "OutKast",
+      "titulo": "Ms. Jackson",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0I3q5fE6wg7LIfHGngUTnV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0I3q5fE6wg7LIfHGngUTnV",
+      "duracion_ms": 270506,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0I3q5fE6wg7LIfHGngUTnV",
+          "nombre": "Ms. Jackson",
+          "artistas": "Outkast",
+          "disco": "Stankonia",
+          "tipo": "album",
+          "fecha": "2000-10-31",
+          "isrc": "USLF20000357"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "17fb5cc4-909b-4425-84ff-847379992d4c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "nombre-propio-052",
+      "mazo": "nombre-propio",
+      "artista": "Gorillaz",
+      "titulo": "Clint Eastwood",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1RKUoGiLEbcXN4GY4spQDx",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1RKUoGiLEbcXN4GY4spQDx",
+      "duracion_ms": 340920,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1RKUoGiLEbcXN4GY4spQDx",
+          "nombre": "Clint Eastwood",
+          "artistas": "Gorillaz, Del The Funky Homosapien",
+          "disco": "Gorillaz",
+          "tipo": "album",
+          "fecha": "2001-03-26",
+          "isrc": "GBAYE0001408"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "318a1c51-5910-4823-bda1-09ea6d84648a",
+          "via": "isrc"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "nombre-propio-053",
+      "mazo": "nombre-propio",
+      "artista": "Plain White T's",
+      "titulo": "Hey There Delilah",
+      "anio": 2005,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "52mdL9k7mOCbKfL54Bw8Tq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "52mdL9k7mOCbKfL54Bw8Tq",
+      "duracion_ms": 232293,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "52mdL9k7mOCbKfL54Bw8Tq",
+          "nombre": "Hey There Delilah",
+          "artistas": "Plain White T's",
+          "disco": "Hey There Delilah",
+          "tipo": "single",
+          "fecha": "2006-01-01",
+          "isrc": "US5260608601"
+        },
+        "musicbrainz": {
+          "fecha": "2006-05-09",
+          "grabacion": "c98bd54c-454e-4ad1-aa19-90eed19d07e7",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "nombre-propio-054",
+      "mazo": "nombre-propio",
+      "artista": "Mark Ronson",
+      "titulo": "Valerie",
+      "anio": 2007,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6kopmMZiyLmw7h66uXcXR7",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6kopmMZiyLmw7h66uXcXR7",
+      "duracion_ms": 219413,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6kopmMZiyLmw7h66uXcXR7",
+          "nombre": "Valerie (feat. Amy Winehouse) - Version Revisited",
+          "artistas": "Mark Ronson, Amy Winehouse",
+          "disco": "Version",
+          "tipo": "album",
+          "fecha": "2007-04-16",
+          "isrc": "GBARL0700173"
+        },
+        "musicbrainz": {
+          "fecha": "2007",
+          "grabacion": "f76c5d69-21f1-411a-ab52-663a7ecc6a8a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2007
+      }
+    },
+    {
+      "id": "nombre-propio-055",
+      "mazo": "nombre-propio",
+      "artista": "Lady Gaga",
+      "titulo": "Alejandro",
+      "anio": 2009,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1HHeOs6zRdF8Ck58easiAY",
+      "duracion_ms": 274213,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1HHeOs6zRdF8Ck58easiAY",
+          "nombre": "Alejandro",
+          "artistas": "Lady Gaga",
+          "disco": "The Fame Monster (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "2009-11-05",
+          "isrc": "USUM70905526"
+        },
+        "musicbrainz": {
+          "fecha": "2009-11-18",
+          "grabacion": "1c47e13e-abb9-4886-a4a2-13255f0cfa77",
+          "via": "isrc"
+        },
+        "anio_mb": 2009
+      }
+    },
+    {
+      "id": "nombre-propio-056",
+      "mazo": "nombre-propio",
+      "artista": "María Elena Walsh",
+      "titulo": "Manuelita",
+      "anio": 1964,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7JdnkfmvN18HCKt0erf4ji",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7JdnkfmvN18HCKt0erf4ji",
+      "duracion_ms": 180720,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "7JdnkfmvN18HCKt0erf4ji",
+          "nombre": "Manuelita La Tortuga",
+          "artistas": "María Elena Walsh",
+          "disco": "Canciones Para Mí",
+          "tipo": "album",
+          "fecha": "1964-10-31",
+          "isrc": "ARF109902609"
+        }
+      }
+    },
+    {
+      "id": "nombre-propio-057",
+      "mazo": "nombre-propio",
+      "artista": "Joan Manuel Serrat",
+      "titulo": "Penélope",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "099StFOYvyeMEYQU6jxuyr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "099StFOYvyeMEYQU6jxuyr",
+      "duracion_ms": 241893,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "099StFOYvyeMEYQU6jxuyr",
+          "nombre": "Penelope",
+          "artistas": "Joan Manuel Serrat",
+          "disco": "Discografía en Castellano",
+          "tipo": "compilation",
+          "fecha": "1969",
+          "isrc": "ES5020000294"
+        },
+        "musicbrainz": {
+          "fecha": "1969",
+          "grabacion": "28893174-9c98-4702-b98d-1d0317522ea6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "nombre-propio-058",
+      "mazo": "nombre-propio",
+      "artista": "Víctor Jara",
+      "titulo": "Te Recuerdo Amanda",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3t8ZdNUXlHcrRyoQLk4LtG",
+      "duracion_ms": 155000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3t8ZdNUXlHcrRyoQLk4LtG",
+          "nombre": "Te Recuerdo Amanda",
+          "artistas": "Victor Jara",
+          "disco": "Pongo en Tus Manos Abiertas",
+          "tipo": "album",
+          "fecha": "1969",
+          "isrc": "FR10S1486131"
+        },
+        "musicbrainz": {
+          "fecha": "1969",
+          "grabacion": "83d1d56c-cb32-47b1-b359-a666e1035cd4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "nombre-propio-059",
+      "mazo": "nombre-propio",
+      "artista": "Mercedes Sosa",
+      "titulo": "Alfonsina y el mar",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7aQUylpLZdnsSBDNFPXPyY",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7aQUylpLZdnsSBDNFPXPyY",
+      "duracion_ms": 279413,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "7aQUylpLZdnsSBDNFPXPyY",
+          "nombre": "Alfonsina Y El Mar",
+          "artistas": "Mercedes Sosa, Ariel Ramírez, Hector Zeoli",
+          "disco": "Mujeres Argentinas",
+          "tipo": "album",
+          "fecha": "1991-01-01",
+          "isrc": "ARF096900004"
+        },
+        "musicbrainz": {
+          "fecha": "1969",
+          "grabacion": "8a880390-7348-4163-96f0-83d2eb5560d8",
+          "via": "isrc"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "nombre-propio-060",
+      "mazo": "nombre-propio",
+      "artista": "Sandro",
+      "titulo": "Rosa, Rosa",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "52OXCFEd6u9SU1drzsLYOX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "52OXCFEd6u9SU1drzsLYOX",
+      "duracion_ms": 160053,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "52OXCFEd6u9SU1drzsLYOX",
+          "nombre": "Rosa Rosa",
+          "artistas": "Sandro",
+          "disco": "Sandro el mas grande",
+          "tipo": "album",
+          "fecha": "2011-10-21",
+          "isrc": "ARG991012811"
+        }
+      }
+    },
+    {
+      "id": "nombre-propio-061",
+      "mazo": "nombre-propio",
+      "artista": "Almendra",
+      "titulo": "Ana no duerme",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2P2tl8JT698TJJ55ScKyku",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2P2tl8JT698TJJ55ScKyku",
+      "duracion_ms": 162093,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2P2tl8JT698TJJ55ScKyku",
+          "nombre": "Ana No Duerme",
+          "artistas": "Almendra",
+          "disco": "Almendra (50 Años)",
+          "tipo": "album",
+          "fecha": "1970",
+          "isrc": "ARF036900020"
+        },
+        "musicbrainz": {
+          "fecha": "1969-11-29",
+          "grabacion": "6c25e9f0-1ea9-43f3-a05d-584c303fdcac",
+          "via": "isrc"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "nombre-propio-062",
+      "mazo": "nombre-propio",
+      "artista": "Almendra",
+      "titulo": "Laura va",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5P5oru5iaMtaBdWzyPwb88",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5P5oru5iaMtaBdWzyPwb88",
+      "duracion_ms": 167906,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5P5oru5iaMtaBdWzyPwb88",
+          "nombre": "Laura Va",
+          "artistas": "Almendra",
+          "disco": "Almendra (50 Años)",
+          "tipo": "album",
+          "fecha": "1970",
+          "isrc": "ARF036900022"
+        },
+        "musicbrainz": {
+          "fecha": "1969-11-29",
+          "grabacion": "10f0e830-cdc6-4937-ae0d-7672649240c5",
+          "via": "isrc"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "nombre-propio-063",
+      "mazo": "nombre-propio",
+      "artista": "Nino Bravo",
+      "titulo": "Noelia",
+      "anio": 1972,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3q7Gst5l3AQ4ek1I59uI5g",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3q7Gst5l3AQ4ek1I59uI5g",
+      "duracion_ms": 186089,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3q7Gst5l3AQ4ek1I59uI5g",
+          "nombre": "Noelia - Remastered 2016",
+          "artistas": "Nino Bravo",
+          "disco": "Un Beso Y Una Flor (Remastered 2016)",
+          "tipo": "album",
+          "fecha": "1972-02-27",
+          "isrc": "ES5701600290"
+        },
+        "musicbrainz": {
+          "fecha": "1972",
+          "grabacion": "f24c515c-131f-4ef2-bbbc-6bf242980a8f",
+          "via": "isrc"
+        },
+        "anio_mb": 1972
+      }
+    },
+    {
+      "id": "nombre-propio-064",
+      "mazo": "nombre-propio",
+      "artista": "Fórmula V",
+      "titulo": "Eva María",
+      "anio": 1973,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5fc3XWSpJo6jTlbjnhGOJQ",
+      "duracion_ms": 175506,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "5fc3XWSpJo6jTlbjnhGOJQ",
+          "nombre": "Eva Maria",
+          "artistas": "Formula V",
+          "disco": "Ayer Y Hoy",
+          "tipo": "album",
+          "fecha": "1985-01-01",
+          "isrc": "ES5709904335"
+        },
+        "musicbrainz": {
+          "fecha": "1973",
+          "grabacion": "c3fb871d-c784-4446-806e-80b61f9e7365",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1973
+      }
+    },
+    {
+      "id": "nombre-propio-065",
+      "mazo": "nombre-propio",
+      "artista": "Camilo Sesto",
+      "titulo": "Melina",
+      "anio": 1975,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3utK0tH0YhlB5fIjdy3em7",
+      "duracion_ms": 170800,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3utK0tH0YhlB5fIjdy3em7",
+          "nombre": "Melina",
+          "artistas": "Camilo Sesto",
+          "disco": "Amor Libre",
+          "tipo": "album",
+          "fecha": "1975-01-02",
+          "isrc": "ES5027500066"
+        },
+        "musicbrainz": {
+          "fecha": "1975",
+          "grabacion": "c4fc9734-ec7f-4294-a335-e18e607a4470",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1975
+      }
+    },
+    {
+      "id": "nombre-propio-066",
+      "mazo": "nombre-propio",
+      "artista": "Julio Iglesias",
+      "titulo": "Manuela",
+      "anio": 1974,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2RVzCTOPPTwzdOzjWMoWWr",
+      "duracion_ms": 206000,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "2RVzCTOPPTwzdOzjWMoWWr",
+          "nombre": "Manuela",
+          "artistas": "Julio Iglesias",
+          "disco": "Julio",
+          "tipo": "album",
+          "fecha": "1990-05-14",
+          "isrc": "NLB630200300"
+        },
+        "musicbrainz": {
+          "fecha": "1974",
+          "grabacion": "5caea979-a7f1-4aa7-a368-bb27082e5690",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1974
+      }
+    },
+    {
+      "id": "nombre-propio-067",
+      "mazo": "nombre-propio",
+      "artista": "Rubén Blades",
+      "titulo": "Pedro Navaja",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7aKs8kWKKau0SDgaeyZMAX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7aKs8kWKKau0SDgaeyZMAX",
+      "duracion_ms": 445080,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7aKs8kWKKau0SDgaeyZMAX",
+          "nombre": "Pedro Navaja",
+          "artistas": "Willie Colón, Rubén Blades",
+          "disco": "Siembra",
+          "tipo": "album",
+          "fecha": "1978-01-01",
+          "isrc": "USDBB0600261"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "115ed345-6489-4a39-a527-a221cdd10794",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "nombre-propio-068",
+      "mazo": "nombre-propio",
+      "artista": "Pablo Milanés",
+      "titulo": "Yolanda",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2A0ZLZ2Bixhcnf9Jkdh5Xp",
+      "duracion_ms": 278825,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2A0ZLZ2Bixhcnf9Jkdh5Xp",
+          "nombre": "Yolanda",
+          "artistas": "Pablo Milanés",
+          "disco": "Yo Me Quedo",
+          "tipo": "album",
+          "fecha": "1982-05-19",
+          "isrc": "ES5702101709"
+        },
+        "musicbrainz": {
+          "fecha": "1971",
+          "grabacion": "751175e9-d5eb-4ac6-a953-442177a24827",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1971
+      }
+    },
+    {
+      "id": "nombre-propio-069",
+      "mazo": "nombre-propio",
+      "artista": "Spinetta Jade",
+      "titulo": "Maribel Se Durmió",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5BaqCOW8FaahrXIRIvU6Ad",
+      "duracion_ms": 155466,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5BaqCOW8FaahrXIRIvU6Ad",
+          "nombre": "Maribel Se Durmió",
+          "artistas": "Spinetta Jade",
+          "disco": "Bajo Belgrano",
+          "tipo": "album",
+          "fecha": "1983",
+          "isrc": "ARF098300030"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "537d1db2-5245-45ac-be9e-57cd155280a3",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "nombre-propio-070",
+      "mazo": "nombre-propio",
+      "artista": "Hombres G",
+      "titulo": "Marta Tiene un Marcapasos",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1XvfncS1t4BNkh37klHeqj",
+      "duracion_ms": 132080,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1XvfncS1t4BNkh37klHeqj",
+          "nombre": "Marta tiene un marcapasos",
+          "artistas": "Hombres G",
+          "disco": "La Cagaste... Burt Lancaster",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "ES5018672005"
+        },
+        "musicbrainz": {
+          "fecha": "1986",
+          "grabacion": "3c96fe7f-73b7-451a-b499-2a50242c3436",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "nombre-propio-071",
+      "mazo": "nombre-propio",
+      "artista": "Mecano",
+      "titulo": "Laika",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1GLzhpLEMsh5lB2UCmuB0n",
+      "duracion_ms": 280893,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1GLzhpLEMsh5lB2UCmuB0n",
+          "nombre": "Laika",
+          "artistas": "Mecano",
+          "disco": "Descanso Dominical (Bonus Tracks Edition)",
+          "tipo": "album",
+          "fecha": "1988-05-24",
+          "isrc": "ES5028800031"
+        },
+        "musicbrainz": {
+          "fecha": "1988-05-24",
+          "grabacion": "0f0e7a7d-58f2-4466-87cf-ed2250c14b53",
+          "via": "isrc"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "nombre-propio-072",
+      "mazo": "nombre-propio",
+      "artista": "Caifanes",
+      "titulo": "La negra Tomasa",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6cVHu0HmKo4oEOSOqooTa3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6cVHu0HmKo4oEOSOqooTa3",
+      "duracion_ms": 472400,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6cVHu0HmKo4oEOSOqooTa3",
+          "nombre": "La Negra Tomasa - Bilongo - Versión Tropical",
+          "artistas": "Caifanes",
+          "disco": "Caifanes",
+          "tipo": "album",
+          "fecha": "1988-05-15",
+          "isrc": "MXF018801171"
+        },
+        "musicbrainz": {
+          "fecha": "1988",
+          "grabacion": "f6f6d5d5-647f-4c9f-a411-407fd8ceb32e",
+          "via": "isrc"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "nombre-propio-073",
+      "mazo": "nombre-propio",
+      "artista": "Los Fabulosos Cadillacs",
+      "titulo": "Manuel Santillán, el León",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3n8btBStluwMXd2T20m6Mu",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3n8btBStluwMXd2T20m6Mu",
+      "duracion_ms": 203120,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "3n8btBStluwMXd2T20m6Mu",
+          "nombre": "Manuel Santillán, El León (Tumbao) (Salsa) - Remasterizado 2008",
+          "artistas": "Los Fabulosos Cadillacs",
+          "disco": "El León",
+          "tipo": "album",
+          "fecha": "1992-06-18",
+          "isrc": "ARFSB0800331"
+        },
+        "musicbrainz": {
+          "fecha": "1992-09-10",
+          "grabacion": "42283056-f69e-49c7-85ad-69f1d4ca4c35",
+          "via": "isrc"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "nombre-propio-074",
+      "mazo": "nombre-propio",
+      "artista": "Ricky Martin",
+      "titulo": "María",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0QQHPRbgLJJ5XNzJV1l9BW",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0QQHPRbgLJJ5XNzJV1l9BW",
+      "duracion_ms": 262573,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0QQHPRbgLJJ5XNzJV1l9BW",
+          "nombre": "María",
+          "artistas": "Ricky Martin",
+          "disco": "A Medio Vivir",
+          "tipo": "album",
+          "fecha": "1995-09-12",
+          "isrc": "MXF149500003"
+        },
+        "musicbrainz": {
+          "fecha": "1995-07-13",
+          "grabacion": "caa3dd06-3381-4ed1-bd08-6fd37078dc58",
+          "via": "isrc"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "nombre-propio-075",
+      "mazo": "nombre-propio",
+      "artista": "Los Piojos",
+      "titulo": "Maradó",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4kKI4Tpn6v1qUWP7tOPKcP",
+      "duracion_ms": 242893,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "4kKI4Tpn6v1qUWP7tOPKcP",
+          "nombre": "Marado",
+          "artistas": "Los Piojos",
+          "disco": "3er Arco",
+          "tipo": "album",
+          "fecha": "1996-01-01",
+          "isrc": "ARG601100123"
+        }
+      }
+    },
+    {
+      "id": "nombre-propio-076",
+      "mazo": "nombre-propio",
+      "artista": "Andrés Calamaro",
+      "titulo": "Paloma",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4XnPyINNc5ODYP1aoos7Um",
+      "duracion_ms": 296973,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4XnPyINNc5ODYP1aoos7Um",
+          "nombre": "Paloma",
+          "artistas": "Andrés Calamaro",
+          "disco": "Honestidad Brutal",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "ES5019953017"
+        },
+        "musicbrainz": {
+          "fecha": "1999-04-16",
+          "grabacion": "14b7122f-2626-4ca7-b7dc-70e79e1fe83f",
+          "via": "isrc"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "nombre-propio-077",
+      "mazo": "nombre-propio",
+      "artista": "M-Clan",
+      "titulo": "Carolina",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0Hz7SaW3YkCplbau1isnvO",
+      "duracion_ms": 259680,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "revisar",
+        "motivos": [
+          "version_dudosa: título con agregado",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0Hz7SaW3YkCplbau1isnvO",
+          "nombre": "Carolina - En Petit Comité",
+          "artistas": "M-Clan",
+          "disco": "En Petit Comité",
+          "tipo": "album",
+          "fecha": "2022-06-10",
+          "isrc": "ES5152200203"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "2178f305-674c-4859-a2d3-50e9072a108a",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "nombre-propio-078",
+      "mazo": "nombre-propio",
+      "artista": "Rodrigo",
+      "titulo": "La mano de Dios",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6bQkinbnTaWeLtMObzIxf0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6bQkinbnTaWeLtMObzIxf0",
+      "duracion_ms": 344186,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6bQkinbnTaWeLtMObzIxf0",
+          "nombre": "La mano de Dios (Homenaje a Diego Maradona)",
+          "artistas": "Rodrigo, Magenta",
+          "disco": "La Mano de Dios (Homenaje a Diego Maradona)",
+          "tipo": "album",
+          "fecha": "2000-03-08",
+          "isrc": "ARG991012382"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "6477c9e6-fb16-4b5b-ab46-96931b928ca1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "nombre-propio-079",
+      "mazo": "nombre-propio",
+      "artista": "Paulo Londra",
+      "titulo": "Adán y Eva",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6FyRXC8tJUh863JCkyWqtk",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6FyRXC8tJUh863JCkyWqtk",
+      "duracion_ms": 258638,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6FyRXC8tJUh863JCkyWqtk",
+          "nombre": "Adan y Eva",
+          "artistas": "Paulo Londra",
+          "disco": "Adan y Eva",
+          "tipo": "single",
+          "fecha": "2018-11-05",
+          "isrc": "USWL11801206"
+        },
+        "musicbrainz": {
+          "fecha": "2018-11-05",
+          "grabacion": "51bee18f-0e72-41db-a4d3-d27db4809506",
+          "via": "isrc"
+        },
+        "anio_mb": 2018
+      }
+    },
+    {
+      "id": "nombre-propio-080",
+      "mazo": "nombre-propio",
+      "artista": "Bad Bunny",
+      "titulo": "Andrea",
+      "anio": 2022,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "44XjoNvtwevktFKjvVe1vH",
+      "duracion_ms": 339611,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "44XjoNvtwevktFKjvVe1vH",
+          "nombre": "Andrea",
+          "artistas": "Bad Bunny, Buscabulla",
+          "disco": "Un Verano Sin Ti",
+          "tipo": "album",
+          "fecha": "2022-05-06",
+          "isrc": "QM6MZ2214893"
+        },
+        "musicbrainz": {
+          "fecha": "2022-05-06",
+          "grabacion": "82a6fed7-077a-4e13-b5ea-c5d23a9585eb",
+          "via": "isrc"
+        },
+        "anio_mb": 2022
+      }
+    },
+    {
+      "id": "nombre-propio-081",
+      "mazo": "nombre-propio",
+      "artista": "Leo Dan",
+      "titulo": "Celia",
+      "anio": 1963,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0zBMkG5wU2nmIyJnUwzqSP",
+      "duracion_ms": 110373,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0zBMkG5wU2nmIyJnUwzqSP",
+          "nombre": "Celia",
+          "artistas": "Leo Dan",
+          "disco": "Leo Dan",
+          "tipo": "album",
+          "fecha": "1963-10-31",
+          "isrc": "ARF100100321"
+        },
+        "musicbrainz": {
+          "fecha": "1963",
+          "grabacion": "6ff4e5a4-29c7-4798-a859-e9eeac3b521d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1963
+      }
+    },
+    {
+      "id": "nombre-propio-082",
+      "mazo": "nombre-propio",
+      "artista": "Kapanga",
+      "titulo": "Ramón",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3tBCmnyX73X9u6fXHmZCC9",
+      "duracion_ms": 254786,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3tBCmnyX73X9u6fXHmZCC9",
+          "nombre": "Ramón",
+          "artistas": "Kapanga",
+          "disco": "A 15 Cm De La Realidad",
+          "tipo": "album",
+          "fecha": "1998-01-01",
+          "isrc": "ARF049800003"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "cd2af8dd-1ec4-496c-bd4f-3704e99d20f2",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
     },
     {
       "id": "nuevo-milenio-001",

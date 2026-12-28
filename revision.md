@@ -2,7 +2,7 @@
 
 Generado el 2026-12-28 por `node tools/biblioteca.mjs`.
 
-**2431 temas** en 21 mazo(s) · **2136 listos para jugar** · 146 para revisar · 0 sin procesar · 113 fuera del mazo · 35 en reserva.
+**2599 temas** en 23 mazo(s) · **2303 listos para jugar** · 146 para revisar · 0 sin procesar · 114 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
 
@@ -222,7 +222,7 @@ No hay dato para verificar: queda el año del juego.
 | Koji Kondo | Super Mario Bros. Theme | 1985 | Super Mario Bros. Theme (2026-03-13) |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | — |
 
-## Solo hay remaster (aviso) (75)
+## Solo hay remaster (aviso) (82)
 
 No hay versión sin remasterizar: se usa el remaster del disco original. No hace falta hacer nada.
 
@@ -230,6 +230,7 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 |---|---|---|---|
 | Peabo Bryson | A Whole New World | A Whole New World (Aladdin's Theme) - Remastered 2022 | Walt Disney Records The Legacy Collection: Aladdin (2022-09-16) |
 | The Cardigans | Lovefool | Lovefool | First Band On The Moon (Remastered) (1996-01-01) |
+| Patsy Cline | Crazy | Crazy - Remastered | Crazy (Remastered) (2019-12-12) |
 | Robin Williams | Friend Like Me | Friend Like Me - Remastered 2022 | Walt Disney Records The Legacy Collection: Aladdin (2022-09-16) |
 | Robin Williams | Prince Ali | Prince Ali - Remastered 2022 | Walt Disney Records The Legacy Collection: Aladdin (2022-09-16) |
 | Modjo | Lady (Hear Me Tonight) | Lady (Hear Me Tonight) | Modjo (Remastered) (2001) |
@@ -244,6 +245,12 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | The Notorious B.I.G. | Hypnotize | Hypnotize - 2014 Remaster | Life After Death (2014 Remastered Edition) (1997-03-04) |
 | The Beatles | Something | Something - Remastered 2009 | Abbey Road (Remastered 2009) (1969-09-26) |
 | Eagles | Desperado | Desperado - 2013 Remaster | Desperado (2013 Remaster) (1973-04-17) |
+| The Beatles | Michelle | Michelle - Remastered 2009 | Rubber Soul (Remastered 2009) (1965-12-03) |
+| Ritchie Valens | Donna | Donna - Remastered | Donna & La Bamba (Remastered) (1958-03-01) |
+| The Beach Boys | Barbara Ann | Barbara Ann - Master Take Without Party Overdubs / Remastered 2001 | Hawthorne, CA (2001-05-22) |
+| The Kinks | Lola | Lola (2020 Stereo Remaster) | Lola Versus Powerman and the Moneygoround, Pt. 1 (1970-11-27) |
+| The Rolling Stones | Angie | Angie - Remastered 2009 | Goats Head Soup (Remastered 2009) (1973-08-31) |
+| Los Fabulosos Cadillacs | Manuel Santillán, el León | Manuel Santillán, El León (Tumbao) (Salsa) - Remasterizado 2008 | El León (1992-06-18) |
 | Soft Cell | Tainted Love | Tainted Love - Remastered 2023 | Non-Stop Erotic Cabaret (1981-11-27) |
 | Arrow | Hot Hot Hot | Hot Hot Hot | Hot Hot Hot (Remastered) (1982-12-15) |
 | Phil Collins | In the Air Tonight | In the Air Tonight - 2015 Remaster | Face Value (Deluxe Editon) (1981-01-01) |
@@ -346,7 +353,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (113)
+## Fuera del mazo (114)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -413,6 +420,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Puff Daddy | I'll Be Missing You | 1997 | no spotify |
 | Illya Kuryaki and the Valderramas | Coolo | 1995 | no spotify, anio distinto |
 | Agapornis | Tan enamorados | 2014 | no musicbrainz |
+| M-Clan | Carolina | 1999 | version dudosa: título con agregado, anio distinto |
 | Gazebo | I Like Chopin | 1983 | disco posterior |
 | Opus | Live Is Life | 1984 | version dudosa: vivo/versión, no musicbrainz |
 | Hanson | MMMBop | 1997 | disco posterior, anio distinto |

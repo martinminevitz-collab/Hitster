@@ -1,0 +1,88 @@
+# nombre: Despecho
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Paquita la del Barrio | Rata de Dos Patas | 2000 | ok-año, ok-versión
+Bizarrap | Shakira: Bzrp Music Sessions, Vol. 53 | 2023 | ok-año, ok-versión, spotify:3MhdQkxCOkM41Q7oPFIABJ
+KAROL G | TQG | 2023 | ok-año, ok-versión, spotify:2oMjKuKUEJFuLiVmTq7Vjx
+Shakira | Te Felicito | 2022
+Shakira | Monotonía | 2022
+Shakira | Si Te Vas | 1998
+Gloria Gaynor | I Will Survive | 1978 | ok-año, ok-versión, spotify:7rIovIsXE6kMn629b7kDig
+Alanis Morissette | You Oughta Know | 1995 | ok-año, ok-versión, spotify:3jS7bB0oXVOwGFZn3aE5NV
+Adele | Rolling in the Deep | 2010 | ok-año, ok-versión, spotify:3GkqnS8Lt8LDZV565ITUwh
+Adele | Someone Like You | 2011 | ok-año, ok-versión, spotify:1zwMYTA5nlNjZxYrvBB2pV
+Miley Cyrus | Flowers | 2023 | ok-año, ok-versión, spotify:7DSAEUvxU8FajXtRloy8M0
+Taylor Swift | We Are Never Ever Getting Back Together | 2012
+Kelly Clarkson | Since U Been Gone | 2004 | ok-año, ok-versión, spotify:6JY1IdkZGeIcPegKxjSKeb
+Beyoncé | Irreplaceable | 2006
+Beyoncé | Single Ladies (Put a Ring on It) | 2008 | ok-año, ok-versión, spotify:5mMjkxGijQB4JZallYrkOW
+Justin Timberlake | Cry Me a River | 2002
+Carly Simon | You're So Vain | 1972
+Nancy Sinatra | These Boots Are Made for Walkin' | 1966
+Fleetwood Mac | Go Your Own Way | 1976 | ok-año, ok-versión, spotify:07GvNcU1WdyZJq3XxP0kZa
+Fleetwood Mac | Dreams | 1977 | ok-año, ok-versión, spotify:0ofHAoxe9vBkTCp2UQIavz
+Bon Jovi | You Give Love a Bad Name | 1986
+Toni Braxton | Un-Break My Heart | 1996 | ok-año, ok-versión, spotify:5Ihd9HrPvOADyVoonH9ZjB
+Sinéad O'Connor | Nothing Compares 2 U | 1990 | ok-año, ok-versión, spotify:1F8cCNOchnil7feYXXD2In
+CeeLo Green | Forget You | 2010
+Gotye | Somebody That I Used to Know | 2011 | ok-año, ok-versión, spotify:1qDrWA6lyx8cLECdZE7TV7
+Olivia Rodrigo | good 4 u | 2021
+Olivia Rodrigo | drivers license | 2021 | ok-año, ok-versión, spotify:7lPN2DXiMsVn7XUKtOW1CS
+Dua Lipa | New Rules | 2017 | ok-año, ok-versión, spotify:5fVcK4ibJpRsjvG5aIYTb7
+Dua Lipa | IDGAF | 2017
+P!nk | So What | 2008
+Rihanna | Take a Bow | 2008
+Amy Winehouse | Back to Black | 2006
+Cher | Believe | 1998 | ok-año, ok-versión, spotify:2goLsvvODILDzeeiT4dAoR
+Lily Allen | Smile | 2006
+No Doubt | Don't Speak | 1995 | ok-año, ok-versión, spotify:6urCAbunOQI4bLhmGpX7iS
+Ariana Grande | thank u, next | 2018
+Christina Aguilera | Fighter | 2002
+TLC | No Scrubs | 1999 | ok-año, ok-versión, spotify:5qWbj4FZBCzFvSeVKXFb2l
+Soft Cell | Tainted Love | 1981 | ok-año, ok-versión, spotify:7iN2AiwBr3FKuloMzDjIQO
+Patsy Cline | Crazy | 1961
+Bonnie Tyler | Total Eclipse of the Heart | 1983 | ok-año, ok-versión, spotify:1VrfLrBviw9A6JzRoo3t2C
+Rocío Jurado | Ese Hombre | 1979 | ok-año, ok-versión, spotify:47WTpJKUjZ4hxNECGMAVhS
+Rocío Jurado | Se Nos Rompió el Amor | 1985 | ok-año, ok-versión
+Pimpinela | Olvídame y Pega la Vuelta | 1982
+Pimpinela | A Esa | 1983
+Amanda Miguel | Él Me Mintió | 1981
+Lupita D'Alessio | Mudanzas | 1981 | ok-año, ok-versión, spotify:6Cqt46xtI1tqW2YMK7Lfhh
+Yuri | Maldita Primavera | 1981 | ok-año, ok-versión, spotify:1Dedzd661rPBtmYv7ITM8l
+Ana Gabriel | Quién Como Tú | 1989 | ok-año, ok-versión
+José José | El triste | 1970 | ok-año, ok-versión, spotify:0aTMBEfPCCkKkneU6gLmDD
+Vicente Fernández | Por Tu Maldito Amor | 1989 | ok-año, ok-versión
+Gloria Trevi | El Recuento de los Daños | 1994
+Gloria Trevi | Todos me miran | 2006 | ok-año, ok-versión, spotify:4pmRDyDRRiZ5Pq7hm4WTpb
+Paulina Rubio | Te Quise Tanto | 2004
+Paulina Rubio | Ni una sola palabra | 2006 | ok-año, ok-versión, spotify:1JLB67iNVIOs6NCiMAB1Fo
+Thalía | No Me Enseñaste | 2002
+Julieta Venegas | Me voy | 2006 | ok-año, ok-versión, spotify:3J3WssiGK0qkpr5PuJpbjq
+Jesse & Joy | ¡Corre! | 2011 | ok-año, ok-versión, spotify:06PyO62DjLz4A0DJeiLdIM
+Alejandro Sanz | Corazón partío | 1997 | ok-año, ok-versión, spotify:0wQCKR9OFjYu5Kzrk7WivJ
+La Quinta Estación | El sol no regresa | 2004 | ok-año, ok-versión, spotify:2awKQgW88iq9jFM54VaCAp
+Maná | Rayando el sol | 1990 | ok-año, ok-versión, spotify:4Ofg5uuH7qqDIXpAJMpXZV
+Maná | Labios Compartidos | 2006
+Karol G | Tusa | 2019 | ok-año, ok-versión, spotify:7k4t7uLgtOxPwTpFmtJNTY
+Becky G | MAMIII | 2022
+Maluma | Felices los 4 | 2017 | ok-año, ok-versión, spotify:1RouRzlg8OKFeqc6LvdxmB
+Maluma | Hawái | 2020 | ok-año, ok-versión, spotify:4uoR6qeWeuL4Qeu2qJzkuG
+Sebastián Yatra | Traicionera | 2016 | ok-año, ok-versión, spotify:69fS55qcflEAsSDmnIkgYd
+Camila | Mientes | 2009 | ok-año, ok-versión
+Reik | Noviembre Sin Ti | 2005
+Christian Nodal | Adiós Amor | 2017
+Jenni Rivera | La Gran Señora | 2009
+Gilda | Fuiste | 1995 | ok-año, ok-versión, spotify:4fLd1pIpGwV4IEbQNyQMLh
+Gustavo Cerati | Crimen | 2006 | ok-año, ok-versión, spotify:3oqWr0jDWNXxWufNogGREp
+Andrés Calamaro | Crímenes perfectos | 1997 | ok-año, ok-versión, spotify:6guoJhM9n5Fm7npXJ1rfsM
+Miranda! | Don | 2004 | ok-año, ok-versión, spotify:4q7gVEuLB1FtIaxGYccUFy
+María Becerra | Corazón vacío | 2023 | ok-año, ok-versión, spotify:3oNnzH6hmqIGIhJ1NcHlrh
+Tini | Miénteme | 2021
+Tini | La Triple T | 2022 | ok-año, ok-versión
+Rosalía | Despechá | 2022 | ok-año, ok-versión, spotify:5ildQOEKmJuWGl2vRkFdYc
+Cazzu | Con otra | 2025 | ok-año, ok-versión, spotify:38EGs4h8GqgrS1HT344SCQ
+Carlos Gardel | Mi Noche Triste | 1917 | ok-año, ok-versión
+Ricky Martin | Te Extraño, Te Olvido, Te Amo | 1995
+Luis Miguel | La incondicional | 1988 | ok-año, ok-versión, spotify:6F9yAYUaNbUhdlQyt5uZ3b
+Natalia Lafourcade | Hasta la raíz | 2015 | ok-año, ok-versión, spotify:3lGMtkONrZdJ8kTCg6KIFf
+Laura Pausini | Se Fue | 1994 | ok-año, ok-versión, spotify:6LU8uRM2fPgaHKD18I0Azk
+Kudai | Sin Despertar | 2004 | ok-año, ok-versión
