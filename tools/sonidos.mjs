@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, carnaval).
- * Se fabrican acá, no son grabaciones de nadie: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
+ * cancha y carnaval parten de una grabación generada (tools/sonidos-base). El resto se fabrica acá: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
@@ -43,6 +43,10 @@ function sala(p, seg, vol, agudo = 2600) {
     for (let i = 0; i < n; i++) x[i] += sum[i] * vol; }
 }
 
+// grabación de tools/sonidos-base; con dos canales devuelve [izquierda, derecha]
+function base(id, canales = 1) { const r = spawnSync(FF, ["-v", "error", "-i", path.join(ROOT, "tools", "sonidos-base", id + ".mp3"), "-ac", String(canales), "-ar", String(SR), "-f", "f32le", "-"], { maxBuffer: 1 << 28 }); if (r.status) throw new Error(String(r.stderr)); const x = new Float32Array(r.stdout.buffer.slice(r.stdout.byteOffset, r.stdout.byteOffset + r.stdout.byteLength)); return canales === 1 ? x : [0, 1].map(c => x.filter((_, i) => i % 2 === c)); }
+const MURGA = { ini: .3, dura: 43.2, pito: [[12.88, 14.6], [41.68, 43.45]] };
+
 const HACER = {
   /* fuego: un soplido grave que respira, chispitas todo el tiempo y cada tanto un leño que cruje */
   fogon(s = 40) {
@@ -81,40 +85,24 @@ const HACER = {
     sala(v, .9, .8, 4000); for (const c of ["L", "R"]) for (let i = 0; i < v[c].length; i++) p[c][i] += v[c][i];
     return p;
   },
-  /* hinchada: el rumor de la gente que sube y baja, un "oh oh oh" inventado (no es el canto de nadie) cantado por muchas voces, el bombo, y aplausos y silbidos sueltos */
-  cancha(s = 40) {
-    const p = pista(s), can = pista(s), T = .5; // 80 tiempos justos en la vuelta
-    for (const c of ["L", "R"]) { const o = onda([2, 3, 7]), h = onda([5, 11, 17]), a = filtro(ruido(s), "banda", 520, .8), b = filtro(ruido(s), "banda", 1150, 1), z = filtro(ruido(s), "alto", 2600); for (let i = 0; i < a.length; i++) { const u = i / a.length, v = .45 + .7 * o(u); p[c][i] = (a[i] * .55 + b[i] * .26 * (.6 + .8 * h(u)) + z[i] * .025) * v; } }
-    // melodía propia: [nota, tiempos]; null = respiran
-    const M = [[0, 1], [0, 1], [4, 1], [7, 2], [5, 1], [4, 2], [2, 1], [2, 1], [5, 1], [4, 2], [2, 1], [0, 2]], largo = M.reduce((a, x) => a + x[1], 0);
-    const nota = (st, dur, f0, vol) => { for (let k = 0; k < 9; k++) { const n = Math.round((dur + .12) * SR), x = new Float32Array(n), f = f0 * Math.pow(2, (st + entre(-.35, .35)) / 12), vib = entre(4.2, 5.8), fi = R() * 7; let fa = R(); for (let i = 0; i < n; i++) { const t = i / SR, e = Math.min(1, t / .09) * Math.min(1, (n - i) / SR / .13); fa += f * (1 + .006 * Math.sin(PI2 * vib * t + fi) - .03 * Math.exp(-t / .05)) / SR; fa -= Math.floor(fa); x[i] = ((2 * fa - 1) * .8 + (R() - .5) * .7) * e; } sumar(can, x, nota.t + entre(-.06, .07), vol * entre(.6, 1), entre(-.9, .9)); } };
-    for (const [ini, v] of [[6, .8], [22, 1], [46, .9], [62, .6]]) { let t = ini; for (const [st, d] of M) { nota.t = t * T; nota(st, d * T * .92, 147, v); nota(st, d * T * .92, 294, v * .35); t += d; } if (largo !== 16) throw new Error("la melodía tiene que durar 16 tiempos"); }
-    for (const c of ["L", "R"]) { const a = filtro(can[c], "banda", 440, 2.2), b = filtro(can[c], "banda", 830, 3), d = filtro(can[c], "banda", 2500, 3); for (let i = 0; i < a.length; i++) can[c][i] = (a[i] + b[i] * .6 + d[i] * .07) * .16; }
-    // bombo: pum … pum pum
-    const bombo = v => { const x = vacio(.5); let fa = 0; for (let i = 0; i < x.length; i++) { const t = i / SR; fa += PI2 * (62 + 70 * Math.exp(-t / .03)) / SR; x[i] = (Math.sin(fa) * Math.exp(-t / .13) + (R() - .5) * .5 * Math.exp(-t / .012)) * v * Math.min(1, i / 40); } return x; };
-    for (let b = 0; b < 80; b += 4) for (const [k, v] of [[0, 1], [2, .7], [3, .85], [3.5, .5]]) sumar(can, bombo(v * entre(.85, 1.1)), (b + k) * T + entre(-.012, .012), .34, .25);
-    // palmas sueltas y algún silbido
-    for (let t = 0; t < s; t += -Math.log(1 - R()) / 9) { const x = vacio(.03); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (.005 * SR)) * Math.min(1, i / 6); sumar(can, filtroCorto(x, entre(900, 2200), 1), t, entre(.05, .22), entre(-1, 1)); }
-    for (let t = entre(2, 6); t < s; t += entre(7, 13)) { const n = Math.round(entre(.35, .6) * SR), x = new Float32Array(n), f = entre(1700, 2300); let fa = 0; for (let i = 0; i < n; i++) { const u = i / n; fa += PI2 * f * (1 + .22 * Math.sin(PI2 * u * .5)) / SR; x[i] = Math.sin(fa) * Math.min(1, u / .1, (1 - u) / .3); } sumar(can, x, t, entre(.012, .03), entre(-1, 1)); }
-    sala(can, 1.9, 1.5, 2200); for (const c of ["L", "R"]) for (let i = 0; i < p[c].length; i++) p[c][i] += can[c][i];
+  /* hinchada: grabación generada con Higgsfield (tools/sonidos-base/cancha.mp3). Se empareja el volumen, que subía y bajaba mucho, y el final se funde con el principio */
+  cancha() {
+    const x = base("cancha"), s = 20, cr = 1.8, ini = .1, w = Math.round(.75 * SR), ac = new Float64Array(x.length + 1);
+    for (let i = 0; i < x.length; i++) ac[i + 1] = ac[i] + x[i] ** 2;
+    const niv = i => { const d = Math.max(0, i - w), h = Math.min(x.length, i + w); return Math.sqrt((ac[h] - ac[d]) / (h - d)); };
+    const med = Math.sqrt(ac[x.length] / x.length), y = x.map((v, i) => v * Math.pow(med / Math.max(1e-4, niv(i)), .75)), z = vacio(s), c = Math.round(cr * SR), o = Math.round(ini * SR), p = pista(s);
+    for (let i = 0; i < z.length; i++) { z[i] = y[o + i]; if (i < c) { const u = i / c * Math.PI / 2; z[i] = z[i] * Math.sin(u) + y[o + z.length + i] * Math.cos(u); } }
+    const f = filtro(z, "alto", 95), n = f.length, d = Math.round(.017 * SR); // sin graves que retumben; un pelín distinto de cada lado para que rodee
+    for (let i = 0; i < n; i++) { const k = f[(i - d + n) % n]; p.L[i] = f[i] + .35 * k; p.R[i] = f[i] - .35 * k; }
     return p;
   },
-  /* carnaval: una murga que pasa a unas cuadras (bombo con platillo, redoblante y silbato, ritmo propio) y la gente en la calle */
-  carnaval(s = 40) {
-    const p = pista(s), m = pista(s), T = s / 256; // semicorcheas justas en la vuelta (96 por minuto)
-    for (const c of ["L", "R"]) { const o = onda([2, 5, 9]), a = filtro(ruido(s), "banda", 620, .8), b = filtro(ruido(s), "banda", 1500, .9); for (let i = 0; i < a.length; i++) { const v = .5 + .5 * o(i / a.length); p[c][i] = (a[i] * .2 + b[i] * .11) * v; } }
-    const cerca = onda([1, 2, 3]), viene = t => .35 + .65 * cerca((t / s) % 1); // la murga se acerca y se aleja
-    const bombo = v => { const x = vacio(.3); let fa = 0; for (let i = 0; i < x.length; i++) { const t = i / SR; fa += PI2 * (112 + 60 * Math.exp(-t / .02)) / SR; x[i] = (Math.sin(fa) * Math.exp(-t / .07) + (R() - .5) * .7 * Math.exp(-t / .009)) * v * Math.min(1, i / 30); } return x; };
-    const plato = (v, d) => { const x = vacio(d * 5); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (d * SR)) * Math.min(1, i / 12); const a = filtroCorto(x, 4200, .8), b = filtroCorto(x, 7300, 1.5); for (let i = 0; i < x.length; i++) x[i] = (a[i] + b[i] * .7) * v; return x; };
-    const caja = v => { const x = vacio(.11); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (.022 * SR)) * Math.min(1, i / 8); return filtroCorto(x, 1900, .7).map(y => y * v); };
-    const B = [1, 0, 0, .7, 0, 0, .9, 0, 1, 0, .6, 0, .85, 0, 0, 0], P = [0, 0, .7, 0, .9, 0, 0, .4, 0, 0, .7, 0, .9, 0, .6, 0], C = [.5, .15, .25, .5, .2, .15, .5, .2, .5, .15, .45, .2, .5, .2, .4, .45];
-    for (let k = 0; k < 256; k++) { const i = k % 16, t = k * T + entre(-.008, .008), v = viene(t) * entre(.85, 1.1), corte = k % 128 >= 120; // cada ocho compases, un corte: solo el redoblante
-      if (B[i] && !corte) sumar(m, bombo(B[i] * v), t, .3, .1); if (P[i] && !corte) sumar(m, plato(P[i] * v, i === 4 || i === 12 ? .07 : .025), t, .2, .2); sumar(m, caja((corte ? .4 + (k % 8) * .07 : C[i]) * v), t, .42, -.25); }
-    const pito = (t, d, v) => { const n = Math.round(d * SR), x = new Float32Array(n); let fa = 0; for (let i = 0; i < n; i++) { fa += PI2 * (2350 + 130 * Math.sin(PI2 * 27 * i / SR)) / SR; x[i] = Math.sin(fa) * Math.min(1, i / 400, (n - i) / 500) * v; } sumar(m, x, t, 1, .4); };
-    for (const k of [118, 246]) for (const [d, l] of [[0, .12], [2, .12], [4, .42]]) pito((k + d) * T, l, .05 * viene(k * T));
-    for (let t = 0; t < s; t += -Math.log(1 - R()) / 5) { const x = vacio(.03); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (.005 * SR)) * Math.min(1, i / 6); sumar(p, filtroCorto(x, entre(1000, 2300), 1), t, entre(.04, .16), entre(-1, 1)); }
-    for (const c of ["L", "R"]) m[c] = filtro(filtro(m[c], "bajo", 5200), "alto", 85); // de lejos: sin brillo de más ni graves que retumben
-    sala(m, .8, .55, 3000); for (const c of ["L", "R"]) for (let i = 0; i < p[c].length; i++) p[c][i] += m[c][i];
+  /* carnaval: murga (bombo con platillo, redoblantes y silbato) generada con Higgsfield (tools/sonidos-base/carnaval.mp3). Son 18 compases justos; el silbato, más bajito */
+  carnaval() {
+    const x = base("carnaval", 2), s = MURGA.dura, o = Math.round(MURGA.ini * SR), n = Math.round(s * SR), p = pista(s), c = Math.round(.006 * SR);
+    for (const [k, ch] of [["L", 0], ["R", 1]]) { let z = vacio(s); for (let i = 0; i < n; i++) z[i] = x[ch][o + i] || 0; for (let i = 0; i < c; i++) z[i] = z[i] * i / c + (x[ch][o + n + i] || 0) * (1 - i / c);
+      const g = filtro(z, "alto", 90), pito = filtro(g, "banda", 2600, .9); // el silbato se baja solo cuando suena
+      for (let i = 0; i < n; i++) { const t = i / SR + MURGA.ini; let e = 0; for (const [d, h] of MURGA.pito) e = Math.max(e, Math.min(1, Math.max(0, (t - d) / .03), Math.max(0, (h - t) / .1))); g[i] = (g[i] - pito[i] * .6 * e) * (1 - .1 * e); }
+      p[k] = g; }
     return p;
   },
   /* la Luna: acordes largos y muy suaves que se funden, un soplido apenas, campanitas lejanas y algún bip de radio */

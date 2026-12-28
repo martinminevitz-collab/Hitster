@@ -256,7 +256,9 @@ body .stage .front{--ink:#2B1D10;--ink-soft:#6A5540;color:#2B1D10}
 body .card{box-shadow:0 6px 16px rgba(0,0,0,.55),0 0 0 .5px rgba(255,255,255,.06)}
 body .tag{background:var(--m-s2);color:var(--m-tx);box-shadow:0 2px 8px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08);font-family:var(--m-f)}
 body .rail.on .tag{box-shadow:0 0 0 2px var(--pc),0 0 18px color-mix(in srgb,var(--pc) 60%,transparent)}
-body .rail.on::before{background:radial-gradient(ellipse 60% 75% at 50% 70%,rgba(30,215,96,.16),transparent 75%)}
+/* la luz de cada jugador, de su color: se apaga del todo antes de llegar a los bordes de la caja, así no se ve ningún corte recto */
+body .rail{--luz:color-mix(in srgb,var(--pc) 78%,#fff)}
+body .rail.on::before,body .rail.recta::before{content:"";position:absolute;z-index:-1;inset:-70px -50px;pointer-events:none;opacity:.42;background:radial-gradient(closest-side,color-mix(in srgb,var(--luz) 75%,transparent),color-mix(in srgb,var(--luz) 58%,transparent) 30%,color-mix(in srgb,var(--luz) 28%,transparent) 58%,color-mix(in srgb,var(--luz) 8%,transparent) 82%,transparent)}
 body .tokens i{border-color:#777}
 body .tokens i.f{background:var(--m-g);border-color:var(--m-g)}
 body .note{background:rgba(24,24,24,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);box-shadow:0 12px 30px rgba(0,0,0,.55);color:var(--m-tx);border-radius:16px}
@@ -598,14 +600,14 @@ body .card.oro.flipwrap{box-shadow:none}
 .esprev .card{text-align:left;color:#1A1712}
 @keyframes cxt{from{opacity:0;transform:translateY(8px)}}
 /* Recta final: a alguien le falta una sola carta */
-.recta-fx{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 50%,transparent 45%,rgba(0,0,0,.62));animation:rectafx 1.1s ease-in-out infinite}
-@keyframes rectafx{0%,60%,100%{opacity:.82}12%{opacity:1}}
-body .rail.recta::before{content:"";position:absolute;inset:-4px 0 0;pointer-events:none;background:radial-gradient(ellipse 60% 75% at 50% 70%,rgba(255,200,60,.4),transparent 75%);animation:rectabr 1.1s ease-in-out infinite}
-@keyframes rectabr{0%,60%,100%{opacity:.6}12%{opacity:1}}
-body .rail.recta .tag{box-shadow:0 0 0 2px #F5C542,0 0 20px rgba(245,197,66,.55)}
-body .rail.recta .tag .tg small{color:#FFD54A}
+.recta-fx{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 50%,transparent 45%,rgba(0,0,0,.62));animation:rectafx 1.2s ease-out var(--lt,0s) infinite}
+@keyframes rectafx{0%,22%,60%,100%{opacity:.82}5%{opacity:1}30%{opacity:.93}}
+body .rail.recta::before{opacity:.7;animation:rectabr 1.2s ease-out var(--lt,0s) infinite}
+@keyframes rectabr{0%,60%,100%{opacity:.55}5%{opacity:1}22%{opacity:.66}30%{opacity:.86}}
+body .rail.recta .tag{box-shadow:0 0 0 2px var(--luz),0 0 20px color-mix(in srgb,var(--luz) 60%,transparent)}
+body .rail.recta .tag .tg small{color:color-mix(in srgb,var(--pc) 50%,#fff)}
 @media (prefers-reduced-motion:reduce){.recta-fx,body .rail.recta::before{animation:none}}
-.cartel.recta small{color:#FFD54A;opacity:1}
+.cartel.recta small{color:color-mix(in srgb,var(--pc) 45%,#fff);opacity:1}
 .cartel.segunda small{color:#FF9CC4;opacity:1}
 button.slot.yano{border:2px solid #C9405F;background:rgba(150,25,55,.45);color:#FFB3C4;opacity:1}
 .cartaesp span{text-wrap:balance}
