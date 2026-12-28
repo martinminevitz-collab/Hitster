@@ -517,6 +517,19 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 }
 .stage.wide .note.nhe{width:470px}.stage.wide .hecho{width:min(430px,100%)}
 @media (max-width:620px){.stage.wide>.pair+.note{max-width:100%}.stage.wide .hecho{width:100%}} /* en el celular al lado del mazo no entra: el cartel va abajo, a todo el ancho */
+/* celular acostado (franja del medio muy baja): todo en una sola fila, y la carta al lado del texto en vez de arriba */
+.stage.bajo{flex-wrap:nowrap;gap:10px}.stage.bajo>.note{min-width:0;flex:0 1 auto;padding:8px 12px;gap:4px}.stage.bajo>.btn,.stage.bajo>.cadbtns{flex:0 1 auto;min-width:110px;white-space:normal;line-height:1.15}
+.stage.bajo .hud{flex:none;flex-wrap:nowrap;gap:8px}
+.stage.bajo>.nhe~.note{flex:0 0 156px}.stage.bajo>.nhe~.btn,.stage.bajo>.nhe~.cadbtns{flex:0 0 136px;padding-left:10px;padding-right:10px;font-size:14px}.stage.bajo>.cadbtns{display:grid;gap:6px}
+.stage.bajo .note.nhe{flex:1 1 0;width:auto;max-width:760px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-content:center;gap:4px 14px}
+.stage.bajo .nhe #audio{display:contents!important}.stage.bajo .nhe>*,.stage.bajo .nhe #audio>*{grid-column:2}
+.stage.bajo .nhe>.hecho,.stage.bajo .nhe #audio>.hecho{grid-column:1;grid-row:1/span 5;align-self:start;width:100%;padding:8px 11px;gap:6px}
+.stage.bajo:has(.espturno) h2,.stage.bajo:has(.espturno):has([data-act="skip"]) .note>p:not(:has(.tools)){display:none} /* con carta especial manda su explicación; de quién es el turno ya se ve abajo */
+.stage.bajo>.note:has(.vid){flex:1 1 0;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;gap:4px 14px}.stage.bajo>.note:has(.vid)>*{grid-column:2}.stage.bajo>.note>.vid{grid-column:1;grid-row:1/span 5;align-self:center}
+.stage.bajo .nhe #audio>.hecho+div{grid-column:1;grid-row:1;justify-self:end;align-self:start;z-index:1;margin:5px 8px 0 0}.stage.bajo .nhe #audio>.hecho+div .btn{min-height:0;padding:4px 11px}.stage.bajo .hecho .hk{min-height:30px} /* «Leer de nuevo» va en la esquina de la carta */
+.stage.bajo .nhe p{font-size:13px;line-height:1.25}
+.stage.bajo .hecho .hk{padding-bottom:4px;font-size:11px}.stage.bajo .hecho .hk span{display:none}.stage.bajo .hecho .ht{font-size:17px;padding:8px 11px}.stage.bajo .hecho .hp b{font-size:20px;padding:3px 9px;border-width:2px}
+.stage.bajo .hecho.obj .ht img{width:92px}.stage.bajo .hecho.obj .ht em{font-size:16px}
 </style>
 
 <div id="mesa-fx" aria-hidden="true"></div>
@@ -1435,7 +1448,7 @@ function layoutPantalla(tw,th,n){
   }
   s[state.current]={cx:tw/2,cy:th-Tb/2-4,L:tw-24,T:Tb,rot:0};
   const top=top0+ro*rows+8,bottom=th-Tb-8;
-  return{tw,th,seats:s,stage:{cx:tw/2,cy:(top+bottom)/2,w:tw-40,h:Math.max(120,bottom-top),rot:0,wide:true}};
+  return{tw,th,seats:s,stage:{cx:tw/2,cy:(top+bottom)/2,w:tw-40,h:Math.max(120,bottom-top),libre:bottom-top,bajo:bottom-top<200&&tw>=560,rot:0,wide:true}}; // bajo: celular acostado, el centro es una franja finita
 }
 
 /* ---------- piezas ---------- */
@@ -1824,7 +1837,7 @@ function viewGame(){
     <div class="quitizq">${vista()==="mesa"?`<button class="quit orient" data-act="orientgame" title="Cambiar cómo miran las cartas">${orient()==="abajo"?"Cartas: a cada uno":"Cartas: abajo"}</button>`:""}
 <button class="quit fondo" data-act="fondogame" title="Cambiar el fondo de la mesa">Fondo: ${(FONDOS.find(([k])=>k===(state.fondo||""))||FONDOS[0])[1]}</button>${AMB[state.fondo]||enRecta().length?`<button class="quit amb" data-act="ambgame" aria-label="Volumen del sonido de fondo" title="Volumen del sonido de fondo">${ambOn()?"🔊":"🔇"}</button>`:""}${(()=>{const c=state.camp&&campVivo();return c&&c.id===state.camp?`<span class="quit campq" title="Campeonato">🏆 ${c.partidas.length+1} de ${c.total}</span>`:""})()}</div>
     ${state.players.map((p,i)=>railHTML(p,seats[i])).join("")}
-    <div class="stage ${g.wide?"wide":""}" id="stage" style="left:${g.cx-g.w/2}px;top:${g.cy-g.h/2}px;width:${g.w}px;height:${g.h}px;--rot:${ui.angle}deg;--cw:${cw}px">${stageInner(cw)}</div>
+    <div class="stage ${g.wide?"wide":""} ${g.bajo?"bajo":""}" id="stage" style="left:${g.cx-g.w/2}px;top:${g.cy-g.h/2}px;width:${g.w}px;height:${g.h}px;--rot:${ui.angle}deg;--cw:${cw}px">${stageInner(cw)}</div>
     ${modalHTML(target)}`;
 }
 
@@ -1926,9 +1939,14 @@ function entrarCentro(){
   const st=document.getElementById("stage");if(!st||!geo)return;
   const hijos=[...st.children].filter(c=>c.offsetHeight);if(!hijos.length)return;
   const alto=()=>{const r=hijos.map(c=>[c.offsetTop,c.offsetTop+c.offsetHeight]);return Math.max(...r.map(x=>x[1]))-Math.min(...r.map(x=>x[0]))};
+  // celular acostado: la carta va al lado del texto, y el mazo se saca para darle lugar
+  if(geo.stage.bajo&&hijos[0].matches(".pair")&&st.querySelector(".nhe"))hijos.shift().remove();
+  const max=(geo.stage.bajo?geo.stage.libre:geo.stage.h)+(geo.stage.bajo?8:16);
+  // y se achica solo el cuadro que no entra, así los botones quedan de buen tamaño
+  if(geo.stage.bajo){for(const c of hijos)for(let k=1;c.offsetHeight*k>max&&k>.6;){k-=.05;c.style.zoom=k;if(!c.matches(".hud")&&(geo.stage.w<720||st.querySelectorAll(".hud>*").length>3))hijos.forEach(h=>{if(h.matches(".hud"))h.style.zoom=Math.max(k,h.children.length>3?.68:.8)})}return}
   // celular con varios jugadores: ni achicado entra, así que se saca el dibujo del mazo
-  if(geo.stage.wide&&geo.stage.w<580&&hijos[0].matches(".pair")&&alto()*.75>geo.stage.h+16)hijos.shift().remove();
-  let k=1;for(let i=0;i<7&&alto()*k>geo.stage.h+16&&k>.66;i++){k-=.05;hijos.forEach(c=>{c.style.zoom=k})}
+  if(geo.stage.wide&&geo.stage.w<580&&hijos[0].matches(".pair")&&alto()*.75>max)hijos.shift().remove();
+  let k=1;for(let i=0;i<7&&alto()*k>max&&k>.66;i++){k-=.05;hijos.forEach(c=>{c.style.zoom=k})}
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
