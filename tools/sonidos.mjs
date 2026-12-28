@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, carnaval).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, carnaval, recital, boliche, guirnaldas).
  * cancha y carnaval parten de una grabación generada (tools/sonidos-base). El resto se fabrica acá: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|carnaval …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|carnaval|recital|boliche|guirnaldas …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -45,6 +45,14 @@ function sala(p, seg, vol, agudo = 2600) {
 
 // grabación de tools/sonidos-base; con dos canales devuelve [izquierda, derecha]
 function base(id, canales = 1) { const r = spawnSync(FF, ["-v", "error", "-i", path.join(ROOT, "tools", "sonidos-base", id + ".mp3"), "-ac", String(canales), "-ar", String(SR), "-f", "f32le", "-"], { maxBuffer: 1 << 28 }); if (r.status) throw new Error(String(r.stderr)); const x = new Float32Array(r.stdout.buffer.slice(r.stdout.byteOffset, r.stdout.byteOffset + r.stdout.byteLength)); return canales === 1 ? x : [0, 1].map(c => x.filter((_, i) => i % 2 === c)); }
+// un pedazo de una grabación (desde ini, dura segundos) que da la vuelta: el final se funde con lo que venía antes del principio. empareja (0 a 1): cuánto se suavizan los cambios de volumen
+function enBucle(id, { ini, dura, cruce, alto, veces = 1, empareja = 0 }) {
+  const x = base(id, 2), n = Math.round(dura * SR), o = Math.round(ini * SR), c = Math.round(cruce * SR), p = pista(n / SR), m = x[0].length;
+  if (empareja) { const w = Math.round(.9 * SR), ac = new Float64Array(m + 1); for (let i = 0; i < m; i++) ac[i + 1] = ac[i] + x[0][i] ** 2 + x[1][i] ** 2;
+    const niv = i => { const d = Math.max(0, i - w), h = Math.min(m, i + w); return Math.sqrt((ac[h] - ac[d]) / (h - d)); }, med = Math.sqrt(ac[m] / m), k = new Float32Array(m).map((_, i) => Math.pow(med / Math.max(1e-3, niv(i)), empareja)); for (const y of x) for (let i = 0; i < m; i++) y[i] *= k[i]; }
+  ["L", "R"].forEach((ch, j) => { let z = new Float32Array(n); for (let i = 0; i < n; i++) { z[i] = x[j][o + i] || 0; if (i < c) { const a = i / c * Math.PI / 2; z[i] = z[i] * Math.sin(a) + (x[j][o + n + i] || 0) * Math.cos(a); } } for (let v = 0; v < veces; v++) z = filtro(z, "alto", alto); p[ch] = z; });
+  return p;
+}
 const MURGA = { ini: .3, dura: 43.2, pito: [[12.88, 14.6], [41.68, 43.45]] };
 
 const HACER = {
@@ -131,6 +139,12 @@ const HACER = {
     sala(b, .8, .3, 1800); for (const c of ["L", "R"]) { const z = filtro(b[c], "bajo", 2600); for (let i = 0; i < z.length; i++) p[c][i] += z[i]; }
     return p;
   },
+  /* recital: la gente antes de que arranque el show, generado con Higgsfield (tools/sonidos-base/recital.mp3) */
+  recital() { return enBucle("recital", { ini: .1, dura: 19.4, cruce: 2, alto: 160, empareja: .6 }); },
+  /* boliche: música electrónica suave (Higgsfield), 20 compases justos a 120. Se le saca el grave, que retumba */
+  boliche() { return enBucle("boliche", { ini: 1.68, dura: 39.95, cruce: .02, alto: 190, veces: 2 }); },
+  /* guirnaldas: guitarra de patio (Higgsfield), 10 compases justos a 80 */
+  guirnaldas() { return enBucle("guirnaldas", { ini: 3.68, dura: 29.963, cruce: .09, alto: 100, empareja: .45 }); },
   /* vagón: el ronroneo grave, las juntas de las vías (ta-tán… ta-tán) y la lluvia en la ventanilla */
   tren(s = 40) {
     const p = pista(s);
