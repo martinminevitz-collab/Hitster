@@ -54,3 +54,48 @@ El drone | 2013 | Sale el Phantom, el drone blanco que puso de moda filmar desde
 El parlante de Alexa | 2014 | Amazon presenta el parlante con Alexa | Al principio solo se compraba con invitación. | echo
 Los AirPods | 2016 | Apple presenta los AirPods | Fue el mismo día que sacó un iPhone sin entrada para auriculares. | airpods
 El Dyson Airwrap | 2018 | Sale el Dyson Airwrap, que enrula el pelo con aire | Se hizo tan famoso que hubo listas de espera. | airwrap
+El Siam Di Tella | 1960 | Sale de fábrica el primer Siam Di Tella | Fue uno de los taxis clásicos de Buenos Aires. | siam
+La motito Honda | 1958 | Sale la Honda Super Cub, la motito japonesa | Es el vehículo con motor más fabricado de la historia: más de 100 millones. | supercub
+El Chevrolet 400 | 1962 | Sale de fábrica el primer Chevrolet 400 argentino | Lo hicieron para competirle al Ford Falcon. | chevrolet400
+El Mini | 1959 | Sale el Mini, el autito inglés | Para ganar lugar adentro, le pusieron el motor de costado. | mini
+El Ford Mustang | 1964 | Ford presenta el Mustang | El primer día, en Estados Unidos, la gente llenó las concesionarias. | mustang
+El Isetta | 1953 | Presentan el Isetta, el auto con forma de huevo | Se entraba por adelante: todo el frente era la puerta. | isetta
+El Smart | 1998 | Sale el Smart, el autito de dos asientos | La idea fue del creador de los relojes Swatch. | smart
+La Ferrari F40 | 1987 | Ferrari presenta la F40 | Fue el último modelo que aprobó Enzo Ferrari en persona. | f40
+La Cybertruck | 2023 | Tesla entrega las primeras Cybertruck | Cuando la mostraron por primera vez, le rompieron el vidrio «irrompible». | cybertruck
+La silla Wassily | 1925 | Marcel Breuer diseña la silla Wassily, de caños y cuero | Se inspiró en el manubrio de su bicicleta. | wassily
+La silla Barcelona | 1929 | Diseñan la silla Barcelona | La hicieron para el pabellón alemán de la exposición universal de Barcelona. | barcelona
+La lámpara de escritorio | 1932 | Un ingeniero inglés patenta la lámpara de escritorio con resortes | Hacía suspensiones para autos y usó la misma idea. | flexo
+El sillón Huevo | 1958 | Diseñan el sillón Huevo | Lo creó el danés Arne Jacobsen para un hotel de Copenhague. | huevo
+La lámpara Arco | 1962 | Sale la lámpara Arco, con base de mármol | El agujero de la base es para pasar un palo y moverla entre dos. | arco
+La silla Panton | 1967 | Sale la silla Panton, toda de plástico y sin patas | Es una sola pieza con forma de ese. | panton
+El puf | 1968 | Inventan en Italia el puf relleno de bolitas | Se llama Sacco: «bolsa», en italiano. | puf
+La pava del pajarito | 1985 | Sale la pava italiana con un pajarito que silba | La diseñó el arquitecto Michael Graves para Alessi. | pava
+El exprimidor araña | 1990 | Sale el exprimidor de limones con patas de araña | Philippe Starck lo dibujó mientras comía calamares. | exprimidor
+La cámara Brownie | 1900 | Sale la Brownie, la cámara de fotos de cartón | Costaba un dólar. | brownie
+La cámara Leica | 1925 | Presentan la Leica, la cámara chiquita que cambió las fotos | Usaba la misma película que el cine. | leica
+La radio portátil | 1954 | Sale la primera radio a transistores | Entraba en el bolsillo. Se llamaba Regency. | radio
+La tele Trinitron | 1968 | Sony lanza la tele color Trinitron | Se fabricaron teles Trinitron durante casi 40 años. | trinitron
+La Polaroid plegable | 1972 | Sale la cámara Polaroid que se pliega | Es la SX-70: cerrada entraba en el bolsillo de un saco. | sx70
+La bandeja de los DJ | 1979 | Sale la bandeja Technics que se volvió la preferida de los DJ | Es la SL-1200 MK2. | technics
+La caja de ritmos 808 | 1980 | Sale la caja de ritmos más famosa de Roland | Es la TR-808 y su sonido se sigue usando en el rap y el trap. | ritmos
+El juguete que hablaba | 1978 | Sale el juguete que hablaba y enseñaba a deletrear en inglés | Es el que usa E.T. para llamar a su casa. | deletrear
+La agenda Palm | 1996 | Sale la Palm, la agenda electrónica con lapicito | Su creador anduvo un tiempo con un pedazo de madera en el bolsillo para probar el tamaño. | palm
+El MiniDisc | 1992 | Sony lanza el MiniDisc | Era un disco chiquito que se podía grabar y borrar. | minidisc
+La iMac velador | 2002 | Apple lanza la iMac con forma de velador | La computadora entera estaba adentro de la base redonda. | imacvelador
+Los anteojos de Google | 2013 | Google vende sus primeros anteojos inteligentes | Hubo bares que los prohibieron porque podían filmar. | glass
+El visor de Apple | 2024 | Sale a la venta el visor Vision Pro de Apple | Se maneja con los ojos y las manos. | visionpro
+La Apple II | 1977 | Sale la computadora Apple II | Fue una de las primeras que se vendieron listas para usar en casa. | apple2
+La Spectrum | 1982 | Sale la computadora Spectrum, la de las teclas de goma | Los juegos se cargaban con un cassette. | spectrum
+La batidora KitchenAid | 1937 | Sale la batidora KitchenAid con la forma que todavía se vende | La diseñó Egmont Arens, que había dirigido revistas. | kitchenaid
+El ventilador sin paletas | 2009 | Dyson presenta el ventilador sin paletas | La misma empresa se hizo famosa con las aspiradoras. | ventilador
+La guitarra Les Paul | 1952 | Gibson lanza la guitarra Les Paul | Lleva el nombre del guitarrista que ayudó a crearla. | lespaul
+La navaja suiza | 1897 | Registran la navaja suiza con sacacorchos | Era para los oficiales: la de los soldados no traía sacacorchos. | navaja
+La lapicera Parker 51 | 1941 | Sale la lapicera a pluma Parker 51 | Tenía la punta casi escondida para que no se secara la tinta. | parker51
+La Bic transparente | 1950 | Sale la birome Bic transparente | Es de seis lados para que no ruede por la mesa. | bic
+El encendedor Bic | 1973 | Bic lanza su encendedor descartable | La marca ya vendía biromes en todo el mundo. | encendedor
+El reloj G-Shock | 1983 | Casio lanza el G-Shock, el reloj que aguanta los golpes | Lo inventó un ingeniero al que se le había roto su reloj. | gshock
+La pelota Telstar | 1970 | Se juega el primer Mundial con la pelota blanca y negra | Es la Telstar: se veía mejor en las teles sin color. | telstar
+La pelota Tango | 1978 | Se juega el primer Mundial con la pelota Tango | Se siguió usando su dibujo durante 20 años. | tango
+La pelota Jabulani | 2010 | Se juega el Mundial con la Jabulani | Los arqueros se quejaron: decían que doblaba en el aire. | jabulani
+La silla transparente | 2002 | Philippe Starck diseña la silla transparente | Se llama Louis Ghost: es la silla de un rey francés, pero de plástico. | ghost
