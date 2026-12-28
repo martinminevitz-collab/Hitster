@@ -457,11 +457,26 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .navidad .prow .dot.conf img{transform:scale(.88);transform-origin:50% 100%}
 
 /* cartas especiales */
-.espf{flex:none;display:block;width:var(--t);height:var(--t);border-radius:10px;background:url(fondos/esp-minis.webp?v=2) calc(var(--n)*var(--t)*-1) 0/calc(var(--t)*8) var(--t);box-shadow:0 0 0 1.5px rgba(255,231,154,.7)}
+.espf{flex:none;display:block;width:var(--t);height:var(--t);border-radius:10px;background:url(fondos/esp-minis.webp?v=3) calc(var(--n)*var(--t)*-1) 0/calc(var(--t)*9) var(--t);box-shadow:0 0 0 1.5px rgba(255,231,154,.7)}
 .espturno,.esprev{display:flex;align-items:center;gap:12px;text-align:left;background:var(--e);color:#fff;border-radius:14px;padding:8px 14px;box-shadow:0 0 0 2px #F5C542,0 0 20px rgba(245,197,66,.35);justify-self:center;max-width:460px;margin:2px auto}
 .espturno .espf{--t:50px}.esprev .espf{--t:42px}
 .espturno b{display:block;font-size:17px;font-weight:800;line-height:1.2}.espturno span{font-size:14px;line-height:1.3}.espturno strong{font-size:17px;color:#FFE79A}
 .esprev{font-size:15px;font-weight:500;margin-top:8px;line-height:1.3}.esprev .tools{margin-top:6px;justify-content:flex-start;flex-wrap:wrap}
+.cambiopop{position:fixed;inset:0;z-index:95;display:grid;place-items:center;background:rgba(0,0,0,.72);font-family:var(--m-f);color:#fff}
+.cambiobox{transform:rotate(var(--rot,0deg));width:min(620px,94vw);max-height:92vh;overflow-y:auto;background:#17171c;border-radius:20px;padding:18px 18px 16px;box-shadow:0 0 0 2px #F5C542,0 24px 60px rgba(0,0,0,.6)}
+.cambiobox h3{display:flex;align-items:center;gap:12px;margin:0 0 6px;font-size:21px;font-weight:800}.cambiobox .espf{--t:42px}
+.cambiobox p{margin:14px 0 8px;font-size:15px;line-height:1.3;padding-left:10px;border-left:4px solid var(--pc,#F5C542)}
+.cfila{display:flex;flex-wrap:wrap;gap:8px}
+.cbtn{flex:0 1 auto;width:104px;min-height:62px;display:grid;gap:3px;align-content:start;text-align:left;font:inherit;color:#fff;background:#26262e;border:2px solid transparent;border-radius:12px;padding:7px 9px;cursor:pointer}
+.cbtn b{font-size:17px;line-height:1.1}.cbtn span{font-size:11.5px;line-height:1.2;color:#c9c9d2;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.cbtn.sel{border-color:#F5C542;background:#3F43A8}.cbtn.sel span{color:#fff}.cbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cambiobox .tools{display:flex;flex-wrap:wrap;gap:8px}.cambiobox .tools{justify-content:flex-start}
+body .cambiobox .btn{background:#2c2c35;color:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:none}
+body .cambiobox .btn.sel{background:#3F43A8;border-color:#F5C542}
+body .cambiobox .btn.dark{background:var(--m-g);color:#06210f;border-color:transparent}
+body .cambiobox .btn:disabled{opacity:.4}
+.cambiobox .tools.fin{margin-top:18px;justify-content:flex-end;align-items:center}
+@media (max-width:480px){.cbtn{width:calc((100% - 16px)/3)}}
 .tools.cerca{flex-wrap:wrap;justify-content:center;max-width:420px}
 body .card.oro .backf{background:url(fondos/esp-dorso.webp?v=1) center/cover #1A1712!important;border-color:#FFE79A!important}
 body .card.oro .backf>*{display:none}
