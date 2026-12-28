@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, carnaval, recital, boliche, jazz, guirnaldas).
- * cancha y carnaval parten de una grabación generada (tools/sonidos-base). El resto se fabrica acá: ruido filtrado, tonos y, para el murmullo del bar, muchas voces de Piper superpuestas.
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas).
+ * Algunos parten de una grabación (tools/sonidos-base): real y de uso libre, o generada. El resto se fabrica acá: ruido filtrado y tonos. "fx" son los efectos sueltos de las animaciones.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|carnaval|recital|boliche|jazz|guirnaldas …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -14,7 +14,6 @@ import { spawnSync } from "node:child_process";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".."), OUT = path.join(ROOT, "sonidos");
 const HERR = path.join(os.homedir(), "hitster-herramientas"), FF = path.join(HERR, "ffmpeg", "bin", "ffmpeg.exe");
-const PIPER = path.join(HERR, "piper", "piper", "piper.exe"), MODELO = path.join(HERR, "piper", "voces", "es_AR-daniela-high.onnx");
 const SR = 32000, PI2 = Math.PI * 2;
 let semilla = 7; const R = () => { semilla = (semilla * 1664525 + 1013904223) >>> 0; return semilla / 4294967296; };
 const entre = (a, b) => a + R() * (b - a);
@@ -53,6 +52,30 @@ function enBucle(id, { ini, dura, cruce, alto, veces = 1, empareja = 0 }) {
   ["L", "R"].forEach((ch, j) => { let z = new Float32Array(n); for (let i = 0; i < n; i++) { z[i] = x[j][o + i] || 0; if (i < c) { const a = i / c * Math.PI / 2; z[i] = z[i] * Math.sin(a) + (x[j][o + n + i] || 0) * Math.cos(a); } } for (let v = 0; v < veces; v++) z = filtro(z, "alto", alto); p[ch] = z; });
   return p;
 }
+// varias grabaciones una atrás de la otra, fundidas entre sí y con la misma fuerza; la última se funde con la primera
+function cadena(L, cr, alto) {
+  const s = L.reduce((a, [, , d]) => a + d - cr, 0), p = pista(s); let t = 0;
+  for (const [id, ini, dura] of L) { const x = base(id, 2), n = Math.round(dura * SR), o = Math.round(ini * SR), c = Math.round(cr * SR), y = x.map(z => filtro(z.slice(o, o + n), "alto", alto)); if (y[0].length < n) throw new Error(id + ": corto");
+    const w = Math.round(1.2 * SR), ac = new Float64Array(n + 1); for (let i = 0; i < n; i++) ac[i + 1] = ac[i] + y[0][i] ** 2 + y[1][i] ** 2;
+    y.forEach((z, k) => { const q = z.map((v, i) => { const d = Math.max(0, i - w), h = Math.min(n, i + w), niv = Math.sqrt((ac[h] - ac[d]) / (h - d)), b = Math.min(1, i / c, (n - 1 - i) / c); return v * .1 / Math.pow(Math.max(1e-3, niv), .75) / Math.pow(.1, .25) * Math.sin(b * Math.PI / 2); }); sumar({ L: p[k ? "R" : "L"], R: vacio(s) }, q, t, 1, -1); });
+    t += dura - cr; }
+  return p;
+}
+/* Efectos sueltos de las animaciones: sonidos/fx/<nombre>.mp3. [grabación, desde, dura, entrada, salida, graves que se sacan, fuerza]
+ * jo jo jo (Bollenator 325180), cascabeles (soundstack 255104), ronquidos (khenshom 678573), rezongo (Belizarius 680092), pasos en la nieve (Nox_Sound 613849), susurros (Litruv 175944), risita (IENBA 652992): CC0. Puerta (Iceofdoom 427665), pisada (Vilkas_Sound 753178): CC BY 4.0 */
+const nv = [0, 1, 1.9, 2.65, 3.6, 4.45];
+const EFECTOS = { jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
+  rezongo1: ["fx-rezongo", .15, 2.4, .02, .1, 110, .11], rezongo2: ["fx-rezongo", 4.3, 2.0, .03, .1, 110, .11], rezongo3: ["fx-rezongo", 6.2, 2.0, .03, .12, 110, .11], ...Object.fromEntries(nv.map((t, i) => ["nieve" + (i + 1), ["fx-nieve", t, .5, .01, .08, 120, .08]])),
+  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13] };
+function efectos() {
+  const dir = path.join(OUT, "fx"); fs.mkdirSync(dir, { recursive: true });
+  for (const [id, [b, ini, dura, en, sal, alto, fza]] of Object.entries(EFECTOS)) {
+    const x = base(b), n = Math.round(dura * SR), o = Math.round(ini * SR), y = filtroSuelto(x.slice(o, o + n), alto), m = y.length; let act = 0, e = 0, pico = 0;
+    for (let i = 0; i < m; i++) y[i] *= Math.min(1, i / (en * SR), (m - 1 - i) / (sal * SR)); for (const v of y) pico = Math.max(pico, Math.abs(v)); for (const v of y) if (Math.abs(v) > pico * .05) { e += v * v; act++; }
+    const k = fza / Math.sqrt(e / act), z = y.map(v => Math.tanh(v * k));
+    const f = path.join(dir, id + ".mp3"), r = spawnSync(FF, ["-v", "error", "-y", "-f", "f32le", "-ar", String(SR), "-ac", "1", "-i", "-", "-c:a", "libmp3lame", "-b:a", "64k", f], { input: Buffer.from(z.buffer) }); if (r.status) throw new Error(String(r.stderr));
+    console.log(`fx/${id}: ${(m / SR).toFixed(2)} s, pico ${Math.min(1, pico * k).toFixed(2)}, ${(fs.statSync(f).size / 1024).toFixed(0)} KB`); }
+}
 const MURGA = { ini: .3, dura: 43.2, pito: [[12.88, 14.6], [41.68, 43.45]] };
 
 const HACER = {
@@ -76,34 +99,10 @@ const HACER = {
     sala(b, 2.6, .9, 1500); for (const c of ["L", "R"]) for (let i = 0; i < b[c].length; i++) p[c][i] += b[c][i];
     return p;
   },
-  /* murmullo: trece voces a la vez, apenas más graves o más agudas, sin graves de fondo y con poco eco para que no retumbe; copas y cubiertos cada tanto */
-  bar(s = 40) {
-    const T = ["Y al final fuimos igual, porque ya habíamos sacado las entradas y nadie quería quedarse en casa. Después comimos algo por ahí y volvimos caminando.", "No sabés lo que me pasó ayer en el colectivo, una cosa de locos, te juro que no lo podía creer. Le conté a mi hermana y se mataba de risa.", "Mirá, yo creo que hay que esperar un poco más y ver qué pasa, porque si no después nos arrepentimos todos y ya no se puede hacer nada.", "Me dijeron que abrieron un lugar nuevo a la vuelta, que se come muy bien y no es caro. Podríamos ir el jueves si querés, yo reservo.", "Pedimos otra ronda y una picada para compartir, que con esto no alcanza. Y decile que traiga más pan, por favor, que se terminó.", "Mi vieja siempre dice lo mismo, que antes era distinto, que la gente se juntaba más seguido. Y algo de razón tiene, no te voy a mentir.", "El partido estuvo tremendo, en el segundo tiempo no se podía ni respirar. Y cuando metieron el gol saltamos todos, se cayó una mesa entera.", "Estoy pensando en cambiar de trabajo, la verdad, pero me da un poco de miedo. Igual este año tengo que decidir algo, así no puedo seguir.", "Fuimos a la costa una semana, llovió cinco días seguidos y jugamos a las cartas todo el tiempo. Al final la pasamos bárbaro igual.", "Te acordás de aquella vez que nos quedamos sin nafta en el medio de la ruta, de noche, y nos ayudó un señor con un tractor. Qué momento.", "La película es buena pero larga, muy larga, en un momento me dormí. Ella dice que el final es lo mejor, yo no me enteré de nada.", "Hay que llamarlo para el cumpleaños, que si no se ofende. El año pasado nos olvidamos y estuvo tres meses sin hablarnos, imaginate.", "Bueno, brindemos entonces, por los que están y por los que no pudieron venir. Salud, salud, y que se repita pronto, eh, que se repita."];
-    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "sonidos-")), p = pista(s), voces = [];
-    const r = spawnSync(PIPER, ["-q", "-m", MODELO, "--json-input", "--length_scale", "0.95", "--noise_scale", "0.8", "--noise_w", "0.9", "--sentence_silence", "0.5"], { input: T.map((text, i) => JSON.stringify({ text, output_file: path.join(tmp, i + ".wav") })).join("\n") + "\n" });
-    if (r.status) throw new Error("Piper: " + r.stderr);
-    T.forEach((_, i) => { const tono = [.88, 1, .91, 1.08, .86, .97, .9, .94, 1.04, .87, .92, 1.1, .96][i], x = spawnSync(FF, ["-v", "error", "-i", path.join(tmp, i + ".wav"), "-af", `asetrate=22050*${tono},atempo=${(1 / Math.sqrt(tono)).toFixed(3)},aresample=${SR}`, "-ac", "1", "-f", "f32le", "-"], { maxBuffer: 1 << 28 }); voces.push(new Float32Array(x.stdout.buffer.slice(x.stdout.byteOffset, x.stdout.byteOffset + x.stdout.byteLength))); });
-    fs.rmSync(tmp, { recursive: true, force: true });
-    // cada voz entra varias veces en momentos distintos, y a cada una la acompaña otra de otra mesa
-    voces.forEach((v, i) => { const pan = entre(-.9, .9), vol = entre(.35, .8), dur = v.length / SR; for (let k = 0, t = entre(0, s); k < 5; k++, t += dur + entre(.6, 3)) if (k * (dur + 1.8) < s * 1.7) sumar(p, v, t, vol, k % 2 ? pan : -pan * .7); });
-    for (const c of ["L", "R"]) p[c] = filtro(filtro(filtro(p[c], "bajo", 3000), "alto", 330), "alto", 260);
-    sala(p, .55, .4, 3200);
-    const vaso = (f, d) => { const x = vacio(d * 5); for (const [m, a] of [[1, 1], [2.32, .5], [4.25, .25], [6.6, .1]]) for (let i = 0; i < x.length; i++) x[i] += a * Math.sin(PI2 * f * m * i / SR) * Math.exp(-i / (d * SR / Math.sqrt(m))); return x; };
-    const v = pista(s); for (let t = entre(1, 4); t < s; t += entre(3, 8)) { const pan = entre(-.8, .8), f = entre(1900, 3100), n = 1 + Math.floor(R() * 2.4); for (let i = 0; i < n; i++) sumar(v, vaso(f * entre(.94, 1.07), entre(.03, .09)), t + i * entre(.09, .2), entre(.012, .035), pan); }
-    sala(v, .9, .8, 4000); for (const c of ["L", "R"]) for (let i = 0; i < v[c].length; i++) p[c][i] += v[c][i];
-    return p;
-  },
-  /* hinchada: grabación generada con Higgsfield (tools/sonidos-base/cancha.mp3). Se empareja el volumen, que subía y bajaba mucho, y el final se funde con el principio */
-  cancha() {
-    const x = base("cancha"), s = 20, cr = 1.8, ini = .1, w = Math.round(.75 * SR), ac = new Float64Array(x.length + 1);
-    for (let i = 0; i < x.length; i++) ac[i + 1] = ac[i] + x[i] ** 2;
-    const niv = i => { const d = Math.max(0, i - w), h = Math.min(x.length, i + w); return Math.sqrt((ac[h] - ac[d]) / (h - d)); };
-    const med = Math.sqrt(ac[x.length] / x.length), y = x.map((v, i) => v * Math.pow(med / Math.max(1e-4, niv(i)), .75)), z = vacio(s), c = Math.round(cr * SR), o = Math.round(ini * SR), p = pista(s);
-    for (let i = 0; i < z.length; i++) { z[i] = y[o + i]; if (i < c) { const u = i / c * Math.PI / 2; z[i] = z[i] * Math.sin(u) + y[o + z.length + i] * Math.cos(u); } }
-    const f = filtro(z, "alto", 95), n = f.length, d = Math.round(.017 * SR); // sin graves que retumben; un pelín distinto de cada lado para que rodee
-    for (let i = 0; i < n; i++) { const k = f[(i - d + n) % n]; p.L[i] = f[i] + .35 * k; p.R[i] = f[i] - .35 * k; }
-    return p;
-  },
+  /* bar: grabación real en un bar de Buenos Aires (Uchebass, freesound 735806, CC0) */
+  bar() { return enBucle("bar", { ini: 1, dura: 56, cruce: 4, alto: 170, empareja: .5 }); },
+  /* hinchada: grabaciones reales. Belgrano (Atilio_Sanchez, freesound 822768 y 822769, CC BY 4.0) y festejo de hinchas de Boca (bienvenido69, freesound 537585, CC0) */
+  cancha() { return cadena([["cancha-belgrano1", .5, 27], ["cancha-boca", .3, 17.4], ["cancha-belgrano2", .5, 29]], 2.5, 110); },
   /* carnaval: murga (bombo con platillo, redoblantes y silbato) generada con Higgsfield (tools/sonidos-base/carnaval.mp3). Son 18 compases justos; el silbato, más bajito */
   carnaval() {
     const x = base("carnaval", 2), s = MURGA.dura, o = Math.round(MURGA.ini * SR), n = Math.round(s * SR), p = pista(s), c = Math.round(.006 * SR);
@@ -127,18 +126,12 @@ const HACER = {
     sala(lejos, 3.4, 1.3, 2400); for (const c of ["L", "R"]) for (let i = 0; i < n; i++) p[c][i] += lejos[c][i];
     return p;
   },
-  /* bajo el mar: el agua como se oye con la cabeza sumergida (sin graves que retumben), burbujas sueltas y chorritos que suben */
-  mar(s = 48) {
-    const p = pista(s);
-    for (const c of ["L", "R"]) { const o = onda([3, 5, 8]), h = onda([2, 5, 9]), g = modular(filtro(filtro(filtro(ruido(s), "banda", u => 330 + 240 * h(u), .8), "alto", 210), "bajo", 950), u => .12 + .5 * o(u) ** 1.6), a = modular(filtro(filtro(ruido(s), "banda", 1500, .6), "bajo", 2400), u => .015 + .035 * h(u)); for (let i = 0; i < g.length; i++) p[c][i] = g[i] * .6 + a[i]; }
-    // una burbuja: un "blup" cortito que sube de tono
-    const blup = f => { const d = 26 / f, x = vacio(d * 5); let fa = 0; for (let i = 0; i < x.length; i++) { const u = i / SR; fa += PI2 * f * (1 + 2.1 * u / (d * 5) * .55) / SR; x[i] = Math.sin(fa) * Math.exp(-u / d) * Math.min(1, u / .004); } return x; };
-    const b = pista(s);
-    for (let t = entre(1, 3); t < s; t += entre(3.2, 6.5)) { const pan = entre(-.6, .6), n = 6 + Math.floor(R() * 16); let k = t; for (let i = 0; i < n; i++) { const u = i / n; sumar(b, blup(entre(420, 900) * (1 + .5 * u)), k, entre(.05, .2) * (.4 + Math.sin(Math.PI * u)), pan + entre(-.2, .2)); k += entre(.035, .15); } }
-    for (let t = 0; t < s; t += -Math.log(1 - R()) / 1.6) sumar(b, blup(entre(600, 1500)), t, entre(.015, .06), entre(-.9, .9));
-    sala(b, .8, .3, 1800); for (const c of ["L", "R"]) { const z = filtro(b[c], "bajo", 2600); for (let i = 0; i < z.length; i++) p[c][i] += z[i]; }
-    return p;
-  },
+  /* bajo el mar: agua tranquila con burbujas (Xemptful, freesound 406623, CC0) */
+  mar() { return enBucle("mar", { ini: 1, dura: 56, cruce: 4, alto: 230, veces: 2, empareja: .8 }); },
+  /* Navidad: viento de invierno, suavecito y sin silbido (Trashcan_Studios, freesound 783602, CC BY 4.0) */
+  navidad() { const p = enBucle("navidad", { ini: .2, dura: 16, cruce: 3, alto: 150, empareja: .9 }); for (const c of ["L", "R"]) p[c] = filtro(p[c], "bajo", 900); return p; },
+  /* Año Nuevo: la medianoche en Bruselas, gente y fuegos artificiales (HerbertBoland, freesound 111617, CC BY 4.0) */
+  "anio-nuevo"() { return enBucle("anio-nuevo", { ini: 1, dura: 58, cruce: 3.5, alto: 100, empareja: .5 }); },
   /* autocine: música de película vieja (Higgsfield), 20 compases justos de vals a 90, como si saliera de los parlantitos de los autos; alrededor, grillos */
   autocine() {
     const s = 40, m = enBucle("autocine", { ini: .84, dura: s, cruce: .1, alto: 210, empareja: .6 }), p = pista(s), n = p.L.length;
@@ -173,12 +166,15 @@ const HACER = {
     return p;
   },
 };
+// saca los graves de un sonido suelto (sin vuelta)
+function filtroSuelto(x, f) { const y = new Float32Array(x.length), a = 1 / (1 + PI2 * f / SR); for (let v = 0; v < 2; v++) { let px = 0, py = 0; const e = v ? y.slice() : x; for (let i = 0; i < x.length; i++) { py = a * (py + e[i] - px); px = e[i]; y[i] = py; } } return y; }
 // pasabanda para un golpe suelto (sin vuelta)
 function filtroCorto(x, f, q) { const w = PI2 * f / SR, al = Math.sin(w) / (2 * q), a0 = 1 + al, b = al / a0, a1 = -2 * Math.cos(w) / a0, a2 = (1 - al) / a0, y = new Float32Array(x.length); let x1 = 0, x2 = 0, y1 = 0, y2 = 0; for (let i = 0; i < x.length; i++) { const s = b * x[i] - b * x2 - a1 * y1 - a2 * y2; x2 = x1; x1 = x[i]; y2 = y1; y1 = s; y[i] = s; } return y; }
 
 fs.mkdirSync(OUT, { recursive: true });
 const pedidos = process.argv.slice(2).filter(a => HACER[a]);
-for (const id of pedidos.length ? pedidos : Object.keys(HACER)) {
+if (!pedidos.length || process.argv.includes("fx")) efectos();
+for (const id of pedidos.length || process.argv.includes("fx") ? pedidos : Object.keys(HACER)) {
   semilla = 7 + id.length * 101; const p = HACER[id](), n = p.L.length, m = n + SR, b = new Float32Array(m * 2);
   let pico = 0, e = 0; { const l = filtro(p.L, "alto", 220), r = filtro(p.R, "alto", 220); for (let i = 0; i < n; i++) e += l[i] ** 2 + r[i] ** 2; } // se mide lo que se oye en un parlante chico, sin los graves
   const rms = Math.sqrt(e / n / 2), k = .08 / rms; // todos con la misma fuerza; los picos se redondean
