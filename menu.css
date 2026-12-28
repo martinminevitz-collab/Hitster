@@ -459,10 +459,11 @@ body .rail.mini .tag .dot{width:20px;height:20px;font-size:10px}
 .navidad .prow .dot.conf img{transform:scale(.88);transform-origin:50% 100%}
 
 /* cartas especiales */
-.espf{flex:none;display:block;width:var(--t);height:var(--t);border-radius:10px;background:url(fondos/esp-minis.webp?v=4) calc(var(--n)*var(--t)*-1) 0/calc(var(--t)*10) var(--t);box-shadow:0 0 0 1.5px rgba(255,231,154,.7)}
+.espf{flex:none;display:block;width:var(--t);height:var(--t);border-radius:10px;background:url(fondos/esp-minis.webp?v=5) calc(var(--n)*var(--t)*-1) 0/calc(var(--t)*11) var(--t);box-shadow:0 0 0 1.5px rgba(255,231,154,.7)}
 .espturno,.esprev{display:flex;align-items:center;gap:12px;text-align:left;background:var(--e);color:#fff;border-radius:14px;padding:8px 14px;box-shadow:0 0 0 2px #F5C542,0 0 20px rgba(245,197,66,.35);justify-self:center;max-width:460px;margin:2px auto}
 .espturno .espf{--t:50px}.esprev .espf{--t:42px}
-.espturno b{display:block;font-size:17px;font-weight:800;line-height:1.2}.espturno span{font-size:14px;line-height:1.3}.espturno .tools{margin-top:7px}.espturno .tools .btn{min-width:92px}.espturno strong{font-size:17px;color:#FFE79A}
+.espturno b{display:block;font-size:17px;font-weight:800;line-height:1.2}.espturno span{font-size:14px;line-height:1.3}.espturno .tools{margin-top:7px}.espturno .tools .btn{min-width:92px}.cadbtns{display:flex;flex-direction:column;gap:9px;align-items:stretch}.stage .cadbtns .btn.arriesga,.cadbtns .btn.btn.arriesga{background:#F5C542;color:#231a00;border-color:#F5C542;font-weight:800}@media (max-width:600px){.cadbtns{flex-direction:row;justify-content:center}.cadbtns .nocel{display:none}}.card.sefue{animation:sefue .6s 1.3s ease-in both}@keyframes sefue{to{filter:grayscale(1) brightness(.55)}}
+.espturno strong{font-size:17px;color:#FFE79A}
 .esprev{font-size:15px;font-weight:500;margin-top:8px;line-height:1.3}.esprev .tools{margin-top:6px;justify-content:flex-start;flex-wrap:wrap}
 .cambiopop{position:fixed;inset:0;z-index:95;display:grid;place-items:center;background:rgba(0,0,0,.72);font-family:var(--m-f);color:#fff}
 .cambiobox{transform:rotate(var(--rot,0deg));width:min(620px,94vw);max-height:92vh;overflow-y:auto;background:#17171c;border-radius:20px;padding:18px 18px 16px;box-shadow:0 0 0 2px #F5C542,0 24px 60px rgba(0,0,0,.6)}

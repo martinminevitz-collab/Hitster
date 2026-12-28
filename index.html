@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261227i">
+<link rel="stylesheet" href="menu.css?v=20261227j">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -514,7 +514,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="spotify.js?v=20261227e"></script>
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261227d"></script>
-<script src="menu.js?v=20261227i"></script>
+<script src="menu.js?v=20261227j"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -814,7 +814,8 @@ const ESP={
   escudo:{n:"Escudo",d:"En este turno nadie te puede cantar Hitster.",c:"#2A5DA8"},
   segunda:{n:"Segunda oportunidad",d:"Si le errás, probás en otro lugar antes de ver el año.",c:"#A3336B"},
   cambio:{n:"Intercambio",d:"Si acertás, podés cambiar una carta tuya por una de otro jugador.",c:"#3F43A8"},
-  dos:{n:"Dos opciones",d:"Salen dos cartas y elegís cuál ubicar. La otra vuelve al mazo.",c:"#3C6460"}};
+  dos:{n:"Dos opciones",d:"Salen dos cartas y elegís cuál ubicar. La otra vuelve al mazo.",c:"#3C6460"},
+  cadena:{n:"En cadena",d:"Si acertás, podés arriesgarte con otra carta. Si le errás a la segunda, perdés las dos.",c:"#55701F"}};
 const espIco=k=>`<i class="espf" style="--n:${Object.keys(ESP).indexOf(k)}" aria-hidden="true"></i>`;
 const espActual=()=>state&&state.phase!=="win"&&state.esp&&ESP[state.esp]?state.esp:null;
 /* salen de una bolsa mezclada, así no se repite siempre la misma; en la última vuelta no salen */
@@ -835,6 +836,15 @@ function elegirDos(i){
   d.i=i;state.card=d.c[i];callar();ui.audio={st:"loading"};render();playCurrent();
 }
 function devolverOtra(){const d=state.dos;if(!d)return;state.dos=null;state.deck.splice(Math.floor(Math.random()*(state.deck.length*.7+1)),0,d.c[1-d.i])} // lejos de arriba, para que no salga enseguida
+/* En cadena: si acierta puede jugar otra carta en el mismo turno. cad = la primera, ya ganada, que pierde si le erra a la segunda */
+const puedeArriesgar=()=>{const r=state&&state.result;return !!r&&r.type==="active"&&espActual()==="cadena"&&state.cad==null&&state.phase==="reveal"&&state.deck.length+state.discard.length>0};
+function premioDijo(a){if(state.guess===true)anota(a,"temas");a.tokens=Math.min(maxTok(),a.tokens+(state.guess===true?1:0)+(state.guessMovie===true?1:0))} // tema y artista: +1 ficha; en temas de películas, decir la película: +1 más (con el tope del mazo)
+function arriesgar(){
+  if(!puedeArriesgar())return;const a=cur(),primera=state.card;
+  premioDijo(a);for(const p of state.players)st(p).seg=0;
+  Object.assign(state,{phase:"turn",card:draw(),cad:primera,placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null});
+  callar();ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;render();playCurrent();cartel(a,"¡Se arriesga! Otra carta para","segunda",2400);
+}
 /* Duelo: riv = contra quién (null hasta elegir), slot = dónde la pone el rival en su línea. Juega primero el del turno */
 const duelo=()=>espActual()==="duelo"?state.duelo:null;
 function elegirRival(pid){const d=duelo();if(!d||state.phase!=="turn"||d.slot!==null||pid===cur().id)return;d.riv=pid;render()}
@@ -867,7 +877,7 @@ function anunciarEsp(){
     espFotos(k).then(f=>{if(ca.isConnected)escenaEsp(ca,k,f,performance.now()+Math.max(0,760-(performance.now()-ini)))}).catch(()=>{})}
 }
 /* las piezas recortadas de cada carta especial: "0" es el fondo vacío */
-const ESP_PIEZAS={doble:"0a",ladron:"0mg",todos:"0abcde",nada:"0a",pista:"0a",duelo:"0ab",escudo:"0a",segunda:"0a",cambio:"0ab",dos:"0ab"},espCache={};
+const ESP_PIEZAS={doble:"0a",ladron:"0mg",todos:"0abcde",nada:"0a",pista:"0a",duelo:"0ab",escudo:"0a",segunda:"0a",cambio:"0ab",dos:"0ab",cadena:"0ac"},espCache={};
 const espFotos=k=>espCache[k]||(espCache[k]=Promise.all([...ESP_PIEZAS[k],""].map(p=>new Promise((ok,mal)=>{const i=new Image();i.onload=()=>ok([p||"foto",i]);i.onerror=()=>{delete espCache[k];mal()};i.src=`fondos/esp-${k}${p?"-"+p:""}.webp?v=1`}))).then(Object.fromEntries));
 /* cada carta especial tiene su escena. Se dibuja en un lienzo más grande que la carta (220 de aire), así los objetos pueden salirse del marco */
 function escenaEsp(ca,k,f,ini){
@@ -937,6 +947,11 @@ function escenaEsp(ca,k,f,ini){
       for(const[n,i,x,y,r,c]of L){const m=mira[i],g1=i===0?el:0,b=i===1?cae:0,X=x+(300-x)*g1,Y=y+(345-y)*g1-46*m+640*(1-v[i])+720*b+sen(t*1.8+i*2)*5;if(m>.02||g1>.02)adentro(()=>halo(X,Y,270,c,.55*m+.5*g1));
         pon(f[n],{cx:346,cy:380,x:X-346,y:Y-380,r:r+(-.23-r)*g1+(i?.5:-.5)*(1-v[i])+.9*b+sen(t*1.4+i)*.02,s:.9*(1+.1*m+.22*g1)})}
       golpe(t,.45,"a",()=>{tiembla=.35});golpe(t,.6,"b",()=>{tiembla=.35});golpe(t,4.3,"f",()=>{tiembla=.6;estalla(300,345,60,520,"255,210,110",420)})},
+    // cae la primera, cae la segunda y la cadena las ata de un tirón; cada tanto forcejean
+    cadena(t){const v=[rebote(en(t,.05,.5)),rebote(en(t,.55,1))],q=1.55,mx=entra(en(t,1.2,q)),T=[q,2.9,4.2],z=T.reduce((s,c)=>t>c?s+Math.exp(-(t-c)*4.5)*sen((t-c)*30):s,0),ju=en(t,q,q+.12);
+      [[420,360,-.1,1],[182,350,-.36,0]].forEach(([x,y,r,i])=>{const l=i?1:-1,b=v[i];pon(f.a,{cx:346,cy:380,x:x-346-l*12*ju+l*z*9,y:y-380-640*(1-b)+sen(t*1.7+i)*3*(1-ju*.6),r:r+l*.9*(1-b)+l*z*.03,s:.9})});
+      if(mx>0)adentro(()=>pon(f.c,{x:-640*(1-mx),y:-Math.abs(z)*16,s:1+.03*z}));
+      golpe(t,.36,"a",()=>{tiembla=.4});golpe(t,.86,"b",()=>{tiembla=.4});T.forEach((c,i)=>{golpe(t,c,i,()=>{tiembla=i?.5:1;for(const x of[95,300,505])estalla(x,x===300?390:350,i?12:26,460,"225,235,255",700)});if(t>c)halo(300,370,330,"215,240,150",(i?.5:.95)*Math.exp(-(t-c)*4.5))});for(const[c,x,y]of[[2.1,165,372],[3.4,430,352],[4.8,300,402]])if(t>c&&t<c+.6)brillo(x,y,40,sen((t-c)/.6*PI))},
     // la lupa busca, encuentra, y se prende la lamparita
     pista(t){const v=sale(en(t,.05,.8)),bu=t<1.35?1-en(t,.8,1.35):0,x=430*(1-v)+sen(t*6)*34*bu*v+sen(t*1.4)*6,y=230*(1-v)+Math.cos(t*6)*26*bu*v+sen(t*1.9)*5,on=t<1.4?0:t<1.47?.8:t<1.56?.1:t<1.63?.9:t<1.74?.25:Math.min(1,.6+(t-1.74)*3)*(.96+.04*sen(t*21));
       adentro(()=>{if(on>.3){g.save();g.globalCompositeOperation="lighter";g.translate(300+x,290+y);g.rotate(t*.22);for(let i=0;i<12;i++){g.rotate(PI/6);const l=g.createLinearGradient(0,0,0,-560);l.addColorStop(0,`rgba(255,200,110,${.16*on})`);l.addColorStop(1,"rgba(255,200,110,0)");g.fillStyle=l;g.beginPath();g.moveTo(-6,0);g.lineTo(-46,-560);g.lineTo(46,-560);g.lineTo(6,0);g.fill()}g.restore()}
@@ -958,6 +973,7 @@ let espT;
 function efectoEsp(a,ok){
   const k=espActual(),r=state.result;if(!k)return;
   if(k==="doble"&&ok){const c=draw();if(c!==null){insertSorted(a.timeline,c);r.extra=c;ui.extraEspera=reduce?null:c}}
+  if(k==="cadena"&&state.cad!=null){if(ok)r.cadena=true;else{a.timeline=a.timeline.filter(c=>c!==state.cad);state.discard.push(state.cad);r.perdida=state.cad}}
   if(k==="nada"){
     if(ok){const antes=a.tokens;a.tokens=Math.min(maxTok(),a.tokens+3);r.fichas=a.tokens-antes}
     else if(a.timeline.length>1){const c=a.timeline.splice(Math.floor(Math.random()*a.timeline.length),1)[0];state.discard.push(c);r.perdida=c}
@@ -1046,6 +1062,10 @@ function espRevHTML(a){
   if(k==="duelo"){const b=esc(P(state.duelo.riv).name);return r.empate?w(`<b>¡Acertaron los dos!</b> La carta es de ${esc(a.name)}, que jugaba el turno, y ${b} ${state.duelo.ficha?"gana 1 ficha":"ya tenía el máximo de fichas"}.`):""}
   if(k==="nada")return r.type==="active"?w(r.fichas?`<b>¡Todo!</b> Gana ${r.fichas} ${r.fichas===1?"ficha":"fichas"}.`:`<b>¡Todo!</b> Pero ya tenía el máximo de fichas.`):w(r.perdida!=null?`<b>¡Nada!</b> Pierde ${nomCarta(r.perdida)}.`:`<b>¡Nada!</b> Se salva: tiene una sola carta.`);
   if(k==="segunda"&&state.seg)return r.type==="active"?w(`<b>¡Segunda oportunidad!</b> La acertó en el segundo intento.`):w(`<b>Segunda oportunidad:</b> tampoco era ahí.`);
+  if(k==="cadena"){
+    if(state.cad!=null)return r.cadena?w(`<b>¡En cadena!</b> Acertó las dos y se las queda.`):w(`<b>¡Se cortó la cadena!</b> También pierde ${nomCarta(r.perdida)}.`);
+    return puedeArriesgar()?w(`<b>En cadena:</b> puede plantarse o arriesgarse con otra carta. Si le erra, pierde las dos.`):"";
+  }
   if(k==="dos")return w(`<b>Dos opciones:</b> la carta que no eligió volvió al mazo.`);
   if(k==="cambio"&&r.type==="active"){
     if(r.sw)return w(`<b>¡Intercambio!</b> Dio ${nomCarta(r.sw.da)} y se llevó ${nomCarta(r.sw.toma)} de ${esc(P(r.sw.pid).name)}.<div class="tools"><button class="btn small" data-act="cambiodes">Deshacer</button></div>`);
@@ -1062,10 +1082,10 @@ const cercaHTML=()=>`<div class="note"><span class="soft" style="font-size:14px"
 function espTurnoHTML(){
   const k=espActual();if(!k||k==="duelo"&&state.placement!==null)return ""; // en el duelo, después de elegir ya no hace falta la explicación
   const s=song(state.card),d=Math.floor(s.y/10)*10;
-  return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${state.seg?"Este es el último intento: el lugar tachado ya no vale.":k==="pista"?`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`:k==="dos"&&state.dos&&state.placement!==null?`Eligió la carta ${state.dos.i+1}. La otra vuelve al mazo.`:ESP[k].d}</span>${k==="dos"&&state.dos&&state.placement===null?`<div class="tools">${[0,1].map(i=>`<button class="btn small ${state.dos.i===i?"sel":""}" data-act="dosel" data-i="${i}" aria-pressed="${state.dos.i===i}">Carta ${i+1}</button>`).join("")}</div>`:""}</div></div>`;
+  return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${state.cad!=null?"Segunda carta: si le errás, perdés las dos.":state.seg?"Este es el último intento: el lugar tachado ya no vale.":k==="pista"?`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`:k==="dos"&&state.dos&&state.placement!==null?`Eligió la carta ${state.dos.i+1}. La otra vuelve al mazo.`:ESP[k].d}</span>${k==="dos"&&state.dos&&state.placement===null?`<div class="tools">${[0,1].map(i=>`<button class="btn small ${state.dos.i===i?"sel":""}" data-act="dosel" data-i="${i}" aria-pressed="${state.dos.i===i}">Carta ${i+1}</button>`).join("")}</div>`:""}</div></div>`;
 }
 function startTurn(){
-  Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null,seg:null,dos:null});
+  Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null,seg:null,dos:null,cad:null});
   state.esp=sortearEsp();if(state.esp==="dos"){const o=draw();if(o===null)state.esp=null;else state.dos={c:[state.card,o],i:0}}state.duelo=state.esp==="duelo"?{riv:state.players.length===2?state.players.find(p=>p.id!==cur().id).id:null,slot:null}:null;clearTimeout(espT);if(state.esp){new Image().src=`fondos/esp-${state.esp}.webp?v=1`;if(!reduce)espFotos(state.esp);espT=setTimeout(anunciarEsp,2000)}
   ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
   if(state.card===null){state.phase="win";state.winner=null;stopMusic()}
@@ -1238,9 +1258,7 @@ function nextTurn(){
   // para las medallas secretas: robos en cartas seguidas y cuántas cartas llegó a ir abajo cada uno
   {const ladron=state.result&&state.result.type==="challenger"?state.result.pid:null,max=Math.max(...state.players.map(p=>p.timeline.length));
   for(const p of state.players){const x=st(p);x.seg=p.id===ladron?(x.seg||0)+1:0;if(x.seg===2)anota(p,"doble");x.segMax=Math.max(x.segMax||0,x.seg);x.atras=Math.max(x.atras||0,max-p.timeline.length)}}
-  // tema y artista: +1 ficha; en temas de películas, decir la película: +1 más (con el tope del mazo)
-  if(state.guess===true)anota(a,"temas");
-  a.tokens=Math.min(maxTok(),a.tokens+(state.guess===true?1:0)+(state.guessMovie===true?1:0));
+  premioDijo(a);
   if(checkWin())return;
   state.current=(state.current+1)%state.players.length;startTurn();
 }
@@ -1388,6 +1406,7 @@ function currentLine(fit){
   // la carta de más de "Vale doble", en su lugar de la línea
   const ex=rev&&state.result.extra!=null?state.result.extra:null,exP=ex===null?-1:a.timeline.indexOf(ex),exAntes=exP<a.timeline.indexOf(state.card),exS=ex===null?-1:exP-(exAntes?0:1);
   const exH=ex===null?"":lineCard(ex,fit,"data-extra","xoro"+(ui.extraEspera===ex?" canje-espera":""));
+  const cortada=rev&&espActual()==="cadena"&&state.cad!=null&&!state.result.cadena?state.cad:null; // la primera de la cadena, que se pierde
   let h="";
   for(let i=0;i<=tl.length;i++){
     if(i===exS&&exAntes)h+=exH;
@@ -1410,7 +1429,7 @@ function currentLine(fit){
       h+=`<button class="slot ${choosing?"hot":""}" style="--pc:${pc}" data-act="place" data-slot="${i}" ${can?"":"disabled"} aria-label="${esc(choosing?chooser.name+" lo pone acá":"Poner el tema acá")}">+</button>`;
     }
     if(i===exS&&!exAntes)h+=exH;
-    if(i<tl.length)h+=lineCard(tl[i],fit);
+    if(i<tl.length)h+=lineCard(tl[i],fit,"",cortada!=null&&tl[i]===cortada?"sefue":"");
   }
   return h;
 }
@@ -1537,6 +1556,7 @@ function stageInner(cw){
     const todos=r.type==="todos";if(todos){head=r.pid==null?"Juegan todos":r.pid<0?"Nadie se la lleva.":`¡Bien! ${esc(P(r.pid).name)} se la lleva.`;cls="ok"}
     head+=espRevHTML(a);
     const sg=siguiente(),nxt=sg.fin?null:state.players[sg.idx];
+    const btnSig=puedeArriesgar()?`<div class="cadbtns"><button class="btn arriesga" data-act="arriesgar">Arriesgar otra carta</button><button class="btn dark" data-act="next">${nxt?`<span>Plantarse<span class="nocel">: turno de ${esc(nxt.name)}</span></span>`:"Plantarse"}</button></div>`:`<button class="btn dark" data-act="next" ${todos&&r.pid==null?"disabled":""}>${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
     const siNo=(k,q)=>`<span class="soft" style="font-size:13px">${q}</span><div class="tools"><button class="btn small ${state[k]===true?"sel":""}" data-act="${k==="guess"?"guess":"guessm"}" data-v="1" ${sinLugar(state[k])?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state[k]===false?"sel":""}" data-act="${k==="guess"?"guess":"guessm"}" data-v="0">No</button></div>`;
     if(s.he){ // hecho: el titular con el año sellado y un dato
       return `<div class="note nhe" style="--pc:${a.color}">
@@ -1547,7 +1567,7 @@ function stageInner(cw){
         ${todos?cercaHTML():`<div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
           ${siNo("guess",`¿${esc(a.name)} dijo el año exacto?`)}
         </div>`}
-        <button class="btn dark" data-act="next" ${todos&&r.pid==null?"disabled":""}>${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
+        ${btnSig}`;
     }
     if(s.fr){ // frase: la frase entera, quién, cuándo, y el video
       const vw=Math.round(clamp(Math.min(geo.stage.w*.86,(geo.stage.h-250)*16/9),150,440));
@@ -1563,7 +1583,7 @@ function stageInner(cw){
           ${siNo("guess",`¿${esc(a.name)} completó la frase?`)}
           ${siNo("guessMovie",`¿Y dijo ${esc(s.q2)}?`)}
         </div>`}
-        <button class="btn dark" data-act="next" ${todos&&r.pid==null?"disabled":""}>${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
+        ${btnSig}`;
     }
     return `<div class="note" style="--pc:${a.color}">
         <div class="result ${cls}">${head}</div>
@@ -1574,7 +1594,7 @@ function stageInner(cw){
         <div class="tools"><button class="btn small ${state.guess===true?"sel":""}" data-act="guess" data-v="1" ${sinLugar(state.guess)?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state.guess===false?"sel":""}" data-act="guess" data-v="0">No</button></div>
         ${s.pe?`<span class="soft" style="font-size:13px">¿Y dijo ${ORIGEN(s.mz).q}?</span><div class="tools"><button class="btn small ${state.guessMovie===true?"sel":""}" data-act="guessm" data-v="1" ${sinLugar(state.guessMovie)?"disabled":""}>Sí, +1 ficha</button><button class="btn small ${state.guessMovie===false?"sel":""}" data-act="guessm" data-v="0">No</button></div>`:""}
       </div>`}
-      <button class="btn dark" data-act="next" ${todos&&r.pid==null?"disabled":""}>${nxt?`Siguiente: turno de ${esc(nxt.name)}`:"¡Terminó! Ver quién ganó"}</button>`;
+      ${btnSig}`;
   }
   const placed=state.placement!==null,choosing=state.pending!==null,esp=espActual();
   const eligible=state.players.filter(p=>p.id!==a.id&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
@@ -2882,6 +2902,7 @@ document.addEventListener("click",e=>{
     case "resume":state=loadSaved();if(!state){render();break}ui.screen=null;useMazo(state.mazo||"rock-nacional");if(state.sig!==deckSig()&&rescateSongs&&state.sig===deckSig(rescateSongs))SONGS=rescateSongs;save();ui.flipDone=true;ui.stealDone=true;ui.angle=null;keepAwake();render();playCurrent();break;
     case "discard":state=null;save();render();break;
     case "place":place(+b.dataset.slot);break;
+    case "arriesgar":arriesgar();break;
     case "dosel":elegirDos(+b.dataset.i);break;
     case "duelor":elegirRival(+b.dataset.pid);break;
     case "duelop":ubicarRival(+b.dataset.slot);break;
