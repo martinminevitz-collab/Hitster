@@ -2728,58 +2728,24 @@ function cancha(fx){
     for(const p of papel){p.x+=(p.vx+sen(t*1.2+p.f)*22)*d;p.y+=p.vy*d;if(p.y>915)nuevo(p,-315);const c=sen(t*p.g+p.f);g.save();g.translate(p.x,p.y);g.rotate(p.f+t*p.g*.3);g.globalAlpha=.3+.5*Math.abs(c);g.fillStyle=p.c;g.scale(1,Math.max(.12,Math.abs(c)));g.fillRect(-p.s*.5,-p.s*.75,p.s,p.s*1.5);g.restore()}g.globalAlpha=1;
   });im.src="fondos/cancha-foto.jpg?v=1";
 }
-/* quien atiende en el tren: la foto (fondos/tren-mozo.webp) se corta en cuerpo, pierna y zapato, y camina con los ángulos de cadera, rodilla y tobillo de una persona real (tablas de análisis de la marcha); la altura y el avance salen del pie apoyado, así no patina. Medidas en píxeles de la foto original (1125x2000) */
+/* quien atiende en el tren: fondos/tren-pasos.webp son 42 cuadros (7x6) de una caminata filmada, dos pasos que se repiten. En cada cuadro el pie apoyado retrocede AV: moviendo la figura justo eso, y solo al cambiar de cuadro, no patina */
 function mozo(){
-  const sen=Math.sin,cos=Math.cos,PI=Math.PI,im=new Image(),L=687,L1=323,K=.414,T=1.22,PISO=852,tmp=document.createElement("canvas"),q=tmp.getContext("2d");tmp.width=560;tmp.height=800;
-  let cuerpo=null,cadera,pierna,zapato;
-  // recorta un polígono de la foto; (px,py) queda en (ox,oy), girado "a"
-  const corta=(P,a,px,py,w,h,ox,oy)=>{const c=document.createElement("canvas"),g=c.getContext("2d");c.width=w/2;c.height=h/2;g.scale(.5,.5);g.translate(ox,oy);g.rotate(a);g.translate(-px,-py);g.beginPath();P.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.clip();g.drawImage(im,0,0,1125,2000);return c};
-  im.onload=()=>{
-    cuerpo=corta([[250,120],[1010,120],[1010,900],[720,900],[720,1090],[640,1131],[480,1131],[300,1096]],0,0,120,1125,1020,0,0);
-    cadera=corta([[342,1080],[650,1080],[645,1120],[600,1185],[510,1228],[445,1212],[398,1170],[364,1122]],0,300,1080,440,170,0,0);
-    pierna=corta([[470,1112],[705,1112],[712,1230],[735,1400],[765,1560],[800,1680],[822,1744],[662,1802],[640,1760],[590,1560],[545,1420],[515,1318],[470,1240]],Math.atan2(172,665),565,1110,300,720,150,0);
-    zapato=corta([[690,1728],[806,1722],[830,1744],[970,1768],[970,1885],[655,1885],[660,1790]],.2234,737,1775,320,150,90,60);
-  };im.src="fondos/tren-mozo.webp?v=1";
-  const suave=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},mez=(a,b,k)=>a+(b-a)*k;
-  // un paso completo, cada 5%: empieza cuando el talón toca el piso. En grados: cadera y rodilla flexionadas y punta del pie hacia arriba son positivos
-  const CAD=[30,28,25,20.5,15,10,6,1.5,-3,-7,-10,-9,-5,3,12,20,27,31,33,32],ROD=[5,11,16,18,16,13,9.5,7,5,5.5,8,18,35,51,60,59,50,34,17,6],TOB=[0,-5,-3,1,4,6,7.5,9,10,9.5,6,-4,-15,-17,-10,-4,0,1,1,0];
-  const curva=(A,p)=>{const n=A.length,x=((p%1)+1)%1*n,i=Math.floor(x),t=x-i,[a,b,c,d]=[-1,0,1,2].map(k=>A[(i+k+n)%n]);return(b+.5*t*(c-a+t*(2*a-5*b+4*c-d+t*(3*(b-c)+d-a))))*PI/180};
-  const pie=(p,g=0)=>{const m0=curva(CAD,p)*.86,c0=m0-curva(ROD,p)*.94,m=m0+g,c=c0+g,f=-(c0+curva(TOB,p)),dobla=Math.max(0,Math.min(.62,f-.06)),ax=L1*sen(m)+(L-L1)*sen(c)+13*cos(2*PI*p),ay=L1*cos(m)+(L-L1)*cos(c),en=(x,y)=>[ax+x*cos(f)-y*sen(f),ay+x*sen(f)+y*cos(f)],B=en(112,75),u=f-dobla;
-    return{m,c,f,dobla,ax,ay,hx:13*cos(2*PI*p),P:[en(-65,75),B,[B[0]+76*cos(u)+4*sen(u),B[1]+76*sen(u)-4*cos(u)]]}};
-  // el cuerpo avanza parejo: a la pierna apoyada se le corrige apenas el giro para que el zapato quede clavado en el piso. apoyada() va de 0 (en el aire) a 1
-  const N=120,suelo=k=>k.f<0?k.P[0][0]+65:k.P[1][0]-112,cic=p=>((p+.2)%1+1)%1-.2,apoyada=p=>{const c=cic(p);return suave((c+.07)/.07)*(1-suave((c-.56)/.13))};
-  const AVANCE=(suelo(pie(.06))-suelo(pie(.5)))/.44;let medio=0;for(let i=0;i<=20;i++){const p=.06+.44*i/20;medio+=(suelo(pie(p))+AVANCE*p)/21}
-  const giro=[...Array(N)].map((_,i)=>{const p=i/N,w=apoyada(p);let g=0;if(w)for(let k=0;k<3;k++)g+=(medio-AVANCE*cic(p)-suelo(pie(p,g)))/750;return g*w});
-  const tabla=(A,p)=>{const x=((p%1)+1)%1*N,i=Math.floor(x);return mez(A[i],A[(i+1)%N],x-i)},paso=p=>pie(p,tabla(giro,p)),bajo=k=>Math.max(...k.P.map(v=>v[1]));
-  const crudo=[...Array(N)].map((_,i)=>{const a=i/N,b=a+.5,u=apoyada(a),v=apoyada(b);return(bajo(paso(a))*u+bajo(paso(b))*v)/(u+v)}),alt=crudo.map((_,i)=>{let t=0;for(let k=-5;k<=5;k++)t+=crudo[(i+k+N)%N];return t/11});
-  const pata=(p,alto,sombra)=>{
-    const k0=paso(p),{m,c,f,dobla,ax,hx}=k0,ay=k0.ay+(alto-bajo(k0))*apoyada(p),x0=515+hx,AX=515+ax,PV=4,ang=v=>mez(m,c,suave((v-L1+85)/170));
-    let x=x0,y=0;for(let v=0;v<L;v+=PV){const t=ang(v+PV/2);x+=PV*sen(t);y+=PV*cos(t)}const ex=(AX-x)/L,ey=(ay-y)/L;
-    // el zapato va en dos partes, para que se doble donde empiezan los dedos
-    q.save();q.translate(AX,ay);q.rotate(f);q.save();q.translate(112,75);q.rotate(-dobla);q.drawImage(zapato,94,0,66,75,-14,-135,132,150);q.restore();q.drawImage(zapato,0,0,103,75,-90,-60,206,150);q.restore();
-    x=x0-56*sen(m);y=-56*cos(m);
-    for(let v=-56;v<L+26;v+=PV){const t=ang(v+PV/2),k=Math.max(2,v);q.save();q.translate(x+ex*Math.max(0,v),y+ey*Math.max(0,v));q.rotate(-t);q.drawImage(pierna,0,k/2,150,PV/2+3.5,-150,-3,300,PV+7);q.restore();x+=PV*sen(t);y+=PV*cos(t)}
-    if(sombra){q.globalCompositeOperation="source-atop";q.fillStyle="rgba(0,0,0,.5)";q.fillRect(0,-400,1200,1400);q.globalCompositeOperation="source-over"}
+  const im=new Image(),N=42,CPS=29,W=286,H=640,ESC=1.17,AV=8*W/335*ESC,PISO=852,PIE=622,tmp=document.createElement("canvas"),q=tmp.getContext("2d");tmp.width=W;tmp.height=H;let lista=false;
+  im.onload=()=>{lista=true};im.src="fondos/tren-pasos.webp?v=1";
+  // x = dónde está, s = para qué lado va, n = cuadro, luz = cuánto lo ilumina la lámpara más cercana, golpe = sacudón del tren
+  const dibuja=(g,x,s,n,luz,golpe)=>{
+    q.globalCompositeOperation="source-over";q.clearRect(0,0,W,H);q.drawImage(im,n%7*W,Math.floor(n/7)*H,W,H,0,0,W,H);q.globalCompositeOperation="source-atop";
+    const capa=(c,L)=>{const l=q.createLinearGradient(0,20,0,H);for(const[k,a]of L)l.addColorStop(k,`rgba(${c},${a})`);q.fillStyle=l;q.fillRect(0,0,W,H)};
+    capa("5,2,1",[[0,.54-.28*luz],[.4,.66-.22*luz],[.56,.68-.16*luz],[.62,.44],[1,.62]]);capa("255,140,55",[[0,.05+.07*luz],[.5,.02+.04*luz],[.6,0]]);
+    g.save();g.translate(x,PISO);g.save();g.scale(1,.11);const l=g.createRadialGradient(0,-40,10,0,-40,150);l.addColorStop(0,"rgba(0,0,0,.62)");l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(-150,-190,300,300);g.restore();
+    g.scale(s,1);g.rotate(golpe*.004);g.drawImage(tmp,-137*ESC,-PIE*ESC,W*ESC,H*ESC);g.restore();
   };
-  // x = dónde está, s = para qué lado va, fase = momento del paso, luz = cuánto lo ilumina la lámpara más cercana, golpe = sacudón del tren
-  const dibuja=(g,x,s,fase,luz,golpe)=>{
-    if(!cuerpo)return;const p=((fase%1)+1)%1,alto=tabla(alt,p);
-    q.setTransform(1,0,0,1,0,0);q.clearRect(0,0,560,800);q.setTransform(K,0,0,K,14,(1765-alto)*K); // el 0 vertical es la cadera
-    pata(p+.5,alto,true);q.drawImage(cadera,300,-5,440,170);pata(p,alto,false);
-    // el cuerpo se adelanta apenas con cada empujón, y el faldón de la chaqueta lo sigue un poco después
-    const lado=2*PI*p,inc=.016+.009*sen(2*lado+.6)+golpe*.02;q.save();q.translate(515,0);q.rotate(inc);q.translate(-515,0);for(let y=780;y<1020;y+=6){const k=(y-780)/240;q.drawImage(cuerpo,0,y/2,563,6,k*k*(9*sen(lado-.5)-5*sen(2*lado))-inc*k*120,-965+y,1125,12)}q.drawImage(cuerpo,0,0,563,398,0,-965,1125,796);q.restore();
-    q.setTransform(1,0,0,1,0,0);q.globalCompositeOperation="source-atop";
-    const capa=(c,L)=>{const l=q.createLinearGradient(0,60,0,740);for(const[k,a]of L)l.addColorStop(k,`rgba(${c},${a})`);q.fillStyle=l;q.fillRect(0,0,560,800)};let l;
-    capa("5,2,1",[[0,.5-.28*luz],[.4,.62-.22*luz],[.56,.66-.16*luz],[.62,.42],[1,.62]]);capa("255,140,55",[[0,.05+.07*luz],[.5,.02+.04*luz],[.6,0]]);q.globalCompositeOperation="source-over";
-    g.save();g.translate(x,PISO);g.save();g.scale(1,.11);l=g.createRadialGradient(0,0,10,0,0,150);l.addColorStop(0,"rgba(0,0,0,.62)");l.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=l;g.fillRect(-150,-150,300,300);g.restore();
-    g.scale(s,1);g.drawImage(tmp,-14-515*K,-1765*K);g.restore();
-  };
-  let x=null,s=1,fase=0,falta=10;
+  let x=null,s=1,n=0,resto=0,falta=10;
   return{pasa:(d,j,golpe,g)=>{
-    if(x===null){if((falta-=d)>0||!cuerpo)return;x=s>0?-260:1860}
-    fase+=d/T;x+=AVANCE*K/T*d*s;if(x<-270||x>1870){x=null;s=-s;falta=38+Math.random()*30;return}
-    const luz=Math.max(0,1-Math.min(...[66,432,799,1166,1533].map(a=>Math.abs(a-x)))/185);dibuja(g,x,s,fase,luz,golpe)},
-    ya:(px,ps,pf)=>{x=px==null?null:px;s=ps||1;fase=pf||0;falta=0}};
+    if(x===null){if((falta-=d)>0||!lista)return;x=s>0?-260:1860}
+    for(resto+=d*CPS;resto>=1;resto--){n=(n+1)%N;x+=AV*s}if(x<-270||x>1870){x=null;s=-s;falta=38+Math.random()*30;return}
+    const luz=Math.max(0,1-Math.min(...[66,432,799,1166,1533].map(a=>Math.abs(a-x)))/185);dibuja(g,x,s,n,luz,golpe)},
+    ya:(px,ps,pn)=>{x=px==null?null:px;s=ps||1;n=Math.floor((pn||0)*N)%N;falta=px==null?38:0}};
 }
 /* vagón antiguo de noche: por las ventanillas pasan el campo, los pueblos con luces, los postes con sus cables y un paso a nivel; llueve de costado, por la velocidad */
 function tren(fx){
