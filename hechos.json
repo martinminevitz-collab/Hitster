@@ -214,11 +214,11 @@
    "mazo": "hechos-animales",
    "titulo": "El Solitario George",
    "anio": 2012,
-   "titular": "Muere el Solitario George, la última tortuga de su especie en las Galápagos",
+   "titular": "Muere el Solitario George, la última tortuga de su especie en Galápagos",
    "dato": "Tenía más de cien años y no dejó crías.",
    "fuera": false,
-   "voz": "voz/hechos-animales-010.mp3?h=54db8e9d",
-   "decir": "Muere el Solitario Yorch, la última tortuga de su especie en las Galápagos"
+   "voz": "voz/hechos-animales-010.mp3?h=9d94b866",
+   "decir": "Muere el Solitario Yorch, la última tortuga de su especie en Galápagos"
   },
   {
    "id": "hechos-animales-011",
@@ -2946,8 +2946,8 @@
    "titular": "Fito Páez se casa con Cecilia Roth",
    "dato": "Ella le había inspirado «Un vestido y un amor».",
    "fuera": false,
-   "voz": "voz/hechos-bodas-029.mp3?h=285d8f91",
-   "decir": "Fito Páez se casa con Cecilia Rot"
+   "voz": "voz/hechos-bodas-029.mp3?h=43857dcf",
+   "decir": "Fito Pá es se casa con Cecilia Rot"
   },
   {
    "id": "hechos-bodas-030",
@@ -8617,7 +8617,8 @@
    "titular": "Fito Páez saca «El amor después del amor»",
    "dato": "Es el disco más vendido del rock argentino.",
    "fuera": false,
-   "voz": "voz/hechos-famosos-047.mp3?h=51bb1668"
+   "voz": "voz/hechos-famosos-047.mp3?h=2e1c0e90",
+   "decir": "Fito Pá es saca «El amor después del amor»"
   },
   {
    "id": "hechos-famosos-048",
@@ -15612,8 +15613,8 @@
    "titular": "Asesinan a Mahatma Gandhi",
    "dato": "Pocos meses después de la independencia de la India.",
    "fuera": false,
-   "voz": "voz/hechos-mundo-043.mp3?h=8a392adb",
-   "decir": "Asesinan a Mahatma Gándi"
+   "voz": "voz/hechos-mundo-043.mp3?h=1ec79968",
+   "decir": "Asesinan a Majátma Gándi"
   },
   {
    "id": "hechos-mundo-044",
@@ -16626,7 +16627,8 @@
    "titular": "Nace Fito Páez en Rosario",
    "dato": "Su mamá era pianista.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-010.mp3?h=7e230299"
+   "voz": "voz/hechos-nacimientos-010.mp3?h=56e91c8d",
+   "decir": "Nace Fito Pá es en Rosario"
   },
   {
    "id": "hechos-nacimientos-011",
@@ -17783,8 +17785,8 @@
    "titular": "Nace Mahatma Gandhi en la India",
    "dato": "Se casó a los 13.",
    "fuera": false,
-   "voz": "voz/hechos-nacimientos-120.mp3?h=300266dd",
-   "decir": "Nace Mahatma Gándi en la India"
+   "voz": "voz/hechos-nacimientos-120.mp3?h=787de06a",
+   "decir": "Nace Majátma Gándi en la India"
   },
   {
    "id": "hechos-nacimientos-121",
@@ -19228,8 +19230,8 @@
    "titular": "Edward Snowden revela que Estados Unidos espiaba teléfonos y mails de todo el mundo",
    "dato": "Terminó viviendo en Rusia.",
    "fuera": false,
-   "voz": "voz/hechos-papelones-011.mp3?h=1e2f68db",
-   "decir": "Éduard Esnóuden revela que Estados Unidos espiaba teléfonos y mails de todo el mundo"
+   "voz": "voz/hechos-papelones-011.mp3?h=eac7ae04",
+   "decir": "Éduard Esnóuden revela que Estados Unidos espiaba teléfonos y méeils de todo el mundo"
   },
   {
    "id": "hechos-papelones-012",
@@ -20464,8 +20466,8 @@
    "titular": "Hackean Sony Pictures y publican sus mails y películas sin estrenar",
    "dato": "Culparon a Corea del Norte, por la comedia «The Interview».",
    "fuera": false,
-   "voz": "voz/hechos-robos-028.mp3?h=583da926",
-   "decir": "Jákean Sóni Pícchers y publican sus mails y películas sin estrenar"
+   "voz": "voz/hechos-robos-028.mp3?h=5c9f9c1d",
+   "decir": "Jakéan Sóni Pícchers y publican sus méeils y películas sin estrenar"
   },
   {
    "id": "hechos-robos-029",
@@ -20475,8 +20477,8 @@
    "titular": "Hackean Ashley Madison, el sitio para infieles, y publican los datos de sus usuarios",
    "dato": "Eran más de treinta millones de cuentas.",
    "fuera": false,
-   "voz": "voz/hechos-robos-029.mp3?h=eef34b20",
-   "decir": "Jákean Áshli Mádison, el sitio para infieles, y publican los datos de sus usuarios"
+   "voz": "voz/hechos-robos-029.mp3?h=7af153bc",
+   "decir": "Jakéan Áshli Mádison, el sitio para infieles, y publican los datos de sus usuarios"
   },
   {
    "id": "hechos-robos-030",
@@ -20486,8 +20488,8 @@
    "titular": "Hackean la red de PlayStation y la dejan más de tres semanas sin funcionar",
    "dato": "Afectó a 77 millones de cuentas.",
    "fuera": false,
-   "voz": "voz/hechos-robos-030.mp3?h=3b4aa699",
-   "decir": "Jákean la red de Pléisteishon y la dejan más de tres semanas sin funcionar"
+   "voz": "voz/hechos-robos-030.mp3?h=2ecd3f97",
+   "decir": "Jakéan la red de Pléisteishon y la dejan más de tres semanas sin funcionar"
   },
   {
    "id": "hechos-robos-031",
@@ -20914,8 +20916,8 @@
    "titular": "Hackean las cuentas de Twitter de Obama, Bill Gates y Elon Musk para pedir bitcoins",
    "dato": "Uno de los responsables tenía 17 años.",
    "fuera": false,
-   "voz": "voz/hechos-robos-071.mp3?h=3bd0035e",
-   "decir": "Jákean las cuentas de Tuíter de Obama, Bil Guéits y Ílon Mask para pedir bítcoins"
+   "voz": "voz/hechos-robos-071.mp3?h=320cb50c",
+   "decir": "Jakéan las cuentas de Tuíter de Obama, Bil Guéits y Ílon Mask para pedir bítcoins"
   },
   {
    "id": "hechos-robos-072",

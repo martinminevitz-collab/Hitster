@@ -86,15 +86,33 @@ function chin() {
 }
 const MURGA = { ini: .3, dura: 43.2, pito: [[12.88, 14.6], [41.68, 43.45]] };
 
+// cuerda de guitarra (Karplus-Strong): un ruidito que da vueltas y se va apagando, pulsado cerca de la boca, con la resonancia de la caja
+const GUITARRA = 1; // fuerza de la guitarra al lado del fuego (1 = igual que el fuego)
+function cuerda(f, dur, brillo) {
+  const n = Math.round(dur * SR), y = new Float32Array(n), per = SR / f - .5, N = Math.floor(per), fr = per - N, c = (1 - fr) / (1 + fr), b = new Float32Array(N), perdida = Math.pow(.001, 1 / (f * (dur * 1.25)));
+  let lp = 0; for (let i = 0; i < N; i++) { lp += (R() * 2 - 1 - lp) * (.22 + .4 * brillo); b[i] = lp; }
+  const pu = Math.round(N * .18), e = b.map((v, i) => v - b[(i + N - pu) % N]); let med = 0; for (const v of e) med += v / N; for (let i = 0; i < N; i++) b[i] = e[i] - med;
+  let k = 0, ant = 0, ax = 0, ay = 0; for (let i = 0; i < n; i++) { const o = b[k], m = (o + ant) * .5 * perdida; ant = o; const a = c * m + ax - c * ay; ax = m; ay = a; b[k] = a; k = (k + 1) % N; y[i] = o * Math.min(1, i / 40, (n - 1 - i) / (.25 * SR)); }
+  const c1 = filtroCorto(y, 210, 1.1), c2 = filtroCorto(y, 430, 1.4); let p = 0; for (let i = 0; i < n; i++) { y[i] = y[i] * .8 + c1[i] * .35 + c2[i] * .3; p = Math.max(p, Math.abs(y[i])); } for (let i = 0; i < n; i++) y[i] /= p || 1; return y;
+}
+
 const HACER = {
-  /* fuego: un soplido grave que respira, chispitas todo el tiempo y cada tanto un leño que cruje */
+  /* fuego: un soplido grave que respira, chispitas todo el tiempo, cada tanto un leño que cruje y una guitarra suave */
   fogon(s = 40) {
     const p = pista(s);
     for (const c of ["L", "R"]) { const o = onda([3, 7, 11, 17]), h = onda([5, 13, 29]), g = modular(filtro(filtro(ruido(s), "bajo", 420), "alto", 90), u => .55 + .9 * o(u)), a = modular(filtro(ruido(s), "banda", 900, .5), u => .02 + .09 * h(u)); for (let i = 0; i < g.length; i++) p[c][i] = g[i] * .3 + a[i] * .8; }
     const chispa = (dur, f, q) => { const x = new Float32Array(Math.round(dur * SR * 5)); for (let i = 0; i < x.length; i++) x[i] = (R() * 2 - 1) * Math.exp(-i / (dur * SR)) * Math.min(1, i / 8); return filtroCorto(x, f, q); };
     for (let t = 0; t < s; t += -Math.log(1 - R()) / 11) sumar(p, chispa(entre(.0015, .006), entre(1400, 5200), 1.2), t, .12 + 1.1 * Math.pow(R(), 4), entre(-.7, .7));
     for (let t = entre(0, 2); t < s; t += entre(1.2, 4)) { const pan = entre(-.5, .5), n = 1 + Math.floor(R() * 4); let k = t; for (let i = 0; i < n; i++) { sumar(p, chispa(entre(.006, .018), entre(500, 1500), 1), k, entre(.8, 1.9), pan); k += entre(.02, .13); } }
-    sala(p, .5, .18); return p;
+    sala(p, .5, .18);
+    // y de a poco, la guitarra de quien está al lado del fuego: 16 compases tranquilos de seis notas, melodía propia
+    const g = pista(s), nota = n => 440 * Math.pow(2, (n - 69) / 12), T = s / 96;
+    const AC = { Am: [45, 57, 60, 64], F: [41, 57, 60, 65], C: [48, 55, 60, 64], G: [43, 55, 59, 62], Dm: [50, 57, 62, 65], E: [40, 56, 59, 64] };
+    const TEMA = [["Am", 69, 72], ["F", 72, 69], ["C", 67, 64], ["G", 67, 0], ["Am", 69, 72], ["Dm", 74, 72], ["E", 71, 68], ["Am", 69, 0], ["F", 69, 72], ["G", 74, 71], ["C", 72, 67], ["Am", 64, 0], ["Dm", 65, 69], ["Am", 72, 69], ["E", 68, 71], ["Am", 69, 0]];
+    TEMA.forEach(([ac, m1, m2], c) => { const [b, x, y, z] = AC[ac]; [[b, .62, -.15], [x, .4, .05], [y, .42, .12], [m1 || z, m1 ? .78 : .4, .2], [z, .4, .15], [m2 || y, m2 ? .6 : .36, .2]].forEach(([n, v, pan], i) => sumar(g, cuerda(nota(n), i ? 2.4 : 3.2, .5 + .5 * v), (c * 6 + i) * T + entre(0, .016), v * entre(.88, 1.06), .3 + pan * .5)); });
+    const rms = q => { let e = 0; for (const c of ["L", "R"]) { const f = filtro(q[c], "alto", 220); for (const v of f) e += v * v; } return Math.sqrt(e); }, nivel = rms(p) / rms(g) * GUITARRA;
+    for (const c of ["L", "R"]) { const f = filtro(g[c], "alto", 95); for (let i = 0; i < f.length; i++) p[c][i] += f[i] * nivel; }
+    return p;
   },
   /* viento que silba entre las ventanas y, cada tanto, un búho de lejos */
   halloween(s = 56) {

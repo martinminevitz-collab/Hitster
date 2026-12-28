@@ -1305,6 +1305,11 @@ function nextTurn(){
 /* quién juega después: si alguien ya llegó, solo siguen (en esta vuelta) los que todavía pueden empatar:
    acertando la carta del turno (+1) y canjeando antes las fichas que tengan (+1 por canje) */
 const canjesParaEmpatar=(p,max)=>Math.max(0,max-p.timeline.length-1);
+/* qué se juega en ese turno de la última vuelta: contra lo que tiene el que más juntó de los demás */
+function enJuego(p){
+  const max=Math.max(...state.players.filter(q=>q.id!==p.id).map(q=>q.timeline.length)),mio=p.timeline.length,k=canjesParaEmpatar(p,max);
+  return {max,mio,k,que:mio>max?"arriba":mio===max?"desempatar":"empatar"};
+}
 function siguiente(){
   const n=state.players.length,max=Math.max(...state.players.map(p=>p.timeline.length)),sig=(state.current+1)%n;
   if(max<state.target)return {idx:sig};
@@ -1316,7 +1321,7 @@ function checkWin(){
   const n=state.players.length,s=siguiente();
   if(!s.max)return false;
   if(!s.fin){
-    if(!state.ultima){state.ultima=true;const l=state.players.find(p=>p.timeline.length===s.max);toast(`${l.name} llegó a ${s.max}: ${state.players[s.idx].name} tiene un turno para empatar${canjesParaEmpatar(state.players[s.idx],s.max)?" si canjea y acierta":""}`)}
+    if(!state.ultima){state.ultima=true;const q=state.players[s.idx],j=enJuego(q),l=state.players.find(p=>p.id!==q.id&&p.timeline.length===j.max);toast(j.que==="arriba"?`${q.name} va ganando con ${j.mio} y le queda un turno`:j.que==="desempatar"?`${l.name} y ${q.name} están ${j.max} a ${j.max}: ${q.name} tiene un turno para desempatar`:`${l.name} llegó a ${j.max}: ${q.name} tiene un turno para empatar${j.k?" si canjea y acierta":""}`)}
     state.current=(s.idx-1+n)%n;return false;
   }
   const max=s.max;
@@ -1605,7 +1610,7 @@ function stageInner(cw){
           ${hechoHTML(s,true)}
           ${s.dato?`<div class="soft" style="font-size:14px;text-wrap:balance"><b style="color:var(--ink)">${esc(s.a)}.</b> ${esc(s.dato)}</div>`:""}
         </div>
-        ${todos?cercaHTML():`<div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
+        ${todos?cercaHTML():r.type!=="active"?"":`<div class="note">${full?`<span class="soft" style="font-size:13px">${esc(a.name)} ya tiene ${maxTok()} fichas</span>`:""}
           ${siNo("guess",`¿${esc(a.name)} dijo el año exacto?`)}
         </div>`}
         ${btnSig}`;
@@ -1653,7 +1658,7 @@ function stageInner(cw){
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown(espActual()?"wobble oro":"wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
     <div class="note ${song(state.card).he?"nhe":""}" style="--pc:${a.color}">
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
-      ${state.ultima?`<span class="ultima">Última vuelta: ${(k=>k>0?`¡canjeá${k>1?` ${k} veces`:""} y acertá para empatar!`:"¡a empatar!")(canjesParaEmpatar(a,Math.max(...state.players.map(p=>p.timeline.length))))}</span>`:""}
+      ${state.ultima?`<span class="ultima">Última vuelta: ${(({k,que})=>que==="arriba"?"¡vas ganando!":que==="desempatar"?"¡a desempatar!":k>0?`¡canjeá${k>1?` ${k} veces`:""} y acertá para empatar!`:"¡a empatar!")(enJuego(a))}</span>`:""}
       ${song(state.card).fr&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
       ${espTurnoHTML()}
       <h2>Turno de <span>${esc(a.name)}</span></h2>
@@ -1935,7 +1940,7 @@ function ambiente(){
   if(amb.de!==f&&(f||document.hidden===false)){ // cambió el fondo: el anterior se va apagando
     if(amb.src){const v=amb.vol,o=amb.src;v.gain.setTargetAtTime(0,x.currentTime,.25);setTimeout(()=>{try{o.stop()}catch(e){}},1500)}
     amb.src=amb.vol=null;amb.de=f;fxNivel(x,0);(FX_DE[f]||[]).forEach(cargarFx);
-    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=5").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
+    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=6").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
   }
   const b=f&&amb.bufs[f];
   if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);const de=.5+Math.random()*AMB[f][0];n.start(0,de);amb.ini=x.currentTime-de;amb.src=n;amb.vol=v;amb.meta=amb.antes=0}
@@ -2036,12 +2041,13 @@ function patio(fx){
   // cada guirnalda: puntas, cuánto cuelga, tamaño y separación de los focos; pasan por abajo de los carteles de arriba
   const tiras=[{a:[-40,-46],b:[1640,-62],c:104,k:.55,p:58},{a:[-40,318],b:[1640,236],c:235,k:.82,p:76},{a:[-40,84],b:[1640,92],c:345,k:1,p:84}].map((T,i)=>{const N=Math.round(1680/T.p);
     return{...T,f:i*2.1,focos:Array.from({length:N-1},(_,j)=>({u:(j+1)/N,col:(j*2+i*3)%5,f:R()*6.3,s:.35+R()*.5,tit:R()<.3,giro:(R()-.5)*.1}))}});
-  // un gato camina por la medianera; entre las plantas andan luciérnagas
-  const gato=figura("fondos/patio-gato.webp?v=1",204,148,6,110,143.5),va=[cruce(24,24,2.65,372,930,9,20),cruce(24,28,2.52,-90,1690,16,20)],LG=[395,455,835,905];fx.gato=(x,s,r=0)=>{ruta=r;va[r].ya(x,s)};let ruta=0,estaba=false;
+  // un gato camina por la medianera, por la guirnalda y por el piso, una vez cada uno; entre las plantas andan luciérnagas
+  const gato=figura("fondos/patio-gato.webp?v=1",204,148,6,110,143.5),va=[cruce(24,24,2.65,372,930,9,20),cruce(24,28,2.52,-90,1690,16,20),cruce(24,24,4.95,-150,1750,12,18)],LG=[395,455,835,905];fx.gato=(x,s,r=0)=>{ruta=r;va[r].ya(x,s)};let ruta=0,estaba=false;
   const bicho=lienzo(48,48),bq=bicho.getContext("2d"),bl=bq.createRadialGradient(24,24,0,24,24,24);for(const[p,c]of[[0,"rgba(250,255,200,1)"],[.12,"rgba(214,255,110,.85)"],[.35,"rgba(170,240,70,.22)"],[1,"rgba(140,220,60,0)"]])bl.addColorStop(p,c);bq.fillStyle=bl;bq.fillRect(0,0,48,48);
   const lucier=Array.from({length:17},(_,i)=>({x:i<12?190+R()*560:i<15?880+R()*230:1340+R()*200,y:330+R()*330,f:R()*6.3,v:.35+R()*.45,k:.16+R()*.2}));
   const arranca=sobreFoto(fx,"",(g,t,d)=>{
-    const anda=va[ruta].pasa(d),c=ruta?null:anda,eq=ruta?anda:null;if(!anda&&estaba)ruta^=1;estaba=!!anda;if(c)gato.dibuja(g,c.n,c.x,161,.63,c.s,q=>caida(q,90,162,"#6E6470","#A07A5E"),q=>{
+    const anda=va[ruta].pasa(d),c=ruta===0&&anda,eq=ruta===1?anda:null,ps=ruta===2&&anda;if(!anda&&estaba)ruta=(ruta+1)%3;estaba=!!anda;
+    if(ps){sombraPiso(g,ps.x,806,120,15,.6);gato.dibuja(g,ps.n,ps.x,808,1.18,ps.s,q=>{caida(q,640,808,"#7A6A62","#B08A68");foco(q,470,790,420,"255,180,110",.32);foco(q,1290,560,420,"255,140,80",.3)})}if(c)gato.dibuja(g,c.n,c.x,161,.63,c.s,q=>caida(q,90,162,"#6E6470","#A07A5E"),q=>{
       // sale de la enredadera y se pierde en la sombra del árbol
       const h=q.createLinearGradient(LG[0],0,LG[3],0),w=LG[3]-LG[0];for(const[x,a]of[[LG[0],1],[LG[1],0],[LG[2],0],[LG[3],1]])h.addColorStop((x-LG[0])/w,`rgba(0,0,0,${a})`);q.fillStyle=h;q.fillRect(0,0,1600,300)});
     // las brasas de la parrilla
