@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas, superbowl).
  * Algunos parten de una grabación (tools/sonidos-base): real y de uso libre, o generada. El resto se fabrica acá: ruido filtrado y tonos. "fx" son los efectos sueltos de las animaciones.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas|superbowl …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -66,7 +66,7 @@ function cadena(L, cr, alto) {
 const nv = [0, 1, 1.9, 2.65, 3.6, 4.45];
 const EFECTOS = { chin: [chin, 0, 1.9, .0005, .3, 300, .07],  jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
   rezongo1: ["fx-rezongo", .15, 2.4, .02, .1, 110, .11], rezongo2: ["fx-rezongo", 4.3, 2.0, .03, .1, 110, .11], rezongo3: ["fx-rezongo", 6.2, 2.0, .03, .12, 110, .11], ...Object.fromEntries(nv.map((t, i) => ["nieve" + (i + 1), ["fx-nieve", t, .5, .01, .08, 120, .08]])),
-  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13] };
+  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13], tanto: ["superbowl", 38.6, 7, .12, 3.6, 190, .12] }; // tanto: la tribuna estalla (timmyg62 328623, CC0)
 function efectos() {
   const dir = path.join(OUT, "fx"); fs.mkdirSync(dir, { recursive: true });
   for (const [id, [b, ini, dura, en, sal, alto, fza]] of Object.entries(EFECTOS)) {
@@ -130,6 +130,13 @@ const HACER = {
   bar() { return enBucle("bar", { ini: 1, dura: 56, cruce: 4, alto: 170, empareja: .5 }); },
   /* hinchada: grabaciones reales. Belgrano (Atilio_Sanchez, freesound 822768 y 822769, CC BY 4.0) y festejo de hinchas de Boca (bienvenido69, freesound 537585, CC0) */
   cancha() { return cadena([["cancha-belgrano1", .5, 27], ["cancha-boca", .3, 17.4], ["cancha-belgrano2", .5, 29]], 2.5, 110); },
+  /* Super Bowl: partido universitario en Iowa (timmyg62, freesound 328623, CC0); a mitad de la vuelta se oye de lejos la banda de otro partido (cpark12, freesound 648448, CC0), sin el bombo, que retumba */
+  superbowl() {
+    const p = enBucle("superbowl", { ini: 3.2, dura: 58, cruce: 4.5, alto: 190, veces: 2, empareja: .85 }), b = base("superbowl-banda", 2);
+    const niv = x => { let e = 0; for (const v of x) e += v * v; return Math.sqrt(e / x.length); }, z = b.map(x => filtroSuelto(x, 200)), k = niv(p.L) * .8 / niv(z[0]);
+    ["L", "R"].forEach((c, j) => { const n = z[j].length, x = z[j].map((v, i) => v * k * Math.min(1, i / (4 * SR), (n - 1 - i) / (5 * SR))), o = Math.round(24 * SR); for (let i = 0; i < n; i++) p[c][o + i] += x[i]; });
+    return p;
+  },
   /* carnaval: murga (bombo con platillo, redoblantes y silbato) generada con Higgsfield (tools/sonidos-base/carnaval.mp3). Son 18 compases justos; el silbato, más bajito */
   carnaval() {
     const x = base("carnaval", 2), s = MURGA.dura, o = Math.round(MURGA.ini * SR), n = Math.round(s * SR), p = pista(s), c = Math.round(.006 * SR);
