@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas, superbowl).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas, superbowl, corrientes).
  * Algunos parten de una grabación (tools/sonidos-base): real y de uso libre, o generada. El resto se fabrica acá: ruido filtrado y tonos. "fx" son los efectos sueltos de las animaciones.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas|superbowl …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas|superbowl|corrientes …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -128,6 +128,13 @@ const HACER = {
   },
   /* bar: grabación real en un bar de Buenos Aires (Uchebass, freesound 735806, CC0) */
   bar() { return enBucle("bar", { ini: 1, dura: 56, cruce: 4, alto: 170, empareja: .5 }); },
+  /* Calle Corrientes: tránsito de noche en la ciudad, con motos y colectivos (brunoboselli, freesound 871592, CC0): el tramo parejo, sin los graves de los motores */
+  corrientes() {
+    const p = enBucle("corrientes", { ini: 20, dura: 58, cruce: 4, alto: 200, veces: 2, empareja: .6 });
+    // entre los 38,5 y los 44 s frena un colectivo y chilla: se deja, pero apagado y de lejos
+    for (const c of ["L", "R"]) { const s = filtro(filtro(p[c], "bajo", 1300), "bajo", 1300); for (let i = 0; i < s.length; i++) { const t = i / SR, e = Math.max(0, Math.min(1, (t - 38) / .7, (44.6 - t) / .9)); p[c][i] = p[c][i] * (1 - e * .93) + s[i] * e * .93; } }
+    return p;
+  },
   /* hinchada de Boca cantando en la calle, el día del hincha (bienvenido69, freesound 537585, CC0): los pedazos sin explosiones de pirotecnia (hay en 14,9, 24,3, 28 y 68,3) */
   cancha() { return cadena([["cancha-boca", 48.5, 19.5], ["cancha-boca", .3, 14.2], ["cancha-boca", 15.4, 8.4]], 2.5, 170); },
   /* Super Bowl: partido universitario en Iowa (timmyg62, freesound 328623, CC0); a mitad de la vuelta se oye de lejos la banda de otro partido (cpark12, freesound 648448, CC0), sin el bombo, que retumba */
