@@ -128,8 +128,8 @@ const HACER = {
   },
   /* bar: grabación real en un bar de Buenos Aires (Uchebass, freesound 735806, CC0) */
   bar() { return enBucle("bar", { ini: 1, dura: 56, cruce: 4, alto: 170, empareja: .5 }); },
-  /* hinchada: grabaciones reales. Belgrano (Atilio_Sanchez, freesound 822768 y 822769, CC BY 4.0) y festejo de hinchas de Boca (bienvenido69, freesound 537585, CC0) */
-  cancha() { return cadena([["cancha-belgrano1", .5, 27], ["cancha-boca", .3, 17.4], ["cancha-belgrano2", .5, 29]], 2.5, 110); },
+  /* hinchada de Boca cantando en la calle, el día del hincha (bienvenido69, freesound 537585, CC0): los pedazos sin explosiones de pirotecnia (hay en 14,9, 24,3, 28 y 68,3) */
+  cancha() { return cadena([["cancha-boca", 48.5, 19.5], ["cancha-boca", .3, 14.2], ["cancha-boca", 15.4, 8.4]], 2.5, 170); },
   /* Super Bowl: partido universitario en Iowa (timmyg62, freesound 328623, CC0); a mitad de la vuelta se oye de lejos la banda de otro partido (cpark12, freesound 648448, CC0), sin el bombo, que retumba */
   superbowl() {
     const p = enBucle("superbowl", { ini: 3.2, dura: 58, cruce: 4.5, alto: 190, veces: 2, empareja: .85 }), b = base("superbowl-banda", 2);

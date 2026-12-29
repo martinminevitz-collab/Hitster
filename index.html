@@ -53,7 +53,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f="autocine"]{background:url(fondos/autocine-foto.jpg?v=1) center bottom/cover #04070E}
 @media (max-aspect-ratio:9/10){#mesa-fx[data-f="autocine"]{background-image:url(fondos/autocine-alto.jpg?v=1)}}
 #mesa-fx[data-f="luna"]{background:url(fondos/luna-foto.jpg?v=1) center bottom/cover #000}
-#mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center bottom/cover #04060A}
+#mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=2) center bottom/cover #04060A}
 #mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=2) center bottom/cover #0A0504}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
 #mesa-fx[data-f="guirnaldas"]~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
@@ -377,7 +377,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="superbowl"]{background:url(fondos/superbowl-foto.jpg?v=3) center 100%/125% #04060A}
 .fsw i[data-f="autocine"]{background:url(fondos/autocine-mini.webp?v=1) center/cover #04070E}
 .fsw i[data-f="luna"]{background:url(fondos/luna-tierra.webp?v=1) 74% 18%/36% no-repeat,url(fondos/luna-foto.jpg?v=1) 30% 88%/190% #000}
-.fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=1) center 72%/150% #04060A}
+.fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=2) center 72%/150% #04060A}
 .fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=2)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
 .fsw i[data-f="halloween"]{background-image:url(fondos/halloween-foto.jpg?v=1)}
@@ -1786,7 +1786,7 @@ function viewSetup(){
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       ${FR()||SONGS.some(s=>s.fr)?`<div class="opt"><label>Idioma de las frases</label><div class="stepper">${[["es","Solo en castellano"],["todos","Todos los idiomas"]].map(([v,t])=>`<button class="btn small ${soloEs()===(v==="es")?"sel":""}" data-act="idioma" data-v="${v}" aria-pressed="${soloEs()===(v==="es")}">${t}</button>`).join("")}</div></div>`:""}
       <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
-      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: hinchada de Belgrano, de Atilio_Sanchez; Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound, y su gruñido, de reinsamba; puerta, de Iceofdoom. De uso libre: bienvenido69, TheKingOfGeeks360, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius, Nox_Sound, timmyg62 y cpark12.</p></details></div>
+      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos y las fotos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound, y su gruñido, de reinsamba; puerta, de Iceofdoom. De uso libre: bienvenido69, TheKingOfGeeks360, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius, Nox_Sound, timmyg62 y cpark12.</p><p style="margin:6px 0 0">La Bombonera está armada con dos fotos de Wikimedia Commons, oscurecidas y combinadas: <a href="https://commons.wikimedia.org/wiki/File:Estadio_Alberto_J._Armando_field_night_view.jpg" target="_blank" rel="noopener" style="color:inherit">la cancha de noche</a>, del Ministerio de Cultura de la Nación (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.0</a>), y <a href="https://commons.wikimedia.org/wiki/File:Platea_de_La_Bombonera.jpg" target="_blank" rel="noopener" style="color:inherit">la hinchada</a>, de Lucila Guede (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>). El resultado se comparte con la misma licencia, CC BY-SA 4.0.</p></details></div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">${cv?`Arrancar la partida ${cv.partidas.length+1} de ${cv.total}`:setup.camp?"Arrancar el campeonato":"Arrancar partida"}</button><button class="btn" data-act="ranking">Ver ranking</button></div>
@@ -1967,7 +1967,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo)
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","Cancha de fútbol"],["luna","En la Luna"],["mar","Bajo el mar"],["autocine","Autocine"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["superbowl","Modo Super Bowl"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"]];
+const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","La Bombonera"],["luna","En la Luna"],["mar","Bajo el mar"],["autocine","Autocine"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["superbowl","Modo Super Bowl"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"]];
 function fondosDisp(){return FONDOS}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:FONDOS[0][0]}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -1986,7 +1986,7 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[56,.22],tren:[40,.24],cancha:[65.9,.2],luna:[48,.16],mar:[56,.26],navidad:[16,.05],"anio-nuevo":[58,.17],autocine:[40,.16],carnaval:[43.2,.17],recital:[19.4,.17],boliche:[39.95,.12],jazz:[32.036,.16],guirnaldas:[29.963,.16],superbowl:[58,.18]};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[56,.22],tren:[40,.24],cancha:[34.6,.14],luna:[48,.16],mar:[56,.26],navidad:[16,.05],"anio-nuevo":[58,.17],autocine:[40,.16],carnaval:[43.2,.17],recital:[19.4,.17],boliche:[39.95,.12],jazz:[32.036,.16],guirnaldas:[29.963,.16],superbowl:[58,.18]};
 const VOL_KEY="hitster-volumen",volAmb=()=>{let v=NaN;try{v=parseFloat(localStorage.getItem(VOL_KEY))}catch(e){}return v>=0&&v<=1?v:.5}; // 1 = lo que dice AMB; arranca en la mitad
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"&&volAmb()>0}catch(e){return true}};
 function ponerVol(v){v=Math.max(0,Math.min(1,Math.round(v*20)/20));try{localStorage.setItem(VOL_KEY,v);localStorage.setItem(AMB_KEY,v?"si":"no")}catch(e){}pintarVol();ambiente()}
@@ -2025,7 +2025,7 @@ function ambiente(){
   if(amb.de!==f&&(f||document.hidden===false)){ // cambió el fondo: el anterior se va apagando
     if(amb.src){const v=amb.vol,o=amb.src;v.gain.setTargetAtTime(0,x.currentTime,.25);setTimeout(()=>{try{o.stop()}catch(e){}},1500)}
     amb.src=amb.vol=null;amb.de=f;fxNivel(x,0);(FX_DE[f]||[]).forEach(cargarFx);
-    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=6").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
+    if(f&&!amb.bufs[f])amb.bufs[f]=fetch("sonidos/"+f+".mp3?v=7").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>amb.bufs[f]=b).catch(()=>{setTimeout(()=>{delete amb.bufs[f]},20000);return null});
   }
   const b=f&&amb.bufs[f];
   if(f&&!amb.src&&b&&b.duration){const n=x.createBufferSource(),v=x.createGain();n.buffer=b;n.loop=true;n.loopStart=.5;n.loopEnd=.5+AMB[f][0];v.gain.value=0;n.connect(v);v.connect(x.destination);const de=.5+Math.random()*AMB[f][0];n.start(0,de);amb.ini=x.currentTime-de;amb.src=n;amb.vol=v;amb.meta=amb.antes=0}
@@ -2766,14 +2766,16 @@ function mar(fx){
   });
   im.onload=()=>{tenir();arranca()};im.src="fondos/mar-animales.webp?v=1";
 }
-/* cancha de noche: la hinchada de abajo salta, se mueven las banderas, caen papelitos, hay flashes y celulares en las tribunas y cada tanto se prende una bengala */
+/* la Bombonera de noche (dos fotos de Wikimedia Commons, ver créditos): la hinchada salta, se mueven las banderas, caen papelitos, hay flashes y celulares en las tribunas y cada tanto se prende una bengala */
 function cancha(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,E=1.25,im=new Image(),hoja=(w,h)=>{const c=document.createElement("canvas");c.width=w*E;c.height=h*E;return[c,c.getContext("2d")]};
-  const G={x:224,y:499,w:1160,h:80},[cg,qg]=hoja(G.w,G.h+4),B=[[208,336],[1062,336]].map(([x,w])=>({x,w,h:hoja(w,66)}));
+  // las cuatro tribunas con gente: [borde de arriba, borde de abajo], de izquierda a derecha; siguen la inclinación de la foto
+  const Z=[[[[870,488],[1036,469],[1224,445],[1375,428],[1600,415]],[[852,548],[1375,515],[1600,502]]],[[[878,419],[1036,397],[1186,368],[1375,336],[1600,302]],[[878,460],[1130,430],[1384,396],[1600,372]]],[[[828,577],[1375,539],[1600,525]],[[811,611],[1130,607],[1600,599]]],[[[0,549],[283,558],[716,574]],[[0,593],[716,596]]]];
+  const en=(L,x)=>{let i=0;while(i<L.length-2&&x>L[i+1][0])i++;const[a,b]=[L[i],L[i+1]];return a[1]+(b[1]-a[1])*(x-a[0])/(b[0]-a[0])};
   const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.3,`rgba(${c},${(a*.35).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
-  // un lugar cualquiera de las tribunas (la de arriba se va angostando)
-  const lugar=()=>{if(R()<.6){const y=308+R()*118,k=(430-y)/130;return[232+k*105+R()*(1136-k*210),y]}return[232+R()*1140,506+R()*66]};
-  const COL=["#F2F6FA","#F2F6FA","#8FC4EA","#B9DDF5"],celus=[...Array(30)].map(()=>{const[x,y]=lugar();return{x,y,f:R()*7,v:.8+R()*.8}}),flashes=[];
+  // un lugar cualquiera de las tribunas
+  const lugar=()=>{const r=R(),[a,b]=Z[r<.4?0:r<.6?1:r<.78?2:3],x0=a[0][0]+4,x=x0+R()*(a[a.length-1][0]-x0-4),y=en(a,x);return[x,y+4+R()*(en(b,x)-y-6)]};
+  const COL=["#F5BE1E","#FFD54A","#2B5FC4","#F2F6FA"],celus=[...Array(30)].map(()=>{const[x,y]=lugar();return{x,y,f:R()*7,v:.8+R()*.8}}),flashes=[];
   const nuevo=(p,y)=>Object.assign(p,{x:R()*1700-50,y,vx:-16+R()*20,vy:34+R()*46,s:3+R()*6.5,c:COL[Math.floor(R()*4)],f:R()*7,g:1.4+R()*3.2});
   const papel=[...Array(85)].map(()=>nuevo({},-300+R()*1200)),lejos=[],humo=[];let proxF=.6,proxP=4,beng=null,proxB=7;
   const nube=(()=>{const c=document.createElement("canvas");c.width=c.height=128;const q=c.getContext("2d");halo(q,64,64,64,"210,225,240",.5);return c})();
@@ -2811,40 +2813,34 @@ function cancha(fx){
       const raya=(c,w,dy)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();L.forEach(([a,b],i)=>i?g.lineTo(a,b+dy):g.moveTo(a,b+dy));g.stroke()};g.save();g.lineCap="butt";g.lineJoin="round";
       raya("rgba(0,0,0,.35)",r*2.2,r*.9);raya("#16263f",r*2,0);raya("#2c4a70",r*1.25,-r*.2);raya("#5a83ad",r*.5,-r*.42);raya("rgba(4,8,18,.5)",.6,r*.35);
       for(const[a,b]of[L[0],L[16]]){g.fillStyle="#3c5f88";g.beginPath();g.ellipse(a,b,r*.42,r,0,0,7);g.fill();g.strokeStyle="#0d1a2e";g.lineWidth=.6;g.beginPath();g.ellipse(a,b,r*.2,r*.5,0,0,7);g.stroke()}g.restore()}};
-  const franjas=(q,w,h)=>{q.fillStyle="#6FAEDB";q.fillRect(0,0,w,h);q.fillStyle="#E9EEF2";q.fillRect(0,h/3,w,h/3)};
-  const trapo=(texto,w,h,[pa,fr,le]=["#E9EEF2","#6FAEDB","#10223F"])=>tela(w,h,q=>{q.fillStyle=pa;q.fillRect(0,0,w,h);q.fillStyle=fr;q.fillRect(0,0,w,h*.13);q.fillRect(0,h*.87,w,h*.13);q.fillStyle=le;q.textAlign="center";q.textBaseline="middle";
+  const franjas=(q,w,h)=>{q.fillStyle="#123C8C";q.fillRect(0,0,w,h);q.fillStyle="#F5BE1E";q.fillRect(0,h/3,w,h/3)};
+  const trapo=(texto,w,h,[pa,fr,le]=["#F5BE1E","#123C8C","#0B2352"])=>tela(w,h,q=>{q.fillStyle=pa;q.fillRect(0,0,w,h);q.fillStyle=fr;q.fillRect(0,0,w,h*.13);q.fillRect(0,h*.87,w,h*.13);q.fillStyle=le;q.textAlign="center";q.textBaseline="middle";
     const f=n=>q.font=`900 ${n}px Figtree,"Arial Black",sans-serif`,al=h*.74/texto.length;let n=al*1.08;f(n);while(n>8&&texto.some(r=>q.measureText(r).width>w*.92))f(--n);q.textAlign="left";texto.forEach((r,i)=>{let x=w/2-q.measureText(r).width/2;for(const c of r){const a=q.measureText(c).width;q.save();q.translate(x+a/2,h*.13+al*(i+.54)+(R()-.5)*n*.06);q.rotate((R()-.5)*.05);q.scale(1,.97+R()*.07);q.globalAlpha=.9+R()*.1;q.fillText(c,-a/2,0);q.restore();x+=a}})});
-  const palos=[{x:78,y:580,l:84,f:0,t:tela(92,54,(q,w,h)=>{franjas(q,w,h);q.fillStyle="#E8B64A";q.beginPath();q.arc(w/2,h/2,6.5,0,7);q.fill()})},{x:1448,y:578,l:70,f:2.4,t:tela(74,44,franjas)}];
+  const palos=[{x:78,y:580,l:84,f:0,t:tela(92,54,franjas)},{x:1448,y:578,l:70,f:2.4,t:tela(74,44,franjas)}];
   // el otro trapo alienta al que juega: al cambiar el turno se enrolla para arriba y vuelve a desenrollarse con el nombre nuevo
   let aliento=null,vuelta=0,antes=0;
   const alentar=(g,t)=>{const a=state&&state.players&&cur(),f=innerWidth<innerHeight*.9,d=Math.min(.3,t-antes);antes=t;if(!a)return;const id=a.id+a.name+f;if(!aliento)aliento={id:"",k:0};
-    if(aliento.id!==id){aliento.k-=aliento.t?d/1.15:9;if(aliento.k<=0){aliento={id,k:0,eco:0,f,t:trapo((p=>f?p:[p.join(" ")])([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")]),f?150:300,f?56:46,["#10223F","#6FAEDB","#F2F6FA"])}}}else{const a=aliento.k;aliento.k=Math.min(1,a+d/1.7);if(a<1&&aliento.k===1)aliento.eco=1;else aliento.eco=(aliento.eco||0)*Math.exp(-d*1.9)}
-    if(!aliento.t)return;const b=aliento.t,q=aliento.k,k=q*q*(3-2*q),x=aliento.f?920:232,y=590;
-    cuelga(g,t,b,x,y,2,k,aliento.eco)};
+    if(aliento.id!==id){aliento.k-=aliento.t?d/1.15:9;if(aliento.k<=0){aliento={id,k:0,eco:0,f,t:trapo((p=>f?p:[p.join(" ")])([["AGUANTE","DALE","VAMOS","FUERZA"][vuelta++%4],a.name.toLocaleUpperCase("es")]),f?150:300,f?50:40,["#123C8C","#F5BE1E","#FFD54A"])}}}else{const a=aliento.k;aliento.k=Math.min(1,a+d/1.7);if(a<1&&aliento.k===1)aliento.eco=1;else aliento.eco=(aliento.eco||0)*Math.exp(-d*1.9)}
+    if(!aliento.t)return;const b=aliento.t,q=aliento.k,k=q*q*(3-2*q),x=aliento.f?912:232,y=aliento.f?546:592;g.save();g.translate(x,y);g.rotate(aliento.f?-.064:.004);g.translate(-x,-y);
+    cuelga(g,t,b,x,y,2,k,aliento.eco);g.restore()};
   // un perro que se mete en la cancha
   const perro=figura("fondos/cancha-perro.webp?v=1",388,248,4,200,239),corre=cruce(12,24,13.6,-120,1720,12,40);fx.perro=corre.ya;
-  let marto=null;const pintarMarto=()=>{const f=innerWidth<innerHeight*.9;marto=Object.assign(f?trapo(["LA BANDA","DEL MARTO"],150,56):trapo(["LA BANDA DEL MARTO"],330,46),{f})};
+  let marto=null;const pintarMarto=()=>{const f=innerWidth<innerHeight*.9;marto=Object.assign(f?trapo(["LA BANDA","DEL MARTO"],150,50):trapo(["LA BANDA DEL MARTO"],310,40),{f})};
 
   // un punto de luz ya dibujado, para no armar un degradé por cada celular
   const punto=(()=>{const c=document.createElement("canvas");c.width=c.height=32;halo(c.getContext("2d"),16,16,16,"235,242,255",1);return c})();
-  const recorte=(x,y,w,h)=>{const[c,q]=hoja(w,h);q.drawImage(im,x*E,(y+300)*E,w*E,h*E,0,0,w*E,h*E);return c};let gente,telas;
-  im.onload=()=>{gente=recorte(G.x,G.y,G.w,G.h);telas=B.map(b=>recorte(b.x,441,b.w,58));document.fonts.load('900 40px Figtree').catch(()=>{}).then(()=>{pintarMarto();arranca()})};const arranca=sobreFoto(fx,"",(g,t,d)=>{
+  let gente;
+  im.onload=()=>{gente=im;document.fonts.load('900 40px Figtree').catch(()=>{}).then(()=>{pintarMarto();arranca()})};const arranca=sobreFoto(fx,"",(g,t,d)=>{
     // la hinchada: franjas de la foto que se estiran para arriba, en ola
-    qg.clearRect(0,0,cg.width,cg.height);
-    for(let x=0;x<cg.width;x+=10){const o=x/E,dy=3.4*Math.abs(sen(t*3.1+o*.011+sen(o*.043)*1.2))*(.45+.55*sen(t*.23+o*.004)**2)*Math.min(1,o/40,(G.w-o)/40);qg.drawImage(gente,x,0,10,G.h*E,x,(4-dy)*E,10,(G.h+dy)*E)}
-    g.drawImage(cg,G.x,G.y-4,G.w,G.h+4);
-    // las banderas: cuelgan de la baranda, así que se mueve la punta de abajo; los pliegues son luces y sombras que pasan
-    B.forEach((b,i)=>{const[c,q]=b.h;q.clearRect(0,0,c.width,c.height);
-      for(let x=0;x<c.width;x+=3){const o=b.x+x/E,v=sen(o*.13-t*2.1+sen(t*.5+o*.01)*1.4),k=Math.min(1,x/16,(c.width-x)/16),dy=3.2*k*sen(o*.075-t*1.6);q.globalAlpha=1;q.drawImage(telas[i],x,0,3,58*E,x,0,3,(58+dy)*E);q.globalAlpha=Math.abs(v)*.2*k;q.globalCompositeOperation="source-atop";q.fillStyle=v>0?"#fff":"#000";if(v<0||(x/E+b.x)%33>4)q.fillRect(x,0,3,(47+dy)*E);q.globalCompositeOperation="source-over"}
-      q.globalAlpha=1;g.drawImage(c,b.x,441,b.w,66)});
+    Z.forEach(([a,b],n)=>{if(n===1)return;const x1=a[a.length-1][0],k=[3,0,2.4,2][n];for(let x=a[0][0]+8;x<x1;x+=8){const y=en(a,x+4),h=en(b,x+4)-y-(n===2?3:1),dy=k*Math.abs(sen(t*3.1+x*.011+n*2+sen(x*.043)*1.2))*(.45+.55*sen(t*.23+x*.004+n)**2);if(n===2&&x>1036&&x<1140)continue;g.drawImage(gente,x*E,(y+300)*E,8*E,h*E,x,y-dy,8.4,h+dy)}});
     for(const b of palos){const an=.2*sen(t*.8+b.f)+.05*sen(t*2.1+b.f);g.save();g.translate(b.x,b.y);g.rotate(an);g.fillStyle="#4A4238";g.fillRect(-1.2,-b.l,2.4,b.l);g.translate(1,-b.l);ondea(g,t,b.t,b.f);g.restore()}
     if(!marto||marto.f!==innerWidth<innerHeight*.9)pintarMarto();
-    {const x=marto.f?530:1064,y=590;cuelga(g,t,marto,x,y,0)}
+    {const x=marto.f?530:1225,y=marto.f?574:526;g.save();g.translate(x,y);g.rotate(marto.f?.004:-.062);g.translate(-x,-y);cuelga(g,t,marto,x,y,0);g.restore()}
     if(!reduce)alentar(g,t);
     {const c=corre.pasa(d);if(c){sombraPiso(g,c.x,797,66,9,.6);perro.dibuja(g,c.n,c.x,797,.36,c.s,q=>caida(q,715,800,"#D6DEE8","#A3ABA8","#4E5A48"))}}
     g.globalCompositeOperation="lighter";
     // torres de luz y la bruma que cruza por delante
-    for(const[x,y,f]of[[170,157,0],[1433,157,2]]){const a=1+.06*sen(t*.9+f)+.03*sen(t*7+f);halo(g,x,y,330,"150,190,235",.16*a);halo(g,x,y,95,"235,244,255",.2*a)}
+    for(const[x,y,f]of[[208,344,0],[1147,344,2]]){const a=1+.06*sen(t*.9+f)+.03*sen(t*7+f);halo(g,x,y,f?120:330,"150,190,235",.15*a);halo(g,x,y,f?30:95,"235,244,255",.2*a)}for(const[x,y]of[[73,320],[352,370],[443,388],[546,408],[603,417],[705,434],[1019,366],[918,385]])halo(g,x,y,34,"215,230,255",.3+.03*sen(t*5+x));
     for(const n of bruma){n.x+=n.v*d;if(n.x>1600+n.r)n.x=-n.r;g.globalAlpha=.1+.05*sen(t*.3+n.f);g.drawImage(nube,n.x-n.r,n.y-n.r*.35,n.r*2,n.r*.7)}g.globalAlpha=1;
     for(const c of celus){g.globalAlpha=.42+.2*sen(t*.7+c.f*3);g.drawImage(punto,c.x+sen(t*c.v+c.f)*3-5.5,c.y-5.5,11,11)}g.globalAlpha=1;
     if(t>proxF){proxF=t+.12+R()*R()*1.7;const[x,y]=lugar();flashes.push({x,y,v:1})}
@@ -2860,7 +2856,7 @@ function cancha(fx){
     for(let i=lejos.length;i--;){const p=lejos[i];p.v-=d;if(p.v<=0||p.y>632){lejos.splice(i,1);continue}p.vx*=1-.9*d;p.vy=Math.min(20,p.vy+75*d);p.x+=(p.vx+sen(t*2+p.f)*7)*d;p.y+=p.vy*d;g.globalAlpha=Math.min(.85,p.v)*(.45+.55*Math.abs(sen(t*5+p.f)));g.fillStyle=p.c;g.fillRect(p.x,p.y,p.s,p.s*.8)}
     // los de adelante, que caen girando
     for(const p of papel){p.x+=(p.vx+sen(t*1.2+p.f)*22)*d;p.y+=p.vy*d;if(p.y>915)nuevo(p,-315);const c=sen(t*p.g+p.f);g.save();g.translate(p.x,p.y);g.rotate(p.f+t*p.g*.3);g.globalAlpha=.3+.5*Math.abs(c);g.fillStyle=p.c;g.scale(1,Math.max(.12,Math.abs(c)));g.fillRect(-p.s*.5,-p.s*.75,p.s,p.s*1.5);g.restore()}g.globalAlpha=1;
-  });im.src="fondos/cancha-foto.jpg?v=1";
+  });im.src="fondos/cancha-foto.jpg?v=2";
 }
 /* noche de Super Bowl en un estadio techado: la foto del SoFi (CC0) pasada a noche y sin marcas (_demo/sb/foto.html). La pantalla circular muestra quién juega y cómo van; cada tanto patean y la pelota pasa entre los palos, hacia la tribuna.
    Los recorridos están en medidas de la foto de 2000 px: X e Y los llevan a las del fondo */
