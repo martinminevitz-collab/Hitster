@@ -1,0 +1,126 @@
+# nombre: Karaoke
+# formato: artista | tema | año | opciones (spotify:ID, fuera, ok-año, ok-versión)
+Queen | Bohemian Rhapsody | 1975 | ok-año, ok-versión, spotify:2JiDi0qAXsPwhPqA2qaKGt
+Queen | Don't Stop Me Now | 1978 | ok-año, ok-versión, spotify:1NHWG8zxSEypSRF3UufrnO
+Bon Jovi | Livin' on a Prayer | 1986 | ok-año, ok-versión, spotify:0ee1DiZF94NSqqpG0XHUzH
+Journey | Don't Stop Believin' | 1981 | ok-año, ok-versión, spotify:5RKQ5NdjSh2QzD4MaunT91
+Gloria Gaynor | I Will Survive | 1978 | ok-año, ok-versión, spotify:7rIovIsXE6kMn629b7kDig
+ABBA | Dancing Queen | 1976 | ok-año, ok-versión, spotify:0GjEhVFGZW8afUYGChu3Rr
+ABBA | Mamma Mia | 1975 | ok-año, ok-versión, spotify:2TxCwUlqaOH3TIyJqGgR91
+Whitney Houston | I Will Always Love You | 1992 | ok-año, ok-versión, spotify:4eHbdreAnSOrDDsFfc4Fpm
+Whitney Houston | I Wanna Dance with Somebody (Who Loves Me) | 1987 | ok-año, ok-versión, spotify:2tUBqZG2AbRi7Q0BIrVrEj
+Bonnie Tyler | Total Eclipse of the Heart | 1983 | ok-año, ok-versión, spotify:1VrfLrBviw9A6JzRoo3t2C
+Celine Dion | My Heart Will Go On | 1997 | ok-año, ok-versión, spotify:6e7N7cQ8MuPtu3FweRQYJz
+Oasis | Wonderwall | 1995 | ok-año, ok-versión, spotify:35EfXlRKogBr1RvrkFBMHr
+The Beatles | Hey Jude | 1968 | ok-año, ok-versión, spotify:0aym2LBJBk9DAYuHHutrIl
+The Beatles | Let It Be | 1970 | ok-año, ok-versión, spotify:0M7bWswUzxO5oNECUoWiGD
+Backstreet Boys | I Want It That Way | 1999 | ok-año, ok-versión, spotify:47BBI51FKFwOMlIiX6m8ya
+Spice Girls | Wannabe | 1996 | ok-año, ok-versión, spotify:1Je1IMUlBXcx1Fz0WE7oPT
+Village People | Y.M.C.A. | 1978 | ok-año, ok-versión, spotify:3PR0Y4RokWNXUOxg7qQPi1
+a-ha | Take On Me | 1985 | ok-año, ok-versión, spotify:2WfaOiMkCvy7F5fcp2zZ8L
+Eurythmics | Sweet Dreams (Are Made of This) | 1983 | ok-año, ok-versión, spotify:7taoA5HMETX54bLLdHN28C
+Bee Gees | Stayin' Alive | 1977 | ok-año, ok-versión, spotify:2Lz4iCypeUTy62CP3Xwk6i
+Cyndi Lauper | Girls Just Want to Have Fun | 1983 | ok-año, ok-versión, spotify:4y1LsJpmMti1PfRQV9AWWe
+Madonna | Like a Prayer | 1989 | ok-año, ok-versión, spotify:2v7ywbUzCgcVohHaKUcacV
+Michael Jackson | Billie Jean | 1982 | ok-año, ok-versión, spotify:7J1uxwnxfQLu4APicE5Rnj
+Elton John | Your Song | 1970 | ok-año, ok-versión, spotify:38zsOOcu31XbbYj9BIPUF1
+Survivor | Eye of the Tiger | 1982 | ok-año, ok-versión, spotify:2HHtWyy5CgaQbC7XSoOb0e
+Europe | The Final Countdown | 1986 | ok-año, ok-versión, spotify:3MrRksHupTVEQ7YbA0FsZK
+Guns N' Roses | Sweet Child O' Mine | 1987 | ok-año, ok-versión, spotify:7snQQk1zcKl8gZ92AnueZW
+Aerosmith | I Don't Want to Miss a Thing | 1998 | ok-año, ok-versión, spotify:5qlJg0Wbj3sslxfwiaRNpq
+4 Non Blondes | What's Up? | 1992 | ok-año, ok-versión, spotify:0jWgAnTrNZmOGmqgvHhZEm
+The Cranberries | Zombie | 1994 | ok-año, ok-versión, spotify:6yeSZ9KWPIAOX8JOEO02jh
+Nirvana | Smells Like Teen Spirit | 1991 | ok-año, ok-versión, spotify:4CeeEOM32jQcH3eN9Q2dGj
+R.E.M. | Losing My Religion | 1991 | ok-año, ok-versión, spotify:31AOj9sFz2gM0O3hMARRBx
+Adele | Someone Like You | 2011 | ok-año, ok-versión, spotify:1zwMYTA5nlNjZxYrvBB2pV
+Lady Gaga | Bad Romance | 2009 | ok-año, ok-versión, spotify:0kv8hQMkkfBlJxHTBIUvhP
+Lady Gaga | Shallow | 2018 | ok-año, ok-versión, spotify:2VxeLyX666F8uXCJ0dZF8B
+Britney Spears | ...Baby One More Time | 1998 | ok-año, ok-versión, spotify:69UbAXVf54kgZVy1U7nJY3
+Shania Twain | Man! I Feel Like a Woman! | 1997 | ok-año, ok-versión, spotify:2mqaYmF0XmV8egZB6jQOtN
+Miley Cyrus | Flowers | 2023 | ok-año, ok-versión, spotify:7DSAEUvxU8FajXtRloy8M0
+The Killers | Mr. Brightside | 2003 | ok-año, ok-versión, spotify:003vvx7Niy0yvhvHt4a68B
+Coldplay | Viva la Vida | 2008 | ok-año, ok-versión, spotify:1mea3bSkSGXuIRvnydlB5b
+Rick Astley | Never Gonna Give You Up | 1987 | ok-año, ok-versión, spotify:4PTG3Z6ehGkBFwjybzWkR8
+Frank Sinatra | My Way | 1969 | ok-año, ok-versión, spotify:3spdoTYpuCpmq19tuD0bOe
+Toto | Africa | 1982 | ok-año, ok-versión, spotify:2374M0fQpWi3dLnB54qaLX
+Los Auténticos Decadentes | La guitarra | 1995 | ok-año, ok-versión, spotify:6aPoVnA9UDncMyKgTAicsO
+Los Auténticos Decadentes | Loco (tu forma de ser) | 1989 | ok-año, ok-versión, spotify:3ydweVPwq9PCEVJ8WwqT6u
+Soda Stereo | De música ligera | 1990 | ok-año, ok-versión, spotify:2lpIh6Gr6HYjg1CFBaucS5
+Soda Stereo | Persiana americana | 1986 | ok-año, ok-versión, spotify:71awpJoi5bqGMBrTkHDDoL
+Fito Páez | Mariposa Tecknicolor | 1994 | ok-año, ok-versión, spotify:2RognU2ViRdA6HxnpAITJl
+Andrés Calamaro | Flaca | 1997 | ok-año, ok-versión, spotify:1p7m9H4H8s0Y7SgRm7j3ED
+Los Rodríguez | Sin documentos | 1993 | ok-año, ok-versión, spotify:6eOT73H5zfEwTCe1Y0FDCc
+Charly García | Demoliendo hoteles | 1984 | ok-año, ok-versión, spotify:29iIRrSuANyjnwag69PHOJ
+Sui Generis | Rasguña las piedras | 1973 | ok-año, ok-versión, spotify:3lvAzKmRH8vzXQ4xm19v78
+Sui Generis | Canción para mi muerte | 1972 | ok-año, ok-versión, spotify:0t0Kl5jxxV3s8bdpILkgmd
+Vicentico | Los caminos de la vida | 2004 | ok-año, ok-versión, spotify:1crk0MXXyFQ1zVow6YTJOo
+Los Fabulosos Cadillacs | Matador | 1993 | ok-año, ok-versión, spotify:3EsjrObXPhXA79Cr4QixY8
+Los Fabulosos Cadillacs | Vasos vacíos | 1988 | ok-año, ok-versión, spotify:198qSChSMQFuSimdeeY9gK
+Miranda! | Don | 2004 | ok-año, ok-versión, spotify:4q7gVEuLB1FtIaxGYccUFy
+Miranda! | Yo te diré | 2004 | ok-año, ok-versión, spotify:41LBp3sMgY9s0WLxq1jKgl
+Babasónicos | Irresponsables | 2003 | ok-año, ok-versión, spotify:0dsViRiDTIuexAL42Nc1Kh
+Los Piojos | Tan solo | 1992 | ok-año, ok-versión, spotify:6Soxxi73U6SO4rOGJwYYxI
+Attaque 77 | Hacelo por mí | 1990 | ok-año, ok-versión, spotify:5zqXco5gN08t20hf5AO62z
+Sandro | Rosa, Rosa | 1969 | ok-año, ok-versión, spotify:52OXCFEd6u9SU1drzsLYOX
+Valeria Lynch | Me das cada día más | 1984 | ok-año, ok-versión, spotify:0XbgL3Wzp4xzM37UOrhJyp
+Pimpinela | Olvídame y Pega la Vuelta | 1982 | ok-año, ok-versión, spotify:4FdwRmlzP5KGM7OewGBYiu
+Pimpinela | A Esa | 1983 | ok-año, ok-versión, spotify:7IJuVH1YPmWEKemtZigmHK
+Gilda | No me arrepiento de este amor | 1995 | ok-año, ok-versión, spotify:7GuBriHu6rqrrT7YgVIf0W
+Gilda | Fuiste | 1995 | ok-año, ok-versión, spotify:4fLd1pIpGwV4IEbQNyQMLh
+Rodrigo | Soy cordobés | 1999 | ok-año, ok-versión, spotify:5wG4J1UECH0c42YhMhSkcS
+Rodrigo | La mano de Dios | 2000 | ok-año, ok-versión, spotify:6bQkinbnTaWeLtMObzIxf0
+Rodrigo | Lo mejor del amor | 1996 | ok-año, ok-versión, spotify:7g8FwoWCD7MzMOVN5ZgNkz
+Ráfaga | Mentirosa | 1999 | ok-año, ok-versión, spotify:3Iw4UVS7fo2TdD6Spmgqaj
+Los Palmeras | El bombón | 2004 | ok-año, ok-versión, spotify:68drjp77R32xEkzP1vxlF6
+Rata Blanca | Mujer amante | 1990 | ok-año, ok-versión, spotify:4eCrF1FgVL4se3AkHOnLDL
+Vilma Palma e Vampiros | La pachanga | 1991 | ok-año, ok-versión, spotify:1x6bkwDyWIOZNFY5blRSs1
+Enanitos Verdes | Lamento boliviano | 1994 | ok-año, ok-versión, spotify:6Pur3hWy6Nzc27ilmsp5HA
+Hombres G | Devuélveme a mi chica | 1985 | ok-año, ok-versión, spotify:1Wrzhfa5bNlqvsnCztz190
+Mecano | Hijo de la Luna | 1986 | ok-año, ok-versión, spotify:7g3g2sqevicvurLTZ75JTA
+Alaska y Dinarama | A quién le importa | 1986 | ok-año, ok-versión, spotify:7Eb5AYiiGWItBNddlmxvnh
+Shakira | Ojos así | 1998 | ok-año, ok-versión, spotify:4EDfdYJ7mqXRoWAqzF1PVO
+Shakira | Antología | 1995 | ok-año, ok-versión, spotify:0KAqMRUSZwzG3dZLdDA4eH
+Thalía | Amor a la mexicana | 1997 | ok-año, ok-versión, spotify:4t8hBUIRJ7wRauWy3tGZGX
+Thalía | No Me Enseñaste | 2002 | ok-año, ok-versión, spotify:0AhtxBg5OU06Lh086URR5c
+Paulina Rubio | Ni una sola palabra | 2006 | ok-año, ok-versión, spotify:1JLB67iNVIOs6NCiMAB1Fo
+Ricky Martin | Livin' la Vida Loca | 1999 | ok-año, ok-versión, spotify:0Ph6L4l8dYUuXFmb71Ajnd
+Ricky Martin | La copa de la vida | 1998 | ok-año, ok-versión, spotify:5PrGG8gAKXl4bi1odVla7l
+Luis Miguel | La incondicional | 1988 | ok-año, ok-versión, spotify:6F9yAYUaNbUhdlQyt5uZ3b
+Luis Miguel | Ahora te puedes marchar | 1987 | ok-año, ok-versión, spotify:1uKjQoh8JZj9ryuYRhpd7E
+Juan Gabriel | Querida | 1984 | ok-año, ok-versión, spotify:5ySxlyvySBhIEvoO2xx7uT
+Rocío Dúrcal | Amor eterno | 1984 | ok-año, ok-versión, spotify:2TC4v9YiuQYk3Tk8RH7fV4
+Paquita la del Barrio | Rata de Dos Patas | 2000 | ok-año, ok-versión, spotify:2okIVxq5V9JDpATsGA3t36
+Gloria Trevi | Todos me miran | 2006 | ok-año, ok-versión, spotify:4pmRDyDRRiZ5Pq7hm4WTpb
+Alejandro Sanz | Corazón partío | 1997 | ok-año, ok-versión, spotify:0wQCKR9OFjYu5Kzrk7WivJ
+La Oreja de Van Gogh | Rosas | 2003 | ok-año, ok-versión, spotify:4waqcUQWdj0yH26STWl2Rq
+Celia Cruz | La vida es un carnaval | 1998 | ok-año, ok-versión, spotify:7rWOuBzhjHdiR7RPz9YH7L
+Franco De Vita | Te amo | 1988 | ok-año, ok-versión, spotify:3vxsXUUU9jUJrGNP4APtj3
+Cristian Castro | Azul | 2001 | ok-año, ok-versión, spotify:7iAXEpyYmNpEDBtALzxbMm
+Chayanne | Torero | 2002 | ok-año, ok-versión, spotify:2es7AohVgF03LwjmQyaVMl
+Maná | Rayando el sol | 1990 | ok-año, ok-versión, spotify:4Ofg5uuH7qqDIXpAJMpXZV
+Maná | Oye mi amor | 1992 | ok-año, ok-versión, spotify:3YBP5nAfjmB7gGSwK2nSv0
+Julieta Venegas | Limón y sal | 2006 | ok-año, ok-versión, spotify:7dITAq1YP5e0kTcaDq4YWI
+Camilo Sesto | Vivir así es morir de amor | 1978 | ok-año, ok-versión, spotify:3yzHIAzk3zVE1WgspS8W21
+Raffaella Carrà | Fiesta | 1977 | ok-año, ok-versión, spotify:68JGom6rnaOviOQ8Ch4JgW
+Raffaella Carrà | Hay que venir al sur | 1978 | ok-año, ok-versión, spotify:1bOYplyvxonBBXcwOdEc4z
+Laura Pausini | La soledad | 1993 | ok-año, ok-versión, spotify:0qK0AhSCFZ3H8ukrekJ6W3
+RBD | Rebelde | 2004 | ok-año, ok-versión, spotify:56tOMi4N980gmsdUoyaLb3
+RBD | Sálvame | 2004 | ok-año, ok-versión, spotify:3hbTkJ0yFzHbawnKyhvTQj
+Abel Pintos | Sin principio ni final | 2012 | ok-año, ok-versión, spotify:6ihwy1c6tsMC6AWANIrhH2
+Abel Pintos | Motivos | 2013 | ok-año, ok-versión, spotify:2n8VYWU3mMrziR2ua8leHu
+Mercedes Sosa | Gracias a la vida | 1971 | ok-año, ok-versión, spotify:0UKSse3fcKetDzXnXzE1Pv
+Luis Fonsi | Despacito | 2017 | ok-año, ok-versión, spotify:6habFhsOp2NvshLv26DqMb
+Radiohead | Creep | 1992 | ok-año, ok-versión, spotify:58W2Mc7w77OwEYow1CGca8
+Floricienta | Flores amarillas | 2004 | ok-año, ok-versión, spotify:5wBBoVjoounI5e36oI8oZe
+La Mosca Tsé-Tsé | Para no verte más | 1999 | ok-año, ok-versión, spotify:4CLtt0YbZDvFAoFPepuklh
+Soledad | A Don Ata | 1996 | ok-año, ok-versión, spotify:3NKCYnaiQjR7abtjMjmef1
+Queen | We Are the Champions | 1977
+Neil Diamond | Sweet Caroline | 1969
+Diego Torres | Color esperanza | 2001
+Miley Cyrus | Party in the U.S.A. | 2009
+Patricio Rey y sus Redonditos de Ricota | Ji ji ji | 1986 | ok-año, ok-versión, spotify:0VWBsKl936U9OO0zypvRCZ
+Shakira | Inevitable | 1998
+Palito Ortega | La felicidad | 1966 | fuera
+Turf | Pasos al costado | 2004 | ok-año, ok-versión, spotify:7upAH0ezzsThyvr33YKn4u
+Fito Páez | A rodar mi vida | 1992 | ok-año, ok-versión, spotify:24LCJ8C0D8kx6iplic9SDV
+Divididos | Spaghetti del rock | 2000 | ok-año, youtube:JrGLUIkA4dk

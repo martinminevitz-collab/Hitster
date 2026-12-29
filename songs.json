@@ -45,6 +45,10 @@
       "nombre": "Hits del verano"
     },
     {
+      "id": "karaoke",
+      "nombre": "Karaoke"
+    },
+    {
       "id": "lentos-y-baladas",
       "nombre": "Lentos y baladas"
     },
@@ -45702,6 +45706,5035 @@
           "tipo": "single",
           "fecha": "2025-11-20",
           "isrc": "QMFMG2560651"
+        }
+      }
+    },
+    {
+      "id": "karaoke-001",
+      "mazo": "karaoke",
+      "artista": "Queen",
+      "titulo": "Bohemian Rhapsody",
+      "anio": 1975,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2JiDi0qAXsPwhPqA2qaKGt",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2JiDi0qAXsPwhPqA2qaKGt",
+      "duracion_ms": 354321,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2JiDi0qAXsPwhPqA2qaKGt",
+          "nombre": "Bohemian Rhapsody",
+          "artistas": "Queen",
+          "disco": "A Night At The Opera",
+          "tipo": "album",
+          "fecha": "1975-11-21",
+          "isrc": "GBUM71029604"
+        },
+        "musicbrainz": {
+          "fecha": "1975-11-21",
+          "grabacion": "b1a9c0e9-d987-4042-ae91-78d6a3267d69",
+          "via": "isrc"
+        },
+        "anio_mb": 1975
+      }
+    },
+    {
+      "id": "karaoke-002",
+      "mazo": "karaoke",
+      "artista": "Queen",
+      "titulo": "Don't Stop Me Now",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1NHWG8zxSEypSRF3UufrnO",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1NHWG8zxSEypSRF3UufrnO",
+      "duracion_ms": 209391,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1NHWG8zxSEypSRF3UufrnO",
+          "nombre": "Don't Stop Me Now",
+          "artistas": "Queen",
+          "disco": "Jazz",
+          "tipo": "album",
+          "fecha": "1978-11-10",
+          "isrc": "GBUM71029610"
+        },
+        "musicbrainz": {
+          "fecha": "1978-11-10",
+          "grabacion": "d4009c09-a339-4b89-bc45-d91ab649acb6",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "karaoke-003",
+      "mazo": "karaoke",
+      "artista": "Bon Jovi",
+      "titulo": "Livin' on a Prayer",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0ee1DiZF94NSqqpG0XHUzH",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0ee1DiZF94NSqqpG0XHUzH",
+      "duracion_ms": 250209,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0ee1DiZF94NSqqpG0XHUzH",
+          "nombre": "Livin' On A Prayer",
+          "artistas": "Bon Jovi",
+          "disco": "Slippery When Wet (Deluxe Edition)",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "USPR38619998"
+        },
+        "musicbrainz": {
+          "fecha": "1986-08-10",
+          "grabacion": "c7e5ae79-b20b-46ab-89b4-63612ac3206f",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "karaoke-004",
+      "mazo": "karaoke",
+      "artista": "Journey",
+      "titulo": "Don't Stop Believin'",
+      "anio": 1981,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5RKQ5NdjSh2QzD4MaunT91",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5RKQ5NdjSh2QzD4MaunT91",
+      "duracion_ms": 249600,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5RKQ5NdjSh2QzD4MaunT91",
+          "nombre": "Don't Stop Believin' (2022 Remaster)",
+          "artistas": "Journey",
+          "disco": "Escape (2022 Remaster)",
+          "tipo": "album",
+          "fecha": "1981-07-17",
+          "isrc": "USSM18100116"
+        },
+        "musicbrainz": {
+          "fecha": "1981-07-17",
+          "grabacion": "93036a0a-0513-4d27-b384-4a5d9b674a37",
+          "via": "isrc"
+        },
+        "anio_mb": 1981
+      }
+    },
+    {
+      "id": "karaoke-005",
+      "mazo": "karaoke",
+      "artista": "Gloria Gaynor",
+      "titulo": "I Will Survive",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7rIovIsXE6kMn629b7kDig",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7rIovIsXE6kMn629b7kDig",
+      "duracion_ms": 296106,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7rIovIsXE6kMn629b7kDig",
+          "nombre": "I Will Survive",
+          "artistas": "Gloria Gaynor",
+          "disco": "Love Tracks",
+          "tipo": "album",
+          "fecha": "1978-11-27",
+          "isrc": "USUR10200634"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "e7327ec7-d544-49da-ad93-03d240bd32ad",
+          "via": "isrc"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "karaoke-006",
+      "mazo": "karaoke",
+      "artista": "ABBA",
+      "titulo": "Dancing Queen",
+      "anio": 1976,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0GjEhVFGZW8afUYGChu3Rr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0GjEhVFGZW8afUYGChu3Rr",
+      "duracion_ms": 230400,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0GjEhVFGZW8afUYGChu3Rr",
+          "nombre": "Dancing Queen",
+          "artistas": "ABBA",
+          "disco": "Arrival",
+          "tipo": "album",
+          "fecha": "1976",
+          "isrc": "SEAYD7601020"
+        },
+        "musicbrainz": {
+          "fecha": "1976-08-15",
+          "grabacion": "a502f559-f70c-4e0d-a5e5-e0cc319d0bd7",
+          "via": "isrc"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "karaoke-007",
+      "mazo": "karaoke",
+      "artista": "ABBA",
+      "titulo": "Mamma Mia",
+      "anio": 1975,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2TxCwUlqaOH3TIyJqGgR91",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2TxCwUlqaOH3TIyJqGgR91",
+      "duracion_ms": 213266,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2TxCwUlqaOH3TIyJqGgR91",
+          "nombre": "Mamma Mia",
+          "artistas": "ABBA",
+          "disco": "Abba",
+          "tipo": "album",
+          "fecha": "1975",
+          "isrc": "SEAYD7501010"
+        },
+        "musicbrainz": {
+          "fecha": "1975-04-21",
+          "grabacion": "5e0aa7e4-01cb-441c-9fc2-d89e890cb981",
+          "via": "isrc"
+        },
+        "anio_mb": 1975
+      }
+    },
+    {
+      "id": "karaoke-008",
+      "mazo": "karaoke",
+      "artista": "Whitney Houston",
+      "titulo": "I Will Always Love You",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4eHbdreAnSOrDDsFfc4Fpm",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4eHbdreAnSOrDDsFfc4Fpm",
+      "duracion_ms": 271093,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4eHbdreAnSOrDDsFfc4Fpm",
+          "nombre": "I Will Always Love You",
+          "artistas": "Whitney Houston",
+          "disco": "The Bodyguard - Original Soundtrack Album",
+          "tipo": "album",
+          "fecha": "1992-11-17",
+          "isrc": "USAR19200110"
+        },
+        "musicbrainz": {
+          "fecha": "1992-11-06",
+          "grabacion": "55b77af9-6ae1-448c-abee-f5d3739d22cd",
+          "via": "isrc"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "karaoke-009",
+      "mazo": "karaoke",
+      "artista": "Whitney Houston",
+      "titulo": "I Wanna Dance with Somebody (Who Loves Me)",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2tUBqZG2AbRi7Q0BIrVrEj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2tUBqZG2AbRi7Q0BIrVrEj",
+      "duracion_ms": 292875,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2tUBqZG2AbRi7Q0BIrVrEj",
+          "nombre": "I Wanna Dance with Somebody (Who Loves Me)",
+          "artistas": "Whitney Houston",
+          "disco": "Whitney",
+          "tipo": "album",
+          "fecha": "1987-06-02",
+          "isrc": "USAR18700121"
+        },
+        "musicbrainz": {
+          "fecha": "1987",
+          "grabacion": "c35c99b7-f217-4010-bb7b-b4b8facb1310",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "karaoke-010",
+      "mazo": "karaoke",
+      "artista": "Bonnie Tyler",
+      "titulo": "Total Eclipse of the Heart",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1VrfLrBviw9A6JzRoo3t2C",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1VrfLrBviw9A6JzRoo3t2C",
+      "duracion_ms": 418000,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1VrfLrBviw9A6JzRoo3t2C",
+          "nombre": "Total Eclipse of the Heart",
+          "artistas": "Bonnie Tyler",
+          "disco": "Faster Than the Speed of Night",
+          "tipo": "album",
+          "fecha": "1983-04-11",
+          "isrc": "GBBBN8302012"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "75886acc-2091-4d44-bc9d-fc23c6e4c540",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "karaoke-011",
+      "mazo": "karaoke",
+      "artista": "Celine Dion",
+      "titulo": "My Heart Will Go On",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6e7N7cQ8MuPtu3FweRQYJz",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6e7N7cQ8MuPtu3FweRQYJz",
+      "duracion_ms": 283236,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6e7N7cQ8MuPtu3FweRQYJz",
+          "nombre": "My Heart Will Go On",
+          "artistas": "Céline Dion",
+          "disco": "JE SUIS : CÉLINE DION (Bande originale du film)",
+          "tipo": "album",
+          "fecha": "2024-06-20",
+          "isrc": "CAC222400019"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "0bd43a7b-6e91-448f-8deb-2a46d9a62c21",
+          "via": "isrc"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "karaoke-012",
+      "mazo": "karaoke",
+      "artista": "Oasis",
+      "titulo": "Wonderwall",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "35EfXlRKogBr1RvrkFBMHr",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "35EfXlRKogBr1RvrkFBMHr",
+      "duracion_ms": 258906,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "35EfXlRKogBr1RvrkFBMHr",
+          "nombre": "Wonderwall",
+          "artistas": "Oasis",
+          "disco": "(What's The Story) Morning Glory?",
+          "tipo": "album",
+          "fecha": "1995-10-02",
+          "isrc": "GBAAW9500189"
+        },
+        "musicbrainz": {
+          "fecha": "1995-10-02",
+          "grabacion": "580f4553-e29a-4d19-989c-1b097b76de48",
+          "via": "isrc"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "karaoke-013",
+      "mazo": "karaoke",
+      "artista": "The Beatles",
+      "titulo": "Hey Jude",
+      "anio": 1968,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0aym2LBJBk9DAYuHHutrIl",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0aym2LBJBk9DAYuHHutrIl",
+      "duracion_ms": 425653,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0aym2LBJBk9DAYuHHutrIl",
+          "nombre": "Hey Jude - Remastered 2015",
+          "artistas": "The Beatles",
+          "disco": "1 (Remastered 2015)",
+          "tipo": "compilation",
+          "fecha": "2000-11-13",
+          "isrc": "GBUM71505902"
+        },
+        "musicbrainz": {
+          "fecha": "2015-11-06",
+          "grabacion": "5561d5e8-386e-4ea2-ae72-1f7ecf3cae3e",
+          "via": "isrc"
+        },
+        "anio_mb": 2015
+      }
+    },
+    {
+      "id": "karaoke-014",
+      "mazo": "karaoke",
+      "artista": "The Beatles",
+      "titulo": "Let It Be",
+      "anio": 1970,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0M7bWswUzxO5oNECUoWiGD",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0M7bWswUzxO5oNECUoWiGD",
+      "duracion_ms": 201000,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "0M7bWswUzxO5oNECUoWiGD",
+          "nombre": "Let It Be",
+          "artistas": "The Beatles Complete On Ukulele, Barack Obama with The Beatles Complete On Ukulele Community Choir",
+          "disco": "Let It Be",
+          "tipo": "album",
+          "fecha": "2020-08-04",
+          "isrc": "UKXN22073142"
+        },
+        "musicbrainz": {
+          "fecha": "1970-05-18",
+          "grabacion": "7ade2d8b-50b3-451e-bd10-05b8a7cf35f6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1970
+      }
+    },
+    {
+      "id": "karaoke-015",
+      "mazo": "karaoke",
+      "artista": "Backstreet Boys",
+      "titulo": "I Want It That Way",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "47BBI51FKFwOMlIiX6m8ya",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "47BBI51FKFwOMlIiX6m8ya",
+      "duracion_ms": 213306,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "47BBI51FKFwOMlIiX6m8ya",
+          "nombre": "I Want It That Way",
+          "artistas": "Backstreet Boys",
+          "disco": "Millennium",
+          "tipo": "album",
+          "fecha": "1999-05-18",
+          "isrc": "USJI19910614"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "1059c4aa-eab3-478e-8096-26c98203ca6c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "karaoke-016",
+      "mazo": "karaoke",
+      "artista": "Spice Girls",
+      "titulo": "Wannabe",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1Je1IMUlBXcx1Fz0WE7oPT",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Je1IMUlBXcx1Fz0WE7oPT",
+      "duracion_ms": 173026,
+      "verificacion": {
+        "fecha": "2026-12-19",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1Je1IMUlBXcx1Fz0WE7oPT",
+          "nombre": "Wannabe",
+          "artistas": "Spice Girls",
+          "disco": "Spice",
+          "tipo": "album",
+          "fecha": "1996-01-01",
+          "isrc": "GBAAA9600008"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "1c190731-360d-4773-b1d7-31aefbbe1ee4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "karaoke-017",
+      "mazo": "karaoke",
+      "artista": "Village People",
+      "titulo": "Y.M.C.A.",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3PR0Y4RokWNXUOxg7qQPi1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3PR0Y4RokWNXUOxg7qQPi1",
+      "duracion_ms": 200293,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3PR0Y4RokWNXUOxg7qQPi1",
+          "nombre": "YMCA",
+          "artistas": "Village People",
+          "disco": "Can't Stop the Music (Original Soundtrack)",
+          "tipo": "album",
+          "fecha": "1980-05-01",
+          "isrc": "FR22F8000020"
+        },
+        "musicbrainz": {
+          "fecha": "1979",
+          "grabacion": "5eaba41d-5b7a-4401-8965-383721ebf554",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1979
+      }
+    },
+    {
+      "id": "karaoke-018",
+      "mazo": "karaoke",
+      "artista": "a-ha",
+      "titulo": "Take On Me",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2WfaOiMkCvy7F5fcp2zZ8L",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2WfaOiMkCvy7F5fcp2zZ8L",
+      "duracion_ms": 225280,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2WfaOiMkCvy7F5fcp2zZ8L",
+          "nombre": "Take on Me",
+          "artistas": "a-ha",
+          "disco": "Hunting High and Low",
+          "tipo": "album",
+          "fecha": "1985-06-01",
+          "isrc": "USWB19901214"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "12f65dca-de8f-43fe-a65d-f12a02aaadf3",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "karaoke-019",
+      "mazo": "karaoke",
+      "artista": "Eurythmics",
+      "titulo": "Sweet Dreams (Are Made of This)",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7taoA5HMETX54bLLdHN28C",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7taoA5HMETX54bLLdHN28C",
+      "duracion_ms": 219773,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: artistas de más"
+        ],
+        "spotify": {
+          "id": "7taoA5HMETX54bLLdHN28C",
+          "nombre": "Sweet Dreams (Are Made of This)",
+          "artistas": "Eurythmics, Annie Lennox, Dave Stewart",
+          "disco": "Sweet Dreams (Are Made Of This)",
+          "tipo": "album",
+          "fecha": "1983-01-04",
+          "isrc": "GBARL8300004"
+        },
+        "musicbrainz": {
+          "fecha": "1983-01-21",
+          "grabacion": "bf8e28bb-b4ef-4b9a-bc64-8f58dd4ff5dd",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "karaoke-020",
+      "mazo": "karaoke",
+      "artista": "Bee Gees",
+      "titulo": "Stayin' Alive",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2Lz4iCypeUTy62CP3Xwk6i",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2Lz4iCypeUTy62CP3Xwk6i",
+      "duracion_ms": 284666,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "2Lz4iCypeUTy62CP3Xwk6i",
+          "nombre": "Stayin' Alive - From \"Saturday Night Fever\" Soundtrack",
+          "artistas": "Bee Gees",
+          "disco": "Bee Gees Blanket the World",
+          "tipo": "album",
+          "fecha": "2026-09-01",
+          "isrc": "NLF057790034"
+        },
+        "musicbrainz": {
+          "fecha": "1977-11-07",
+          "grabacion": "fd52bd8b-b07f-45f1-a8f0-2dedaca14d35",
+          "via": "isrc"
+        },
+        "anio_mb": 1977
+      }
+    },
+    {
+      "id": "karaoke-021",
+      "mazo": "karaoke",
+      "artista": "Cyndi Lauper",
+      "titulo": "Girls Just Want to Have Fun",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4y1LsJpmMti1PfRQV9AWWe",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4y1LsJpmMti1PfRQV9AWWe",
+      "duracion_ms": 238120,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4y1LsJpmMti1PfRQV9AWWe",
+          "nombre": "Girls Just Want to Have Fun",
+          "artistas": "Cyndi Lauper",
+          "disco": "She's So Unusual",
+          "tipo": "album",
+          "fecha": "1983-10-14",
+          "isrc": "USSM18300548"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "0e5f1add-c943-49a0-b824-169e7f7b82da",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "karaoke-022",
+      "mazo": "karaoke",
+      "artista": "Madonna",
+      "titulo": "Like a Prayer",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2v7ywbUzCgcVohHaKUcacV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2v7ywbUzCgcVohHaKUcacV",
+      "duracion_ms": 340866,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2v7ywbUzCgcVohHaKUcacV",
+          "nombre": "Like a Prayer",
+          "artistas": "Madonna",
+          "disco": "Like a Prayer",
+          "tipo": "album",
+          "fecha": "1989-03-21",
+          "isrc": "USWB10002775"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "3a6062b0-fdf6-4fef-ba83-0287cd229bf0",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "karaoke-023",
+      "mazo": "karaoke",
+      "artista": "Michael Jackson",
+      "titulo": "Billie Jean",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7J1uxwnxfQLu4APicE5Rnj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7J1uxwnxfQLu4APicE5Rnj",
+      "duracion_ms": 293802,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7J1uxwnxfQLu4APicE5Rnj",
+          "nombre": "Billie Jean",
+          "artistas": "Michael Jackson",
+          "disco": "Thriller",
+          "tipo": "album",
+          "fecha": "1982-11-30",
+          "isrc": "USSM19902991"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "eca2877f-8423-4639-8fe2-fa8c0060aa2f",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "karaoke-024",
+      "mazo": "karaoke",
+      "artista": "Elton John",
+      "titulo": "Your Song",
+      "anio": 1970,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "38zsOOcu31XbbYj9BIPUF1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "38zsOOcu31XbbYj9BIPUF1",
+      "duracion_ms": 241786,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "38zsOOcu31XbbYj9BIPUF1",
+          "nombre": "Your Song",
+          "artistas": "Elton John",
+          "disco": "Elton John",
+          "tipo": "album",
+          "fecha": "1970-04-10",
+          "isrc": "GBAMB9500072"
+        },
+        "musicbrainz": {
+          "fecha": "1970-07-22",
+          "grabacion": "60572fab-c835-4733-aa5a-2864c318c9c8",
+          "via": "isrc"
+        },
+        "anio_mb": 1970
+      }
+    },
+    {
+      "id": "karaoke-025",
+      "mazo": "karaoke",
+      "artista": "Survivor",
+      "titulo": "Eye of the Tiger",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2HHtWyy5CgaQbC7XSoOb0e",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2HHtWyy5CgaQbC7XSoOb0e",
+      "duracion_ms": 243773,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2HHtWyy5CgaQbC7XSoOb0e",
+          "nombre": "Eye of the Tiger",
+          "artistas": "Survivor",
+          "disco": "Eye Of The Tiger",
+          "tipo": "album",
+          "fecha": "1982",
+          "isrc": "USVR19300001"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "f5b01d93-637d-46c3-b264-a4309ba12a50",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "karaoke-026",
+      "mazo": "karaoke",
+      "artista": "Europe",
+      "titulo": "The Final Countdown",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3MrRksHupTVEQ7YbA0FsZK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3MrRksHupTVEQ7YbA0FsZK",
+      "duracion_ms": 310333,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3MrRksHupTVEQ7YbA0FsZK",
+          "nombre": "The Final Countdown",
+          "artistas": "Europe",
+          "disco": "The Final Countdown (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "USSM18600196"
+        },
+        "musicbrainz": {
+          "fecha": "1986-05-26",
+          "grabacion": "8e8f45ba-4712-406c-a13c-98e8c03f2835",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "karaoke-027",
+      "mazo": "karaoke",
+      "artista": "Guns N' Roses",
+      "titulo": "Sweet Child O' Mine",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7snQQk1zcKl8gZ92AnueZW",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7snQQk1zcKl8gZ92AnueZW",
+      "duracion_ms": 356066,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7snQQk1zcKl8gZ92AnueZW",
+          "nombre": "Sweet Child O' Mine",
+          "artistas": "Guns N' Roses",
+          "disco": "Appetite For Destruction",
+          "tipo": "album",
+          "fecha": "1987-07-21",
+          "isrc": "USGF18714809"
+        },
+        "musicbrainz": {
+          "fecha": "1987-07-21",
+          "grabacion": "1a8b5f7c-58ed-4757-a8d3-47bf7f77a32f",
+          "via": "isrc"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "karaoke-028",
+      "mazo": "karaoke",
+      "artista": "Aerosmith",
+      "titulo": "I Don't Want to Miss a Thing",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5qlJg0Wbj3sslxfwiaRNpq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5qlJg0Wbj3sslxfwiaRNpq",
+      "duracion_ms": 299723,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: título con agregado"
+        ],
+        "spotify": {
+          "id": "5qlJg0Wbj3sslxfwiaRNpq",
+          "nombre": "I Don't Want To Miss A Thing - From \"Armageddon\" Soundtrack",
+          "artistas": "Aerosmith",
+          "disco": "I Don't Want To Miss A Thing EP",
+          "tipo": "single",
+          "fecha": "1998-08-18",
+          "isrc": "USSM19801545"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "cb8dd32c-1fe1-4522-b0d0-ac81c682d8d4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-029",
+      "mazo": "karaoke",
+      "artista": "4 Non Blondes",
+      "titulo": "What's Up?",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0jWgAnTrNZmOGmqgvHhZEm",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0jWgAnTrNZmOGmqgvHhZEm",
+      "duracion_ms": 295533,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0jWgAnTrNZmOGmqgvHhZEm",
+          "nombre": "What's Up?",
+          "artistas": "4 Non Blondes",
+          "disco": "Bigger, Better, Faster, More !",
+          "tipo": "album",
+          "fecha": "1992-01-01",
+          "isrc": "USIR19200553"
+        },
+        "musicbrainz": {
+          "fecha": "1992-10-13",
+          "grabacion": "bc23c596-e68a-4ac3-ad45-a29ce0d678d1",
+          "via": "isrc"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "karaoke-030",
+      "mazo": "karaoke",
+      "artista": "The Cranberries",
+      "titulo": "Zombie",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6yeSZ9KWPIAOX8JOEO02jh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6yeSZ9KWPIAOX8JOEO02jh",
+      "duracion_ms": 307440,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6yeSZ9KWPIAOX8JOEO02jh",
+          "nombre": "Zombie",
+          "artistas": "The Cranberries",
+          "disco": "Zombie",
+          "tipo": "single",
+          "fecha": "1994-10-01",
+          "isrc": "USIR29400443"
+        },
+        "musicbrainz": {
+          "fecha": "1994-09-13",
+          "grabacion": "3bbeb4e3-ab6d-460d-bfc5-de49e4251061",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "karaoke-031",
+      "mazo": "karaoke",
+      "artista": "Nirvana",
+      "titulo": "Smells Like Teen Spirit",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4CeeEOM32jQcH3eN9Q2dGj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4CeeEOM32jQcH3eN9Q2dGj",
+      "duracion_ms": 301920,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "4CeeEOM32jQcH3eN9Q2dGj",
+          "nombre": "Smells Like Teen Spirit",
+          "artistas": "Nirvana",
+          "disco": "Nevermind (Remastered)",
+          "tipo": "album",
+          "fecha": "1991-09-26",
+          "isrc": "USGF19942501"
+        },
+        "musicbrainz": {
+          "fecha": "1991-09-10",
+          "grabacion": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+          "via": "isrc"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "karaoke-032",
+      "mazo": "karaoke",
+      "artista": "R.E.M.",
+      "titulo": "Losing My Religion",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "31AOj9sFz2gM0O3hMARRBx",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "31AOj9sFz2gM0O3hMARRBx",
+      "duracion_ms": 268426,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "31AOj9sFz2gM0O3hMARRBx",
+          "nombre": "Losing My Religion",
+          "artistas": "R.E.M.",
+          "disco": "Out Of Time (25th Anniversary Edition)",
+          "tipo": "album",
+          "fecha": "1991-03-12",
+          "isrc": "USC4R1605373"
+        },
+        "musicbrainz": {
+          "fecha": "1991-02",
+          "grabacion": "d4e0a590-e461-499a-8f62-b595b6c65ada",
+          "via": "isrc"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "karaoke-033",
+      "mazo": "karaoke",
+      "artista": "Adele",
+      "titulo": "Someone Like You",
+      "anio": 2011,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1zwMYTA5nlNjZxYrvBB2pV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1zwMYTA5nlNjZxYrvBB2pV",
+      "duracion_ms": 285240,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "1zwMYTA5nlNjZxYrvBB2pV",
+          "nombre": "Someone Like You",
+          "artistas": "Adele",
+          "disco": "21",
+          "tipo": "album",
+          "fecha": "2011-01-24",
+          "isrc": "GBBKS1000351"
+        },
+        "musicbrainz": {
+          "fecha": "2010-10-21",
+          "grabacion": "671e9ba3-4022-4140-bc09-3d242f2e7a7d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2010
+      }
+    },
+    {
+      "id": "karaoke-034",
+      "mazo": "karaoke",
+      "artista": "Lady Gaga",
+      "titulo": "Bad Romance",
+      "anio": 2009,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0kv8hQMkkfBlJxHTBIUvhP",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0kv8hQMkkfBlJxHTBIUvhP",
+      "duracion_ms": 294640,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0kv8hQMkkfBlJxHTBIUvhP",
+          "nombre": "Bad Romance",
+          "artistas": "Lady Gaga",
+          "disco": "Bad Romance",
+          "tipo": "single",
+          "fecha": "2009-01-01",
+          "isrc": "USUM70903859"
+        },
+        "musicbrainz": {
+          "fecha": "2009",
+          "grabacion": "68d89656-85f0-4a1c-8cde-b642cf86a9b3",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2009
+      }
+    },
+    {
+      "id": "karaoke-035",
+      "mazo": "karaoke",
+      "artista": "Lady Gaga",
+      "titulo": "Shallow",
+      "anio": 2018,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2VxeLyX666F8uXCJ0dZF8B",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2VxeLyX666F8uXCJ0dZF8B",
+      "duracion_ms": 215733,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2VxeLyX666F8uXCJ0dZF8B",
+          "nombre": "Shallow",
+          "artistas": "Lady Gaga, Bradley Cooper",
+          "disco": "A Star Is Born Soundtrack",
+          "tipo": "album",
+          "fecha": "2018-10-05",
+          "isrc": "USUM71813192"
+        },
+        "musicbrainz": {
+          "fecha": "2018-09-27",
+          "grabacion": "e8191687-56bf-4e69-860f-a898735ec268",
+          "via": "isrc"
+        },
+        "anio_mb": 2018
+      }
+    },
+    {
+      "id": "karaoke-036",
+      "mazo": "karaoke",
+      "artista": "Britney Spears",
+      "titulo": "...Baby One More Time",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "69UbAXVf54kgZVy1U7nJY3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "69UbAXVf54kgZVy1U7nJY3",
+      "duracion_ms": 211133,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "69UbAXVf54kgZVy1U7nJY3",
+          "nombre": "...Baby One More Time",
+          "artistas": "Britney Spears",
+          "disco": "...Baby One More Time (Digital 45)",
+          "tipo": "single",
+          "fecha": "2009-11-09",
+          "isrc": "USJI10900625"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09",
+          "grabacion": "9aa77fa3-1a7d-4ff9-a5ce-8c3dc072fa52",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-037",
+      "mazo": "karaoke",
+      "artista": "Shania Twain",
+      "titulo": "Man! I Feel Like a Woman!",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2mqaYmF0XmV8egZB6jQOtN",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2mqaYmF0XmV8egZB6jQOtN",
+      "duracion_ms": 233414,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2mqaYmF0XmV8egZB6jQOtN",
+          "nombre": "Man! I Feel Like A Woman!",
+          "artistas": "Shania Twain",
+          "disco": "Come On Over (Diamond Edition / Super Deluxe)",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "USMR19887508"
+        },
+        "musicbrainz": {
+          "fecha": "1997-11-04",
+          "grabacion": "f89b57c0-f0c2-4cf7-af44-c2531b6027a1",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "karaoke-038",
+      "mazo": "karaoke",
+      "artista": "Miley Cyrus",
+      "titulo": "Flowers",
+      "anio": 2023,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7DSAEUvxU8FajXtRloy8M0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7DSAEUvxU8FajXtRloy8M0",
+      "duracion_ms": 200600,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7DSAEUvxU8FajXtRloy8M0",
+          "nombre": "Flowers",
+          "artistas": "Miley Cyrus",
+          "disco": "Endless Summer Vacation",
+          "tipo": "album",
+          "fecha": "2023-08-18",
+          "isrc": "USSM12209777"
+        },
+        "musicbrainz": {
+          "fecha": "2023-01-13",
+          "grabacion": "4ddebe69-6db5-4338-97d3-299cfdc72fb2",
+          "via": "isrc"
+        },
+        "anio_mb": 2023
+      }
+    },
+    {
+      "id": "karaoke-039",
+      "mazo": "karaoke",
+      "artista": "The Killers",
+      "titulo": "Mr. Brightside",
+      "anio": 2003,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "003vvx7Niy0yvhvHt4a68B",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "003vvx7Niy0yvhvHt4a68B",
+      "duracion_ms": 222973,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "003vvx7Niy0yvhvHt4a68B",
+          "nombre": "Mr. Brightside",
+          "artistas": "The Killers",
+          "disco": "Hot Fuss",
+          "tipo": "album",
+          "fecha": "2004",
+          "isrc": "USIR20400274"
+        },
+        "musicbrainz": {
+          "fecha": "2003-09-29",
+          "grabacion": "560062d0-e122-46be-9d89-0f3b44077fdf",
+          "via": "isrc"
+        },
+        "anio_mb": 2003
+      }
+    },
+    {
+      "id": "karaoke-040",
+      "mazo": "karaoke",
+      "artista": "Coldplay",
+      "titulo": "Viva la Vida",
+      "anio": 2008,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1mea3bSkSGXuIRvnydlB5b",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1mea3bSkSGXuIRvnydlB5b",
+      "duracion_ms": 242373,
+      "verificacion": {
+        "fecha": "2026-12-06",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1mea3bSkSGXuIRvnydlB5b",
+          "nombre": "Viva La Vida",
+          "artistas": "Coldplay",
+          "disco": "Viva La Vida or Death and All His Friends",
+          "tipo": "album",
+          "fecha": "2008-06-06",
+          "isrc": "GBAYE0800265"
+        },
+        "musicbrainz": {
+          "fecha": "2008",
+          "grabacion": "3f41f305-bdab-4d22-aae4-d924df17ade1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2008
+      }
+    },
+    {
+      "id": "karaoke-041",
+      "mazo": "karaoke",
+      "artista": "Rick Astley",
+      "titulo": "Never Gonna Give You Up",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4PTG3Z6ehGkBFwjybzWkR8",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4PTG3Z6ehGkBFwjybzWkR8",
+      "duracion_ms": 213573,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4PTG3Z6ehGkBFwjybzWkR8",
+          "nombre": "Never Gonna Give You Up",
+          "artistas": "Rick Astley",
+          "disco": "Whenever You Need Somebody",
+          "tipo": "single",
+          "fecha": "1987-11-16",
+          "isrc": "GBARL9300135"
+        },
+        "musicbrainz": {
+          "fecha": "1987-07-27",
+          "grabacion": "8f3471b5-7e6a-48da-86a9-c1c07a0f47ae",
+          "via": "isrc"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "karaoke-042",
+      "mazo": "karaoke",
+      "artista": "Frank Sinatra",
+      "titulo": "My Way",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3spdoTYpuCpmq19tuD0bOe",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3spdoTYpuCpmq19tuD0bOe",
+      "duracion_ms": 276800,
+      "verificacion": {
+        "fecha": "2026-12-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3spdoTYpuCpmq19tuD0bOe",
+          "nombre": "My Way",
+          "artistas": "Frank Sinatra",
+          "disco": "My Way (Expanded Edition)",
+          "tipo": "album",
+          "fecha": "1969-03",
+          "isrc": "USRH10902101"
+        },
+        "musicbrainz": {
+          "fecha": "1969-02",
+          "grabacion": "7832eb58-20b3-4dee-b25f-19a2b5d76efa",
+          "via": "isrc"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "karaoke-043",
+      "mazo": "karaoke",
+      "artista": "Toto",
+      "titulo": "Africa",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2374M0fQpWi3dLnB54qaLX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2374M0fQpWi3dLnB54qaLX",
+      "duracion_ms": 295282,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2374M0fQpWi3dLnB54qaLX",
+          "nombre": "Africa",
+          "artistas": "TOTO",
+          "disco": "Toto IV",
+          "tipo": "album",
+          "fecha": "1982-04-08",
+          "isrc": "USSM19801941"
+        },
+        "musicbrainz": {
+          "fecha": "1982",
+          "grabacion": "4d89c734-db46-4418-86c0-3f00814412bd",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "karaoke-044",
+      "mazo": "karaoke",
+      "artista": "Los Auténticos Decadentes",
+      "titulo": "La guitarra",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6aPoVnA9UDncMyKgTAicsO",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6aPoVnA9UDncMyKgTAicsO",
+      "duracion_ms": 218493,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6aPoVnA9UDncMyKgTAicsO",
+          "nombre": "La Guitarra",
+          "artistas": "Los Auténticos Decadentes",
+          "disco": "Mi Vida Loca",
+          "tipo": "album",
+          "fecha": "1995-08-01",
+          "isrc": "ARF039501192"
+        },
+        "musicbrainz": {
+          "fecha": "1995",
+          "grabacion": "2d8895a2-4dac-47c5-8208-2022384934b5",
+          "via": "isrc"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "karaoke-045",
+      "mazo": "karaoke",
+      "artista": "Los Auténticos Decadentes",
+      "titulo": "Loco (tu forma de ser)",
+      "anio": 1989,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3ydweVPwq9PCEVJ8WwqT6u",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3ydweVPwq9PCEVJ8WwqT6u",
+      "duracion_ms": 313000,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3ydweVPwq9PCEVJ8WwqT6u",
+          "nombre": "Loco (Tu Forma De Ser)",
+          "artistas": "Los Auténticos Decadentes",
+          "disco": "El Milagro Argentino",
+          "tipo": "album",
+          "fecha": "1989-06-27",
+          "isrc": "ARF039600722"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "0816a175-2ee7-409f-a074-3b714f290861",
+          "via": "isrc"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "karaoke-046",
+      "mazo": "karaoke",
+      "artista": "Soda Stereo",
+      "titulo": "De música ligera",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2lpIh6Gr6HYjg1CFBaucS5",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2lpIh6Gr6HYjg1CFBaucS5",
+      "duracion_ms": 212746,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "2lpIh6Gr6HYjg1CFBaucS5",
+          "nombre": "De Música Ligera - Remasterizado 2007",
+          "artistas": "Soda Stereo",
+          "disco": "Canción Animal (Remastered)",
+          "tipo": "album",
+          "fecha": "1990-10-09",
+          "isrc": "ARFSB0700930"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "86069a0c-0275-4589-800f-9805f702d25f",
+          "via": "isrc"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "karaoke-047",
+      "mazo": "karaoke",
+      "artista": "Soda Stereo",
+      "titulo": "Persiana americana",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "71awpJoi5bqGMBrTkHDDoL",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "71awpJoi5bqGMBrTkHDDoL",
+      "duracion_ms": 292266,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "71awpJoi5bqGMBrTkHDDoL",
+          "nombre": "Persiana Americana - Remasterizado 2007",
+          "artistas": "Soda Stereo",
+          "disco": "Signos (Remastered)",
+          "tipo": "album",
+          "fecha": "1986-10-09",
+          "isrc": "ARFSB0700903"
+        },
+        "musicbrainz": {
+          "fecha": "1986",
+          "grabacion": "b2e5e3ac-520b-4239-acde-743908142e21",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "karaoke-048",
+      "mazo": "karaoke",
+      "artista": "Fito Páez",
+      "titulo": "Mariposa Tecknicolor",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2RognU2ViRdA6HxnpAITJl",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2RognU2ViRdA6HxnpAITJl",
+      "duracion_ms": 222346,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2RognU2ViRdA6HxnpAITJl",
+          "nombre": "Mariposa tecknicolor",
+          "artistas": "Fito Paez",
+          "disco": "Circo Beat",
+          "tipo": "album",
+          "fecha": "1994",
+          "isrc": "ARF119400002"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "d521d91d-e235-419d-b5ec-0946d59053d7",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "karaoke-049",
+      "mazo": "karaoke",
+      "artista": "Andrés Calamaro",
+      "titulo": "Flaca",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1p7m9H4H8s0Y7SgRm7j3ED",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1p7m9H4H8s0Y7SgRm7j3ED",
+      "duracion_ms": 277653,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1p7m9H4H8s0Y7SgRm7j3ED",
+          "nombre": "Flaca",
+          "artistas": "Andrés Calamaro",
+          "disco": "Alta Suciedad",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "ES5019753004"
+        },
+        "musicbrainz": {
+          "fecha": "1997-09-07",
+          "grabacion": "a7e70ebf-5369-42a0-b6ec-a6c28c683270",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "karaoke-050",
+      "mazo": "karaoke",
+      "artista": "Los Rodríguez",
+      "titulo": "Sin documentos",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6eOT73H5zfEwTCe1Y0FDCc",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6eOT73H5zfEwTCe1Y0FDCc",
+      "duracion_ms": 285093,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6eOT73H5zfEwTCe1Y0FDCc",
+          "nombre": "Sin documentos",
+          "artistas": "Los Rodriguez",
+          "disco": "Sin Documentos",
+          "tipo": "album",
+          "fecha": "1993",
+          "isrc": "ES5019364003"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "9ec2f3f5-d93a-421c-a76d-80deaf53f000",
+          "via": "isrc"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "karaoke-051",
+      "mazo": "karaoke",
+      "artista": "Charly García",
+      "titulo": "Demoliendo hoteles",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "29iIRrSuANyjnwag69PHOJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "29iIRrSuANyjnwag69PHOJ",
+      "duracion_ms": 135973,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "29iIRrSuANyjnwag69PHOJ",
+          "nombre": "Demoliendo Hoteles",
+          "artistas": "Charly García",
+          "disco": "Piano Bar",
+          "tipo": "album",
+          "fecha": "1984-01-01",
+          "isrc": "ARF140300026"
+        },
+        "musicbrainz": {
+          "fecha": "1984-11-22",
+          "grabacion": "ebd9683e-ba03-45a7-bb8f-dc15b57b7325",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "karaoke-052",
+      "mazo": "karaoke",
+      "artista": "Sui Generis",
+      "titulo": "Rasguña las piedras",
+      "anio": 1973,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3lvAzKmRH8vzXQ4xm19v78",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3lvAzKmRH8vzXQ4xm19v78",
+      "duracion_ms": 191226,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3lvAzKmRH8vzXQ4xm19v78",
+          "nombre": "Rasguña las Piedras",
+          "artistas": "Sui Generis",
+          "disco": "Confesiones De Invierno",
+          "tipo": "album",
+          "fecha": "1973-06-22",
+          "isrc": "ARF109700692"
+        },
+        "musicbrainz": {
+          "fecha": "1973",
+          "grabacion": "a92aa3e8-f617-4466-9425-772579e3863a",
+          "via": "isrc"
+        },
+        "anio_mb": 1973
+      }
+    },
+    {
+      "id": "karaoke-053",
+      "mazo": "karaoke",
+      "artista": "Sui Generis",
+      "titulo": "Canción para mi muerte",
+      "anio": 1972,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0t0Kl5jxxV3s8bdpILkgmd",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0t0Kl5jxxV3s8bdpILkgmd",
+      "duracion_ms": 215906,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0t0Kl5jxxV3s8bdpILkgmd",
+          "nombre": "Canción para Mi Muerte",
+          "artistas": "Sui Generis",
+          "disco": "Vida",
+          "tipo": "album",
+          "fecha": "1972-06-22",
+          "isrc": "ARF109700684"
+        },
+        "musicbrainz": {
+          "fecha": "1972",
+          "grabacion": "6be1f4d5-f18a-4611-9275-3d608b99dfc2",
+          "via": "isrc"
+        },
+        "anio_mb": 1972
+      }
+    },
+    {
+      "id": "karaoke-054",
+      "mazo": "karaoke",
+      "artista": "Vicentico",
+      "titulo": "Los caminos de la vida",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1crk0MXXyFQ1zVow6YTJOo",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1crk0MXXyFQ1zVow6YTJOo",
+      "duracion_ms": 239040,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1crk0MXXyFQ1zVow6YTJOo",
+          "nombre": "Los Caminos de la Vida",
+          "artistas": "Vicentico",
+          "disco": "Los Rayos",
+          "tipo": "album",
+          "fecha": "2004",
+          "isrc": "ES5020400153"
+        },
+        "musicbrainz": {
+          "fecha": "2004-06-15",
+          "grabacion": "0d52c2fb-f8f2-4530-a7b9-05d8f2f717fa",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-055",
+      "mazo": "karaoke",
+      "artista": "Los Fabulosos Cadillacs",
+      "titulo": "Matador",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3EsjrObXPhXA79Cr4QixY8",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3EsjrObXPhXA79Cr4QixY8",
+      "duracion_ms": 274093,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "3EsjrObXPhXA79Cr4QixY8",
+          "nombre": "El Matador",
+          "artistas": "Los Fabulosos Cadillacs",
+          "disco": "20 Grandes Exitos",
+          "tipo": "compilation",
+          "fecha": "1998-06-05",
+          "isrc": "ARF109700582"
+        },
+        "musicbrainz": {
+          "fecha": "1993-09-23",
+          "grabacion": "72db51cf-d099-4e69-9975-83c6d71c4aed",
+          "via": "isrc"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "karaoke-056",
+      "mazo": "karaoke",
+      "artista": "Los Fabulosos Cadillacs",
+      "titulo": "Vasos vacíos",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "198qSChSMQFuSimdeeY9gK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "198qSChSMQFuSimdeeY9gK",
+      "duracion_ms": 279986,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [
+          "solo_remaster"
+        ],
+        "spotify": {
+          "id": "198qSChSMQFuSimdeeY9gK",
+          "nombre": "Vasos Vacíos - Remasterizado 2008",
+          "artistas": "Los Fabulosos Cadillacs",
+          "disco": "El Ritmo Mundial",
+          "tipo": "album",
+          "fecha": "1988-06-18",
+          "isrc": "ARFSB0800285"
+        },
+        "musicbrainz": {
+          "fecha": "1988",
+          "grabacion": "c844ebbe-7439-47b7-9017-05853e911930",
+          "via": "isrc"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "karaoke-057",
+      "mazo": "karaoke",
+      "artista": "Miranda!",
+      "titulo": "Don",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4q7gVEuLB1FtIaxGYccUFy",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4q7gVEuLB1FtIaxGYccUFy",
+      "duracion_ms": 183333,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4q7gVEuLB1FtIaxGYccUFy",
+          "nombre": "Don",
+          "artistas": "Miranda!",
+          "disco": "Sin Restricciones",
+          "tipo": "album",
+          "fecha": "2004-12-16",
+          "isrc": "ARF840400173"
+        },
+        "musicbrainz": {
+          "fecha": "2004-09-21",
+          "grabacion": "e52d214a-6d0b-484b-8370-6e8916e88234",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-058",
+      "mazo": "karaoke",
+      "artista": "Miranda!",
+      "titulo": "Yo te diré",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "41LBp3sMgY9s0WLxq1jKgl",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "41LBp3sMgY9s0WLxq1jKgl",
+      "duracion_ms": 205893,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "41LBp3sMgY9s0WLxq1jKgl",
+          "nombre": "Yo Te Diré",
+          "artistas": "Miranda!",
+          "disco": "Sin Restricciones",
+          "tipo": "album",
+          "fecha": "2004-12-16",
+          "isrc": "ARF840400172"
+        },
+        "musicbrainz": {
+          "fecha": "2004-09-21",
+          "grabacion": "dbbf0fcf-1b9b-48c6-b466-ea25d37635d1",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-059",
+      "mazo": "karaoke",
+      "artista": "Babasónicos",
+      "titulo": "Irresponsables",
+      "anio": 2003,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0dsViRiDTIuexAL42Nc1Kh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0dsViRiDTIuexAL42Nc1Kh",
+      "duracion_ms": 156197,
+      "verificacion": {
+        "fecha": "2026-12-06",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0dsViRiDTIuexAL42Nc1Kh",
+          "nombre": "Irresponsables",
+          "artistas": "Babasonicos",
+          "disco": "Infame",
+          "tipo": "album",
+          "fecha": "2003-10-19",
+          "isrc": "ARF470400014"
+        },
+        "musicbrainz": {
+          "fecha": "2003",
+          "grabacion": "f2aecb3a-4344-4240-bc3e-befc0da657f6",
+          "via": "isrc"
+        },
+        "anio_mb": 2003
+      }
+    },
+    {
+      "id": "karaoke-060",
+      "mazo": "karaoke",
+      "artista": "Los Piojos",
+      "titulo": "Tan solo",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6Soxxi73U6SO4rOGJwYYxI",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6Soxxi73U6SO4rOGJwYYxI",
+      "duracion_ms": 240013,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "6Soxxi73U6SO4rOGJwYYxI",
+          "nombre": "Tan Solo",
+          "artistas": "Los Piojos",
+          "disco": "Chac Tu Chac",
+          "tipo": "album",
+          "fecha": "1992-01-01",
+          "isrc": "ARG601100044"
+        },
+        "musicbrainz": {
+          "fecha": "1993",
+          "grabacion": "e64818cb-736c-4905-997f-9d17680684e9",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1993
+      }
+    },
+    {
+      "id": "karaoke-061",
+      "mazo": "karaoke",
+      "artista": "Attaque 77",
+      "titulo": "Hacelo por mí",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5zqXco5gN08t20hf5AO62z",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5zqXco5gN08t20hf5AO62z",
+      "duracion_ms": 229506,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5zqXco5gN08t20hf5AO62z",
+          "nombre": "Hacelo por Mí",
+          "artistas": "Attaque 77",
+          "disco": "El Cielo Puede Esperar",
+          "tipo": "album",
+          "fecha": "1990-01-01",
+          "isrc": "ARG601010531"
+        },
+        "musicbrainz": {
+          "fecha": "1990",
+          "grabacion": "e78bc177-a60a-49e2-94f0-bb027113262c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "karaoke-062",
+      "mazo": "karaoke",
+      "artista": "Sandro",
+      "titulo": "Rosa, Rosa",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "52OXCFEd6u9SU1drzsLYOX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "52OXCFEd6u9SU1drzsLYOX",
+      "duracion_ms": 160053,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "52OXCFEd6u9SU1drzsLYOX",
+          "nombre": "Rosa Rosa",
+          "artistas": "Sandro",
+          "disco": "Sandro el mas grande",
+          "tipo": "album",
+          "fecha": "2011-10-21",
+          "isrc": "ARG991012811"
+        },
+        "musicbrainz": {
+          "fecha": "1969",
+          "grabacion": "583c9312-918b-4bed-97d7-5444a68282bd",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "karaoke-063",
+      "mazo": "karaoke",
+      "artista": "Valeria Lynch",
+      "titulo": "Me das cada día más",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0XbgL3Wzp4xzM37UOrhJyp",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0XbgL3Wzp4xzM37UOrhJyp",
+      "duracion_ms": 172333,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0XbgL3Wzp4xzM37UOrhJyp",
+          "nombre": "Me Das Cada Día Más",
+          "artistas": "Valeria Lynch",
+          "disco": "Cada Dia Más",
+          "tipo": "album",
+          "fecha": "1984-08-09",
+          "isrc": "ARF039100012"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "880701c6-a149-4c9b-81a2-d320b7e5a8a1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "karaoke-064",
+      "mazo": "karaoke",
+      "artista": "Pimpinela",
+      "titulo": "Olvídame y Pega la Vuelta",
+      "anio": 1982,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4FdwRmlzP5KGM7OewGBYiu",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4FdwRmlzP5KGM7OewGBYiu",
+      "duracion_ms": 185800,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4FdwRmlzP5KGM7OewGBYiu",
+          "nombre": "Olvídame y Pega la Vuelta",
+          "artistas": "Pimpinela",
+          "disco": "Pimpinela",
+          "tipo": "album",
+          "fecha": "1982-07-15",
+          "isrc": "ARF109700617"
+        },
+        "musicbrainz": {
+          "fecha": "1982-07-15",
+          "grabacion": "e6ec11c7-0e64-4de8-bcce-b4a5d6da3581",
+          "via": "isrc"
+        },
+        "anio_mb": 1982
+      }
+    },
+    {
+      "id": "karaoke-065",
+      "mazo": "karaoke",
+      "artista": "Pimpinela",
+      "titulo": "A Esa",
+      "anio": 1983,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7IJuVH1YPmWEKemtZigmHK",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7IJuVH1YPmWEKemtZigmHK",
+      "duracion_ms": 187400,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7IJuVH1YPmWEKemtZigmHK",
+          "nombre": "A Esa",
+          "artistas": "Pimpinela",
+          "disco": "Hermanos",
+          "tipo": "album",
+          "fecha": "1983",
+          "isrc": "ARF109700621"
+        },
+        "musicbrainz": {
+          "fecha": "1983",
+          "grabacion": "bc3937fc-e7bd-4a50-b4e1-3797b0767cc1",
+          "via": "isrc"
+        },
+        "anio_mb": 1983
+      }
+    },
+    {
+      "id": "karaoke-066",
+      "mazo": "karaoke",
+      "artista": "Gilda",
+      "titulo": "No me arrepiento de este amor",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7GuBriHu6rqrrT7YgVIf0W",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7GuBriHu6rqrrT7YgVIf0W",
+      "duracion_ms": 224306,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "7GuBriHu6rqrrT7YgVIf0W",
+          "nombre": "No Me Arrepiento De Este Amor",
+          "artistas": "Gilda",
+          "disco": "Por Siempre Gilda",
+          "tipo": "album",
+          "fecha": "1997-01-01",
+          "isrc": "ARUM72600028"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "26d52450-f2dd-415c-87aa-87ed8ce5710b",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "karaoke-067",
+      "mazo": "karaoke",
+      "artista": "Gilda",
+      "titulo": "Fuiste",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4fLd1pIpGwV4IEbQNyQMLh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4fLd1pIpGwV4IEbQNyQMLh",
+      "duracion_ms": 184893,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4fLd1pIpGwV4IEbQNyQMLh",
+          "nombre": "Fuiste",
+          "artistas": "Gilda",
+          "disco": "Corazón Valiente",
+          "tipo": "album",
+          "fecha": "1996",
+          "isrc": "ARF060600645"
+        },
+        "musicbrainz": {
+          "fecha": "1995",
+          "grabacion": "5a55e2bf-ddd1-4024-bfc3-5c75e70ba868",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "karaoke-068",
+      "mazo": "karaoke",
+      "artista": "Rodrigo",
+      "titulo": "Soy cordobés",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5wG4J1UECH0c42YhMhSkcS",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5wG4J1UECH0c42YhMhSkcS",
+      "duracion_ms": 302800,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "5wG4J1UECH0c42YhMhSkcS",
+          "nombre": "Soy Cordobes",
+          "artistas": "Rodrigo",
+          "disco": "Cuarteto Característico (A2000)",
+          "tipo": "album",
+          "fecha": "2000-08-12",
+          "isrc": "ARG991012361"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "cd6fb33f-aea5-4f88-98cb-261b4ef2530e",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "karaoke-069",
+      "mazo": "karaoke",
+      "artista": "Rodrigo",
+      "titulo": "La mano de Dios",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6bQkinbnTaWeLtMObzIxf0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6bQkinbnTaWeLtMObzIxf0",
+      "duracion_ms": 344186,
+      "verificacion": {
+        "fecha": "2026-11-20",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6bQkinbnTaWeLtMObzIxf0",
+          "nombre": "La mano de Dios (Homenaje a Diego Maradona)",
+          "artistas": "Rodrigo, Magenta",
+          "disco": "La Mano de Dios (Homenaje a Diego Maradona)",
+          "tipo": "album",
+          "fecha": "2000-03-08",
+          "isrc": "ARG991012382"
+        },
+        "musicbrainz": {
+          "fecha": "2000",
+          "grabacion": "6477c9e6-fb16-4b5b-ab46-96931b928ca1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "karaoke-070",
+      "mazo": "karaoke",
+      "artista": "Rodrigo",
+      "titulo": "Lo mejor del amor",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7g8FwoWCD7MzMOVN5ZgNkz",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7g8FwoWCD7MzMOVN5ZgNkz",
+      "duracion_ms": 281880,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "7g8FwoWCD7MzMOVN5ZgNkz",
+          "nombre": "Lo Mejor del Amor",
+          "artistas": "Rodrigo",
+          "disco": "Cuartetero y Cordobés",
+          "tipo": "album",
+          "fecha": "2012-08-13",
+          "isrc": "ARG991015391"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "197e9bb9-3b32-4123-a6a2-6eb121df4591",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "karaoke-071",
+      "mazo": "karaoke",
+      "artista": "Ráfaga",
+      "titulo": "Mentirosa",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3Iw4UVS7fo2TdD6Spmgqaj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3Iw4UVS7fo2TdD6Spmgqaj",
+      "duracion_ms": 194800,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "3Iw4UVS7fo2TdD6Spmgqaj",
+          "nombre": "Mentirosa",
+          "artistas": "Rafaga",
+          "disco": "Imparables",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "ARF060500251"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "e3277ca1-e95d-4d2e-be61-d78c8564925c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-072",
+      "mazo": "karaoke",
+      "artista": "Los Palmeras",
+      "titulo": "El bombón",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "68drjp77R32xEkzP1vxlF6",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "68drjp77R32xEkzP1vxlF6",
+      "duracion_ms": 203933,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "68drjp77R32xEkzP1vxlF6",
+          "nombre": "El Bombón",
+          "artistas": "Los Palmeras",
+          "disco": "Un Sentimiento",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "ARF061600397"
+        },
+        "musicbrainz": {
+          "fecha": "2006",
+          "grabacion": "01ca0a7c-4173-41cb-abea-f5fd5c222555",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "karaoke-073",
+      "mazo": "karaoke",
+      "artista": "Rata Blanca",
+      "titulo": "Mujer amante",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4eCrF1FgVL4se3AkHOnLDL",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4eCrF1FgVL4se3AkHOnLDL",
+      "duracion_ms": 363120,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "4eCrF1FgVL4se3AkHOnLDL",
+          "nombre": "Mujer Amante",
+          "artistas": "Rata Blanca",
+          "disco": "Magos, Espadas Y Rosas",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "ARF099000030"
+        },
+        "musicbrainz": {
+          "fecha": "1990-04-24",
+          "grabacion": "52e8aac6-00f5-4097-bd2a-e31dc785823c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "karaoke-074",
+      "mazo": "karaoke",
+      "artista": "Vilma Palma e Vampiros",
+      "titulo": "La pachanga",
+      "anio": 1991,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1x6bkwDyWIOZNFY5blRSs1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1x6bkwDyWIOZNFY5blRSs1",
+      "duracion_ms": 281933,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1x6bkwDyWIOZNFY5blRSs1",
+          "nombre": "La Pachanga",
+          "artistas": "Vilma Palma e Vampiros",
+          "disco": "La Pachanga",
+          "tipo": "album",
+          "fecha": "1991",
+          "isrc": "USA560306759"
+        },
+        "musicbrainz": {
+          "fecha": "1991",
+          "grabacion": "9ebfefd0-ed75-4776-b75f-9006311ebac4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1991
+      }
+    },
+    {
+      "id": "karaoke-075",
+      "mazo": "karaoke",
+      "artista": "Enanitos Verdes",
+      "titulo": "Lamento boliviano",
+      "anio": 1994,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6Pur3hWy6Nzc27ilmsp5HA",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6Pur3hWy6Nzc27ilmsp5HA",
+      "duracion_ms": 222226,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6Pur3hWy6Nzc27ilmsp5HA",
+          "nombre": "Lamento Boliviano",
+          "artistas": "Los Enanitos Verdes",
+          "disco": "Big Bang",
+          "tipo": "album",
+          "fecha": "1994-01-01",
+          "isrc": "ARF049400245"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "96a18f4d-d366-484b-93ac-285ef6abbcd0",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "karaoke-076",
+      "mazo": "karaoke",
+      "artista": "Hombres G",
+      "titulo": "Devuélveme a mi chica",
+      "anio": 1985,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1Wrzhfa5bNlqvsnCztz190",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1Wrzhfa5bNlqvsnCztz190",
+      "duracion_ms": 194080,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1Wrzhfa5bNlqvsnCztz190",
+          "nombre": "Devuélveme a mi chica",
+          "artistas": "Hombres G",
+          "disco": "Hombres G (Edición 30 Aniversario)",
+          "tipo": "album",
+          "fecha": "1985",
+          "isrc": "ES5018572005"
+        },
+        "musicbrainz": {
+          "fecha": "1985-03-11",
+          "grabacion": "2b6b01bd-7297-4fdb-8b32-05ce72b6cd35",
+          "via": "isrc"
+        },
+        "anio_mb": 1985
+      }
+    },
+    {
+      "id": "karaoke-077",
+      "mazo": "karaoke",
+      "artista": "Mecano",
+      "titulo": "Hijo de la Luna",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7g3g2sqevicvurLTZ75JTA",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7g3g2sqevicvurLTZ75JTA",
+      "duracion_ms": 259146,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7g3g2sqevicvurLTZ75JTA",
+          "nombre": "Hijo de la Luna",
+          "artistas": "Mecano",
+          "disco": "Entre el Cielo y el Suelo (Bonus Tracks Edition)",
+          "tipo": "album",
+          "fecha": "1986-06-16",
+          "isrc": "ES5028600049"
+        },
+        "musicbrainz": {
+          "fecha": "1986-06-16",
+          "grabacion": "0ce5bb8c-566b-44b7-b2d2-65eeaaccd2ec",
+          "via": "isrc"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "karaoke-078",
+      "mazo": "karaoke",
+      "artista": "Alaska y Dinarama",
+      "titulo": "A quién le importa",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7Eb5AYiiGWItBNddlmxvnh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7Eb5AYiiGWItBNddlmxvnh",
+      "duracion_ms": 205306,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7Eb5AYiiGWItBNddlmxvnh",
+          "nombre": "A quién le importa",
+          "artistas": "Alaska Y Dinarama",
+          "disco": "No Es Pecado -Remasters",
+          "tipo": "album",
+          "fecha": "1986",
+          "isrc": "ES5088602056"
+        },
+        "musicbrainz": {
+          "fecha": "1986",
+          "grabacion": "49e98fb4-0f8e-434a-9bf8-b75199293024",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1986
+      }
+    },
+    {
+      "id": "karaoke-079",
+      "mazo": "karaoke",
+      "artista": "Shakira",
+      "titulo": "Ojos así",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4EDfdYJ7mqXRoWAqzF1PVO",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4EDfdYJ7mqXRoWAqzF1PVO",
+      "duracion_ms": 235733,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4EDfdYJ7mqXRoWAqzF1PVO",
+          "nombre": "Ojos Así",
+          "artistas": "Shakira",
+          "disco": "Donde Estan Los Ladrones",
+          "tipo": "album",
+          "fecha": "1998-09-29",
+          "isrc": "COS019800780"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09-29",
+          "grabacion": "19fc417b-0217-4575-ae79-096bb102fd87",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-080",
+      "mazo": "karaoke",
+      "artista": "Shakira",
+      "titulo": "Antología",
+      "anio": 1995,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0KAqMRUSZwzG3dZLdDA4eH",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0KAqMRUSZwzG3dZLdDA4eH",
+      "duracion_ms": 254240,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0KAqMRUSZwzG3dZLdDA4eH",
+          "nombre": "Antología",
+          "artistas": "Shakira",
+          "disco": "Pies Descalzos",
+          "tipo": "album",
+          "fecha": "1995-10-06",
+          "isrc": "COS019500013"
+        },
+        "musicbrainz": {
+          "fecha": "1995-10-06",
+          "grabacion": "785edc93-cd64-4ec9-8a21-245a69e82ab8",
+          "via": "isrc"
+        },
+        "anio_mb": 1995
+      }
+    },
+    {
+      "id": "karaoke-081",
+      "mazo": "karaoke",
+      "artista": "Thalía",
+      "titulo": "Amor a la mexicana",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4t8hBUIRJ7wRauWy3tGZGX",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4t8hBUIRJ7wRauWy3tGZGX",
+      "duracion_ms": 265626,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4t8hBUIRJ7wRauWy3tGZGX",
+          "nombre": "Amor A La Mexicana",
+          "artistas": "Thalia",
+          "disco": "Por Amor",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "MXF069700004"
+        },
+        "musicbrainz": {
+          "fecha": "1997",
+          "grabacion": "060d5bb0-c658-4bd0-a01e-92c10a89c5bb",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "karaoke-082",
+      "mazo": "karaoke",
+      "artista": "Thalía",
+      "titulo": "No Me Enseñaste",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0AhtxBg5OU06Lh086URR5c",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0AhtxBg5OU06Lh086URR5c",
+      "duracion_ms": 267080,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0AhtxBg5OU06Lh086URR5c",
+          "nombre": "No Me Enseñaste",
+          "artistas": "Thalia",
+          "disco": "Thalia",
+          "tipo": "album",
+          "fecha": "2002",
+          "isrc": "MXF060200328"
+        },
+        "musicbrainz": {
+          "fecha": "2002-05-21",
+          "grabacion": "0c9de38d-01e5-429d-b02b-70137cc19f2a",
+          "via": "isrc"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "karaoke-083",
+      "mazo": "karaoke",
+      "artista": "Paulina Rubio",
+      "titulo": "Ni una sola palabra",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1JLB67iNVIOs6NCiMAB1Fo",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1JLB67iNVIOs6NCiMAB1Fo",
+      "duracion_ms": 224786,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1JLB67iNVIOs6NCiMAB1Fo",
+          "nombre": "Ni Una Sola Palabra",
+          "artistas": "Paulina Rubio",
+          "disco": "Ananda",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "MXUM70600579"
+        },
+        "musicbrainz": {
+          "fecha": "2006-07-23",
+          "grabacion": "c0dc29e5-90e5-41dd-b0a5-6524b8db9f83",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "karaoke-084",
+      "mazo": "karaoke",
+      "artista": "Ricky Martin",
+      "titulo": "Livin' la Vida Loca",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0Ph6L4l8dYUuXFmb71Ajnd",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0Ph6L4l8dYUuXFmb71Ajnd",
+      "duracion_ms": 243160,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0Ph6L4l8dYUuXFmb71Ajnd",
+          "nombre": "Livin' la Vida Loca",
+          "artistas": "Ricky Martin",
+          "disco": "Ricky Martin",
+          "tipo": "album",
+          "fecha": "1999",
+          "isrc": "NLB639920005"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "871d601d-136c-463f-a3dd-4e1a035c94ad",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "karaoke-085",
+      "mazo": "karaoke",
+      "artista": "Ricky Martin",
+      "titulo": "La copa de la vida",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5PrGG8gAKXl4bi1odVla7l",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5PrGG8gAKXl4bi1odVla7l",
+      "duracion_ms": 267658,
+      "verificacion": {
+        "fecha": "2026-12-07",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5PrGG8gAKXl4bi1odVla7l",
+          "nombre": "La Copa de la Vida (La Canción Oficial de la Copa Mundial, Francia '98) - Spanish Version",
+          "artistas": "Ricky Martin",
+          "disco": "Vuelve",
+          "tipo": "album",
+          "fecha": "1998-02-10",
+          "isrc": "NLB639810015"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "9ffdba43-5a42-4e09-84c8-2fa489f71468",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-086",
+      "mazo": "karaoke",
+      "artista": "Luis Miguel",
+      "titulo": "La incondicional",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6F9yAYUaNbUhdlQyt5uZ3b",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6F9yAYUaNbUhdlQyt5uZ3b",
+      "duracion_ms": 257026,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6F9yAYUaNbUhdlQyt5uZ3b",
+          "nombre": "La Incondicional",
+          "artistas": "Luis Miguel",
+          "disco": "Busca Una Mujer",
+          "tipo": "album",
+          "fecha": "1988-11-25",
+          "isrc": "USWI18800036"
+        },
+        "musicbrainz": {
+          "fecha": "1988-11-25",
+          "grabacion": "8fc4d174-fe8d-41f3-a58a-0137c1438ee8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "karaoke-087",
+      "mazo": "karaoke",
+      "artista": "Luis Miguel",
+      "titulo": "Ahora te puedes marchar",
+      "anio": 1987,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1uKjQoh8JZj9ryuYRhpd7E",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1uKjQoh8JZj9ryuYRhpd7E",
+      "duracion_ms": 191973,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "1uKjQoh8JZj9ryuYRhpd7E",
+          "nombre": "Ahora Te Puedes Marchar",
+          "artistas": "Luis Miguel",
+          "disco": "Soy Como Quiero Ser",
+          "tipo": "album",
+          "fecha": "1987-07-15",
+          "isrc": "USWI19600295"
+        },
+        "musicbrainz": {
+          "fecha": "1987-06-01",
+          "grabacion": "a44e3f16-b094-4b57-9318-d0aee60acd33",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1987
+      }
+    },
+    {
+      "id": "karaoke-088",
+      "mazo": "karaoke",
+      "artista": "Juan Gabriel",
+      "titulo": "Querida",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5ySxlyvySBhIEvoO2xx7uT",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5ySxlyvySBhIEvoO2xx7uT",
+      "duracion_ms": 328320,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5ySxlyvySBhIEvoO2xx7uT",
+          "nombre": "Querida",
+          "artistas": "Juan Gabriel",
+          "disco": "Recuerdos II",
+          "tipo": "album",
+          "fecha": "1984-01-11",
+          "isrc": "MXF018800797"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "4874e242-84a5-4f4d-a046-16de81b966dc",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "karaoke-089",
+      "mazo": "karaoke",
+      "artista": "Rocío Dúrcal",
+      "titulo": "Amor eterno",
+      "anio": 1984,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2TC4v9YiuQYk3Tk8RH7fV4",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2TC4v9YiuQYk3Tk8RH7fV4",
+      "duracion_ms": 409466,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2TC4v9YiuQYk3Tk8RH7fV4",
+          "nombre": "Amor Eterno",
+          "artistas": "Rocío Dúrcal",
+          "disco": "Canta A Juan Gabriel",
+          "tipo": "album",
+          "fecha": "1984",
+          "isrc": "MXF010200576"
+        },
+        "musicbrainz": {
+          "fecha": "1984",
+          "grabacion": "e6a6b4e6-3564-4264-ba02-f4ba9ba131f6",
+          "via": "isrc"
+        },
+        "anio_mb": 1984
+      }
+    },
+    {
+      "id": "karaoke-090",
+      "mazo": "karaoke",
+      "artista": "Paquita la del Barrio",
+      "titulo": "Rata de Dos Patas",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2okIVxq5V9JDpATsGA3t36",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2okIVxq5V9JDpATsGA3t36",
+      "duracion_ms": 218197,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2okIVxq5V9JDpATsGA3t36",
+          "nombre": "Rata De Dos Patas",
+          "artistas": "Paquita La Del Barrio",
+          "disco": "Taco Placero",
+          "tipo": "album",
+          "fecha": "2004-02-20",
+          "isrc": "MXF360135258"
+        },
+        "musicbrainz": {
+          "fecha": "2004-11-05",
+          "grabacion": "33fd1344-1ea2-4163-8dd8-19d43aed5ae5",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-091",
+      "mazo": "karaoke",
+      "artista": "Gloria Trevi",
+      "titulo": "Todos me miran",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4pmRDyDRRiZ5Pq7hm4WTpb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4pmRDyDRRiZ5Pq7hm4WTpb",
+      "duracion_ms": 204906,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4pmRDyDRRiZ5Pq7hm4WTpb",
+          "nombre": "Todos Me Miran",
+          "artistas": "Gloria Trevi",
+          "disco": "La Trayectoria",
+          "tipo": "album",
+          "fecha": "2006-01-01",
+          "isrc": "USUM50611874"
+        },
+        "musicbrainz": {
+          "fecha": "2006-06-06",
+          "grabacion": "ace67b0b-6b83-4011-8f70-a1dfdd359c54",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "karaoke-092",
+      "mazo": "karaoke",
+      "artista": "Alejandro Sanz",
+      "titulo": "Corazón partío",
+      "anio": 1997,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0wQCKR9OFjYu5Kzrk7WivJ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0wQCKR9OFjYu5Kzrk7WivJ",
+      "duracion_ms": 343413,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "0wQCKR9OFjYu5Kzrk7WivJ",
+          "nombre": "Corazón partío",
+          "artistas": "Alejandro Sanz",
+          "disco": "Más",
+          "tipo": "album",
+          "fecha": "1997",
+          "isrc": "ES5159706045"
+        },
+        "musicbrainz": {
+          "fecha": "1997-09-09",
+          "grabacion": "2afa4247-ceb9-442e-9ed4-4adbd3719082",
+          "via": "isrc"
+        },
+        "anio_mb": 1997
+      }
+    },
+    {
+      "id": "karaoke-093",
+      "mazo": "karaoke",
+      "artista": "La Oreja de Van Gogh",
+      "titulo": "Rosas",
+      "anio": 2003,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4waqcUQWdj0yH26STWl2Rq",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4waqcUQWdj0yH26STWl2Rq",
+      "duracion_ms": 236506,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "4waqcUQWdj0yH26STWl2Rq",
+          "nombre": "Rosas",
+          "artistas": "La Oreja de Van Gogh",
+          "disco": "Lo Que Te Conte Mientras Te Hacias La Dormida",
+          "tipo": "album",
+          "fecha": "2003",
+          "isrc": "ES5110304435"
+        },
+        "musicbrainz": {
+          "fecha": "2000-01-01",
+          "grabacion": "973e3193-a217-4b47-a9b7-551b27497d95",
+          "via": "isrc"
+        },
+        "anio_mb": 2000
+      }
+    },
+    {
+      "id": "karaoke-094",
+      "mazo": "karaoke",
+      "artista": "Celia Cruz",
+      "titulo": "La vida es un carnaval",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7rWOuBzhjHdiR7RPz9YH7L",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7rWOuBzhjHdiR7RPz9YH7L",
+      "duracion_ms": 275000,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7rWOuBzhjHdiR7RPz9YH7L",
+          "nombre": "La Vida Es Un Carnaval",
+          "artistas": "Celia Cruz",
+          "disco": "Mi Vida Es Cantar",
+          "tipo": "album",
+          "fecha": "1998-01-01",
+          "isrc": "USUL10110340"
+        },
+        "musicbrainz": {
+          "fecha": "1998-09-22",
+          "grabacion": "124631db-8241-4cee-ba43-4901190ee6b6",
+          "via": "isrc"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-095",
+      "mazo": "karaoke",
+      "artista": "Franco De Vita",
+      "titulo": "Te amo",
+      "anio": 1988,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3vxsXUUU9jUJrGNP4APtj3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3vxsXUUU9jUJrGNP4APtj3",
+      "duracion_ms": 227200,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3vxsXUUU9jUJrGNP4APtj3",
+          "nombre": "Te Amo",
+          "artistas": "Franco De Vita",
+          "disco": "Al Norte Del Sur",
+          "tipo": "album",
+          "fecha": "1988",
+          "isrc": "VES018800013"
+        },
+        "musicbrainz": {
+          "fecha": "1988",
+          "grabacion": "1d295990-b7cd-4fe3-8734-7680bb72f6a2",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1988
+      }
+    },
+    {
+      "id": "karaoke-096",
+      "mazo": "karaoke",
+      "artista": "Cristian Castro",
+      "titulo": "Azul",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7iAXEpyYmNpEDBtALzxbMm",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7iAXEpyYmNpEDBtALzxbMm",
+      "duracion_ms": 260346,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7iAXEpyYmNpEDBtALzxbMm",
+          "nombre": "Azul",
+          "artistas": "Cristian Castro",
+          "disco": "Azul",
+          "tipo": "album",
+          "fecha": "2001-06-05",
+          "isrc": "USBL10100287"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "deaac5be-207a-4d18-8daa-16f4b103b7c1",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "karaoke-097",
+      "mazo": "karaoke",
+      "artista": "Chayanne",
+      "titulo": "Torero",
+      "anio": 2002,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2es7AohVgF03LwjmQyaVMl",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2es7AohVgF03LwjmQyaVMl",
+      "duracion_ms": 218560,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2es7AohVgF03LwjmQyaVMl",
+          "nombre": "Torero",
+          "artistas": "Chayanne",
+          "disco": "Chayanne",
+          "tipo": "album",
+          "fecha": "1998",
+          "isrc": "NLB630200016"
+        },
+        "musicbrainz": {
+          "fecha": "2002",
+          "grabacion": "7f3c037c-6f98-4796-8ee9-646c49b774c3",
+          "via": "isrc"
+        },
+        "anio_mb": 2002
+      }
+    },
+    {
+      "id": "karaoke-098",
+      "mazo": "karaoke",
+      "artista": "Maná",
+      "titulo": "Rayando el sol",
+      "anio": 1990,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4Ofg5uuH7qqDIXpAJMpXZV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4Ofg5uuH7qqDIXpAJMpXZV",
+      "duracion_ms": 250106,
+      "verificacion": {
+        "fecha": "2026-12-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4Ofg5uuH7qqDIXpAJMpXZV",
+          "nombre": "Rayando el Sol",
+          "artistas": "Maná",
+          "disco": "Falta Amor",
+          "tipo": "album",
+          "fecha": "1990-07-02",
+          "isrc": "MXF159100047"
+        },
+        "musicbrainz": {
+          "fecha": "1990-07-02",
+          "grabacion": "bcd7cb6f-65e7-458e-9b68-b1377948d015",
+          "via": "isrc"
+        },
+        "anio_mb": 1990
+      }
+    },
+    {
+      "id": "karaoke-099",
+      "mazo": "karaoke",
+      "artista": "Maná",
+      "titulo": "Oye mi amor",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3YBP5nAfjmB7gGSwK2nSv0",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3YBP5nAfjmB7gGSwK2nSv0",
+      "duracion_ms": 263306,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "3YBP5nAfjmB7gGSwK2nSv0",
+          "nombre": "Oye Mi Amor",
+          "artistas": "Maná",
+          "disco": "Você É Minha Religião: O Melhor Do Maná",
+          "tipo": "album",
+          "fecha": "2012-10-26",
+          "isrc": "MXF159200061"
+        },
+        "musicbrainz": {
+          "fecha": "1992-10-27",
+          "grabacion": "82cb6434-caf6-481d-9e49-2c8798b884c4",
+          "via": "isrc"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "karaoke-100",
+      "mazo": "karaoke",
+      "artista": "Julieta Venegas",
+      "titulo": "Limón y sal",
+      "anio": 2006,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7dITAq1YP5e0kTcaDq4YWI",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7dITAq1YP5e0kTcaDq4YWI",
+      "duracion_ms": 205413,
+      "verificacion": {
+        "fecha": "2026-11-13",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7dITAq1YP5e0kTcaDq4YWI",
+          "nombre": "Limón y Sal",
+          "artistas": "Julieta Venegas",
+          "disco": "Limon Y Sal",
+          "tipo": "album",
+          "fecha": "2006-05-25",
+          "isrc": "MXF010600234"
+        },
+        "musicbrainz": {
+          "fecha": "2006-05-30",
+          "grabacion": "9520940d-7f6e-437c-9910-725666d16c37",
+          "via": "isrc"
+        },
+        "anio_mb": 2006
+      }
+    },
+    {
+      "id": "karaoke-101",
+      "mazo": "karaoke",
+      "artista": "Camilo Sesto",
+      "titulo": "Vivir así es morir de amor",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3yzHIAzk3zVE1WgspS8W21",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3yzHIAzk3zVE1WgspS8W21",
+      "duracion_ms": 210133,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3yzHIAzk3zVE1WgspS8W21",
+          "nombre": "Vivir Así Es Morir de Amor",
+          "artistas": "Camilo Sesto",
+          "disco": "Sentimientos",
+          "tipo": "album",
+          "fecha": "1978-01-02",
+          "isrc": "ES5027800014"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "c005b168-bb07-4ba9-9452-629ceb5d2a71",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "karaoke-102",
+      "mazo": "karaoke",
+      "artista": "Raffaella Carrà",
+      "titulo": "Fiesta",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "68JGom6rnaOviOQ8Ch4JgW",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "68JGom6rnaOviOQ8Ch4JgW",
+      "duracion_ms": 195133,
+      "verificacion": {
+        "fecha": "2026-11-29",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "68JGom6rnaOviOQ8Ch4JgW",
+          "nombre": "Fiesta",
+          "artistas": "Raffaella Carrà",
+          "disco": "Fiesta",
+          "tipo": "compilation",
+          "fecha": "1999-10-29",
+          "isrc": "ITB009900388"
+        },
+        "musicbrainz": {
+          "fecha": "1976",
+          "grabacion": "8b329345-fd0d-47d0-9202-910d058e822d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1976
+      }
+    },
+    {
+      "id": "karaoke-103",
+      "mazo": "karaoke",
+      "artista": "Raffaella Carrà",
+      "titulo": "Hay que venir al sur",
+      "anio": 1978,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "1bOYplyvxonBBXcwOdEc4z",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "1bOYplyvxonBBXcwOdEc4z",
+      "duracion_ms": 227573,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado, título con agregado"
+        ],
+        "spotify": {
+          "id": "1bOYplyvxonBBXcwOdEc4z",
+          "nombre": "Hay Que Venir Al Sur (Tanti Auguri)",
+          "artistas": "Raffaella Carrà",
+          "disco": "Pop En Español Para Bailar (Streaming only)",
+          "tipo": "compilation",
+          "fecha": "2023-03-17",
+          "isrc": "ITM000102377"
+        },
+        "musicbrainz": {
+          "fecha": "1978",
+          "grabacion": "d2f1d959-222b-47a9-98e3-2a3509957aa4",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1978
+      }
+    },
+    {
+      "id": "karaoke-104",
+      "mazo": "karaoke",
+      "artista": "Laura Pausini",
+      "titulo": "La soledad",
+      "anio": 1993,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0qK0AhSCFZ3H8ukrekJ6W3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0qK0AhSCFZ3H8ukrekJ6W3",
+      "duracion_ms": 239866,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [
+          "version_dudosa: compilado",
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0qK0AhSCFZ3H8ukrekJ6W3",
+          "nombre": "La soledad",
+          "artistas": "Laura Pausini",
+          "disco": "Hechicera",
+          "tipo": "compilation",
+          "fecha": "2023-10-13",
+          "isrc": "ITR009400041"
+        },
+        "musicbrainz": {
+          "fecha": "1994",
+          "grabacion": "7ff651a2-5a05-444a-b6f4-74f1ae8bf9eb",
+          "via": "isrc"
+        },
+        "anio_mb": 1994
+      }
+    },
+    {
+      "id": "karaoke-105",
+      "mazo": "karaoke",
+      "artista": "RBD",
+      "titulo": "Rebelde",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "56tOMi4N980gmsdUoyaLb3",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "56tOMi4N980gmsdUoyaLb3",
+      "duracion_ms": 214306,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "56tOMi4N980gmsdUoyaLb3",
+          "nombre": "Rebelde",
+          "artistas": "RBD, Anahí, Dulce María, Maite Perroni, Christian Chávez, Christopher von Uckermann, Alfonso Herrera",
+          "disco": "Rebelde",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "MXF060400816"
+        },
+        "musicbrainz": {
+          "fecha": "2004-11-30",
+          "grabacion": "eb4acdf4-0972-413f-8206-75b7ad54c1cf",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-106",
+      "mazo": "karaoke",
+      "artista": "RBD",
+      "titulo": "Sálvame",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3hbTkJ0yFzHbawnKyhvTQj",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3hbTkJ0yFzHbawnKyhvTQj",
+      "duracion_ms": 224973,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3hbTkJ0yFzHbawnKyhvTQj",
+          "nombre": "Sálvame",
+          "artistas": "RBD, Anahí, Dulce María, Maite Perroni, Christian Chávez, Christopher von Uckermann, Alfonso Herrera",
+          "disco": "Rebelde",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "MXF060400907"
+        },
+        "musicbrainz": {
+          "fecha": "2004-11-30",
+          "grabacion": "fea74d3d-6b7e-4411-896f-ddb9d8a3f4c9",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-107",
+      "mazo": "karaoke",
+      "artista": "Abel Pintos",
+      "titulo": "Sin principio ni final",
+      "anio": 2012,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6ihwy1c6tsMC6AWANIrhH2",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6ihwy1c6tsMC6AWANIrhH2",
+      "duracion_ms": 231426,
+      "verificacion": {
+        "fecha": "2026-11-28",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "6ihwy1c6tsMC6AWANIrhH2",
+          "nombre": "Sin Principio Ni Final",
+          "artistas": "Abel Pintos",
+          "disco": "Sueño Dorado",
+          "tipo": "album",
+          "fecha": "2012-07-10",
+          "isrc": "ARF101200095"
+        },
+        "musicbrainz": {
+          "fecha": "2012-07-10",
+          "grabacion": "6067c1a6-73d7-4168-b1cb-a117590d8614",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2012
+      }
+    },
+    {
+      "id": "karaoke-108",
+      "mazo": "karaoke",
+      "artista": "Abel Pintos",
+      "titulo": "Motivos",
+      "anio": 2013,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "2n8VYWU3mMrziR2ua8leHu",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2n8VYWU3mMrziR2ua8leHu",
+      "duracion_ms": 181933,
+      "verificacion": {
+        "fecha": "2026-12-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "2n8VYWU3mMrziR2ua8leHu",
+          "nombre": "Motivos",
+          "artistas": "Abel Pintos",
+          "disco": "Abel",
+          "tipo": "album",
+          "fecha": "2013-10-08",
+          "isrc": "ARF101300289"
+        },
+        "musicbrainz": {
+          "fecha": "2013",
+          "grabacion": "9507abef-5116-49f2-8a1f-45e611c5456d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2013
+      }
+    },
+    {
+      "id": "karaoke-109",
+      "mazo": "karaoke",
+      "artista": "Mercedes Sosa",
+      "titulo": "Gracias a la vida",
+      "anio": 1971,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0UKSse3fcKetDzXnXzE1Pv",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0UKSse3fcKetDzXnXzE1Pv",
+      "duracion_ms": 264197,
+      "verificacion": {
+        "fecha": "2026-12-15",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "0UKSse3fcKetDzXnXzE1Pv",
+          "nombre": "Gracias A La Vida",
+          "artistas": "Mercedes Sosa",
+          "disco": "30 años",
+          "tipo": "album",
+          "fecha": "1993-01-01",
+          "isrc": "ARF097100137"
+        },
+        "musicbrainz": {
+          "fecha": "1971",
+          "grabacion": "dc13ff1a-ac15-474a-b2af-cc9bcb64782d",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1971
+      }
+    },
+    {
+      "id": "karaoke-110",
+      "mazo": "karaoke",
+      "artista": "Luis Fonsi",
+      "titulo": "Despacito",
+      "anio": 2017,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "6habFhsOp2NvshLv26DqMb",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "6habFhsOp2NvshLv26DqMb",
+      "duracion_ms": 229360,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [
+          "disco_posterior"
+        ],
+        "spotify": {
+          "id": "6habFhsOp2NvshLv26DqMb",
+          "nombre": "Despacito",
+          "artistas": "Luis Fonsi, Daddy Yankee",
+          "disco": "VIDA",
+          "tipo": "album",
+          "fecha": "2019-02-01",
+          "isrc": "USUM71607007"
+        },
+        "musicbrainz": {
+          "fecha": "2017",
+          "grabacion": "0fadabe4-11eb-4f23-b7d8-10188d676257",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2017
+      }
+    },
+    {
+      "id": "karaoke-111",
+      "mazo": "karaoke",
+      "artista": "Radiohead",
+      "titulo": "Creep",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "58W2Mc7w77OwEYow1CGca8",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "58W2Mc7w77OwEYow1CGca8",
+      "duracion_ms": 238640,
+      "verificacion": {
+        "fecha": "2026-11-14",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "58W2Mc7w77OwEYow1CGca8",
+          "nombre": "Creep",
+          "artistas": "Radiohead",
+          "disco": "Creep EP",
+          "tipo": "single",
+          "fecha": "1992-09-21",
+          "isrc": "GBAYE9200070"
+        },
+        "musicbrainz": {
+          "fecha": "1992-09-21",
+          "grabacion": "70595637-9310-45f2-a266-58f8de4874a7",
+          "via": "isrc"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "karaoke-112",
+      "mazo": "karaoke",
+      "artista": "Floricienta",
+      "titulo": "Flores amarillas",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "5wBBoVjoounI5e36oI8oZe",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5wBBoVjoounI5e36oI8oZe",
+      "duracion_ms": 223186,
+      "verificacion": {
+        "fecha": "2026-11-27",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "5wBBoVjoounI5e36oI8oZe",
+          "nombre": "Flores Amarillas",
+          "artistas": "Floricienta",
+          "disco": "Floricienta",
+          "tipo": "album",
+          "fecha": "2005-06-21",
+          "isrc": "ARF540500003"
+        },
+        "musicbrainz": {
+          "fecha": "2005-06-01",
+          "grabacion": "8106efa0-a02d-47e3-84d4-89dd8bfeb2b9",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2005
+      }
+    },
+    {
+      "id": "karaoke-113",
+      "mazo": "karaoke",
+      "artista": "La Mosca Tsé-Tsé",
+      "titulo": "Para no verte más",
+      "anio": 1999,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "4CLtt0YbZDvFAoFPepuklh",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4CLtt0YbZDvFAoFPepuklh",
+      "duracion_ms": 192960,
+      "verificacion": {
+        "fecha": "2026-11-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4CLtt0YbZDvFAoFPepuklh",
+          "nombre": "Para No Verte Más",
+          "artistas": "La Mosca",
+          "disco": "Para No Verte Mas",
+          "tipo": "single",
+          "fecha": "1999-01-01",
+          "isrc": "ARF049900032"
+        },
+        "musicbrainz": {
+          "fecha": "1999",
+          "grabacion": "100ce8e9-dcc8-44f1-8776-c9d761667e8e",
+          "via": "isrc"
+        },
+        "anio_mb": 1999
+      }
+    },
+    {
+      "id": "karaoke-114",
+      "mazo": "karaoke",
+      "artista": "Soledad",
+      "titulo": "A Don Ata",
+      "anio": 1996,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "3NKCYnaiQjR7abtjMjmef1",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3NKCYnaiQjR7abtjMjmef1",
+      "duracion_ms": 189160,
+      "verificacion": {
+        "fecha": "2026-12-15",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3NKCYnaiQjR7abtjMjmef1",
+          "nombre": "A Don Ata",
+          "artistas": "Soledad",
+          "disco": "Poncho Al Viento",
+          "tipo": "album",
+          "fecha": "1996-10-18",
+          "isrc": "ARF109600094"
+        },
+        "musicbrainz": {
+          "fecha": "1996",
+          "grabacion": "42d13af4-aff8-4f50-a4e4-6279feb0ccfb",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1996
+      }
+    },
+    {
+      "id": "karaoke-115",
+      "mazo": "karaoke",
+      "artista": "Queen",
+      "titulo": "We Are the Champions",
+      "anio": 1977,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "5z8Mxyz04yoHO4ptUQO195",
+      "duracion_ms": 180188,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "5z8Mxyz04yoHO4ptUQO195",
+          "nombre": "We Are the Champions",
+          "artistas": "Queen",
+          "disco": "We Are The Champions / We Will Rock You",
+          "tipo": "single",
+          "fecha": "1977-10-07",
+          "isrc": "GBUM71029619"
+        },
+        "musicbrainz": {
+          "fecha": "1977-10-28",
+          "grabacion": "3604eb06-4bc2-4416-9b31-ceadae51bc70",
+          "via": "isrc"
+        },
+        "anio_mb": 1977
+      }
+    },
+    {
+      "id": "karaoke-116",
+      "mazo": "karaoke",
+      "artista": "Neil Diamond",
+      "titulo": "Sweet Caroline",
+      "anio": 1969,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "62AuGbAkt8Ox2IrFFb8GKV",
+      "duracion_ms": 203573,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "62AuGbAkt8Ox2IrFFb8GKV",
+          "nombre": "Sweet Caroline",
+          "artistas": "Neil Diamond",
+          "disco": "Sweet Caroline",
+          "tipo": "album",
+          "fecha": "1969-06-06",
+          "isrc": "USMC16991138"
+        },
+        "musicbrainz": {
+          "fecha": "1969",
+          "grabacion": "78ea7ea5-a451-4efe-b1fe-840f0697a419",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1969
+      }
+    },
+    {
+      "id": "karaoke-117",
+      "mazo": "karaoke",
+      "artista": "Diego Torres",
+      "titulo": "Color esperanza",
+      "anio": 2001,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "3T07pNAEVr9adeIG9i1ex4",
+      "duracion_ms": 267106,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "3T07pNAEVr9adeIG9i1ex4",
+          "nombre": "Color Esperanza",
+          "artistas": "Diego Torres",
+          "disco": "Un Mundo Diferente",
+          "tipo": "album",
+          "fecha": "2001-10-31",
+          "isrc": "ARF030101992"
+        },
+        "musicbrainz": {
+          "fecha": "2001",
+          "grabacion": "40398e80-1f44-4788-aea4-eb433b79b7fd",
+          "via": "isrc"
+        },
+        "anio_mb": 2001
+      }
+    },
+    {
+      "id": "karaoke-118",
+      "mazo": "karaoke",
+      "artista": "Miley Cyrus",
+      "titulo": "Party in the U.S.A.",
+      "anio": 2009,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "4TZZvblv2yzLIBk2JwJ6Un",
+      "duracion_ms": 202760,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "4TZZvblv2yzLIBk2JwJ6Un",
+          "nombre": "Party In The U.S.A.",
+          "artistas": "Miley Cyrus",
+          "disco": "Party In The U.S.A.",
+          "tipo": "single",
+          "fecha": "2009-01-01",
+          "isrc": "USHR10924519"
+        },
+        "musicbrainz": {
+          "fecha": "2009",
+          "grabacion": "2174133b-293c-4c39-9ffd-493d55d8c4c6",
+          "via": "búsqueda"
+        },
+        "anio_mb": 2009
+      }
+    },
+    {
+      "id": "karaoke-119",
+      "mazo": "karaoke",
+      "artista": "Patricio Rey y sus Redonditos de Ricota",
+      "titulo": "Ji ji ji",
+      "anio": 1986,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "0VWBsKl936U9OO0zypvRCZ",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "0VWBsKl936U9OO0zypvRCZ",
+      "duracion_ms": 334600,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "0VWBsKl936U9OO0zypvRCZ",
+          "nombre": "Ji Ji Ji",
+          "artistas": "Patricio Rey y sus Redonditos de Ricota",
+          "disco": "Oktubre",
+          "tipo": "album",
+          "fecha": "1986-01-10",
+          "isrc": "AR5CC8600007"
+        },
+        "musicbrainz": {
+          "fecha": "1989",
+          "grabacion": "14b7ff1e-5f7a-4b3b-b522-000dcfe78434",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1989
+      }
+    },
+    {
+      "id": "karaoke-120",
+      "mazo": "karaoke",
+      "artista": "Shakira",
+      "titulo": "Inevitable",
+      "anio": 1998,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "78dbqYDvx6FOefROApu9w0",
+      "duracion_ms": 192866,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "78dbqYDvx6FOefROApu9w0",
+          "nombre": "Inevitable",
+          "artistas": "Shakira",
+          "disco": "Donde Estan Los Ladrones",
+          "tipo": "album",
+          "fecha": "1998-09-29",
+          "isrc": "COS019800783"
+        },
+        "musicbrainz": {
+          "fecha": "1998",
+          "grabacion": "9b4eae37-da29-4146-81a9-4a31c6ce043c",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1998
+      }
+    },
+    {
+      "id": "karaoke-121",
+      "mazo": "karaoke",
+      "artista": "Palito Ortega",
+      "titulo": "La felicidad",
+      "anio": 1966,
+      "pelicula": null,
+      "fuera": true,
+      "opciones": {
+        "fuera": true,
+        "reserva": false,
+        "okAnio": false,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "2TfWoXZO7hILSsESxSIK44",
+      "duracion_ms": 157466,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "revisar",
+        "motivos": [
+          "anio_distinto"
+        ],
+        "spotify": {
+          "id": "2TfWoXZO7hILSsESxSIK44",
+          "nombre": "La Felicidad",
+          "artistas": "Palito Ortega",
+          "disco": "Un Muchacho Como Yo",
+          "tipo": "album",
+          "fecha": "1966-12-20",
+          "isrc": "ARF038900008"
+        },
+        "musicbrainz": {
+          "fecha": "1967",
+          "grabacion": "e5b9c2d1-1222-4b7e-88d7-2236a4ab24d8",
+          "via": "búsqueda"
+        },
+        "anio_mb": 1967
+      }
+    },
+    {
+      "id": "karaoke-122",
+      "mazo": "karaoke",
+      "artista": "Turf",
+      "titulo": "Pasos al costado",
+      "anio": 2004,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "7upAH0ezzsThyvr33YKn4u",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "7upAH0ezzsThyvr33YKn4u",
+      "duracion_ms": 256555,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "7upAH0ezzsThyvr33YKn4u",
+          "nombre": "Pasos Al Costado",
+          "artistas": "Turf",
+          "disco": "Para Mi para Vos",
+          "tipo": "album",
+          "fecha": "2004-01-01",
+          "isrc": "USA560696210"
+        },
+        "musicbrainz": {
+          "fecha": "2004-01-01",
+          "grabacion": "827a1802-459f-441a-bda8-20edee0a1aaf",
+          "via": "isrc"
+        },
+        "anio_mb": 2004
+      }
+    },
+    {
+      "id": "karaoke-123",
+      "mazo": "karaoke",
+      "artista": "Fito Páez",
+      "titulo": "A rodar mi vida",
+      "anio": 1992,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": true,
+        "spotify": "24LCJ8C0D8kx6iplic9SDV",
+        "youtube": null
+      },
+      "youtube": null,
+      "spotify": "24LCJ8C0D8kx6iplic9SDV",
+      "duracion_ms": 281520,
+      "verificacion": {
+        "fecha": "2026-12-29",
+        "estado": "ok",
+        "motivos": [],
+        "spotify": {
+          "id": "24LCJ8C0D8kx6iplic9SDV",
+          "nombre": "A rodar mi vida",
+          "artistas": "Fito Paez",
+          "disco": "El Amor Después del Amor",
+          "tipo": "album",
+          "fecha": "1992",
+          "isrc": "ARF119400094"
+        },
+        "musicbrainz": {
+          "fecha": "1992-02-01",
+          "grabacion": "f3ddc301-278c-4a44-8d36-3feafa707ee7",
+          "via": "isrc"
+        },
+        "anio_mb": 1992
+      }
+    },
+    {
+      "id": "karaoke-124",
+      "mazo": "karaoke",
+      "artista": "Divididos",
+      "titulo": "Spaghetti del rock",
+      "anio": 2000,
+      "pelicula": null,
+      "fuera": false,
+      "opciones": {
+        "fuera": false,
+        "reserva": false,
+        "okAnio": true,
+        "okVersion": false,
+        "spotify": null,
+        "youtube": "JrGLUIkA4dk"
+      },
+      "youtube": "JrGLUIkA4dk",
+      "spotify": null,
+      "duracion_ms": 212880,
+      "verificacion": {
+        "fecha": "2026-11-12",
+        "estado": "ok",
+        "motivos": [
+          "no_musicbrainz"
+        ],
+        "spotify": {
+          "id": "6rg1MBZqggsQ5olFGTw0rr",
+          "nombre": "Spaghetti del Rock",
+          "artistas": "Divididos",
+          "disco": "Narigón del Siglo, Yo Te Dejo Perfumado en la Esquina para Siempre",
+          "tipo": "album",
+          "fecha": "2000-02-14",
+          "isrc": "ARF039901451"
         }
       }
     },

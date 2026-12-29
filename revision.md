@@ -1,10 +1,18 @@
 # Revisión de la biblioteca de temas
 
-Generado el 2026-12-28 por `node tools/biblioteca.mjs`.
+Generado el 2026-12-29 por `node tools/biblioteca.mjs`.
 
-**2599 temas** en 23 mazo(s) · **2303 listos para jugar** · 146 para revisar · 0 sin procesar · 114 fuera del mazo · 35 en reserva.
+**2723 temas** en 24 mazo(s) · **2425 listos para jugar** · 146 para revisar · 1 sin procesar · 115 fuera del mazo · 35 en reserva.
 
 Las correcciones se hacen en `tools/mazos/*.txt`: el año en la 3ª columna, y en la 4ª (opcional, separadas por comas) `fuera`, `ok-año`, `ok-versión` o `spotify:ID` / link de Spotify para fijar la versión a mano.
+
+## Todavía sin procesar (1)
+
+Se procesan la próxima vez que se corra el script.
+
+| Artista | Tema | Año del juego |
+|---|---|---|
+| Divididos | Spaghetti del rock | 2000 |
 
 ## No los encontré en Spotify (28)
 
@@ -222,7 +230,7 @@ No hay dato para verificar: queda el año del juego.
 | Koji Kondo | Super Mario Bros. Theme | 1985 | Super Mario Bros. Theme (2026-03-13) |
 | Michael Hunter | Grand Theft Auto San Andreas Theme | 2004 | — |
 
-## Solo hay remaster (aviso) (82)
+## Solo hay remaster (aviso) (86)
 
 No hay versión sin remasterizar: se usa el remaster del disco original. No hace falta hacer nada.
 
@@ -243,6 +251,10 @@ No hay versión sin remasterizar: se usa el remaster del disco original. No hace
 | Erasure | Sometimes | Sometimes - 2011 Remaster | Sometimes (1986-10-06) |
 | The Communards | Don't Leave Me This Way | Don't Leave Me This Way - 35 Year Remaster | Communards (35 Year Anniversary Edition) (2021-12-17) |
 | The Notorious B.I.G. | Hypnotize | Hypnotize - 2014 Remaster | Life After Death (2014 Remastered Edition) (1997-03-04) |
+| Nirvana | Smells Like Teen Spirit | Smells Like Teen Spirit | Nevermind (Remastered) (1991-09-26) |
+| Soda Stereo | De música ligera | De Música Ligera - Remasterizado 2007 | Canción Animal (Remastered) (1990-10-09) |
+| Soda Stereo | Persiana americana | Persiana Americana - Remasterizado 2007 | Signos (Remastered) (1986-10-09) |
+| Los Fabulosos Cadillacs | Vasos vacíos | Vasos Vacíos - Remasterizado 2008 | El Ritmo Mundial (1988-06-18) |
 | The Beatles | Something | Something - Remastered 2009 | Abbey Road (Remastered 2009) (1969-09-26) |
 | Eagles | Desperado | Desperado - 2013 Remaster | Desperado (2013 Remaster) (1973-04-17) |
 | The Beatles | Michelle | Michelle - Remastered 2009 | Rubber Soul (Remastered 2009) (1965-12-03) |
@@ -353,7 +365,7 @@ Marcados con `reserva`: no salen en el juego para que haya más artistas distint
 | Gustavo Cerati | Engaña | 1999 |
 | Gustavo Cerati | Cosas imposibles | 2002 |
 
-## Fuera del mazo (114)
+## Fuera del mazo (115)
 
 Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, pasá un link de Spotify con `spotify:` y sacá `fuera`.
 
@@ -420,6 +432,7 @@ Marcados con `fuera` en la lista: no salen en el juego. Para volver a sumarlos, 
 | Puff Daddy | I'll Be Missing You | 1997 | no spotify |
 | Illya Kuryaki and the Valderramas | Coolo | 1995 | no spotify, anio distinto |
 | Agapornis | Tan enamorados | 2014 | no musicbrainz |
+| Palito Ortega | La felicidad | 1966 | anio distinto |
 | M-Clan | Carolina | 1999 | version dudosa: título con agregado, anio distinto |
 | Gazebo | I Like Chopin | 1983 | disco posterior |
 | Opus | Live Is Life | 1984 | version dudosa: vivo/versión, no musicbrainz |
