@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261229b">
+<link rel="stylesheet" href="menu.css?v=20261230a">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -550,6 +550,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261228e"></script>
 <script src="menu.js?v=20261228f"></script>
+<script src="anima.js?v=20261230a"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -767,8 +768,13 @@ function newGame(){
   if(state.equipos){syncM();const idx=setup.names.map((n,i)=>n.trim()?i:-1).filter(i=>i>=0);state.players.forEach((p,j)=>p.miembros=(setup.miembros[idx[j]]||[]).slice())}
   if(!state.equipos)Ranking.registrar(names);
   state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;
-  ui.angle=null;keepAwake();startTurn();
+  ui.angle=null;keepAwake();
+  // arranque: la música suena desde el principio; las frases y los hechos esperan a que termine la animación
+  const esta=state,s0=()=>state&&state.card!==null&&song(state.card);startTurn(true);
+  const habla=s0()&&(s0().fr||s0().he);if(!habla)playCurrent();
+  Anima.arranque(mazosEnJuego(),()=>{if(habla&&state===esta&&state.phase==="turn")playCurrent()});
 }
+const mazosEnJuego=()=>esMix(MAZO)&&!mixIds(MAZO).some(esTodos)?mixIds(MAZO):esMix(MAZO)||esTodos(MAZO)?[...new Set(SONGS.map(s=>s.mz))]:[MAZO];
 /* ---------- campeonato: varias partidas seguidas con los mismos jugadores ----------
    Cada partida reparte puntos según cómo quedaron: 3 al primero, 2 al segundo, 1 al tercero y nada al último (los que empatan se llevan lo mismo).
    Va guardado aparte de la partida, así no se pierde si se recarga o si alguien sale en el medio. El ranking y las medallas siguen contando partida por partida. */
@@ -935,7 +941,7 @@ function caraACara(){
 /* anuncio grande, después del cartel de turno */
 function anunciarEsp(){
   const k=espActual();if(!k||state.phase!=="turn"||state.placement!==null||state.seg)return;
-  if(document.querySelector(".medpop")){clearTimeout(espT);espT=setTimeout(anunciarEsp,500);return}
+  if(document.querySelector(".medpop,.anx")){clearTimeout(espT);espT=setTimeout(anunciarEsp,500);return}
   const ini=performance.now(),e=ESP[k],a=cur();document.querySelectorAll(".cartel").forEach(c=>c.remove());
   const c=document.createElement("div");c.className="cartel cesp";c.style.setProperty("--e",e.c);
   const rail=document.querySelector(`.rail[data-pid="${a.id}"]`);c.style.setProperty("--rot",rail?getComputedStyle(rail).getPropertyValue("--rot")||"0deg":"0deg");
@@ -1145,7 +1151,7 @@ let extraT;
 function mostrarExtra(){
   const id=ui.extraEspera,r=state&&state.result;if(id==null)return;
   if(!r||state.phase!=="reveal"||r.extra!==id){ui.extraEspera=null;return}
-  if(document.querySelector(".cartel,.medpop")){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,400);return}
+  if(document.querySelector(".cartel,.medpop,.anx")){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,400);return}
   const s=song(id),rot=geo.seats[state.current].rot,frase=song(state.card).fr;
   const c=document.createElement("div");c.className="cartel cesp cextra";c.style.setProperty("--pc","#C98A12");c.style.setProperty("--rot",rot+"deg");
   c.innerHTML=`<div class="crot"><div class="cbox"><small>¡Vale doble!</small><b>También suma</b><div class="card" style="--w:min(210px,46vw,27vh)">${front(id)}<i class="espdorso"></i></div>${s.he?`<span class="cxt">${esc(s.tit)}</span>`:""}</div></div>`;
@@ -1202,12 +1208,12 @@ function espTurnoHTML(){
   const s=song(state.card),d=Math.floor(s.y/10)*10;
   return `<div class="espturno" style="--e:${ESP[k].c}">${espIco(k)}<div><b>${ESP[k].n}</b><span>${state.cad!=null?"Segunda carta: si le errás, perdés las dos.":state.seg?"Este es el último intento: el lugar tachado ya no vale.":k==="pista"?`Fue entre <strong>${d}</strong> y <strong>${d+9}</strong>.`:k==="dos"&&state.dos&&state.placement!==null?`Eligió la carta ${state.dos.i+1}. La otra vuelve al mazo.`:k==="copiona"&&state.copia!=null?`${esc(P(state.copia).name)} te dice un año. Si acertás, ganan una ficha los dos.`:k==="socio"&&state.copia!=null?`${esc(P(state.copia).name)} te ayuda a ubicarla. Si aciertan, gana una ficha.`:ESP[k].d}</span>${eligeAlguien(k)&&state.placement===null?`<div class="tools">${state.players.filter(p=>p.id!==cur().id).map(p=>`<button class="btn small ${state.copia===p.id?"sel":""}" data-act="copia" data-pid="${p.id}" aria-pressed="${state.copia===p.id}">${esc(p.name)}</button>`).join("")}</div>`:""}${k==="dos"&&state.dos&&state.placement===null?`<div class="tools">${[0,1].map(i=>`<button class="btn small ${state.dos.i===i?"sel":""}" data-act="dosel" data-i="${i}" aria-pressed="${state.dos.i===i}">Carta ${i+1}</button>`).join("")}</div>`:""}</div></div>`;
 }
-function startTurn(){
+function startTurn(callado){
   Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null,seg:null,dos:null,cad:null,copia:null,reb:null});
   state.esp=sortearEsp();if(state.esp==="dos"){const o=draw();if(o===null)state.esp=null;else state.dos={c:[state.card,o],i:0}}state.duelo=state.esp==="duelo"?{riv:state.players.length===2?state.players.find(p=>p.id!==cur().id).id:null,slot:null}:null;clearTimeout(espT);if(state.esp){new Image().src=`fondos/esp-${state.esp}.webp?v=1`;if(!reduce)espFotos(state.esp);espT=setTimeout(anunciarEsp,2000)}
   ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
   if(state.card===null){state.phase="win";state.winner=null;stopMusic()}
-  render();playCurrent();
+  render();if(callado!==true)playCurrent();
 }
 /* ---------- música (Spotify Connect) ---------- */
 let playSeq=0;
@@ -1919,7 +1925,7 @@ function medallasYa(){
 function mostrarMedalla(ms){
   clearTimeout(medT);medT=setTimeout(()=>{
     if(!state||state.phase==="win"||!(state.medCola||[]).length)return;
-    if(document.querySelector(".cartel,.medpop")||ui.screen)return mostrarMedalla(400); // espera a que termine lo que se está mostrando
+    if(document.querySelector(".cartel,.medpop,.anx")||ui.screen)return mostrarMedalla(400); // espera a que termine lo que se está mostrando
     const m=state.medCola.shift(),p=P(m.pid),e=document.createElement("div");save();
     e.className="medpop m-f"+m.nivel;e.setAttribute("role","status");
     e.innerHTML=`<i class="m-md m-l${m.nivel}">${m.ico}</i><span><small>¡Medalla ${["","de bronce","de plata","de oro","secreta"][m.nivel]}!</small><b>${esc(p.name)}</b><em>${esc(m.titulo)} · ${JMED[m.juego]}</em><small>${esc(m.que)}${m.nivel===4?"":": "+m.valor}</small></span>`;
@@ -3293,7 +3299,7 @@ function render(){
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   registrarFin();medallasYa();
   if(inGame)precargarVideos();
-  if(state&&state.phase!=="win"&&state.card!=null&&!song(state.card).fr&&!song(state.card).he)pedirTapa(song(state.card)); // así al darla vuelta ya está
+  if(state&&state.phase!=="win"&&state.card!=null&&!song(state.card).fr&&!song(state.card).he){pedirTapa(song(state.card));Anima.precarga(tapaURL(song(state.card)))} // así al darla vuelta ya está
   const menu=ui.screen==="menu"||ui.screen==="ranking",campeon=ui.screen==="campeon"&&!!camp();
   // si se redibuja la misma pantalla (por ejemplo al cambiar las cartas o sumar un jugador), que no salte para arriba
   const pant=menu||campeon?ui.screen:!state?(ui.screen==="devices"?"devices":"setup"):state.phase==="win"?"win":"game",igual=pant===ui.lastPant,y1=$app.scrollTop,y2=window.scrollY,sc=$app.querySelector(".m-scroll"),y3=sc?sc.scrollTop:0;
@@ -3305,9 +3311,11 @@ function render(){
   ui.lastPant=pant;if(igual&&pant!=="game"){$app.scrollTop=y1;window.scrollTo(0,y2);const sc2=$app.querySelector(".m-scroll");if(sc2)sc2.scrollTop=y3}
   if(menu)Menu.montar();
   if(campeon&&!ui.campSono){const vs=[...$app.querySelectorAll(".fxl video")];ui.campSono=true;if(vs.length){callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}}
-  else if(!campeon&&state&&state.phase==="win"&&!state.festejoSono){const vs=[...$app.querySelectorAll(".fxl video")];if(vs.length){state.festejoSono=true;callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
+  else if(!campeon&&state&&state.phase==="win"&&!state.festejoSono){
+    state.festejoSono=true;const esta=state,suena=()=>{if(state!==esta||ui.screen)return;const vs=[...$app.querySelectorAll(".fxl video")];if(vs.length){callar();vs.forEach(v=>{v.currentTime=0;conSonido(v)});setTimeout(()=>vs.forEach(v=>{v.muted=true}),3300)}};
+    if(state.winner!==null&&igual===false)Anima.final(P(state.winner),suena);else suena()} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
   ui.lastCurrent=inGame?state.current:null;
-  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win"){const a=cur(),r=enRecta().includes(a.id);cartel(a,r?"¡A una carta de ganar!":state.equipos?"Le toca al equipo":"Le toca a",r?"recta":"",1500)}},turno?250:0);
+  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win"){const a=cur(),r=enRecta().includes(a.id);const q=r?"¡A una carta de ganar!":state.equipos?"Le toca al equipo":"Le toca a";reduce?cartel(a,q,r?"recta":"",1500):Anima.turno(a,q,r)}},turno?250:0);
   if(turno){
     // la mesa gira: cada línea viaja en arco alrededor del centro, todas en el mismo sentido
     const box=$app.getBoundingClientRect(),cx=box.left+box.width/2,cy=box.top+box.height/2;
@@ -3369,7 +3377,8 @@ function render(){
     ui.flipDone=true;ui.volteo=state.card;ui.corrida=null;
     // si alguien la robó: cuando termina de darse vuelta, vuela hasta la línea del que cantó Hitster
     if(state.result&&state.result.type!=="active"&&!reduce)setTimeout(errada,950);
-    if(state.result&&["active","rival"].includes(state.result.type)){const c=state.card;setTimeout(()=>{if(state&&state.phase==="reveal"&&state.card===c)festejar()},950)}
+    if(state.result&&["active","rival"].includes(state.result.type)){const c=state.card;setTimeout(()=>{if(!state||state.phase!=="reveal"||state.card!==c)return;const f=()=>{if(state&&state.phase==="reveal"&&state.card===c)festejar()};
+      if(state.result.type==="active"&&!rv()&&!state.challenges.length&&!mueve)Anima.tapa(song(c),cur(),f);else f()},950)}
     const mueve=!!document.querySelector("[data-mueve]");if(mueve){clearTimeout(ui.corrT);ui.corrT=setTimeout(acomodar,reduce?950:1550)}
     if(ui.extraEspera!=null){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,1500)}
     if(!ui.stealDone){clearTimeout(ui.stealT);ui.stealT=setTimeout(steal,reduce?1100:mueve?3350:1050)}
@@ -3501,7 +3510,7 @@ document.addEventListener("click",e=>{
     case "duelor":elegirRival(+b.dataset.pid);break;
     case "duelop":ubicarRival(+b.dataset.slot);break;
     case "hitster":ui.modal="hitster";render();break;
-    case "pick":ui.modal=null;state.pending=+b.dataset.pid;render();break;
+    case "pick":{const h=document.querySelector(".hitster"),hr=h&&h.getBoundingClientRect();ui.modal=null;state.pending=+b.dataset.pid;render();Anima.hitster(P(state.pending),hr);break}
     case "closemodal":ui.modal=null;render();break;
     case "cancelpend":state.pending=null;render();break;
     case "reveal":reveal();break;
