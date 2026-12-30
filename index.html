@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261230a">
+<link rel="stylesheet" href="menu.css?v=20261230b">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -53,7 +53,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f="autocine"]{background:url(fondos/autocine-foto.jpg?v=1) center bottom/cover #04070E}
 @media (max-aspect-ratio:9/10){#mesa-fx[data-f="autocine"]{background-image:url(fondos/autocine-alto.jpg?v=1)}}
 #mesa-fx[data-f="luna"]{background:url(fondos/luna-foto.jpg?v=1) center bottom/cover #000}
-#mesa-fx[data-f="corrientes"]{background:url(fondos/corrientes-foto.jpg?v=1) center bottom/cover #04050A}
+#mesa-fx[data-f="corrientes"]{background:url(fondos/corrientes-foto.jpg?v=2) center bottom/cover #04050A}
 @media(max-aspect-ratio:9/10){#mesa-fx[data-f="corrientes"]{background-position:70.5% bottom}}
 #mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=2) center bottom/cover #04060A}
 #mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=2) center bottom/cover #0A0504}
@@ -335,10 +335,13 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .noanim .flipper{transition:none}
 .ring-ok{box-shadow:0 0 0 3px var(--good),0 3px 8px var(--shadow)}
 .ring-ko{box-shadow:0 0 0 3px var(--bad),0 3px 8px var(--shadow)}
-.ring-iba{outline:3px dashed var(--good);outline-offset:2px;box-shadow:0 3px 8px var(--shadow)}
+/* carta errada ya en el lugar que le correspondía: borde rojo y levantada, como afuera de la línea. La fila se agranda para arriba para no cortarla */
+body .card.ring-iba{--alza:calc(var(--w)*.26);translate:0 calc(var(--alza)*-1);z-index:3;outline:3px solid #FF4B4B;outline-offset:1px;box-shadow:0 0 20px rgba(255,60,60,.5),0 calc(var(--alza) + 8px) 18px rgba(0,0,0,.6)}
+.row:has(.ring-iba){--sube:calc(var(--big,var(--cw,80px))*.26 + 8px);padding-top:calc(4px + var(--sube));margin-top:calc(var(--sube)*-1)}
+.row.tight:has(.ring-iba){--sube:32px}.row.tight .slot:has(.ring-iba){justify-content:flex-start} /* celular parado: las otras son más altas, así que arranca desde arriba */
 .slot.noera{border-color:#FF6B6B;color:#FF7B7B;font-weight:800;font-size:15px;background:rgba(0,0,0,.5)}
-.card.corre{position:fixed;margin:0;z-index:15;pointer-events:none;box-shadow:0 0 0 3px #FFD36A,0 0 26px rgba(255,211,106,.55),0 18px 34px rgba(0,0,0,.6)}
-.llego{animation:llego .7s ease-out}@keyframes llego{0%{box-shadow:0 0 0 0 rgba(75,220,130,.9)}100%{box-shadow:0 0 0 22px rgba(75,220,130,0)}}
+.card.corre{position:fixed;margin:0;z-index:15;pointer-events:none;box-shadow:0 0 0 3px #FF4B4B,0 0 26px rgba(255,75,75,.55),0 18px 34px rgba(0,0,0,.6)}
+.llego{animation:llego .7s ease-out}@keyframes llego{0%{box-shadow:0 0 0 0 rgba(255,75,75,.9)}100%{box-shadow:0 0 0 22px rgba(255,75,75,0)}}
 .tilt{transform:rotate(var(--r))}
 
 /* ---------- líneas de cada jugador ---------- */
@@ -379,7 +382,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 .fsw i[data-f="superbowl"]{background:url(fondos/superbowl-foto.jpg?v=3) center 100%/125% #04060A}
 .fsw i[data-f="autocine"]{background:url(fondos/autocine-mini.webp?v=1) center/cover #04070E}
 .fsw i[data-f="luna"]{background:url(fondos/luna-tierra.webp?v=1) 74% 18%/36% no-repeat,url(fondos/luna-foto.jpg?v=1) 30% 88%/190% #000}
-.fsw i[data-f="corrientes"]{background:url(fondos/corrientes-foto.jpg?v=1) 50% 62%/170% #04050A}
+.fsw i[data-f="corrientes"]{background:url(fondos/corrientes-foto.jpg?v=2) 50% 62%/170% #04050A}
 .fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=2) center 72%/150% #04060A}
 .fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=2)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
@@ -550,7 +553,8 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="youtube.js"></script>
 <script src="ranking.js?v=20261228e"></script>
 <script src="menu.js?v=20261228f"></script>
-<script src="anima.js?v=20261230a"></script>
+<script src="anima.js?v=20261230b"></script>
+<script src="letrero.js?v=20261230a"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -1211,7 +1215,7 @@ function espTurnoHTML(){
 function startTurn(callado){
   Object.assign(state,{phase:"turn",card:draw(),placement:null,challenges:[],pending:null,result:null,guess:null,guessMovie:null,snap:null,seg:null,dos:null,cad:null,copia:null,reb:null});
   state.esp=sortearEsp();if(state.esp==="dos"){const o=draw();if(o===null)state.esp=null;else state.dos={c:[state.card,o],i:0}}state.duelo=state.esp==="duelo"?{riv:state.players.length===2?state.players.find(p=>p.id!==cur().id).id:null,slot:null}:null;clearTimeout(espT);if(state.esp){new Image().src=`fondos/esp-${state.esp}.webp?v=1`;if(!reduce)espFotos(state.esp);espT=setTimeout(anunciarEsp,2000)}
-  ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
+  ui.vista=null;ui.flipDone=false;ui.audio={st:"loading"};ui.vid=null;
   if(state.card===null){state.phase="win";state.winner=null;stopMusic()}
   render();if(callado!==true)playCurrent();
 }
@@ -1363,6 +1367,8 @@ function reveal(){
   if(espActual()==="segunda"&&state.placement===null)return;
   if(state.reb&&state.reb.slot===null)return;
   if(otraOportunidad(a,tl,y)||alRebote(a,tl,y))return;
+  // primero gira y muestra el disco (acierte o no); recién cuando vuelve a la línea se ve si estaba bien
+  if(ui.vista!==state.card&&!(duelo()&&(state.placement===null||duelo().slot===null))){const c=state.card,esta=state;if(Anima.tapa(song(c),()=>{if(state!==esta||state.card!==c||state.phase!=="turn")return;ui.vista=c;reveal()}))return}
   if(song(state.card).he)callar(); // al darla vuelta la voz no dice nada
   state.snap=tl;devolverOtra();
   if(espActual()==="todos"){state.result={type:"todos",pid:null};state.phase="reveal";ui.flipDone=true;ui.stealDone=true;render();playReveal();return}
@@ -1546,7 +1552,7 @@ function currentLine(fit){
   const ex=rev&&state.result.extra!=null?state.result.extra:null,exP=ex===null?-1:a.timeline.indexOf(ex),exAntes=exP<a.timeline.indexOf(state.card),exS=ex===null?-1:exP-(exAntes?0:1);
   const exH=ex===null?"":lineCard(ex,fit,"data-extra","xoro"+(ui.extraEspera===ex?" canje-espera":""));
   const cortada=rev&&espActual()==="cadena"&&state.cad!=null&&!state.result.cadena?state.cad:null; // la primera de la cadena, que se pierde
-  const mal=rev&&state.placement!==null&&!["active","todos"].includes(state.result.type),bien=mal?dondeIba(tl,state.placement,y):-1,mov=mal&&corrio(),robada=rev&&state.result.type==="challenger"&&ui.stealDone;
+  const mal=rev&&state.placement!==null&&!["active","todos"].includes(state.result.type),bien=mal?dondeIba(tl,state.placement,y):-1,robo=rev&&state.result.type==="challenger",mov=mal&&!robo&&corrio(),robada=rev&&state.result.type==="challenger"&&ui.stealDone;
   let h="";
   for(let i=0;i<=tl.length;i++){
     if(i===exS&&exAntes)h+=exH;
@@ -1556,8 +1562,8 @@ function currentLine(fit){
       if(mov&&i===state.placement)h+=NOERA+(marks?`<div class="slot">${marks}</div>`:"");
       else if(mov&&i===bien&&!robada)h+=`<div class="slot">${cardFlip(state.card,(espActual()?"oro ":"")+"flipped noanim ring-iba",'data-anchor="reveal" data-mueve'+big)}${marks}</div>`;
       else if(i===state.placement&&robada)h+=`<div class="slot">${marks}</div>`;
-      else if(i===state.placement)h+=`<div class="slot">${cardFlip(state.card,(espActual()?"oro ":"")+(ui.flipDone?"flipped noanim ":"")+(mal?"ring-ko":"ring-ok"),'data-anchor="reveal"'+(mal?" data-mueve":"")+big)}${marks}</div>`;
-      else if(i===bien)h+=`<div class="slot should">acá iba</div>${marks?`<div class="slot">${marks}</div>`:""}`;
+      else if(i===state.placement)h+=`<div class="slot">${cardFlip(state.card,(espActual()?"oro ":"")+(ui.flipDone?"flipped noanim ":"")+(mal?"ring-ko":"ring-ok"),'data-anchor="reveal"'+(mal&&!robo?" data-mueve":"")+big)}${marks}</div>`;
+      else if(i===bien&&!robo)h+=`<div class="slot should">acá iba</div>${marks?`<div class="slot">${marks}</div>`:""}`;
       else if(marks)h+=`<div class="slot">${marks}</div>`;
     } else if(i===state.placement){
       h+=`<div class="slot">${cardDown(espActual()?"oro":"",'data-anchor="placed"'+big)}${marks}</div>`;
@@ -2122,12 +2128,16 @@ function ponerFondo(f){
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 // con el celular parado las cartas tapan el medio: en Corrientes la foto se corre para que el Obelisco quede a la izquierda (igual que en el CSS)
 const centroX=()=>fondoPuesto==="corrientes"&&innerWidth<innerHeight*.9?.705:.5;
+let calidad=1; // del dibujo de los fondos: baja sola si el aparato viene trabado
 function sobreFoto(fx,abajo,dibuja){
-  fx.innerHTML=`<svg class="foto-fx" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><g transform="translate(0 300)">${abajo}</g></svg><canvas class="foto-fx"></canvas>`;
+  fx.innerHTML=`<svg class="foto-fx" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><g transform="translate(0 300)">${abajo}</g></svg><canvas class="foto-fx"></canvas>`;setTimeout(Letrero.poner);
   const cv=fx.querySelector("canvas"),g=cv.getContext("2d");let w=0,h=0,antes=0;
+  let flojo=0,ult=0;
   const paso=ms=>{
-    if(!cv.isConnected)return;if(!reduce)requestAnimationFrame(paso);if(ms-antes<28)return;const d=Math.min(.06,(ms-antes)/1000);antes=ms;
-    if(w!==innerWidth||h!==innerHeight){w=innerWidth;h=innerHeight;const e=Math.min(1,1280/w);cv.width=w*e;cv.height=h*e}
+    if(!cv.isConnected)return;if(!reduce)requestAnimationFrame(paso);
+    if(ult&&ms-ult<400){flojo+=((ms-ult>25?1:0)-flojo)*.02;if(flojo>.45&&calidad>.45){calidad=calidad>.7?.66:.45;flojo=0;w=0;document.body.classList.toggle("liviano",calidad<.6)}}ult=ms;
+    const tapa=document.querySelector(".anx,.cartel.turno");if(ms-antes<(tapa&&w?tapa.classList.contains("anfin")?70:600:calidad<.6?75:calidad<1?45:28))return;const d=Math.min(.06,(ms-antes)/1000);antes=ms;
+    if(w!==innerWidth||h!==innerHeight){w=innerWidth;h=innerHeight;const e=Math.min(1,1280/w)*calidad;cv.width=w*e;cv.height=h*e}
     const k=Math.max(cv.width/1600,cv.height/1200);
     g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);g.setTransform(k,0,0,k,(cv.width-1600*k)*centroX(),cv.height-900*k);dibuja(g,ms/1000,d)};
   return()=>requestAnimationFrame(paso);
@@ -3133,7 +3143,7 @@ function autoDeCostado(taxi){const c=document.createElement("canvas");c.width=52
     if(taxi){q.fillStyle="#FFE9A8";q.fillRect(98,0,20,6);q.fillStyle="#C79A1E";q.fillRect(66,40,30,6)}
     q.fillStyle="#FFF6DC";q.beginPath();q.ellipse(209,43,5,3.6,.3,0,7);q.fill();q.fillStyle="#FF3B26";q.fillRect(4,37,7,7);
     for(const x of[44,172]){q.fillStyle="#020203";q.beginPath();q.arc(x,58,16.5,0,7);q.fill();q.fillStyle="#0E0F12";q.beginPath();q.arc(x,60,14,0,7);q.fill();q.fillStyle="#555A62";q.beginPath();q.arc(x,60,8,0,7);q.fill();q.fillStyle="#22252A";q.beginPath();q.arc(x,60,4,0,7);q.fill()}return c}
-/* Calle Corrientes de noche, sobre una foto de verdad. La esquina tiene semáforo: con rojo, los autos cruzan por Paraná y un taxi espera; con verde, el taxi arranca y se suma a la fila.
+/* Calle Corrientes de noche, sobre una foto de verdad. La esquina tiene semáforo: con rojo, cruzan por Paraná y los de Corrientes esperan en la senda; con verde arrancan todos y se pierden a lo lejos.
    p() pasa de las medidas de la foto original (1600 de ancho) a las del fondo */
 function corrientes(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,E=1.016,p=(x,y)=>[x*E,y*E-160],im=new Image(),taxi=new Image(),FX=757,FY=523,T=34;taxi.src="fondos/corrientes-taxi.webp?v=1"; // FX, FY: donde se junta la calle
@@ -3156,9 +3166,13 @@ function corrientes(fx){
     const c=document.createElement("canvas");c.width=280;c.height=414;const z=c.getContext("2d");z.filter="blur(1.5px)";z.drawImage(af,0,0);q.drawImage(c,0,0)};
   const paradaV=[[1413,602],[1503,602],[1503,734],[1413,734]].map(([x,y])=>p(x,y));
   let fiesta=-9,ahora=0;fx.festeja=()=>{fiesta=ahora};fx.salta=s=>{salto+=s};let salto=0;
-  // z: qué tan lejos está (1 = frenado en la senda); freno: 0 a 1
-  const manda=(g,z,freno,a)=>{const D=139/z,x=FX+1.59*D,y=FY+D,W=.882*D,H=W*.952;if(y-H>910||a<=0)return;g.globalAlpha=a;g.save();g.translate(x,y-D*.02);g.scale(1,.16);halo(g,0,0,W*.62,"0,0,0",.95);g.restore();g.drawImage(taxi,x-.48*W,y-.925*H,W,H);
-    g.globalCompositeOperation="lighter";const L=(u,v,r,k)=>halo(g,x+(u/420-.48)*W,y+(v/400-.925)*H,W*r,"255,45,30",k);L(58,192,.13,.25+.6*freno);L(326,194,.13,.2+.5*freno);L(200,65,.1,.5*freno);g.save();g.translate(x,y+W*.1);g.scale(1,.3);halo(g,0,0,W*.8,"255,50,35",.05+.13*freno);g.restore();g.globalCompositeOperation="source-over";g.globalAlpha=1};
+  // el tránsito de Corrientes. z: qué tan lejos está (1 = frenado en la senda). Cada auto sigue al de adelante, frena con rojo, arranca con verde y se pierde a lo lejos
+  const tinte=f=>{const c=document.createElement("canvas");c.width=taxi.width;c.height=taxi.height;const q=c.getContext("2d");q.filter=f;q.drawImage(taxi,0,0);return c};let pintas=null;
+  const manda=(g,A)=>{const D=139/A.z,x=FX+1.59*D,y=FY+D,W=.882*D*A.s,H=W*.952,a=Math.min(1,(A.z-.17)*20,(6.5-A.z)/1.6);if(y-H>910||a<=0)return;g.globalAlpha=a;if(A.z<4){g.save();g.translate(x,y-D*.02);g.scale(1,.16);halo(g,0,0,W*.62,"0,0,0",.95);g.restore()}g.drawImage(pintas[A.m],x-.48*W,y-.925*H,W,H);
+    g.globalCompositeOperation="lighter";const L=(u,v,r,k)=>halo(g,x+(u/420-.48)*W,y+(v/400-.925)*H,W*r,"255,45,30",k*a);L(58,192,.13,.25+.6*A.f);L(326,194,.13,.2+.5*A.f);if(A.z<3){L(200,65,.1,.5*A.f);g.save();g.translate(x,y+W*.1);g.scale(1,.3);halo(g,0,0,W*.8,"255,50,35",(.05+.13*A.f)*a);g.restore()}g.globalCompositeOperation="source-over";g.globalAlpha=1};
+  const auto=z=>({z,v:.3,f:0,m:[0,0,1,2,3][Math.floor(R()*5)],s:.93+R()*.12});let autos=[auto(3.4),auto(2.1),auto(1)],proximo=2;
+  const transito=(d,para)=>{autos.forEach((A,n)=>{const ad=autos[n-1];let libre=ad?ad.z-A.z-.36*Math.max(1,A.z*.75):9;if(para&&A.z<=1.03)libre=Math.min(libre,1-A.z);const q=Math.min(.34+.1*A.z,Math.max(0,libre)*1.5),v=A.v+Math.max(-.6*d,Math.min(.16*d,q-A.v));A.f+=((q<A.v-.02||A.v<.02?1:.08)-A.f)*Math.min(1,d*6);A.v=Math.max(0,v);if(libre>0||A.v>0)A.z+=Math.min(A.v*d,Math.max(0,libre+.02))});
+    autos=autos.filter(A=>A.z<6.5);proximo-=d;const u=autos[autos.length-1];if(proximo<=0&&(!u||u.z>.66)&&autos.filter(A=>A.z<1.05).length<(para?2:3)){autos.push(auto(.17));proximo=1.6+R()*3.5}};
   im.onload=()=>{
     const verde=SEMA.map(([x,y,s])=>pedazo(x/E-s/2,(y+160)/E-s/2,s,s,"brightness(.22) saturate(.4)",.35)),led=["hue-rotate(110deg)","hue-rotate(205deg) brightness(1.1)"].map(f=>pedazo(1206,375,46,220,f,.12)),rosa=["hue-rotate(160deg)","hue-rotate(70deg)"].map(f=>pedazo(578,448,46,90,f,.15)),
       apagones=[[590,262,28,94],[1500,480,100,95],[1378,560,78,38]].map(m=>({f:pedazo(...m,"brightness(.35)",.2),prox:4+R()*14,hasta:0})),torre=document.createElement("canvas"),k=torre.getContext("2d");torre.width=110;torre.height=720;
@@ -3175,18 +3189,20 @@ function corrientes(fx){
       // la parada
       const nom=state&&state.players?cur():null,cl=nom?nom.id+nom.name:"-";if(cl!==quien){antes=quien===null?null:1;quien=cl;cambio=t;afiche(nom?nom.name:"HITSTER",nom?nom.color:"#1ED760")}
       {const[[x,y],,[X,Y]]=paradaV,a=Math.min(1,(t-cambio)/.6)*.86;g.globalAlpha=a;g.drawImage(af,x,y,X-x,Y-y);g.globalAlpha=1;const l=g.createLinearGradient(x,y,X,Y);l.addColorStop(0,"rgba(0,0,0,.1)");l.addColorStop(.45,"rgba(255,255,255,.07)");l.addColorStop(.5,"rgba(0,0,0,.05)");l.addColorStop(1,"rgba(0,0,0,.34)");g.fillStyle=l;g.fillRect(x,y,X-x,Y-y);g.globalCompositeOperation="lighter";halo(g,(x+X)/2,(y+Y)/2,130,"255,90,60",.13*a);g.globalCompositeOperation="source-over"}
+      // los que ya pasaron la esquina van atrás de los que cruzan
+      if(!pintas&&taxi.naturalWidth)pintas=["none","saturate(0) brightness(.75)","hue-rotate(-48deg) saturate(.8) brightness(.8)","saturate(0) brightness(1.05)"].map(tinte);
+      const cercanos=[];if(pintas){transito(d,rojo||ama||c<.5);for(const A of autos)if(A.z>1.1)manda(g,A)}
       // con rojo, cruzan de derecha a izquierda
       if(rojo){let hay=0;g.save();g.beginPath();g.rect(293,400,969,300);g.clip();
         for(const[t0,m,v]of[[1.600,0,1],[4.900,1,.93],[8,0,1.050],[12.600,1,1]]){const u=(c-14-t0)*v/3.100;if(u<0||u>1)continue;hay=1;const W=205,x=1375-u*1200,y=618+.5*sen(t*9)*sen(t*2.300);g.save();g.translate(x,624);g.scale(1,.07);halo(g,0,0,122,"0,0,0",1);halo(g,0,0,110,"0,0,0",.9);g.restore();g.save();g.translate(x,y);g.scale(-1,1);g.drawImage(lado[m],-W/2,-W*.3,W,W*.385);g.globalCompositeOperation="lighter";const F=W*.39,Y=-W*.09;halo(g,F,Y,46,"255,232,190",.5);halo(g,F,Y,10,"255,250,236",.8);halo(g,-W*.405,Y,28,"255,50,30",.45);g.save();g.translate(F+70,8);g.scale(1,.16);halo(g,0,0,95,"255,226,180",.42);g.restore();g.restore()}
         g.restore();if(hay){g.save();g.clip(cerca);g.drawImage(im,0,-300,1600,1200);g.restore()}}
-      // el taxi que arranca y el que llega a la senda
-      const su=u=>{u=Math.max(0,Math.min(1,u));return u*u*(3-2*u)};
-      if(c<11){const u=(c-.9)/5.500;manda(g,1+.42*su(u),u<0?1:u>.55?Math.min(1,(u-.55)*4):.1,Math.min(1,(10.500-c)/1.500))}
-      else if(c>15){const u=Math.min(1,(c-15)/5.800);manda(g,.17+.83*(1-(1-u)**2),u<.25?.1:1,1)}
+      for(let n=autos.length-1;n>=0;n--)if(autos[n].z<=1.1)cercanos.push(autos[n]);if(pintas)cercanos.sort((a,b)=>b.z-a.z).forEach(A=>manda(g,A));
+      // el taxi estacionado y el colectivo en la parada, con las balizas
+      if(t%1.1<.5){g.globalCompositeOperation="lighter";for(const[x,y,r]of[[1447,581,30],[1583,580,30],[1007,551,13]])halo(g,x,y,r,"255,150,40",.75);g.globalCompositeOperation="source-over"}
       // las luces respiran y a lo lejos titila el tránsito
       g.globalCompositeOperation="lighter";LAMP.forEach(([x,y,r],i)=>halo(g,x,y,r,"200,240,255",.1+.04*sen(t*.8+i*2)));for(const[x,y,f,v,C]of lejos)halo(g,x,y,9,C,.5*Math.max(0,sen(t*v+f)));
       const b=sen(t*2.100);if(b>.2)halo(g,...p(909,154),12,"255,50,40",.7*b);g.globalCompositeOperation="source-over"})()};
-  im.src="fondos/corrientes-foto.jpg?v=1";
+  im.src="fondos/corrientes-foto.jpg?v=2";
 }
 function bar(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,V=[];
@@ -3344,8 +3360,9 @@ function render(){
     const tag=document.querySelector(".rail.on .tag");if(tag)tag.classList.add("turn-in");
   }
   if(state)save(); // sin partida no se borra lo guardado: así se puede seguir una partida a medias (discard y quit borran a propósito)
-  if(!inGame){YouTube.ocultar();return}
-  entrarCentro();
+  if(!inGame){Letrero.poner();YouTube.ocultar();return}
+  entrarCentro();cancelAnimationFrame(ui.letT);ui.letT=requestAnimationFrame(()=>{ // el ancho del desenfoque es el de sus cartas
+    const m=[...document.querySelectorAll(".rail.on")].map(e=>[e,Math.max(e.querySelector(".row").offsetWidth,e.querySelector(".tag").offsetWidth)]);Letrero.poner();for(const[e,w]of m)e.style.setProperty("--fw",w+"px")});
   // la carta del centro gira hacia el jugador de turno
   const st=document.getElementById("stage");
   if(st&&stageAngle!==ui.angle){st.getBoundingClientRect();st.style.setProperty("--rot",stageAngle+"deg")}
@@ -3373,17 +3390,18 @@ function render(){
   // la carta se da vuelta
   if(state.phase==="reveal"&&!ui.flipDone){
     const el=document.querySelector('[data-anchor="reveal"]');
-    if(el){el.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll(".flipwrap").forEach(x=>x.classList.add("flipped"))))} // en un duelo hay dos
+    const ya=ui.vista===state.card,t0=ya?150:950; // ya: el disco la mostró, así que no vuelve a girar
+    if(ya)document.querySelectorAll(".flipwrap").forEach(x=>x.classList.add("noanim","flipped"));else if(el){el.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll(".flipwrap").forEach(x=>x.classList.add("flipped"))))} // en un duelo hay dos
     ui.flipDone=true;ui.volteo=state.card;ui.corrida=null;
     // si alguien la robó: cuando termina de darse vuelta, vuela hasta la línea del que cantó Hitster
-    if(state.result&&state.result.type!=="active"&&!reduce)setTimeout(errada,950);
+    if(state.result&&state.result.type!=="active"&&!reduce)setTimeout(errada,t0);
     if(state.result&&["active","rival"].includes(state.result.type)){const c=state.card;setTimeout(()=>{if(!state||state.phase!=="reveal"||state.card!==c)return;const f=()=>{if(state&&state.phase==="reveal"&&state.card===c)festejar()};
-      if(state.result.type==="active"&&!rv()&&!state.challenges.length&&!mueve)Anima.tapa(song(c),cur(),f);else f()},950)}
-    const mueve=!!document.querySelector("[data-mueve]");if(mueve){clearTimeout(ui.corrT);ui.corrT=setTimeout(acomodar,reduce?950:1550)}
-    if(ui.extraEspera!=null){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,1500)}
-    if(!ui.stealDone){clearTimeout(ui.stealT);ui.stealT=setTimeout(steal,reduce?1100:mueve?3350:1050)}
+      f()},t0)}
+    const mueve=!!document.querySelector("[data-mueve]");if(mueve){clearTimeout(ui.corrT);ui.corrT=setTimeout(acomodar,reduce?950:t0+600)}
+    if(ui.extraEspera!=null){clearTimeout(extraT);extraT=setTimeout(mostrarExtra,t0+550)}
+    if(!ui.stealDone){clearTimeout(ui.stealT);ui.stealT=setTimeout(steal,reduce?1100:mueve?t0+2400:t0+100)}
     // le cantaron Hitster, pero la había puesto bien
-    if(state.result&&state.result.type==="active"&&state.challenges.length){const c=state.card;setTimeout(()=>{if(state&&state.phase==="reveal"&&state.card===c)zafo()},reduce?0:1050)}
+    if(state.result&&state.result.type==="active"&&state.challenges.length){const c=state.card;setTimeout(()=>{if(state&&state.phase==="reveal"&&state.card===c)zafo()},reduce?0:t0+100)}
   } else if(state.phase==="reveal"&&!ui.stealDone&&!ui.stealT){ui.stealDone=true;render()}
 }
 function errada(){
