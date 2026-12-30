@@ -702,3 +702,5 @@ body.liviano .rail.on::after{backdrop-filter:none;-webkit-backdrop-filter:none;b
 .l-fantasma{animation:l-llega 2s ease-out both,l-fant 8s 2s ease-in-out infinite}@keyframes l-fant{50%{opacity:.5;translate:6px -5px}}
 .l-viento{transform-origin:50% 0;animation:l-llega .9s ease-out both,l-viento 6s ease-in-out infinite}@keyframes l-viento{50%{rotate:.7deg;translate:0 2px}}
 @media (prefers-reduced-motion:reduce){.letrero{animation:none}}
+
+.espdet{width:100%;margin-top:8px}.espdet summary{cursor:pointer;width:max-content;font-size:14px;font-weight:700;color:#fff;padding:8px 0}

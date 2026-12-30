@@ -36,10 +36,11 @@ const Letrero=(()=>{
     if(!o||!en){if(d)d.remove();puesto="";return}
     const p=cur(),k=Math.max(innerWidth/1600,innerHeight/1200),n=p.name.toUpperCase(),x=(innerWidth-1600*k)*centroX()+o.x*k,clave=[f,p.id,n,p.color,innerWidth,innerHeight].join();
     // un lugar libre: si las cartas o el cartel del turno lo tapan prueba más arriba, más abajo o más chico; si no entra, no se muestra
-    const ocup=[...document.querySelectorAll(".rail .row,.rail .tag,.stage>*,.top,.topbar")].map(e=>e.getBoundingClientRect()).filter(r=>r.width&&r.height),pega=(y,e)=>{const w=o.w*k*e*.46,h=o.h*k*e*.46;return y-h<4||x-w<0||x+w>innerWidth||ocup.some(r=>r.left<x+w&&r.right>x-w&&r.top<y+h&&r.bottom>y-h)};
-    const y0=innerHeight-900*k+o.y*k;let y=null,e=1;busca:for(e of[1,.85,.7])for(const b of o.a==="pantalla"||f==="tren"||f==="autocine"?[0,-20,20]:[0,-25,25,-50,50,-80,-110])if(!pega(y0+b*k,e)){y=y0+b*k;break busca}
-    // parado en el celular el dibujo cae atrás de las cartas: busca cualquier hueco de la pantalla
-    if(y===null&&innerHeight>innerWidth)hueco:for(e of [.85,.7,.55])for(let v=50;v<innerHeight-40;v+=12)if(!pega(v,e)){y=v;break hueco}
+    const ocup=[...document.querySelectorAll(".rail .row,.rail .tag,.stage>*,#app button:not(.stage button):not(.rail button)")].map(e=>{const r=e.getBoundingClientRect(),m=e.matches(".rail.on .row")?18:0;return{left:r.left,right:r.right,top:r.top-m,bottom:r.bottom,width:r.width,height:r.height}}).filter(r=>r.width&&r.height),pega=(y,e)=>{const w=o.w*k*e*.46,h=o.h*k*e*.46;return y-h<4||x-w<0||x+w>innerWidth||ocup.some(r=>r.left<x+w&&r.right>x-w&&r.top<y+h&&r.bottom>y-h)};
+    // el lugar libre más cercano al que le toca; antes que quedar lejos, se achica
+    const y0=innerHeight-900*k+o.y*k;let y=null,e=1;
+    for(e of [1,.85,.7,.55]){let mejor=1e9;for(let v=30;v<innerHeight*.8;v+=8){const l=Math.abs(v-y0);if(l<mejor&&!pega(v,e)){mejor=l;y=v}}if(y!==null)break}
+    if(y!==null&&!pega(y0,e))y=y0;
     if(clave!==puesto||!d||!d.isConnected){if(d)d.remove();puesto=clave;d=document.createElement("canvas");d.className="letrero l-"+o.a;const z=Math.min(2,Math.max(1,k*(devicePixelRatio||1)*1.15));d.width=o.w*z;d.height=o.h*z;const q=d.getContext("2d");q.scale(z,z);o.d(q,o.w,o.h,n,p.color);fx.append(d)}
     d.style.display=y===null?"none":"";if(y!==null)d.style.cssText=`left:${x}px;top:${y}px;width:${o.w*k*e}px;height:${o.h*k*e}px`;
   }

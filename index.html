@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#121212">
 <link rel="manifest" href="manifest.webmanifest?v=2">
-<link rel="stylesheet" href="menu.css?v=20261230b">
+<link rel="stylesheet" href="menu.css?v=20261230c">
 <link rel="icon" href="icons/logo.svg?v=2" type="image/svg+xml">
 <link rel="alternate icon" href="icons/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
@@ -554,7 +554,7 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="ranking.js?v=20261228e"></script>
 <script src="menu.js?v=20261228f"></script>
 <script src="anima.js?v=20261230b"></script>
-<script src="letrero.js?v=20261230a"></script>
+<script src="letrero.js?v=20261230b"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -1808,7 +1808,7 @@ function viewSetup(){
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       ${FR()||SONGS.some(s=>s.fr)?`<div class="opt"><label>Idioma de las frases</label><div class="stepper">${[["es","Solo en castellano"],["todos","Todos los idiomas"]].map(([v,t])=>`<button class="btn small ${soloEs()===(v==="es")?"sel":""}" data-act="idioma" data-v="${v}" aria-pressed="${soloEs()===(v==="es")}">${t}</button>`).join("")}</div></div>`:""}
-      <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div>`:""}</div>
+      <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<details class="espdet" ${ui.espAbre?"open":""} ontoggle="ui.espAbre=this.open"><summary>Ver las ${Object.keys(ESP).length} cartas</summary><div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div></details>`:""}</div>
       <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos y las fotos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound, y su gruñido, de reinsamba; puerta, de Iceofdoom. De uso libre: bienvenido69, TheKingOfGeeks360, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius, Nox_Sound, timmyg62, cpark12 y brunoboselli.</p><p style="margin:6px 0 0">La Calle Corrientes es <a href="https://commons.wikimedia.org/wiki/File:Avenida_Corrientes_por_la_noche_-_2025_-_02.jpg" target="_blank" rel="noopener" style="color:inherit">una foto de ProtoplasmaKid</a> en Wikimedia Commons, retocada y animada, con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>.</p><p style="margin:6px 0 0">La Bombonera está armada con dos fotos de Wikimedia Commons, oscurecidas y combinadas: <a href="https://commons.wikimedia.org/wiki/File:Estadio_Alberto_J._Armando_field_night_view.jpg" target="_blank" rel="noopener" style="color:inherit">la cancha de noche</a>, del Ministerio de Cultura de la Nación (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.0</a>), y <a href="https://commons.wikimedia.org/wiki/File:Platea_de_La_Bombonera.jpg" target="_blank" rel="noopener" style="color:inherit">la hinchada</a>, de Lucila Guede (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>). El resultado se comparte con la misma licencia, CC BY-SA 4.0.</p></details></div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
@@ -1994,6 +1994,14 @@ const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"
 function fondosDisp(){return FONDOS}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:FONDOS[0][0]}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
+/* corre el centro de la mesa para que el cartel (el reproductor) quede justo en el medio de la página, si lo de los costados entra */
+function centrarNota(){
+  const st=document.getElementById("stage");if(!st||!geo||!geo.stage.wide||geo.stage.bajo)return;
+  const N=st.querySelectorAll(":scope>.note"),V=[...st.children].map(c=>c.getBoundingClientRect()).filter(r=>r.width);let d=0;
+  if(N.length===1&&V.length>1){const n=N[0].getBoundingClientRect(),y=parseFloat(st.style.translate)||0,al=V.every(r=>r.top<n.bottom&&r.bottom>n.top);if(al){d=innerWidth/2-(n.left+n.width/2)+y;const a=Math.min(...V.map(r=>r.left))-y,b=Math.max(...V.map(r=>r.right))-y;d=Math.max(12-a,Math.min(innerWidth-12-b,d))}}
+  st.style.translate=Math.abs(d)>1?Math.round(d)+"px":"";
+}
+const ojoNota=window.ResizeObserver?new ResizeObserver(centrarNota):null;
 function entrarCentro(){
   const st=document.getElementById("stage");if(!st||!geo)return;
   const hijos=[...st.children].filter(c=>c.offsetHeight);if(!hijos.length)return;
@@ -2128,16 +2136,16 @@ function ponerFondo(f){
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
 // con el celular parado las cartas tapan el medio: en Corrientes la foto se corre para que el Obelisco quede a la izquierda (igual que en el CSS)
 const centroX=()=>fondoPuesto==="corrientes"&&innerWidth<innerHeight*.9?.705:.5;
-let calidad=1; // del dibujo de los fondos: baja sola si el aparato viene trabado
+let lento=0; // 0, 1 o 2: si el aparato viene trabado el fondo se redibuja menos seguido (nunca pierde nitidez)
 function sobreFoto(fx,abajo,dibuja){
   fx.innerHTML=`<svg class="foto-fx" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><g transform="translate(0 300)">${abajo}</g></svg><canvas class="foto-fx"></canvas>`;setTimeout(Letrero.poner);
   const cv=fx.querySelector("canvas"),g=cv.getContext("2d");let w=0,h=0,antes=0;
   let flojo=0,ult=0;
   const paso=ms=>{
     if(!cv.isConnected)return;if(!reduce)requestAnimationFrame(paso);
-    if(ult&&ms-ult<400){flojo+=((ms-ult>25?1:0)-flojo)*.02;if(flojo>.45&&calidad>.45){calidad=calidad>.7?.66:.45;flojo=0;w=0;document.body.classList.toggle("liviano",calidad<.6)}}ult=ms;
-    const tapa=document.querySelector(".anx,.cartel.turno");if(ms-antes<(tapa&&w?tapa.classList.contains("anfin")?70:600:calidad<.6?75:calidad<1?45:28))return;const d=Math.min(.06,(ms-antes)/1000);antes=ms;
-    if(w!==innerWidth||h!==innerHeight){w=innerWidth;h=innerHeight;const e=Math.min(1,1280/w)*calidad;cv.width=w*e;cv.height=h*e}
+    if(ult&&ms-ult<400){flojo+=((ms-ult>25?1:0)-flojo)*.02;if(flojo>.45&&lento<2){lento++;flojo=0;document.body.classList.toggle("liviano",lento>1)}}ult=ms;
+    const tapa=document.querySelector(".anx,.cartel.turno");if(ms-antes<(tapa&&w?tapa.classList.contains("anfin")?70:600:[28,38,48][lento]))return;const d=Math.min(.06,(ms-antes)/1000);antes=ms;
+    if(w!==innerWidth||h!==innerHeight){w=innerWidth;h=innerHeight;const e=Math.min(1,1280/w);cv.width=w*e;cv.height=h*e}
     const k=Math.max(cv.width/1600,cv.height/1200);
     g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);g.setTransform(k,0,0,k,(cv.width-1600*k)*centroX(),cv.height-900*k);dibuja(g,ms/1000,d)};
   return()=>requestAnimationFrame(paso);
@@ -2145,18 +2153,22 @@ function sobreFoto(fx,abajo,dibuja){
 /* personajes filmados: una hoja webp con los cuadros de un movimiento que se repite, en celdas de W x H y col columnas. (ax,ay) es el punto de la celda que se apoya en (x,y).
    luz(q) pinta las luces del lugar en las mismas medidas que el fondo; después se multiplican por la figura, así conserva sus sombras. tapa(q) puede borrar una parte */
 function figura(src,W,H,col,ax,ay){
-  const im=new Image(),hoja=()=>{const c=document.createElement("canvas");c.width=W;c.height=H;return[c,c.getContext("2d")]},[c,q]=hoja(),[e,l]=hoja();const lista=new Promise(r=>{im.onload=r});im.src=src;
-  return{lista,dibuja(g,n,x,y,z,s=1,luz,tapa){if(!im.naturalWidth)return;
-    q.setTransform(1,0,0,1,0,0);q.globalCompositeOperation="source-over";q.clearRect(0,0,W,H);const cel=[im,n%col*W,Math.floor(n/col)*H,W,H,0,0,W,H],lugar=q=>q.setTransform(s/z,0,0,1/z,ax-x*s/z,ay-y/z);q.drawImage(...cel);
-    lugar(l);luz(l);q.globalCompositeOperation="multiply";q.drawImage(e,0,0);q.globalCompositeOperation="destination-in";q.drawImage(...cel);
+  // la hoja se corta una sola vez en cuadros sueltos: usar la hoja entera en cada paso obligaba al navegador a descomprimirla de nuevo y se trababa
+  const cuadros=[],hoja=()=>{const c=document.createElement("canvas");c.width=W;c.height=H;return[c,c.getContext("2d")]},[c,q]=hoja(),[e,l]=hoja();
+  const lista=(async()=>{const im=await createImageBitmap(await(await fetch(src)).blob()),n=col*Math.round(im.height/H);for(let i=0;i<n;i++)cuadros[i]=await createImageBitmap(im,i%col*W,Math.floor(i/col)*H,W,H);im.close()})().catch(()=>{});
+  return{lista,dibuja(g,n,x,y,z,s=1,luz,tapa){const cel=cuadros[n];if(!cel)return;
+    q.setTransform(1,0,0,1,0,0);q.globalCompositeOperation="source-over";q.clearRect(0,0,W,H);const lugar=q=>q.setTransform(s/z,0,0,1/z,ax-x*s/z,ay-y/z);q.drawImage(cel,0,0);
+    lugar(l);luz(l);q.globalCompositeOperation="multiply";q.drawImage(e,0,0);q.globalCompositeOperation="destination-in";q.drawImage(cel,0,0);
     if(tapa){lugar(q);q.globalCompositeOperation="destination-out";tapa(q)}
     this.otra(g,x,y,z,s)},otra(g,x,y,z,s){g.save();g.translate(x,y);g.scale(z*s,z);g.drawImage(c,-ax,-ay);g.restore()}};
 }
+/* cuántos cuadros de la caminata avanzar: si va casi uno por dibujo, siempre uno justo (si no, cada tanto se repite uno y parece que se traba) */
+const parejo=(resto,p)=>p>.72&&p<1.5?1:resto+p;
 /* alguien que cruza de xa a xb cada tanto y vuelve para el otro lado: avanza av por cuadro, justo lo que retrocede el pie apoyado, así no patina */
 function cruce(N,cps,av,xa,xb,falta,espera){
   let x=null,s=1,n=0,resto=0;
   return{pasa(d){if(x===null){if((falta-=d)>0)return null;x=s>0?xa:xb}
-      for(resto+=d*cps;resto>=1;resto--){n=(n+1)%N;x+=av*s}
+      for(resto=parejo(resto,d*cps);resto>=1;resto--){n=(n+1)%N;x+=av*s}
       if(x<xa||x>xb){x=null;s=-s;falta=espera*(1+Math.random()*.7);return null}return{x,s,n}},
     ya(px,ps=1){x=px;s=ps;falta=espera}};
 }
@@ -2345,28 +2357,32 @@ function halloween(fx){
   });
   fan.onload=bic.onload=fra.onload=listo;fra.src="fondos/halloween-frankenstein.webp?v=1";fan.src="fondos/halloween-fantasmas.webp?v=1";bic.src="fondos/halloween-bichos.webp?v=1";
 }
+// un haz de reflector ya dibujado: después solo se gira y se estira, que es mucho más liviano que pintarlo en cada cuadro
+function haz(c,a,b){const h=document.createElement("canvas");h.width=120;h.height=256;const q=h.getContext("2d"),l=q.createLinearGradient(0,0,0,256);l.addColorStop(0,`rgba(${c},${a})`);l.addColorStop(.4,`rgba(${c},${b})`);l.addColorStop(1,`rgba(${c},0)`);q.fillStyle=l;q.globalCompositeOperation="lighter";for(const w of[.035,.05,.065,.08,.095,.11,.125,.14]){const k=60*w/.15;q.beginPath();q.moveTo(58,0);q.lineTo(62,0);q.lineTo(60+k,256);q.lineTo(60-k,256);q.fill()}return h}
 function recital(fx){
-  const sen=Math.sin,im=new Image(),W=1600,H=550,lienzo=()=>{const c=document.createElement("canvas");c.width=W;c.height=H+20;return[c,c.getContext("2d")]},[sal,qs]=lienzo(),[mec,qm]=lienzo();
+  const sen=Math.sin,im=new Image();
   const C=["176,77,255","47,190,240","255,170,70","255,80,165"];
   // cada luz: x, y, ángulo (0 = para arriba), cuánto barre, largo, velocidad, color
   const L=[[205,212,-22,20,620,.5,0],[300,205,10,18,640,.43,1],[1300,205,-10,18,640,.47,2],[1395,212,22,20,620,.4,3],[135,600,-14,22,760,.37,3],[330,592,-30,24,720,.52,2],[1270,592,30,24,720,.45,0],[1465,600,14,22,760,.41,1],
     [510,285,205,16,520,.6,1],[1090,285,155,16,520,.56,3],[690,285,190,22,480,.48,0],[910,285,170,22,480,.53,2]];
-  // el público es una foto: salta en ola (franjas verticales) y mece los brazos (franjas de arriba)
-  const gente=(t,f,alto,sombra)=>{qs.clearRect(0,0,W,H+20);for(let x=0;x<W;x+=8)qs.drawImage(im,x,0,8,H,x,10-alto*Math.abs(sen(t*2.9+f+sen(x*.0052+f)*1.5+x*.0031)),8,H);
-    qm.clearRect(0,0,W,H+20);const v=sen(t*1.45+f)*13;for(let y=0;y<200;y+=5)qm.drawImage(sal,0,y,W,5,Math.round(v*(1-y/200)*(1-y/200)*4)/4,y,W,5);qm.drawImage(sal,0,200,W,H-180,0,200,W,H-180);qm.globalCompositeOperation="source-atop";qm.fillStyle=`rgba(6,4,16,${sombra})`;qm.fillRect(0,0,W,H+20);qm.globalCompositeOperation="source-over";return mec};
+  // el público es una foto: salta en ola (franjas verticales) y mece los brazos (franjas de arriba). Cada fila se arma en el tamaño en que se ve (e), no más grande
+  const haces=C.map(c=>haz(c,.085,.04)),fila=e=>{const W=1600*e,H=550*e,A=20*e,lienzo=()=>{const c=document.createElement("canvas");c.width=W;c.height=H+A;return[c,c.getContext("2d")]},[foto,qf]=lienzo(),[sal,qs]=lienzo(),[mec,qm]=lienzo();let lista=false;
+    return(t,f,alto,sombra)=>{if(!lista){lista=true;qf.imageSmoothingQuality="high";qf.drawImage(im,0,0,W,H);qf.globalCompositeOperation="source-atop";qf.fillStyle=`rgba(6,4,16,${sombra})`;qf.fillRect(0,0,W,H);
+      }
+      qs.clearRect(0,0,W,H+A);for(let x=0;x<W;x+=16){const X=x/e;qs.drawImage(foto,x,0,16,H,x,A/2-alto*e*Math.abs(sen(t*2.9+f+sen(X*.0052+f)*1.5+X*.0031)),16,H)}
+      qm.clearRect(0,0,W,H+A);const v=sen(t*1.45+f)*13*e,Y=Math.round(200*e),p=4;for(let y=0;y<Y;y+=p)qm.drawImage(sal,0,y,W,p,v*(1-y/Y)*(1-y/Y),y,W,p);qm.drawImage(sal,0,Y,W,H+A-Y,0,Y,W,H+A-Y);return mec}},atras=fila(.5),delante=fila(.8);
   im.onload=sobreFoto(fx,"",(g,t)=>{
     g.globalCompositeOperation="lighter";
     const golpe=Math.abs(sen(t*1.45))**6,fondo=(c,a)=>{const l=g.createRadialGradient(800,520,30,800,520,640);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(160,-120,1280,750)};
     C.forEach((c,i)=>{const a=Math.max(0,sen(t*.35+i*1.571));if(a>.02)fondo(c,a*(.2+.12*golpe))});
     L.forEach(([x,y,an,ba,la,ve,co],i)=>{
       const a=.62+.38*sen(t*.9+i*1.9),r=(an+ba*sen(t*ve+i*2.3))*Math.PI/180,c=C[(co+Math.floor(t/9))%4];g.save();g.translate(x,y);g.rotate(r);
-      const l=g.createLinearGradient(0,0,0,-la);l.addColorStop(0,`rgba(${c},${(.085*a).toFixed(3)})`);l.addColorStop(.4,`rgba(${c},${(.04*a).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;
-      for(const b of[.035,.05,.065,.08,.095,.11,.125,.14]){g.beginPath();g.moveTo(-5,0);g.lineTo(5,0);g.lineTo(5+la*b,-la);g.lineTo(-5-la*b,-la);g.fill()}
+      g.globalAlpha=a;g.scale(1,-1);g.drawImage(haces[(co+Math.floor(t/9))%4],-la*.15,0,la*.3,la);g.scale(1,-1);g.globalAlpha=1;
       const p=g.createRadialGradient(0,0,0,0,0,34);p.addColorStop(0,`rgba(255,255,255,${(.9*a).toFixed(3)})`);p.addColorStop(.18,`rgba(${c},${(.65*a).toFixed(3)})`);p.addColorStop(1,`rgba(${c},0)`);g.fillStyle=p;g.fillRect(-34,-34,68,68);g.restore()});
     g.globalCompositeOperation="source-over";
     // la fila de atrás, más chica y espejada, y la de adelante
-    const at=gente(t,2.1,8,.52);g.drawImage(at,-196,582,996,356);g.save();g.translate(1600,0);g.scale(-1,1);g.drawImage(at,-196,582,996,356);g.restore();
-    g.drawImage(gente(t,0,11,.24),-24,638,1648,587);
+    const at=atras(t,2.1,8,.52);g.drawImage(at,-196,582,996,356);g.save();g.translate(1600,0);g.scale(-1,1);g.drawImage(at,-196,582,996,356);g.restore();
+    g.drawImage(delante(t,0,11,.24),-24,638,1648,587);
   });im.src="fondos/recital-publico.webp?v=1";
 }
 function fxNoel(){
@@ -2673,6 +2689,8 @@ function luna(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,tierra=new Image(),astro=new Image(),mar=new Image(),suave=(v,a=0,b=1)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)},parada=()=>innerWidth<innerHeight*.9,techo=()=>900-innerHeight/Math.max(innerWidth/1600,innerHeight/1200); // techo: hasta dónde se ve de la foto
   // las estrellas van de las lomas para arriba (en el medio el horizonte baja)
   const piso=x=>x>740&&x<960?430:x>560&&x<1060?395:360,E=[...Array(230)].map(()=>{const x=R()*1600,b=R();return{x,y:-300+R()*(piso(x)+300),r:.45+b*b*b*1.7,a:.25+b*.6,f:R()*7,v:.3+R()*1.1,c:["#FFFFFF","#FFFFFF","#CFE0FF","#FFE9CF"][Math.floor(R()*4)]}});
+  // el borde de las lomas de la izquierda, medido en la foto cada 20 px desde x=120
+  const cielo=new Path2D("M-400 -900V398");[387,381,377,373,373,376,376,374,376,382,387,392,392,389,390,394,399,403,405,403,403,404,408,413,417,422,428,433,438,437,436,438,440,443].forEach((y,i)=>cielo.lineTo(120+i*20,y+1.5));cielo.lineTo(2000,445);cielo.lineTo(2000,-900);cielo.closePath();
   let paseo=null,prox=9,turno=0,sat=null,proxS=16,ini=0;
   // va: 0 cruza de izquierda a derecha; 1 se asoma por la derecha, saluda y se va para arriba
   const sale=(va,t)=>{const p=parada();paseo={va,t0:t,dur:va?17:p?20:30,p,y:techo()+(p?70+R()*110:190+R()*130),f:R()*7}};
@@ -2725,8 +2743,8 @@ function luna(fx){
     if(!sat&&t>proxS)sat={x:1650,y:-230+R()*330,k:.05+R()*.16};
     if(sat){sat.x-=46*d;const y=sat.y+(1650-sat.x)*sat.k;if(sat.x<-40||y>340){sat=null;proxS=t+30+R()*35}else if((sat.x-X)**2+(y-Y)**2>(r+6)**2){g.globalAlpha=.35+.55*Math.max(0,sen(t*3.4))**6;g.fillStyle="#fff";g.beginPath();g.arc(sat.x,y,1.7,0,6.3);g.fill()}}
     // la Tierra, con el resplandor celeste de la atmósfera
-    g.globalAlpha=1;const h=g.createRadialGradient(X,Y,r*.96,X,Y,r*1.75);h.addColorStop(0,`rgba(110,170,255,${(.34+.04*sen(t*.4)).toFixed(3)})`);h.addColorStop(.22,"rgba(90,150,255,.11)");h.addColorStop(1,"rgba(80,140,255,0)");g.fillStyle=h;g.fillRect(X-r*1.8,Y-r*1.8,r*3.6,r*3.6);
-    g.save();g.translate(X,Y);g.rotate(.3);g.drawImage(tierra,-r,-r,r*2,r*2);g.restore();
+    g.globalAlpha=1;g.save();g.clip(cielo);const h=g.createRadialGradient(X,Y,r*.96,X,Y,r*1.75);h.addColorStop(0,`rgba(110,170,255,${(.34+.04*sen(t*.4)).toFixed(3)})`);h.addColorStop(.22,"rgba(90,150,255,.11)");h.addColorStop(1,"rgba(80,140,255,0)");g.fillStyle=h;g.fillRect(X-r*1.8,Y-r*1.8,r*3.6,r*3.6);
+    g.save();g.translate(X,Y);g.rotate(.3);g.drawImage(tierra,-r,-r,r*2,r*2);g.restore();g.restore();
     if(!reduce){platito(g,t);astronauta(g,t)}roca(g,reduce?-1:t);
   });
   let faltan=3;tierra.onload=astro.onload=mar.onload=()=>{if(!--faltan)arranca()};tierra.src="fondos/luna-tierra.webp?v=1";astro.src="fondos/luna-astronauta.webp?v=1";mar.src="fondos/luna-marciano.webp?v=1";
@@ -3128,7 +3146,7 @@ function clientesBar(){
   return{ya(px){entra();if(px!=null)x=TAZA-Math.round((TAZA-px)/(N*AV))*N*AV},dibuja(g,t,d){
     g.save();if(innerWidth<innerHeight*.9){g.translate(640,846);g.scale(.57,.57);g.translate(-C,-PISO)}
     if(x===null&&(falta-=d)<0)entra();
-    if(x!==null){for(resto+=d*24;resto>=1;resto--){if(modo===1){if(++n>=121){modo=2;n=0}else if(n===70)cafe=.001}else{n++;x+=AV;if(modo===0&&x>=TAZA-.01){x=TAZA;modo=1;n=0}else n%=N}}
+    if(x!==null){for(resto=modo===1?resto+d*24:parejo(resto,d*24);resto>=1;resto--){if(modo===1){if(++n>=121){modo=2;n=0}else if(n===70)cafe=.001}else{n++;x+=AV;if(modo===0&&x>=TAZA-.01){x=TAZA;modo=1;n=0}else n%=N}}
       if(x>1850){x=null;falta=34+Math.random()*22}else{sombraPiso(g,x+22,MOZO-4,92,13,.6);(modo===1?sirve:anda).dibuja(g,n,x,MOZO,1.477,1,luz,x<470?q=>q.fill(delante):null)}}
     sombraPiso(g,C-10,PISO-8,270,22,.62);par.dibuja(g,Math.floor(t*12)%59,C,PISO,1.539,1,luz);
     if(cafe){const c=cafe+=d,a=Math.min(1,c/.5,(46-c)/3);if(a<=0||(modo===1&&x!==null&&n<70&&c>9))cafe=0;else{taza(g,TAZA,a);
@@ -3252,8 +3270,9 @@ function bar(fx){
 function boliche(fx){
   const sen=Math.sin,cos=Math.cos,PI=Math.PI,azar=n=>{const v=sen(n*127.1+31.7)*43758.5453;return v-Math.floor(v)},carga=u=>new Promise(r=>{const m=new Image();m.onload=()=>r(m);m.src=u});
   const C=[[255,62,165],[47,200,235],[255,176,50],[150,88,255],[40,220,120]],FY=413.5,Y=[912,816,748,702,667,640,618,601,587,575];
-  const lienzo=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return[c,c.getContext("2d",{willReadFrequently:w===160})]},[pi,p]=lienzo(1600,328),[br,b]=lienzo(40,11);
+  const lienzo=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return[c,c.getContext("2d",{willReadFrequently:w===160})]},[pi,p]=lienzo(800,164),[ba,bq]=lienzo(800,164),[br,b]=lienzo(40,11);
   const pintas=[[255,244,235],...C].map(c=>{const[l,q]=lienzo(48,48),r=q.createRadialGradient(24,24,0,24,24,24);for(const[s,a]of[[0,1],[.45,.8],[.7,.25],[1,0]])r.addColorStop(s,`rgba(${c},${a})`);q.fillStyle=r;q.fillRect(0,0,48,48);return l});
+  const haces=C.map(c=>haz(c,.075,.035));let vuelta=0;
   // la pista: cada tanto cambia el dibujo (damero, anillos, diagonales, al azar) y las baldosas pasan de un color al otro
   const color=(c,f,n)=>{const d=((n%4)+4)%4,k=d===0?(c+f)%2*2+n:d===1?Math.floor(Math.max(Math.abs(c-4.5),Math.abs(f-3)))+n:d===2?c+f+n:Math.floor(azar(c*13+f*7+n)*5);
     const q=C[((k%5)+5)%5],l=.5+.5*azar(c+f*11+n*3);return[q[0]*l,q[1]*l,q[2]*l]};
@@ -3263,27 +3282,26 @@ function boliche(fx){
   // las pintitas de luz que tira la bola por el piso, las paredes y el techo
   const motas=[];for(let k=0;k<110;k++)motas.push([azar(k)*2*PI,(azar(k+300)-.62)*1.9,azar(k+600)]);
   // una pareja baila en la pista: las luces de color les van pasando por arriba y se reflejan en el piso
-  const cel=()=>innerWidth<innerHeight*.9,chico=cel(),par=chico?figura("fondos/boliche-pareja.webp?v=2",272,352,12,132,333):figura("fondos/boliche-pareja-g.webp?v=1",336,435,12,163,411.5);
+  const cel=()=>innerWidth<innerHeight*.9,par=figura("fondos/boliche-pareja.webp?v=2",272,352,12,132,333);
   Promise.all([carga("fondos/boliche-foto.jpg?v=1"),carga("fondos/boliche-bola.webp?v=1"),par.lista]).then(([foto,bola])=>{
-    const[,m]=lienzo(160,160);m.drawImage(bola,0,0);const px=m.getImageData(0,0,160,160).data;
+    bq.drawImage(foto,0,1090,2000,410,0,0,800,164);const[,m]=lienzo(160,160);m.drawImage(bola,0,0);const px=m.getImageData(0,0,160,160).data;
     sobreFoto(fx,"",(g,t)=>{
       const techo=Math.min(0,900-innerHeight/Math.max(innerWidth/1600,innerHeight/1200)),BY=128+techo; // en pantallas más cuadradas la bola sube, así no la tapa el panel
       const tr=t/3.2,n=Math.floor(tr),mez=Math.min(1,(tr-n)*4);
-      p.globalCompositeOperation="source-over";p.clearRect(0,0,1600,328);p.save();p.beginPath();p.moveTo(0,140);p.lineTo(392,3);p.lineTo(1208,3);p.lineTo(1600,140);p.lineTo(1600,328);p.lineTo(0,328);p.clip();
+      if(vuelta++%3===0){p.setTransform(.5,0,0,.5,0,0);p.globalCompositeOperation="source-over";p.clearRect(0,0,1600,328);p.save();p.beginPath();p.moveTo(0,140);p.lineTo(392,3);p.lineTo(1208,3);p.lineTo(1600,140);p.lineTo(1600,328);p.lineTo(0,328);p.clip();
       for(let f=0;f<9;f++)for(let c=0;c<10;c++){const y1=Y[f],y0=Y[f+1],a1=.545*(y1-FY),a0=.545*(y0-FY),x=c-5;if(800+(x+1)*a0<0&&800+(x+1)*a1<0||800+x*a0>1600)continue;
         const u=color(c,f,n-1),v=color(c,f,n),l=.86+.14*sen(t*1.9+c*.7+f*.9);p.fillStyle=`rgb(${u.map((q,i)=>(q+(v[i]-q)*mez)*l|0)})`;
         p.beginPath();p.moveTo(800+x*a0,y0-572);p.lineTo(800+(x+1)*a0+.6,y0-572);p.lineTo(800+(x+1)*a1+.6,y1-571.4);p.lineTo(800+x*a1,y1-571.4);p.fill()}
       b.clearRect(0,0,40,11);b.drawImage(pi,0,4,40,7);
-      p.globalCompositeOperation="multiply";p.drawImage(foto,0,1090,2000,410,0,0,1600,328);p.restore();
-      g.drawImage(pi,0,572);g.globalCompositeOperation="lighter";g.globalAlpha=.16;g.drawImage(br,0,372,1600,517);g.globalAlpha=1;
+      p.globalCompositeOperation="multiply";p.drawImage(ba,0,0,1600,328);p.restore()}
+      g.drawImage(pi,0,572,1600,328);g.globalCompositeOperation="lighter";g.globalAlpha=.16;g.drawImage(br,0,372,1600,517);g.globalAlpha=1;
       // reflectores que barren la pista
       lamp.forEach(([x,y,co],i)=>{const c=C[(co+Math.floor(t/12.8))%5],a=.6+.4*sen(t*.8+i*2.1),la=700-y*.5,r=(x<800?-1:1)*.42+sen(t*.42+i*1.7)*.3;g.save();g.translate(x,y+8);g.rotate(r);
-        const l=g.createLinearGradient(0,0,0,la);l.addColorStop(0,`rgba(${c},${(.075*a).toFixed(3)})`);l.addColorStop(.45,`rgba(${c},${(.035*a).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;
-        for(const w of[.035,.05,.065,.08,.095,.11,.125,.14]){g.beginPath();g.moveTo(-5,0);g.lineTo(5,0);g.lineTo(5+la*w,la);g.lineTo(-5-la*w,la);g.fill()}
+        g.globalAlpha=a;g.drawImage(haces[(co+Math.floor(t/12.8))%5],-la*.15,0,la*.3,la);g.globalAlpha=1;
         const h=g.createRadialGradient(0,0,0,0,0,26);h.addColorStop(0,`rgba(255,255,255,${(.85*a).toFixed(3)})`);h.addColorStop(.2,`rgba(${c},${(.6*a).toFixed(3)})`);h.addColorStop(1,`rgba(${c},0)`);g.fillStyle=h;g.fillRect(-26,-26,52,52);g.restore()});
       g.globalCompositeOperation="source-over";
-      {const[PX,PY,PZ]=cel()?[628,834,1]:[1336,892,2.3],n120=Math.floor(t*24)%120,i=Math.floor(t/2.4),m=Math.min(1,(t/2.4-i)*3),mix=k=>{const a=C[(i+k)%5],b=C[(i+k+1)%5];return a.map((v,j)=>v+(b[j]-v)*m|0).join()},luz=q=>{velo(q,"#4A4258");foco(q,PX-160*PZ,PY-265*PZ,345*PZ,mix(0),.95);foco(q,PX+165*PZ,PY-245*PZ,345*PZ,mix(2),.95);foco(q,PX,PY+40,175*PZ,mix(1),.7)};
-        sombraPiso(g,PX,PY-4,125*PZ,16*PZ,.6);par.dibuja(g,n120,PX,PY,PZ*(chico?1:272/336),1,luz);g.save();g.globalAlpha=.2;g.translate(0,PY*2-6);g.scale(1,-1);par.otra(g,PX,PY,PZ*(chico?1:272/336),1);g.restore()}
+      {const[PX,PY,PZ]=cel()?[628,770,.8]:[1372,706,.94],n120=Math.floor(t*24)%120,i=Math.floor(t/2.4),m=Math.min(1,(t/2.4-i)*3),mix=k=>{const a=C[(i+k)%5],b=C[(i+k+1)%5];return a.map((v,j)=>v+(b[j]-v)*m|0).join()},luz=q=>{velo(q,"#4A4258");foco(q,PX-160*PZ,PY-265*PZ,345*PZ,mix(0),.95);foco(q,PX+165*PZ,PY-245*PZ,345*PZ,mix(2),.95);foco(q,PX,PY+40,175*PZ,mix(1),.7)};
+        sombraPiso(g,PX,PY-4,125*PZ,16*PZ,.6);par.dibuja(g,n120,PX,PY,PZ,1,luz);g.save();g.globalAlpha=.2;g.translate(0,PY*2-6);g.scale(1,-1);par.otra(g,PX,PY,PZ,1);g.restore()}
       g.globalCompositeOperation="lighter";
       const gira=t*.32;
       for(const[an,el,z]of motas){
@@ -3298,7 +3316,7 @@ function boliche(fx){
       for(const[la,lo,an,j1,j2]of espejos){
         const o=((lo+gira)%(2*PI)+2*PI)%(2*PI)-PI;if(Math.abs(o)>PI/2+an*.5)continue;const lim=q=>Math.max(-PI/2,Math.min(PI/2,q)),h=PI/N/2,x0=sen(lim(o-an*.88)),x1=sen(lim(o+an*.88)),t0=la-h*.86,t1=la+h*.86,c0=cos(t0)*BR,c1=cos(t1)*BR,y0=BY+sen(t0)*BR,y1=BY+sen(t1)*BR;
         const sx=Math.max(0,Math.min(159,80+78*(sen(o)*cos(la)+j1*.34)|0)),sy=Math.max(0,Math.min(159,80+78*(sen(la)+j2*.3)|0)),q=(sy*160+sx)*4,borde=.45+.55*Math.sqrt(Math.max(0,cos(o)*cos(la)));
-        g.fillStyle=`rgb(${px[q]*borde*1.1|0},${px[q+1]*borde*1.1|0},${px[q+2]*borde*1.15|0})`;g.beginPath();g.moveTo(BX+x0*c0,y0);g.lineTo(BX+x1*c0,y0);g.lineTo(BX+x1*c1,y1);g.lineTo(BX+x0*c1,y1);g.fill();
+        g.fillStyle=`rgb(${px[q]*borde*1.1|0},${px[q+1]*borde*1.1|0},${px[q+2]*borde*1.15|0})`;const cm=(c0+c1)/2;g.fillRect(BX+x0*cm,y0,(x1-x0)*cm,y1-y0);
         const bri=sen((o+j1*3)*9+j2*20);if(j1>.34&&bri>.9)brillos.push([BX+sen(o)*cos(la)*BR,(y0+y1)/2,(bri-.9)*10])}
       g.globalCompositeOperation="lighter";
       for(const[x,y,a]of brillos){const e=g.createRadialGradient(x,y,0,x,y,15);e.addColorStop(0,`rgba(255,255,255,${(.95*a).toFixed(2)})`);e.addColorStop(.2,`rgba(230,220,255,${(.35*a).toFixed(2)})`);e.addColorStop(1,"rgba(200,190,255,0)");g.fillStyle=e;g.fillRect(x-15,y-15,30,30);
@@ -3361,7 +3379,7 @@ function render(){
   }
   if(state)save(); // sin partida no se borra lo guardado: así se puede seguir una partida a medias (discard y quit borran a propósito)
   if(!inGame){Letrero.poner();YouTube.ocultar();return}
-  entrarCentro();cancelAnimationFrame(ui.letT);ui.letT=requestAnimationFrame(()=>{ // el ancho del desenfoque es el de sus cartas
+  entrarCentro();centrarNota();if(ojoNota){ojoNota.disconnect();document.querySelectorAll("#stage>*").forEach(e=>ojoNota.observe(e))}cancelAnimationFrame(ui.letT);ui.letT=requestAnimationFrame(()=>{ // el ancho del desenfoque es el de sus cartas
     const m=[...document.querySelectorAll(".rail.on")].map(e=>[e,Math.max(e.querySelector(".row").offsetWidth,e.querySelector(".tag").offsetWidth)]);Letrero.poner();for(const[e,w]of m)e.style.setProperty("--fw",w+"px")});
   // la carta del centro gira hacia el jugador de turno
   const st=document.getElementById("stage");
