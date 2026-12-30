@@ -276,6 +276,7 @@ body .pile-n{color:var(--m-mu)}
 body .stage .btn,body .sheet .btn{background:var(--m-s2);border:1px solid #3a3a3a;color:var(--m-tx);box-shadow:none;font-weight:700}
 body .stage .btn:not(:disabled):hover,body .sheet .btn:not(:disabled):hover{background:var(--m-s3)}
 body .stage .btn.dark,body .stage .btn.sel{background:var(--m-g);border-color:var(--m-g);color:var(--m-gi)}
+body .stage .btn.dark:not(:disabled):hover,body .stage .btn.sel:not(:disabled):hover{background:#3BE477;border-color:#3BE477} /* siempre verde, también con el mouse encima */
 body .stage .btn .cost{color:#9a9a9a}
 body .hitster{background:var(--m-g);color:var(--m-gi);font-family:var(--m-f);box-shadow:0 0 0 4px rgba(30,215,96,.18),0 8px 22px rgba(0,0,0,.5)}
 body .quit{background:rgba(36,36,36,.85);color:var(--m-tx);border:1px solid rgba(255,255,255,.08)}
@@ -701,6 +702,12 @@ body.liviano .rail.on::after{backdrop-filter:none;-webkit-backdrop-filter:none;b
 .l-brasa{animation:l-llega 1s ease-out both,l-brasa 2.6s 1s ease-in-out infinite}@keyframes l-brasa{30%{opacity:.8}55%{opacity:.95}75%{opacity:.72}}
 .l-fantasma{animation:l-llega 2s ease-out both,l-fant 8s 2s ease-in-out infinite}@keyframes l-fant{50%{opacity:.5;translate:6px -5px}}
 .l-viento{transform-origin:50% 0;animation:l-llega .9s ease-out both,l-viento 6s ease-in-out infinite}@keyframes l-viento{50%{rotate:.7deg;translate:0 2px}}
+.letrero.atras{z-index:-1} /* pasa por detrás de lo que se dibuja encima de la foto */
 @media (prefers-reduced-motion:reduce){.letrero{animation:none}}
 
 .espdet{width:100%;margin-top:8px}.espdet summary{cursor:pointer;width:max-content;font-size:14px;font-weight:700;color:#fff;padding:8px 0}
+
+/* duelo: el rival en grande, las demás líneas apagadas */
+body .rail.lejos{opacity:.28;transition:opacity .4s}body .rail.fuera{visibility:hidden}
+body .rail.riv{z-index:4}
+body .rail.riv button.slot.hot{color:#fff;border-color:color-mix(in srgb,var(--pc) 55%,#fff);background:color-mix(in srgb,var(--pc) 38%,rgba(255,255,255,.08))}
