@@ -310,9 +310,16 @@ const Ranking = (() => {
   }
   const corona = n => campeon() && clave(n) === clave(campeon()) ? '<svg class="cor" viewBox="0 0 24 18" role="img" aria-label="Campeón vigente"><path d="M2 4.5 7 9l5-8 5 8 5-4.5-2 9.5H4z" fill="#FFC93C" stroke="#8A5A00" stroke-width="1" stroke-linejoin="round"/><path d="M4 15.2h16v2H4z" fill="#E8A317"/><circle cx="12" cy="10.5" r="1.5" fill="#E23D4B"/></svg>' : "";
 
+  /* las coronas de Año Nuevo: quién ganó la última partida antes de las 12 (hora de Buenos Aires) y quién la primera de después */
+  function coronasAnio(a, P = Object.values(datos().partidas)) {
+    const c = new Date(Date.UTC(a, 0, 1, 3)).toISOString(), f = new Date(Date.UTC(a + 1, 0, 1, 3)).toISOString(), g = p => ((p.jugadores || []).find(j => j.gano && !porDefecto(j.nombre)) || {}).nombre;
+    const L = P.filter(p => p.fecha && g(p)).sort((x, y) => String(x.fecha) < String(y.fecha) ? -1 : 1), antes = L.filter(p => p.fecha < c), desp = L.filter(p => p.fecha >= c && p.fecha < f);
+    return { ultimo: antes.length ? g(antes[antes.length - 1]) : null, primero: desp.length ? g(desp[0]) : null, primeras: desp.length };
+  }
+
   function mazosJugados() { return [...new Set(Object.values(datos().partidas).map(p => grupo(p.mazo)))]; }
   function partidas() { return Object.keys(datos().partidas).length; }
 
-  return { campeon, corona, ponerCara, caraURL, NCARAS, registrar, guardarPartida, guardarCampeonato, campeonatos, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
+  return { campeon, corona, coronasAnio, ponerCara, caraURL, NCARAS, registrar, guardarPartida, guardarCampeonato, campeonatos, archivar, archivado, sincronizar, usuarios, tabla, records, logros, mazosJugados, partidas, clave, foto, ponerFoto, sticker, video, videoTam, acompanantes, fotoLocal: n => !!local(n), fotoDelJuego: n => !!deJuego(n), delJuego: () => Object.values(comp).filter(c => c.foto).map(c => c.nombre),
     online: () => !!DB_URL, estado: () => estado, alCambiar: f => avisos.add(f) };
 })();

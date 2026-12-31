@@ -711,3 +711,11 @@ body.liviano .rail.on::after{backdrop-filter:none;-webkit-backdrop-filter:none;b
 body .rail.lejos{opacity:.28;transition:opacity .4s}body .rail.fuera{visibility:hidden}
 body .rail.riv{z-index:4}
 body .rail.riv button.slot.hot{color:#fff;border-color:color-mix(in srgb,var(--pc) 55%,#fff);background:color-mix(in srgb,var(--pc) 38%,rgba(255,255,255,.08))}
+
+/* noche de Año Nuevo (fiesta.js) */
+.cuenta10 small{display:block;margin-top:.5em;font-size:min(4.2vh,4.4vw);font-weight:700;line-height:1.4;color:#fff}
+.fuegos-todo{position:fixed;inset:0;width:100%;height:100%;z-index:55;pointer-events:none;mix-blend-mode:screen;transition:opacity 2s}
+.esprev.primera{--e:#7A2F8F}.esprev .prim{flex:none;font-style:normal;font-weight:900;font-size:17px;color:#2A1A05;background:linear-gradient(160deg,#FFE9A6,#E0A93A);border-radius:10px;padding:9px 8px}
+#predicciones{display:contents}.pred input,.pred textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:inherit;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px 12px;margin:0 0 10px;resize:vertical}.pred ::placeholder{color:inherit;opacity:.55}
+.preds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.preds span{background:rgba(255,255,255,.1);border-radius:99px;padding:5px 12px;font-size:14px}
+.predl{display:grid;gap:10px}.predl>div{background:rgba(255,255,255,.07);border-radius:12px;padding:10px 14px}.predl p{margin:4px 0 0;overflow-wrap:anywhere;white-space:pre-wrap}

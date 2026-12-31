@@ -194,10 +194,13 @@ const Menu = (() => {
   /* historial de campeonatos: quién ganó cada uno, y cuántos lleva cada persona */
   function campeonesHTML() {
     const L = Ranking.campeonatos(), y = a => a.join(", ").replace(/, (?=[^,]*$)/, " y "), quienes = x => x.miembros || [x.nombre], T = new Map();
-    if (!L.length) return '<p class="m-vacio">Todavía no hay campeones. Cuando terminen un campeonato, aparece acá con la fecha y la tabla.</p>';
+    const f = faltaAnio(horaAnio()), hoy = f.ms ? f.anio - 1 : f.anio; let anios = "";
+    for (let a = hoy; a >= 2027; a--) { const c = Ranking.coronasAnio(a), it = (n, t) => n ? `<div class="m-rec m-ctit">${avatar(n)}<span><b>${esc(n)}</b><em>👑 ${t}</em></span></div>` : ""; anios += it(c.primero, "Primer campeón de " + a) + it(c.ultimo, "Último campeón de " + (a - 1)); }
+    if (anios) anios = `<div class="m-lbl">Coronas de Año Nuevo</div><div class="m-fila">${anios}</div>`;
+    if (!L.length) return anios + '<p class="m-vacio">Todavía no hay campeones. Cuando terminen un campeonato, aparece acá con la fecha y la tabla.</p>';
     L.forEach(c => c.tabla.filter(x => x.puesto === 1).flatMap(quienes).forEach(n => { const k = Ranking.clave(n), t = T.get(k) || { n, v: 0 }; t.v++; T.set(k, t); }));
     const top = [...T.values()].sort((a, b) => b.v - a.v || a.n.localeCompare(b.n, "es"));
-    return `<div class="m-lbl">Campeonatos ganados</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${top.map(t => `<div class="m-rec m-ctit">${avatar(t.n)}<span><b>${esc(t.n)}</b><em>🏆 ${t.v} ${t.v === 1 ? "campeonato" : "campeonatos"}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>
+    return anios + `<div class="m-lbl">Campeonatos ganados</div><div class="m-hsw"><button class="m-hsa m-izq" data-m="flecha" data-v="-1" aria-label="Ver los anteriores">${IC.izq}</button><div class="m-fila">${top.map(t => `<div class="m-rec m-ctit">${avatar(t.n)}<span><b>${esc(t.n)}</b><em>🏆 ${t.v} ${t.v === 1 ? "campeonato" : "campeonatos"}</em></span></div>`).join("")}</div><button class="m-hsa m-der" data-m="flecha" data-v="1" aria-label="Ver más">${IC.der}</button></div>
      <div class="m-lbl">Uno por uno</div><div class="m-camps">${L.map(c => {
       const g = c.tabla.filter(x => x.puesto === 1), mz = [...new Set((c.mazos || []).map(nombreId))], f = new Date(c.fecha);
       return `<div class="m-camp"><div class="m-cav">${g.flatMap(quienes).slice(0, 4).map(n => avatar(n)).join("")}</div><div class="m-cin"><small>${f.toLocaleDateString("es-AR", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</small>
