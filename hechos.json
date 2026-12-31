@@ -105,6 +105,10 @@
    "nombre": "Papelones y escándalos"
   },
   {
+   "id": "hechos-peleas",
+   "nombre": "Peleas y rivalidades"
+  },
+  {
    "id": "hechos-peliculas-animadas",
    "nombre": "Películas animadas"
   },
@@ -17807,8 +17811,8 @@
    "titular": "Noel Gallagher se va de Oasis después de una pelea con su hermano Liam",
    "dato": "Fue antes de un show en París.",
    "fuera": false,
-   "voz": "voz/hechos-musica-021.mp3?h=65d8001f",
-   "decir": "Noel Gálager se va de Oasis después de una pelea con su hermano Líam"
+   "voz": "voz/hechos-musica-021.mp3?h=56d5385c",
+   "decir": "Noel Gálager se va de Oéisis después de una pelea con su hermano Líam"
   },
   {
    "id": "hechos-musica-022",
@@ -17818,8 +17822,8 @@
    "titular": "Los hermanos Gallagher se amigan y Oasis vuelve a tocar en vivo",
    "dato": "La gira pasó por Argentina.",
    "fuera": false,
-   "voz": "voz/hechos-musica-022.mp3?h=904ee071",
-   "decir": "Los hermanos Gálager se amigan y Oasis vuelve a tocar en vivo"
+   "voz": "voz/hechos-musica-022.mp3?h=770fd0e9",
+   "decir": "Los hermanos Gálager se amigan y Oéisis vuelve a tocar en vivo"
   },
   {
    "id": "hechos-musica-023",
@@ -21359,6 +21363,891 @@
    "voz": "voz/hechos-papelones-050.mp3?h=6ff345ac"
   },
   {
+   "id": "hechos-peleas-001",
+   "mazo": "hechos-peleas",
+   "titulo": "Hamilton y Burr",
+   "anio": 1804,
+   "titular": "El vicepresidente de Estados Unidos mata en un duelo a Alexander Hamilton",
+   "dato": "Era Aaron Burr. La historia terminó en un musical de Broadway.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-001.mp3?h=5213d8bd",
+   "decir": "El vicepresidente de Estados Unidos mata en un duelo a Aleksánder Jámilton"
+  },
+  {
+   "id": "hechos-peleas-002",
+   "mazo": "hechos-peleas",
+   "titulo": "Van Gogh y Gauguin",
+   "anio": 1888,
+   "titular": "Van Gogh se corta la oreja después de una pelea con Gauguin",
+   "dato": "Vivían juntos en Arlés, en la Casa Amarilla.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-002.mp3?h=23de4c3b",
+   "decir": "Van Gog se corta la oreja después de una pelea con Gogán"
+  },
+  {
+   "id": "hechos-peleas-003",
+   "mazo": "hechos-peleas",
+   "titulo": "Edison contra Tesla",
+   "anio": 1893,
+   "titular": "La corriente alterna le gana a la de Edison y enciende las luces de la feria mundial de Chicago",
+   "dato": "Westinghouse la hizo con los inventos de Tesla.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-003.mp3?h=9fe5200b",
+   "decir": "La corriente alterna le gana a la de Édison y enciende las luces de la feria mundial de Chicágo"
+  },
+  {
+   "id": "hechos-peleas-004",
+   "mazo": "hechos-peleas",
+   "titulo": "La rebelión de Lutero",
+   "anio": 1517,
+   "titular": "Martín Lutero se planta contra la Iglesia con sus 95 tesis",
+   "dato": "Protestaba porque se vendía el perdón de los pecados.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-004.mp3?h=688202ec"
+  },
+  {
+   "id": "hechos-peleas-005",
+   "mazo": "hechos-peleas",
+   "titulo": "Enrique VIII y el papa",
+   "anio": 1534,
+   "titular": "Enrique VIII rompe con el papa y se pone él mismo al frente de la Iglesia de Inglaterra",
+   "dato": "El papa no le anulaba el matrimonio con Catalina de Aragón.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-005.mp3?h=a1e89cad",
+   "decir": "Enrique octavo rompe con el papa y se pone él mismo al frente de la Iglesia de Inglaterra"
+  },
+  {
+   "id": "hechos-peleas-006",
+   "mazo": "hechos-peleas",
+   "titulo": "Yrigoyen y De la Torre",
+   "anio": 1897,
+   "titular": "Hipólito Yrigoyen y Lisandro de la Torre se baten a duelo con sables",
+   "dato": "Cuentan que De la Torre se dejó la barba para tapar la cicatriz.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-006.mp3?h=f8c6d507"
+  },
+  {
+   "id": "hechos-peleas-007",
+   "mazo": "hechos-peleas",
+   "titulo": "Lavalle y Dorrego",
+   "anio": 1828,
+   "titular": "Juan Lavalle hace fusilar a Manuel Dorrego, el gobernador de Buenos Aires",
+   "dato": "Fue en Navarro.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-007.mp3?h=d67eb37d"
+  },
+  {
+   "id": "hechos-peleas-008",
+   "mazo": "hechos-peleas",
+   "titulo": "Urquiza le gana a Rosas",
+   "anio": 1852,
+   "titular": "Urquiza le gana a Rosas la batalla de Caseros",
+   "dato": "Rosas se fue a vivir a Inglaterra.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-008.mp3?h=0d5f8de4"
+  },
+  {
+   "id": "hechos-peleas-009",
+   "mazo": "hechos-peleas",
+   "titulo": "Un tiro en el Senado",
+   "anio": 1935,
+   "titular": "Matan a tiros a un senador electo en plena sesión del Senado argentino",
+   "dato": "Era Enzo Bordabehere; discutían Lisandro de la Torre y dos ministros.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-009.mp3?h=f6b14726"
+  },
+  {
+   "id": "hechos-peleas-010",
+   "mazo": "hechos-peleas",
+   "titulo": "Braden o Perón",
+   "anio": 1946,
+   "titular": "Perón gana su primera elección con la consigna «Braden o Perón»",
+   "dato": "Spruille Braden había sido el embajador de Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-010.mp3?h=a7eb25c3",
+   "decir": "Perón gana su primera elección con la consigna «Bréiden o Perón»"
+  },
+  {
+   "id": "hechos-peleas-011",
+   "mazo": "hechos-peleas",
+   "titulo": "Borges y los pollos",
+   "anio": 1946,
+   "titular": "El gobierno de Perón saca a Borges de su biblioteca y le ofrece ser inspector de aves",
+   "dato": "Borges renunció.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-011.mp3?h=f4b80dc4"
+  },
+  {
+   "id": "hechos-peleas-012",
+   "mazo": "hechos-peleas",
+   "titulo": "Perón echa a Montoneros",
+   "anio": 1974,
+   "titular": "Perón se pelea con los Montoneros en un acto y ellos se van de la Plaza de Mayo",
+   "dato": "Fue el Primero de Mayo.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-012.mp3?h=59f58173"
+  },
+  {
+   "id": "hechos-peleas-013",
+   "mazo": "hechos-peleas",
+   "titulo": "La silla vacía",
+   "anio": 1989,
+   "titular": "Menem no va al debate con Angeloz y queda la silla vacía",
+   "dato": "Lo conducía Bernardo Neustadt.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-013.mp3?h=3dbf3d8d"
+  },
+  {
+   "id": "hechos-peleas-014",
+   "mazo": "hechos-peleas",
+   "titulo": "Casi una guerra con Chile",
+   "anio": 1978,
+   "titular": "Argentina y Chile casi van a la guerra por el canal de Beagle",
+   "dato": "Los frenó la mediación del papa Juan Pablo II.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-014.mp3?h=1734775e"
+  },
+  {
+   "id": "hechos-peleas-015",
+   "mazo": "hechos-peleas",
+   "titulo": "Las pasteras",
+   "anio": 2006,
+   "titular": "Argentina le hace juicio a Uruguay en La Haya por una fábrica de papel",
+   "dato": "Gualeguaychú cortó el puente durante años.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-015.mp3?h=4ed142f3"
+  },
+  {
+   "id": "hechos-peleas-016",
+   "mazo": "hechos-peleas",
+   "titulo": "Nixon contra Kennedy",
+   "anio": 1960,
+   "titular": "Dos candidatos a presidente de Estados Unidos debaten por televisión por primera vez",
+   "dato": "Nixon no quiso maquillarse y se lo vio pálido y transpirado.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-016.mp3?h=e4a6d5c1"
+  },
+  {
+   "id": "hechos-peleas-017",
+   "mazo": "hechos-peleas",
+   "titulo": "La guerra del fútbol",
+   "anio": 1969,
+   "titular": "El Salvador y Honduras van a la guerra justo después de jugar las eliminatorias",
+   "dato": "La llaman «la guerra del fútbol» y duró unas cien horas.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-017.mp3?h=94f8bc27"
+  },
+  {
+   "id": "hechos-peleas-018",
+   "mazo": "hechos-peleas",
+   "titulo": "Trotski en México",
+   "anio": 1940,
+   "titular": "Un enviado de Stalin mata a Trotski en México",
+   "dato": "Lo atacó con un piolet, el pico de los montañistas.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-018.mp3?h=f6c9e226",
+   "decir": "Un enviado de Stalin mata a Trótski en México"
+  },
+  {
+   "id": "hechos-peleas-019",
+   "mazo": "hechos-peleas",
+   "titulo": "«¿Por qué no te callas?»",
+   "anio": 2007,
+   "titular": "El rey de España le dice a Hugo Chávez: «¿Por qué no te callas?»",
+   "dato": "Muchos lo usaron de ringtone.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-019.mp3?h=aa6e9304"
+  },
+  {
+   "id": "hechos-peleas-020",
+   "mazo": "hechos-peleas",
+   "titulo": "Trump y Zelenski",
+   "anio": 2025,
+   "titular": "Trump y Zelenski se pelean delante de las cámaras en la Casa Blanca",
+   "dato": "Zelenski se fue antes de lo previsto.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-020.mp3?h=63d9304c",
+   "decir": "Tramp y Zelénski se pelean delante de las cámaras en la Casa Blanca"
+  },
+  {
+   "id": "hechos-peleas-021",
+   "mazo": "hechos-peleas",
+   "titulo": "Trump y Musk",
+   "anio": 2025,
+   "titular": "Trump y Elon Musk se pelean por las redes después de haber sido aliados",
+   "dato": "Empezó por una ley de presupuesto.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-021.mp3?h=97ea2860",
+   "decir": "Tramp y Ílon Mask se pelean por las redes después de haber sido aliados"
+  },
+  {
+   "id": "hechos-peleas-022",
+   "mazo": "hechos-peleas",
+   "titulo": "La jaula de Musk y Zuckerberg",
+   "anio": 2023,
+   "titular": "Elon Musk y Mark Zuckerberg dicen que se van a pelear en una jaula",
+   "dato": "Nunca pelearon.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-022.mp3?h=49eef672",
+   "decir": "Ílon Mask y Mark Súkerberg dicen que se van a pelear en una jaula"
+  },
+  {
+   "id": "hechos-peleas-023",
+   "mazo": "hechos-peleas",
+   "titulo": "Los gemelos y Facebook",
+   "anio": 2004,
+   "titular": "Unos gemelos le hacen juicio a Zuckerberg porque dicen que Facebook fue idea de ellos",
+   "dato": "Eran los Winklevoss. Cuatro años después arreglaron por 65 millones.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-023.mp3?h=41eb27dc",
+   "decir": "Unos gemelos le hacen juicio a Sákerberg porque dicen que Féisbuk fue idea de ellos"
+  },
+  {
+   "id": "hechos-peleas-024",
+   "mazo": "hechos-peleas",
+   "titulo": "Apple contra Microsoft",
+   "anio": 1988,
+   "titular": "Apple le hace juicio a Microsoft por copiarle las ventanas y los íconos",
+   "dato": "Perdió.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-024.mp3?h=e097186e",
+   "decir": "Ápol le hace juicio a Máicrosoft por copiarle las ventanas y los íconos"
+  },
+  {
+   "id": "hechos-peleas-025",
+   "mazo": "hechos-peleas",
+   "titulo": "Apple contra Samsung",
+   "anio": 2011,
+   "titular": "Apple le hace juicio a Samsung por copiar el iPhone",
+   "dato": "Pelearon siete años en los tribunales.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-025.mp3?h=3f147d2d",
+   "decir": "Ápol le hace juicio a Samsung por copiar el Áifon"
+  },
+  {
+   "id": "hechos-peleas-026",
+   "mazo": "hechos-peleas",
+   "titulo": "Blu-ray contra HD DVD",
+   "anio": 2008,
+   "titular": "Toshiba se rinde y el Blu-ray le gana la pelea al HD DVD",
+   "dato": "Los estudios de cine se habían dividido entre los dos.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-026.mp3?h=eb361710",
+   "decir": "Toshiba se rinde y el Blurréi le gana la pelea al ache de de ve de"
+  },
+  {
+   "id": "hechos-peleas-027",
+   "mazo": "hechos-peleas",
+   "titulo": "El desafío Pepsi",
+   "anio": 1975,
+   "titular": "Pepsi empieza a hacer probar gaseosas con los ojos vendados para ganarle a Coca-Cola",
+   "dato": "Lo llamaron «el desafío Pepsi».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-027.mp3?h=964c7a11"
+  },
+  {
+   "id": "hechos-peleas-028",
+   "mazo": "hechos-peleas",
+   "titulo": "La tregua de las hamburguesas",
+   "anio": 2015,
+   "titular": "Burger King le propone a McDonald's hacer juntos una hamburguesa por la paz",
+   "dato": "Mezclaba la Big Mac con la Whopper. McDonald's dijo que no.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-028.mp3?h=50997681",
+   "decir": "Búrguer King le propone a Macdónals hacer juntos una hamburguesa por la paz"
+  },
+  {
+   "id": "hechos-peleas-029",
+   "mazo": "hechos-peleas",
+   "titulo": "Barbie contra las Bratz",
+   "anio": 2004,
+   "titular": "Los dueños de Barbie van a la Justicia para quedarse con las Bratz",
+   "dato": "Después de años de juicios, no lo lograron.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-029.mp3?h=be7b8c39",
+   "decir": "Los dueños de Bárbi van a la Justicia para quedarse con las Brats"
+  },
+  {
+   "id": "hechos-peleas-030",
+   "mazo": "hechos-peleas",
+   "titulo": "Metallica contra Napster",
+   "anio": 2000,
+   "titular": "Metallica le hace juicio a Napster por los temas que se bajaban gratis",
+   "dato": "El baterista Lars Ulrich llevó la lista de más de 300 mil usuarios.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-030.mp3?h=1bba3924",
+   "decir": "Metallica le hace juicio a Nápster por los temas que se bajaban gratis"
+  },
+  {
+   "id": "hechos-peleas-031",
+   "mazo": "hechos-peleas",
+   "titulo": "Metallica echa a Mustaine",
+   "anio": 1983,
+   "titular": "Metallica echa a su guitarrista Dave Mustaine, que se venga armando Megadeth",
+   "dato": "Lo mandaron a su casa en un micro que tardó días.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-031.mp3?h=fcc60354",
+   "decir": "Metallica echa a su guitarrista Déiv Mastéin, que se venga armando Mégadez"
+  },
+  {
+   "id": "hechos-peleas-032",
+   "mazo": "hechos-peleas",
+   "titulo": "Paul contra los Beatles",
+   "anio": 1970,
+   "titular": "Paul McCartney lleva a la Justicia a los otros tres Beatles",
+   "dato": "Fue el último día del año.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-032.mp3?h=710386e4",
+   "decir": "Pol Macártni lleva a la Justicia a los otros tres Bítels"
+  },
+  {
+   "id": "hechos-peleas-033",
+   "mazo": "hechos-peleas",
+   "titulo": "Lennon le contesta a Paul",
+   "anio": 1971,
+   "titular": "John Lennon le dedica una canción venenosa a Paul McCartney en el disco «Imagine»",
+   "dato": "Es «How Do You Sleep?» y en la guitarra está George Harrison.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-033.mp3?h=61ef89fa",
+   "decir": "Yon Lénon le dedica una canción venenosa a Pol Macártni en el disco «Imagine»"
+  },
+  {
+   "id": "hechos-peleas-034",
+   "mazo": "hechos-peleas",
+   "titulo": "Waters contra Pink Floyd",
+   "anio": 1986,
+   "titular": "Roger Waters va a la Justicia para que nadie más use el nombre Pink Floyd",
+   "dato": "Perdió, y años después dijo que se había equivocado.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-034.mp3?h=8ef1e9f6",
+   "decir": "Róyer Uóters va a la Justicia para que nadie más use el nombre Pink Flóid"
+  },
+  {
+   "id": "hechos-peleas-035",
+   "mazo": "hechos-peleas",
+   "titulo": "Slash y Axl",
+   "anio": 1996,
+   "titular": "Slash se va de Guns N' Roses, peleado con Axl Rose",
+   "dato": "Volvieron a tocar juntos veinte años después.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-035.mp3?h=db78768c",
+   "decir": "Eslash se va de Gans en Róuses, peleado con Áksel Róus"
+  },
+  {
+   "id": "hechos-peleas-036",
+   "mazo": "hechos-peleas",
+   "titulo": "Nirvana y los Guns",
+   "anio": 1992,
+   "titular": "Kurt Cobain y Axl Rose se pelean detrás de escena en los premios de MTV",
+   "dato": "Empezó por un chiste de Courtney Love.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-036.mp3?h=8887cb16",
+   "decir": "Kurt Coubéin y Áksel Róus se pelean detrás de escena en los premios de MTV"
+  },
+  {
+   "id": "hechos-peleas-037",
+   "mazo": "hechos-peleas",
+   "titulo": "Blur contra Oasis",
+   "anio": 1995,
+   "titular": "Blur y Oasis sacan un tema el mismo día para ver quién vende más",
+   "dato": "Ganó Blur, con «Country House».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-037.mp3?h=9cc82730",
+   "decir": "Blar y Oéisis sacan un tema el mismo día para ver quién vende más"
+  },
+  {
+   "id": "hechos-peleas-038",
+   "mazo": "hechos-peleas",
+   "titulo": "La muerte de Tupac",
+   "anio": 1996,
+   "titular": "Matan a tiros a Tupac en plena guerra entre raperos de las dos costas de Estados Unidos",
+   "dato": "Seis meses después mataron a su rival, Notorious B.I.G.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-038.mp3?h=3bfb2be3",
+   "decir": "Matan a tiros a Túpak en plena guerra entre raperos de las dos costas de Estados Unidos"
+  },
+  {
+   "id": "hechos-peleas-039",
+   "mazo": "hechos-peleas",
+   "titulo": "Britney y Justin",
+   "anio": 2002,
+   "titular": "Justin Timberlake saca «Cry Me a River», dedicada a su ex",
+   "dato": "En el video aparece una doble de Britney Spears.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-039.mp3?h=ff612d88",
+   "decir": "Yástin Tímberleik saca «Crái mi a Ríver», dedicada a su ex"
+  },
+  {
+   "id": "hechos-peleas-040",
+   "mazo": "hechos-peleas",
+   "titulo": "Taylor y Kim",
+   "anio": 2016,
+   "titular": "Kim Kardashian muestra una llamada grabada de Taylor Swift y le llenan las redes de viboritas",
+   "dato": "Taylor usó las víboras en su siguiente disco.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-040.mp3?h=30a78ceb",
+   "decir": "Kim Kardáshian muestra una llamada grabada de Téilor Suift y le llenan las redes de viboritas"
+  },
+  {
+   "id": "hechos-peleas-041",
+   "mazo": "hechos-peleas",
+   "titulo": "Residente contra J Balvin",
+   "anio": 2022,
+   "titular": "Residente le tira a J Balvin durante ocho minutos en una sesión de Bizarrap",
+   "dato": "Antes lo había comparado con un carrito de panchos.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-041.mp3?h=ea9ad3ee",
+   "decir": "Residente le tira a Yéi Bálvin durante ocho minutos en una sesión de Bisarráp"
+  },
+  {
+   "id": "hechos-peleas-042",
+   "mazo": "hechos-peleas",
+   "titulo": "Kendrick contra Drake",
+   "anio": 2024,
+   "titular": "Kendrick Lamar le gana la pelea a Drake con «Not Like Us»",
+   "dato": "El tema ganó cinco Grammy.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-042.mp3?h=2e30cb2b",
+   "decir": "Kéndrik Lamár le gana la pelea a Dréik con «Not Láik As»"
+  },
+  {
+   "id": "hechos-peleas-043",
+   "mazo": "hechos-peleas",
+   "titulo": "Pappo y DJ Deró",
+   "anio": 2000,
+   "titular": "Pappo le dice en la tele a DJ Deró: «Conseguite un trabajo honesto»",
+   "dato": "Fue en «Sábado Bus», el programa de Nicolás Repetto.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-043.mp3?h=c36bc484",
+   "decir": "Pappo le dice en la tele a diyéi Deró: «Conseguite un trabajo honesto»"
+  },
+  {
+   "id": "hechos-peleas-044",
+   "mazo": "hechos-peleas",
+   "titulo": "Las hermanas del Oscar",
+   "anio": 1942,
+   "titular": "Dos hermanas compiten por el mismo Oscar a mejor actriz",
+   "dato": "Joan Fontaine le ganó a Olivia de Havilland.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-044.mp3?h=d3080295"
+  },
+  {
+   "id": "hechos-peleas-045",
+   "mazo": "hechos-peleas",
+   "titulo": "Bette Davis y Joan Crawford",
+   "anio": 1962,
+   "titular": "Bette Davis y Joan Crawford, enemigas en la vida real, hacen juntas «¿Qué pasó con Baby Jane?»",
+   "dato": "Se cuenta que se lastimaban a propósito en las escenas de golpes.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-045.mp3?h=2858d82c",
+   "decir": "Bet Déivis y Yóun Crófor, enemigas en la vida real, hacen juntas «¿Qué pasó con Béibi Yéin?»"
+  },
+  {
+   "id": "hechos-peleas-046",
+   "mazo": "hechos-peleas",
+   "titulo": "La piña de Vargas Llosa",
+   "anio": 1976,
+   "titular": "Mario Vargas Llosa le pega una piña a Gabriel García Márquez en un cine de México",
+   "dato": "Nunca más se hablaron, ni contaron por qué.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-046.mp3?h=11773f62"
+  },
+  {
+   "id": "hechos-peleas-047",
+   "mazo": "hechos-peleas",
+   "titulo": "Kramer contra Kramer",
+   "anio": 1979,
+   "titular": "Se estrena «Kramer contra Kramer», la del juicio por la tenencia del hijo",
+   "dato": "Con Dustin Hoffman y Meryl Streep.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-047.mp3?h=2366ed2c"
+  },
+  {
+   "id": "hechos-peleas-048",
+   "mazo": "hechos-peleas",
+   "titulo": "Rocky contra Drago",
+   "anio": 1985,
+   "titular": "Rocky pelea contra el ruso Iván Drago en el cine",
+   "dato": "Es «Rocky IV».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-048.mp3?h=5a6b2539",
+   "decir": "Róki pelea contra el ruso Iván Drago en el cine"
+  },
+  {
+   "id": "hechos-peleas-049",
+   "mazo": "hechos-peleas",
+   "titulo": "King Kong contra Godzilla",
+   "anio": 1962,
+   "titular": "King Kong y Godzilla pelean en el cine por primera vez",
+   "dato": "Se volvieron a cruzar en 2021.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-049.mp3?h=e55f986f"
+  },
+  {
+   "id": "hechos-peleas-050",
+   "mazo": "hechos-peleas",
+   "titulo": "Freddy contra Jason",
+   "anio": 2003,
+   "titular": "Se estrena «Freddy contra Jason»",
+   "dato": "Uno es de «Pesadilla» y el otro, de «Martes 13».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-050.mp3?h=d1eee75e",
+   "decir": "Se estrena «Frédi contra Yéison»"
+  },
+  {
+   "id": "hechos-peleas-051",
+   "mazo": "hechos-peleas",
+   "titulo": "Alien contra Depredador",
+   "anio": 2004,
+   "titular": "Se estrena la primera «Alien contra Depredador»",
+   "dato": "Ya se habían cruzado en historietas.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-051.mp3?h=7f5c27ae",
+   "decir": "Se estrena la primera «Éilien contra Depredador»"
+  },
+  {
+   "id": "hechos-peleas-052",
+   "mazo": "hechos-peleas",
+   "titulo": "Batman contra Superman",
+   "anio": 2016,
+   "titular": "Batman y Superman se pelean en una película",
+   "dato": "Se amigan cuando descubren que las dos madres se llaman Martha.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-052.mp3?h=5b4962bf",
+   "decir": "Bátman y Súperman se pelean en una película"
+  },
+  {
+   "id": "hechos-peleas-053",
+   "mazo": "hechos-peleas",
+   "titulo": "Mozart y Salieri",
+   "anio": 1984,
+   "titular": "Una película muestra a Salieri muerto de envidia por el talento de Mozart",
+   "dato": "«Amadeus» ganó ocho Oscar.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-053.mp3?h=a15fd70c",
+   "decir": "Una película muestra a Saliéri muerto de envidia por el talento de Mozart"
+  },
+  {
+   "id": "hechos-peleas-054",
+   "mazo": "hechos-peleas",
+   "titulo": "El primer River–Boca",
+   "anio": 1913,
+   "titular": "River y Boca juegan su primer partido oficial",
+   "dato": "Ganó River 2 a 1.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-054.mp3?h=647a967a"
+  },
+  {
+   "id": "hechos-peleas-055",
+   "mazo": "hechos-peleas",
+   "titulo": "La gallinita de Tevez",
+   "anio": 2004,
+   "titular": "Tevez le hace un gol a River, festeja imitando a una gallina y lo echan",
+   "dato": "Igual Boca pasó a la final de la Libertadores por penales.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-055.mp3?h=cd57bc74"
+  },
+  {
+   "id": "hechos-peleas-056",
+   "mazo": "hechos-peleas",
+   "titulo": "Rattín en la alfombra",
+   "anio": 1966,
+   "titular": "Echan a Rattín en Wembley y se sienta en la alfombra de la reina",
+   "dato": "Fue contra Inglaterra, en el Mundial.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-056.mp3?h=b3485323",
+   "decir": "Echan a Rattín en Uémbli y se sienta en la alfombra de la reina"
+  },
+  {
+   "id": "hechos-peleas-057",
+   "mazo": "hechos-peleas",
+   "titulo": "Batalla en la Bombonera",
+   "anio": 1969,
+   "titular": "Estudiantes y Milan se agarran a golpes en la Bombonera y tres argentinos van presos",
+   "dato": "Era la final Intercontinental.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-057.mp3?h=306bc388"
+  },
+  {
+   "id": "hechos-peleas-058",
+   "mazo": "hechos-peleas",
+   "titulo": "Maradona y los vascos",
+   "anio": 1984,
+   "titular": "Maradona se agarra a patadas con los jugadores del Athletic de Bilbao delante del rey",
+   "dato": "Fue la final de la Copa del Rey y su último partido en el Barcelona.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-058.mp3?h=ba227bc2",
+   "decir": "Maradona se agarra a patadas con los jugadores del Atlétik de Bilbao delante del rey"
+  },
+  {
+   "id": "hechos-peleas-059",
+   "mazo": "hechos-peleas",
+   "titulo": "«Segurola y Habana»",
+   "anio": 1995,
+   "titular": "Maradona desafía a pelear a Toresani: «Segurola y Habana 4310, séptimo piso»",
+   "dato": "Acababa de volver a jugar en Boca.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-059.mp3?h=8ee71432"
+  },
+  {
+   "id": "hechos-peleas-060",
+   "mazo": "hechos-peleas",
+   "titulo": "Vilas y Clerc",
+   "anio": 1981,
+   "titular": "Argentina juega su primera final de la Copa Davis con Vilas y Clerc, que casi ni se hablaban",
+   "dato": "Perdieron contra el equipo de McEnroe.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-060.mp3?h=56f2914a",
+   "decir": "Argentina juega su primera final de la Copa Davis con Vilas y Clerk, que casi ni se hablaban"
+  },
+  {
+   "id": "hechos-peleas-061",
+   "mazo": "hechos-peleas",
+   "titulo": "El cartel de Reutemann",
+   "anio": 1981,
+   "titular": "Le muestran a Reutemann el cartel para que deje pasar a su compañero Jones, y él no hace caso",
+   "dato": "Fue en Brasil, y ganó la carrera.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-061.mp3?h=3bb1b1ed",
+   "decir": "Le muestran a Róiteman el cartel para que deje pasar a su compañero Yóuns, y él no hace caso"
+  },
+  {
+   "id": "hechos-peleas-062",
+   "mazo": "hechos-peleas",
+   "titulo": "Prost y Senna chocan",
+   "anio": 1989,
+   "titular": "Prost y Senna, compañeros de equipo, chocan entre ellos en Japón y el título es para Prost",
+   "dato": "Al año siguiente chocaron de nuevo, y ganó Senna.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-062.mp3?h=0aaa0b7c"
+  },
+  {
+   "id": "hechos-peleas-063",
+   "mazo": "hechos-peleas",
+   "titulo": "Hunt y Lauda",
+   "anio": 1976,
+   "titular": "James Hunt le gana el campeonato de Fórmula 1 a Niki Lauda por un punto",
+   "dato": "La película «Rush» cuenta esa rivalidad.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-063.mp3?h=4a8c5cfa",
+   "decir": "Yéims Jant le gana el campeonato de Fórmula 1 a Níki Láuda por un punto"
+  },
+  {
+   "id": "hechos-peleas-064",
+   "mazo": "hechos-peleas",
+   "titulo": "«No puede hablar en serio»",
+   "anio": 1981,
+   "titular": "McEnroe le grita al juez en Wimbledon: «¡No puede estar hablando en serio!»",
+   "dato": "La pelota había picado cerca de la línea.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-064.mp3?h=baa08276",
+   "decir": "Mákenrou le grita al juez en Uímbledon: «¡No puede estar hablando en serio!»"
+  },
+  {
+   "id": "hechos-peleas-065",
+   "mazo": "hechos-peleas",
+   "titulo": "La batalla de los sexos",
+   "anio": 1973,
+   "titular": "Billie Jean King le gana a un tenista que decía que las mujeres jugaban peor",
+   "dato": "Era Bobby Riggs; la llamaron «la batalla de los sexos».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-065.mp3?h=fb484976",
+   "decir": "Bíli Yin King le gana a un tenista que decía que las mujeres jugaban peor"
+  },
+  {
+   "id": "hechos-peleas-066",
+   "mazo": "hechos-peleas",
+   "titulo": "Serena y el juez",
+   "anio": 2018,
+   "titular": "Serena Williams le dice «ladrón» al juez en la final del US Open",
+   "dato": "Le sacaron un game entero y ganó Naomi Osaka.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-066.mp3?h=802504aa",
+   "decir": "Serína Uíliams le dice «ladrón» al juez en la final del Iu És Óupen"
+  },
+  {
+   "id": "hechos-peleas-067",
+   "mazo": "hechos-peleas",
+   "titulo": "Ali y Frazier",
+   "anio": 1971,
+   "titular": "Joe Frazier le gana a Muhammad Ali en «la pelea del siglo»",
+   "dato": "Era la primera derrota de Ali.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-067.mp3?h=ecde370f",
+   "decir": "Yóu Fréizier le gana a Mujámad Alí en «la pelea del siglo»"
+  },
+  {
+   "id": "hechos-peleas-068",
+   "mazo": "hechos-peleas",
+   "titulo": "Ali y Liston",
+   "anio": 1964,
+   "titular": "Cassius Clay le gana a Sonny Liston y es campeón del mundo por primera vez",
+   "dato": "Días después se cambió el nombre a Muhammad Ali.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-068.mp3?h=eca8ebe4",
+   "decir": "Cásius Cléi le gana a Sóni Líston y es campeón del mundo por primera vez"
+  },
+  {
+   "id": "hechos-peleas-069",
+   "mazo": "hechos-peleas",
+   "titulo": "«No más»",
+   "anio": 1980,
+   "titular": "Mano de Piedra Durán abandona en plena pelea contra Sugar Ray Leonard",
+   "dato": "Se hizo famosa la frase «no más».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-069.mp3?h=5c07e544",
+   "decir": "Mano de Piedra Durán abandona en plena pelea contra Shúgar Réi Lénard"
+  },
+  {
+   "id": "hechos-peleas-070",
+   "mazo": "hechos-peleas",
+   "titulo": "El milagro sobre hielo",
+   "anio": 1980,
+   "titular": "Unos universitarios de Estados Unidos le ganan al hockey al equipo soviético, que era imbatible",
+   "dato": "Lo llamaron «el milagro sobre hielo».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-070.mp3?h=c6ff50d0",
+   "decir": "Unos universitarios de Estados Unidos le ganan al jóki al equipo soviético, que era imbatible"
+  },
+  {
+   "id": "hechos-peleas-071",
+   "mazo": "hechos-peleas",
+   "titulo": "Tres segundos",
+   "anio": 1972,
+   "titular": "La Unión Soviética le gana a Estados Unidos la final olímpica de básquet en el último segundo",
+   "dato": "Los estadounidenses nunca aceptaron la medalla de plata.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-071.mp3?h=95666436"
+  },
+  {
+   "id": "hechos-peleas-072",
+   "mazo": "hechos-peleas",
+   "titulo": "Sangre en el agua",
+   "anio": 1956,
+   "titular": "Húngaros y soviéticos se pelean en un partido olímpico de waterpolo y el agua queda con sangre",
+   "dato": "La Unión Soviética acababa de invadir Hungría.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-072.mp3?h=dc8b01a6"
+  },
+  {
+   "id": "hechos-peleas-073",
+   "mazo": "hechos-peleas",
+   "titulo": "El boicot a Moscú",
+   "anio": 1980,
+   "titular": "Estados Unidos no va a los Juegos Olímpicos de Moscú",
+   "dato": "Cuatro años después los soviéticos no fueron a Los Ángeles.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-073.mp3?h=55d33cb9"
+  },
+  {
+   "id": "hechos-peleas-074",
+   "mazo": "hechos-peleas",
+   "titulo": "Figo cambia de camiseta",
+   "anio": 2000,
+   "titular": "Figo pasa del Barcelona al Real Madrid",
+   "dato": "Cuando volvió a jugar al Camp Nou le tiraron de todo, hasta una cabeza de chancho.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-074.mp3?h=0647faff"
+  },
+  {
+   "id": "hechos-peleas-075",
+   "mazo": "hechos-peleas",
+   "titulo": "El dedo de Mourinho",
+   "anio": 2011,
+   "titular": "Mourinho le mete un dedo en el ojo al ayudante de Guardiola",
+   "dato": "Era Tito Vilanova.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-075.mp3?h=42786198",
+   "decir": "Mouriño le mete un dedo en el ojo al ayudante de Guardiola"
+  },
+  {
+   "id": "hechos-peleas-076",
+   "mazo": "hechos-peleas",
+   "titulo": "Ferguson y Beckham",
+   "anio": 2003,
+   "titular": "Ferguson patea un botín en el vestuario y le corta la ceja a Beckham",
+   "dato": "Unos meses después Beckham se fue al Real Madrid.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-076.mp3?h=a8b1a1ec",
+   "decir": "Férguson patea un botín en el vestuario y le corta la ceja a Beckham"
+  },
+  {
+   "id": "hechos-peleas-077",
+   "mazo": "hechos-peleas",
+   "titulo": "Shaq y Kobe",
+   "anio": 2004,
+   "titular": "Shaquille O'Neal se va de los Lakers, peleado con Kobe Bryant",
+   "dato": "Juntos habían ganado tres títulos seguidos.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-077.mp3?h=0af3d9f5",
+   "decir": "Shakíl Onil se va de los Léikers, peleado con Cóubi Bráian"
+  },
+  {
+   "id": "hechos-peleas-078",
+   "mazo": "hechos-peleas",
+   "titulo": "Batalla campal en la NBA",
+   "anio": 2004,
+   "titular": "Un partido de la NBA termina con los jugadores a las piñas en la tribuna",
+   "dato": "Un hincha le había tirado un vaso a Ron Artest.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-078.mp3?h=d560f1f3",
+   "decir": "Un partido de la ene be a termina con los jugadores a las piñas en la tribuna"
+  },
+  {
+   "id": "hechos-peleas-079",
+   "mazo": "hechos-peleas",
+   "titulo": "Kasparov y Karpov",
+   "anio": 1985,
+   "titular": "Garry Kasparov le gana a Karpov y es el campeón mundial de ajedrez más joven",
+   "dato": "Tenía 22 años.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-079.mp3?h=641d31a1",
+   "decir": "Gári Kaspárof le gana a Karpov y es el campeón mundial de ajedrez más joven"
+  },
+  {
+   "id": "hechos-peleas-080",
+   "mazo": "hechos-peleas",
+   "titulo": "Harry y Meghan con Oprah",
+   "anio": 2021,
+   "titular": "Harry y Meghan critican a la familia real en una entrevista con Oprah",
+   "dato": "La vieron 17 millones de personas en Estados Unidos.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-080.mp3?h=d4b43bf5",
+   "decir": "Jári y Mégan critican a la familia real en una entrevista con Ópra"
+  },
+  {
+   "id": "hechos-peleas-081",
+   "mazo": "hechos-peleas",
+   "titulo": "El libro de Harry",
+   "anio": 2023,
+   "titular": "El príncipe Harry publica un libro en el que cuenta que su hermano Guillermo lo tiró al piso",
+   "dato": "En castellano se llamó «En la sombra».",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-081.mp3?h=0d1788dd",
+   "decir": "El príncipe Jári publica un libro en el que cuenta que su hermano Guillermo lo tiró al piso"
+  },
+  {
+   "id": "hechos-peleas-082",
+   "mazo": "hechos-peleas",
+   "titulo": "Gálvez y Fangio",
+   "anio": 1948,
+   "titular": "Los hermanos Gálvez y Fangio corren en ruta de Buenos Aires a Caracas",
+   "dato": "Los Gálvez iban en Ford y Fangio, en Chevrolet.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-082.mp3?h=2034b7d3",
+   "decir": "Los hermanos Gálvez y Fányio corren en ruta de Buenos Aires a Caracas"
+  },
+  {
+   "id": "hechos-peleas-083",
+   "mazo": "hechos-peleas",
+   "titulo": "El último duelo",
+   "anio": 1968,
+   "titular": "Un almirante y un abogado se baten a duelo con sables en una quinta del Gran Buenos Aires",
+   "dato": "Es uno de los últimos duelos que hubo en el país.",
+   "fuera": false,
+   "voz": "voz/hechos-peleas-083.mp3?h=3b8e6d24"
+  },
+  {
    "id": "hechos-peliculas-animadas-001",
    "mazo": "hechos-peliculas-animadas",
    "titulo": "Blancanieves",
@@ -23212,7 +24101,8 @@
    "titular": "Se estrena la primera película de Indiana Jones",
    "dato": "El sombrero y el látigo se hicieron tan famosos como él.",
    "fuera": false,
-   "voz": "voz/hechos-personajes-071.mp3?h=e6548b52"
+   "voz": "voz/hechos-personajes-071.mp3?h=b1147dda",
+   "decir": "Se estrena la primera película de Indiana Yóuns"
   },
   {
    "id": "hechos-personajes-072",

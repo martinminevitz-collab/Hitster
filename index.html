@@ -50,11 +50,11 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx[data-f="bar"]{background:url(fondos/bar-foto.jpg?v=1) center bottom/cover #0C0704}
 #mesa-fx[data-f="mar"]{background:url(fondos/mar-foto.jpg?v=1) center bottom/cover #052238}
 #mesa-fx[data-f="superbowl"]{background:url(fondos/superbowl-foto.jpg?v=3) center bottom/cover #04060A}
+#mesa-fx[data-f="subte"]{background:url(fondos/subte-foto.jpg?v=1) center bottom/cover #06050C}
+#mesa-fx[data-f="parque"]{background:url(fondos/parque-foto.jpg?v=1) center bottom/cover #04060C}
 #mesa-fx[data-f="autocine"]{background:url(fondos/autocine-foto.jpg?v=1) center bottom/cover #04070E}
 @media (max-aspect-ratio:9/10){#mesa-fx[data-f="autocine"]{background-image:url(fondos/autocine-alto.jpg?v=1)}}
 #mesa-fx[data-f="luna"]{background:url(fondos/luna-foto.jpg?v=1) center bottom/cover #000}
-#mesa-fx[data-f="corrientes"]{background:url(fondos/corrientes-foto.jpg?v=2) center bottom/cover #04050A}
-@media(max-aspect-ratio:9/10){#mesa-fx[data-f="corrientes"]{background-position:70.5% bottom}}
 #mesa-fx[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=2) center bottom/cover #04060A}
 #mesa-fx[data-f="tren"]{background:url(fondos/tren-foto.jpg?v=2) center bottom/cover #0A0504}
 #mesa-fx[data-f="guirnaldas"]{background:url(fondos/patio-foto.jpg?v=1) center bottom/cover #030511}
@@ -87,7 +87,7 @@ body{height:100%;margin:0;color:var(--ink);font-family:var(--f-body);font-size:1
 #mesa-fx .dormilon .parado,#mesa-fx .dormilon .echado{display:none}#mesa-fx .dormilon[data-p="parado"] .parado,#mesa-fx .dormilon[data-p="echado"] .echado{display:block}#mesa-fx .dormilon.anda .pata{animation:fx-pata .55s ease-in-out infinite alternate}#mesa-fx .dormilon.anda .pata.b{animation-delay:-.55s}
 #mesa-fx .respira{animation:fx-respira 1.6s ease-in-out infinite alternate}@keyframes fx-respira{to{transform:scaleY(1.035)}}#mesa-fx .zeta{animation:fx-zeta 3.3s linear infinite}@keyframes fx-zeta{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(34px,-62px)}}
 #mesa-fx[data-f="anio-nuevo"]{background:url(fondos/anio-foto.jpg?v=1) center bottom/cover #04060F}
-#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="corrientes"],[data-f="luna"],[data-f="mar"],[data-f="autocine"],[data-f="carnaval"],[data-f="halloween"],[data-f="superbowl"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
+#mesa-fx:is([data-f="anio-nuevo"],[data-f="fogon"],[data-f="jazz"],[data-f="recital"],[data-f="boliche"],[data-f="bar"],[data-f="tren"],[data-f="cancha"],[data-f="luna"],[data-f="mar"],[data-f="autocine"],[data-f="carnaval"],[data-f="halloween"],[data-f="superbowl"],[data-f="subte"],[data-f="parque"])~#app .hud{background:rgba(8,8,16,.88);border-radius:999px;padding:8px 14px;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 24px rgba(0,0,0,.6)}
 #mesa-fx .fuegos,#mesa-fx .brindis,#mesa-fx .foto-fx{position:absolute;inset:0;width:100%;height:100%}
 #mesa-fx .fuegos{--h:max(28.4vw,37.8vh);-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw));mask-image:linear-gradient(to top,rgba(0,0,0,.13) calc(var(--h) - 2vw),#000 calc(var(--h) + 1vw))}
 #mesa-fx .copa{transform-box:view-box;animation:fx-copa 14s ease-in-out infinite}#mesa-fx .copa.a{transform-origin:212px 1103px}#mesa-fx .copa.b{transform-origin:348px 1103px;--g:-1}
@@ -206,6 +206,7 @@ h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.0
 [data-th="hechos-robos"]{--back:#1E3448;--back-line:#F6D98A;--accent:#D9A93A;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23F6D98A%27%20stop-opacity%3D%27.18%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23F6D98A%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-60)%27%20fill%3D%27none%27%20stroke%3D%27rgba(246%2C217%2C138%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2716%27%20y%3D%2724%27%20width%3D%2768%27%20height%3D%2768%27%20rx%3D%276%27%2F%3E%3Crect%20x%3D%2723%27%20y%3D%2731%27%20width%3D%2754%27%20height%3D%2754%27%20rx%3D%273%27%2F%3E%3Cpath%20d%3D%27M24%2092v7h10v-7M66%2092v7h10v-7M16%2040h-4v10h4M16%2066h-4v10h4%27%2F%3E%3Ccircle%20cx%3D%2746%27%20cy%3D%2758%27%20r%3D%2715%27%2F%3E%3Ccircle%20cx%3D%2746%27%20cy%3D%2758%27%20r%3D%274%27%2F%3E%3Cpath%20d%3D%27M46%2054V47M46%2043v3M46%2070v3M31%2058h3M58%2058h3M35.4%2047.4l2.1%202.1M54.5%2066.5l2.1%202.1M56.6%2047.4l-2.1%202.1M37.5%2066.5l-2.1%202.1M69%2048v20M66%2048h6M66%2068h6%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/cover no-repeat}
 [data-th="hechos-animales"]{--back:#2F5230;--back-line:#FFE3A6;--accent:#7DB34E;--motif:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20140%27%20preserveAspectRatio%3D%27xMidYMid%20slice%27%3E%3Cdefs%3E%3CradialGradient%20id%3D%27b%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23FFE3A6%27%20stop-opacity%3D%27.18%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23FFE3A6%27%20stop-opacity%3D%270%27%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2772%27%20r%3D%2746%27%20fill%3D%27url(%23b)%27%2F%3E%3Cg%20transform%3D%27translate(50%2072)%20scale(.9)%20translate(-50%20-60)%27%20fill%3D%27none%27%20stroke%3D%27rgba(255%2C227%2C166%2C0.85)%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cellipse%20cx%3D%2750%27%20cy%3D%2778%27%20rx%3D%2721%27%20ry%3D%2717%27%2F%3E%3Cellipse%20cx%3D%2723%27%20cy%3D%2757%27%20rx%3D%278.5%27%20ry%3D%2712%27%20transform%3D%27rotate(-24%2023%2057)%27%2F%3E%3Cellipse%20cx%3D%2740%27%20cy%3D%2742%27%20rx%3D%278.5%27%20ry%3D%2713%27%20transform%3D%27rotate(-7%2040%2042)%27%2F%3E%3Cellipse%20cx%3D%2760%27%20cy%3D%2742%27%20rx%3D%278.5%27%20ry%3D%2713%27%20transform%3D%27rotate(7%2060%2042)%27%2F%3E%3Cellipse%20cx%3D%2777%27%20cy%3D%2757%27%20rx%3D%278.5%27%20ry%3D%2712%27%20transform%3D%27rotate(24%2077%2057)%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/cover no-repeat}
 [data-th="hechos-bodas"]{--back:#6D2440;--back-line:#FFE0C2;--accent:#E07A98;--motif:var(--sombra),url(fondos/dorso-hechos-bodas.webp?v=1) center/cover no-repeat}
+[data-th="hechos-peleas"]{--back:#5A1220;--back-line:#FFE3C4;--accent:#F08A4B;--motif:var(--sombra),url(fondos/dorso-hechos-peleas.webp?v=1) center/cover no-repeat}
 [data-th="hechos-argentinos-mundo"]{--back:#12507D;--back-line:#FFF3D0;--accent:#6FB6E3;--motif:var(--sombra),url(fondos/dorso-hechos-argentinos-mundo.webp?v=1) center/cover no-repeat}
 [data-th="hechos-juegos"]{--back:#28309A;--back-line:#FFE9C2;--accent:#C98BE0;--motif:var(--sombra),url(fondos/dorso-hechos-juegos.webp?v=1) center/cover no-repeat}
 [data-th="hechos-insolitas"]{--back:#1F5A3C;--back-line:#FFE8A3;--accent:#4FB3A5;--motif:var(--sombra),url(fondos/dorso-hechos-insolitas.webp?v=1) center/cover no-repeat}
@@ -380,9 +381,10 @@ body .card.ring-iba{--alza:calc(var(--w)*.26);translate:0 calc(var(--alza)*-1);z
 .fsw i[data-f="bar"]{background-image:url(fondos/bar-foto.jpg?v=1)}
 .fsw i[data-f="mar"]{background:url(fondos/mar-foto.jpg?v=1) 82% 92%/175% #052238}
 .fsw i[data-f="superbowl"]{background:url(fondos/superbowl-foto.jpg?v=3) center 100%/125% #04060A}
+.fsw i[data-f="subte"]{background:url(fondos/subte-mini.webp?v=1) center/cover #06050C}
+.fsw i[data-f="parque"]{background:url(fondos/parque-mini.webp?v=1) center/cover #04060C}
 .fsw i[data-f="autocine"]{background:url(fondos/autocine-mini.webp?v=1) center/cover #04070E}
 .fsw i[data-f="luna"]{background:url(fondos/luna-tierra.webp?v=1) 74% 18%/36% no-repeat,url(fondos/luna-foto.jpg?v=1) 30% 88%/190% #000}
-.fsw i[data-f="corrientes"]{background:url(fondos/corrientes-foto.jpg?v=2) 50% 62%/170% #04050A}
 .fsw i[data-f="cancha"]{background:url(fondos/cancha-foto.jpg?v=2) center 72%/150% #04060A}
 .fsw i[data-f="tren"]{background-image:url(fondos/tren-foto.jpg?v=2)}
 .fsw i[data-f="carnaval"]{background-image:url(fondos/carnaval-foto.jpg?v=1)}
@@ -401,6 +403,11 @@ body .card.ring-iba{--alza:calc(var(--w)*.26);translate:0 calc(var(--alza)*-1);z
 .tokens{display:flex;gap:3px}
 .tokens i{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--ink-soft)}
 .tokens i.f{background:var(--ink);border-color:var(--ink)}
+.vidas{display:flex;gap:2px}.vidas i{width:17px;height:17px;display:block}.vidas svg{width:100%;height:100%;display:block;fill:rgba(255,255,255,.16)}.vidas i.f svg{fill:#FF4B5C;filter:drop-shadow(0 0 4px rgba(255,75,92,.5))}
+.vidas i.cae svg{animation:vidacae 1s ease-out both}@keyframes vidacae{0%{fill:#FF4B5C;transform:none}25%{fill:#FF4B5C;transform:scale(1.7)}100%{fill:rgba(255,255,255,.16);transform:none}}
+.rail.sup:not(.on){justify-content:center}.rail.sup:not(.on) .row{display:none}.rail.chico .tokens i:not(.f){display:none}.rail.chico .vidas i{width:13px;height:13px}body .rail.chico{padding-inline:0}body .rail.chico .tag{gap:4px;padding-right:7px}body .rail.chico .tag .tg b{font-size:10.5px;letter-spacing:0}.rail.caido{opacity:.5;filter:grayscale(1)}
+.note:has(>.reloj){position:relative}.reloj{--p:1;position:absolute;right:-20px;top:-24px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;z-index:3;background:radial-gradient(closest-side,#101014 80%,transparent 81%),conic-gradient(var(--rc,#1ED760) calc(var(--p)*1turn),rgba(255,255,255,.16) 0) ,#101014;box-shadow:0 3px 12px rgba(0,0,0,.6);color:#fff}.reloj b{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums}.reloj.quieto{opacity:.65}.reloj.ya{--rc:#FF4B5C;color:#FF7B87;animation:relojya 1s ease-in-out infinite}@keyframes relojya{50%{transform:scale(1.14)}}
+@media(prefers-reduced-motion:reduce){.reloj.ya,.vidas i.cae svg{animation:none}}
 .slot{min-width:20px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:2px dashed transparent}
 button.slot{border-color:rgba(255,250,235,.75);color:var(--paper);font-size:16px;font-weight:700;background:rgba(255,250,235,.12)}
 button.slot:not(:disabled):hover{background:rgba(255,250,235,.32)}
@@ -554,8 +561,9 @@ button.slot.hot{border-color:var(--pc);color:var(--pc);background:rgba(255,250,2
 <script src="ranking.js?v=20261231a"></script>
 <script src="menu.js?v=20261231a"></script>
 <script src="anima.js?v=20261230b"></script>
-<script src="letrero.js?v=20261231b"></script>
+<script src="letrero.js?v=20261231c"></script>
 <script src="fiesta.js?v=20261231a"></script>
+<script src="modos.js?v=20261231a"></script>
 <script>
 /* Los temas viven en songs.json (los arma tools/biblioteca.mjs). Cada partida usa un mazo, o todos mezclados. */
 /* Tres juegos: Música (songs.json), Frases (frases.json, la arma tools/frases.mjs) y ¿Cuándo pasó? (hechos.json, la arma tools/hechos.mjs).
@@ -720,6 +728,7 @@ function rescatar(s){
   const usadas=new Set([...r.players.flatMap(p=>p.timeline),r.card]);
   r.deck=(r.deck||[]).map(enMazo).filter(i=>i!==undefined&&!usadas.has(i));
   r.discard=(r.discard||[]).map(enMazo).filter(i=>i!==undefined&&!usadas.has(i));
+  if(r.orden)r.orden=r.players.flatMap(p=>p.timeline);
   const songs=deck.concat(extra);r.sig=deckSig(songs);rescateSongs=songs;return r;
 }
 function loadSaved(){try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(!s||!s.phase||s.phase==="win")return null;
@@ -765,14 +774,14 @@ function newGame(){
   if(!SONGS.length){toast("No se pudieron cargar los temas. Revisá la conexión y recargá.");return}
   state={phase:"turn",inicio:Date.now(),mazo:MAZO,sig:deckSig(),target:setup.target,startMode:setup.start,device:FR()||HE()?null:setup.device,deck:mezclarMazo(SONGS.map(s=>s.id)),discard:[],current:0,
     players:names.map((n,i)=>({id:i,name:n,color:PCOLORS[i%PCOLORS.length],timeline:[],tokens:setup.tokens}))};
-  state.players.forEach(p=>{p.timeline.push(draw());st(p)});
+  state.players.forEach(p=>{if(!setup.sup)p.timeline.push(draw());st(p)});
   if(setup.camp&&!campVivo()){campNuevo(setup.camp);setup.camp=0}
   {const c=campVivo();if(c)state.camp=c.id}
   state.fondo=fondoGuardado();state.especiales=espOn();
   state.equipos=EQ();
   if(state.equipos){syncM();const idx=setup.names.map((n,i)=>n.trim()?i:-1).filter(i=>i>=0);state.players.forEach((p,j)=>p.miembros=(setup.miembros[idx[j]]||[]).slice())}
   if(!state.equipos)Ranking.registrar(names);
-  state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;
+  state.current=Math.floor(Math.random()*state.players.length);state.first=state.current;Modos.arrancar();
   ui.angle=null;keepAwake();
   // arranque: la música suena desde el principio; las frases y los hechos esperan a que termine la animación
   const esta=state,s0=()=>state&&state.card!==null&&song(state.card);startTurn(true);
@@ -794,13 +803,14 @@ function campNuevo(total){
   ponerCamp({id:Date.now().toString(36),total,equipos:EQ(),partidas:[],jugadores:v.map(([nombre,i])=>({nombre,...(EQ()?{miembros:(setup.miembros[i]||[]).slice()}:{})}))});
 }
 function campPuntos(){
+  if(state.sup){const t=Modos.tabla(),n=t.length;return state.players.map(p=>{const k=t.indexOf(p)+1;return k===1||k<n?[3,2,1][k-1]||0:0})}
   const n=state.players.length,primero=p=>state.winner===p.id||!!(state.empate&&state.empate.includes(p.id));
   return state.players.map(p=>{const puesto=primero(p)?1:1+state.players.filter(o=>o!==p&&(primero(o)||o.timeline.length>p.timeline.length)).length;return puesto===1||puesto<n?[3,2,1][puesto-1]||0:0});
 }
 function campAnotar(){
   const c=campVivo();if(!c||state.camp!==c.id||c.partidas.length>=c.total)return;
   const gano=state.players.map(p=>state.winner===p.id||!!(state.empate&&state.empate.includes(p.id)));
-  c.partidas.push({mazo:state.mazo||MAZO,pts:campPuntos(),gano,cartas:state.players.map(p=>p.timeline.length)});
+  c.partidas.push({mazo:state.mazo||MAZO,pts:campPuntos(),gano,cartas:state.players.map(p=>state.sup?st(p).ok||0:p.timeline.length)});
   if(c.partidas.length>=c.total){c.fin=true;campGuardar(c)}
   ponerCamp(c);state.campN=c.partidas.length;
 }
@@ -1375,6 +1385,7 @@ function reveal(){
   if(espActual()==="todos"){state.result={type:"todos",pid:null};state.phase="reveal";ui.flipDone=true;ui.stealDone=true;render();playReveal();return}
   if(duelo()&&(state.placement===null||duelo().slot===null))return;
   st(a).turnos=(st(a).turnos||0)+1;if(duelo()){revelarDuelo(a);return}state.challenges.forEach(c=>anota(P(c.pid),"hitsters"));
+  if(state.sup){Modos.revelar(a,tl,y);return}
   if(state.reb){revelarRebote();return}
   let r;
   if(fits(tl,state.placement,y)){insertSorted(a.timeline,state.card);anota(a,"ok");r={type:"active",pid:a.id}}
@@ -1388,7 +1399,7 @@ function reveal(){
 }
 function nextTurn(){
   if(state.result&&state.result.type==="todos"&&state.result.pid===null)return;
-  const a=cur();
+  const a=cur();if(state.sup){premioDijo(a);Modos.sigue();return}
   // para las medallas secretas: robos en cartas seguidas y cuántas cartas llegó a ir abajo cada uno
   {const ladron=state.result&&state.result.type==="challenger"?state.result.pid:null,max=Math.max(...state.players.map(p=>p.timeline.length));
   for(const p of state.players){const x=st(p);x.seg=p.id===ladron?(x.seg||0)+1:0;if(x.seg===2)anota(p,"doble");x.segMax=Math.max(x.segMax||0,x.seg);x.atras=Math.max(x.atras||0,max-p.timeline.length)}}
@@ -1406,6 +1417,7 @@ function enJuego(p){
   return {max,mio,k,que:mio>max?"arriba":mio===max?"desempatar":"empatar"};
 }
 function siguiente(){
+  if(state.sup)return Modos.siguiente();
   const n=state.players.length,max=Math.max(...state.players.map(p=>p.timeline.length)),sig=(state.current+1)%n;
   if(max<state.target)return {idx:sig};
   const rest=[];for(let i=sig;state.first!=null&&i!==state.first;i=(i+1)%n)rest.push(i);
@@ -1430,6 +1442,7 @@ function skip(){
   toast(`${a.name} gastó 1 ficha y salteó el tema`);render();playCurrent();
 }
 function buy(){
+  if(state.sup)return Modos.comprarVida();
   const a=cur(),k=costoCanje();if(a.tokens<k||state.placement!==null||state.seg)return;
   const c=draw();if(c===null){toast("No quedan cartas en el mazo");return}
   a.tokens-=k;insertSorted(a.timeline,c);
@@ -1489,9 +1502,9 @@ function layoutMesa(tw,th,n){
   return{tw,th,seats:s,stage:{cx:tw/2,cy:th/2,w:side?h0:w0,h:side?w0:h0,rot,wide:false}};
 }
 function layoutPantalla(tw,th,n){
-  const top0=40,Tb=Math.round(clamp(th*.28,110,200));
-  const others=n-1,cols=Math.max(1,Math.min(others,Math.floor((tw-16)/300)||1)),rows=Math.ceil(others/cols);
-  const ro=Math.round(Math.min(120,clamp(th*.32,90,rows*120)/rows)),cwid=(tw-16)/cols;
+  const top0=40,sup=!!state.sup,par=sup&&tw<560&&n>4,Tb=Math.round(sup?clamp(th*.31,120,225):clamp(th*.28,110,200));
+  const others=n-1,cols=Math.max(1,Math.min(others,Math.floor((tw-16)/(sup?par?170:270:300))||1)),rows=Math.ceil(others/cols);
+  const ro=sup?par?38:46:Math.round(Math.min(120,clamp(th*.32,90,rows*120)/rows)),cwid=(tw-16)/cols;
   const s=new Array(n);
   for(let k=1;k<=others;k++){
     const idx=(state.current+k)%n,col=(k-1)%cols,row=Math.floor((k-1)/cols);
@@ -1510,7 +1523,7 @@ function layoutPantalla(tw,th,n){
 /* ---------- piezas ---------- */
 const imCarta=s=>`--im:url(${s.foto||`fondos/dorso-${s.mz||"todos"}.webp?v=1`})`; // los objetos llevan su foto; las demás, la ilustración de su mazo
 function front(id){const s=song(id);return `<div class="face front ${s.foto?"fobj":""} ${s.he?"ftxt":s.a.length>14?"l2":""}" style="--c:${dec(s)};${imCarta(s)}"><span class="yr">${s.y}</span><span class="txt"><span class="ar">${esc(s.a)}</span><span class="ti">${esc(s.t)}</span></span></div>`}
-const TH_LABEL={"hechos-personajes":"Personajes","hechos-peliculas-animadas":"Animadas","hechos-marcas":"Marcas","hechos-llego-a-la-argentina":"Llegó acá","hechos-realities":"Realities","nombre-propio":"Nombre propio","despecho":"Despecho","karaoke":"Karaoke","frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-nacimientos":"Nacimientos","hechos-papelones":"Papelones","hechos-modas":"Modas","hechos-despedidas":"Despedidas","hechos-records":"Récords","hechos-tele-argentina":"Tele argentina","hechos-lugares":"Lugares","hechos-libros":"Libros","hechos-comidas":"Comidas","hechos-robos":"Robos y fugas","hechos-animales":"Animales","hechos-desde-cuando":"Desde cuándo","hechos-bodas":"Bodas y romances","hechos-argentinos-mundo":"Argentinos afuera","hechos-juegos":"Juegos","hechos-insolitas":"Insólitas","hechos-objetos":"Objetos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
+const TH_LABEL={"hechos-personajes":"Personajes","hechos-peliculas-animadas":"Animadas","hechos-marcas":"Marcas","hechos-llego-a-la-argentina":"Llegó acá","hechos-realities":"Realities","hechos-peleas":"Peleas","nombre-propio":"Nombre propio","despecho":"Despecho","karaoke":"Karaoke","frases-musicos":"Músicos","hechos-todos":"Cuándo pasó","hechos-argentina":"Argentina","hechos-mundo":"Mundo","hechos-deportes":"Deportes","hechos-tecnologia":"Tecnología","hechos-famosos":"Famosos","hechos-nacimientos":"Nacimientos","hechos-papelones":"Papelones","hechos-modas":"Modas","hechos-despedidas":"Despedidas","hechos-records":"Récords","hechos-tele-argentina":"Tele argentina","hechos-lugares":"Lugares","hechos-libros":"Libros","hechos-comidas":"Comidas","hechos-robos":"Robos y fugas","hechos-animales":"Animales","hechos-desde-cuando":"Desde cuándo","hechos-bodas":"Bodas y romances","hechos-argentinos-mundo":"Argentinos afuera","hechos-juegos":"Juegos","hechos-insolitas":"Insólitas","hechos-objetos":"Objetos","hechos-memes":"Memes","hechos-inventos":"Inventos","hechos-ciencia-y-espacio":"Ciencia","hechos-golosinas-y-juguetes":"Golosinas","hechos-cine-y-series":"Cine y series","hechos-musica":"Música","rock-nacional":"Hitster","rock-en-ingles":"Rock","pop-internacional":"Pop","pop-y-rock-latino":"Latino","cumbia-y-cuarteto":"Cumbia & regg.","canciones-de-peliculas":"Cine","fiesta-y-casamiento":"Fiesta","one-hit-wonders":"One hit","hip-hop-rap-y-trap":"Hip hop","series-y-tv":"Series","dibujitos-e-infantiles":"Dibujitos","videojuegos":"Videojuegos","publicidades-y-jingles":"Publicidades","lentos-y-baladas":"Lentos","rock-pesado-y-metal":"Metal","electronica":"Electrónica","folklore-y-tango":"Folklore","soul-jazz-y-clasicos":"Soul & jazz","himnos-del-orgullo":"Orgullo",todos:"Hitster","frases-todos":"Frases","frases-maradona":"Maradona","frases-historia-argentina":"Argentina","frases-historia-mundo":"Mundo","frases-deporte":"Deporte","frases-tele":"Tele","frases-chimentos":"Chimentos","frases-dibujos-y-series":"Dibujos","frases-cine":"Cine"};
 /* en "Todos mezclados" el dorso es neutro: si mostrara el tema del mazo, daría una pista de qué tipo de canción es */
 const deckTh=()=>MZ()?({frases:"frases-todos",hechos:"hechos-todos",musica:"todos"})[state&&state.card!=null?tipoCarta(song(state.card)):"musica"]:esTodos(MAZO)||esMix(MAZO)?(esFrases(MAZO)?"frases-todos":esHechos(MAZO)?"hechos-todos":"todos"):MAZO;
 // el nombre va escrito sobre la carta; si tiene una palabra larga ("internacional") la letra se achica para que entre
@@ -1563,7 +1576,7 @@ function currentLine(fit){
   for(let i=0;i<=tl.length;i++){
     if(i===exS&&exAntes)h+=exH;
     const ch=state.challenges.filter(c=>c.slot===i);
-    const marks=ch.map(c=>{const p=P(c.pid);let cls=c.pid===ui.dropPid?"drop":"";if(rev)cls+=state.result.type==="challenger"&&state.result.pid===c.pid?" win":" lose";return chip(p,cls)}).join("");
+    const marks=ch.map(c=>{const p=P(c.pid);let cls=c.pid===ui.dropPid?"drop":"";if(rev)cls+=state.result.type==="challenger"&&state.result.pid===c.pid||(state.result.ganaron||[]).includes(c.pid)?" win":" lose";return chip(p,cls)}).join("");
     if(rev){
       if(mov&&i===state.placement)h+=NOERA+(marks?`<div class="slot">${marks}</div>`:"");
       else if(mov&&i===bien&&!robada)h+=`<div class="slot">${cardFlip(state.card,(espActual()?"oro ":"")+"flipped noanim ring-iba",'data-anchor="reveal" data-mueve'+big)}${marks}</div>`;
@@ -1670,9 +1683,9 @@ function railHTML(p,seat){
   const inner=on?currentLine(fit):riv?rivalLine(p,fit):p.timeline.map(id=>id===stolen
     ?lineCard(id,fit,'data-anchor="stolen"',"tilt",`--r:${jitter(id)};${ui.stealDone?"":"visibility:hidden"}`)
     :lineCard(id,fit,"","tilt",`--r:${jitter(id)}`)).join("");
-  return `<div class="rail ${on?"on":""} ${riv?"on riv":""} ${seat.lejos||""} ${enRecta().includes(p.id)?"recta":""} ${seat.vert?"vert":seat.T<110?"mini":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px;${desfase()}">
+  return `<div class="rail ${on?"on":""} ${state.sup?"sup":""} ${state.sup&&Modos.afuera(p)?"caido":""} ${state.sup&&seat.L<200?"chico":""} ${riv?"on riv":""} ${seat.lejos||""} ${enRecta().includes(p.id)?"recta":""} ${seat.vert?"vert":seat.T<110?"mini":""}" data-pid="${p.id}" style="left:${seat.cx-(seat.vert?T:seat.L)/2}px;top:${seat.cy-(seat.vert?seat.L:T)/2}px;width:${seat.vert?T:seat.L}px;height:${seat.vert?seat.L:T}px;--rot:${seat.rot}deg;--pc:${p.color};--cw:${cw.toFixed(1)}px;${desfase()}">
     <div class="row ${fit.slim?"tight":""}">${inner}</div>
-    <div class="tag">${caraHTML(p)}<span class="tg"><small>${riv?(state.reb?"Rebote":"Duelo"):enRecta().includes(p.id)?"¡Le falta una!":on?"Juega ahora":state.equipos?"Equipo":"Jugador"} · <span class="mono">${p.timeline.length}/${state.target}</span></small><b>${corona(p)}${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${tokensHTML(p.tokens-(state.phase==="reveal"&&!ui.stealDone&&state.result&&state.result.dev&&state.result.dev.includes(p.id)?1:0))}<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>
+    <div class="tag">${caraHTML(p)}<span class="tg"><small>${riv?(state.reb?"Rebote":"Duelo"):state.sup&&Modos.afuera(p)?"Afuera":enRecta().includes(p.id)?state.sup?"¡Última vida!":"¡Le falta una!":on?"Juega ahora":state.equipos?"Equipo":"Jugador"}${state.sup?"":` · <span class="mono">${p.timeline.length}/${state.target}</span>`}</small><b>${corona(p)}${esc(p.name)}</b></span>${on?`<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>`:""}${state.sup?Modos.vidasHTML(p)+tokensHTML(Modos.fichasDe(p)):tokensHTML(p.tokens-(state.phase==="reveal"&&!ui.stealDone&&state.result&&state.result.dev&&state.result.dev.includes(p.id)?1:0))}${state.sup?"":`<i class="tprog" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i>`}</div>
   </div>`;
 }
 
@@ -1702,7 +1715,9 @@ function stageInner(cw){
     const r=state.result,s=song(state.card),room=maxTok()-a.tokens,full=room<=0;
     const usado=(state.guess===true?1:0)+(state.guessMovie===true?1:0),sinLugar=v=>v!==true&&usado>=room; // no se puede pasar de 5
     let head,cls;
-    if(r.type==="active"){head=`¡Bien! ${esc(a.name)} se la queda.`;cls="ok"}
+    if(r.type==="active"){head=state.sup?`¡Bien, ${esc(a.name)}!`:`¡Bien! ${esc(a.name)} se la queda.`;cls="ok"}
+    else if(state.sup){head=Modos.titulo(a);cls="ko"}
+    else if(r.tiempo){head="¡Se acabó el tiempo! Carta afuera.";cls="ko"}
     else if(r.type==="challenger"){head=`Le erró. ${esc(P(r.pid).name)} ganó el Hitster: se la lleva y recupera la ficha.`;cls="ko"}
     else if(r.type==="rival"){head=state.reb?`Le erró. ${esc(P(r.pid).name)} acertó el rebote y se la lleva.`:`Le erró. ${esc(P(r.pid).name)} ganó el duelo y se la lleva.`;cls="ko"}
     else if(rv()&&r.type==="none"){head="Erraron los dos. Carta afuera.";cls="ko"}
@@ -1751,7 +1766,7 @@ function stageInner(cw){
       ${btnSig}`;
   }
   const placed=state.placement!==null,choosing=state.pending!==null,esp=espActual();
-  const eligible=state.players.filter(p=>p.id!==a.id&&!(esp==="socio"&&p.id===state.copia)&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
+  const eligible=state.players.filter(p=>p.id!==a.id&&!(esp==="socio"&&p.id===state.copia)&&!p.fuera&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
   let msg;
   if(choosing){const c=P(state.pending);msg=`<b style="color:${c.color}">${esc(c.name)}</b> cantó Hitster: que toque dónde lo pondría.`}
   else if(esp==="todos")msg=`Cada uno dice un año en voz alta. Cuando ya hablaron todos, denla vuelta.`;
@@ -1765,7 +1780,7 @@ function stageInner(cw){
   else if(!placed)msg=song(state.card).he?`Lean la carta en voz alta y ubíquenla en la línea. Antes de darla vuelta, digan el año exacto.`:song(state.card).fr?`Escuchen la frase y ubíquenla en la línea. Antes de darla vuelta, digan cómo sigue y ${esc(song(state.card).q2)}.`:`Escuchen el tema y ubíquenlo en la línea.`;
   else msg=state.challenges.length?`¿Alguien más canta Hitster? Si no, denla vuelta.`:`¿Todos de acuerdo? Si no, ¡Hitster!`;
   return `<div class="pair">${pile}${placed?`<div class="card" style="--w:${cw*1.15}px;visibility:hidden"></div>`:cardDown(espActual()?"wobble oro":"wobble",`data-anchor="mystery" style="--w:${cw*1.15}px"`)}</div>
-    <div class="note ${song(state.card).he?"nhe":""}" style="--pc:${a.color}">
+    <div class="note ${song(state.card).he?"nhe":""}" style="--pc:${a.color}">${Modos.relojHTML()}
       <div id="audio" style="display:grid;gap:6px;justify-items:center">${audioHTML()}</div>
       ${state.ultima?`<span class="ultima">Última vuelta: ${(({k,que})=>que==="arriba"?"¡vas ganando!":que==="desempatar"?"¡a desempatar!":k>0?`¡canjeá${k>1?` ${k} veces`:""} y acertá para empatar!`:"¡a empatar!")(enJuego(a))}</span>`:""}
       ${song(state.card).fr&&!placed&&!choosing&&(esTodos(MAZO)||esMix(MAZO))?`<div class="catfr"><span class="cn">${esc(mazoNombre(song(state.card).mz))}</span><span class="cq">Completen la frase y digan <b>${esc(song(state.card).q2)}</b></span></div>`:""}
@@ -1777,7 +1792,7 @@ function stageInner(cw){
     <div class="hud">
       ${!placed?`<button class="btn small" data-act="skip" ${a.tokens<1||state.seg?"disabled":""}>Saltear <span class="cost">−1</span></button>`:""}
       <button class="hitster" data-act="hitster" ${!placed||choosing||!eligible.length||esp==="escudo"||esp==="duelo"||state.reb?"disabled":""} aria-label="Cantar Hitster">Hitster</button>
-      ${!placed?`<button class="btn small" data-act="buy" ${a.tokens<costoCanje()||state.seg?"disabled":""}>Canjear <span class="cost">−${costoCanje()}</span></button>`:`<button class="btn dark small" data-act="reveal" ${choosing||rv()&&rv().slot===null?"disabled":""}>Darla vuelta</button>`}
+      ${!placed?`<button class="btn small" data-act="buy" ${(state.sup?!Modos.puedeVida(a):a.tokens<costoCanje()||state.seg)?"disabled":""}>${state.sup?"Otra vida":"Canjear"} <span class="cost">−${costoCanje()}</span></button>`:`<button class="btn dark small" data-act="reveal" ${choosing||rv()&&rv().slot===null?"disabled":""}>Darla vuelta</button>`}
       ${esp==="todos"?`<button class="btn dark small" data-act="reveal">Darla vuelta</button>`:""}
     </div>`;
 }
@@ -1811,18 +1826,19 @@ function viewSetup(){
     <div class="opt"><label>${FR()?"Mazo de frases":HE()?"Mazo de hechos":"Mazo"}</label><div class="mazoelegido"><div class="card" style="--w:58px">${deckFace(esTodos(MAZO)?(FR()?"frases-todos":HE()?"hechos-todos":"todos"):mixIds(MAZO)[0],"")}</div><div><b>${esc(esTodos(MAZO)?(FR()?"Mix de todas las frases":HE()?"Todos los hechos mezclados":MZ()?"Todo mezclado":"Todos los mazos mezclados"):MAZO_NOMBRE)}</b><span class="soft">${SONGS.length} ${FR()?"frases":HE()?"hechos":MZ()?"cartas":"temas"}${esMix(MAZO)?" · "+mixIds(MAZO).length+" mazos mezclados":""}</span>${(n=>SONGS.length<n*setup.target?`<span class="pocas">Son pocas cartas para ${n} ${EQ()?"equipos":"jugadores"}: se pueden repetir. Sumá otro mazo.</span>`:"")(Math.max(2,setup.names.length))}</div><button class="btn small" data-act="menu">Cambiar mazos</button></div></div>
     <div class="opts">
       ${cv?"":`<div class="opt"><label>Campeonato</label><div class="stepper" role="radiogroup" aria-label="Campeonato">${[[0,"No"],[3,"3 partidas"],[5,"5"],[7,"7"]].map(([n,t])=>`<button class="btn small ${(setup.camp||0)===n?"sel":""}" role="radio" aria-checked="${(setup.camp||0)===n}" data-act="campn" data-v="${n}">${t}</button>`).join("")}</div><small class="soft" style="font-size:12px;max-width:300px">${setup.camp?"3 puntos al que gana, 2 al segundo, 1 al tercero y nada al último. Al final, el campeón.":"Varias partidas seguidas, con tabla de puntos y campeón"}</small></div>`}
-      <div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>
+      ${Modos.opciones()}
+      ${setup.sup?"":`<div class="opt"><label>Cartas para ganar</label><div class="stepper"><button class="btn small" data-act="tgt" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.target}</output><button class="btn small" data-act="tgt" data-d="1" aria-label="Más">+</button></div></div>`}
       <div class="opt"><label>Fichas al empezar</label><div class="stepper"><button class="btn small" data-act="tok" data-d="-1" aria-label="Menos">−</button><output class="mono">${setup.tokens}</output><button class="btn small" data-act="tok" data-d="1" aria-label="Más">+</button></div></div>
       ${(HE()||MZ())&&(vozGrabada()||window.speechSynthesis)?`<div class="opt"><label>Voz que lee la carta</label><div class="stepper"><button class="btn small" data-act="probarvoz" >🔊 Probar</button><button class="btn small ${vozOn()?"sel":""}" data-act="voz" data-v="1" aria-pressed="${vozOn()}">Sí</button><button class="btn small ${vozOn()?"":"sel"}" data-act="voz" data-v="0" aria-pressed="${!vozOn()}">No</button></div><small class="soft" style="font-size:12px">${vozGrabada()?"Voz: Daniela (argentina)":vozEs()?"Voz: "+esc(vozEs().name):"Este dispositivo no tiene voz en castellano"}</small></div>`:""}
       ${FR()||SONGS.some(s=>s.fr)?`<div class="opt"><label>Idioma de las frases</label><div class="stepper">${[["es","Solo en castellano"],["todos","Todos los idiomas"]].map(([v,t])=>`<button class="btn small ${soloEs()===(v==="es")?"sel":""}" data-act="idioma" data-v="${v}" aria-pressed="${soloEs()===(v==="es")}">${t}</button>`).join("")}</div></div>`:""}
-      <div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<details class="espdet" ${ui.espAbre?"open":""} ontoggle="ui.espAbre=this.open"><summary>Ver las ${Object.keys(ESP).length} cartas</summary><div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div></details>`:""}</div>
-      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos y las fotos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound, y su gruñido, de reinsamba; puerta, de Iceofdoom. De uso libre: bienvenido69, TheKingOfGeeks360, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius, Nox_Sound, timmyg62, cpark12 y brunoboselli.</p><p style="margin:6px 0 0">La Calle Corrientes es <a href="https://commons.wikimedia.org/wiki/File:Avenida_Corrientes_por_la_noche_-_2025_-_02.jpg" target="_blank" rel="noopener" style="color:inherit">una foto de ProtoplasmaKid</a> en Wikimedia Commons, retocada y animada, con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>.</p><p style="margin:6px 0 0">La Bombonera está armada con dos fotos de Wikimedia Commons, oscurecidas y combinadas: <a href="https://commons.wikimedia.org/wiki/File:Estadio_Alberto_J._Armando_field_night_view.jpg" target="_blank" rel="noopener" style="color:inherit">la cancha de noche</a>, del Ministerio de Cultura de la Nación (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.0</a>), y <a href="https://commons.wikimedia.org/wiki/File:Platea_de_La_Bombonera.jpg" target="_blank" rel="noopener" style="color:inherit">la hinchada</a>, de Lucila Guede (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>). El resultado se comparte con la misma licencia, CC BY-SA 4.0.</p></details></div>
+      ${setup.sup?"":`<div class="opt"><label>Cartas especiales</label><div class="stepper"><button class="btn small ${espOn()?"sel":""}" data-act="espon" data-v="1" aria-pressed="${espOn()}">Sí</button><button class="btn small ${espOn()?"":"sel"}" data-act="espon" data-v="0" aria-pressed="${!espOn()}">No</button></div><small class="soft" style="font-size:12px">Cada tanto sale una carta dorada con una sorpresa</small>${espOn()?`<details class="espdet" ${ui.espAbre?"open":""} ontoggle="ui.espAbre=this.open"><summary>Ver las ${Object.keys(ESP).length} cartas</summary><div class="esplista">${Object.keys(ESP).map(k=>`<div style="--e:${ESP[k].c}">${espIco(k)}<span><b>${ESP[k].n}</b>${ESP[k].d}</span></div>`).join("")}</div></details>`:""}</div>`}
+      <div class="opt"><label>Fondo de la mesa</label><div class="fondos" role="radiogroup" aria-label="Fondo de la mesa">${fondosDisp().map(([k,t])=>`<button class="fsw ${fondoGuardado()===k?"sel":""}" role="radio" aria-checked="${fondoGuardado()===k}" data-act="fondo" data-v="${k}"><i data-f="${k}"></i>${t}</button>`).join("")}</div>${AMB[fondoGuardado()]?`<div class="stepper" style="margin-top:10px;flex-wrap:wrap"><span class="soft" style="font-size:13px">Sonido de fondo</span>${volHTML()}</div>`:""}<details class="soft" style="font-size:12px;margin-top:10px"><summary style="cursor:pointer">De dónde son los sonidos y las fotos</summary><p style="margin:6px 0 0">Grabaciones de freesound.org. Con licencia <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>, recortadas y mezcladas: Año Nuevo en Bruselas, de HerbertBoland; viento, de Trashcan_Studios; pisadas de Frankenstein, de Vilkas_Sound, y su gruñido, de reinsamba; puerta, de Iceofdoom; parque de diversiones, de imagefilm.berlin. De uso libre: bienvenido69, TheKingOfGeeks360, Uchebass, Xemptful, Litruv, IENBA, soundstack, Bollenator, khenshom, Belizarius, Nox_Sound, timmyg62, cpark12 y Wakerone.</p><p style="margin:6px 0 0">La Bombonera está armada con dos fotos de Wikimedia Commons, oscurecidas y combinadas: <a href="https://commons.wikimedia.org/wiki/File:Estadio_Alberto_J._Armando_field_night_view.jpg" target="_blank" rel="noopener" style="color:inherit">la cancha de noche</a>, del Ministerio de Cultura de la Nación (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.0</a>), y <a href="https://commons.wikimedia.org/wiki/File:Platea_de_La_Bombonera.jpg" target="_blank" rel="noopener" style="color:inherit">la hinchada</a>, de Lucila Guede (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>). El resultado se comparte con la misma licencia, CC BY-SA 4.0.</p><p style="margin:6px 0 0">El Subte es <a href="https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Bol%C3%ADvar_-_E_02.jpg" target="_blank" rel="noopener" style="color:inherit">la estación Bolívar</a>, de Gastón Cuello, y el Parque de diversiones es <a href="https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_Largo_Central_Park,_Florida,_Dec_2020_(01).jpg" target="_blank" rel="noopener" style="color:inherit">una vuelta al mundo de noche</a>, de MatthewHoobin, las dos de Wikimedia Commons, retocadas y con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>. El resultado se comparte con la misma licencia.</p></details></div>
       ${FR()||HE()?"":`<div class="opt"><label>El tema arranca</label><div class="stepper"><button class="btn small ${setup.start==="begin"?"sel":""}" data-act="smode" data-v="begin" aria-pressed="${setup.start==="begin"}">Del principio</button><button class="btn small ${setup.start==="random"?"sel":""}" data-act="smode" data-v="random" aria-pressed="${setup.start==="random"}">En un punto al azar</button></div></div>`}
     </div>
     <div class="btnrow" style="align-items:center"><button class="btn start" data-act="start">${cv?`Arrancar la partida ${cv.partidas.length+1} de ${cv.total}`:setup.camp?"Arrancar el campeonato":"Arrancar partida"}</button><button class="btn" data-act="ranking">Ver ranking</button></div>
   </div>
   ${FR()||HE()?"":spotifyPanel()}
-  ${HE()?`<div class="panel">
+  ${setup.sup?Modos.reglas():HE()?`<div class="panel">
     <h3>Reglas</h3>
     <ul class="rules">
       <li>Cada uno arranca con una carta boca arriba. Gana el primero en llegar a <b>${setup.target} cartas</b>.</li>
@@ -1910,7 +1926,7 @@ function viewGame(){
 function modalHTML(rot){
   if(ui.modal!=="hitster")return "";
   const a=cur();
-  const el=state.players.filter(p=>p.id!==a.id&&!(espActual()==="socio"&&p.id===state.copia)&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
+  const el=state.players.filter(p=>p.id!==a.id&&!(espActual()==="socio"&&p.id===state.copia)&&!p.fuera&&p.tokens>0&&!state.challenges.some(c=>c.pid===p.id));
   return `<div class="modal" data-act="closemodal"><div class="sheet" style="--rot:${rot}deg" role="dialog" aria-modal="true" aria-label="¿Quién cantó Hitster?">
     <h3>¡Hitster!</h3><p class="soft" style="margin:0">¿Quién lo gritó primero? Apuesta 1 ficha: si acierta, la recupera.</p>
     <div class="who">${el.map(p=>`<button class="btn" style="--pc:${p.color}" data-act="pick" data-pid="${p.id}"><b>${esc(p.name)}</b>${tokensHTML(p.tokens)}</button>`).join("")}</div>
@@ -1925,7 +1941,7 @@ const datosPartida=()=>({fecha:new Date().toISOString(),mazo:state.mazo||MAZO,ob
 const JMED={musica:"Música",frases:"Frases",hechos:"¿Cuándo pasó?"};
 const MED_YA=new Set(["aciertos","temas","robos","hitsters","doble"]);let medT=null;
 function medallasYa(){
-  if(!state||state.phase==="win"||state.recorded||state.equipos)return;
+  if(!state||state.phase==="win"||state.recorded||state.equipos||state.sup)return;
   const k=state.players.map(p=>[st(p).ok,st(p).robos,st(p).temas,st(p).hitsters,st(p).segMax].map(x=>x||0)).join("|");
   if(k===state.medK)return;state.medK=k;
   if(!/[1-9]/.test(k))return;
@@ -1954,7 +1970,7 @@ function registrarFin(){
   state.recorded=true;
   if(!state.players.some(p=>st(p).ok||st(p).robos))return; // partida sin jugadas: no cuenta
   campAnotar();
-  if(state.equipos)return; // las partidas por equipos no van al ranking
+  if(state.equipos||state.sup)return; // las partidas por equipos y las de Supervivencia no van al ranking
   const antes=Ranking.logros(),previo=Ranking.campeon();
   clearTimeout(medT);Ranking.guardarPartida(datosPartida());
   // medallas que subieron de nivel con esta partida: se avisan en la pantalla final
@@ -1973,15 +1989,15 @@ function medallasHTML(){
 const mazoNombre=id=>id===TODOS?"Todos mezclados":id===TODOS_F?"Mix de frases":id===TODOS_H?"Mix de hechos":id===TODOS_X?"Todo mezclado":esMix(id)?(juegoDe(id)==="mezcla"&&mixIds(id).length>4?`Mezcla de ${mixIds(id).length} mazos`:"Mezcla: "+mixIds(id).map(mazoNombre).join(" + ")):((libDe(id).mazos||[]).find(m=>m.id===id)||{}).nombre||id;
 function viewWin(){
   const w=state.winner!==null?P(state.winner):null;
-  const ranked=state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
+  const sup=!!state.sup,ranked=sup?Modos.tabla():state.players.slice().sort((x,y)=>y.timeline.length-x.timeline.length);
   const top=w||ranked[0],n=ranked.length;
   const titulo=w?`¡Ganó ${esc(w.name)}!`:state.empate?"¡Empate!":"Se terminó el mazo";
-  const sub=state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
+  const sub=sup?w?`Quedó en pie con ${Modos.nv(w.vidas)}.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${Modos.nv(top.vidas)}.`:state.empate?`Empataron ${state.empate.map(id=>`<b style="color:${P(id).color}">${esc(P(id).name)}</b>`).join(" y ")} con ${top.timeline.length} cartas.`:w?`Llegó a ${top.timeline.length} cartas.`:`Va primero <b style="color:${top.color}">${esc(top.name)}</b> con ${top.timeline.length} cartas.`;
   const c0=state.camp&&camp(),cp=c0&&c0.id===state.camp&&state.campN?c0:null;
   return oscuro("Fin de la partida","quit",`<div class="page fiesta" style="--pc:${top.color}">
   <div class="fhero">
     ${w||state.empate?`<div class="fxl">${(w?[w]:state.empate.map(P)).flatMap(p=>state.equipos&&(p.miembros||[]).length?p.miembros.map(m=>[p,m]):[[p,null]]).flatMap(([p,m])=>[[p,m],...Ranking.acompanantes(m||p.name).filter(n=>Ranking.video(n,"festejo")).map(n=>[p,n,1])]).filter(([,m,ac],i,l)=>!ac||l.findIndex(x=>x[2]&&x[1]===m)===i).map(([p,m,ac],i,todos)=>`<span class="fxw">${w?'<span class="corona" aria-hidden="true">👑</span>':""}${fotoXL(p,"","festejo",m)}${state.empate||m||todos.length>1?`<b>${esc(m||p.name)}</b>`:""}</span>`).join("")}</div>`:""}
-    <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · a ${state.target} cartas</div>
+    <div class="flbl"><span class="fvivo">● ${w?"Ganador":"Final"}</span> · ${esc(mazoNombre(state.mazo||MAZO))} · ${sup?"Supervivencia":`a ${state.target} cartas`}${state.rel?" · Relámpago":""}</div>
     <h1 class="fgrad">${titulo}</h1>
     <p class="soft" style="margin:0">${sub}${state.corona?` <b class="fcor">${esc(state.corona)}</b>`:""}${state.coronaAnio?` <b class="fcor">${esc(state.coronaAnio)}</b>`:""}</p>
     <div class="frow"><div class="caras">${ranked.map(p=>caraHTML(p,"fcara")).join("")}</div><span class="soft">${n} ${state.equipos?"equipos":"jugadores"}</span>
@@ -1990,8 +2006,8 @@ function viewWin(){
   </div>
   ${cp?`<div class="panel"><h3>Campeonato: ${cp.fin?"así terminó":`van ${cp.partidas.length} de ${cp.total}`}</h3>${campTablaHTML(cp,true)}</div>`:""}
   ${medallasHTML()}
-  <div class="panel"><h3>Cómo quedaron</h3><div class="flist">${ranked.map((p,i)=>`<div class="frr ${p===top?"top":""}" style="--pc:${p.color}"><span class="mono fn">${i+1}</span>${caraHTML(p,"fcara")}<b>${corona(p)}${esc(p.name)}</b><span class="soft">${p.tokens} ${p.tokens===1?"ficha":"fichas"}</span><span class="mono fc">${p.timeline.length} ${p.timeline.length===1?"carta":"cartas"}</span><i class="fbar" style="width:${Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>`).join("")}</div></div>
-  <div class="panel"><h3>La línea de ${esc(top.name)}</h3><div class="wline">${top.timeline.map(id=>cardUp(id)).join("")}</div></div>
+  <div class="panel"><h3>Cómo quedaron</h3><div class="flist">${ranked.map((p,i)=>`<div class="frr ${p===top?"top":""}" style="--pc:${p.color}"><span class="mono fn">${i+1}</span>${caraHTML(p,"fcara")}<b>${corona(p)}${esc(p.name)}</b><span class="soft">${p.tokens} ${p.tokens===1?"ficha":"fichas"}</span><span class="mono fc">${sup?`${st(p).ok||0} ${st(p).ok===1?"acierto":"aciertos"}`:`${p.timeline.length} ${p.timeline.length===1?"carta":"cartas"}`}</span><i class="fbar" style="width:${sup?(100*(st(p).ok||0)/Math.max(1,...ranked.map(q=>st(q).ok||0))).toFixed(0):Math.min(100,100*p.timeline.length/state.target).toFixed(0)}%"></i></div>`).join("")}</div></div>
+  <div class="panel"><h3>${sup?"La línea final":`La línea de ${esc(top.name)}`}</h3><div class="wline">${(sup?Modos.linea():top.timeline).map(id=>cardUp(id)).join("")}</div></div>
 </div>`);
 }
 
@@ -1999,7 +2015,7 @@ function viewWin(){
 /* ---------- fondo de la mesa ---------- */
 // el fondo lo elige la gente (se guarda en el dispositivo)
 const FONDO_KEY="hitster-fondo";
-const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["corrientes","Calle Corrientes"],["tren","Tren de noche"],["cancha","La Bombonera"],["luna","En la Luna"],["mar","Bajo el mar"],["autocine","Autocine"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["superbowl","Modo Super Bowl"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"]];
+const FONDOS=[["recital","Recital"],["boliche","Boliche"],["jazz","Club de jazz"],["bar","Bar porteño"],["tren","Tren de noche"],["cancha","La Bombonera"],["luna","En la Luna"],["mar","Bajo el mar"],["autocine","Autocine"],["subte","Subte"],["parque","Parque de diversiones"],["carnaval","Carnaval"],["guirnaldas","Guirnaldas"],["fogon","Fogón"],["superbowl","Modo Super Bowl"],["halloween","Modo Halloween"],["navidad","Modo Navidad"],["anio-nuevo","Modo Año Nuevo"]];
 function fondosDisp(){return FONDOS}
 function fondoGuardado(){let f="";try{f=localStorage.getItem(FONDO_KEY)||""}catch(e){}return fondosDisp().some(([k])=>k===f)?f:FONDOS[0][0]}
 /* si lo del centro no entra entre las líneas (carta con texto largo, pantalla baja), se achica un poco para no tapar las cartas */
@@ -2026,7 +2042,7 @@ function entrarCentro(){
 }
 /* sonido de fondo de algunas mesas (sonidos/*.mp3, los hace tools/sonidos.mjs): muy bajito, y se calla solo cuando suena un tema, una frase, la voz o un video.
    Va por Web Audio para que dé la vuelta sin corte: de cada archivo se repiten los segundos de una vuelta, empezando a los 0,5. */
-const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[56,.22],corrientes:[58,.15],tren:[40,.24],cancha:[34.6,.14],luna:[48,.16],mar:[56,.26],navidad:[16,.05],"anio-nuevo":[58,.17],autocine:[40,.16],carnaval:[43.2,.17],recital:[19.4,.17],boliche:[39.95,.12],jazz:[32.036,.16],guirnaldas:[29.963,.16],superbowl:[58,.18]};
+const AMB_KEY="hitster-ambiente",AMB={fogon:[40,.3],halloween:[56,.28],bar:[56,.22],tren:[40,.24],cancha:[34.6,.14],luna:[48,.16],mar:[56,.26],navidad:[16,.05],"anio-nuevo":[58,.17],autocine:[40,.16],carnaval:[43.2,.17],recital:[19.4,.17],boliche:[39.95,.12],jazz:[32.036,.16],guirnaldas:[29.963,.16],superbowl:[58,.18],subte:[36,.17],parque:[43,.18]};
 const VOL_KEY="hitster-volumen",volAmb=()=>{let v=NaN;try{v=parseFloat(localStorage.getItem(VOL_KEY))}catch(e){}return v>=0&&v<=1?v:.5}; // 1 = lo que dice AMB; arranca en la mitad
 const ambOn=()=>{try{return localStorage.getItem(AMB_KEY)!=="no"&&volAmb()>0}catch(e){return true}};
 function ponerVol(v){v=Math.max(0,Math.min(1,Math.round(v*20)/20));try{localStorage.setItem(VOL_KEY,v);localStorage.setItem(AMB_KEY,v?"si":"no")}catch(e){}pintarVol();ambiente()}
@@ -2045,7 +2061,7 @@ const amb={ctx:null,de:null,vol:null,src:null,bufs:{},quieto:0};
 /* Recta final: a quién le falta una sola carta para ganar. Se mira durante el turno y al dar vuelta la carta queda igual, para no adelantar el resultado */
 function enRecta(){
   if(!state||state.phase==="win")return [];
-  if(state.phase==="turn"||!ui.recta)ui.recta=state.players.filter(p=>p.timeline.length===state.target-1).map(p=>p.id);
+  if(state.phase==="turn"||!ui.recta)ui.recta=state.players.filter(p=>state.sup?!p.fuera&&p.vidas===1:p.timeline.length===state.target-1).map(p=>p.id);
   return ui.recta;
 }
 const latiendo=()=>!!state&&!ui.screen&&state.phase==="turn"&&enRecta().includes(cur().id)&&ambOn()&&!document.hidden&&!algoSuena();
@@ -2076,7 +2092,7 @@ function ambiente(){
 }
 setInterval(ambiente,200);
 /* Efectos de las animaciones (sonidos/fx): suenan junto con el fondo, con el mismo volumen, y se callan cuando hay una canción o una voz */
-const FX_DE={superbowl:["tanto"],cancha:["tanto"],recital:["tanto"],bar:["chin"],navidad:["jojojo","cascabeles","ronquido1","ronquido2","ronquido3","rezongo1","rezongo2","rezongo3","nieve1","nieve2","nieve3","nieve4","nieve5","nieve6","puerta"],"anio-nuevo":["chin"],halloween:["susurro1","susurro2","susurro3","risita","risita2","paso","grunido"]};
+const FX_DE={subte:["subte-pasa"],superbowl:["tanto"],cancha:["tanto"],recital:["tanto"],bar:["chin"],navidad:["jojojo","cascabeles","ronquido1","ronquido2","ronquido3","rezongo1","rezongo2","rezongo3","nieve1","nieve2","nieve3","nieve4","nieve5","nieve6","puerta"],"anio-nuevo":["chin"],halloween:["susurro1","susurro2","susurro3","risita","risita2","paso","grunido"]};
 function fxSalida(x){if(!amb.fxg){amb.fxg=x.createGain();amb.fxg.gain.value=0;amb.fxg.connect(x.destination)}return amb.fxg}
 function fxNivel(x,v){const g=fxSalida(x).gain;g.cancelScheduledValues(x.currentTime);g.setTargetAtTime(v,x.currentTime,v?.2:.08)}
 function cargarFx(n){const f=amb.fx||(amb.fx={}),x=amb.ctx;if(!f[n])f[n]=fetch("sonidos/fx/"+n+".mp3?v=1").then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((si,no)=>x.decodeAudioData(b,si,no))).then(b=>f[n]=b).catch(()=>{setTimeout(()=>{delete f[n]},20000)})}
@@ -2094,11 +2110,11 @@ const VIVOS=["255,196,60","255,92,150","70,200,240","150,110,255","90,220,140"],
   cancha:{papel:["245,190,30","255,213,74","43,95,196","242,246,250"]},superbowl:{papel:["255,210,95","255,255,255","120,140,255"]},
   recital:{papel:["190,110,255","255,90,170","70,200,240","255,255,255"],destellos:[[410,300],[600,290],[800,285],[1000,290],[1190,300]],col:"235,215,255",son:["tanto",.4]},
   boliche:{papel:["225,230,240","190,200,215",...VIVOS],destellos:[[252,84],[371,160],[1348,84],[1229,160],[800,130,320]],col:"255,150,215"},
-  corrientes:{papel:["117,190,240","245,248,255","117,190,240","255,205,90"],destellos:[[334,45],[507,211],[1207,31],[553,281]],col:"200,235,255"},
   carnaval:{papel:VIVOS,destellos:[[310,80],[450,96],[750,100],[1040,95],[1110,82],[1250,75]],col:"255,200,110"},
   jazz:{notas:11,destellos:[[458,142,300],[1142,142,300]],col:"255,205,140"},
   bar:{notas:4,chispas:[[270,690],[1160,690]],destellos:[[384,210],[800,210],[1364,210]],col:"255,215,150",c:"255,215,130",son:["chin",.8]},
   guirnaldas:{chispas:[[1270,500],[1270,500]],luciernagas:34,c:"255,170,80"},fogon:{chispas:[[1262,730],[1250,740],[1275,740]],destellos:[[1262,720,380]],col:"255,150,70",c:"255,170,70"},
+  subte:{papel:["255,214,40","150,60,150","70,200,240","255,255,255"],destellos:[[640,250],[1330,320]],col:"215,200,255"},parque:{papel:VIVOS,destellos:[[800,270,300]],col:"190,190,255"},
   autocine:{fugaces:4,destellos:[[216,713,90],[377,713,90],[541,731,90],[709,731,90],[899,716,90],[1064,716,90],[1253,721,90],[1424,721,90]],col:"255,60,40"},
   luna:{fugaces:9},navidad:{fugaces:5,copos:60},"anio-nuevo":{cohetes:8,son:["chin",.8]},mar:{burbujas:80},halloween:{chispas:[[310,790],[413,800],[1160,780],[1330,770]],c:"255,140,40",son:["risita",.7]},
   tren:{destellos:[[800,300,520]],col:"255,220,160",luciernagas:18}};
@@ -2140,11 +2156,10 @@ function ponerFondo(f){
   if(f===fondoPuesto)return;fondoPuesto=f;
   const fx=document.getElementById("mesa-fx");if(!fx)return;
   if(!f){fx.removeAttribute("data-f");fx.innerHTML="";return}
-  fx.dataset.f=f;fx.innerHTML="";if(f==="navidad"&&!reduce){const n=armarNoel(fxNoel());fx.append(n);nieva(fx);noelVivo(n)}if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="corrientes")corrientes(fx);if(f==="tren")tren(fx);if(f==="cancha")cancha(fx);if(f==="superbowl")superbowl(fx);if(f==="luna")luna(fx);if(f==="mar")mar(fx);if(f==="autocine")autocine(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
+  fx.dataset.f=f;fx.innerHTML="";if(f==="navidad"&&!reduce){const n=armarNoel(fxNoel());fx.append(n);nieva(fx);noelVivo(n)}if(f==="anio-nuevo")anioNuevo(fx);if(f==="recital")recital(fx);if(f==="boliche")boliche(fx);if(f==="fogon")fogon(fx);if(f==="guirnaldas")patio(fx);if(f==="jazz")jazz(fx);if(f==="bar")bar(fx);if(f==="tren")tren(fx);if(f==="subte")subte(fx);if(f==="parque")parque(fx);if(f==="cancha")cancha(fx);if(f==="superbowl")superbowl(fx);if(f==="luna")luna(fx);if(f==="mar")mar(fx);if(f==="autocine")autocine(fx);if(f==="carnaval")carnaval(fx);if(f==="halloween")halloween(fx);
 }
 // Lienzo sobre una foto de fondo (1600x900 + 300 de cielo arriba, alineada abajo): dibuja(g,t,d) usa las medidas de la foto. Unos 30 cuadros por segundo.
-// con el celular parado las cartas tapan el medio: en Corrientes la foto se corre para que el Obelisco quede a la izquierda (igual que en el CSS)
-const centroX=()=>fondoPuesto==="corrientes"&&innerWidth<innerHeight*.9?.705:.5;
+const centroX=()=>.5; // qué parte del ancho de la foto queda centrada
 let lento=0; // 0, 1 o 2: si el aparato viene trabado el fondo se redibuja menos seguido (nunca pierde nitidez)
 function sobreFoto(fx,abajo,dibuja){
   fx.innerHTML=`<svg class="foto-fx" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMax slice"><g transform="translate(0 300)">${abajo}</g></svg><canvas class="foto-fx"></canvas>`;setTimeout(Letrero.poner);
@@ -2277,7 +2292,7 @@ function carnaval(fx){
   const nuevo=(p={})=>Object.assign(p,{x:R()*1700-50,y:-320-R()*150,vx:-12+R()*24,vy:42+R()*48,s:4+R()*6,c:PAPEL[Math.floor(R()*7)],f:R()*7,g:1.5+R()*3.5,vida:1e9});
   const papel=[...Array(95)].map(()=>{const p=nuevo();p.y=-300+R()*1200;return p}),punados=[],serp=[];let prox=2.5,lado=0;
   // murgueros filmados: fila de la hoja, x, piso, tamaño y desfase en cuadros
-  const chico=innerWidth<innerHeight*.9,murga=chico?figura("fondos/carnaval-murga2.webp?v=2",240,370,11,120,357):figura("fondos/carnaval-murga-g.webp?v=1",300,462,11,150,446),M=[{k:1,x:1232,y:878,z:1.95,d:2},{k:0,x:112,y:896,z:2.15,d:0},{k:2,x:1496,y:898,z:2.15,d:1}],MC=[{k:1,x:580,y:832,z:1.1,d:2},{k:2,x:1020,y:836,z:1.1,d:1}];
+  const chico=innerWidth<innerHeight*.9,murga=chico?figura("fondos/carnaval-murga2.webp?v=2",240,370,11,120,357):figura("fondos/carnaval-murga-g.webp?v=1",300,462,11,150,446),M=[{k:1,x:1345,y:690,z:.86,d:2},{k:0,x:215,y:725,z:.97,d:0},{k:2,x:1482,y:738,z:1,d:1}],MC=[{k:1,x:600,y:742,z:.74,d:2},{k:2,x:985,y:752,z:.76,d:1}];
   const murguero=(g,t,q)=>{sombraPiso(g,q.x,q.y-4,96*q.z,15*q.z,.7);
     murga.dibuja(g,q.k*44+(Math.floor(t*24)+44-q.d)%44,q.x,q.y,q.z*(chico?1:.8),1,l=>{caida(l,q.y-345*q.z,q.y,"#B09A94","#A08880","#5E4A46");foco(l,q.x+(q.x<800?-70:70)*q.z,q.y-245*q.z,240*q.z,"255,176,90",.45+.05*sen(t*1.7+q.k))})};
   murga.lista.then(sobreFoto(fx,"",(g,t,d)=>{
@@ -2755,6 +2770,70 @@ function luna(fx){
   });
   let faltan=3;tierra.onload=astro.onload=mar.onload=()=>{if(!--faltan)arranca()};tierra.src="fondos/luna-tierra.webp?v=1";astro.src="fondos/luna-astronauta.webp?v=1";mar.src="fondos/luna-marciano.webp?v=1";
 }
+/*NF*/
+/* el subte (estación Bolívar): cada tanto el tren de la izquierda arranca, pasan los vagones y para otro igual; tiemblan los tubos y cambian las pantallas.
+   El costado del tren se "desenrolla" una vez de la misma foto y se vuelve a dibujar en perspectiva, columna por columna: quieto coincide justo con la foto */
+function subte(fx){
+  const R=Math.random,sen=Math.sin,FX=790,FY=511,X1=705,JX=597,s=x=>1/(FX-x),SJ=s(JX),S0=s(0),PER=s(X1)-SJ,W=1500,H=560; // FX, FY: punto de fuga · JX: unión entre vagones
+  const alto=x=>[FY-(FX-x)*.345,FY+(FX-x)*.735],hoja=()=>{const c=document.createElement("canvas");c.width=W;c.height=H;return[c,c.getContext("2d")]};
+  const[tex,q]=hoja(),[bor,b]=hoja(),[mez,m]=hoja();let listo=false,av=0,vel=0,prox=9+R()*8,t0=0,pant=0,col="90,150,255",falla=20+R()*20,tf=-9;
+  const im=new Image();im.onload=()=>{const N=SJ-S0;
+    for(let i=0;i<W;i++){let S=SJ-PER+PER*(i+.5)/W;if(S<S0)S=2*S0-S;S=Math.min(SJ,S);const x=FX-1/S,[a,c]=alto(x),dx=PER/W/(S*S);q.drawImage(im,x*1.25,(a+300)*1.25,Math.max(1,dx*1.25),(c-a)*1.25,i,0,1.6,H)}
+    b.globalAlpha=.09;for(let i=-9;i<=9;i++)for(const d of[-W,0,W])b.drawImage(tex,i*7+d,0);listo=true};im.src="fondos/subte-foto.jpg?v=1";
+  const halo=(g,x,y,r,c,a)=>{const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  const DURA=13,VAG=7,curva=u=>{const a=.3;if(u<=0)return 0;if(u>=1)return 1;const v=1/(1-a);return u<a?v*u*u/(2*a):u>1-a?1-v*(1-u)*(1-u)/(2*a):v*(u-a/2)};
+  fx.tren=()=>{prox=0};
+  sobreFoto(fx,"",(g,t,d)=>{
+    if(!t0&&(prox-=d)<0&&listo&&!reduce){t0=t;efecto("subte-pasa",.9,330)}
+    if(t0){const u=(t-t0)/DURA,c=curva(u),p=(c*VAG)%1;vel=Math.max(0,(curva(u+.01)-c)*100);
+      if(u>=1){t0=0;prox=32+R()*26}
+      else{const borr=Math.min(1,vel*.95),tiembla=sen(t*31)*.5*Math.min(1,vel);m.globalAlpha=1;m.drawImage(tex,0,0);m.globalAlpha=borr;m.drawImage(bor,0,0);g.save();g.globalAlpha=Math.min(1,u*DURA/.2,(1-u)*DURA/.2);
+        for(let x=0;x<X1;){const w=x<420?3:2,S0=s(x+w/2),S1=s(x+w);let i=((S0-SJ)/PER-p)%1;if(i<0)i+=1;const[a,c]=alto(x+w/2),n=Math.max(1,(S1-s(x))/PER*W),X=Math.min(W-n,i*W);const Y=a+tiembla*(FX-x)/800,L=c-a;
+          g.drawImage(mez,X,0,n,H,x,Y,w+.6,L);x+=w}g.restore()}}
+    g.globalCompositeOperation="lighter";
+    // pantallas del andén
+    if(t>pant){pant=t+3+R()*4;col=alAzar("90,150,255","255,210,90","120,230,190","255,120,140")}
+    halo(g,763,492,60,col,.2+.03*sen(t*7));halo(g,1028,490,48,col,.16);
+    // el brillo de los tubos respira; de vez en cuando uno parpadea
+    const o=.05+.015*sen(t*1.3);for(const[x,y,r]of[[560,150,230],[640,320,170],[1330,330,190],[1180,390,140]])halo(g,x,y,r,"190,170,255",o);
+    g.globalCompositeOperation="source-over";
+    if(t>falla){falla=t+22+R()*25;tf=t}const f=t-tf;if(f<.7&&(sen(f*47)>.25)){g.save();g.globalAlpha=.5;g.fillStyle="#0b0a18";g.beginPath();g.moveTo(1213,372);g.lineTo(1600,241);g.lineTo(1600,268);g.lineTo(1213,384);g.fill();g.restore()}
+  })();
+}
+/* parque de diversiones: la foto quedó sin la rueda y acá gira entera (rayos y aro de luces, cabinas de la misma foto siempre derechas), por detrás de las patas y de la gente. Parpadea la calesita */
+function parque(fx){
+  const PI=Math.PI,sen=Math.sin,cos=Math.cos,R=Math.random,N=16,CX=816.6,CY=295.4,RX=333,RY=322,HX=800,HY=275.7,BX=816,BY=297,FAS=.044;
+  const hoja=(w,h)=>{const c=document.createElement("canvas");c.width=w;c.height=h;return[c,c.getContext("2d")]},z=(x,y)=>[477.3+.35705*x,219.9+.35705*y];
+  const punto=(q,x,y,r,c,a)=>{const l=q.createRadialGradient(x,y,0,x,y,r*3.4);l.addColorStop(0,`rgba(${c},${a*.8})`);l.addColorStop(.35,`rgba(${c},${a*.3})`);l.addColorStop(1,`rgba(${c},0)`);q.fillStyle=l;q.fillRect(x-r*4,y-r*4,r*8,r*8);q.fillStyle=`rgba(246,250,255,${a})`;q.beginPath();q.arc(x,y,r,0,7);q.fill()};
+  // una tira de foquitos de cada color: el rayo de adelante, el de atrás y el tramo de aro
+  const tira=(w,paso,r,c,a,barra)=>{const E=2,[o,q]=hoja(w*E,28*E);q.scale(E,E);if(barra){q.fillStyle="rgba(120,130,150,.32)";q.fillRect(0,17,w,2);q.fillRect(0,14,w,.8)}for(let x=paso/2;x<w;x+=paso)punto(q,x,14,r,c,a);return o};
+  const CEL="90,190,255",VIO="165,90,255",RAYO=[tira(282,6.1,2,CEL,1,1),tira(282,6.1,2,VIO,1,1)],ATRAS=[tira(268,6.4,1.05,"70,190,215",.62,1),tira(268,6.4,1.05,"130,100,215",.55,1)],ARO=[tira(106,5.6,2.1,CEL,1),tira(106,5.6,2.1,VIO,1)];
+  const linea=(g,o,x,y,X,Y,a)=>{const l=Math.hypot(X-x,Y-y),r=Math.atan2(Y-y,X-x);g.save();g.translate(x,y);g.rotate(r);g.globalAlpha=a;g.drawImage(o,0,-14,l,28);g.restore()};
+  const cab=new Image();cab.src="fondos/parque-cabina.webp?v=1";
+  // lo que va adelante de la rueda (medido en la foto): se recorta para que se vea la foto de abajo
+  const AD=[[[828,205],[905,245],[775,420],[680,560],[525,775],[370,985],[235,1120],[125,1235],[118,1225],[232,1085],[285,1000],[430,800],[600,555],[750,330]],[[930,210],[1000,330],[1130,545],[1300,780],[1400,940],[1470,1020],[1540,1140],[1635,1260],[1660,1260],[1560,1080],[1470,900],[1350,735],[1170,480],[1035,280],[1010,200]],[[835,195],[1000,190],[1037,225],[1030,285],[965,320],[915,318],[850,285]],[[1130,540],[1162,590],[1212,930],[1265,1360],[1222,1480],[1212,1360],[1205,1080],[1180,925]],[[118,1240],[165,1110],[235,1080],[265,1085],[325,1065],[335,1100],[395,1075],[385,1110],[330,1200],[400,1240]],[[1400,1300],[1530,1240],[1535,1165],[1580,1150],[1640,1260]],[[665,1240],[668,1175],[690,1155],[712,1170],[726,1240]],[[728,1240],[732,1175],[748,1163],[768,1180],[772,1240]]],corte=[];
+  for(const P of AD){const c=new Path2D();P.forEach((p,i)=>c[i?"lineTo":"moveTo"](...z(...p)));corte.push(c)}{const[x,y]=z(907,125),c=new Path2D(),e=new Path2D();c.arc(x,y,30,0,7);e.rect(0,z(0,1240)[1],1600,400);corte.push(c,e)}
+  const halo=(g,x,y,r,c,a)=>{const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a})`);l.addColorStop(.3,`rgba(${c},${a*.35})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
+  const CAL=[[10,533,"255,170,80"],[55,526,"255,90,90"],[140,560,"255,60,80"],[232,562,"255,60,90"],[318,562,"255,240,220"],[100,600,"120,255,200"],[290,520,"255,190,90"],[30,650,"255,215,140"],[150,682,"255,205,120"],[270,678,"255,205,120"]].map(([x,y,c])=>({x,y,c,f:R()*9,v:1.5+R()*2.5}));
+  let ang=R()*.39,giro=1,festa=-9;fx.festeja=()=>{festa=performance.now()/1000};
+  const rueda=(g,t)=>{const fi=t-festa<3.500;
+    const color=(k,i)=>{const a=fi?.5+.5*sen(t*13+i*2.4):.5+.5*sen(t*.9-k*2.2+i*.8);return a};
+    const par=(o,x,y,X,Y,m,al)=>{if(m<.98)linea(g,o[0],x,y,X,Y,al*(1-m));if(m>.02)linea(g,o[1],x,y,X,Y,al*m)};
+    for(let i=0;i<N;i++){const a=ang+FAS+i*PI*2/N;par(ATRAS,BX+cos(a)*24,BY+sen(a)*24,CX+13+cos(a)*(RX-24),CY+9+sen(a)*(RY-24),color(1,i),.9)}
+    // riendas y aro de atrás
+    g.strokeStyle="rgba(150,150,160,.3)";g.lineWidth=1;for(const r of[.5,.53]){g.beginPath();for(let i=0;i<=N;i++){const a=ang+FAS+i*PI*2/N;g[i?"lineTo":"moveTo"](CX-3+cos(a)*RX*r,CY-2+sen(a)*RY*r)}g.stroke()}
+    g.strokeStyle="rgba(130,140,155,.34)";g.lineWidth=2;g.beginPath();g.ellipse(CX+13,CY+9,RX-14,RY-14,0,0,7);g.stroke();
+    for(let i=0;i<N;i++){const a=ang+FAS+i*PI*2/N,e=PI/N,x=CX+cos(a)*RX,y=CY+sen(a)*RY;par(RAYO,HX+(x-HX)*.09,HY+(y-HY)*.09,HX+(x-HX)*.955,HY+(y-HY)*.955,color(0,i),1);
+      // el aro, en dos cuerdas por tramo para que se vea redondo
+      const p=k=>[CX+cos(a+k*e)*RX,CY+sen(a+k*e)*RY],[A,B,C]=[p(.14),p(1),p(1.86)];par(ARO,...A,...B,color(2,i),1);par(ARO,...B,...C,color(2,i+.5),1)}
+    if(cab.complete&&cab.naturalWidth)for(let i=0;i<N;i++){const a=ang+FAS+i*PI*2/N,x=CX+cos(a)*RX*1.02,y=CY+sen(a)*RY*1.02;g.save();g.translate(x,y);g.rotate(.035*sen(t*1.1+i*1.9));g.globalAlpha=.96;g.drawImage(cab,-51.5,-13,99,110);g.restore()}};
+  sobreFoto(fx,"",(g,t,d)=>{
+    giro+=((t-festa<3.5?1.8:1)-giro)*.02;ang=(ang+d*.055*giro)%(PI*2);
+    rueda(g,t);g.save();g.globalCompositeOperation="destination-out";g.fillStyle="#000";for(const c of corte)g.fill(c);g.restore();
+    g.globalCompositeOperation="lighter";halo(g,HX,HY-5,170,"150,170,255",.2+.03*sen(t*2));
+    for(const c of CAL)halo(g,c.x,c.y,38,c.c,.12+.13*sen(t*c.v+c.f));halo(g,1337,512,130,"255,240,205",.12+.015*sen(t*3.1));
+    g.globalCompositeOperation="source-over"})();
+}
 /* autocine: en la pantalla vieja pasan nueve escenas inventadas (fondos/autocine-pelis.webp, 3x3), con cuenta regresiva entre medio; titilan el kiosco y las luces de los autos.
    En vertical la pantalla va más arriba y más chica (fondos/autocine-alto.jpg). Para probar: document.getElementById("mesa-fx").peli(0..8) */
 function autocine(fx){
@@ -3167,67 +3246,6 @@ function autoDeCostado(taxi){const c=document.createElement("canvas");c.width=52
     if(taxi){q.fillStyle="#FFE9A8";q.fillRect(98,0,20,6);q.fillStyle="#C79A1E";q.fillRect(66,40,30,6)}
     q.fillStyle="#FFF6DC";q.beginPath();q.ellipse(209,43,5,3.6,.3,0,7);q.fill();q.fillStyle="#FF3B26";q.fillRect(4,37,7,7);
     for(const x of[44,172]){q.fillStyle="#020203";q.beginPath();q.arc(x,58,16.5,0,7);q.fill();q.fillStyle="#0E0F12";q.beginPath();q.arc(x,60,14,0,7);q.fill();q.fillStyle="#555A62";q.beginPath();q.arc(x,60,8,0,7);q.fill();q.fillStyle="#22252A";q.beginPath();q.arc(x,60,4,0,7);q.fill()}return c}
-/* Calle Corrientes de noche, sobre una foto de verdad. La esquina tiene semáforo: con rojo, cruzan por Paraná y los de Corrientes esperan en la senda; con verde arrancan todos y se pierden a lo lejos.
-   p() pasa de las medidas de la foto original (1600 de ancho) a las del fondo */
-function corrientes(fx){
-  const sen=Math.sin,PI=Math.PI,R=Math.random,E=1.016,p=(x,y)=>[x*E,y*E-160],im=new Image(),taxi=new Image(),FX=757,FY=523,T=34;taxi.src="fondos/corrientes-taxi.webp?v=1"; // FX, FY: donde se junta la calle
-  const lado=[autoDeCostado(false),autoDeCostado(true)],ini=performance.now()/1000-29.5;
-  const halo=(g,x,y,r,c,a)=>{if(a<=.003)return;const l=g.createRadialGradient(x,y,0,x,y,r);l.addColorStop(0,`rgba(${c},${a.toFixed(3)})`);l.addColorStop(.35,`rgba(${c},${(a*.32).toFixed(3)})`);l.addColorStop(1,`rgba(${c},0)`);g.fillStyle=l;g.fillRect(x-r,y-r,r*2,r*2)};
-  // un pedazo de la foto, retocado y con los bordes fundidos: para cambiar la luz de un cartel sin que se note
-  const pedazo=(x,y,w,h,filtro,borde=.25)=>{const[X,Y]=p(x,y),W=w*E,H=h*E,c=document.createElement("canvas");c.width=W*2;c.height=H*2;const q=c.getContext("2d");q.filter=filtro;q.drawImage(im,X*1.25,(Y+300)*1.25,W*1.25,H*1.25,0,0,W*2,H*2);q.filter="none";q.globalCompositeOperation="destination-in";for(const[a,b]of[[W*2,0],[0,H*2]]){const l=q.createLinearGradient(0,0,a,b);l.addColorStop(0,"#0000");l.addColorStop(borde,"#000");l.addColorStop(1-borde,"#000");l.addColorStop(1,"#0000");q.fillStyle=l;q.fillRect(0,0,W*2,H*2)}return g=>g.drawImage(c,X,Y,W,H)};
-  const forma=P=>{const f=new Path2D();P.forEach(([x,y],i)=>f[i?"lineTo":"moveTo"](...p(x,y)));f.closePath();return f};
-  // lo que queda más cerca que los autos que cruzan: las plantas del medio y dos bolardos de la esquina
-  const cerca=forma([[694,744],[712,742],[716,728],[735,725],[738,690],[745,668],[760,668],[768,700],[766,722],[790,740],[800,757],[832,772],[850,788],[880,815],[700,815]]);for(const[x,y]of[[324,774],[333,777]]){const[a,b]=p(x,y);cerca.moveTo(a+5,b);cerca.ellipse(a,b,5,11,0,0,2*PI)}
-  const obe=forma([[788,290],[799,310],[808,641],[768,641],[777,310]]),SEMA=[[970,527,26],[1145.500,637,15],[436.500,643,13]].map(([x,y,s])=>[...p(x,y),s]),LAMP=[[329,202,170],[499,365,120],[1188,188,130],[544,434,70],[578,476,45]].map(([x,y,r])=>[...p(x,y),r]);
-  const lejos=[...Array(20)].map(()=>[...p(768+R()*100,648+R()*42),R()*9,.6+R()*2.500,R()<.75?"255,60,45":"255,225,180"]);
-  // el afiche iluminado de la parada: anuncia a quien le toca jugar
-  const af=document.createElement("canvas"),q=af.getContext("2d");af.width=280;af.height=414;let quien=null,cambio=-9,antes=null;
-  const afiche=(n,col,arriba)=>{const l=q.createLinearGradient(0,0,0,414);l.addColorStop(0,"#4e0d18");l.addColorStop(.5,"#8a1c26");l.addColorStop(1,"#2c070d");q.fillStyle=l;q.fillRect(0,0,280,414);const h=q.createRadialGradient(140,190,10,140,190,210);h.addColorStop(0,"rgba(255,170,100,.38)");h.addColorStop(1,"rgba(255,170,80,0)");q.fillStyle=h;q.fillRect(0,0,280,414);
-    q.strokeStyle="#F6CF74";q.lineWidth=4;q.strokeRect(14,14,252,386);q.textAlign="center";q.textBaseline="middle";q.fillStyle="#FFE6A6";q.font="800 30px Figtree,sans-serif";q.fillText(arriba||"HOY ACTÚA",140,62);
-    const ps=n.toUpperCase().split(" "),li=n.length>8&&ps.length>1?[ps.slice(0,Math.ceil(ps.length/2)).join(" "),ps.slice(Math.ceil(ps.length/2)).join(" ")]:[ps.join(" ")];q.fillStyle="#fff";li.forEach((x,i)=>{let s=78;do{s-=3;q.font=`900 ${s}px Figtree,sans-serif`}while(s>20&&q.measureText(x).width>232);q.fillText(x,140,190+(i-(li.length-1)/2)*70)});
-    q.fillStyle=col;q.fillRect(60,268,160,7);q.fillStyle="#FFE6A6";q.font="700 25px Figtree,sans-serif";q.fillText("Única función",140,308);q.font="800 27px Figtree,sans-serif";q.fillText("TEATRO HITSTER",140,356);
-    for(let i=0;i<1500;i++){q.fillStyle=`rgba(${R()<.5?"0,0,0":"255,235,210"},${R()*.12})`;q.fillRect(R()*280,R()*414,1+R()*3,1+R()*2)}for(const y of[137,276]){q.fillStyle="rgba(0,0,0,.22)";q.fillRect(0,y,280,1.6);q.fillStyle="rgba(255,235,215,.08)";q.fillRect(0,y+1.6,280,1.6)}
-    const c=document.createElement("canvas");c.width=280;c.height=414;const z=c.getContext("2d");z.filter="blur(1.5px)";z.drawImage(af,0,0);q.drawImage(c,0,0)};
-  const paradaV=[[1413,602],[1503,602],[1503,734],[1413,734]].map(([x,y])=>p(x,y));
-  let fiesta=-9,ahora=0;fx.festeja=()=>{fiesta=ahora};fx.salta=s=>{salto+=s};let salto=0;
-  // el tránsito de Corrientes. z: qué tan lejos está (1 = frenado en la senda). Cada auto sigue al de adelante, frena con rojo, arranca con verde y se pierde a lo lejos
-  const tinte=f=>{const c=document.createElement("canvas");c.width=taxi.width;c.height=taxi.height;const q=c.getContext("2d");q.filter=f;q.drawImage(taxi,0,0);return c};let pintas=null;
-  const manda=(g,A)=>{const D=139/A.z,x=FX+1.59*D,y=FY+D,W=.882*D*A.s,H=W*.952,a=Math.min(1,(A.z-.17)*20,(6.5-A.z)/1.6);if(y-H>910||a<=0)return;g.globalAlpha=a;if(A.z<4){g.save();g.translate(x,y-D*.02);g.scale(1,.16);halo(g,0,0,W*.62,"0,0,0",.95);g.restore()}g.drawImage(pintas[A.m],x-.48*W,y-.925*H,W,H);
-    g.globalCompositeOperation="lighter";const L=(u,v,r,k)=>halo(g,x+(u/420-.48)*W,y+(v/400-.925)*H,W*r,"255,45,30",k*a);L(58,192,.13,.25+.6*A.f);L(326,194,.13,.2+.5*A.f);if(A.z<3){L(200,65,.1,.5*A.f);g.save();g.translate(x,y+W*.1);g.scale(1,.3);halo(g,0,0,W*.8,"255,50,35",(.05+.13*A.f)*a);g.restore()}g.globalCompositeOperation="source-over";g.globalAlpha=1};
-  const auto=z=>({z,v:.3,f:0,m:[0,0,1,2,3][Math.floor(R()*5)],s:.93+R()*.12});let autos=[auto(3.4),auto(2.1),auto(1)],proximo=2;
-  const transito=(d,para)=>{autos.forEach((A,n)=>{const ad=autos[n-1];let libre=ad?ad.z-A.z-.36*Math.max(1,A.z*.75):9;if(para&&A.z<=1.03)libre=Math.min(libre,1-A.z);const q=Math.min(.34+.1*A.z,Math.max(0,libre)*1.5),v=A.v+Math.max(-.6*d,Math.min(.16*d,q-A.v));A.f+=((q<A.v-.02||A.v<.02?1:.08)-A.f)*Math.min(1,d*6);A.v=Math.max(0,v);if(libre>0||A.v>0)A.z+=Math.min(A.v*d,Math.max(0,libre+.02))});
-    autos=autos.filter(A=>A.z<6.5);proximo-=d;const u=autos[autos.length-1];if(proximo<=0&&(!u||u.z>.66)&&autos.filter(A=>A.z<1.05).length<(para?2:3)){autos.push(auto(.17));proximo=1.6+R()*3.5}};
-  im.onload=()=>{
-    const verde=SEMA.map(([x,y,s])=>pedazo(x/E-s/2,(y+160)/E-s/2,s,s,"brightness(.22) saturate(.4)",.35)),led=["hue-rotate(110deg)","hue-rotate(205deg) brightness(1.1)"].map(f=>pedazo(1206,375,46,220,f,.12)),rosa=["hue-rotate(160deg)","hue-rotate(70deg)"].map(f=>pedazo(578,448,46,90,f,.15)),
-      apagones=[[590,262,28,94],[1500,480,100,95],[1378,560,78,38]].map(m=>({f:pedazo(...m,"brightness(.35)",.2),prox:4+R()*14,hasta:0})),torre=document.createElement("canvas"),k=torre.getContext("2d");torre.width=110;torre.height=720;
-    sobreFoto(fx,"",(g,t,d)=>{
-      ahora=t;const c=((t-ini+salto)%T+T)%T,rojo=c>14,ama=c>12.300&&!rojo;
-      // carteles que cambian de color y neones que titilan
-      const pasa=(L,per,f)=>{const u=((t+f)/per)%3,i=Math.floor(u),m=Math.min(1,(u-i)*per/.7),a=i-1,b=i;for(const[j,o]of[[a<0?2:a,1-m],[b,m]])if(j<2&&o>0){g.globalAlpha=o;L[j](g)}g.globalAlpha=1};pasa(led,6,0);pasa(rosa,7.500,3);
-      for(const A of apagones){if(t%1e6>A.prox+ini+30){A.prox=t-ini-30+9+R()*20;A.hasta=t+.5+R()*.5}if(t<A.hasta&&sen(t*61)>-.2)A.f(g)}
-      // el semáforo
-      SEMA.forEach(([x,y,s],i)=>{if(rojo||ama){verde[i](g);verde[i](g);g.globalCompositeOperation="lighter";const Y=y-(rojo?s*.85:s*.42),C=rojo?"255,40,30":"255,180,40";halo(g,x,Y,s*1.500,C,.75);halo(g,x,Y,s*.32,"255,225,210",.95);g.globalCompositeOperation="source-over"}});
-      // el Obelisco: cuando alguien acierta se pinta de celeste y blanco
-      const o=Math.min(1,(t-fiesta)*2.500,(5.200-t+fiesta)/1.400);if(o>0){k.globalCompositeOperation="source-over";k.clearRect(0,0,110,720);k.drawImage(im,775*1.25,(130+300)*1.25,55*1.25,360*1.25,0,0,110,720);k.globalCompositeOperation="multiply";const l=k.createLinearGradient(0,0,0,720),z=.03*sen(t*3);for(const[s,x]of[[0,"#4db4ff"],[.3+z,"#4db4ff"],[.38+z,"#fff"],[.62-z,"#fff"],[.7-z,"#4db4ff"],[1,"#4db4ff"]])l.addColorStop(s,x);k.fillStyle=l;k.fillRect(0,0,110,720);
-        g.save();g.clip(obe);g.globalAlpha=o;g.drawImage(torre,775,130,55,360);g.restore();g.globalCompositeOperation="lighter";halo(g,801,320,260,"90,180,255",.16*o);g.globalCompositeOperation="source-over"}
-      // la parada
-      const av=Fiesta.aviso(),nom=state&&state.players?cur():null,cl=av?av.n:nom?nom.id+nom.name:"-";if(cl!==quien){antes=quien===null?null:1;quien=cl;cambio=av?-9:t;av?afiche(av.n,"#F6CF74",av.arriba):afiche(nom?nom.name:"HITSTER",nom?nom.color:"#1ED760")}
-      {const[[x,y],,[X,Y]]=paradaV,a=Math.min(1,(t-cambio)/.6)*.86;g.globalAlpha=a;g.drawImage(af,x,y,X-x,Y-y);g.globalAlpha=1;const l=g.createLinearGradient(x,y,X,Y);l.addColorStop(0,"rgba(0,0,0,.1)");l.addColorStop(.45,"rgba(255,255,255,.07)");l.addColorStop(.5,"rgba(0,0,0,.05)");l.addColorStop(1,"rgba(0,0,0,.34)");g.fillStyle=l;g.fillRect(x,y,X-x,Y-y);g.globalCompositeOperation="lighter";halo(g,(x+X)/2,(y+Y)/2,130,"255,90,60",.13*a);g.globalCompositeOperation="source-over"}
-      // los que ya pasaron la esquina van atrás de los que cruzan
-      if(!pintas&&taxi.naturalWidth)pintas=["none","saturate(0) brightness(.75)","hue-rotate(-48deg) saturate(.8) brightness(.8)","saturate(0) brightness(1.05)"].map(tinte);
-      const cercanos=[];if(pintas){transito(d,rojo||ama||c<.5);for(const A of autos)if(A.z>1.1)manda(g,A)}
-      // con rojo, cruzan de derecha a izquierda
-      if(rojo){let hay=0;g.save();g.beginPath();g.rect(293,400,969,300);g.clip();
-        for(const[t0,m,v]of[[1.600,0,1],[4.900,1,.93],[8,0,1.050],[12.600,1,1]]){const u=(c-14-t0)*v/3.100;if(u<0||u>1)continue;hay=1;const W=205,x=1375-u*1200,y=618+.5*sen(t*9)*sen(t*2.300);g.save();g.translate(x,624);g.scale(1,.07);halo(g,0,0,122,"0,0,0",1);halo(g,0,0,110,"0,0,0",.9);g.restore();g.save();g.translate(x,y);g.scale(-1,1);g.drawImage(lado[m],-W/2,-W*.3,W,W*.385);g.globalCompositeOperation="lighter";const F=W*.39,Y=-W*.09;halo(g,F,Y,46,"255,232,190",.5);halo(g,F,Y,10,"255,250,236",.8);halo(g,-W*.405,Y,28,"255,50,30",.45);g.save();g.translate(F+70,8);g.scale(1,.16);halo(g,0,0,95,"255,226,180",.42);g.restore();g.restore()}
-        g.restore();if(hay){g.save();g.clip(cerca);g.drawImage(im,0,-300,1600,1200);g.restore()}}
-      for(let n=autos.length-1;n>=0;n--)if(autos[n].z<=1.1)cercanos.push(autos[n]);if(pintas)cercanos.sort((a,b)=>b.z-a.z).forEach(A=>manda(g,A));
-      // el taxi estacionado y el colectivo en la parada, con las balizas
-      if(t%1.1<.5){g.globalCompositeOperation="lighter";for(const[x,y,r]of[[1447,581,30],[1583,580,30],[1007,551,13]])halo(g,x,y,r,"255,150,40",.75);g.globalCompositeOperation="source-over"}
-      // las luces respiran y a lo lejos titila el tránsito
-      g.globalCompositeOperation="lighter";LAMP.forEach(([x,y,r],i)=>halo(g,x,y,r,"200,240,255",.1+.04*sen(t*.8+i*2)));for(const[x,y,f,v,C]of lejos)halo(g,x,y,9,C,.5*Math.max(0,sen(t*v+f)));
-      const b=sen(t*2.100);if(b>.2)halo(g,...p(909,154),12,"255,50,40",.7*b);g.globalCompositeOperation="source-over"})()};
-  im.src="fondos/corrientes-foto.jpg?v=2";
-}
 function bar(fx){
   const sen=Math.sin,PI=Math.PI,R=Math.random,V=[];
   // los vidrios de la foto: [x, y, ancho, alto]; la lluvia solo se ve ahí
@@ -3335,7 +3353,7 @@ function render(){
   const inGame=state&&state.phase!=="win";
   $app.style.overflowY=inGame?"hidden":"auto";$app.style.overflowX=inGame?"hidden":""; // durante el giro de la mesa las líneas pasan por las esquinas
   // para animar el cambio de turno: dónde estaba cada línea antes de redibujar
-  const cambio=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current,turno=cambio&&!reduce,antes={};
+  const cambio=inGame&&ui.lastCurrent!=null&&ui.lastCurrent!==state.current,turno=cambio&&!reduce&&!state.sup,antes={};
   if(turno)document.querySelectorAll(".rail[data-pid]").forEach(r=>antes[r.dataset.pid]=r.getBoundingClientRect());
   const crece=inGame&&!turno&&!reduce&&vista()==="pantalla"&&state.players.find(p=>p.id!==cur().id&&enDuelo(p)),chica=crece&&document.querySelector(`.rail[data-pid="${crece.id}"]:not(.riv)`),desde=chica&&chica.getBoundingClientRect();
   registrarFin();medallasYa();
@@ -3357,7 +3375,7 @@ function render(){
     if(state.winner!==null&&igual===false)Anima.final(P(state.winner),suena);else suena()} // suenan todos los que ganaron a la vez (equipo y acompañantes), una sola vez; después siguen mudos
   ui.lastCurrent=inGame?state.current:null;
   if(desde){const r=document.querySelector(".rail.riv"),b=r&&r.getBoundingClientRect();if(b)r.animate([{translate:`${desde.left+desde.width/2-b.left-b.width/2}px ${desde.top+desde.height/2-b.top-b.height/2}px`,scale:Math.min(1,desde.height/b.height),opacity:.7},{translate:"0 0",scale:1.03,opacity:1,offset:.75},{translate:"0 0",scale:1}],{duration:650,easing:"cubic-bezier(.2,.8,.3,1)"})}
-  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win"){const a=cur(),r=enRecta().includes(a.id);const q=r?"¡A una carta de ganar!":state.equipos?"Le toca al equipo":"Le toca a";reduce?cartel(a,q,r?"recta":"",1500):Anima.turno(a,q,r)}},turno?250:0);
+  if(cambio)setTimeout(()=>{if(state&&state.phase!=="win"){const a=cur(),r=enRecta().includes(a.id);const q=r?state.sup?"¡Última vida! Le toca a":"¡A una carta de ganar!":state.equipos?"Le toca al equipo":"Le toca a";reduce?cartel(a,q,r?"recta":"",1500):Anima.turno(a,q,r)}},turno?250:0);
   if(turno){
     // la mesa gira: cada línea viaja en arco alrededor del centro, todas en el mismo sentido
     const box=$app.getBoundingClientRect(),cx=box.left+box.width/2,cy=box.top+box.height/2;
@@ -3577,7 +3595,9 @@ document.addEventListener("click",e=>{
     case "next":nextTurn();break;
     case "skip":skip();break;
     case "buy":buy();break;
-    case "again":cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
+    case "again":setup.sup=!!state.sup;setup.rel=!!state.rel;cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());setup.device=state.device||setup.device;setup.start=state.startMode||setup.start;state=null;newGame();break;
+    case "sup":setup.sup=b.dataset.v==="1";render();break;
+    case "rel":setup.rel=b.dataset.v==="1";render();break;
     case "campn":setup.camp=+b.dataset.v;render();break;
     case "campno":ui.campSeguro=false;render();break;
     case "campfin":{const c=campVivo();if(!c){render();break}if(!ui.campSeguro){ui.campSeguro=true;render();break}
@@ -3586,7 +3606,7 @@ document.addEventListener("click",e=>{
     case "campcerrar":{const c=camp();if(c)campJugadores(c);ponerCamp(null);state=null;ui.screen=null;save();render();break}
     case "campotro":{const c=camp();if(c){campJugadores(c);setup.camp=[3,5,7].includes(c.total)?c.total:3}ponerCamp(null);state=null;ui.screen=null;save();render();break}
     case "campmazo":state=null;save();Menu.abrir(MAZO);ui.screen="menu";render();break;
-    case "quit":if(state){cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
+    case "quit":if(state){setup.sup=!!state.sup;setup.rel=!!state.rel;cambiarModo(state.equipos?"equipos":"individual");setup.names=state.players.map(p=>p.name);if(state.equipos)setup.miembros=state.players.map(p=>(p.miembros||[]).slice());if(state.phase!=="win")stopMusic()}state=null;ui.modal=null;save();render();break;
   }
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&ui.modal){ui.modal=null;render()}});

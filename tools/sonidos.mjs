@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas, superbowl, corrientes).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas, superbowl, subte, parque).
  * Algunos parten de una grabación (tools/sonidos-base): real y de uso libre, o generada. El resto se fabrica acá: ruido filtrado y tonos. "fx" son los efectos sueltos de las animaciones.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas|superbowl|corrientes …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas|superbowl|subte|parque …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -66,7 +66,7 @@ function cadena(L, cr, alto) {
 const nv = [0, 1, 1.9, 2.65, 3.6, 4.45];
 const EFECTOS = { chin: [chin, 0, 1.9, .0005, .3, 300, .07],  jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
   rezongo1: ["fx-rezongo", .15, 2.4, .02, .1, 110, .11], rezongo2: ["fx-rezongo", 4.3, 2.0, .03, .1, 110, .11], rezongo3: ["fx-rezongo", 6.2, 2.0, .03, .12, 110, .11], ...Object.fromEntries(nv.map((t, i) => ["nieve" + (i + 1), ["fx-nieve", t, .5, .01, .08, 120, .08]])),
-  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13], tanto: ["superbowl", 38.6, 7, .12, 3.6, 190, .12] }; // tanto: la tribuna estalla (timmyg62 328623, CC0)
+  "subte-pasa": ["subte", 117, 13, 4, 4.5, 190, .09], puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13], tanto: ["superbowl", 38.6, 7, .12, 3.6, 190, .12] }; // tanto: la tribuna estalla (timmyg62 328623, CC0)
 function efectos() {
   const dir = path.join(OUT, "fx"); fs.mkdirSync(dir, { recursive: true });
   for (const [id, [b, ini, dura, en, sal, alto, fza]] of Object.entries(EFECTOS)) {
@@ -128,13 +128,6 @@ const HACER = {
   },
   /* bar: grabación real en un bar de Buenos Aires (Uchebass, freesound 735806, CC0) */
   bar() { return enBucle("bar", { ini: 1, dura: 56, cruce: 4, alto: 170, empareja: .5 }); },
-  /* Calle Corrientes: tránsito de noche en la ciudad, con motos y colectivos (brunoboselli, freesound 871592, CC0): el tramo parejo, sin los graves de los motores */
-  corrientes() {
-    const p = enBucle("corrientes", { ini: 20, dura: 58, cruce: 4, alto: 200, veces: 2, empareja: .6 });
-    // entre los 38,5 y los 44 s frena un colectivo y chilla: se deja, pero apagado y de lejos
-    for (const c of ["L", "R"]) { const s = filtro(filtro(p[c], "bajo", 1300), "bajo", 1300); for (let i = 0; i < s.length; i++) { const t = i / SR, e = Math.max(0, Math.min(1, (t - 38) / .7, (44.6 - t) / .9)); p[c][i] = p[c][i] * (1 - e * .93) + s[i] * e * .93; } }
-    return p;
-  },
   /* hinchada de Boca cantando en la calle, el día del hincha (bienvenido69, freesound 537585, CC0): los pedazos sin explosiones de pirotecnia (hay en 14,9, 24,3, 28 y 68,3) */
   cancha() { return cadena([["cancha-boca", 48.5, 19.5], ["cancha-boca", .3, 14.2], ["cancha-boca", 15.4, 8.4]], 2.5, 170); },
   /* Super Bowl: partido universitario en Iowa (timmyg62, freesound 328623, CC0); a mitad de la vuelta se oye de lejos la banda de otro partido (cpark12, freesound 648448, CC0), sin el bombo, que retumba */
@@ -173,6 +166,10 @@ const HACER = {
   navidad() { const p = enBucle("navidad", { ini: .2, dura: 16, cruce: 3, alto: 150, empareja: .9 }); for (const c of ["L", "R"]) p[c] = filtro(p[c], "bajo", 900); return p; },
   /* Año Nuevo: la medianoche en Bruselas, gente y fuegos artificiales (HerbertBoland, freesound 111617, CC BY 4.0) */
   "anio-nuevo"() { return enBucle("anio-nuevo", { ini: 1, dura: 58, cruce: 3.5, alto: 100, empareja: .5 }); },
+  /* subte de Buenos Aires (Wakerone, freesound 419730, CC0): un tramo sin pitidos de puertas ni golpes, y sin el grave, que retumba */
+  subte() { return enBucle("subte", { ini: 60.5, dura: 36, cruce: 4, alto: 210, veces: 2, empareja: .8 }); },
+  /* parque de diversiones: juegos, chicos y gente (imagefilm.berlin, freesound 747490, CC BY 4.0) */
+  parque() { return enBucle("parque", { ini: 1.5, dura: 43, cruce: 4, alto: 230, veces: 2, empareja: .8 }); },
   /* autocine: música de película vieja (Higgsfield), 20 compases justos de vals a 90, como si saliera de los parlantitos de los autos; alrededor, grillos */
   autocine() {
     const s = 40, m = enBucle("autocine", { ini: .84, dura: s, cruce: .1, alto: 210, empareja: .6 }), p = pista(s), n = p.L.length;

@@ -1,0 +1,86 @@
+# nombre: Peleas y rivalidades
+# formato: título corto | año | titular (lo que se lee en el turno, sin el año) | dato (aparece al darla vuelta)
+# Las líneas nuevas van SIEMPRE al final: el número de línea es el id de la carta.
+Hamilton y Burr | 1804 | El vicepresidente de Estados Unidos mata en un duelo a Alexander Hamilton | Era Aaron Burr. La historia terminó en un musical de Broadway.
+Van Gogh y Gauguin | 1888 | Van Gogh se corta la oreja después de una pelea con Gauguin | Vivían juntos en Arlés, en la Casa Amarilla.
+Edison contra Tesla | 1893 | La corriente alterna le gana a la de Edison y enciende las luces de la feria mundial de Chicago | Westinghouse la hizo con los inventos de Tesla.
+La rebelión de Lutero | 1517 | Martín Lutero se planta contra la Iglesia con sus 95 tesis | Protestaba porque se vendía el perdón de los pecados.
+Enrique VIII y el papa | 1534 | Enrique VIII rompe con el papa y se pone él mismo al frente de la Iglesia de Inglaterra | El papa no le anulaba el matrimonio con Catalina de Aragón.
+Yrigoyen y De la Torre | 1897 | Hipólito Yrigoyen y Lisandro de la Torre se baten a duelo con sables | Cuentan que De la Torre se dejó la barba para tapar la cicatriz.
+Lavalle y Dorrego | 1828 | Juan Lavalle hace fusilar a Manuel Dorrego, el gobernador de Buenos Aires | Fue en Navarro.
+Urquiza le gana a Rosas | 1852 | Urquiza le gana a Rosas la batalla de Caseros | Rosas se fue a vivir a Inglaterra.
+Un tiro en el Senado | 1935 | Matan a tiros a un senador electo en plena sesión del Senado argentino | Era Enzo Bordabehere; discutían Lisandro de la Torre y dos ministros.
+Braden o Perón | 1946 | Perón gana su primera elección con la consigna «Braden o Perón» | Spruille Braden había sido el embajador de Estados Unidos.
+Borges y los pollos | 1946 | El gobierno de Perón saca a Borges de su biblioteca y le ofrece ser inspector de aves | Borges renunció.
+Perón echa a Montoneros | 1974 | Perón se pelea con los Montoneros en un acto y ellos se van de la Plaza de Mayo | Fue el Primero de Mayo.
+La silla vacía | 1989 | Menem no va al debate con Angeloz y queda la silla vacía | Lo conducía Bernardo Neustadt.
+Casi una guerra con Chile | 1978 | Argentina y Chile casi van a la guerra por el canal de Beagle | Los frenó la mediación del papa Juan Pablo II.
+Las pasteras | 2006 | Argentina le hace juicio a Uruguay en La Haya por una fábrica de papel | Gualeguaychú cortó el puente durante años.
+Nixon contra Kennedy | 1960 | Dos candidatos a presidente de Estados Unidos debaten por televisión por primera vez | Nixon no quiso maquillarse y se lo vio pálido y transpirado.
+La guerra del fútbol | 1969 | El Salvador y Honduras van a la guerra justo después de jugar las eliminatorias | La llaman «la guerra del fútbol» y duró unas cien horas.
+Trotski en México | 1940 | Un enviado de Stalin mata a Trotski en México | Lo atacó con un piolet, el pico de los montañistas.
+«¿Por qué no te callas?» | 2007 | El rey de España le dice a Hugo Chávez: «¿Por qué no te callas?» | Muchos lo usaron de ringtone.
+Trump y Zelenski | 2025 | Trump y Zelenski se pelean delante de las cámaras en la Casa Blanca | Zelenski se fue antes de lo previsto.
+Trump y Musk | 2025 | Trump y Elon Musk se pelean por las redes después de haber sido aliados | Empezó por una ley de presupuesto.
+La jaula de Musk y Zuckerberg | 2023 | Elon Musk y Mark Zuckerberg dicen que se van a pelear en una jaula | Nunca pelearon.
+Los gemelos y Facebook | 2004 | Unos gemelos le hacen juicio a Zuckerberg porque dicen que Facebook fue idea de ellos | Eran los Winklevoss. Cuatro años después arreglaron por 65 millones.
+Apple contra Microsoft | 1988 | Apple le hace juicio a Microsoft por copiarle las ventanas y los íconos | Perdió.
+Apple contra Samsung | 2011 | Apple le hace juicio a Samsung por copiar el iPhone | Pelearon siete años en los tribunales.
+Blu-ray contra HD DVD | 2008 | Toshiba se rinde y el Blu-ray le gana la pelea al HD DVD | Los estudios de cine se habían dividido entre los dos.
+El desafío Pepsi | 1975 | Pepsi empieza a hacer probar gaseosas con los ojos vendados para ganarle a Coca-Cola | Lo llamaron «el desafío Pepsi».
+La tregua de las hamburguesas | 2015 | Burger King le propone a McDonald's hacer juntos una hamburguesa por la paz | Mezclaba la Big Mac con la Whopper. McDonald's dijo que no.
+Barbie contra las Bratz | 2004 | Los dueños de Barbie van a la Justicia para quedarse con las Bratz | Después de años de juicios, no lo lograron.
+Metallica contra Napster | 2000 | Metallica le hace juicio a Napster por los temas que se bajaban gratis | El baterista Lars Ulrich llevó la lista de más de 300 mil usuarios.
+Metallica echa a Mustaine | 1983 | Metallica echa a su guitarrista Dave Mustaine, que se venga armando Megadeth | Lo mandaron a su casa en un micro que tardó días.
+Paul contra los Beatles | 1970 | Paul McCartney lleva a la Justicia a los otros tres Beatles | Fue el último día del año.
+Lennon le contesta a Paul | 1971 | John Lennon le dedica una canción venenosa a Paul McCartney en el disco «Imagine» | Es «How Do You Sleep?» y en la guitarra está George Harrison.
+Waters contra Pink Floyd | 1986 | Roger Waters va a la Justicia para que nadie más use el nombre Pink Floyd | Perdió, y años después dijo que se había equivocado.
+Slash y Axl | 1996 | Slash se va de Guns N' Roses, peleado con Axl Rose | Volvieron a tocar juntos veinte años después.
+Nirvana y los Guns | 1992 | Kurt Cobain y Axl Rose se pelean detrás de escena en los premios de MTV | Empezó por un chiste de Courtney Love.
+Blur contra Oasis | 1995 | Blur y Oasis sacan un tema el mismo día para ver quién vende más | Ganó Blur, con «Country House».
+La muerte de Tupac | 1996 | Matan a tiros a Tupac en plena guerra entre raperos de las dos costas de Estados Unidos | Seis meses después mataron a su rival, Notorious B.I.G.
+Britney y Justin | 2002 | Justin Timberlake saca «Cry Me a River», dedicada a su ex | En el video aparece una doble de Britney Spears.
+Taylor y Kim | 2016 | Kim Kardashian muestra una llamada grabada de Taylor Swift y le llenan las redes de viboritas | Taylor usó las víboras en su siguiente disco.
+Residente contra J Balvin | 2022 | Residente le tira a J Balvin durante ocho minutos en una sesión de Bizarrap | Antes lo había comparado con un carrito de panchos.
+Kendrick contra Drake | 2024 | Kendrick Lamar le gana la pelea a Drake con «Not Like Us» | El tema ganó cinco Grammy.
+Pappo y DJ Deró | 2000 | Pappo le dice en la tele a DJ Deró: «Conseguite un trabajo honesto» | Fue en «Sábado Bus», el programa de Nicolás Repetto.
+Las hermanas del Oscar | 1942 | Dos hermanas compiten por el mismo Oscar a mejor actriz | Joan Fontaine le ganó a Olivia de Havilland.
+Bette Davis y Joan Crawford | 1962 | Bette Davis y Joan Crawford, enemigas en la vida real, hacen juntas «¿Qué pasó con Baby Jane?» | Se cuenta que se lastimaban a propósito en las escenas de golpes.
+La piña de Vargas Llosa | 1976 | Mario Vargas Llosa le pega una piña a Gabriel García Márquez en un cine de México | Nunca más se hablaron, ni contaron por qué.
+Kramer contra Kramer | 1979 | Se estrena «Kramer contra Kramer», la del juicio por la tenencia del hijo | Con Dustin Hoffman y Meryl Streep.
+Rocky contra Drago | 1985 | Rocky pelea contra el ruso Iván Drago en el cine | Es «Rocky IV».
+King Kong contra Godzilla | 1962 | King Kong y Godzilla pelean en el cine por primera vez | Se volvieron a cruzar en 2021.
+Freddy contra Jason | 2003 | Se estrena «Freddy contra Jason» | Uno es de «Pesadilla» y el otro, de «Martes 13».
+Alien contra Depredador | 2004 | Se estrena la primera «Alien contra Depredador» | Ya se habían cruzado en historietas.
+Batman contra Superman | 2016 | Batman y Superman se pelean en una película | Se amigan cuando descubren que las dos madres se llaman Martha.
+Mozart y Salieri | 1984 | Una película muestra a Salieri muerto de envidia por el talento de Mozart | «Amadeus» ganó ocho Oscar.
+El primer River–Boca | 1913 | River y Boca juegan su primer partido oficial | Ganó River 2 a 1.
+La gallinita de Tevez | 2004 | Tevez le hace un gol a River, festeja imitando a una gallina y lo echan | Igual Boca pasó a la final de la Libertadores por penales.
+Rattín en la alfombra | 1966 | Echan a Rattín en Wembley y se sienta en la alfombra de la reina | Fue contra Inglaterra, en el Mundial.
+Batalla en la Bombonera | 1969 | Estudiantes y Milan se agarran a golpes en la Bombonera y tres argentinos van presos | Era la final Intercontinental.
+Maradona y los vascos | 1984 | Maradona se agarra a patadas con los jugadores del Athletic de Bilbao delante del rey | Fue la final de la Copa del Rey y su último partido en el Barcelona.
+«Segurola y Habana» | 1995 | Maradona desafía a pelear a Toresani: «Segurola y Habana 4310, séptimo piso» | Acababa de volver a jugar en Boca.
+Vilas y Clerc | 1981 | Argentina juega su primera final de la Copa Davis con Vilas y Clerc, que casi ni se hablaban | Perdieron contra el equipo de McEnroe.
+El cartel de Reutemann | 1981 | Le muestran a Reutemann el cartel para que deje pasar a su compañero Jones, y él no hace caso | Fue en Brasil, y ganó la carrera.
+Prost y Senna chocan | 1989 | Prost y Senna, compañeros de equipo, chocan entre ellos en Japón y el título es para Prost | Al año siguiente chocaron de nuevo, y ganó Senna.
+Hunt y Lauda | 1976 | James Hunt le gana el campeonato de Fórmula 1 a Niki Lauda por un punto | La película «Rush» cuenta esa rivalidad.
+«No puede hablar en serio» | 1981 | McEnroe le grita al juez en Wimbledon: «¡No puede estar hablando en serio!» | La pelota había picado cerca de la línea.
+La batalla de los sexos | 1973 | Billie Jean King le gana a un tenista que decía que las mujeres jugaban peor | Era Bobby Riggs; la llamaron «la batalla de los sexos».
+Serena y el juez | 2018 | Serena Williams le dice «ladrón» al juez en la final del US Open | Le sacaron un game entero y ganó Naomi Osaka.
+Ali y Frazier | 1971 | Joe Frazier le gana a Muhammad Ali en «la pelea del siglo» | Era la primera derrota de Ali.
+Ali y Liston | 1964 | Cassius Clay le gana a Sonny Liston y es campeón del mundo por primera vez | Días después se cambió el nombre a Muhammad Ali.
+«No más» | 1980 | Mano de Piedra Durán abandona en plena pelea contra Sugar Ray Leonard | Se hizo famosa la frase «no más».
+El milagro sobre hielo | 1980 | Unos universitarios de Estados Unidos le ganan al hockey al equipo soviético, que era imbatible | Lo llamaron «el milagro sobre hielo».
+Tres segundos | 1972 | La Unión Soviética le gana a Estados Unidos la final olímpica de básquet en el último segundo | Los estadounidenses nunca aceptaron la medalla de plata.
+Sangre en el agua | 1956 | Húngaros y soviéticos se pelean en un partido olímpico de waterpolo y el agua queda con sangre | La Unión Soviética acababa de invadir Hungría.
+El boicot a Moscú | 1980 | Estados Unidos no va a los Juegos Olímpicos de Moscú | Cuatro años después los soviéticos no fueron a Los Ángeles.
+Figo cambia de camiseta | 2000 | Figo pasa del Barcelona al Real Madrid | Cuando volvió a jugar al Camp Nou le tiraron de todo, hasta una cabeza de chancho.
+El dedo de Mourinho | 2011 | Mourinho le mete un dedo en el ojo al ayudante de Guardiola | Era Tito Vilanova.
+Ferguson y Beckham | 2003 | Ferguson patea un botín en el vestuario y le corta la ceja a Beckham | Unos meses después Beckham se fue al Real Madrid.
+Shaq y Kobe | 2004 | Shaquille O'Neal se va de los Lakers, peleado con Kobe Bryant | Juntos habían ganado tres títulos seguidos.
+Batalla campal en la NBA | 2004 | Un partido de la NBA termina con los jugadores a las piñas en la tribuna | Un hincha le había tirado un vaso a Ron Artest.
+Kasparov y Karpov | 1985 | Garry Kasparov le gana a Karpov y es el campeón mundial de ajedrez más joven | Tenía 22 años.
+Harry y Meghan con Oprah | 2021 | Harry y Meghan critican a la familia real en una entrevista con Oprah | La vieron 17 millones de personas en Estados Unidos.
+El libro de Harry | 2023 | El príncipe Harry publica un libro en el que cuenta que su hermano Guillermo lo tiró al piso | En castellano se llamó «En la sombra».
+Gálvez y Fangio | 1948 | Los hermanos Gálvez y Fangio corren en ruta de Buenos Aires a Caracas | Los Gálvez iban en Ford y Fangio, en Chevrolet.
+El último duelo | 1968 | Un almirante y un abogado se baten a duelo con sables en una quinta del Gran Buenos Aires | Es uno de los últimos duelos que hubo en el país.
