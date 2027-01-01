@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, mar, autocine, navidad, anio-nuevo, recital, boliche, jazz, guirnaldas, superbowl, subte, parque).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, mar, autocine, navidad, anio-nuevo, recital, boliche, jazz, guirnaldas, superbowl, subte, parque, desfile, ciber, farmacia, biblioteca, olivos).
  * Algunos parten de una grabación (tools/sonidos-base): real y de uso libre, o generada. El resto se fabrica acá: ruido filtrado y tonos. "fx" son los efectos sueltos de las animaciones.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|mar|autocine|navidad|anio-nuevo|fx|recital|boliche|jazz|guirnaldas|superbowl|subte|parque …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|mar|autocine|navidad|anio-nuevo|fx|recital|boliche|jazz|guirnaldas|superbowl|subte|parque|desfile|ciber|farmacia|biblioteca|olivos …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -61,12 +61,21 @@ function cadena(L, cr, alto) {
     t += dura - cr; }
   return p;
 }
+// junta varias pistas del mismo largo, cada una con su fuerza (se iguala antes lo que se oye de cada una)
+function mezcla(...L) {
+  const p = pista(L[0][0].L.length / SR), n = p.L.length;
+  for (const [q, vol] of L) { let e = 0; for (const c of ["L", "R"]) for (const v of filtro(q[c], "alto", 220)) e += v * v; const k = vol * .1 / Math.sqrt(e / n / 2); for (const c of ["L", "R"]) for (let i = 0; i < n; i++) p[c][i] += q[c][i] * k; }
+  return p;
+}
+const lejos = (p, f) => { for (const c of ["L", "R"]) p[c] = filtro(p[c], "bajo", f); return p; };
 /* Efectos sueltos de las animaciones: sonidos/fx/<nombre>.mp3. [grabación, desde, dura, entrada, salida, graves que se sacan, fuerza]
- * jo jo jo (Bollenator 325180), cascabeles (soundstack 255104), ronquidos (khenshom 678573), rezongo (Belizarius 680092), pasos en la nieve (Nox_Sound 613849), susurros (Litruv 175944), risita (IENBA 652992): CC0. Gruñido (reinsamba 48406), puerta (Iceofdoom 427665), pisada (Vilkas_Sound 753178): CC BY 4.0 */
+ * cámara (Heigh-hoo 16071), frascos (spanrucker 272235), hojas (SoundsForHim 399671), jo jo jo (Bollenator 325180), cascabeles (soundstack 255104), ronquidos (khenshom 678573), rezongo (Belizarius 680092), pasos en la nieve (Nox_Sound 613849), susurros (Litruv 175944), risita (IENBA 652992): CC0. Gruñido (reinsamba 48406), puerta (Iceofdoom 427665), pisada (Vilkas_Sound 753178): CC BY 4.0 */
 const nv = [0, 1, 1.9, 2.65, 3.6, 4.45];
 const EFECTOS = { chin: [chin, 0, 1.9, .0005, .3, 300, .07],  jojojo: ["fx-jojojo", 0, 1.38, .005, .06, 90, .14], cascabeles: ["fx-cascabeles", 0, 13, 1.5, 3, 300, .07], ronquido1: ["fx-ronquido", 1.2, 1.4, .08, .15, 80, .1], ronquido2: ["fx-ronquido", 4.4, 1.9, .08, .2, 80, .1], ronquido3: ["fx-ronquido", 12.9, 1.3, .08, .2, 80, .1],
   rezongo1: ["fx-rezongo", .15, 2.4, .02, .1, 110, .11], rezongo2: ["fx-rezongo", 4.3, 2.0, .03, .1, 110, .11], rezongo3: ["fx-rezongo", 6.2, 2.0, .03, .12, 110, .11], ...Object.fromEntries(nv.map((t, i) => ["nieve" + (i + 1), ["fx-nieve", t, .5, .01, .08, 120, .08]])),
-  "subte-pasa": ["subte", 117, 13, 4, 4.5, 190, .09], puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13], tanto: ["superbowl", 38.6, 7, .12, 3.6, 190, .12] }; // tanto: la tribuna estalla (timmyg62 328623, CC0)
+  "subte-pasa": ["subte", 117, 13, 4, 4.5, 190, .09], camara1: ["fx-camara", 16.53, .42, .004, .08, 200, .08], camara2: ["fx-camara", 19.55, .42, .004, .08, 200, .08], camara3: ["fx-camara", 21.27, .42, .004, .08, 200, .08],
+  frasco1: ["farmacia-frascos", 10.9, .4, .01, .1, 180, .07], frasco2: ["farmacia-frascos", 17.99, .36, .01, .08, 180, .07], frasco3: ["farmacia-frascos", 20.99, .62, .01, .1, 180, .07], hoja1: ["biblioteca-hojas", 3, 1.05, .05, .12, 180, .07], hoja2: ["biblioteca-hojas", 6.53, .8, .04, .1, 180, .07], hoja3: ["biblioteca-hojas", 27.7, .9, .05, .12, 180, .07],
+  puerta: ["fx-puerta", .15, .5, .01, .1, 100, .08], susurro1: ["fx-susurro", 0, 5.4, .8, 1.4, 160, .09], susurro2: ["fx-susurro", 13.3, 4.6, .6, 1.2, 160, .09], susurro3: ["fx-susurro", 17, 5.6, .7, 1.4, 160, .09], risita: ["fx-risita", 5, 3.4, .02, .9, 140, .09], risita2: ["fx-risita", 10.2, 3.4, .02, .9, 140, .09], grunido: ["fx-grunido", .05, 2.5, .06, 1.1, 70, .12], paso: ["fx-paso", 2.05, 1.5, .004, .6, 45, .13], tanto: ["superbowl", 38.6, 7, .12, 3.6, 190, .12] }; // tanto: la tribuna estalla (timmyg62 328623, CC0)
 function efectos() {
   const dir = path.join(OUT, "fx"); fs.mkdirSync(dir, { recursive: true });
   for (const [id, [b, ini, dura, en, sal, alto, fza]] of Object.entries(EFECTOS)) {
@@ -146,6 +155,20 @@ const HACER = {
   subte() { return enBucle("subte", { ini: 60.5, dura: 36, cruce: 4, alto: 210, veces: 2, empareja: .8 }); },
   /* parque de diversiones: juegos, chicos y gente (imagefilm.berlin, freesound 747490, CC BY 4.0) */
   parque() { return enBucle("parque", { ini: 1.5, dura: 43, cruce: 4, alto: 230, veces: 2, empareja: .8 }); },
+  /* desfile: música house (Johnnie_Holiday, freesound 586848, CC0), 16 compases justos a 120, y el murmullo de una semana de la moda (brigitte.perchiste, 529141, CC BY 4.0) */
+  desfile() { return mezcla([lejos(enBucle("desfile-musica", { ini: .0036, dura: 32, cruce: .004, alto: 180, veces: 2 }), 4200), .8], [enBucle("desfile-gente", { ini: 20, dura: 32, cruce: 4, alto: 230, empareja: .7 }), .55]); },
+  /* ciber: teclado y mouse (beansqueso31, freesound 223099, CC0) y, más lejos, un salón de juegos (maxstcroix, 343150, CC0) */
+  ciber() { return mezcla([enBucle("ciber-teclas", { ini: 1, dura: 32, cruce: 2, alto: 200, empareja: .4 }), .7], [lejos(enBucle("ciber-juegos", { ini: 90, dura: 32, cruce: 4, alto: 260, veces: 2, empareja: .8 }), 2800), .6]); },
+  /* farmacia: los tics de un reloj de mesa viejo (jacobsteel, freesound 243611, CC BY 4.0), pero uno por segundo, como un reloj de pared */
+  farmacia() {
+    const s = 24, p = pista(s), x = base("farmacia-reloj"), n = Math.round(.2 * SR);
+    for (let k = 0; k < s; k++) { const o = Math.round((4.34 + k % 7 * 2 / 3 + k % 2 / 3) * SR), y = filtroSuelto(x.slice(o, o + n), 220); let m = 0; for (const v of y) m = Math.max(m, Math.abs(v)); for (let i = 0; i < n; i++) y[i] *= Math.min(1, i / 60, (n - 1 - i) / (.08 * SR)) / m; sumar(p, y, k + .1, k % 2 ? .8 : 1, .15); }
+    lejos(p, 3800); sala(p, .5, .22, 3000); p.fuerza = .32; return p;
+  },
+  /* biblioteca: gente que camina en una biblioteca tranquila (TyroneBarr, freesound 594048, CC BY 3.0) */
+  biblioteca() { const p = enBucle("biblioteca", { ini: 62, dura: 48, cruce: 4, alto: 220, veces: 2, empareja: .6 }); p.fuerza = .6; return p; },
+  /* Olivos: práctica de un equipo de rugby (odilonmarcenaro, freesound 118775, CC0), a lo lejos, y grillos (hargissssound, 319370, CC0) */
+  olivos() { return mezcla([lejos(enBucle("olivos", { ini: 14, dura: 42, cruce: 4, alto: 260, veces: 2, empareja: .6 }), 2400), .8], [enBucle("olivos-grillos", { ini: 2, dura: 42, cruce: 4, alto: 1800, veces: 2, empareja: .6 }), .35]); },
   /* autocine: música de película vieja (Higgsfield), 20 compases justos de vals a 90, como si saliera de los parlantitos de los autos; alrededor, grillos */
   autocine() {
     const s = 40, m = enBucle("autocine", { ini: .84, dura: s, cruce: .1, alto: 210, empareja: .6 }), p = pista(s), n = p.L.length;
@@ -191,7 +214,7 @@ if (!pedidos.length || process.argv.includes("fx")) efectos();
 for (const id of pedidos.length || process.argv.includes("fx") ? pedidos : Object.keys(HACER)) {
   semilla = 7 + id.length * 101; const p = HACER[id](), n = p.L.length, m = n + SR, b = new Float32Array(m * 2);
   let pico = 0, e = 0; { const l = filtro(p.L, "alto", 220), r = filtro(p.R, "alto", 220); for (let i = 0; i < n; i++) e += l[i] ** 2 + r[i] ** 2; } // se mide lo que se oye en un parlante chico, sin los graves
-  const rms = Math.sqrt(e / n / 2), k = .08 / rms; // todos con la misma fuerza; los picos se redondean
+  const rms = Math.sqrt(e / n / 2), k = .08 / rms * (p.fuerza || 1); // todos con la misma fuerza; los picos se redondean
   for (let i = 0; i < m; i++) { b[2 * i] = Math.tanh(p.L[i % n] * k * 1.1) / 1.1; b[2 * i + 1] = Math.tanh(p.R[i % n] * k * 1.1) / 1.1; pico = Math.max(pico, Math.abs(b[2 * i]), Math.abs(b[2 * i + 1])); }
   const f = path.join(OUT, id + ".mp3"), r = spawnSync(FF, ["-v", "error", "-y", "-f", "f32le", "-ar", String(SR), "-ac", "2", "-i", "-", "-c:a", "libmp3lame", "-b:a", "72k", f], { input: Buffer.from(b.buffer), maxBuffer: 1 << 28 });
   if (r.status) throw new Error(String(r.stderr));
