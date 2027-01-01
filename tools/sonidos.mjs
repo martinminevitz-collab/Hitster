@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, luna, mar, autocine, navidad, anio-nuevo, carnaval, recital, boliche, jazz, guirnaldas, superbowl, subte, parque).
+/* Sonidos de fondo de la mesa: sonidos/<fondo>.mp3 (fogon, halloween, bar, tren, cancha, mar, autocine, navidad, anio-nuevo, recital, boliche, jazz, guirnaldas, superbowl, subte, parque).
  * Algunos parten de una grabación (tools/sonidos-base): real y de uso libre, o generada. El resto se fabrica acá: ruido filtrado y tonos. "fx" son los efectos sueltos de las animaciones.
  * Cada uno da la vuelta justo: lo que se pasa del final cae al principio. El mp3 lleva un segundo de más (repite el comienzo)
  * para que el juego pueda hacer el empalme lejos de los bordes del archivo (AMB_VUELTA en index.html = segundos de cada vuelta).
  *
- * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|luna|mar|autocine|navidad|anio-nuevo|fx|carnaval|recital|boliche|jazz|guirnaldas|superbowl|subte|parque …]     sin nada, todos
+ * Uso: node tools/sonidos.mjs [fogon|halloween|bar|tren|cancha|mar|autocine|navidad|anio-nuevo|fx|recital|boliche|jazz|guirnaldas|superbowl|subte|parque …]     sin nada, todos
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -84,7 +84,6 @@ function chin() {
   for (let i = 0; i < 260; i++) y[i] += (R() * 2 - 1) * Math.exp(-i / 45) * 1.1;
   for (let i = 0; i < n; i++) y[i] *= Math.min(1, (n - 1 - i) / (.3 * SR)); return y;
 }
-const MURGA = { ini: .3, dura: 43.2, pito: [[12.88, 14.6], [41.68, 43.45]] };
 
 // cuerda de guitarra (Karplus-Strong): un ruidito que da vueltas y se va apagando, pulsado cerca de la boca, con la resonancia de la caja
 const GUITARRA = 1; // fuerza de la guitarra al lado del fuego (1 = igual que el fuego)
@@ -135,29 +134,6 @@ const HACER = {
     const p = enBucle("superbowl", { ini: 3.2, dura: 58, cruce: 4.5, alto: 190, veces: 2, empareja: .85 }), b = base("superbowl-banda", 2);
     const niv = x => { let e = 0; for (const v of x) e += v * v; return Math.sqrt(e / x.length); }, z = b.map(x => filtroSuelto(x, 200)), k = niv(p.L) * .8 / niv(z[0]);
     ["L", "R"].forEach((c, j) => { const n = z[j].length, x = z[j].map((v, i) => v * k * Math.min(1, i / (4 * SR), (n - 1 - i) / (5 * SR))), o = Math.round(24 * SR); for (let i = 0; i < n; i++) p[c][o + i] += x[i]; });
-    return p;
-  },
-  /* carnaval: murga (bombo con platillo, redoblantes y silbato) generada con Higgsfield (tools/sonidos-base/carnaval.mp3). Son 18 compases justos; el silbato, más bajito */
-  carnaval() {
-    const x = base("carnaval", 2), s = MURGA.dura, o = Math.round(MURGA.ini * SR), n = Math.round(s * SR), p = pista(s), c = Math.round(.006 * SR);
-    for (const [k, ch] of [["L", 0], ["R", 1]]) { let z = vacio(s); for (let i = 0; i < n; i++) z[i] = x[ch][o + i] || 0; for (let i = 0; i < c; i++) z[i] = z[i] * i / c + (x[ch][o + n + i] || 0) * (1 - i / c);
-      const g = filtro(z, "alto", 90), pito = filtro(g, "banda", 2600, .9); // el silbato se baja solo cuando suena
-      for (let i = 0; i < n; i++) { const t = i / SR + MURGA.ini; let e = 0; for (const [d, h] of MURGA.pito) e = Math.max(e, Math.min(1, Math.max(0, (t - d) / .03), Math.max(0, (h - t) / .1))); g[i] = (g[i] - pito[i] * .6 * e) * (1 - .1 * e); }
-      p[k] = g; }
-    return p;
-  },
-  /* la Luna: acordes largos y muy suaves que se funden, un soplido apenas, campanitas lejanas y algún bip de radio */
-  luna(s = 48) {
-    const p = pista(s), n = p.L.length, PASO = s / 4; // cuatro acordes; cada uno entra y sale de a poco, encima del vecino
-    const A = [[110, 164.81, 220, 277.18, 329.63], [98, 146.83, 220, 246.94, 293.66], [92.5, 138.59, 220, 277.18, 329.63], [87.31, 130.81, 220, 261.63, 329.63]];
-    A.forEach((ac, i) => ac.forEach((f, k) => { for (const des of [-.0016, .0017]) { const m = Math.round(PASO * 1.9 * SR), x = new Float32Array(m), fi = R() * PI2, vib = entre(.05, .12), g = .16 / (1 + k * .35);
-      for (let j = 0; j < m; j++) { const u = j / m, t = j / SR, e = Math.sin(Math.PI * u) ** 2, fa = PI2 * f * (1 + des) * t + fi + .5 * Math.sin(PI2 * vib * t); x[j] = (Math.sin(fa) + .22 * Math.sin(2 * fa + 1) + .07 * Math.sin(3 * fa)) * e * g; }
-      sumar(p, x, i * PASO, 1, (des < 0 ? -1 : 1) * (.25 + k * .13)); } }));
-    for (const c of ["L", "R"]) { const o = onda([1, 2, 3]), z = modular(filtro(filtro(ruido(s), "banda", 520, .7), "bajo", 900), u => .02 + .05 * o(u)); for (let i = 0; i < n; i++) p[c][i] += z[i]; }
-    const lejos = pista(s), campana = (f, v, t, pan) => { const x = vacio(3.2); for (let i = 0; i < x.length; i++) { const u = i / SR; x[i] = (Math.sin(PI2 * f * u) + .3 * Math.sin(PI2 * f * 2.01 * u) * Math.exp(-u * 2)) * Math.exp(-u * 1.5) * Math.min(1, u / .03) * v; } sumar(lejos, x, t, 1, pan); };
-    const N = [659.26, 880, 987.77, 1108.73, 1318.51]; for (let t = entre(2, 4); t < s - 2; t += entre(3.5, 7)) campana(N[Math.floor(R() * (Math.floor(t / PASO) === 3 ? 2 : 3))], entre(.05, .1), t, entre(-.8, .8));
-    for (const t of [15.5, 38]) for (const [d, f] of [[0, 1180], [.42, 1180]]) { const x = vacio(.13); for (let i = 0; i < x.length; i++) x[i] = Math.sin(PI2 * f * i / SR) * Math.min(1, i / 300, (x.length - i) / 300) * .035; sumar(lejos, x, t + d, 1, .5); }
-    sala(lejos, 3.4, 1.3, 2400); for (const c of ["L", "R"]) for (let i = 0; i < n; i++) p[c][i] += lejos[c][i];
     return p;
   },
   /* bajo el mar: agua tranquila con burbujas (Xemptful, freesound 406623, CC0) */
